@@ -4,7 +4,7 @@ name: Lady Zi Pirate Coalition
 type: arc
 start_date: '3312-04-23'
 end_date: null
-article_count: 13
+article_count: 15
 key_entities:
 - Lady Zi
 - Fire Lotus Coalition
@@ -34,6 +34,8 @@ phases:
 - 'Phase 9: Corporate Counterattack and Call to Arms (3312-11-05)'
 - 'Phase 10: Malware Campaign Spreads to Major Systems (3312-11-16)'
 - 'Phase 11: Withdrawal from Sorbago and Exphiay (3312-11-19)'
+- 'Phase 12: Threat of a Reset of Social Order (3312-11-26)'
+- 'Phase 13: Superpowers and Pilots Federation Confirm Data Breach (3312-12-01)'
 summary: The emergence of Lady Zi as a coordinated criminal threat in the core systems,
   beginning with raids on military outposts and escalating to full starport attacks in
   Lhou Mans. The twin-axe malware signature and probing tactics suggest a highly organised,
@@ -67,7 +69,14 @@ outcome: Defence forces successfully repelled the Lhou Mans attackers, completed
   ordered a full internal security assessment. On 3312-11-19 the pirate forces withdrew
   suddenly from Sorbago and Exphiay after the corporate defence, backed by Pilots
   Federation ships, gained the advantage; The Coldwood and Whisper of the Wake docked
-  at Swoilz DB-X b5-1 and Gabriella Mastopolos claimed the victory.
+  at Swoilz DB-X b5-1 and Gabriella Mastopolos claimed the victory. On 3312-11-26
+  Lady Zi threatened a "reset of social order" via hacked newsfeeds on Jameson Memorial
+  in Shinrarta Dezhra, claiming the Fire Lotus Coalition had accessed classified
+  superpower and Pilots Federation records and "corrected some notable errors". On
+  3312-12-01 the Pilots Federation, Federation and Alliance confirmed a classified
+  data breach; Chief Security Officer Clarence Van Mees and FIA Director Viola Trask
+  stated no data had been extracted, but gaps in Commander records remained and a
+  "problematic situation" had been introduced by Fire Lotus Coalition hackers.
 outcome_de: Verteidigungskräfte schlugen die Angreifer in Lhou Mans erfolgreich zurück,
   schlossen die Evakuierung der Zivilisten ab und stellten den Vollbetrieb aller beschädigten
   Sternenstationen wieder her. Lady Zi ist jedoch weiterhin auf freiem Fuß. Im Juni 3312
@@ -97,7 +106,15 @@ outcome_de: Verteidigungskräfte schlugen die Angreifer in Lhou Mans erfolgreich
   Exphiay zurück, nachdem die von Schiffen der Pilotenföderation unterstützte
   Konzernverteidigung die Oberhand gewonnen hatte; The Coldwood und Whisper of the
   Wake dockten bei Swoilz DB-X b5-1 an, und Gabriella Mastopolos beanspruchte den
-  Sieg für sich.
+  Sieg für sich. Am 3312-11-26 drohte Lady Zi über gehackte Nachrichtenfeeds am
+  Jameson Memorial in Shinrarta Dezhra mit einem „Reset der Gesellschaftsordnung" und
+  behauptete, die Fire Lotus Coalition habe Zugang zu geheimen Aufzeichnungen der
+  Supermächte und der Pilotenföderation erlangt und „einige bemerkenswerte Fehler
+  korrigiert". Am 3312-12-01 bestätigten Pilotenföderation, Föderation und Allianz
+  eine Datenpanne in geheimen Netzwerken; Sicherheitschef Clarence Van Mees und
+  FIA-Direktorin Viola Trask erklärten, keine Daten seien entwendet worden, doch
+  blieben Lücken in den Commander-Aufzeichnungen, und die Hacker der Fire Lotus
+  Coalition hätten eine „problematische Situation" geschaffen.
 significance: medium
 ---
 
@@ -130,3 +147,9 @@ Vox Galactica's Gwendolyn Nash reported that Lady Zi's belligerence in Sorbago a
 
 ### Phase 11: Withdrawal from Sorbago and Exphiay (3312-11-19)
 Pirate forces in Sorbago and Exphiay withdrew suddenly, with no warning, according to war correspondents for the Federal Times and Imperial Herald. Analysts agreed the corporate defence forces, backed by Pilots' Federation ships, had gained the advantage and pushed the Fire Lotus Coalition back through dogged local resistance. On Lady Zi's orders, The Coldwood and Whisper of the Wake jumped out of their staging positions and docked at Swoilz DB-X b5-1. Mastopolos Mining CEO Gabriella Mastopolos claimed credit for the victory, declaring that "criminals testing the patience of the Empire will find themselves lacking in every aspect." Participants of the conflict could collect rewards from the host port where they had signed up. The two-week campaign thus ended in a corporate victory, though Lady Zi's coalition remains intact and at large.
+
+### Phase 12: Threat of a Reset of Social Order (3312-11-26)
+Lady Zi released a new statement via hacked newsfeeds in Shinrarta Dezhra, displayed on screens across Jameson Memorial. Framing the Sorbago and Exphiay campaign as merely the opening question — "What is the price we pay to sustain your ivory towers?" — she declared information her favourite tool of oppression and claimed the Fire Lotus Coalition had gained access to records hidden deep within superpower networks and even beneath the Pilots' Federation's hallowed grounds, where she had "corrected some notable errors." Vox Galactica contacted all three superpowers and the Pilots' Federation for comment.
+
+### Phase 13: Superpowers and Pilots' Federation Confirm Data Breach (3312-12-01)
+In a rare public statement, Pilots' Federation Chief Security Officer Clarence Van Mees confirmed a malicious intrusion into a specific Pilots' Federation data centre that left gaps in Commander records, while reassuring members that no data was stolen. The Federation and Alliance issued similar statements via the Federal Times and Alliance Tribune; the Empire had yet to comment. FIA Director Viola Trask confirmed no data had been extracted but acknowledged the Fire Lotus Coalition hackers had introduced "a problematic situation." The crisis now directly affects the Pilot Federation's own record integrity.

@@ -3,8 +3,8 @@ id: fire-lotus-coalition
 name: Fire Lotus Coalition
 type: faction
 first_seen_date: '3312-11-05'
-last_seen_date: '3312-11-19'
-mention_count: 4
+last_seen_date: '3312-12-01'
+mention_count: 6
 bio: The Fire Lotus Coalition is a pirate coalition founded by the rogue pirate lord
   Lady Zi, bringing together individuals, organisations and factions operating beyond
   the structure of Archon Delaine's Kumo Crew. In November 3312 the coalition launched
@@ -16,7 +16,10 @@ bio: The Fire Lotus Coalition is a pirate coalition founded by the rogue pirate 
   systems such as Facece, Nanomam and Lave. On 19 November 3312 the coalition withdrew
   from Sorbago and Exphiay after two weeks of fighting, pushed back by corporate
   defence forces backed by Pilots Federation ships; its megaships retreated to Swoilz
-  DB-X b5-1.
+  DB-X b5-1. On 26 November 3312 Lady Zi claimed via hacked newsfeeds that the coalition
+  had accessed and altered secret superpower and Pilots' Federation records; on
+  1 December the Pilots' Federation, the Federation and the Alliance confirmed the
+  data breach while stating that no data had been stolen.
 bio_de: Die Fire Lotus Coalition ist eine von der abtrünnigen Piraten-Lady Zi gegründete
   Piratenkoalition aus Individuen, Organisationen und Fraktionen, die jenseits der
   Strukturen von Archon Delaines Kumo Crew operiert. Im November 3312 startete die
@@ -28,7 +31,11 @@ bio_de: Die Fire Lotus Coalition ist eine von der abtrünnigen Piraten-Lady Zi g
   planetare Regierungsnetzwerke in Systemen wie Facece, Nanomam und Lave. Am 19.11.3312
   zog sich die Koalition nach zweiwöchigen Kämpfen aus Sorbago und Exphiay zurück,
   zurückgedrängt durch die von Schiffen der Pilotenföderation unterstützte
-  Konzernverteidigung; ihre Megaschiffe zogen sich nach Swoilz DB-X b5-1 zurück.
+  Konzernverteidigung; ihre Megaschiffe zogen sich nach Swoilz DB-X b5-1 zurück. Am
+  26.11.3312 verkündete Lady Zi über gehackte Nachrichtenfeeds, die Koalition habe
+  geheime Aufzeichnungen der Supermächte und der Pilotenföderation erlangt und
+  verändert; am 01.12.3312 bestätigten die Pilotenföderation, die Föderation und
+  die Allianz die Datenpanne, erklärten jedoch, keine Daten seien entwendet worden.
 ---
 
 <!-- AUTO-GENERATED -->
