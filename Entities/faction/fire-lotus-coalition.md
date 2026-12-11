@@ -3,8 +3,8 @@ id: fire-lotus-coalition
 name: Fire Lotus Coalition
 type: faction
 first_seen_date: '3312-11-05'
-last_seen_date: '3312-12-01'
-mention_count: 6
+last_seen_date: '3312-12-09'
+mention_count: 7
 bio: The Fire Lotus Coalition is a pirate coalition founded by the rogue pirate lord
   Lady Zi, bringing together individuals, organisations and factions operating beyond
   the structure of Archon Delaine's Kumo Crew. In November 3312 the coalition launched
@@ -19,7 +19,10 @@ bio: The Fire Lotus Coalition is a pirate coalition founded by the rogue pirate 
   DB-X b5-1. On 26 November 3312 Lady Zi claimed via hacked newsfeeds that the coalition
   had accessed and altered secret superpower and Pilots' Federation records; on
   1 December the Pilots' Federation, the Federation and the Alliance confirmed the
-  data breach while stating that no data had been stolen.
+  data breach while stating that no data had been stolen. On 9 December 3312 the
+  coalition's malware attack forced an overhaul of the legal system and a universal
+  reset of licensed Commanders' criminal histories after fine and bounty records became
+  unreliable.
 bio_de: Die Fire Lotus Coalition ist eine von der abtrünnigen Piraten-Lady Zi gegründete
   Piratenkoalition aus Individuen, Organisationen und Fraktionen, die jenseits der
   Strukturen von Archon Delaines Kumo Crew operiert. Im November 3312 startete die
@@ -36,6 +39,10 @@ bio_de: Die Fire Lotus Coalition ist eine von der abtrünnigen Piraten-Lady Zi g
   geheime Aufzeichnungen der Supermächte und der Pilotenföderation erlangt und
   verändert; am 01.12.3312 bestätigten die Pilotenföderation, die Föderation und
   die Allianz die Datenpanne, erklärten jedoch, keine Daten seien entwendet worden.
+  Am 09.12.3312 zwang der Malware-Angriff der Koalition die Pilotenföderation und
+  das Bureau of Galactic Legal Affairs zur Überholung des Rechtssystems und zur
+  allgemeinen Zurücksetzung der kriminellen Vorgeschichte lizenzierter Commander,
+  nachdem Aufzeichnungen über Strafen und Kopfgelder unzuverlässig geworden waren.
 ---
 
 <!-- AUTO-GENERATED -->

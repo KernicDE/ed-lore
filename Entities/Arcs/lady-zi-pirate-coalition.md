@@ -4,7 +4,7 @@ name: Lady Zi Pirate Coalition
 type: arc
 start_date: '3312-04-23'
 end_date: null
-article_count: 15
+article_count: 16
 key_entities:
 - Lady Zi
 - Fire Lotus Coalition
@@ -36,6 +36,7 @@ phases:
 - 'Phase 11: Withdrawal from Sorbago and Exphiay (3312-11-19)'
 - 'Phase 12: Threat of a Reset of Social Order (3312-11-26)'
 - 'Phase 13: Superpowers and Pilots Federation Confirm Data Breach (3312-12-01)'
+- 'Phase 14: Legal System Overhaul — All Commander Criminal Records Reset (3312-12-09)'
 summary: The emergence of Lady Zi as a coordinated criminal threat in the core systems,
   beginning with raids on military outposts and escalating to full starport attacks in
   Lhou Mans. The twin-axe malware signature and probing tactics suggest a highly organised,
@@ -76,7 +77,11 @@ outcome: Defence forces successfully repelled the Lhou Mans attackers, completed
   3312-12-01 the Pilots Federation, Federation and Alliance confirmed a classified
   data breach; Chief Security Officer Clarence Van Mees and FIA Director Viola Trask
   stated no data had been extracted, but gaps in Commander records remained and a
-  "problematic situation" had been introduced by Fire Lotus Coalition hackers.
+  "problematic situation" had been introduced by Fire Lotus Coalition hackers. On
+  3312-12-09 the Pilots Federation and the Bureau of Galactic Legal Affairs announced
+  an overhaul of criminal investigation: with legal records corrupted by the malware,
+  CSO Clarence Van Mees reset every Commander's criminal history in every jurisdiction,
+  giving all licensed members a clean slate with immediate effect.
 outcome_de: Verteidigungskräfte schlugen die Angreifer in Lhou Mans erfolgreich zurück,
   schlossen die Evakuierung der Zivilisten ab und stellten den Vollbetrieb aller beschädigten
   Sternenstationen wieder her. Lady Zi ist jedoch weiterhin auf freiem Fuß. Im Juni 3312
@@ -114,7 +119,12 @@ outcome_de: Verteidigungskräfte schlugen die Angreifer in Lhou Mans erfolgreich
   eine Datenpanne in geheimen Netzwerken; Sicherheitschef Clarence Van Mees und
   FIA-Direktorin Viola Trask erklärten, keine Daten seien entwendet worden, doch
   blieben Lücken in den Commander-Aufzeichnungen, und die Hacker der Fire Lotus
-  Coalition hätten eine „problematische Situation" geschaffen.
+  Coalition hätten eine „problematische Situation" geschaffen. Am 3312-12-09 kündigten
+  Pilotenföderation und Bureau of Galactic Legal Affairs eine Überholung der
+  kriminalpolizeilichen Arbeit an: Da die Rechtsdatensätze durch die Malware beschädigt
+  wurden, setzte CSO Clarence Van Mees die kriminelle Vorgeschichte aller Commander
+  in allen Jurisdiktionen zurück – alle lizenzierten Mitglieder beginnen mit sofortiger
+  Wirkung mit weißer Weste.
 significance: medium
 ---
 
@@ -153,3 +163,6 @@ Lady Zi released a new statement via hacked newsfeeds in Shinrarta Dezhra, displ
 
 ### Phase 13: Superpowers and Pilots' Federation Confirm Data Breach (3312-12-01)
 In a rare public statement, Pilots' Federation Chief Security Officer Clarence Van Mees confirmed a malicious intrusion into a specific Pilots' Federation data centre that left gaps in Commander records, while reassuring members that no data was stolen. The Federation and Alliance issued similar statements via the Federal Times and Alliance Tribune; the Empire had yet to comment. FIA Director Viola Trask confirmed no data had been extracted but acknowledged the Fire Lotus Coalition hackers had introduced "a problematic situation." The crisis now directly affects the Pilot Federation's own record integrity.
+
+### Phase 14: Legal System Overhaul — All Commander Criminal Records Reset (3312-12-09)
+The Pilots' Federation and the Bureau of Galactic Legal Affairs jointly announced an overhaul of criminal investigation after concluding that Lady Zi's attack had left huge gaps in data records, rendering the network tracking fines and bounties unreliable. Chief Counsel Anthony Delacourt said the assault on the foundations of justice had accelerated a review planned for months. CSO Clarence Van Mees announced the reluctant reset of every Commander's criminal history in every jurisdiction, giving all licensed members a clean slate with immediate effect. Vox Galactica's Mira Bukowski noted the unprecedented scale and some pushback from local authorities, but no court could uphold bounties where logged crimes had been corrupted, misattributed or lost. All system authorities were briefed with immediate effect.

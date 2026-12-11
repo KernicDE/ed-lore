@@ -3,8 +3,8 @@ id: lady-zi
 name: Lady Zi
 type: person
 first_seen_date: '3312-05-11'
-last_seen_date: '3312-12-01'
-mention_count: 9
+last_seen_date: '3312-12-09'
+mention_count: 10
 bio: Lady Zi is a rogue pirate admiral and the suspected leader of a criminal syndicate
   that conducted coordinated attacks on military installations and starport facilities
   in the core systems during 3312. Her true identity remains unknown. On 2 November
@@ -24,7 +24,10 @@ bio: Lady Zi is a rogue pirate admiral and the suspected leader of a criminal sy
   a "reset of social order", claiming that the Fire Lotus Coalition had obtained
   secret superpower and Pilots' Federation records and corrected purported errors.
   On 1 December 3312 the Pilots' Federation, the Federation and the Alliance confirmed
-  the data breach, while maintaining that no data had been stolen.
+  the data breach, while maintaining that no data had been stolen. On 9 December 3312
+  the damage caused by her malware campaign led the Pilots' Federation to reset every
+  licensed Commander's criminal history in every jurisdiction and announce an overhaul
+  of criminal investigations.
 bio_de: Lady Zi ist eine abtrünnige Piratenadmiralin und mutmaßliche Anführerin eines
   kriminellen Syndikats, das 3312 koordinierte Angriffe auf militärische Einrichtungen
   und Sternenstationen in den Kernsystemen durchführte. Ihre wahre Identität ist unbekannt;
@@ -48,7 +51,10 @@ bio_de: Lady Zi ist eine abtrünnige Piratenadmiralin und mutmaßliche Anführer
   behauptete, die Fire Lotus Coalition habe geheime Aufzeichnungen der Supermächte
   und der Pilotenföderation erlangt und „Fehler korrigiert“. Am 01.12.3312
   bestätigten die Pilotenföderation, die Föderation und die Allianz die Datenpanne,
-  erklärten jedoch, dass keine Daten entwendet worden seien.
+  erklärten jedoch, dass keine Daten entwendet worden seien. Am 09.12.3312 führten
+  die durch ihre Malware-Kampagne verursachten Schäden dazu, dass die Pilotenföderation
+  die kriminelle Vorgeschichte aller lizenzierten Commander in jeder Rechtsordnung
+  zurücksetzte und eine Überholung der Strafverfolgung ankündigte.
 related_entities:
 - vox-galactica
 - lhou-mans
@@ -60,8 +66,8 @@ related_entities:
 # Lady Zi
 
 First mentioned: **3312-05-11**  
-Last mentioned: **3312-12-01**  
-Total mentions: **9**
+Last mentioned: **3312-12-09**  
+Total mentions: **10**
 
 ## Related
 
@@ -78,3 +84,5 @@ On 2 November 3312 she broke her silence with a statement delivered as malware a
 On 16 November 3312, Vox Galactica reported that her twin-axe malware campaign had spread to dozens of starport networks and at least three planetary government networks in systems such as Facece, Nanomam and Lave. Anonymous sources linked the breach pattern to Yaz Murano, the notorious criminal coder freed in the previous month's prison ship break, believed to be under Lady Zi's personal protection; Sirius Corporation ordered a full internal security assessment in response.
 
 On 26 November 3312, Lady Zi used hacked newsfeeds at Jameson Memorial in Shinrarta Dezhra to threaten a "reset of social order", claiming that the Fire Lotus Coalition had accessed secret superpower and Pilots' Federation records and corrected purported errors. On 1 December 3312, the Pilots' Federation, the Federation and the Alliance confirmed the data breach, while stating that no data had been stolen.
+
+On 9 December 3312, the damage caused by her malware campaign led the Pilots' Federation to reset every licensed Commander's criminal history in every jurisdiction and announce an overhaul of criminal investigations.
