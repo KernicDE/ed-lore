@@ -79,7 +79,7 @@ outcome: Defence forces successfully repelled the Lhou Mans attackers, completed
   stated no data had been extracted, but gaps in Commander records remained and a
   "problematic situation" had been introduced by Fire Lotus Coalition hackers. On
   3312-12-09 the Pilots Federation and the Bureau of Galactic Legal Affairs announced
-  an overhaul of criminal investigation: with legal records corrupted by the malware,
+  an overhaul of criminal investigation. With legal records corrupted by the malware,
   CSO Clarence Van Mees reset every Commander's criminal history in every jurisdiction,
   giving all licensed members a clean slate with immediate effect.
 outcome_de: Verteidigungskräfte schlugen die Angreifer in Lhou Mans erfolgreich zurück,
