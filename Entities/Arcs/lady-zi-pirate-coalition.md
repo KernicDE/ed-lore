@@ -47,84 +47,21 @@ summary_de: Das Aufkommen von Lady Zi als koordinierter krimineller Bedrohung in
   und die ausspähende Taktik deuten auf eine hochorganisierte, militärisch operierende
   Piratenkoalition hin.
 status: Ongoing
-outcome: Defence forces successfully repelled the Lhou Mans attackers, completed civilian
-  evacuation, and restored all damaged starports to full operation. However, Lady Zi
-  remains at large. By June 3312, new reports emerged of a criminal fleet with unidentified
-  markings operating across multiple systems, accompanied by malware bearing the same
-  sigils used in the Lhou Mans attack. Frontline Solutions CEO Imogen le Ray announced
-  expanded anti-criminal services and the independent construction of Runner-class vessels.
-  On 3312-06-18, Frontline confirmed that the initial Runner fleet had completed production
-  and begun duty trials, positioning registered mercenaries for rapid deployment against
-  the pirate coalition. On 3312-06-30, Frontline officially launched its anti-crime deployment
-  service, shipping mercenary strike teams to anti-crime operations across the core systems
-  and allowing registered pilots to sign up at any market port. On 3312-11-02 Lady Zi
-  broke her silence with a manifesto spread by malware across hundreds of hijacked
-  starport holoscreens, denouncing all three superpowers and rallying followers to her
-  Fire Lotus Fleet. Three days later her forces attacked the home systems of Gallant
-  Investment Brokers (Exphiay) and Sorbago Mastopolos Mining Inc (Sorbago), prompting
-  both corporations to call independent pilots to their defence. On 3312-11-16, Vox
-  Galactica reported dozens of starport networks and at least three planetary government
-  networks had suffered malicious breaches bearing the twin-axe motif in systems such
-  as Facece, Nanomam and Lave; anonymous sources linked the malware to fugitive coder
-  Yaz Murano, believed to be under Lady Zis personal protection, while Sirius Corporation
-  ordered a full internal security assessment. On 3312-11-19 the pirate forces withdrew
-  suddenly from Sorbago and Exphiay after the corporate defence, backed by Pilots
-  Federation ships, gained the advantage; The Coldwood and Whisper of the Wake docked
-  at Swoilz DB-X b5-1 and Gabriella Mastopolos claimed the victory. On 3312-11-26
-  Lady Zi threatened a "reset of social order" via hacked newsfeeds on Jameson Memorial
-  in Shinrarta Dezhra, claiming the Fire Lotus Coalition had accessed classified
-  superpower and Pilots Federation records and "corrected some notable errors". On
-  3312-12-01 the Pilots Federation, Federation and Alliance confirmed a classified
-  data breach; Chief Security Officer Clarence Van Mees and FIA Director Viola Trask
-  stated no data had been extracted, but gaps in Commander records remained and a
-  "problematic situation" had been introduced by Fire Lotus Coalition hackers. On
-  3312-12-09 the Pilots Federation and the Bureau of Galactic Legal Affairs announced
-  an overhaul of criminal investigation. With legal records corrupted by the malware,
-  CSO Clarence Van Mees reset every Commander's criminal history in every jurisdiction,
-  giving all licensed members a clean slate with immediate effect.
-outcome_de: Verteidigungskräfte schlugen die Angreifer in Lhou Mans erfolgreich zurück,
-  schlossen die Evakuierung der Zivilisten ab und stellten den Vollbetrieb aller beschädigten
-  Sternenstationen wieder her. Lady Zi ist jedoch weiterhin auf freiem Fuß. Im Juni 3312
-  tauchten neue Berichte über eine kriminelle Flotte mit unbekannter Kennzeichnung auf,
-  die in mehreren Systemen operierte – begleitet von Malware mit denselben Sigillen wie
-  beim Angriff auf Lhou Mans. Frontline-Solutions-CEO Imogen le Ray kündigte erweiterte
-  antikriminelle Dienstleistungen und den eigenständigen Bau von Runner-Klasse-Schiffen
-  an. Am 3312-06-18 bestätigte Frontline, dass die erste Runner-Flotte die Produktion
-  abgeschlossen und Einsatzversuche begonnen hatte, um registrierte Söldner für den
-  Schnelleinsatz gegen die Piratenkoalition bereitzustellen. Am 3312-06-30 startete
-  Frontline offiziell seinen Dienst für antikriminelle Einsätze und verlegte Söldner-Strike-Teams
-  zu Anti-Kriminalitäts-Einsätzen in den Kernsystemen; registrierte Piloten können sich
-  an jedem Markthafen anmelden. Am 3312-11-02 brach Lady Zi ihr Schweigen und verbreitete
-  per Malware ein Manifest auf hunderten gekappter Holobildschirme in Sternenhäfen, in dem
-  sie alle drei Supermächte verwarf und zur Fire Lotus Fleet aufruft. Drei Tage später
-  griffen ihre Kräfte die Heimatsysteme von Gallant Investment Brokers (Exphiay) und
-  Sorbago Mastopolos Mining Inc (Sorbago) an; beide Konzerne riefen unabhängige Piloten
-  zur Gegenwehr – Gallant über die Federal Times, Mastopolos-CEO Gabriella Mastopolos über
-  den Imperial Herald. Der Konflikt eskaliert damit von Piraterie zu einem offenen
-  Konflikt mit den Megakonzernen. Am 3312-11-16 berichtete Vox Galactica, dass Dutzende
-  Sternenhafen-Netzwerke und mindestens drei planetare Regierungsnetzwerke böswillige
-  Sicherheitsverletzungen mit dem Zwillingsaxt-Motiv gemeldet hatten, unter anderem in
-  Facece, Nanomam und Lave; anonyme Quellen brachten die Malware mit dem flüchtigen
-  Coder Yaz Murano in Verbindung, der vermutlich unter Lady Zis persönlichem Schutz
-  steht, während die Sirius Corporation eine vollständige interne Sicherheitsprüfung
-  anordnete. Am 3312-11-19 zogen sich die Piratenkräfte überraschend aus Sorbago und
-  Exphiay zurück, nachdem die von Schiffen der Pilotenföderation unterstützte
-  Konzernverteidigung die Oberhand gewonnen hatte; The Coldwood und Whisper of the
-  Wake dockten bei Swoilz DB-X b5-1 an, und Gabriella Mastopolos beanspruchte den
-  Sieg für sich. Am 3312-11-26 drohte Lady Zi über gehackte Nachrichtenfeeds am
-  Jameson Memorial in Shinrarta Dezhra mit einem „Reset der Gesellschaftsordnung" und
-  behauptete, die Fire Lotus Coalition habe Zugang zu geheimen Aufzeichnungen der
-  Supermächte und der Pilotenföderation erlangt und „einige bemerkenswerte Fehler
-  korrigiert". Am 3312-12-01 bestätigten Pilotenföderation, Föderation und Allianz
-  eine Datenpanne in geheimen Netzwerken; Sicherheitschef Clarence Van Mees und
-  FIA-Direktorin Viola Trask erklärten, keine Daten seien entwendet worden, doch
-  blieben Lücken in den Commander-Aufzeichnungen, und die Hacker der Fire Lotus
-  Coalition hätten eine „problematische Situation" geschaffen. Am 3312-12-09 kündigten
-  Pilotenföderation und Bureau of Galactic Legal Affairs eine Überholung der
-  kriminalpolizeilichen Arbeit an. Da die Rechtsdatensätze durch die Malware beschädigt
-  wurden, setzte CSO Clarence Van Mees die kriminelle Vorgeschichte aller Commander
-  in allen Jurisdiktionen zurück – alle lizenzierten Mitglieder beginnen mit sofortiger
-  Wirkung mit weißer Weste.
+outcome: Lady Zi's Fire Lotus Coalition escalated from coordinated raids and a malware
+  manifesto to open assaults on Exphiay and Sorbago in November 3312. Corporate
+  defenders and independent pilots repelled the fleet assault, but the twin-axe
+  malware campaign breached starport, planetary government, superpower and Pilots
+  Federation networks across the core systems. On 3312-12-09 the corrupted legal
+  records forced a reset of every Commander's criminal history in every jurisdiction.
+  Lady Zi remains at large and the crisis is unresolved.
+outcome_de: Lady Zis Fire Lotus Coalition eskalierte von koordinierten Überfällen und
+  einem Malware-Manifest bis zu offenen Angriffen auf Exphiay und Sorbago im November
+  3312. Konzernverteidiger und unabhängige Piloten schlugen den Flottenangriff zurück,
+  doch die Zwillingsaxt-Malware-Kampagne durchbrach Sternenhafen-, Regierungs-,
+  Supermacht- und Pilotenföderations-Netzwerke in den Kernsystemen. Am 3312-12-09
+  erzwangen die beschädigten Rechtsdatensätze einen Reset der kriminellen Vorgeschichte
+  aller Commander in allen Jurisdiktionen. Lady Zi ist weiterhin auf freiem Fuß; die
+  Krise ist ungelöst.
 significance: medium
 ---
 
