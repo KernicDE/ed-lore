@@ -121,7 +121,7 @@ outcome_de: Verteidigungskräfte schlugen die Angreifer in Lhou Mans erfolgreich
   blieben Lücken in den Commander-Aufzeichnungen, und die Hacker der Fire Lotus
   Coalition hätten eine „problematische Situation" geschaffen. Am 3312-12-09 kündigten
   Pilotenföderation und Bureau of Galactic Legal Affairs eine Überholung der
-  kriminalpolizeilichen Arbeit an: Da die Rechtsdatensätze durch die Malware beschädigt
+  kriminalpolizeilichen Arbeit an. Da die Rechtsdatensätze durch die Malware beschädigt
   wurden, setzte CSO Clarence Van Mees die kriminelle Vorgeschichte aller Commander
   in allen Jurisdiktionen zurück – alle lizenzierten Mitglieder beginnen mit sofortiger
   Wirkung mit weißer Weste.
