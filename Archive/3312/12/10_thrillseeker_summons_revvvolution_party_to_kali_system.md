@@ -34,7 +34,7 @@ topics:
   - protest
   - smuggling
   - theocracy
-arc_id: null
+arc_id: revvvolution-party-protest
 body_de: |
   Ein berüchtigter Stuntkünstler hat nach der Ankündigung einer „Revvvolution-Party“ im Kali-System Interesse erregt.
   MaxiThrillSeeker55 – mit bürgerlichem Namen Bobby Tuck – steht derzeit in Kolmogorov City unter Hausarrest. Doch wie Vox Galactica berichtet, waren die interstellaren sozialen Kanäle bereits für den nächsten Aufreger bereit.
