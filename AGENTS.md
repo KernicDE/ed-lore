@@ -193,6 +193,27 @@ Monitor deployment status at: https://github.com/KernicDE/ed-lore/actions
 
 ---
 
+## 6b. Automated Enrichment & Translation (Kimi API)
+
+Workflow: `.github/workflows/enrich-translate.yml` (daily at 05:23 UTC + manual `workflow_dispatch`).
+Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untranslated (no `*_de` fields) articles, newest first, and enriches/translates them via the Kimi API (OpenAI-compatible).
+
+**Throttling (50% headroom rule):**
+- Per-run cap: 10 articles by default (configurable via `max_articles` / `--max-articles`)
+- Serial requests at max **50% of `KIMI_RPM_LIMIT`** (default limit 60 → 30 req/min)
+- Early stop when response headers report **<50% remaining quota** (`x-ratelimit-remaining-*` vs `x-ratelimit-limit-*`)
+- 429 responses: exponential backoff, article skipped after 4 attempts
+
+**Config (env / GitHub Secrets):**
+- `KIMI_API_KEY` — required, **GitHub Actions Secret only, never in the repo**
+- `KIMI_BASE_URL` (default `https://api.moonshot.ai/v1`), `KIMI_MODEL` (default `kimi-latest`), `KIMI_RPM_LIMIT`
+
+**Safety:** LLM returns JSON; the script writes fields with `yaml.safe_dump`, validates all required fields, and reverts a file on validation failure. `validate_enrichment.py` + `build_graph.py` run in the workflow before committing. Arc *creation* and arc outcome editing stay manual; the script only assigns existing `arc_id`s. Entity `bio_de` enrichment is not automated yet.
+
+Test without API key: `python scripts/llm_enrich.py --dry-run`
+
+---
+
 ## 7. Audio Pipeline (Fully Automated)
 
 **DO NOT generate audio locally.** All audio is handled by GitHub Actions.

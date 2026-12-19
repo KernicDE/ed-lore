@@ -1,0 +1,61 @@
+name: Enrich & Translate (Kimi)
+
+# Gradual enrichment/translation via the Kimi API. Deliberately throttled:
+# small per-run cap, max 50% of the API rate limit, early stop below 50% quota.
+
+on:
+  schedule:
+    - cron: '23 5 * * *'  # daily, small batch
+  workflow_dispatch:
+    inputs:
+      max_articles:
+        description: Maximum articles to process in this run
+        default: '10'
+        required: false
+      dry_run:
+        description: Only list what would be processed
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: enrich-translate
+  cancel-in-progress: false
+
+jobs:
+  enrich:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install pyyaml httpx
+
+      - name: Enrich and translate
+        env:
+          KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+        run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || 10 }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Validate enrichment
+        run: python scripts/validate_enrichment.py
+
+      - name: Rebuild graph
+        run: python scripts/build_graph.py
+
+      - name: Commit and push
+        run: |
+          if git diff --quiet && git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "enrich+translate via Kimi API (batch of ${{ inputs.max_articles || 10 }})"
+          git pull --rebase origin main
+          git push origin main
