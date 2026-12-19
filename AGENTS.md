@@ -195,7 +195,7 @@ Monitor deployment status at: https://github.com/KernicDE/ed-lore/actions
 
 ## 6b. Automated Enrichment & Translation (Kimi API)
 
-Workflow: `.github/workflows/enrich-translate.yml` (daily at 05:23 UTC + manual `workflow_dispatch`).
+Workflow: `.github/workflows/enrich-translate.yml` (hourly at minute 23 + manual `workflow_dispatch`). Commits use `[skip ci]`; the hourly audio workflow builds and deploys the new content (no deploy/audio collisions).
 Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untranslated (no `*_de` fields) articles, newest first, and enriches/translates them via the Kimi API (OpenAI-compatible).
 
 **Throttling (50% headroom rule):**
