@@ -9,12 +9,18 @@ related_entities:
 - synuefe-en-h-d11-96
 - segnen-exchange
 - zende
-bio: 'Zende Partners is a organization active in Elite Dangerous lore from 3305-04-29
-  to 3305-05-30. Frequently associated with Synuefe EN-H d11-96, Segnen Exchange,
-  Zende. Key activities include: Zende Partners launches a weekly megaship transport
-  service from Zende to Synuefe EN-H d11-96, establishing The Prospect outpost in
-  Guardian space ...; Zende Partners calls for increased deliveries of Guardian commodities
+bio: 'Zende Partners is a organization active in Elite Dangerous lore from 3305-04-29 to 3305-05-30. Frequently
+  associated with Synuefe EN-H d11-96, Segnen Exchange, Zende. Key activities include: Zende Partners
+  launches a weekly megaship transport service from Zende to Synuefe EN-H d11-96, establishing The Prospect
+  outpost in Guardian space ...; Zende Partners calls for increased deliveries of Guardian commodities
   to The Prospect in Synuefe EN-H d11-96, seeking to secure a technology broker...'
+bio_de: 'Zende Partners ist eine Organisation in der Lore von Elite Dangerous, die vom 29. April 3305
+  bis zum 30. Mai 3305 aktiv war. Sie wird häufig mit Synuefe EN-H d11-96, Segnen Exchange und Zende in
+  Verbindung gebracht. Zu den wichtigsten Aktivitäten zählen: Zende Partners führte einen wöchentlichen
+  Transportdienst mit einem Megaschiff von Zende nach Synuefe EN-H d11-96 ein und errichtete dabei den
+  Außenposten The Prospect im Wächterraum …; Zende Partners rief zu verstärkten Lieferungen von Wächtergütern
+  an The Prospect in Synuefe EN-H d11-96 auf, um einen Technologiehändler zu gewinnen …'
+
 ---
 
 

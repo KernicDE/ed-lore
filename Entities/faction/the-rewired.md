@@ -10,8 +10,11 @@ related_entities:
 - jokers-deck
 - diso
 - vega
-bio: The Rewired is a organization in the Elite Dangerous universe, active from 3305-01-19
-  to 3305-05-25. Frequently linked with The Sovereign, Diso.
+bio: The Rewired is a organization in the Elite Dangerous universe, active from 3305-01-19 to 3305-05-25.
+  Frequently linked with The Sovereign, Diso.
+bio_de: The Rewired ist eine Organisation im Universum von Elite Dangerous, die vom 19. Januar 3305 bis
+  zum 25. Mai 3305 aktiv war. Sie wurde häufig mit The Sovereign, Diso in Verbindung gebracht.
+
 ---
 
 

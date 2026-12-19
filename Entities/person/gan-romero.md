@@ -5,10 +5,13 @@ type: person
 first_seen_date: '3305-04-25'
 last_seen_date: '3305-05-11'
 mention_count: 5
-bio: Gan Romero is a former military veteran who stole a Diamondback Explorer from Fort
-  Dixon in the Vega system in April 3305. He bypassed all security protocols and flew
-  the ship into deep space despite having no piloting experience, leaving investigators
-  baffled.
+bio: Gan Romero is a former military veteran who stole a Diamondback Explorer from Fort Dixon in the Vega
+  system in April 3305. He bypassed all security protocols and flew the ship into deep space despite having
+  no piloting experience, leaving investigators baffled.
+bio_de: Gan Romero ist ein ehemaliger Militärveteran, der im April 3305 eine Diamondback Explorer von
+  Fort Dixon im Vega-System gestohlen hat. Er umging sämtliche Sicherheitsprotokolle und flog das Schiff
+  trotz fehlender Pilotenerfahrung in den tiefen Weltraum, was die Ermittler vor Rätsel stellte.
+
 ---
 
 

@@ -5,9 +5,11 @@ type: person
 first_seen_date: '3305-04-25'
 last_seen_date: '3305-05-31'
 mention_count: 3
-bio: 'The owner of a Diamondback Explorer stolen from Fort Dixon in the Vega system
-  in April 3305, Bjorn Lennox became entangled in one of the era''s most puzzling criminal
-  cases.'
+bio: The owner of a Diamondback Explorer stolen from Fort Dixon in the Vega system in April 3305, Bjorn
+  Lennox became entangled in one of the era's most puzzling criminal cases.
+bio_de: Bjorn Lennox, der Besitzer einer Diamondback Explorer, die im April 3305 von Fort Dixon im Vega-System
+  gestohlen wurde, geriet in einen der rätselhaftesten Kriminalfälle der Epoche.
+
 ---
 
 

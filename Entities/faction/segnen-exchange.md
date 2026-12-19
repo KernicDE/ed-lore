@@ -5,10 +5,15 @@ type: faction
 first_seen_date: '3305-05-23'
 last_seen_date: '3305-05-30'
 mention_count: 4
-bio: Segnen Exchange is a corporation that clashed with Zende Partners in Synuefe EN-H
-  d11-96 over control of Guardian commodity trade. CEO Cedrik Stone accused Zende of attempting
-  to monopolise Guardian commodities and asked independent pilots to support Segnen Exchange
-  vessels while his company developed an Advanced Dumbfire Launcher.
+bio: Segnen Exchange is a corporation that clashed with Zende Partners in Synuefe EN-H d11-96 over control
+  of Guardian commodity trade. CEO Cedrik Stone accused Zende of attempting to monopolise Guardian commodities
+  and asked independent pilots to support Segnen Exchange vessels while his company developed an Advanced
+  Dumbfire Launcher.
+bio_de: Segnen Exchange ist ein Unternehmen, das mit Zende Partners in Synuefe EN-H d11-96 um die Kontrolle
+  über den Handel mit Guardian-Gütern aneinandergeriet. Der CEO Cedrik Stone warf Zende vor, zu versuchen,
+  den Handel mit Guardian-Gütern zu monopolisieren, und bat unabhängige Piloten, die Schiffe von Segnen
+  Exchange zu unterstützen, während sein Unternehmen einen Advanced Dumbfire Launcher entwickelte.
+
 ---
 
 

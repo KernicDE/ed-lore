@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3305-04-25'
 last_seen_date: '3305-05-31'
 mention_count: 4
-bio: 'Security Chief at Fort Dixon in the Vega system, Misaki Sanders led one of
-  the most puzzling criminal investigations of the 3300s.'
+bio: Security Chief at Fort Dixon in the Vega system, Misaki Sanders led one of the most puzzling criminal
+  investigations of the 3300s.
+bio_de: Misaki Sanders, Sicherheitschefin im Sternenhafen Fort Dixon im Vega-System, leitete eine der
+  rätselhaftesten Kriminalermittlungen der 3300er-Jahre.
+
 ---
 
 

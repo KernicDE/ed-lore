@@ -5,10 +5,15 @@ type: person
 first_seen_date: '3305-04-29'
 last_seen_date: '3305-05-30'
 mention_count: 5
-bio: Freya Taine is the CEO of Zende Partners, a corporation that established a megaship
-  transport service connecting Zende and Guardian space. In May 3305, she accused Segnen
-  Exchange of attacking her convoys and called on independent pilots to support Zende
-  Partners' efforts to control Guardian commodity trade in Synuefe EN-H d11-96.
+bio: Freya Taine is the CEO of Zende Partners, a corporation that established a megaship transport service
+  connecting Zende and Guardian space. In May 3305, she accused Segnen Exchange of attacking her convoys
+  and called on independent pilots to support Zende Partners' efforts to control Guardian commodity trade
+  in Synuefe EN-H d11-96.
+bio_de: Freya Taine ist die CEO von Zende Partners, einem Unternehmen, das einen Transportdienst mit Megaschiffen
+  eingerichtet hat, der Zende und den Guardian-Raum verbindet. Im Mai 3305 warf sie Segnen Exchange Angriffe
+  auf ihre Konvois vor und rief unabhängige Piloten auf, die Bemühungen von Zende Partners zu unterstützen,
+  den Handel mit Guardian-Waren im System Synuefe EN-H d11-96 zu kontrollieren.
+
 ---
 
 

@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3305-05-09'
 last_seen_date: '3305-05-30'
 mention_count: 4
-bio: Cedrik Stone is a pilot in the Elite Dangerous universe, active from 3305-05-09
-  to 3305-05-30. Closely associated with Zende Partners, Segnen Exchange.
+bio: Cedrik Stone is a pilot in the Elite Dangerous universe, active from 3305-05-09 to 3305-05-30. Closely
+  associated with Zende Partners, Segnen Exchange.
+bio_de: Cedrik Stone ist ein Pilot im Universum von Elite Dangerous und war vom 09.05.3305 bis zum 30.05.3305
+  aktiv. Er stand in enger Verbindung zu Zende Partners und Segnen Exchange.
+
 ---
 
 

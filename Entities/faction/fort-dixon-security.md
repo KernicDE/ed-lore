@@ -8,9 +8,11 @@ mention_count: 5
 related_entities:
 - vega
 - vox-galactica
-bio: 'The security force responsible for Fort Dixon starport in the Vega system,
-  Fort Dixon Security became embroiled in one of the era''s most puzzling criminal
-  investigations.'
+bio: The security force responsible for Fort Dixon starport in the Vega system, Fort Dixon Security became
+  embroiled in one of the era's most puzzling criminal investigations.
+bio_de: Die für den Sternenhafen Fort Dixon im Vega-System verantwortliche Sicherheitsorganisation Fort
+  Dixon Security geriet in eine der rätselhaftesten Kriminalermittlungen jener Zeit.
+
 ---
 
 

@@ -4,7 +4,7 @@ name: Guardian-Ancient Research
 type: arc
 start_date: '3303-01-01'
 end_date: null
-article_count: 14
+article_count: 16
 key_entities:
 - Ram Tah
 - Guardian
@@ -12,29 +12,31 @@ key_entities:
 - Aegis
 - Zende Partners
 - Segnen Exchange
-description: The archaeological effort to understand the extinct Guardian civilization
-  and their ancient war with the Thargoids, yielding recovered technology that reshaped
-  anti-xeno warfare and corporate competition.
+description: The archaeological effort to understand the extinct Guardian civilization and their ancient
+  war with the Thargoids, yielding recovered technology that reshaped anti-xeno warfare and corporate
+  competition.
 phases:
 - 'Phase 1: Ruins Discovered (3303-01-01)'
 - 'Phase 2: Technology Recovery (3304-01-01)'
 - 'Phase 3: Corporate Conflict (3305-05-23)'
-summary: The archaeological investigation of the extinct Guardian civilization, their
-  ancient war with the Thargoids, and the corporate and military race to exploit recovered
-  alien technology.
-description_de: Die archäologische Bemühung, die ausgestorbene Zivilisation der Guardian
-  und ihren antiken Krieg mit den Thargoids zu verstehen. Die geborgene Technologie veränderte
-  die Anti-Xeno-Kriegsführung und den Konkurrenzkampf zwischen Konzernen.
-summary_de: Die archäologische Untersuchung der ausgestorbenen Guardian-Zivilisation,
-  ihres antiken Kriegs mit den Thargoids und das militärische und wirtschaftliche Wettrennen
-  um die Ausbeutung der geborgenen außerirdischen Technologie.
+- Zende Partners Claim Victory (3305-05-30)
+- Corporations Clash in Guardian Space (3305-05-23)
+summary: The archaeological investigation of the extinct Guardian civilization, their ancient war with
+  the Thargoids, and the corporate and military race to exploit recovered alien technology.
+description_de: Die archäologische Bemühung, die ausgestorbene Zivilisation der Guardian und ihren antiken
+  Krieg mit den Thargoids zu verstehen. Die geborgene Technologie veränderte die Anti-Xeno-Kriegsführung
+  und den Konkurrenzkampf zwischen Konzernen.
+summary_de: Die archäologische Untersuchung der ausgestorbenen Guardian-Zivilisation, ihres antiken Kriegs
+  mit den Thargoids und das militärische und wirtschaftliche Wettrennen um die Ausbeutung der geborgenen
+  außerirdischen Technologie.
 status: Ongoing
-outcome: Guardian technology was successfully integrated into human ship modules. Corporate
-  competition for Guardian commodities led to open conflict in Synuefe EN-H d11-96.
-outcome_de: Die Technologie der Guardian wurde erfolgreich in menschliche Schiffsmodule
-  integriert. Der Konkurrenzkampf um Guardian-Ressourcen führte zu offenen Konflikten
-  in Synuefe EN-H d11-96.
+outcome: Human ship modules now incorporate Guardian technology. Zende Partners has defeated Grupo Embajada
+  in the corporate conflict in Synuefe EN-H d11-96 and secured a supply of the contested Guardian commodities.
+outcome_de: Menschliche Schiffsmodule enthalten inzwischen Guardian-Technologie. Zende Partners hat Grupo
+  Embajada im Unternehmenskonflikt in Synuefe EN-H d11-96 besiegt und sich einen Vorrat der umkämpften
+  Guardian-Waren gesichert.
 significance: high
+
 ---
 
 
