@@ -37,9 +37,18 @@ jobs:
       - run: pip install pyyaml httpx
 
       - name: Enrich and translate
+        id: enrich
         env:
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+          RUN_STATE_FILE: /tmp/llm_run_state.json
         run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || 10 }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+
+      - name: Entities and arcs follow-up
+        if: ${{ !inputs.dry_run }}
+        env:
+          KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+          RUN_STATE_FILE: /tmp/llm_run_state.json
+        run: python scripts/llm_followup.py
 
       - name: Validate enrichment
         run: python scripts/validate_enrichment.py
@@ -59,3 +68,15 @@ jobs:
           git commit -m "enrich+translate via Kimi API (batch of ${{ inputs.max_articles || 10 }})"
           git pull --rebase origin main
           git push origin main
+
+      - name: Send status mail
+        if: always()
+        env:
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
+          STATUS_MAIL_TO: ${{ secrets.STATUS_MAIL_TO }}
+          STATUS_MAIL_FROM: ${{ secrets.STATUS_MAIL_FROM }}
+          RUN_STATE_FILE: /tmp/llm_run_state.json
+        run: python scripts/send_status_mail.py "${{ job.status }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"

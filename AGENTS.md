@@ -208,9 +208,13 @@ Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untransl
 - `KIMI_API_KEY` — required, **GitHub Actions Secret only, never in the repo**
 - `KIMI_BASE_URL` (default `https://api.moonshot.ai/v1`), `KIMI_MODEL` (default `kimi-latest`), `KIMI_RPM_LIMIT`
 
-**Safety:** LLM returns JSON; the script writes fields with `yaml.safe_dump`, validates all required fields, and reverts a file on validation failure. `validate_enrichment.py` + `build_graph.py` run in the workflow before committing. Arc *creation* and arc outcome editing stay manual; the script only assigns existing `arc_id`s. Entity `bio_de` enrichment is not automated yet.
+**Safety:** LLM returns JSON; the script writes fields with `yaml.safe_dump`, validates all required fields, and reverts a file on validation failure. `validate_enrichment.py` + `build_graph.py` run in the workflow before committing.
 
-Test without API key: `python scripts/llm_enrich.py --dry-run`
+**Follow-up automation (`scripts/llm_followup.py`):** After each run it translates `bio_de` for entities linked to the processed articles (cap 20/run) and updates touched arcs — `article_count` recomputed, new phases appended, outcome/outcome_de regenerated concisely (max 80 words). New arcs are created when the article LLM response proposes a new slug plus an `arc_new` object.
+
+**Status mail:** `scripts/send_status_mail.py` runs after every workflow run (also on failure). Configure via secrets: `SMTP_HOST`, `SMTP_PORT` (default 587), `SMTP_USER`, `SMTP_PASS`, `STATUS_MAIL_TO`, `STATUS_MAIL_FROM` (defaults to `SMTP_USER`). Skips silently when unconfigured.
+
+Test without API key: `python scripts/llm_enrich.py --dry-run` and `python scripts/llm_followup.py --dry-run`
 
 ---
 

@@ -50,7 +50,10 @@ Return a single JSON object with these keys:
 - entities: list of {{"name", "type", "role"}} for people/factions/technologies/systems/stations mentioned (type: person|faction|technology|system|station)
 - locations: list of star systems or significant places (real places only, no sentence fragments)
 - topics: 2-4 lowercase tags
-- arc_id: an existing arc id from the list above, or null
+- arc_id: an existing arc id from the list above, or null, or a NEW slug if the article
+  clearly starts a new storyline. When using a new slug, also provide arc_new with keys
+  name, description, description_de, summary, summary_de, outcome, outcome_de
+  (concise, max 80 words each).
 - title_de: German title
 - summary_de, player_impact_de, modern_impact_de: full German translations
 - body_de: complete German translation of the article body, no shortening
@@ -123,12 +126,39 @@ def call_kimi(client, prompt):
     return json.loads(data["choices"][0]["message"]["content"]), response.headers
 
 
+def create_arc(arc_id, arc):
+    """Create a new arc file from the LLM-provided arc_new object."""
+    record = {
+        "id": arc_id, "name": arc["name"], "type": "arc",
+        "start_date": None, "end_date": None, "article_count": 0,
+        "key_entities": [],
+        "description": arc.get("description", ""),
+        "description_de": arc.get("description_de", ""),
+        "phases": [],
+        "summary": arc.get("summary", ""),
+        "summary_de": arc.get("summary_de", ""),
+        "status": "Ongoing",
+        "outcome": arc.get("outcome", ""),
+        "outcome_de": arc.get("outcome_de", ""),
+        "significance": "medium",
+    }
+    path = ROOT / "Entities" / "Arcs" / f"{arc_id}.md"
+    path.write_text("---\n" + yaml.safe_dump(record, allow_unicode=True, sort_keys=False, width=100) + "---\n", encoding="utf-8")
+    print(f"NEW ARC {arc_id}")
+
+
 def apply_fields(path, fields):
     head, full = frontmatter(path)
     fm = yaml.safe_load(head)
     new = {k: v for k, v in fields.items() if k in (*REQUIRED_EN, *REQUIRED_DE, "entities", "locations", "arc_id")}
     if "arc_id" in new and not new["arc_id"]:
         new["arc_id"] = None
+    if new.get("arc_id") and not (ROOT / "Entities" / "Arcs" / f"{new['arc_id']}.md").exists():
+        arc = fields.get("arc_new")
+        if arc and arc.get("name"):
+            create_arc(new["arc_id"], arc)
+        else:
+            new["arc_id"] = None
     fm.update(new)
     for key in (*REQUIRED_EN, *REQUIRED_DE):
         if fm.get(key) in (None, ""):
@@ -159,6 +189,7 @@ def main():
     delay = 60.0 / rpm
     arc_ids = [p.stem for p in (ROOT / "Entities" / "Arcs").glob("*.md")]
     done = 0
+    processed = []
     with httpx.Client(
         base_url=os.environ.get("KIMI_BASE_URL", "https://api.moonshot.ai/v1"),
         headers={"Authorization": f"Bearer {os.environ['KIMI_API_KEY']}"},
@@ -180,6 +211,7 @@ def main():
                 except StopIteration as stop:
                     print(str(stop))
                     print(f"Stopped early: {done} article(s) processed.")
+                    write_state({"processed": processed, "articles_done": done})
                     return
                 except (RuntimeError, httpx.HTTPError, json.JSONDecodeError) as err:
                     if attempt == 3:
@@ -192,12 +224,24 @@ def main():
             try:
                 apply_fields(path, fields)
                 done += 1
+                processed.append({"path": str(path.relative_to(ROOT)), "arc_id": fields.get("arc_id")})
                 print(f"OK {path.relative_to(ROOT)}")
             except (ValueError, yaml.YAMLError) as err:
                 print(f"VALIDATION FAILED {path.name}: {err} - reverting")
                 path.write_text(full, encoding="utf-8")
             time.sleep(delay)
     print(f"Done: {done}/{len(candidates)} article(s) processed.")
+    write_state({"processed": processed, "articles_done": done})
+
+
+def write_state(state):
+    state_file = os.environ.get("RUN_STATE_FILE", "/tmp/llm_run_state.json")
+    existing = {}
+    if os.path.exists(state_file):
+        existing = json.load(open(state_file))
+    existing.update(state)
+    with open(state_file, "w") as fh:
+        json.dump(existing, fh)
 
 
 if __name__ == "__main__":
