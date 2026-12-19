@@ -11,12 +11,18 @@ related_entities:
 - league-of-reparation
 - lave-radio-network
 - lave-jet-family
-bio: 'Unchain is a organization active in Elite Dangerous lore from 3304-06-14 to
-  3305-07-20. Frequently associated with Eotienses, Universal Liberty. Key activities
-  include: Weekly summary covering Aisling Duval''s anti-slavery campaign merging
-  with Universal Liberty to form Unchain, Lori Jameson''s denunciation of the Le...;
-  Weekly summary covering the disappearance of Riri McAllister''s medical transport,
-  Jarl Toredo''s resignation from Unchain, further FIA arrests of Fa...'
+bio: 'Unchain is a organization active in Elite Dangerous lore from 3304-06-14 to 3305-07-20. Frequently
+  associated with Eotienses, Universal Liberty. Key activities include: Weekly summary covering Aisling
+  Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori Jameson''s denunciation
+  of the Le...; Weekly summary covering the disappearance of Riri McAllister''s medical transport, Jarl
+  Toredo''s resignation from Unchain, further FIA arrests of Fa...'
+bio_de: 'Unchain ist eine Organisation, die in der Spielwelt von Elite Dangerous vom 14. Juni 3304 bis
+  zum 20. Juli 3305 aktiv war. Sie steht häufig in Verbindung mit Eotienses und Universal Liberty. Zu
+  den wichtigsten Aktivitäten gehören: eine wöchentliche Zusammenfassung über die Fusion von Aisling Duvals
+  Kampagne gegen die Sklaverei mit Universal Liberty zur Gründung von Unchain sowie Lori Jamesons Verurteilung
+  der Le...; eine wöchentliche Zusammenfassung über das Verschwinden des medizinischen Transports von
+  Riri McAllister, Jarl Toredos Rücktritt aus Unchain und weitere Verhaftungen von Fa... durch die FIA.'
+
 ---
 
 

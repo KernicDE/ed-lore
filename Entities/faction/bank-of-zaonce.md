@@ -11,12 +11,18 @@ related_entities:
 - alliance-assembly
 - alliance-tribune
 - alliance-interpol
-bio: 'Bank of Zaonce is a organization active in Elite Dangerous lore from 3301-05-01
-  to 3305-06-13. Frequently associated with Zaonce, Alliance. Key activities include:
-  President Gibson Kincaid is removed from office by the Alliance Assembly on charges
-  of treason, murder and corruption, and is detained while attemp...; President Gibson
-  Kincaid is accused of receiving billions in undeclared campaign funds from the Bank
+bio: 'Bank of Zaonce is a organization active in Elite Dangerous lore from 3301-05-01 to 3305-06-13. Frequently
+  associated with Zaonce, Alliance. Key activities include: President Gibson Kincaid is removed from office
+  by the Alliance Assembly on charges of treason, murder and corruption, and is detained while attemp...;
+  President Gibson Kincaid is accused of receiving billions in undeclared campaign funds from the Bank
   of Zaonce, prompting the Alliance Assembly to ...'
+bio_de: 'Die Bank of Zaonce ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous
+  vom 1. Mai 3301 bis zum 13. Juni 3305 aktiv ist. Sie wird häufig mit Zaonce und der Allianz in Verbindung
+  gebracht. Zu den wichtigsten Aktivitäten gehören: Präsident Gibson Kincaid wird von der Allianzversammlung
+  wegen Hochverrats, Mordes und Korruption aus dem Amt entfernt und wird festgenommen, während er versuch...;
+  Präsident Gibson Kincaid wird beschuldigt, von der Bank of Zaonce Milliarden an nicht deklarierten Wahlkampfgeldern
+  erhalten zu haben, woraufhin die Allianzversammlung ...'
+
 ---
 
 

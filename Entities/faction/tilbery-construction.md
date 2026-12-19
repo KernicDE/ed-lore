@@ -9,11 +9,16 @@ related_entities:
 - eotienses
 - unchain
 - autonomy
-bio: Tilbery Construction is a organization in the Elite Dangerous universe, active
-  from 3305-06-08 to 3305-06-15. Frequently linked with Eotienses, Unchain, Autonomy.
-  The activist group Autonomy reveals that Tilbery Construction was a front operation,
-  forcibly liberating 4,000 Imperial slaves on Eotienses A 3 — the largest mass emancipation
-  in the group's history.
+bio: Tilbery Construction is a organization in the Elite Dangerous universe, active from 3305-06-08 to
+  3305-06-15. Frequently linked with Eotienses, Unchain, Autonomy. The activist group Autonomy reveals
+  that Tilbery Construction was a front operation, forcibly liberating 4,000 Imperial slaves on Eotienses
+  A 3 — the largest mass emancipation in the group's history.
+bio_de: Tilbery Construction ist eine Organisation im Universum von Elite Dangerous, die vom 8. Juni 3305
+  bis zum 15. Juni 3305 aktiv war. Sie stand häufig in Verbindung mit Eotienses, Unchain und Autonomy.
+  Die Aktivistengruppe Autonomy gab bekannt, dass Tilbery Construction lediglich als Deckmantel diente
+  und dabei 4.000 imperiale Sklaven auf Eotienses A 3 durch gewaltsame Mittel befreit wurden – die größte
+  Massenemanzipation in der Geschichte der Gruppe.
+
 ---
 
 

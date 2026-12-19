@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-09-13'
 last_seen_date: '3305-06-13'
 mention_count: 17
-bio: 'Fazia Silva is a President in Elite Dangerous lore, active from 3304-09-13 to
-  3305-06-13. Affiliated with Alliance. Notable activities include: Weekly summary
-  covering the conclusion of the Fazia Silva homicide investigation with no convictions
-  and Tashmira Silva assuming control of her sis...; President Gibson Kincaid is removed
-  from office by the Alliance Assembly on charges of treason, murder and corruption,
+bio: 'Fazia Silva is a President in Elite Dangerous lore, active from 3304-09-13 to 3305-06-13. Affiliated
+  with Alliance. Notable activities include: Weekly summary covering the conclusion of the Fazia Silva
+  homicide investigation with no convictions and Tashmira Silva assuming control of her sis...; President
+  Gibson Kincaid is removed from office by the Alliance Assembly on charges of treason, murder and corruption,
   and is detained while attemp...'
+bio_de: 'Fazia Silva ist eine Präsidentin in der Hintergrundgeschichte von Elite Dangerous und war vom
+  13.09.3304 bis zum 13.06.3305 aktiv. Sie ist der Allianz angehörig. Zu den nennenswerten Aktivitäten
+  gehören: Wöchentliche Zusammenfassung über den Abschluss der Ermittlungen im Mordfall Fazia Silva ohne
+  Verurteilungen sowie Tashmira Silvas Übernahme der Kontrolle über das Unternehmen ihrer Schwester …;
+  Präsident Gibson Kincaid wird von der Allianzversammlung wegen Hochverrats, Mordes und Korruption seines
+  Amtes enthoben und wird während eines Fluchtversuchs festgenommen …'
+
 ---
 
 

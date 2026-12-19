@@ -11,12 +11,18 @@ related_entities:
 - vox-galactica
 - unchain
 - imperial-internal-security-service
-bio: 'Autonomy is a organization active in Elite Dangerous lore from 3305-06-15 to
-  3305-07-13. Frequently associated with Eotienses, Tilbery Construction, Vox Galactica.
-  Key activities include: The activist group Autonomy reveals that Tilbery Construction
-  was a front operation, forcibly liberating 4,000 Imperial slaves on Eotienses A
-  3 — t...; Four thousand forcibly emancipated Imperial slaves are left stranded on
-  Eotienses A 3 without food, shelter or income, sparking a humanitarian cris...'
+bio: 'Autonomy is a organization active in Elite Dangerous lore from 3305-06-15 to 3305-07-13. Frequently
+  associated with Eotienses, Tilbery Construction, Vox Galactica. Key activities include: The activist
+  group Autonomy reveals that Tilbery Construction was a front operation, forcibly liberating 4,000 Imperial
+  slaves on Eotienses A 3 — t...; Four thousand forcibly emancipated Imperial slaves are left stranded
+  on Eotienses A 3 without food, shelter or income, sparking a humanitarian cris...'
+bio_de: 'Autonomy ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous vom 15.
+  Juni 3305 bis zum 13. Juli 3305 aktiv war. Sie wird häufig in Verbindung mit Eotienses, Tilbery Construction
+  und Vox Galactica gebracht. Zu den wichtigsten Aktivitäten zählen: Die Aktivistengruppe Autonomy deckt
+  auf, dass Tilbery Construction eine Frontorganisation war, und befreit 4.000 imperiale Sklaven auf Eotienses
+  A 3 gewaltsam. Vier Tausend zwangsbefreite imperiale Sklaven sind auf Eotienses A 3 ohne Nahrung, Unterkunft
+  oder Einkommen gestrandet, was eine humanitäre Krise auslöst.'
+
 ---
 
 
