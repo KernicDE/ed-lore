@@ -4,7 +4,7 @@ name: Guardian-Ancient Research
 type: arc
 start_date: '3303-01-01'
 end_date: null
-article_count: 16
+article_count: 18
 key_entities:
 - Ram Tah
 - Guardian
@@ -21,6 +21,10 @@ phases:
 - 'Phase 3: Corporate Conflict (3305-05-23)'
 - Zende Partners Claim Victory (3305-05-30)
 - Corporations Clash in Guardian Space (3305-05-23)
+- Zende Partners Requests Guardian Commodities (3305-05-16)
+- Segnen Exchange Announces Outpost (3305-05-16)
+- Zende Partners Transport Service Operational (3305-05-09)
+- Zende Partners Announces Transport Service (3305-04-29)
 summary: The archaeological investigation of the extinct Guardian civilization, their ancient war with
   the Thargoids, and the corporate and military race to exploit recovered alien technology.
 description_de: Die archäologische Bemühung, die ausgestorbene Zivilisation der Guardian und ihren antiken
@@ -30,11 +34,14 @@ summary_de: Die archäologische Untersuchung der ausgestorbenen Guardian-Zivilis
   mit den Thargoids und das militärische und wirtschaftliche Wettrennen um die Ausbeutung der geborgenen
   außerirdischen Technologie.
 status: Ongoing
-outcome: Human ship modules now incorporate Guardian technology. Zende Partners has defeated Grupo Embajada
-  in the corporate conflict in Synuefe EN-H d11-96 and secured a supply of the contested Guardian commodities.
-outcome_de: Menschliche Schiffsmodule enthalten inzwischen Guardian-Technologie. Zende Partners hat Grupo
-  Embajada im Unternehmenskonflikt in Synuefe EN-H d11-96 besiegt und sich einen Vorrat der umkämpften
-  Guardian-Waren gesichert.
+outcome: Guardian technology is now incorporated into human ship modules. Zende Partners, having defeated
+  Grupo Embajada in the corporate conflict in Synuefe EN-H d11-96, has secured a supply of the contested
+  Guardian commodities and is seeking further supplies. Its transport service is operational. Segnen Exchange
+  has also announced plans for a new outpost.
+outcome_de: Guardian-Technologie ist inzwischen in menschliche Schiffsmodule integriert. Zende Partners,
+  das im Unternehmenskonflikt in Synuefe EN-H d11-96 Grupo Embajada besiegt hat, hat eine Versorgung mit
+  den umstrittenen Guardian-Waren gesichert und sucht nach weiterem Nachschub. Der Transportdienst des
+  Unternehmens ist betriebsbereit. Zudem hat Segnen Exchange die Errichtung eines neuen Außenpostens angekündigt.
 significance: high
 
 ---

@@ -4,10 +4,11 @@ title: President Kincaid Illegal Funding Allegations
 slug: president_kincaid_illegal_funding_allegations
 date: '3305-05-04'
 source: GitHub
-summary: President Gibson Kincaid is accused of receiving billions in undeclared campaign
-  funds from the Bank of Zaonce, prompting the Alliance Assembly to open an official
-  inquiry.
-player_impact: None — background political report.
+summary: President Gibson Kincaid is accused of receiving several billion credits in undeclared funds
+  during his September 3304 re-election campaign, with a senior Bank of Zaonce figure allegedly arranging
+  the transactions. The Alliance Assembly approved Councillor Elijah Beck's request for an official inquiry,
+  which Prime Minister Edmund Mahon authorised to begin immediately; Kincaid had not commented.
+player_impact: Not specifically mentioned
 persons:
 - Gibson Kincaid
 - Elijah Beck
@@ -20,13 +21,15 @@ groups:
 locations:
 - Zaonce
 topics:
-- investigation
 - politics
+- campaign-finance
+- investigation
 - scandal
-arc_id: alliance-expansion
-modern_impact: The illegal funding allegations were the first major crack in Kincaid's
-  presidency, triggering a chain of revelations that would eventually expose his murderous
-  conspiracy and lead to impeachment.
+arc_id: kincaid-power-grab
+modern_impact: The illegal-funding allegations were an early major setback for Kincaid and led to an official
+  inquiry into his campaign finances. Subsequent scrutiny of his presidency also exposed abuses of power
+  and violent crimes, ultimately leading to his removal from office; this report therefore documents an
+  important early stage in that wider storyline.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -34,6 +37,56 @@ related_uuids:
 - 8649e08e-90b0-5fc5-b810-a2b3cdf7b7fc
 - 89ca282d-1ecf-588b-90ed-37e0e6c76c13
 - f17f098b-a1f5-5398-9cba-9ece108187d4
+entities:
+- name: Gibson Kincaid
+  type: person
+  role: President of the Alliance, accused of receiving undeclared campaign funds
+- name: Elijah Beck
+  type: person
+  role: Alliance Councillor who presented the evidence and called for an official inquiry
+- name: Edmund Mahon
+  type: person
+  role: Alliance Prime Minister who authorised the inquiry to begin immediately
+- name: Bank of Zaonce
+  type: faction
+  role: Financial institution implicated by allegations that a senior figure secretly arranged the transactions
+- name: Alliance Assembly
+  type: faction
+  role: Alliance legislature that approved the official inquiry by majority vote
+title_de: 'Präsident Kincaid: Vorwürfe illegaler Wahlkampffinanzierung'
+summary_de: Präsident Gibson Kincaid wird beschuldigt, während seiner Wiederwahlkampagne im September
+  3304 mehrere Milliarden Credits an nicht deklarierten Geldern erhalten zu haben; die Transaktionen sollen
+  heimlich von einer hochrangigen Person innerhalb der Bank of Zaonce arrangiert worden sein. Die Allianzversammlung
+  stimmte dem Antrag von Abgeordnetem Elijah Beck auf eine offizielle Untersuchung zu, die Premierminister
+  Edmund Mahon sofort einleiten ließ. Kincaid hatte sich zu diesem Zeitpunkt noch nicht dazu geäußert.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Die Vorwürfe illegaler Wahlkampffinanzierung waren ein früher schwerer Rückschlag für
+  Kincaid und führten zu einer offiziellen Untersuchung seiner Wahlkampffinanzierung. Im weiteren Verlauf
+  der Auseinandersetzungen um seine Präsidentschaft wurden außerdem Machtmissbrauch und Gewaltverbrechen
+  offengelegt, was schließlich zu seiner Absetzung führte; dieser Artikel dokumentiert daher eine wichtige
+  frühe Phase dieser Entwicklung.
+body_de: 'Präsident Gibson Kincaid wird beschuldigt, über die Bank of Zaonce illegale Gelder für seinen
+  Wahlkampf erhalten zu haben.
+
+
+  Abgeordneter Elijah Beck legte einer Sondersitzung der Allianzversammlung Beweise vor:
+
+
+  „Im September 3304 erhielt die Kampagne von Präsident Kincaid zur Wiederwahl mehrere Milliarden Credits
+  an nicht deklarierten Geldern. Ich habe Daten erhalten, die darauf hindeuten, dass diese Transaktionen
+  heimlich von einer hochrangigen Person innerhalb der Bank of Zaonce arrangiert wurden.“
+
+
+  „Leider kann ich die Quelle dieser Beweise nicht offenlegen, da sie Teil einer laufenden Untersuchung
+  sind. Ich fordere die Versammlung jedoch auf, eine offizielle Untersuchung einzuleiten, um festzustellen,
+  ob gegen das Gesetz über die Wahlkampffinanzierung verstoßen wurde.“
+
+
+  Der Vorschlag von Abgeordnetem Beck wurde mit Mehrheitsbeschluss angenommen, woraufhin Premierminister
+  Edmund Mahon den sofortigen Beginn der Untersuchung genehmigte.
+
+
+  Bislang hat sich Präsident Kincaid nicht dazu geäußert.'
 ---
 
 

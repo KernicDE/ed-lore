@@ -4,26 +4,33 @@ name: Raxxla Mystery
 type: arc
 start_date: '3303-02-03'
 end_date: null
-article_count: 5
+article_count: 6
 key_entities:
 - Children of Raxxla
 - Raxxla
 - Kahina Loren
 - Salomé
 - Dark Wheel
-description: The enduring mystery of Raxxla—a mythical world or location said to hold
-  alien technology or a portal to another place—and the organisations that have searched
-  for it across centuries.
+description: The enduring mystery of Raxxla—a mythical world or location said to hold alien technology
+  or a portal to another place—and the organisations that have searched for it across centuries.
 phases:
 - 'Phase 1: The Legend (2296-01-01)'
 - 'Phase 2: Modern Search (3303-02-03)'
 - 'Phase 3: The Connection (3303-04-27)'
-summary: The centuries-old search for Raxxla, a mythical world said to hold alien secrets,
-  and its connection to the Dynasty Project and Salomé's claims.
+- Ship Theft Mystery Deepens (3305-05-11)
+summary: The centuries-old search for Raxxla, a mythical world said to hold alien secrets, and its connection
+  to the Dynasty Project and Salomé's claims.
 status: Unresolved
-outcome: Raxxla has never been found. The Children of Raxxla continue their search. Connections
-  to the Dynasty Project suggest the myth may have basis in fact.
+outcome: Raxxla remains undiscovered, and its existence unconfirmed. The Children of Raxxla continue their
+  search, while connections to the Dynasty Project suggest that the legend may have a factual basis. As
+  of 11 May 3305, the ship-theft mystery also remains unresolved; no definitive evidence or confirmed
+  location for Raxxla has emerged.
 significance: low
+outcome_de: Raxxla ist weiterhin unentdeckt, ihre Existenz bleibt unbestätigt. Die Kinder von Raxxla setzen
+  ihre Suche fort, während Verbindungen zum Dynasty-Projekt darauf hindeuten, dass der Legende ein tatsächlicher
+  Kern zugrunde liegen könnte. Zum 11. Mai 3305 ist auch das Schiffsdiebstahlsrätsel ungelöst; schlüssige
+  Beweise oder ein bestätigter Standort für Raxxla sind nicht zutage getreten.
+
 ---
 
 
