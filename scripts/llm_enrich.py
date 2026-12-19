@@ -162,14 +162,12 @@ def call_kimi(client, prompt):
     payload = {
         "model": os.environ.get("KIMI_MODEL", "kimi-for-coding"),
         "messages": [{"role": "user", "content": prompt}],
-        "response_format": {"type": "json_object"},
-        "temperature": 0.2,
     }
+    if os.environ.get("KIMI_JSON_MODE") == "1":
+        payload["response_format"] = {"type": "json_object"}
     response = client.post("/chat/completions", json=payload)
     if response.status_code == 400:
-        # endpoint may not support response_format - retry without it
-        payload.pop("response_format")
-        response = client.post("/chat/completions", json=payload)
+        print(f"API 400 body: {response.text[:500]}")
     if response.status_code == 429:
         raise RuntimeError("rate limited (429)")
     response.raise_for_status()
