@@ -206,7 +206,9 @@ Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untransl
 
 **Config (env / GitHub Secrets):**
 - `KIMI_API_KEY` — required, **GitHub Actions Secret only, never in the repo**
-- `KIMI_BASE_URL` (default `https://api.moonshot.ai/v1`), `KIMI_MODEL` (default `kimi-latest`), `KIMI_RPM_LIMIT`
+- `KIMI_BASE_URL` (default `https://api.kimi.ai/coding/v1`, Kimi Code overseas; China: `https://api.kimi.com/coding/v1`), `KIMI_MODEL` (default `kimi-for-coding`, Andante/Plus and above; `k3.1-pro` needs Moderato/Plus+, highspeed variants use ~2x quota), `KIMI_RPM_LIMIT`
+
+**Quota guard (Kimi Code Allegretto):** The plan has a rolling 5-hour rate window plus weekly (legacy plans) and monthly quotas shared across all devices/API keys. Since the API exposes no quota endpoint, both scripts track actual `usage.total_tokens` per response in the committed state file `scripts/llm_usage_state.json` and stop when **>50%** of a configured budget is used: `KIMI_TOKEN_BUDGET_5H` (default 500,000 tokens per rolling 5h) and `KIMI_TOKEN_BUDGET_WEEK` (default 2,000,000 per rolling 7 days). Set both from the real limits shown in the Kimi Code Console / `/usage`. Token consumption is included in the status mail.
 
 **Safety:** LLM returns JSON; the script writes fields with `yaml.safe_dump`, validates all required fields, and reverts a file on validation failure. `validate_enrichment.py` + `build_graph.py` run in the workflow before committing.
 

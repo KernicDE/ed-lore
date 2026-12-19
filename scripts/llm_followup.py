@@ -96,7 +96,7 @@ def update_arc(arc_id, new_phases, client, dry_run):
             name=fm.get("name", arc_id), outcome=fm.get("outcome", ""),
             new_phases="\n".join(new_phases),
         )
-        fields, _ = call_kimi(client, prompt)
+        fields, usage = call_kimi(client, prompt)
         fm["outcome"] = fields["outcome"]
         fm["outcome_de"] = fields["outcome_de"]
     dumped = yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=100)
@@ -140,14 +140,16 @@ def main():
     rpm = float(os.environ.get("KIMI_RPM_LIMIT", "60")) * 0.5
     delay = 60.0 / rpm
     done_e, done_a = 0, 0
+    tokens_run = 0
     with httpx.Client(
-        base_url=os.environ.get("KIMI_BASE_URL", "https://api.moonshot.ai/v1"),
+        base_url=os.environ.get("KIMI_BASE_URL", "https://api.kimi.ai/coding/v1"),
         headers={"Authorization": f"Bearer {os.environ['KIMI_API_KEY']}"},
         timeout=300,
     ) as client:
         for path, bio in entities:
             try:
-                fields, _ = call_kimi(client, ENTITY_PROMPT.format(bio=bio))
+                fields, usage = call_kimi(client, ENTITY_PROMPT.format(bio=bio))
+                tokens_run += usage
                 head, full = frontmatter(path)
                 fm = yaml.safe_load(head)
                 fm["bio_de"] = fields["bio_de"]
@@ -163,6 +165,7 @@ def main():
             time.sleep(delay)
         for arc_id, phases in arcs.items():
             try:
+                done_a += 0
                 update_arc(arc_id, phases, client, dry_run=False)
                 done_a += 1
             except StopIteration as stop:
@@ -172,7 +175,7 @@ def main():
                 print(f"ARC FAILED {arc_id}: {err}")
             time.sleep(delay)
     print(f"Done: {done_e} entities, {done_a} arcs.")
-    write_state({"entities_done": done_e, "arcs_done": done_a})
+    write_state({"entities_done": done_e, "arcs_done": done_a, "tokens_followup": tokens_run})
 
 
 if __name__ == "__main__":

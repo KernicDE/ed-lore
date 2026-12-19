@@ -35,6 +35,7 @@ def main():
         f"Artikel verarbeitet: {state.get('articles_done', 0)}",
         f"Entitaeten uebersetzt: {state.get('entities_done', 0)}",
         f"Arcs aktualisiert: {state.get('arcs_done', 0)}",
+        f"Tokens (Artikel / Follow-up): {state.get('tokens_this_run', 0)} / {state.get('tokens_followup', 0)}",
         "",
     ]
     for item in state.get("processed", []):

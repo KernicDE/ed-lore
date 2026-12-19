@@ -11,10 +11,20 @@ Usage:
 
 Environment:
     KIMI_API_KEY     required (never commit it)
-    KIMI_BASE_URL    default https://api.moonshot.ai/v1
-    KIMI_MODEL       default kimi-latest
-    KIMI_RPM_LIMIT   account requests-per-minute limit (default 60); the script
-                     uses at most half of it.
+    KIMI_BASE_URL    default https://api.kimi.ai/coding/v1 (Kimi Code, overseas;
+                     China: https://api.kimi.com/coding/v1)
+    KIMI_MODEL       default kimi-for-coding (available from Andante/Plus up)
+    KIMI_RPM_LIMIT   requests-per-minute pacing (default 60); the script uses
+                     at most half of it.
+
+Quota guard (Kimi Code Allegretto): quota is a rolling 5-hour rate window plus a
+weekly/monthly subscription quota shared across all devices and API keys. The script
+tracks actual token usage (from each response's `usage` field) in a small committed
+state file and stops when more than 50% of a configured budget would be used:
+    KIMI_TOKEN_BUDGET_5H    token budget per rolling 5 hours (default 500000)
+    KIMI_TOKEN_BUDGET_WEEK  token budget per rolling 7 days (default 2000000)
+Set both from your actual limits shown in the Kimi Code Console / `/usage`.
+Only 50% of each budget is ever used; the rest stays free for interactive work.
 """
 
 import argparse
@@ -107,23 +117,68 @@ def remaining_below_half(headers):
     return False
 
 
+USAGE_FILE = ROOT / "scripts" / "llm_usage_state.json"
+
+
+def load_usage():
+    if USAGE_FILE.exists():
+        return json.load(open(USAGE_FILE))
+    return {"requests": []}
+
+
+def record_usage(tokens):
+    state = load_usage()
+    state["requests"].append({"ts": time.time(), "tokens": tokens})
+    state["requests"] = [r for r in state["requests"] if r["ts"] > time.time() - 8 * 86400]
+    USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
+
+
+def budget_exceeded():
+    """True when >50% of the configured 5h or weekly token budget is used."""
+    now = time.time()
+    requests = load_usage()["requests"]
+    used_5h = sum(r["tokens"] for r in requests if r["ts"] > now - 5 * 3600)
+    used_week = sum(r["tokens"] for r in requests if r["ts"] > now - 7 * 86400)
+    budget_5h = int(os.environ.get("KIMI_TOKEN_BUDGET_5H") or "500000")
+    budget_week = int(os.environ.get("KIMI_TOKEN_BUDGET_WEEK") or "2000000")
+    if used_5h > 0.5 * budget_5h:
+        return f"5h budget: {used_5h}/{budget_5h} tokens (>50%)"
+    if used_week > 0.5 * budget_week:
+        return f"weekly budget: {used_week}/{budget_week} tokens (>50%)"
+    return None
+
+
+def parse_json_content(content):
+    text = content.strip()
+    if text.startswith("```"):
+        text = text.split("\n", 1)[1].rsplit("```", 1)[0]
+    return json.loads(text)
+
+
 def call_kimi(client, prompt):
-    response = client.post(
-        "/chat/completions",
-        json={
-            "model": os.environ.get("KIMI_MODEL", "kimi-latest"),
-            "messages": [{"role": "user", "content": prompt}],
-            "response_format": {"type": "json_object"},
-            "temperature": 0.2,
-        },
-    )
+    """Call the API. Returns (fields, usage_tokens). Raises StopIteration on quota."""
+    if reason := budget_exceeded():
+        raise StopIteration(f"quota guard: {reason} - stopping")
+    payload = {
+        "model": os.environ.get("KIMI_MODEL", "kimi-for-coding"),
+        "messages": [{"role": "user", "content": prompt}],
+        "response_format": {"type": "json_object"},
+        "temperature": 0.2,
+    }
+    response = client.post("/chat/completions", json=payload)
+    if response.status_code == 400:
+        # endpoint may not support response_format - retry without it
+        payload.pop("response_format")
+        response = client.post("/chat/completions", json=payload)
     if response.status_code == 429:
         raise RuntimeError("rate limited (429)")
     response.raise_for_status()
     if remaining_below_half(response.headers):
         raise StopIteration("less than 50% of the API quota remains - stopping")
     data = response.json()
-    return json.loads(data["choices"][0]["message"]["content"]), response.headers
+    usage = data.get("usage", {}).get("total_tokens", 0)
+    record_usage(usage)
+    return parse_json_content(data["choices"][0]["message"]["content"]), usage
 
 
 def create_arc(arc_id, arc):
@@ -190,8 +245,9 @@ def main():
     arc_ids = [p.stem for p in (ROOT / "Entities" / "Arcs").glob("*.md")]
     done = 0
     processed = []
+    tokens_run = 0
     with httpx.Client(
-        base_url=os.environ.get("KIMI_BASE_URL", "https://api.moonshot.ai/v1"),
+        base_url=os.environ.get("KIMI_BASE_URL", "https://api.kimi.ai/coding/v1"),
         headers={"Authorization": f"Bearer {os.environ['KIMI_API_KEY']}"},
         timeout=300,
     ) as client:
@@ -206,12 +262,13 @@ def main():
             )
             for attempt in range(4):
                 try:
-                    fields, _ = call_kimi(client, prompt)
+                    fields, usage = call_kimi(client, prompt)
+                    tokens_run += usage
                     break
                 except StopIteration as stop:
                     print(str(stop))
                     print(f"Stopped early: {done} article(s) processed.")
-                    write_state({"processed": processed, "articles_done": done})
+                    write_state({"processed": processed, "articles_done": done, "tokens_this_run": tokens_run})
                     return
                 except (RuntimeError, httpx.HTTPError, json.JSONDecodeError) as err:
                     if attempt == 3:
@@ -231,7 +288,7 @@ def main():
                 path.write_text(full, encoding="utf-8")
             time.sleep(delay)
     print(f"Done: {done}/{len(candidates)} article(s) processed.")
-    write_state({"processed": processed, "articles_done": done})
+    write_state({"processed": processed, "articles_done": done, "tokens_this_run": tokens_run})
 
 
 def write_state(state):
