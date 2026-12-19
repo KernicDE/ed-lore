@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-09-01'
 last_seen_date: '3305-07-27'
 mention_count: 33
-bio: 'Gibson Kincaid is a President in Elite Dangerous lore, active from 3304-09-01
-  to 3305-07-27. Affiliated with Alliance. Notable activities include: Weekly summary
-  covering the appearance of Thargoid Hydra vessels in the Pleiades Nebula and core
-  systems, Aegis Core''s relocation from Socho to Sol...; Weekly summary covering
-  the Alliance Assembly''s agreement to vote on Kincaid''s constitutional changes,
-  the fire destroying Supratech''s facility, in...'
+bio: 'Gibson Kincaid is a President in Elite Dangerous lore, active from 3304-09-01 to 3305-07-27. Affiliated
+  with Alliance. Notable activities include: Weekly summary covering the appearance of Thargoid Hydra
+  vessels in the Pleiades Nebula and core systems, Aegis Core''s relocation from Socho to Sol...; Weekly
+  summary covering the Alliance Assembly''s agreement to vote on Kincaid''s constitutional changes, the
+  fire destroying Supratech''s facility, in...'
+bio_de: 'Gibson Kincaid ist in der Hintergrundgeschichte von Elite Dangerous ein Präsident und war vom
+  1. September 3304 bis zum 27. Juli 3305 aktiv. Er gehörte der Allianz an. Zu seinen bedeutenden Aktivitäten
+  gehören: eine wöchentliche Zusammenfassung über das Auftauchen von Thargoid-Schiffen des Typs Hydra
+  in der Pleiades Nebula und in den Kernsystemen sowie die Verlegung von Aegis Core von Socho nach Sol
+  …; eine wöchentliche Zusammenfassung über die Zustimmung der Allianzversammlung zu einer Abstimmung
+  über Kincaids Verfassungsänderungen und den Brand, der die Anlage von Supratech zerstörte, in …'
+
 ---
 
 

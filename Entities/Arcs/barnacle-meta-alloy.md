@@ -4,26 +4,33 @@ name: Barnacle Meta-Alloy Crisis
 type: arc
 start_date: '3302-01-15'
 end_date: null
-article_count: 12
+article_count: 71
 key_entities:
 - Canonn Interstellar Research Group
 - Dr Arcanonn
 - Meta-alloys
 - Merope
 - Pleiades Nebula
-description: The discovery of Thargoid barnacles in the Pleiades Nebula and the subsequent
-  race between superpowers to control access to meta-alloys, the only known material
-  capable of repairing Thargoid-corroded starports.
+description: The discovery of Thargoid barnacles in the Pleiades Nebula and the subsequent race between
+  superpowers to control access to meta-alloys, the only known material capable of repairing Thargoid-corroded
+  starports.
 phases:
 - 'Phase 1: Discovery (3302-01-15)'
 - 'Phase 2: Superpower Race (3302-07-14)'
 - 'Phase 3: Thargoid Reassertion (3305-07-18)'
-summary: The discovery of alien barnacles producing meta-alloys sparked a superpower
-  race for control and became a flashpoint in human-Thargoid relations.
+- Thargoids Defend Meta-Alloy Sources (3305-07-25)
+summary: The discovery of alien barnacles producing meta-alloys sparked a superpower race for control
+  and became a flashpoint in human-Thargoid relations.
 status: Ongoing
-outcome: Meta-alloys became strategically vital. The Pleiades region became contested
-  territory. Barnacle sites remain active.
+outcome: Meta-alloys remain strategically vital, barnacle sites are still active, and the Pleiades remain
+  contested territory. Thargoids now defend meta-alloy sources, a development reported on 25 July 3305
+  that has intensified competition for these resources.
 significance: high
+outcome_de: Meta-Legierungen bleiben strategisch bedeutsam, Barnacle-Fundorte sind weiterhin aktiv, und
+  das Gebiet der Plejaden ist umkämpft. Thargoiden verteidigen inzwischen Quellen für Meta-Legierungen,
+  eine Entwicklung, die am 25. Juli 3305 gemeldet wurde und den Wettbewerb um diese Ressourcen verschärft
+  hat.
+
 ---
 
 

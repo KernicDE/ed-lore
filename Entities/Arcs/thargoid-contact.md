@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 45
+article_count: 195
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -12,27 +12,32 @@ key_entities:
 - Aegis
 - Unknown Artefacts
 - Barnacles
-description: Humanity's first encounters with the Thargoids in the 33rd century, from
-  the discovery of Unknown Artefacts and barnacles to the confirmation of Thargoid identity
-  and the beginning of active hostilities.
+description: Humanity's first encounters with the Thargoids in the 33rd century, from the discovery of
+  Unknown Artefacts and barnacles to the confirmation of Thargoid identity and the beginning of active
+  hostilities.
 phases:
 - 'Phase 1: Harbingers (3301-05-04)'
 - 'Phase 2: Barnacles (3302-01-15)'
 - 'Phase 3: The Return (3303-06-17)'
-summary: The progressive revelation of Thargoid presence, from mysterious artefacts
-  and barnacles to open confirmation of alien ships and the beginning of active hostilities.
-description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert,
-  von der Entdeckung der Unknown Artefacts und der Barnacles bis zur Bestätigung der
-  Thargoid-Identität und zum Beginn aktiver Feindseligkeiten.
-summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten
-  und Barnacles bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver
+- Enclave Established in Witch Head Nebula (3305-07-31)
+- A New Home for Professor Palin (3305-07-30)
+summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
+  confirmation of alien ships and the beginning of active hostilities.
+description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
+  der Unknown Artefacts und der Barnacles bis zur Bestätigung der Thargoid-Identität und zum Beginn aktiver
   Feindseligkeiten.
+summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
+  bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: Thargoid identity was confirmed. Active hostilities began. Aegis was formed
-  to coordinate research and defense.
-outcome_de: Die Identität der Thargoids wurde bestätigt. Aktive Feindseligkeiten begannen.
-  Aegis wurde gegründet, um Forschung und Verteidigung zu koordinieren.
+outcome: The Thargoid identity is confirmed, active hostilities with humanity continue, and Aegis coordinates
+  research and defence. A human enclave has been established in the Witch Head Nebula, providing a foothold
+  beyond Thargoid-controlled space. Professor Palin has relocated there and made the enclave his new home.
+outcome_de: Die Identität der Thargoiden ist bestätigt, offene Feindseligkeiten mit der Menschheit bestehen
+  fort, und Aegis koordiniert Forschung und Verteidigung. Im Nebel Witch Head wurde eine menschliche Enklave
+  errichtet, die einen Stützpunkt außerhalb thargoiden kontrollierten Raums bildet. Professor Palin ist
+  dorthin umgezogen und hat die Enklave zu seiner neuen Heimat gemacht.
 significance: high
+
 ---
 
 

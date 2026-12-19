@@ -10,9 +10,12 @@ related_entities:
 - olympus-village
 - sol
 - federal-times
-bio: 'A powerful narcotics cartel active in mid-3305, the Red Family developed a genetically
-  engineered designer drug and became embroiled in a deadly confrontation with the Federal
-  Intelligence Agency.'
+bio: A powerful narcotics cartel active in mid-3305, the Red Family developed a genetically engineered
+  designer drug and became embroiled in a deadly confrontation with the Federal Intelligence Agency.
+bio_de: Das mächtige Drogenkartell Red Family war Mitte des Jahres 3305 aktiv, entwickelte eine gentechnisch
+  hergestellte Designer-Droge und geriet in eine tödliche Auseinandersetzung mit der Federal Intelligence
+  Agency.
+
 ---
 
 
