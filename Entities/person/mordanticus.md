@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3305-01-05'
 last_seen_date: '3305-04-13'
 mention_count: 8
-bio: 'Mordanticus is a Senator in Elite Dangerous lore, active from 3305-01-05 to
-  3305-04-13. Affiliated with Nova Imperium, Imperial Herald. Notable activities include:
-  The Empire declares open conflict with Nova Imperium in the Paresa system, with
-  Senator Patreus calling on Imperial auxiliaries to support Yupini L...; Nova Imperium
-  is defeated in the Battle of Paresa by Imperial forces led by Yupini Limited, with
-  Senator Patreus warning that the Empire will not t...'
+bio: 'Mordanticus is a Senator in Elite Dangerous lore, active from 3305-01-05 to 3305-04-13. Affiliated
+  with Nova Imperium, Imperial Herald. Notable activities include: The Empire declares open conflict with
+  Nova Imperium in the Paresa system, with Senator Patreus calling on Imperial auxiliaries to support
+  Yupini L...; Nova Imperium is defeated in the Battle of Paresa by Imperial forces led by Yupini Limited,
+  with Senator Patreus warning that the Empire will not t...'
+bio_de: 'Mordanticus ist ein Senator in der Hintergrundgeschichte von Elite Dangerous und war vom 05.01.3305
+  bis zum 13.04.3305 aktiv. Er ist Nova Imperium und Imperial Herald zugehörig. Zu seinen bemerkenswerten
+  Aktivitäten gehören: Im System Paresa erklärt das Imperium den offenen Konflikt mit Nova Imperium, wobei
+  Senator Patreus die imperialen Hilfstruppen zur Unterstützung von Yupini L... aufruft; Nova Imperium
+  wird in der Schlacht von Paresa von imperialen Streitkräften unter der Führung von Yupini Limited besiegt,
+  wobei Senator Patreus warnt, dass das Imperium nicht t...'
+
 ---
 
 

@@ -12,31 +12,37 @@ key_entities:
 - Arissa Lavigny-Duval
 - Nova Imperium
 - Imperial Senate
-description: A violent isolationist movement within the Empire that rejected cooperation
-  with other superpowers and sought to install Hadrian Duval as Emperor, culminating
-  in open military conflict and a brutal Senate purge.
-description_de: Eine gewalttätige isolationistische Bewegung im Imperium, die die Zusammenarbeit
-  mit anderen Supermächten ablehnte und Hadrian Duval als Kaiser ins Amt bringen wollte,
-  die in einen offenen militärischen Konflikt und eine brutale Säuberung des Senats gipfelte.
+description: A violent isolationist movement within the Empire that rejected cooperation with other superpowers
+  and sought to install Hadrian Duval as Emperor, culminating in open military conflict and a brutal Senate
+  purge.
+description_de: Eine gewalttätige isolationistische Bewegung im Imperium, die die Zusammenarbeit mit anderen
+  Supermächten ablehnte und Hadrian Duval als Kaiser ins Amt bringen wollte, die in einen offenen militärischen
+  Konflikt und eine brutale Säuberung des Senats gipfelte.
 phases:
 - 'Phase 1: The Manifesto (3304-12-18)'
 - 'Phase 2: The Battle of Paresa (3305-01-17)'
 - 'Phase 3: Blood on the Senate Floor (3305-01-25)'
-summary: The Nova Imperium uprising—an isolationist faction that challenged Emperor
-  Arissa Lavigny-Duval's authority, demanded Hadrian Duval's ascension, and was crushed
-  through military defeat followed by mass executions in the Imperial Senate.
-summary_de: Der Aufstand der Nova Imperium, eine isolationistische Fraktion, die die Autorität
-  von Kaiserin Arissa Lavigny-Duval in Frage stellte und Hadrian Duvals Thronbesteigung forderte,
-  wurde durch eine militärische Niederlage und anschließende Massenexekutionen im Imperiumssenat
-  niedergeschlagen.
+- Hadrian Duval Confirms Pact (3305-04-19)
+- The Princess and the Imperator (3305-04-13)
+summary: The Nova Imperium uprising—an isolationist faction that challenged Emperor Arissa Lavigny-Duval's
+  authority, demanded Hadrian Duval's ascension, and was crushed through military defeat followed by mass
+  executions in the Imperial Senate.
+summary_de: Der Aufstand der Nova Imperium, eine isolationistische Fraktion, die die Autorität von Kaiserin
+  Arissa Lavigny-Duval in Frage stellte und Hadrian Duvals Thronbesteigung forderte, wurde durch eine
+  militärische Niederlage und anschließende Massenexekutionen im Imperiumssenat niedergeschlagen.
 status: Resolved
-outcome: Nova Imperium was militarily defeated at Paresa. Imperator Mordanticus was
-  executed on the Senate floor by Senator Patreus. Hadrian Duval survived but was
-  politically sidelined until later rehabilitated.
-outcome_de: Die Nova Imperium wurde bei Paresa militärisch besiegt. Imperator Mordanticus
-  wurde auf dem Senatsboden von Senator Patreus exekutiert. Hadrian Duval überlebte, wurde
-  jedoch politisch kaltgestellt und erst später rehabilitiert.
+outcome: Nova Imperium's attempt to overthrow Emperor Arissa Lavigny-Duval remains defeated after the
+  battle at Paresa; Senator Patreus subsequently executed Imperator Mordanticus on the Senate floor. Hadrian
+  Duval survived, and his marriage to Princess Aisling Duval, together with the pact he subsequently confirmed,
+  has since enabled his political rehabilitation. He is now politically accommodated rather than merely
+  sidelined, while the rebellion itself remains defeated.
+outcome_de: Das Bestreben der Nova Imperium, Kaiserin Arissa Lavigny-Duval zu stürzen, blieb nach der
+  Schlacht bei Paresa erfolglos; Senator Patreus exekutierte Imperator Mordanticus anschließend im Senat.
+  Hadrian Duval überlebte, und seine Ehe mit Prinzessin Aisling Duval sowie der von ihm später bestätigte
+  Pakt haben ihn inzwischen politisch rehabilitiert. Er ist damit nicht länger lediglich ausgeschlossen,
+  sondern politisch geduldet, während der Aufstand selbst besiegt bleibt.
 significance: high
+
 ---
 
 

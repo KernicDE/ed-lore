@@ -5,10 +5,15 @@ type: person
 first_seen_date: '3305-03-15'
 last_seen_date: '3305-04-20'
 mention_count: 5
-bio: Taja Gavaris is a former pirate leader who blackmailed her way into Rackham Capital
-  Investments as CFO following Aaron Salazar's death. Journalist Bryanna Blanco exposed
-  her criminal history as a rival of Zachary Rackham, alleging she was eliminating his
-  loyal supporters to seize control of the company.
+bio: Taja Gavaris is a former pirate leader who blackmailed her way into Rackham Capital Investments as
+  CFO following Aaron Salazar's death. Journalist Bryanna Blanco exposed her criminal history as a rival
+  of Zachary Rackham, alleging she was eliminating his loyal supporters to seize control of the company.
+bio_de: Taja Gavaris ist eine ehemalige Piratenanführerin, die sich nach dem Tod Aaron Salazars durch
+  Erpressung den Posten der Finanzvorständin bei Rackham Capital Investments verschaffte. Die Journalistin
+  Bryanna Blanco deckte ihre kriminelle Vergangenheit auf und berichtete von ihrer Rivalität mit Zachary
+  Rackham. Blanco behauptete, dass Gavaris dessen treue Unterstützer beseitige, um die Kontrolle über
+  das Unternehmen zu übernehmen.
+
 ---
 
 

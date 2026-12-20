@@ -25,6 +25,7 @@ phases:
 - Segnen Exchange Announces Outpost (3305-05-16)
 - Zende Partners Transport Service Operational (3305-05-09)
 - Zende Partners Announces Transport Service (3305-04-29)
+- Aegis Forms Partnership with Ram Tah (3305-04-17)
 summary: The archaeological investigation of the extinct Guardian civilization, their ancient war with
   the Thargoids, and the corporate and military race to exploit recovered alien technology.
 description_de: Die archäologische Bemühung, die ausgestorbene Zivilisation der Guardian und ihren antiken
@@ -34,14 +35,15 @@ summary_de: Die archäologische Untersuchung der ausgestorbenen Guardian-Zivilis
   mit den Thargoids und das militärische und wirtschaftliche Wettrennen um die Ausbeutung der geborgenen
   außerirdischen Technologie.
 status: Ongoing
-outcome: Guardian technology is now incorporated into human ship modules. Zende Partners, having defeated
-  Grupo Embajada in the corporate conflict in Synuefe EN-H d11-96, has secured a supply of the contested
-  Guardian commodities and is seeking further supplies. Its transport service is operational. Segnen Exchange
-  has also announced plans for a new outpost.
-outcome_de: Guardian-Technologie ist inzwischen in menschliche Schiffsmodule integriert. Zende Partners,
-  das im Unternehmenskonflikt in Synuefe EN-H d11-96 Grupo Embajada besiegt hat, hat eine Versorgung mit
-  den umstrittenen Guardian-Waren gesichert und sucht nach weiterem Nachschub. Der Transportdienst des
-  Unternehmens ist betriebsbereit. Zudem hat Segnen Exchange die Errichtung eines neuen Außenpostens angekündigt.
+outcome: Guardian technology is now integrated into human ship modules. Zende Partners, having defeated
+  Grupo Embajada in Synuefe EN-H d11-96, has secured a supply of the contested Guardian commodities and
+  seeks more; its transport service is operational. Segnen Exchange plans a new outpost. Aegis has partnered
+  with Ram Tah to advance research into Guardian technology.
+outcome_de: Wächter-Technologie ist inzwischen in Modulen menschlicher Raumschiffe integriert. Zende Partners
+  hat nach dem Sieg über Grupo Embajada in Synuefe EN-H d11-96 einen Vorrat der umstrittenen Wächter-Güter
+  gesichert und sucht weitere Vorräte; der Transportdienst ist in Betrieb. Segnen Exchange plant einen
+  neuen Außenposten. Aegis hat mit Ram Tah eine Partnerschaft geschlossen, um die Erforschung der Wächter-Technologie
+  voranzutreiben.
 significance: high
 
 ---
