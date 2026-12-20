@@ -74,8 +74,11 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -m "enrich+translate via Kimi API (batch of ${{ inputs.max_articles || 10 }}) [skip ci]"
-          git pull --rebase origin main
-          git push origin main
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push origin main && break
+            git rebase --abort 2>/dev/null || true
+            sleep 20
+          done
 
       - name: Send status mail
         if: always()
