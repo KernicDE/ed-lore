@@ -17,17 +17,19 @@ description: The Federal Times exposes a corporate espionage operation where Mar
 summary: A corporate blackmail scheme using hacked household robots to spy on Sol system's elite, exposed
   by the Federal Times.
 status: Resolved
-outcome: Achilles Corporation remotely purged the spy software and has since ended its Macrosphere initiative.
-  Kingsley Cordova’s scheme was exposed, and the Mars Tribune closed, bringing the spy-robot scandal to
-  a close.
+outcome: Achilles Corporation remotely purged the spy software and has since discontinued the Macrosphere
+  Initiative. Kingsley Cordova’s surveillance scheme was exposed, and the Mars Tribune closed. The discontinuation
+  of the initiative and the newspaper’s closure mark the end of the spy-robot scandal.
 phases:
 - 'Phase 1: The Whistleblower (3304-11-15)'
 - 'Phase 2: The Kill Switch (3304-11-22)'
 - Macrosphere Initiative Ends (3305-03-07)
+- Macrosphere Initiative (3305-02-28)
 article_count: 14
-outcome_de: Achilles Corporation hat die Spionagesoftware aus der Ferne vollständig gelöscht und inzwischen
-  ihre Macrosphere-Initiative beendet. Kingsley Cordovas Manöver wurde aufgedeckt, und die Mars Tribune
-  wurde geschlossen, wodurch der Spionageroboter-Skandal zu Ende ging.
+outcome_de: Die Achilles Corporation entfernte die Spionagesoftware aus der Ferne und stellte anschließend
+  die Macrosphere-Initiative ein. Kingsley Cordovas Überwachungsmachenschaften wurden aufgedeckt, und
+  die Mars Tribune wurde geschlossen. Die Einstellung der Initiative und die Schließung der Zeitung markieren
+  das Ende des Spionageroboter-Skandals.
 
 ---
 

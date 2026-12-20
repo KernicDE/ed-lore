@@ -11,10 +11,14 @@ related_entities:
 - the-rewired
 - wallglass-investigations-agency
 - vox-galactica
-bio: 'Jokers'' Deck is a organization in the Elite Dangerous universe, active from
-  3305-02-23 to 3305-03-09. Frequently linked with Diso, Ambrose Foundation, The Rewired.
-  Key milestones: Supratech rescue (3305), Joker''s Deck incident (3307), and current
-  control of HIP 87621 through October Accords.'
+bio: 'Jokers'' Deck is a organization in the Elite Dangerous universe, active from 3305-02-23 to 3305-03-09.
+  Frequently linked with Diso, Ambrose Foundation, The Rewired. Key milestones: Supratech rescue (3305),
+  Joker''s Deck incident (3307), and current control of HIP 87621 through October Accords.'
+bio_de: Jokers' Deck ist eine Organisation im Universum von Elite Dangerous, die vom 23. Februar 3305
+  bis zum 9. März 3305 aktiv war. Sie wird häufig mit Diso, der Ambrose Foundation und The Rewired in
+  Verbindung gebracht. Zu den wichtigsten Meilensteinen zählen die Rettung von Supratech (3305), der Zwischenfall
+  um Joker's Deck (3307) sowie die derzeitige Kontrolle über HIP 87621 im Rahmen der October Accords.
+
 ---
 
 
