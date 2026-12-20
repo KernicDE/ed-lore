@@ -4,12 +4,13 @@ title: Week in Review
 slug: week_in_review
 date: '3304-12-08'
 source: GitHub
-summary: Weekly summary covering the merger of Allied Medical Industries and Neosalve
-  Inc. into Neomedical Industries, Vitadyne Labs' announcement of revolutionary nanomedicines,
-  Nova Imperium's revelation of Hadrian Duval as imperial heir, Gethin Okonkwo's comments
-  on Far God outposts in Etain, the Children of Tothos rare commodity appeal in Zlota,
-  and the conclusion of the Achilles Corporation robot replacement initiative.
-player_impact: None
+summary: This review covers the formation of Neomedical Industries, Vitadyne Labs' nanomedicine announcement,
+  Nova Imperium's presentation of Hadrian Duval as an imperial claimant, and Gethin Okonkwo's remarks
+  on the Far God outposts in Etain. It also reports the Children of Tothos' rare-commodity appeal in Zlota
+  and the conclusion of Achilles Corporation's robot-replacement initiative after the spy-robot scandal.
+player_impact: Independent pilots could deliver the requested rare commodities for the initiative in Zlota
+  overseen by Zlota Federal Holdings. The Achilles robot-replacement initiative had already concluded,
+  and no other pilot actions are specified.
 persons:
 - Gus Weaver
 - Gethin Okonkwo
@@ -26,19 +27,17 @@ groups:
 - Allied Medical Industries
 - Neosalve Inc.
 locations:
-- Zlota
 - Etain
+- Zlota
 topics:
 - corporate expansion
 - medicine
-- scandal
 - succession
-- trade
 - religion
 arc_id: null
-modern_impact: Multiple significant developments this week reshape corporate, medical,
-  and political landscapes across the galaxy, from pharmaceutical mergers to an imperial
-  succession crisis.
+modern_impact: It provides baseline context for later Imperial politics, medical lore and cult activity
+  by recording Hadrian Duval's claim, Vitadyne's nanomedicines and the Children of Tothos' appeal, while
+  marking the end of Achilles' replacement effort after the spy-robot scandal.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -48,6 +47,122 @@ related_uuids:
 - 852906f2-b606-50ea-b4f4-d3bd4af8e4d3
 - 0f00978d-98ca-5559-886d-b31243d1db3c
 - 8cc43f3f-da2a-5399-af1a-6a0bd65d1bab
+entities:
+- name: Allied Medical Industries
+  type: faction
+  role: Pharmaceutical corporation that merged with Neosalve Inc. to form Neomedical Industries.
+- name: Neosalve Inc.
+  type: faction
+  role: Pharmaceutical corporation merged with Allied Medical Industries.
+- name: Neomedical Industries
+  type: faction
+  role: Pharmaceutical company formed by the merger, selling drugs, equipment and services to Alliance
+    and independent systems.
+- name: Vitadyne Labs
+  type: faction
+  role: Independent company that developed nanomedicines claimed to accelerate healing and slow ageing.
+- name: Nanomedicines
+  type: technology
+  role: Nanoscale pharmaceuticals designed to repair cell damage at a molecular level.
+- name: Interstellar Health Organisation
+  type: faction
+  role: Organisation reviewing Vitadyne Labs' new medicines.
+- name: Nova Imperium
+  type: faction
+  role: Group presenting Hadrian Duval as an imperial claimant and demanding Arissa Lavigny-Duval's replacement.
+- name: Hadrian Augustus Duval
+  type: person
+  role: Eighteen-year-old presented by Nova Imperium as Hengist Duval's grandson and choice for Emperor.
+- name: Hengist Duval
+  type: person
+  role: Former Emperor; Nova Imperium claims he is Hadrian Duval's grandfather.
+- name: Imperator Mordanticus
+  type: person
+  role: Leader of Nova Imperium calling for Hadrian to replace Arissa Lavigny-Duval.
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Emperor whom Nova Imperium wants Hadrian Duval to replace.
+- name: Gethin Okonkwo
+  type: person
+  role: Journalist commenting on the Etain outposts and co-writing a book about the Far God religion.
+- name: Alfred Ulyanov
+  type: person
+  role: Doctor co-writing a book about the Far God religion with Gethin Okonkwo.
+- name: Etain
+  type: system
+  role: System where Far God outposts and their logs were found.
+- name: Barnabas Cole
+  type: person
+  role: Leader of the Children of Tothos who explained the requested ceremony in a handwritten statement.
+- name: Children of Tothos
+  type: faction
+  role: Obscure cult based in Zlota requesting rare items for an arcane ceremony.
+- name: Zlota
+  type: system
+  role: System associated with the Children of Tothos and their rare-item initiative.
+- name: Zlota Federal Holdings
+  type: faction
+  role: Organisation believed to be connected to the cult and overseeing the initiative.
+- name: Achilles Corporation
+  type: faction
+  role: Company concluding its goodwill initiative to replace robots destroyed after the spy-robot scandal.
+- name: Gus Weaver
+  type: person
+  role: Achilles chairman confirming both the replacement manufacture and deletion of the surveillance
+    program.
+title_de: Rückblick auf die Woche
+summary_de: Dieser Wochenrückblick behandelt die Gründung von Neomedical Industries, die Ankündigung von
+  Nanomedikamenten durch Vitadyne Labs, die Vorstellung von Hadrian Duval durch Nova Imperium als Anwärter
+  auf den imperialen Thron und die Äußerungen von Gethin Okonkwo zu den Far-God-Außenposten in Etain.
+  Außerdem berichtet er über die Anforderung seltener Waren durch die Children of Tothos in Zlota und
+  den Abschluss der Initiative von Achilles Corporation zur Herstellung von Ersatzrobotern nach dem Spionage-Roboter-Skandal.
+player_impact_de: Unabhängige Piloten konnten die angeforderten seltenen Waren für die von Zlota Federal
+  Holdings beaufsichtigte Initiative in Zlota liefern. Die Initiative von Achilles zur Herstellung von
+  Ersatzrobotern war bereits abgeschlossen; weitere Möglichkeiten zur Teilnahme werden nicht genannt.
+modern_impact_de: Der Rückblick dokumentiert mehrere später wichtige Handlungsstränge – Hadrian Duvals
+  Anspruch, die Nanomedikamente von Vitadyne Labs und die Children of Tothos – und markiert zugleich das
+  Ende des Ersatzprogramms von Achilles nach dem Spionage-Roboter-Skandal.
+body_de: 'Hier sind die wichtigsten Meldungen dieser Woche.
+
+
+  Zwei Unternehmen haben fusioniert und eines der größten Pharmaunternehmen der Galaxis gebildet. Allied
+  Medical Industries ist mit Neosalve Inc. zusammengegangen; daraus entstand Neomedical Industries, das
+  Arzneimittel, Ausrüstung und Dienstleistungen sowohl in Systemen der Allianz als auch in unabhängigen
+  Systemen verkaufen wird.
+
+
+  Das unabhängige Unternehmen Vitadyne Labs hat neue Arzneimittel entwickelt, die nanoskalige Materialien
+  nutzen, um Zellschäden auf molekularer Ebene zu reparieren. Das Unternehmen behauptet, diese Nanomedikamente
+  könnten Verletzungen in einem Bruchteil der üblichen Zeit ausheilen und sogar den Alterungsprozess verlangsamen.
+  Die Interstellar Health Organisation prüft die neuen Medikamente.
+
+
+  Nova Imperium hat seinen Kandidaten für den Kaiserthron vorgestellt – einen achtzehnjährigen Mann namens
+  Hadrian Augustus Duval. Die Gruppe behauptet, Duval sei der Enkel des ehemaligen Kaisers Hengist Duval
+  und habe einen rechtmäßigen Anspruch auf den Thron des Imperiums. Der Anführer der Gruppe, Imperator
+  Mordanticus, hat gefordert, dass Hadrian Arissa Lavigny-Duval ersetzt.
+
+
+  Der Journalist Gethin Okonkwo hat sich zu den im Etain-System entdeckten Außenposten der Far-God-Religion
+  geäußert und erklärt, die aus den Außenposten geborgenen Protokolle verdeutlichten, wie der Glaube Menschen
+  unterschiedlicher Herkunft anzog. Okonkwo sagte außerdem, dass das Buch, an dem er mit Dr. Alfred Ulyanov
+  schreibt, viel über die Far-God-Religion offenbaren werde.
+
+
+  Ein wenig bekannter, im Zlota-System ansässiger Kult hat für eine arkane Zeremonie eine Reihe seltener
+  Gegenstände angefordert. Eine handschriftliche Erklärung von Barnabas Cole, dem Anführer einer Gruppe
+  namens Children of Tothos, ging näher auf die Art dieser Zeremonie ein. Zlota Federal Holdings, von
+  dem angenommen wird, dass es in irgendeiner Form mit dem Kult verbunden ist, beaufsichtigt die Initiative.
+
+
+  Zuletzt ist die Initiative der Achilles Corporation zur Verbesserung ihres Ansehens abgeschlossen worden.
+  Der Vorsitzende Gus Weaver von Achilles bestätigte, dass das Unternehmen genügend Waren beschafft habe,
+  um Ersatz für die im Zuge des Spionage-Roboter-Skandals zerstörten Roboter herzustellen. Er erinnerte
+  die Verbraucher außerdem daran, dass das dem Skandal zugrunde liegende Überwachungsprogramm durch das
+  neueste Coreware-Update des Unternehmens sicher gelöscht worden sei.
+
+
+  Und dies waren die wichtigsten Meldungen dieser Woche.'
 ---
 
 
