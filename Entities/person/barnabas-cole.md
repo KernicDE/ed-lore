@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-12-06'
 last_seen_date: '3305-04-11'
 mention_count: 11
-bio: 'Barnabas Cole is a Pirate in Elite Dangerous lore, active from 3304-12-06 to
-  3305-04-11. Affiliated with Children of Tothos, Federal Intelligence Agency. Notable
-  activities include: The Federal Intelligence Agency reveals that the Children of
-  Tothos cult has stolen a portable nuclear weapon called the Lucifer Device from
-  a rese...; The Children of Tothos seize control of Archambault Terminal in the Chun
-  Tstar system, threatening to detonate the Lucifer Device and forcing the F...'
+bio: 'Barnabas Cole is a Pirate in Elite Dangerous lore, active from 3304-12-06 to 3305-04-11. Affiliated
+  with Children of Tothos, Federal Intelligence Agency. Notable activities include: The Federal Intelligence
+  Agency reveals that the Children of Tothos cult has stolen a portable nuclear weapon called the Lucifer
+  Device from a rese...; The Children of Tothos seize control of Archambault Terminal in the Chun Tstar
+  system, threatening to detonate the Lucifer Device and forcing the F...'
+bio_de: 'Barnabas Cole ist ein Pirat in der Hintergrundgeschichte von Elite Dangerous und war vom 06.12.3304
+  bis zum 11.04.3305 aktiv. Er war mit den Children of Tothos und der Federal Intelligence Agency verbunden.
+  Zu den nennenswerten Vorgängen gehören: Die Federal Intelligence Agency gibt bekannt, dass der Kult
+  Children of Tothos eine transportable Atomwaffe namens „Lucifer Device“ aus einem rese… gestohlen hat;
+  die Children of Tothos ergreifen die Kontrolle über den Archambault Terminal im System Chun Tstar, drohen
+  mit der Zündung des Lucifer Device und zwingen die F…'
+
 ---
 
 

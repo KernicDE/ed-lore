@@ -24,6 +24,7 @@ phases:
 - 'Phase 3: Blood on the Senate Floor (3305-01-25)'
 - Hadrian Duval Confirms Pact (3305-04-19)
 - The Princess and the Imperator (3305-04-13)
+- Aisling Duval Contacts Hadrian Duval (3305-04-05)
 summary: The Nova Imperium uprising—an isolationist faction that challenged Emperor Arissa Lavigny-Duval's
   authority, demanded Hadrian Duval's ascension, and was crushed through military defeat followed by mass
   executions in the Imperial Senate.
@@ -31,16 +32,16 @@ summary_de: Der Aufstand der Nova Imperium, eine isolationistische Fraktion, die
   Arissa Lavigny-Duval in Frage stellte und Hadrian Duvals Thronbesteigung forderte, wurde durch eine
   militärische Niederlage und anschließende Massenexekutionen im Imperiumssenat niedergeschlagen.
 status: Resolved
-outcome: Nova Imperium's attempt to overthrow Emperor Arissa Lavigny-Duval remains defeated after the
-  battle at Paresa; Senator Patreus subsequently executed Imperator Mordanticus on the Senate floor. Hadrian
+outcome: Nova Imperium’s attempt to overthrow Emperor Arissa Lavigny-Duval remains defeated after the
+  battle at Paresa; Senator Patreus subsequently executed Imperator Mordanticus before the Senate. Hadrian
   Duval survived, and his marriage to Princess Aisling Duval, together with the pact he subsequently confirmed,
-  has since enabled his political rehabilitation. He is now politically accommodated rather than merely
-  sidelined, while the rebellion itself remains defeated.
-outcome_de: Das Bestreben der Nova Imperium, Kaiserin Arissa Lavigny-Duval zu stürzen, blieb nach der
-  Schlacht bei Paresa erfolglos; Senator Patreus exekutierte Imperator Mordanticus anschließend im Senat.
-  Hadrian Duval überlebte, und seine Ehe mit Prinzessin Aisling Duval sowie der von ihm später bestätigte
-  Pakt haben ihn inzwischen politisch rehabilitiert. Er ist damit nicht länger lediglich ausgeschlossen,
-  sondern politisch geduldet, während der Aufstand selbst besiegt bleibt.
+  secured his political rehabilitation. He is now politically accommodated rather than merely sidelined;
+  Aisling Duval’s contact with him on 5 April 3305 is the latest development.
+outcome_de: Der Versuch des Nova Imperiums, Kaiserin Arissa Lavigny-Duval zu stürzen, blieb nach der Schlacht
+  bei Paresa gescheitert; Senator Patreus richtete Imperator Mordanticus anschließend vor dem Senat hin.
+  Hadrian Duval überlebte, und seine Ehe mit Prinzessin Aisling Duval sowie der von ihm bestätigte Pakt
+  sicherten seine politische Rehabilitierung. Er ist nun politisch eingebunden statt lediglich beiseitegelassen
+  zu werden; Aisling Duvals Kontaktaufnahme zu ihm am 5. April 3305 ist die jüngste Entwicklung.
 significance: high
 
 ---
