@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3304-07-20'
 last_seen_date: '3305-02-14'
 mention_count: 3
-bio: 'Imogen Ryang is a commander in the Elite Dangerous universe, active from 3304-07-20
-  to 3305-02-14. Closely associated with Federal Navy. '
+bio: 'Imogen Ryang is a commander in the Elite Dangerous universe, active from 3304-07-20 to 3305-02-14.
+  Closely associated with Federal Navy. '
+bio_de: Imogen Ryang ist eine Kommandeurin im Universum von Elite Dangerous und war vom 3304-07-20 bis
+  zum 3305-02-14 aktiv. Sie stand in enger Verbindung zur Federal Navy.
+
 ---
 
 

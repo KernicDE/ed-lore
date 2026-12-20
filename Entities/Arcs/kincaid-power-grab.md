@@ -4,7 +4,7 @@ name: Kincaid's Power Grab
 type: arc
 start_date: null
 end_date: null
-article_count: 4
+article_count: 5
 key_entities: []
 description: In spring 3305, Alliance President Gibson Kincaid faced an investigation into illegal campaign
   funding while maneuvering to expand presidential authority. Backed by Admiral Frederick Yamamoto, Kincaid
@@ -21,6 +21,7 @@ phases:
 - President Kincaid Denies Corruption (3305-05-10)
 - President Kincaid Illegal Funding Allegations (3305-05-04)
 - Kincaid and Mahon Clash in Alliance Assembly (3305-04-26)
+- Kincaid Raises Concerns after Nova Imperium (3305-02-07)
 summary: What began as a corruption inquiry into Gibson Kincaid's campaign finances escalated into an
   open challenge to the Alliance's command structure. Leveraging his friendship with Admiral Frederick
   Yamamoto, Kincaid took personal control of the Zaonce fleet as a show of strength. The Council of Admirals
@@ -33,18 +34,18 @@ summary_de: Was als Korruptionsuntersuchung gegen Gibson Kincaids Wahlkampffinan
   Ziegler verurteilte ihn als politische Selbstinszenierung, die an Hochverrat grenzt, und Premierminister
   Edmund Mahon forderte Kincaids Rücktritt.
 status: Ongoing
-outcome: Kincaid's presidency and bid for authoritarian rule ended with his death in Zaonce during the
-  failed August 3305 coup. His earlier clash with Prime Minister Edmund Mahon in the Alliance Assembly
-  highlighted the dispute over presidential power. Kincaid denied corruption allegations concerning illegal
-  funding but, after assuming command of the Zaonce Fleet, refused to relinquish authority. The Council
-  of Admirals and loyalist Alliance Defence Force elements opposed the power grab and secured his defeat.
+outcome: Kincaid’s presidency and bid for authoritarian rule ended with his death in Zaonce during the
+  failed August 3305 coup. His earlier confrontation with Prime Minister Edmund Mahon concerned presidential
+  power, while he denied corruption allegations over illegal funding. After assuming command of the Zaonce
+  Fleet, he refused to relinquish authority, but the Council of Admirals and loyalist Alliance Defence
+  Force elements defeated him. He had also raised concerns following Nova Imperium in February 3305.
 outcome_de: Kincaids Präsidentschaft und sein Bestreben nach autoritärer Herrschaft endeten mit seinem
-  Tod in Zaonce bei dem gescheiterten Putschversuch im August 3305. Sein früherer Streit mit Premierminister
-  Edmund Mahon in der Allianzversammlung hatte den Konflikt über die Präsidentschaftsbefugnisse offengelegt.
-  Kincaid bestritt Korruptionsvorwürfe im Zusammenhang mit illegaler Finanzierung, weigerte sich jedoch
-  nach der Übernahme des Kommandos über die Zaonce-Flotte, die Macht abzugeben. Der Rat der Admiräle und
-  loyale Verbände der Allianz-Verteidigungsstreitkräfte setzten seinem Machtgriff entgegen und besiegten
-  ihn.
+  Tod in Zaonce während des gescheiterten Putsches im August 3305. Seine frühere Auseinandersetzung mit
+  Premierminister Edmund Mahon betraf die Präsidentenbefugnisse; zugleich wies er Korruptionsvorwürfe
+  wegen illegaler Finanzierung zurück. Nachdem er das Kommando über die Zaonce-Flotte übernommen hatte,
+  verweigerte er die Abgabe seiner Machtbefugnisse, doch der Rat der Admirale und loyale Elemente der
+  Verteidigungsstreitkräfte der Allianz besiegten ihn. Im Februar 3305 hatte er zudem nach Nova Imperium
+  Bedenken geäußert.
 significance: medium
 
 ---

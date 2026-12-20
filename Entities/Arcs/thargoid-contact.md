@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 195
+article_count: 191
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -21,6 +21,7 @@ phases:
 - 'Phase 3: The Return (3303-06-17)'
 - Enclave Established in Witch Head Nebula (3305-07-31)
 - A New Home for Professor Palin (3305-07-30)
+- Merope Defence Initiative (3305-02-14)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -29,13 +30,17 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: The Thargoid identity is confirmed, active hostilities with humanity continue, and Aegis coordinates
-  research and defence. A human enclave has been established in the Witch Head Nebula, providing a foothold
-  beyond Thargoid-controlled space. Professor Palin has relocated there and made the enclave his new home.
-outcome_de: Die Identität der Thargoiden ist bestätigt, offene Feindseligkeiten mit der Menschheit bestehen
-  fort, und Aegis koordiniert Forschung und Verteidigung. Im Nebel Witch Head wurde eine menschliche Enklave
-  errichtet, die einen Stützpunkt außerhalb thargoiden kontrollierten Raums bildet. Professor Palin ist
-  dorthin umgezogen und hat die Enklave zu seiner neuen Heimat gemacht.
+outcome: Humanity remains in active conflict with the confirmed Thargoid species, while Aegis coordinates
+  research and defence. The Witch Head Nebula enclave provides a human foothold beyond Thargoid-controlled
+  space, and Professor Palin has made it his home. The Merope Defence Initiative adds a dedicated local
+  effort to protect Merope, illustrating how human resistance combines central coordination, frontier
+  settlement and regional defence.
+outcome_de: Die Menschheit befindet sich weiterhin in einem offenen Konflikt mit den Thargoiden, deren
+  Identität bestätigt wurde, während Aegis Forschung und Verteidigung koordiniert. Die Enklave im Witch-Head-Nebel
+  bietet der Menschheit einen Ausgangspunkt jenseits thargoidenkontrollierten Raums, und Professor Palin
+  hat dort seinen neuen Wohnsitz genommen. Die Merope Defence Initiative ist ein zusätzliches lokales
+  Vorhaben zum Schutz von Merope; der menschliche Widerstand verbindet damit zentrale Koordination, Siedlungen
+  an der Grenze und regionale Verteidigung.
 significance: high
 
 ---

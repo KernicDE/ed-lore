@@ -4,25 +4,30 @@ title: Campaign for New Xeno Research Centre
 slug: campaign_for_new_xeno_research_centre
 date: '3305-02-07'
 source: GitHub
-summary: Dr Roy Casimir of the Holloway Bioscience Institute requests cobalt, indium,
-  tantalum and exploration data to construct a xenological research centre in the
-  Nahuaru system.
-player_impact: Pilots could deliver construction materials and exploration data to
-  Williams Vision in Nahuaru for rewards.
+summary: Dr Roy Casimir of the Holloway Bioscience Institute announced plans for a research centre devoted
+  to newly discovered life forms recorded after the development of the Codex. The campaign, which began
+  on 7 February 3305, requested cobalt, indium, tantalum and exploration data delivered to Williams Vision
+  in Nahuaru, with Nahuaru Crimson Bridge Int funding the initiative and reimbursing contributing pilots.
+  It was scheduled to last one week and would end immediately if the final target was met earlier.
+player_impact: Independent pilots could deliver cobalt, indium and tantalum and provide exploration data
+  through Williams Vision in Nahuaru during the campaign to support the proposed research centre, receiving
+  reimbursement for their contributions from Nahuaru Crimson Bridge Int.
 persons:
 - Roy Casimir
 groups:
 - Holloway Bioscience Institute
 locations:
-- Nahuaru
+- Nahuaru system
 topics:
-- alien contact
+- xenology
+- alien life
 - exploration
 - research
-arc_id: thargoid-contact
-modern_impact: The xenological research centre advanced scientific understanding of
-  non-Thargoid alien lifeforms discovered through the Codex, broadening humanity's
-  biological knowledge beyond the Thargoid focus.
+arc_id: null
+modern_impact: The announcement documents an early Codex-era attempt to establish dedicated research infrastructure
+  for newly catalogued life forms, broadening the context for xenology beyond Thargoid-focused activity.
+  For players today it is chiefly historical background on exploration and research; the article announces
+  the centre but does not confirm that it was completed.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -30,6 +35,62 @@ related_uuids:
 - 3473dc85-52d8-50f7-b97f-3d393eb0b8c4
 - d77c5375-5970-5d66-9b49-e5491ec299ad
 - b57cb4f0-08fd-52f1-a589-0770dfd60a1d
+entities:
+- name: Dr Roy Casimir
+  type: person
+  role: Institute representative who announced the research-centre plans and outlined the requested materials
+    and exploration data.
+- name: Holloway Bioscience Institute
+  type: faction
+  role: Scientific organisation behind the proposed xenological research centre.
+- name: Nahuaru Crimson Bridge Int
+  type: faction
+  role: Faction that agreed to fund the initiative and reimburse contributing pilots.
+- name: Codex
+  type: technology
+  role: Discovery database whose development was credited with enabling a series of xenological discoveries.
+- name: Nahuaru system
+  type: system
+  role: Star system containing Williams Vision and the campaign's delivery point.
+- name: Williams Vision
+  type: station
+  role: Station in Nahuaru designated to receive campaign contributions.
+title_de: Kampagne für ein neues Xenoforschungszentrum
+summary_de: Dr. Roy Casimir vom Holloway Bioscience Institute hat Pläne für ein Forschungszentrum angekündigt,
+  das sich neu entdeckten Lebensformen widmen soll, deren Erfassung mit der Entwicklung des Codex verbunden
+  war. Die am 7. Februar 3305 begonnene Kampagne forderte Kobalt, Indium und Tantal sowie Erkundungsdaten,
+  die zu Williams Vision im System Nahuaru geliefert werden sollten; Nahuaru Crimson Bridge Int sagte
+  die Finanzierung der Initiative und die Entschädigung der teilnehmenden Piloten zu. Die Kampagne war
+  auf eine Woche angelegt und sollte enden, sobald das Endziel erreicht war.
+player_impact_de: Unabhängige Piloten konnten während der Kampagne Kobalt, Indium und Tantal sowie Erkundungsdaten
+  über Williams Vision im System Nahuaru liefern, damit den Bau des geplanten Zentrums unterstützen und
+  von Nahuaru Crimson Bridge Int für ihre Beiträge eine Entschädigung erhalten.
+modern_impact_de: Die Ankündigung dokumentiert einen frühen Versuch in der Ära des Codex, eine eigene
+  wissenschaftliche Infrastruktur für neu katalogisierte Lebensformen aufzubauen, und erweitert damit
+  den Hintergrund zur Xenologie über thargoidenbezogene Aktivitäten hinaus. Heute ist sie für Spieler
+  vor allem Hintergrund zur Erkundung und Forschung; der Artikel kündigt das Zentrum an, bestätigt aber
+  nicht, ob es tatsächlich fertiggestellt wurde.
+body_de: 'Dr. Roy Casimir vom Holloway Bioscience Institute hat Pläne zur Errichtung eines Forschungszentrums
+  angekündigt, das sich auf neue Lebensformen konzentriert, die von der galaktischen Gemeinschaft entdeckt
+  wurden:
+
+
+  „Die Entwicklung des Codex hat zu einer Reihe xenologischer Entdeckungen geführt. Unser Ziel ist der
+  Bau einer eigenen wissenschaftlichen Einrichtung, in der diese außergewöhnlichen Lebensformen analysiert
+  werden können.“
+
+
+  „Wir fordern daher, dass Mengen an Kobalt, Indium und Tantal nach Williams Vision im System Nahuaru
+  geliefert werden.“
+
+
+  „Darüber hinaus bitten wir Piloten, uns Erkundungsdaten bereitzustellen, die den Kern unseres xenologischen
+  Forschungskatalogs bilden werden. Nahuaru Crimson Bridge Int hat zugesagt, die Initiative zu finanzieren
+  und die teilnehmenden Piloten für ihre Beiträge zu entschädigen.“
+
+
+  Die Initiative beginnt am 7. Februar 3305 und läuft eine Woche. Wird das Endziel früher als geplant
+  erreicht, endet die Kampagne sofort.'
 ---
 
 

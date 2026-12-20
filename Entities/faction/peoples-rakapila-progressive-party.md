@@ -9,9 +9,12 @@ related_entities:
 - rakapila
 - stone-enterprise
 - supratech
-bio: 'A progressive faction in the Rakapila system, the People''s Rakapila Progressive
-  Party organised commodity drives to stimulate economic growth after a population surge
-  between 3303 and 3305.'
+bio: A progressive faction in the Rakapila system, the People's Rakapila Progressive Party organised commodity
+  drives to stimulate economic growth after a population surge between 3303 and 3305.
+bio_de: Die People's Rakapila Progressive Party, eine fortschrittliche Fraktion im Rakapila-System, organisierte
+  nach einem Bevölkerungsanstieg zwischen 3303 und 3305 Rohstoffsammelaktionen, um das Wirtschaftswachstum
+  anzukurbeln.
+
 ---
 
 
