@@ -11,8 +11,11 @@ related_entities:
 - explorers-anchorage
 - sagittarius-a
 - beagle-point
-bio: 'Rock Rats is a organization in the Elite Dangerous universe, active from 3305-03-14
-  to 3305-03-14. Frequently linked with Beagle Point, Sagittarius A*, Deep Space Surveys. '
+bio: 'Rock Rats is a organization in the Elite Dangerous universe, active from 3305-03-14 to 3305-03-14.
+  Frequently linked with Beagle Point, Sagittarius A*, Deep Space Surveys. '
+bio_de: Rock Rats ist eine Organisation im Universum von Elite Dangerous und war vom 14.03.3305 bis zum
+  14.03.3305 aktiv. Sie steht häufig in Verbindung mit Beagle Point, Sagittarius A* und Deep Space Surveys.
+
 ---
 
 

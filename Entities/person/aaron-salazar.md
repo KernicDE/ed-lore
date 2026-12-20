@@ -5,10 +5,14 @@ type: person
 first_seen_date: '3305-03-15'
 last_seen_date: '3305-03-15'
 mention_count: 1
-bio: Aaron Salazar was the Chief Financial Officer of Rackham Capital Investments from
-  its inception. He died suddenly of a cardiac arrest at the Ivystone Spa in March 3305.
-  His death created a power vacuum that allowed Taja Gavaris—a former pirate rival of
-  Zachary Rackham—to be installed as his replacement.
+bio: Aaron Salazar was the Chief Financial Officer of Rackham Capital Investments from its inception.
+  He died suddenly of a cardiac arrest at the Ivystone Spa in March 3305. His death created a power vacuum
+  that allowed Taja Gavaris—a former pirate rival of Zachary Rackham—to be installed as his replacement.
+bio_de: Aaron Salazar war von der Gründung an Finanzvorstand von Rackham Capital Investments. Er starb
+  im März 3305 plötzlich an einem Herzstillstand im Ivystone Spa. Sein Tod schuf ein Machtvakuum, in dessen
+  Folge Taja Gavaris – eine ehemalige Piratin und Rivalin von Zachary Rackham – als sein Nachfolger eingesetzt
+  wurde.
+
 ---
 
 

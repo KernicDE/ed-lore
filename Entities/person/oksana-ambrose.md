@@ -5,11 +5,16 @@ type: person
 first_seen_date: '3305-02-09'
 last_seen_date: '3305-03-02'
 mention_count: 4
-bio: Baroness Oksana Ambrose is the head of the Ambrose Foundation, a multi-billion
-  credit noble institution involved in corporate investment and charity work. In February
-  3305 she oversaw the foundation's collapse after its entire fortune was liquidated
-  and transferred to anonymous accounts, and subsequently hired the Wallglass Investigations
-  Agency to locate her missing daughter.
+bio: Baroness Oksana Ambrose is the head of the Ambrose Foundation, a multi-billion credit noble institution
+  involved in corporate investment and charity work. In February 3305 she oversaw the foundation's collapse
+  after its entire fortune was liquidated and transferred to anonymous accounts, and subsequently hired
+  the Wallglass Investigations Agency to locate her missing daughter.
+bio_de: Baronessin Oksana Ambrose ist die Leiterin der Ambrose Foundation, einer adeligen Institution
+  mit einem Vermögen in Höhe von mehreren Milliarden Credits, die sich mit Unternehmensinvestitionen und
+  Wohltätigkeitsarbeit befasst. Im Februar 3305 kam es unter ihrer Leitung zum Zusammenbruch der Stiftung,
+  nachdem ihr gesamtes Vermögen liquidert und auf anonyme Konten übertragen worden war. Anschließend beauftragte
+  sie die Wallglass Investigations Agency damit, ihre vermisste Tochter zu finden.
+
 ---
 
 

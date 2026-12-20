@@ -10,9 +10,13 @@ related_entities:
 - wallglass-investigations-agency
 - jokers-deck
 - diso
-bio: 'A philanthropic research organisation active in early 3305, the Ambrose Foundation
-  became entangled in galactic media coverage alongside Vox Galactica, Wallglass Investigations
-  and the clandestine gambling ring Jokers'' Deck.'
+bio: A philanthropic research organisation active in early 3305, the Ambrose Foundation became entangled
+  in galactic media coverage alongside Vox Galactica, Wallglass Investigations and the clandestine gambling
+  ring Jokers' Deck.
+bio_de: Die Ambrose Foundation, eine philanthropische Forschungsorganisation, die Anfang 3305 aktiv war,
+  geriet neben Vox Galactica, Wallglass Investigations und dem geheimen Glücksspielring Jokers' Deck in
+  die galaktische Medienberichterstattung.
+
 ---
 
 

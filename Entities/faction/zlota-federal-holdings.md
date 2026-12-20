@@ -9,10 +9,14 @@ related_entities:
 - zlota
 - children-of-tothos
 - federal-intelligence-agency
-bio: Zlota Federal Holdings is a corporate entity in the Zlota system with alleged
-  connections to the Children of Tothos cult. In 3304–3305 the FIA discovered that
-  its executives had covertly redirected public funds to finance illegal nuclear weapons
-  research, including the Lucifer Device.
+bio: Zlota Federal Holdings is a corporate entity in the Zlota system with alleged connections to the
+  Children of Tothos cult. In 3304–3305 the FIA discovered that its executives had covertly redirected
+  public funds to finance illegal nuclear weapons research, including the Lucifer Device.
+bio_de: Zlota Federal Holdings ist ein Unternehmen im System Zlota mit angeblichen Verbindungen zur Sekte
+  Children of Tothos. In den Jahren 3304–3305 entdeckte die FIA, dass seine Führungskräfte heimlich öffentliche
+  Gelder umgelenkt hatten, um illegale Kernwaffenforschung zu finanzieren, einschließlich des Lucifer
+  Device.
+
 ---
 
 # Zlota Federal Holdings

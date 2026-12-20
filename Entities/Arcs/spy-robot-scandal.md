@@ -11,18 +11,24 @@ key_entities:
 - cordova-group
 - mars-tribune
 - achilles-corporation
-description: The Federal Times exposes a corporate espionage operation where Mars Tribune
-  owner Kingsley Cordova blackmailed an Achilles Corporation engineer into installing
-  surveillance programs on PA912 household robots belonging to prominent figures in
-  the Sol system.
-summary: A corporate blackmail scheme using hacked household robots to spy on Sol
-  system's elite, exposed by the Federal Times.
+description: The Federal Times exposes a corporate espionage operation where Mars Tribune owner Kingsley
+  Cordova blackmailed an Achilles Corporation engineer into installing surveillance programs on PA912
+  household robots belonging to prominent figures in the Sol system.
+summary: A corporate blackmail scheme using hacked household robots to spy on Sol system's elite, exposed
+  by the Federal Times.
 status: Resolved
-outcome: Achilles Corporation remotely purged the spy software. Kingsley Cordova's
-  scheme was exposed, and the Mars Tribune closed.
+outcome: Achilles Corporation remotely purged the spy software and has since ended its Macrosphere initiative.
+  Kingsley Cordova’s scheme was exposed, and the Mars Tribune closed, bringing the spy-robot scandal to
+  a close.
 phases:
 - 'Phase 1: The Whistleblower (3304-11-15)'
 - 'Phase 2: The Kill Switch (3304-11-22)'
+- Macrosphere Initiative Ends (3305-03-07)
+article_count: 14
+outcome_de: Achilles Corporation hat die Spionagesoftware aus der Ferne vollständig gelöscht und inzwischen
+  ihre Macrosphere-Initiative beendet. Kingsley Cordovas Manöver wurde aufgedeckt, und die Mars Tribune
+  wurde geschlossen, wodurch der Spionageroboter-Skandal zu Ende ging.
+
 ---
 
 
