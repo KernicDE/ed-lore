@@ -11,9 +11,13 @@ related_entities:
 - nova-imperium
 - vitadyne-labs
 - achenar
-bio: 'A social organisation serving the Imperial elite, the Cemiess Imperial Society
-  coordinated lavish supply drives to support Senator Simone Leatrix''s celebrated festivities
-  at her Achenar residence in late 3304.'
+bio: A social organisation serving the Imperial elite, the Cemiess Imperial Society coordinated lavish
+  supply drives to support Senator Simone Leatrix's celebrated festivities at her Achenar residence in
+  late 3304.
+bio_de: Als soziale Organisation im Dienste der imperialen Elite koordinierte die Cemiess Imperial Society
+  gegen Ende des Jahres 3304 aufwendige Versorgungsaktionen, um die berühmten Festlichkeiten von Senatorin
+  Simone Leatrix an ihrem Wohnsitz in Achenar zu unterstützen.
+
 ---
 
 

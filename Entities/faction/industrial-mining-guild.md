@@ -11,10 +11,14 @@ related_entities:
 - interstellar-health-organisation
 - cemiess-imperial-society
 - wally-bei
-bio: Industrial Mining Guild is a organization in the Elite Dangerous universe, active
-  from 3304-12-20 to 3304-12-22. Frequently linked with Cemiess. The Industrial Mining
-  Guild announces new asteroid-mining equipment expected to increase ore and mineral
-  availability.
+bio: Industrial Mining Guild is a organization in the Elite Dangerous universe, active from 3304-12-20
+  to 3304-12-22. Frequently linked with Cemiess. The Industrial Mining Guild announces new asteroid-mining
+  equipment expected to increase ore and mineral availability.
+bio_de: Die Industrial Mining Guild ist eine Organisation im Universum von Elite Dangerous, die vom 20.
+  Dezember 3304 bis zum 22. Dezember 3304 aktiv war. Sie wird häufig mit Cemiess in Verbindung gebracht.
+  Die Industrial Mining Guild kündigt neue Ausrüstung für den Asteroidenbergbau an, die voraussichtlich
+  die Verfügbarkeit von Erz und Mineralien erhöhen wird.
+
 ---
 
 

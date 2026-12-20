@@ -4,12 +4,15 @@ title: Week in Review
 slug: week_in_review
 date: '3304-12-29'
 source: GitHub
-summary: Weekly summary covering Isolde Rochester's appointment as Shadow Vice President,
-  Imperial senators demanding Hadrian Duval's recognition with Chancellor Blaine's
-  dismissal, Pranav Antal's accusation that Vitadyne stole Utopian nanomedicine technology,
-  superpower reactions to Nova Imperium, the Federal Navy's Duradrive order from Herculean
-  Machines, and the conclusion of Senator Leatrix's festive campaigns.
-player_impact: None
+summary: Felicia Winters appoints Isolde Rochester as Federal Shadow Vice President, while Imperial senators
+  supporting Nova Imperium demand recognition for Hadrian Augustus Duval amid Emperor Arissa Lavigny-Duval's
+  silence. Simguru Pranav Antal accuses Vitadyne Labs of stealing Utopian nanomedicine technology, and
+  Alliance and Federal leaders warn of consequences for inter-superpower cooperation and Aegis should
+  Nova Imperium take power. The roundup also covers the Federal Navy's Duradrive computer order from Herculean
+  Machines and the successful conclusion of Senator Simone Leatrix's festive supply campaigns.
+player_impact: Independent pilots can fulfil Herculean Machines' open order for commodities to help supply
+  the Federal Navy's Duradrive shipment. The twin supply campaigns for Senator Simone Leatrix's festivities
+  have already concluded.
 persons:
 - Felicia Winters
 - Isolde Rochester
@@ -33,16 +36,15 @@ groups:
 - Cemiess Imperial Society
 locations: []
 topics:
-- corporate expansion
-- medicine
-- scandal
-- succession
-- trade
 - politics
-modern_impact: This week sees Federal political consolidation, Imperial succession
-  demands reaching the Senate floor, and an international dispute over nanomedicine
-  origins, with superpower tensions rising over Nova Imperium's potential impact on
-  Aegis.
+- succession
+- medicine
+- trade
+modern_impact: 'This roundup sets major lore trajectories for 3305 and beyond: Isolde Rochester''s appointment
+  laid the groundwork for the Rochester family''s growing Federal influence, eventually leading to her
+  becoming Federal President in 3309. Meanwhile, the superpowers directly link Imperial stability to Aegis''s
+  future, and Utopia''s accusation against Vitadyne Labs escalates into a dispute over advanced medical
+  technology.'
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -53,6 +55,135 @@ related_uuids:
 - 33ed0f71-7b49-5f6f-89eb-57bf7adef8d2
 - 770bbc53-d363-5422-91d6-1cb7c812168e
 - bfe64ab3-bf9f-5fb7-b218-e64ac5673997
+entities:
+- name: Felicia Winters
+  type: person
+  role: Federal Shadow President who appoints Isolde Rochester
+- name: Isolde Rochester
+  type: person
+  role: New Federal Shadow Vice President and matriarch of the Rochester family
+- name: Liberal Party
+  type: faction
+  role: Federal political party in which Rochester becomes deputy leader
+- name: Core Dynamics
+  type: faction
+  role: Corporation whose CEO belongs to the Rochester family
+- name: Nova Imperium
+  type: faction
+  role: Imperial isolationist group seeking recognition for Hadrian Duval
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Emperor of the Empire facing criticism for not responding to Nova Imperium
+- name: Hadrian Augustus Duval
+  type: person
+  role: Figurehead of Nova Imperium
+- name: Anders Blaine
+  type: person
+  role: Imperial Chancellor who dismisses Nova Imperium as a fringe organisation
+- name: Pranav Antal
+  type: person
+  role: Simguru of Utopia who demands the return of Utopian nanomedicines
+- name: Utopia
+  type: faction
+  role: Commune claiming original development of the disputed nanomedicines
+- name: Vitadyne Labs
+  type: faction
+  role: Company accused of misappropriating Utopian nanomedicine technology
+- name: Nanomedicines
+  type: technology
+  role: Medical technology at the centre of the dispute between Utopia and Vitadyne Labs
+- name: Edmund Mahon
+  type: person
+  role: Alliance Prime Minister commenting on Imperial unrest
+- name: Zachary Hudson
+  type: person
+  role: Federal President warning of intervention if Aegis contributions cease
+- name: Alliance
+  type: faction
+  role: Superpower concerned about inter-superpower cooperation
+- name: Federation
+  type: faction
+  role: Superpower threatening intervention in the Empire
+- name: Empire
+  type: faction
+  role: Superpower experiencing internal unrest over Nova Imperium and succession demands
+- name: Aegis
+  type: faction
+  role: Initiative whose Imperial funding is tied to Federal intervention threats
+- name: Federal Navy
+  type: faction
+  role: Military branch ordering a large shipment of Duradrive computers
+- name: Herculean Machines
+  type: faction
+  role: Duradrive manufacturer placing an open order for commodities
+- name: Maddox Hurd
+  type: person
+  role: CEO of Herculean Machines
+- name: Duradrive
+  type: technology
+  role: Personal computers requested in bulk by the Federal Navy
+- name: Simone Leatrix
+  type: person
+  role: Imperial Senator whose festive supply campaigns have concluded
+arc_id: null
+title_de: Wochenrückblick
+summary_de: Felicia Winters ernennt Isolde Rochester zur föderalen Schattenvizepräsidentin, während Nova-Imperium-treue
+  imperiale Senatoren angesichts des Schweigens von Kaiserin Arissa Lavigny-Duval die Anerkennung von
+  Hadrian Augustus Duval fordern. Simguru Pranav Antal beschuldigt Vitadyne Labs des Diebstahls utopischer
+  Nanomedizintechnologie, und die Anführer der Allianz und der Föderation warnen vor den Folgen für die
+  Zusammenarbeit zwischen den Supermächten und für Aegis, sollte Nova Imperium an die Macht kommen. Der
+  Rückblick behandelt außerdem die Duradrive-Computerbestellung der Föderalen Marine bei Herculean Machines
+  und den erfolgreichen Abschluss der Versorgungskampagnen für die Festlichkeiten von Senatorin Simone
+  Leatrix.
+player_impact_de: Unabhängige Piloten können die offene Bestellung von Herculean Machines für Handelswaren
+  erfüllen, um die Duradrive-Lieferung der Föderalen Marine zu unterstützen. Die beiden Versorgungskampagnen
+  für die Festlichkeiten von Senatorin Simone Leatrix sind bereits abgeschlossen.
+modern_impact_de: 'Dieser Rückblick legt wichtige Handlungsstränge für 3305 und darüber hinaus fest: Isolde
+  Rochesters Ernennung bereitete den wachsenden föderalen Einfluss der Familie Rochester vor, der schließlich
+  3309 zu ihrer Wahl zur föderalen Präsidentin führte. Unterdessen verknüpfen die Supermächte die innere
+  Stabilität des Imperiums direkt mit der Zukunft von Aegis, und Utopias Anschuldigung gegen Vitadyne
+  Labs eskaliert zu einem Streit über fortschrittliche Medizintechnologie.'
+body_de: 'Hier sind die wichtigsten Geschichten dieser Woche.
+
+
+  Die föderale Schattenpräsidentin Felicia Winters hat Isolde Rochester zur stellvertretenden Leiterin
+  der Liberalpartei der Föderation ernannt. Die neue Schattenvizepräsidentin ist die Matriarchin der einflussreichen
+  Familie Rochester, zu der auch der CEO von Core Dynamics und zwei Offiziere der Föderalen Marine gehören.
+  Vizepräsidentin Rochester erklärte, sie fühle sich geehrt, das Amt anzunehmen.
+
+
+  Imperiale Senatoren, die die isolationistische Gruppierung Nova Imperium unterstützen, haben gefordert,
+  dass Kaiserin Arissa Lavigny-Duval deren Galionsfigur Hadrian Augustus Duval anerkennt. Kanzler Anders
+  Blaine entgegnete, Nova Imperium sei eine Randorganisation ohne jedes Recht, die Politik mitzubestimmen.
+  Die ausbleibende Reaktion der Kaiserin hat zu Schwächevorwürfen geführt, und viele fordern sie zum Rücktritt
+  auf.
+
+
+  In anderen Nachrichten behauptet Simguru Pranav Antal, dass die von Vitadyne Labs entwickelten Nanomedikamente
+  in Wahrheit in Utopia entwickelt wurden. In einer Erklärung erklärte der Simguru, die Nanomedikamente
+  seien nie für den Einsatz außerhalb von Utopia bestimmt gewesen, und forderte ihre sofortige Rückgabe.
+
+
+  Unterdessen haben sich die Anführer der Allianz und der Föderation zum Aufstieg von Nova Imperium geäußert.
+  Der Allianz-Premierminister Edmund Mahon sagte, die das Imperium heimsuchenden Unruhen wären ein Grund
+  zur Sorge, sollten sie die Zusammenarbeit zwischen den Supermächten beeinträchtigen, während der föderale
+  Präsident Zachary Hudson erklärte, die Föderation wäre gezwungen einzugreifen, falls Nova Imperium an
+  die Macht käme und das Imperium seine Beiträge zu Aegis einstellte.
+
+
+  In der Zwischenzeit hat die Föderale Marine eine große Lieferung von Duradrive-Personalcomputern beim
+  Hersteller Herculean Machines angefordert. Maddox Hurd, der CEO des Unternehmens, erklärte, die Anfrage
+  sei ein Beweis für die Zuverlässigkeit des Duradrive. Herculean hat zur Erfüllung dieser Anforderung
+  eine offene Bestellung über verschiedene Handelswaren aufgegeben.
+
+
+  Schließlich haben zwei parallele Initiativen zur Versorgung der Festlichkeiten der imperialen Senatorin
+  Simone Leatrix erfolgreich abgeschlossen. Zum Abschluss der Kampagnen erklärte Senatorin Leatrix, sie
+  hoffe, der Anblick ihres glitzernden Refugiums auf dem Berggipfel werde inmitten der derzeitigen inneren
+  Unruhen als Inspiration dienen.
+
+
+  Und das sind die wichtigsten Geschichten dieser Woche.'
 ---
 
 

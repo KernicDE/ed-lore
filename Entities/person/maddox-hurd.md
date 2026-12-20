@@ -5,12 +5,19 @@ type: person
 first_seen_date: '3304-08-17'
 last_seen_date: '3305-01-03'
 mention_count: 19
-bio: 'Maddox Hurd is a President in Elite Dangerous lore, active from 3304-08-17 to
-  3305-01-03. Affiliated with Herculean Machines, Supratech, Alliance. Notable activities
-  include: Weekly summary covering Maddox Hurd''s criminal connections causing investor
-  flight from Herculean Machines, the announcement of Alliance presidenti...; Weekly
-  summary covering Vanya Driscoll''s analysis of Alliance presidential candidates,
+bio: 'Maddox Hurd is a President in Elite Dangerous lore, active from 3304-08-17 to 3305-01-03. Affiliated
+  with Herculean Machines, Supratech, Alliance. Notable activities include: Weekly summary covering Maddox
+  Hurd''s criminal connections causing investor flight from Herculean Machines, the announcement of Alliance
+  presidenti...; Weekly summary covering Vanya Driscoll''s analysis of Alliance presidential candidates,
   Lloyd Hardacre''s arrest after his robot exposed corporate fr...'
+bio_de: 'Maddox Hurd ist ein Präsident in der Hintergrundgeschichte von Elite Dangerous und war vom 17.08.3304
+  bis zum 03.01.3305 aktiv. Er war mit Herculean Machines, Supratech und der Allianz verbunden. Zu den
+  nennenswerten Aktivitäten zählen: eine wöchentliche Zusammenfassung über Maddox Hurds kriminelle Verbindungen,
+  die zur Investorenflucht aus Herculean Machines führten, sowie die Ankündigung der Präsidentschaftswahlen
+  der Allianz…; eine wöchentliche Zusammenfassung über Vanya Driscolls Analyse der Präsidentschaftskandidaten
+  der Allianz und über Lloyd Hardacres Verhaftung, nachdem sein Roboter Unternehmensbetrug aufgedeckt
+  hatte…'
+
 ---
 
 

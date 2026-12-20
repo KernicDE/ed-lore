@@ -5,13 +5,18 @@ type: person
 first_seen_date: '3304-05-19'
 last_seen_date: '3304-12-22'
 mention_count: 16
-bio: 'Gethin Okonkwo is a Journalist in Elite Dangerous lore, active from 3304-05-19
-  to 3304-12-22. Affiliated with Far God cult, Federal Intelligence Agency, Alliance.
-  Notable activities include: Independent reporter Gethin Okonkwo has highlighted
-  the rise of radical doomsayer cults in the core systems, driven by fears of the
-  Thargoid threat.; Dr Alfred Ulyanov, a leading expert in exotheology, publishes
-  an article on a fringe religion that worships Thargoids as divine messengers of
-  an en...'
+bio: 'Gethin Okonkwo is a Journalist in Elite Dangerous lore, active from 3304-05-19 to 3304-12-22. Affiliated
+  with Far God cult, Federal Intelligence Agency, Alliance. Notable activities include: Independent reporter
+  Gethin Okonkwo has highlighted the rise of radical doomsayer cults in the core systems, driven by fears
+  of the Thargoid threat.; Dr Alfred Ulyanov, a leading expert in exotheology, publishes an article on
+  a fringe religion that worships Thargoids as divine messengers of an en...'
+bio_de: 'Gethin Okonkwo ist ein Journalist im Universum von Elite Dangerous und war vom 19. Mai 3304 bis
+  zum 22. Dezember 3304 aktiv. Er steht in Verbindung mit dem Far-God-Kult, der Federal Intelligence Agency
+  und der Allianz. Zu den bedeutendsten Aktivitäten zählen: Der unabhängige Reporter Gethin Okonkwo hat
+  auf den Aufstieg radikaler Weltuntergangskulte in den Kernsystemen hingewiesen, der von der Furcht vor
+  der Bedrohung durch die Thargoiden angetrieben wird; Dr. Alfred Ulyanov, ein führender Experte für Exotheologie,
+  veröffentlicht einen Artikel über eine Randreligion, die Thargoiden als göttliche Boten eines … verehrt.'
+
 ---
 
 
