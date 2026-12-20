@@ -5,8 +5,12 @@ type: person
 first_seen_date: '3304-12-01'
 last_seen_date: '3304-12-13'
 mention_count: 4
-bio: 'The charismatic leader of Nova Imperium, an isolationist movement that challenged
-  the Empire''s collaborationist policies and nearly succeeded in installing a new monarch.'
+bio: The charismatic leader of Nova Imperium, an isolationist movement that challenged the Empire's collaborationist
+  policies and nearly succeeded in installing a new monarch.
+bio_de: Der charismatische Anführer von Nova Imperium, einer isolationistischen Bewegung, die sich der
+  Kollaborationspolitik des Imperiums entgegenstellte und beinahe erfolgreich darin war, einen neuen Monarchen
+  einzusetzen.
+
 ---
 
 

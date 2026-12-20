@@ -4,13 +4,12 @@ title: Call to Ban Far God Book
 slug: call_to_ban_far_god_book
 date: '3304-12-19'
 source: GitHub
-summary: Disgraced politician Juanita Bishop calls for a forthcoming book about the
-  Far God sect by Dr Alfred Ulyanov and journalist Gethin Okonkwo to be banned, accusing
-  the authors of being alien sympathisers and pro-Thargoid propagandists. Okonkwo
-  responds that Bishop's demand is an attempt to prevent criminal investigation into
-  her activities, noting the book includes first-hand accounts of worshippers attacked
-  by Bishop's followers.
-player_impact: None
+summary: Disgraced politician Juanita Bishop demands a ban on an upcoming book about the Far God sect
+  by Alfred Ulyanov and journalist Gethin Okonkwo, branding the authors alien sympathisers and the book
+  pro-Thargoid propaganda. Okonkwo rejects the accusation, arguing that Bishop wants to suppress the book
+  because it contains first-hand accounts of sect members attacked by her followers and could therefore
+  affect a criminal investigation into her activities.
+player_impact: Not specifically mentioned
 persons:
 - Juanita Bishop
 - Gethin Okonkwo
@@ -19,17 +18,65 @@ groups:
 - Far God cult
 locations: []
 topics:
-- crime
-- investigation
 - religion
+- censorship
+- investigation
 - alien contact
-modern_impact: Bishop's attempt to ban the Far God book highlights ongoing tensions
-  between anti-xeno hardliners and those seeking to understand Thargoid-related religious
-  movements, while raising questions about her own alleged criminal activities.
+modern_impact: The dispute illustrates tensions between anti-xeno hardliners and those seeking to understand
+  Thargoid-related religious movements, while adding to scrutiny of Bishop's alleged activities. It documents
+  the controversy surrounding the book without confirming its eventual publication, a ban or any resulting
+  criminal investigation.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 852906f2-b606-50ea-b4f4-d3bd4af8e4d3
+entities:
+- name: Juanita Bishop
+  type: person
+  role: Disgraced politician calling for the book to be banned; her followers are accused of attacking
+    sect worshippers
+- name: Alfred Ulyanov
+  type: person
+  role: Co-author of the forthcoming book about the Far God sect
+- name: Gethin Okonkwo
+  type: person
+  role: Journalist and co-author who spent months undercover in the Far God sect
+- name: Far God sect
+  type: faction
+  role: Religious movement covered by the book and central to Bishop's accusations
+arc_id: null
+title_de: Aufruf zum Verbot des Buches über den Far-God-Kult
+summary_de: Die desavouierte Politikerin Juanita Bishop verlangt, dass ein demnächst erscheinendes Buch
+  über den Far-God-Kult von Alfred Ulyanov und dem Journalisten Gethin Okonkwo verboten wird. Sie bezeichnet
+  die Autoren als Sympathisanten der Außerirdischen und den Inhalt als pro-Thargoid-Propaganda. Okonkwo
+  weist die Anschuldigungen zurück und erklärt, Bishops Bestreben, die Veröffentlichung zu verhindern,
+  sei ein Versuch, strafrechtliche Ermittlungen gegen sie zu vereiteln, da das Buch Augenzeugenberichte
+  über Angriffe ihrer Gefolgsleute auf Anhänger des Kultes enthalte.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die Auseinandersetzung verdeutlicht die Spannungen zwischen Hardlinern mit einer strikt
+  Anti-Xeno-Haltung und Bemühungen, Thargoid-bezogene religiöse Bewegungen zu verstehen, und wirft zugleich
+  zusätzliches Licht auf die Vorwürfe zu Bishops Aktivitäten. Sie dokumentiert die Kontroverse um das
+  Buch, bestätigt jedoch weder seine spätere Veröffentlichung noch ein Verbot oder eine daraus resultierende
+  strafrechtliche Untersuchung.
+body_de: 'Die desavouierte Politikerin Juanita Bishop hat das Verbot eines demnächst erscheinenden Buches
+  über den Far-God-Kult gefordert:
+
+
+  „Die Autoren, Ulyanov und Okonkwo, sind bekannte Sympathisanten der Außerirdischen. Einer wurde als
+  mutmaßlicher Verräter verhaftet, und der andere hat zugegeben, ein Anhänger des Far-God-Kultes zu sein!“
+
+
+  „Was sie da schreiben, ist nichts anderes als pro-Thargoid-Propaganda. Es ist eine Beleidigung aller
+  mutigen Seelen, die starben, während sie versuchten, uns zu schützen. Die Behörden müssen verhindern,
+  dass dieses Buch unschuldige Menschen mit seinen abstoßenden Ideen vergiftet.“
+
+
+  Der Journalist Gethin Okonkwo, der monatelang verdeckt in der Far-God-Sekte recherchierte, erwiderte:
+
+
+  „Das Buch enthält Augenzeugenberichte über Anhänger des Kultes, die von Bishops Gefolgsleuten angegriffen
+  wurden. Ihr verzweifeltes Bestreben, seine Veröffentlichung zu verhindern, ist nichts anderes als ein
+  Versuch, strafrechtliche Ermittlungen gegen sie zu vereiteln.“'
 ---
 
 
