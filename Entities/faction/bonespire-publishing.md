@@ -11,12 +11,18 @@ related_entities:
 - alliance
 - inra
 - rewired
-bio: 'Bonespire Publishing is a organization active in Elite Dangerous lore from 3304-07-05
-  to 3304-11-17. Frequently associated with Blatrimpe, Procyon, Imperial Herald. Key
-  activities include: Weekly summary covering League of Reparation raids, the Thargoid
-  fifth column theory, Jordan Rochester''s profile, Olav Redcourt''s book tour, the
-  Di...; Celebrated author Olav Redcourt begins a promotional tour visiting over fifty
-  destinations throughout the core systems for his new novel ''Corsair K...'
+bio: 'Bonespire Publishing is a organization active in Elite Dangerous lore from 3304-07-05 to 3304-11-17.
+  Frequently associated with Blatrimpe, Procyon, Imperial Herald. Key activities include: Weekly summary
+  covering League of Reparation raids, the Thargoid fifth column theory, Jordan Rochester''s profile,
+  Olav Redcourt''s book tour, the Di...; Celebrated author Olav Redcourt begins a promotional tour visiting
+  over fifty destinations throughout the core systems for his new novel ''Corsair K...'
+bio_de: 'Bonespire Publishing ist eine Organisation, die in der Spielwelt von Elite Dangerous von 3304-07-05
+  bis 3304-11-17 aktiv war. Häufig in Verbindung gebracht mit Blatrimpe, Procyon, Imperial Herald. Zu
+  den wichtigsten Aktivitäten zählen: Wöchentliche Zusammenfassung zu Überfällen der Liga der Wiedergutmachung,
+  die Theorie der Thargoid-Fünften Kolonne, dem Profil von Jordan Rochester, der Buchtour von Olav Redcourt,
+  dem Di...; Der gefeierte Autor Olav Redcourt beginnt eine Werbetour mit über fünfzig Stationen in den
+  Kernsystemen für seinen neuen Roman ‚Corsair K...‘'
+
 ---
 
 
