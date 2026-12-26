@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-07-05'
 last_seen_date: '3304-11-17'
 mention_count: 8
-bio: 'Olav Redcourt is a Emperor in Elite Dangerous lore, active from 3304-07-05 to
-  3304-11-17. Affiliated with Bonespire Publishing, Alliance. Notable activities include:
-  Weekly summary covering the foiled assassination attempt on Aisling Duval, Riri
-  McAllister being shot during her trial, the FIA investigation into ...; Weekly summary
-  covering the mercenary incursion against Ram Tah''s Phoenix Base in Meene, the FSS
-  suspension of Lieutenant Inspector Ramesh Thorne, ...'
+bio: 'Olav Redcourt is a Emperor in Elite Dangerous lore, active from 3304-07-05 to 3304-11-17. Affiliated
+  with Bonespire Publishing, Alliance. Notable activities include: Weekly summary covering the foiled
+  assassination attempt on Aisling Duval, Riri McAllister being shot during her trial, the FIA investigation
+  into ...; Weekly summary covering the mercenary incursion against Ram Tah''s Phoenix Base in Meene,
+  the FSS suspension of Lieutenant Inspector Ramesh Thorne, ...'
+bio_de: 'Olav Redcourt ist ein Kaiser in der Lore von Elite Dangerous, aktiv vom 3304-07-05 bis zum 3304-11-17.
+  Er ist mit Bonespire Publishing, Allianz, verbunden. Zu seinen bemerkenswerten Aktivitäten zählen: Wöchentliche
+  Zusammenfassung über das vereitelte Attentat auf Aisling Duval, die Erschießung von Riri McAllister
+  während ihres Prozesses, die FIA-Ermittlungen gegen ...; Wöchentliche Zusammenfassung über den Söldereinfall
+  gegen Ram Tahs Phoenix-Basis in Meene, die Suspendierung von Lieutenant Inspector Ramesh Thorne durch
+  den FSS, ...'
+
 ---
 
 

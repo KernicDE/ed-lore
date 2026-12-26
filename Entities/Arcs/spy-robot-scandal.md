@@ -17,22 +17,22 @@ description: The Federal Times exposes a corporate espionage operation where Mar
 summary: A corporate blackmail scheme using hacked household robots to spy on Sol system's elite, exposed
   by the Federal Times.
 status: Resolved
-outcome: The spy-robot scandal concluded with Achilles Corporation remotely purging the espionage software
-  from its robots and discontinuing the Macrosphere Initiative on 29 November 3304. Kingsley Cordova’s
-  surveillance scheme was exposed, forcing the Mars Tribune to close permanently. The initiative’s termination
-  and the newspaper’s shutdown effectively ended the scandal, restoring public trust in robotic products.
+outcome: The spy-robot scandal ended after Achilles Corporation purged its robots’ espionage software
+  on 29 November 3304 and discontinued the Macrosphere Initiative. Kingsley Cordova’s surveillance operation
+  was exposed, the Mars Tribune closed permanently, and public confidence in robotic products was broadly
+  restored.
 phases:
 - 'Phase 1: The Whistleblower (3304-11-15)'
 - 'Phase 2: The Kill Switch (3304-11-22)'
 - Macrosphere Initiative Ends (3305-03-07)
 - Macrosphere Initiative (3305-02-28)
 - Achilles Corp Initiative (3304-11-29)
-article_count: 14
-outcome_de: Der Spionageroboterskandal endete damit, dass die Achilles Corporation die Spionagesoftware
-  aus ihren Robotern per Fernzugriff löschte und das Makrosphären-Initiative am 29. November 3304 einstellte.
-  Kingsley Cordovas Überwachungsprogramm wurde aufgedeckt, wodurch der Mars Tribune dauerhaft geschlossen
-  wurde. Die Einstellung des Projekts und die Schließung der Zeitung beendeten den Skandal und stellten
-  das öffentliche Vertrauen in Robotikprodukte wieder her.
+- Week in Review (3304-11-17)
+article_count: 15
+outcome_de: Der Spionageroboter-Skandal endete, nachdem die Achilles Corporation die Spionagesoftware
+  ihrer Roboter am 29. November 3304 ferngelöscht und die Macrosphere-Initiative eingestellt hatte. Kingsley
+  Cordovas Überwachungsaktion wurde aufgedeckt, die Mars Tribune endgültig geschlossen und das Vertrauen
+  in Roboterprodukte weitgehend wiederhergestellt.
 
 ---
 

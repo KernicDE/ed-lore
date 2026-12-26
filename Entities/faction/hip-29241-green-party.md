@@ -11,8 +11,11 @@ related_entities:
 - felice-dock
 - phoenix-base
 - imperial-internal-security-service
-bio: 'An environmental and humanitarian faction active in late 3304, the HIP 29241
-  Green Party oversaw a successful escape pod recovery operation in the Meene system.'
+bio: An environmental and humanitarian faction active in late 3304, the HIP 29241 Green Party oversaw
+  a successful escape pod recovery operation in the Meene system.
+bio_de: Die HIP 29241 Green Party, eine Umwelt- und humanitäre Fraktion, die Ende 3304 aktiv war, leitete
+  im Meene-System eine erfolgreiche Bergungsoperation zur Bergung von Rettungskapseln.
+
 ---
 
 
