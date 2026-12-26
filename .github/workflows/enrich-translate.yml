@@ -20,6 +20,9 @@ on:
         description: Print live quota data and exit (diagnostics)
         type: boolean
         default: false
+      reasoning_effort:
+        description: Optional reasoning effort (e.g. low / high / max)
+        required: false
 
 permissions:
   contents: write
@@ -44,6 +47,7 @@ jobs:
         id: enrich
         env:
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+          KIMI_REASONING_EFFORT: ${{ inputs.reasoning_effort }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
         run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || 10 }}" ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.quota_debug && '--quota-debug' || '' }}
 
@@ -51,6 +55,7 @@ jobs:
         if: ${{ !inputs.dry_run }}
         env:
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+          KIMI_REASONING_EFFORT: ${{ inputs.reasoning_effort }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
         run: python scripts/llm_followup.py
 

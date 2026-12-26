@@ -247,6 +247,8 @@ def call_kimi(client, prompt):
     }
     if os.environ.get("KIMI_JSON_MODE") == "1":
         payload["response_format"] = {"type": "json_object"}
+    if os.environ.get("KIMI_REASONING_EFFORT"):
+        payload["reasoning_effort"] = os.environ["KIMI_REASONING_EFFORT"]
     response = client.post("/chat/completions", json=payload)
     if response.status_code == 400:
         print(f"API 400 body: {response.text[:500]}")
