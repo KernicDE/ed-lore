@@ -4,13 +4,12 @@ title: Ulyanov Discusses Far God Outposts
 slug: ulyanov_discusses_far_god_outposts
 date: '3304-11-28'
 source: GitHub
-summary: Exotheologian Dr Alfred Ulyanov discusses abandoned Far God outposts discovered
-  in the Etain system. He suggests missing sect members fled to secret outposts and
-  entered suspended animation to await the Far God's arrival. Logs reveal motivations
-  for joining the faith. Evidence indicates both Etain 4a and 4c settlements were
-  attacked, but whether by Thargoids or humans remains unclear. No trace of inhabitants
-  remains.
-player_impact: None
+summary: Exotheologian Dr Alfred Ulyanov comments on abandoned Far God outposts discovered in the Etain
+  system, suggesting that the missing sect members fled to secret settlements and entered suspended animation
+  to await the Far God's arrival. Recovered logs reveal their motivations for joining the faith, while
+  evidence indicates that the settlements on Etain 4a and 4c were attacked, though whether by Thargoids
+  or humans remains unclear, and no trace of the inhabitants has been found.
+player_impact: Not specifically mentioned
 persons:
 - Alfred Ulyanov
 - Gethin Okonkwo
@@ -18,18 +17,66 @@ groups:
 - Far God cult
 locations:
 - Etain
+- Etain 4a
+- Etain 4c
 topics:
 - religion
 - alien contact
 - exploration
-modern_impact: Ulyanov's findings deepen understanding of Far God cult practices and
-  raise troubling questions about the fate of the missing worshippers, contributing
-  to his forthcoming book with Gethin Okonkwo.
+modern_impact: Ulyanov's findings deepen lore understanding of Far God cult practices and the fate of
+  the missing worshippers, feeding into his book project with Gethin Okonkwo and foreshadowing later Far
+  God storyline developments.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 852906f2-b606-50ea-b4f4-d3bd4af8e4d3
 - b4b88706-40ce-55d9-9c91-d7ed32847318
+entities:
+- name: Dr Alfred Ulyanov
+  type: person
+  role: Exotheologian commenting on the discovery
+- name: Gethin Okonkwo
+  type: person
+  role: Co-author of a book on the Far God religion
+- name: Far God sect
+  type: faction
+  role: Religious cult whose abandoned outposts were discovered
+- name: Thargoids
+  type: faction
+  role: Possible attackers of the outposts (unconfirmed)
+arc_id: far-god-cult
+title_de: Ulyanov über Far-God-Außenposten
+summary_de: Der Exotheologe Dr. Alfred Ulyanov äußert sich zu den kürzlich im Etain-System entdeckten
+  verlassenen Far-God-Außenposten. Er vermutet, dass die vermissten Angehörigen der Sekte in geheime Außenposten
+  flohen und in Kälteschlaf gingen, um die Ankunft des Far God abzuwarten. Die geborgenen Logs offenbaren
+  ihre Beweggründe, während Beweise auf Angriffe auf die Siedlungen auf Etain 4a und 4c hindeuten – ob
+  durch Thargoids oder Menschen, bleibt unklar; von den Bewohnern fehlt jede Spur.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Ulyanovs Erkenntnisse vertiefen das Verständnis der Praktiken des Far-God-Kults und
+  des Schicksals der verschwundenen Anhänger. Sie fließen in sein gemeinsam mit Gethin Okonkwo geplantes
+  Buch über die Far-God-Religion ein und weisen auf spätere Entwicklungen der Handlungsstränge um den
+  Kult voraus.
+body_de: 'Der Exotheologe Dr. Alfred Ulyanov hat sich zu den kürzlich im Etain-System entdeckten verlassenen
+  Far-God-Außenposten geäußert:
+
+
+  „Diese faszinierende Entdeckung legt nahe, dass die vermissten Kapitel der Far-God-Sekte weder verhaftet
+  noch getötet wurden, sondern stattdessen in geheime Außenposten flohen, um der Verfolgung zu entgehen."
+
+
+  „Den an den Standorten geborgenen persönlichen Logs zufolge planten die Mitglieder der Sekte, in Kälteschlaf
+  auf das Kommen des Far God zu warten. Die Logs offenbaren zudem überraschende Einzelheiten darüber,
+  was diese Menschen dazu bewog, sich dem Glauben zu widmen."
+
+
+  „Die Beweise deuten darauf hin, dass sowohl die Siedlungen auf Etain 4a als auch auf Etain 4c angegriffen
+  wurden, doch ob von Thargoids oder menschlichen Kräften, ist unklar. Rätselhafterweise ist von den Bewohnern
+  keine Spur geblieben."
+
+
+  „Ich bin den unabhängigen Piloten zu Dank verpflichtet, die diese Standorte entdeckt haben. Diese Informationen
+  werden das Buch, das ich gemeinsam mit Gethin Okonkwo über die Far-God-Religion schreibe, wesentlich
+  bereichern."'
 ---
 
 

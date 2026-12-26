@@ -1,0 +1,34 @@
+---
+id: admiral-frederick-yamamoto
+name: Admiral Frederick Yamamoto
+type: person
+first_seen_date: '3304-11-24'
+last_seen_date: '3304-11-24'
+mention_count: 1
+related_entities:
+- kingsley-cordova
+- li-yong-rui
+- riri-mcallister
+- league-of-reparation
+- president-gibson-kincaid
+---
+
+<!-- AUTO-GENERATED -->
+
+# Admiral Frederick Yamamoto
+
+First mentioned: **3304-11-24**  
+Last mentioned: **3304-11-24**  
+Total mentions: **1**
+
+## Related
+
+- [[Kingsley Cordova]] (2 co-mentions)
+- [[Li Yong-Rui]] (2 co-mentions)
+- [[Riri McAllister]] (1 co-mentions)
+- [[League of Reparation]] (1 co-mentions)
+- [[President Gibson Kincaid]] (1 co-mentions)
+
+## Biography
+
+*[To be enriched]*

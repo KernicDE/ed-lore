@@ -11,10 +11,14 @@ related_entities:
 - sirius-corporation
 - nova-imperium
 - cordova-group
-bio: Olelbis Holdings is a faction based in the Olelbis system, operating out of Polyakov
-  Orbital. In November 3304 the organisation launched a commodity appeal to supply an
-  elaborate social function, placing open orders for rare delicacies and offering rewards
-  to contributing pilots.
+bio: Olelbis Holdings is a faction based in the Olelbis system, operating out of Polyakov Orbital. In
+  November 3304 the organisation launched a commodity appeal to supply an elaborate social function, placing
+  open orders for rare delicacies and offering rewards to contributing pilots.
+bio_de: Olelbis Holdings ist eine Fraktion mit Sitz im System Olelbis, die von Polyakov Orbital aus operiert.
+  Im November 3304 startete die Organisation einen Warenaufruf zur Versorgung einer aufwendigen gesellschaftlichen
+  Veranstaltung, gab offene Bestellungen für seltene Delikatessen auf und bot Belohnungen für beitragende
+  Piloten.
+
 ---
 
 

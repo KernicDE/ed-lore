@@ -17,19 +17,22 @@ description: The Federal Times exposes a corporate espionage operation where Mar
 summary: A corporate blackmail scheme using hacked household robots to spy on Sol system's elite, exposed
   by the Federal Times.
 status: Resolved
-outcome: Achilles Corporation remotely purged the spy software and has since discontinued the Macrosphere
-  Initiative. Kingsley Cordova’s surveillance scheme was exposed, and the Mars Tribune closed. The discontinuation
-  of the initiative and the newspaper’s closure mark the end of the spy-robot scandal.
+outcome: The spy-robot scandal concluded with Achilles Corporation remotely purging the espionage software
+  from its robots and discontinuing the Macrosphere Initiative on 29 November 3304. Kingsley Cordova’s
+  surveillance scheme was exposed, forcing the Mars Tribune to close permanently. The initiative’s termination
+  and the newspaper’s shutdown effectively ended the scandal, restoring public trust in robotic products.
 phases:
 - 'Phase 1: The Whistleblower (3304-11-15)'
 - 'Phase 2: The Kill Switch (3304-11-22)'
 - Macrosphere Initiative Ends (3305-03-07)
 - Macrosphere Initiative (3305-02-28)
+- Achilles Corp Initiative (3304-11-29)
 article_count: 14
-outcome_de: Die Achilles Corporation entfernte die Spionagesoftware aus der Ferne und stellte anschließend
-  die Macrosphere-Initiative ein. Kingsley Cordovas Überwachungsmachenschaften wurden aufgedeckt, und
-  die Mars Tribune wurde geschlossen. Die Einstellung der Initiative und die Schließung der Zeitung markieren
-  das Ende des Spionageroboter-Skandals.
+outcome_de: Der Spionageroboterskandal endete damit, dass die Achilles Corporation die Spionagesoftware
+  aus ihren Robotern per Fernzugriff löschte und das Makrosphären-Initiative am 29. November 3304 einstellte.
+  Kingsley Cordovas Überwachungsprogramm wurde aufgedeckt, wodurch der Mars Tribune dauerhaft geschlossen
+  wurde. Die Einstellung des Projekts und die Schließung der Zeitung beendeten den Skandal und stellten
+  das öffentliche Vertrauen in Robotikprodukte wieder her.
 
 ---
 

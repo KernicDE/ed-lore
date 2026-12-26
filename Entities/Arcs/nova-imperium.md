@@ -4,7 +4,7 @@ name: Nova Imperium Crisis
 type: arc
 start_date: '3304-12-18'
 end_date: null
-article_count: 25
+article_count: 27
 key_entities:
 - Kaeso Mordanticus
 - Hadrian Duval
@@ -40,6 +40,8 @@ phases:
 - Hadrian Duval Addresses the Empire (3304-12-13)
 - Nova Imperium Unveils Figurehead (3304-12-07)
 - Senators Support Nova Imperium (3304-12-01)
+- Week in Review (3304-11-24)
+- Nova Imperium Demands New Emperor (3304-11-24)
 summary: The Nova Imperium uprising—an isolationist faction that challenged Emperor Arissa Lavigny-Duval's
   authority, demanded Hadrian Duval's ascension, and was crushed through military defeat followed by mass
   executions in the Imperial Senate.
@@ -48,16 +50,16 @@ summary_de: Der Aufstand der Nova Imperium, eine isolationistische Fraktion, die
   militärische Niederlage und anschließende Massenexekutionen im Imperiumssenat niedergeschlagen.
 status: Resolved
 outcome: Nova Imperium, a hardline Imperial splinter group, failed in its bid to overthrow Emperor Arissa
-  Lavigny-Duval. Its uprising collapsed at Paresa, ending both Federal and Imperial military campaigns.
+  Lavigny-Duval. Its uprising collapsed at Paresa, ending the Federal and Imperial military campaigns.
   Imperator Mordanticus was captured by Senator Patreus and executed before the Senate. Hadrian Duval
   survived, assumed the title of Imperator, and was politically accommodated through the Pact of Paresa
   and his marriage to Princess Aisling Duval, who remains in contact with him.
-outcome_de: Nova Imperium, eine radikale imperiale Splittergruppe, scheiterte mit dem Versuch, Kaiserin
-  Arissa Lavigny-Duval zu stürzen. Der Aufstand brach in Paresa zusammen und beendete sowohl die föderalen
-  als auch die imperialen Militäreinsätze. Imperator Mordanticus wurde von Senator Patreus gefangen genommen
+outcome_de: Nova Imperium, eine radikale Splittergruppe des Imperiums, scheiterte bei dem Versuch, Kaiserin
+  Arissa Lavigny-Duval zu stürzen. Der Aufstand brach in Paresa zusammen und beendete die Militäroperationen
+  der Föderation und des Imperiums. Imperator Mordanticus wurde von Senator Patreus gefangen genommen
   und vor dem Senat hingerichtet. Hadrian Duval überlebte, übernahm den Titel des Imperators und wurde
-  durch den Pakt von Paresa sowie seine Heirat mit Prinzessin Aisling Duval politisch integriert, die
-  weiterhin mit ihm in Kontakt steht.
+  durch den Pakt von Paresa sowie seine Heirat mit Prinzessin Aisling Duval politisch eingebunden; mit
+  ihr steht er weiterhin in Kontakt.
 significance: high
 
 ---

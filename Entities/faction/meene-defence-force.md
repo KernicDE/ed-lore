@@ -11,12 +11,18 @@ related_entities:
 - sirius-corporation
 - mars
 - federal-security-service
-bio: 'Meene Defence Force is a organization active in Elite Dangerous lore from 3304-10-19
-  to 3304-11-30. Frequently associated with Meene, Phoenix Base, Ram Tah. Key activities
-  include: Weekly summary covering Gibson Kincaid''s re-election as Alliance President,
-  the foiled raid on Ram Tah''s Phoenix Base, the FSS targeting The Mars T...; Weekly
-  summary covering the mercenary incursion against Ram Tah''s Phoenix Base in Meene,
-  the FSS suspension of Lieutenant Inspector Ramesh Thorne, ...'
+bio: 'Meene Defence Force is a organization active in Elite Dangerous lore from 3304-10-19 to 3304-11-30.
+  Frequently associated with Meene, Phoenix Base, Ram Tah. Key activities include: Weekly summary covering
+  Gibson Kincaid''s re-election as Alliance President, the foiled raid on Ram Tah''s Phoenix Base, the
+  FSS targeting The Mars T...; Weekly summary covering the mercenary incursion against Ram Tah''s Phoenix
+  Base in Meene, the FSS suspension of Lieutenant Inspector Ramesh Thorne, ...'
+bio_de: 'Meene Defence Force ist eine Organisation, die im Hintergrund von Elite Dangerous von 3304-10-19
+  bis 3304-11-30 aktiv war. Sie wird häufig mit Meene, Phoenix Base und Ram Tah in Verbindung gebracht.
+  Zu den wichtigsten Aktivitäten zählen: Wöchentliche Zusammenfassung zur Wiederwahl von Gibson Kincaid
+  als Präsident der Allianz, zum vereitelten Überfall auf Ram Tahs Phoenix Base, zur Zielausrichtung des
+  FSS auf The Mars T...; Wöchentliche Zusammenfassung über den Söldnereinfall gegen Ram Tahs Phoenix Base
+  in Meene, zur Suspendierung von Leutnant Inspektor Ramesh Thorne durch den FSS, ...'
+
 ---
 
 

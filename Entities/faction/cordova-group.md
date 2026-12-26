@@ -11,12 +11,19 @@ related_entities:
 - federal-security-service
 - meene
 - federal-times
-bio: 'Cordova Group is a organization active in Elite Dangerous lore from 3304-09-06
-  to 3304-11-24. Frequently associated with Mars, Mars Tribune, Federal Security Service.
-  Key activities include: Weekly summary covering Gibson Kincaid''s re-election as
-  Alliance President, the foiled raid on Ram Tah''s Phoenix Base, the FSS targeting
-  The Mars T...; Weekly summary covering the Alliance Assembly''s decision to create
-  the Office of the Alliance President without executive powers, Sirius Corporatio...'
+bio: 'Cordova Group is a organization active in Elite Dangerous lore from 3304-09-06 to 3304-11-24. Frequently
+  associated with Mars, Mars Tribune, Federal Security Service. Key activities include: Weekly summary
+  covering Gibson Kincaid''s re-election as Alliance President, the foiled raid on Ram Tah''s Phoenix
+  Base, the FSS targeting The Mars T...; Weekly summary covering the Alliance Assembly''s decision to
+  create the Office of the Alliance President without executive powers, Sirius Corporatio...'
+bio_de: 'Cordova Group ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous vom
+  06.09.3304 bis zum 24.11.3304 aktiv war. Sie wird häufig mit Mars, Mars Tribune und dem Federal Security
+  Service in Verbindung gebracht. Zu den wichtigsten Aktivitäten zählen: eine Wochenzusammenfassung zur
+  Wiederwahl von Gibson Kincaid zum Präsidenten der Allianz, zum vereitelten Überfall auf Ram Tahs Phoenix
+  Base und zur Zielsetzung des FSS gegen The Mars T...; eine Wochenzusammenfassung zur Entscheidung der
+  Allianzversammlung, ein Amt des Präsidenten der Allianz ohne exekutive Befugnisse zu schaffen, Sirius
+  Corporatio...'
+
 ---
 
 
