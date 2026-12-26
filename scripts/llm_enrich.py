@@ -238,11 +238,28 @@ def apply_fields(path, fields):
     yaml.safe_load(path.read_text(encoding="utf-8").split("\n---")[0])
 
 
+def fetch_quota(client):
+    """Live quota from the Kimi Code API: per-window used/limit/resetTime."""
+    response = client.get("/usages")
+    response.raise_for_status()
+    return response.json()
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--max-articles", type=int, default=10)
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--quota-debug", action="store_true", help="print live /usages data and exit")
     args = parser.parse_args()
+
+    if args.quota_debug:
+        with httpx.Client(
+            base_url=os.environ.get("KIMI_BASE_URL", "https://api.kimi.ai/coding/v1"),
+            headers={"Authorization": f"Bearer {os.environ['KIMI_API_KEY']}"},
+            timeout=30,
+        ) as client:
+            print(json.dumps(fetch_quota(client), indent=2))
+        return
 
     candidates = find_candidates(args.max_articles)
     print(f"{len(candidates)} article(s) selected (cap {args.max_articles})")

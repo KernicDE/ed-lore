@@ -16,6 +16,10 @@ on:
         description: Only list what would be processed
         type: boolean
         default: false
+      quota_debug:
+        description: Print live quota data and exit (diagnostics)
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -43,7 +47,7 @@ jobs:
           KIMI_TOKEN_BUDGET_5H: ${{ secrets.KIMI_TOKEN_BUDGET_5H }}
           KIMI_TOKEN_BUDGET_WEEK: ${{ secrets.KIMI_TOKEN_BUDGET_WEEK }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
-        run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || 10 }}" ${{ inputs.dry_run && '--dry-run' || '' }}
+        run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || 10 }}" ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.quota_debug && '--quota-debug' || '' }}
 
       - name: Entities and arcs follow-up
         if: ${{ !inputs.dry_run }}
