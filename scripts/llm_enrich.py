@@ -133,12 +133,28 @@ def record_usage(tokens):
     USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
 
 
+def last_weekly_reset(now):
+    """Weekly quota reset: Thursday 09:03 Europe/Berlin (as shown by ai-usage)."""
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    dt = datetime.fromtimestamp(now, ZoneInfo("Europe/Berlin"))
+    days = (dt.weekday() - 3) % 7  # Thursday = weekday 3
+    reset = (dt - timedelta(days=days)).replace(hour=9, minute=3, second=0, microsecond=0)
+    if reset > dt:
+        reset -= timedelta(days=7)
+    return reset.timestamp()
+
+
 def budget_exceeded():
-    """True when >50% of the configured 5h or weekly token budget is used."""
+    """True when >50% of the configured 5h or weekly token budget is used.
+
+    The weekly counter restarts at the real quota reset (Thursday 09:03 local),
+    not on a rolling window - so a reset always frees the budget again.
+    """
     now = time.time()
     requests = load_usage()["requests"]
     used_5h = sum(r["tokens"] for r in requests if r["ts"] > now - 5 * 3600)
-    used_week = sum(r["tokens"] for r in requests if r["ts"] > now - 7 * 86400)
+    used_week = sum(r["tokens"] for r in requests if r["ts"] > last_weekly_reset(now))
     budget_5h = int(os.environ.get("KIMI_TOKEN_BUDGET_5H") or "500000")
     budget_week = int(os.environ.get("KIMI_TOKEN_BUDGET_WEEK") or "2000000")
     if used_5h > 0.5 * budget_5h:
