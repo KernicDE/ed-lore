@@ -4,7 +4,7 @@ name: Children of Tothos Crisis
 type: arc
 start_date: null
 end_date: null
-article_count: 6
+article_count: 7
 key_entities: []
 description: A March–April 3305 standoff at Archambault Terminal, where Barnabas Cole's Children of Tothos
   threatened to destroy the starport with the stolen nuclear weapon known as the Lucifer Device. Forced
@@ -21,6 +21,7 @@ phases:
 - Cult Obtains Nuclear Weapon (3305-03-01)
 - Nuclear Weapon Stolen (3305-02-16)
 - Children of Tothos Initiative Concludes (3304-12-13)
+- Cult Requests Rare Commodities (3304-12-06)
 summary: Cole announced that sacrifices had begun and demanded that recruits kill a sibling for admission.
   Federal authorities, unable to ensure a safe negotiated release, turned to covert infiltration while
   millions remained at risk.
@@ -28,15 +29,16 @@ summary_de: Cole verkündete den Beginn der Opferungen und verlangte von Rekrute
   Da die föderalen Behörden keine sichere Befreiung durch Verhandlungen gewährleisten konnten, setzten
   sie auf verdeckte Infiltration, während Millionen Menschen weiterhin in Gefahr waren.
 status: Ongoing
-outcome: 'The Children of Tothos Initiative has concluded, but the crisis remains unresolved: Archambault
-  Terminal is intact and Federal Intelligence Agency operatives prevented the Lucifer Device’s detonation,
-  yet the cult remains active, continues performing sacrifices and stole a nuclear weapon on 16 February
-  3305. With its members still at large and the weapon in its possession, the nuclear threat persists.'
-outcome_de: 'Die Children-of-Tothos-Initiative ist abgeschlossen, doch die Krise bleibt ungelöst: Das
-  Archambault-Terminal ist intakt, und Agenten der Federal Intelligence Agency haben die Zündung des Lucifer-Geräts
-  verhindert; der Kult ist jedoch weiterhin aktiv, führt weiterhin Opferungen durch und stahl am 16. Februar
-  3305 eine Atomwaffe. Da seine Mitglieder weiterhin auf freiem Fuß sind und sich die Waffe in seinem
-  Besitz befindet, besteht die nukleare Bedrohung fort.'
+outcome: 'The Children of Tothos Initiative has ended without resolution. Archambault Terminal remains
+  intact, and Federal Intelligence Agency operatives stopped the Lucifer Device from detonating, but the
+  cult persists: on 16 February 3305 it stole a nuclear weapon, members remain at large, and sacrifices
+  continue. Its earlier appeal for rare commodities on 6 December 3304 preceded further escalation, leaving
+  the nuclear threat unresolved.'
+outcome_de: 'Die „Children of Tothos Initiative“ ist ohne Auflösung beendet. Archambault Terminal bleibt
+  intakt, und Agenten der Federal Intelligence Agency verhinderten die Detonation der „Lucifer Device“,
+  doch der Kult besteht fort: Am 16. Februar 3305 stahl er eine Kernwaffe, Mitglieder sind weiterhin flüchtig,
+  und Opferungen dauern an. Die frühere Bitte um seltene Waren vom 6. Dezember 3304 ging der weiteren
+  Eskalation voraus; die nukleare Bedrohung bleibt ungelöst.'
 significance: medium
 
 ---

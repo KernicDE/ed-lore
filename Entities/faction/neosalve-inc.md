@@ -11,10 +11,15 @@ related_entities:
 - interstellar-health-organisation
 - vandermeer-corporation
 - vitadyne-labs
-bio: Neosalve Inc. is a organization in the Elite Dangerous universe, active from
-  3304-12-05 to 3304-12-08. Frequently linked with Neomedical Industries, Allied Medical
-  Industries, Vandermeer Corporation. Allied Medical Industries and Neosalve Inc.
-  Weekly summary covering the merger of Allied Medical Industries and Neosalve Inc.
+bio: Neosalve Inc. is a organization in the Elite Dangerous universe, active from 3304-12-05 to 3304-12-08.
+  Frequently linked with Neomedical Industries, Allied Medical Industries, Vandermeer Corporation. Allied
+  Medical Industries and Neosalve Inc. Weekly summary covering the merger of Allied Medical Industries
+  and Neosalve Inc.
+bio_de: Neosalve Inc. ist eine Organisation im Elite-Dangerous-Universum, die vom 05.12.3304 bis zum 08.12.3304
+  aktiv war. Häufig in Verbindung gebracht mit Neomedical Industries, Allied Medical Industries und Vandermeer
+  Corporation. Allied Medical Industries und Neosalve Inc. Wöchentliche Zusammenfassung zur Fusion von
+  Allied Medical Industries und Neosalve Inc.
+
 ---
 
 

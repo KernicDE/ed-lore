@@ -4,7 +4,7 @@ name: Nova Imperium Crisis
 type: arc
 start_date: '3304-12-18'
 end_date: null
-article_count: 23
+article_count: 25
 key_entities:
 - Kaeso Mordanticus
 - Hadrian Duval
@@ -38,6 +38,8 @@ phases:
 - Alliance and Federation React to Nova Imperium (3304-12-29)
 - Aisling Duval Rejects Nova Imperium (3304-12-21)
 - Hadrian Duval Addresses the Empire (3304-12-13)
+- Nova Imperium Unveils Figurehead (3304-12-07)
+- Senators Support Nova Imperium (3304-12-01)
 summary: The Nova Imperium uprising—an isolationist faction that challenged Emperor Arissa Lavigny-Duval's
   authority, demanded Hadrian Duval's ascension, and was crushed through military defeat followed by mass
   executions in the Imperial Senate.
@@ -45,17 +47,17 @@ summary_de: Der Aufstand der Nova Imperium, eine isolationistische Fraktion, die
   Arissa Lavigny-Duval in Frage stellte und Hadrian Duvals Thronbesteigung forderte, wurde durch eine
   militärische Niederlage und anschließende Massenexekutionen im Imperiumssenat niedergeschlagen.
 status: Resolved
-outcome: Nova Imperium remains defeated after its attempt to overthrow Emperor Arissa Lavigny-Duval ended
-  at Paresa, closing the Federal and Imperial campaigns. Imperator Mordanticus, captured by Senator Patreus,
-  was executed before the Senate. Hadrian Duval survived and became Imperator; confirmation of the Pact
-  of Paresa and his marriage to Princess Aisling Duval left him politically accommodated rather than sidelined.
-  Aisling’s contact with Hadrian on 5 April 3305 remains the latest development.
-outcome_de: Nova Imperium bleibt besiegt. Der Versuch, Kaiserin Arissa Lavigny-Duval zu stürzen, endete
-  bei Paresa und beendete die föderalen und imperialen Kampagnen. Imperator Mordanticus wurde nach seiner
-  Gefangennahme durch Senator Patreus vor dem Senat hingerichtet. Hadrian Duval überlebte und wurde Imperator;
-  die Bestätigung des Paktes von Paresa und seine Ehe mit Prinzessin Aisling Duval sorgten dafür, dass
-  er politisch integriert wurde statt an den Rand gedrängt zu werden. Aislings Kontakt zu Hadrian am 5.
-  April 3305 bleibt die jüngste Entwicklung.
+outcome: Nova Imperium, a hardline Imperial splinter group, failed in its bid to overthrow Emperor Arissa
+  Lavigny-Duval. Its uprising collapsed at Paresa, ending both Federal and Imperial military campaigns.
+  Imperator Mordanticus was captured by Senator Patreus and executed before the Senate. Hadrian Duval
+  survived, assumed the title of Imperator, and was politically accommodated through the Pact of Paresa
+  and his marriage to Princess Aisling Duval, who remains in contact with him.
+outcome_de: Nova Imperium, eine radikale imperiale Splittergruppe, scheiterte mit dem Versuch, Kaiserin
+  Arissa Lavigny-Duval zu stürzen. Der Aufstand brach in Paresa zusammen und beendete sowohl die föderalen
+  als auch die imperialen Militäreinsätze. Imperator Mordanticus wurde von Senator Patreus gefangen genommen
+  und vor dem Senat hingerichtet. Hadrian Duval überlebte, übernahm den Titel des Imperators und wurde
+  durch den Pakt von Paresa sowie seine Heirat mit Prinzessin Aisling Duval politisch integriert, die
+  weiterhin mit ihm in Kontakt steht.
 significance: high
 
 ---

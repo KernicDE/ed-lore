@@ -4,13 +4,11 @@ title: Thargoid Sensor Disruption Neutralised
 slug: thargoid_sensor_disruption_neutralised
 date: '3304-11-29'
 source: GitHub
-summary: Aegis announces a breakthrough neutralising the disruptive effects of Thargoid
-  Sensors on starports. Senior engineer Henrik de Lacerda explains that new meta-alloy
-  application procedures require only extremely small quantities to shield systems
-  from disruption. Arrangements are made to ship meta-alloys to all affected stations,
-  with the goal of making every starport immune to Thargoid Sensor-related interference.
-player_impact: Starports previously crippled by Thargoid Sensor disruption will be
-  restored to functionality as meta-alloys are distributed.
+summary: Aegis announces that new application procedures for meta-alloys neutralise the disruptive effects
+  of Thargoid Sensors on starports. Extremely small quantities now suffice to shield station systems,
+  ending what was dubbed 'the technological plague'. Meta-alloys are being shipped to all affected stations
+  to restore them to full functionality.
+player_impact: Not specifically mentioned
 persons:
 - Henrik de Lacerda
 groups:
@@ -21,9 +19,11 @@ topics:
 - alien contact
 - engineering
 - research
-modern_impact: The meta-alloy breakthrough permanently ends the 'technological plague'
-  that crippled starports, representing a major defensive victory against Thargoid
-  environmental warfare.
+- thargoids
+modern_impact: The meta-alloy breakthrough permanently ended the 'technological plague' that crippled
+  starports, removing a persistent operational hazard and marking a major defensive success against Thargoid
+  environmental warfare. It cemented meta-alloys as a vital strategic resource and laid groundwork for
+  later Thargoid countermeasure technologies.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -32,6 +32,55 @@ related_uuids:
 - 022febc0-0bac-50a9-ab0b-92002fcb91eb
 - 5ce245a3-6cab-529d-81eb-e7015b0bbe28
 - 81f3d1a2-6bbd-56ce-a765-7dc6339eef3c
+entities:
+- name: Aegis
+  type: faction
+  role: Organization announcing the breakthrough against Thargoid Sensor disruption
+- name: Aegis Research
+  type: faction
+  role: Aegis division whose senior engineer presented the findings
+- name: Henrik de Lacerda
+  type: person
+  role: Senior engineer at Aegis Research explaining the meta-alloy application procedures
+- name: Thargoid Sensor
+  type: technology
+  role: Thargoid device whose disruptive effects on starports were neutralised
+- name: Meta-Alloys
+  type: technology
+  role: Material now applied in minimal quantities to shield station systems from sensor disruption
+- name: Thargoid
+  type: faction
+  role: Origin of the Sensors causing the 'technological plague'
+arc_id: barnacle-meta-alloy
+title_de: Thargoid-Sensor-Störung neutralisiert
+summary_de: Aegis gab bekannt, dass neue Anwendungsverfahren für Meta-Legierungen die störenden Auswirkungen
+  von Thargoid-Sensoren auf Sternenhäfen neutralisieren. Extrem geringe Mengen genügen nun, um Stationssysteme
+  zu schützen, womit das sogenannte ‚technologische Leiden' beendet ist. Meta-Legierungen werden in alle
+  betroffenen Stationen geliefert, um sie wieder voll funktionsfähig zu machen.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Durchbruch mit den Meta-Legierungen beendete dauerhaft das ‚technologische Leiden',
+  das Sternenhäfen lahmgelegt hatte, beseitigte eine ständige operative Gefahr und stellt einen wichtigen
+  Verteidigungserfolg gegen die Umweltkriegsführung der Thargoids dar. Er festigte den Status der Meta-Legierungen
+  als strategisch lebenswichtige Ressource und legte den Grundstein für spätere Thargoid-Gegenmaßnahmen.
+body_de: 'Aegis gab einen Durchbruch bekannt, mit dem die störenden Auswirkungen von Thargoid-Sensoren
+  auf Sternenhäfen faktisch neutralisiert wurden.
+
+
+  Henrik de Lacerda, leitender Ingenieur bei Aegis Research, sagte den Medien:
+
+
+  „Wie wir wissen, können Thargoid-Sensoren Sternenhäfen wochen- oder monatelang lahmlegen. Jüngste Fortschritte
+  in unserer Erforschung von Meta-Legierungen führten jedoch zu einer wirksamen Heilung dessen, was einst
+  das ‚technologische Leiden'' genannt wurde."
+
+
+  „Neue Verfahren bei der Anwendung von Meta-Legierungen bedeuten, dass nun extrem geringe Mengen ausreichen,
+  um Systeme vor Störungen zu schützen."
+
+
+  „Nach diesem Durchbruch haben wir Maßnahmen getroffen, um Meta-Legierungen an alle betroffenen Stationen
+  zu liefern und sie wieder in Betrieb zu nehmen. Es wird nicht lange dauern, bis jeder Sternenhafen im
+  bekannten Raum gegen störende Interferenzen durch Thargoid-Sensoren immun ist."'
 ---
 
 
