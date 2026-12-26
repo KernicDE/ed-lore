@@ -11,11 +11,17 @@ related_entities:
 - galactic-interfaith-commune
 - federal-navy
 - cobra-wing
-bio: 'Church of Eternal Void is a religious active in Elite Dangerous lore from 3304-07-12
-  to 3304-10-10. Frequently associated with Far God cult. Key activities include:
-  The Church of Eternal Void, which worships the Guardians, declares war on the Far
-  God cult.; Weekly summary covering Admiral Varma''s arrest, the Church of Eternal
-  Void declaring war on the Far God cult, Aisling Duval''s wedding date announce...'
+bio: 'Church of Eternal Void is a religious active in Elite Dangerous lore from 3304-07-12 to 3304-10-10.
+  Frequently associated with Far God cult. Key activities include: The Church of Eternal Void, which worships
+  the Guardians, declares war on the Far God cult.; Weekly summary covering Admiral Varma''s arrest, the
+  Church of Eternal Void declaring war on the Far God cult, Aisling Duval''s wedding date announce...'
+bio_de: 'Die Kirche der Ewigen Leere ist eine religiöse Organisation, die in der Hintergrundgeschichte
+  von Elite Dangerous vom 12.07.3304 bis zum 10.10.3304 aktiv war. Sie wird häufig mit dem Fernen-Gott-Kult
+  in Verbindung gebracht. Zu den wichtigsten Aktivitäten gehören: Die Kirche der Ewigen Leere, die die
+  Hüter verehrt, erklärt dem Fernen-Gott-Kult den Krieg.; Wöchentliche Zusammenfassung mit Berichten über
+  die Verhaftung von Admiral Varma, die Kriegserklärung der Kirche der Ewigen Leere gegen den Fernen-Gott-Kult,
+  die Ankündigung des Hochzeitsdatums von Aisling Duval usw. ...'
+
 ---
 
 

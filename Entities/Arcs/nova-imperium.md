@@ -4,7 +4,7 @@ name: Nova Imperium Crisis
 type: arc
 start_date: '3304-12-18'
 end_date: null
-article_count: 30
+article_count: 31
 key_entities:
 - Kaeso Mordanticus
 - Hadrian Duval
@@ -45,6 +45,7 @@ phases:
 - Report on Nova Imperium Leaked (3304-11-14)
 - Week in Review (3304-11-03)
 - A Warning from the Imperator (3304-11-09)
+- The Rise of Nova Imperium (3304-11-01)
 summary: The Nova Imperium uprising—an isolationist faction that challenged Emperor Arissa Lavigny-Duval's
   authority, demanded Hadrian Duval's ascension, and was crushed through military defeat followed by mass
   executions in the Imperial Senate.
@@ -52,14 +53,14 @@ summary_de: Der Aufstand der Nova Imperium, eine isolationistische Fraktion, die
   Arissa Lavigny-Duval in Frage stellte und Hadrian Duvals Thronbesteigung forderte, wurde durch eine
   militärische Niederlage und anschließende Massenexekutionen im Imperiumssenat niedergeschlagen.
 status: Resolved
-outcome: The Nova Imperium Crisis is resolved. Imperator Hadrian Duval, having survived the failed uprising
-  and Mordanticus's execution, now leads the organisation as a legitimatised Imperial power under the
-  Pact of Paresa. His marriage to Princess Aisling Duval secured his integration into the Empire; the
+outcome: The Nova Imperium Crisis has been resolved. Imperator Hadrian Duval survived the failed uprising
+  and the execution of Mordanticus. Through the Pact of Paresa, Nova Imperium became a legitimatised Imperial
+  power. Hadrian's marriage to Princess Aisling Duval secured his integration into the Empire, and the
   two maintain regular contact.
-outcome_de: Die Nova-Imperium-Krise ist beigelegt. Imperator Hadrian Duval, der den gescheiterten Aufstand
-  und die Hinrichtung Mordanticus' überlebte, führt die Organisation nun als legitimierte kaiserliche
-  Macht im Rahmen des Pakts von Paresa. Seine Heirat mit Prinzessin Aisling Duval sicherte seine Eingliederung
-  in das Imperium; die beiden stehen in regelmäßigem Kontakt.
+outcome_de: Die Krise von Nova Imperium ist gelöst. Imperator Hadrian Duval überlebte den gescheiterten
+  Aufstand und die Hinrichtung Mordanticus'. Durch den Pakt von Paresa wurde Nova Imperium zu einer legitimierten
+  imperialen Macht. Hadrians Heirat mit Prinzessin Aisling Duval sicherte seine Integration in das Imperium;
+  die beiden halten regelmäßig Kontakt.
 significance: high
 
 ---

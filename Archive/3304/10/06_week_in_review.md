@@ -4,12 +4,12 @@ title: Week in Review
 slug: week_in_review
 date: '3304-10-06'
 source: GitHub
-summary: Weekly summary covering Fazia Silva's murder during the Alliance presidential
-  race, Herculean Machines' dominant performance at the Rackham Ultratech Expo, the
-  discovery of more surveillance robots by the FSS, Juanita Bishop's failed congressional
-  bid, Broadcast Cobra's megaship construction appeal, and the successful Oktoberfest
-  supply campaign in Bhagui.
-player_impact: None
+summary: Weekly review covering the assassination of Alliance presidential candidate Fazia Silva, Herculean
+  Machines' triumph at the Rackham Ultratech Expo, further discoveries of Achilles Corporation surveillance
+  robots, Juanita Bishop's failed congressional bid, Broadcast Cobra's megaship construction appeal in
+  HIP 16038, and the successful Oktoberfest supply campaign in Bhagui.
+player_impact: Independent pilots can deliver construction materials for Broadcast Cobra's megaship in
+  HIP 16038 and deliver/protect commodity shipments to Leavitt Port in Bhagui.
 persons:
 - Edmund Mahon
 - Fazia Silva
@@ -30,20 +30,17 @@ groups:
 - Broadcast Cobra
 - Mould Federal Mining Incorporated
 locations:
+- HIP 16038
 - Bhagui
-- Hume Orbital
 topics:
-- construction
-- corporate expansion
-- festival
-- investigation
-- crime
 - politics
-- trade
-arc_id: null
-modern_impact: This week sees a seismic political assassination, major corporate competition
-  outcomes, and growing revelations about surveillance technology abuses across the
-  Federation.
+- crime
+- corporate expansion
+- construction
+arc_id: kincaid-power-grab
+modern_impact: 'This week marks a turning point: a political assassination reshapes the Alliance presidential
+  race, while the widening Achilles Corporation spy-robot scandal exposes systemic surveillance abuses
+  across the Federation.'
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -54,6 +51,108 @@ related_uuids:
 - af8f68f5-e131-5d4a-84de-c33d74e80132
 - cb43ac64-4aa0-5364-afed-ce8b91a31052
 - bfe64ab3-bf9f-5fb7-b218-e64ac5673997
+entities:
+- name: Fazia Silva
+  type: person
+  role: Assassinated candidate in the Alliance presidential race
+- name: Edmund Mahon
+  type: person
+  role: Prime Minister of the Alliance, offered condolences
+- name: Gibson Kincaid
+  type: person
+  role: Alliance presidential candidate and rival of Silva
+- name: Elijah Beck
+  type: person
+  role: Alliance presidential candidate and rival of Silva
+- name: Herculean Machines
+  type: faction
+  role: Technology company whose Duradrive dominated the expo
+- name: Zachary Rackham
+  type: person
+  role: Billionaire backing the Rackham Ultratech Expo
+- name: Supratech
+  type: faction
+  role: Rival technology company whose product 'The Torc' underperformed
+- name: Duradrive
+  type: technology
+  role: Successful Herculean Machines device receiving preliminary funding
+- name: Federal Security Service
+  type: faction
+  role: Agency investigating surveillance-equipped robots
+- name: Achilles Corporation
+  type: faction
+  role: Manufacturer of PA912 robots containing secret surveillance programs
+- name: PA912
+  type: technology
+  role: Administration robot model fitted with surveillance software
+- name: Juanita Bishop
+  type: person
+  role: Failed candidate for Federal Congress
+- name: Gethin Okonkwo
+  type: person
+  role: Journalist whose investigation discredited Bishop's claims
+- name: Far God sect
+  type: faction
+  role: Religious group falsely linked to the Thargoids
+- name: Broadcast Cobra
+  type: faction
+  role: Media organisation building a megaship as a mobile studio
+- name: Mould Federal Mining Incorporated
+  type: faction
+  role: Organiser of the Oktoberfest supply appeal in Bhagui
+- name: Leavitt Port
+  type: station
+  role: Delivery point for the Bhagui supply campaign
+title_de: Woche im Rückblick
+summary_de: Wöchentlicher Rückblick über die Ermordung der Allianz-Präsidentschaftskandidatin Fazia Silva,
+  den Triumph von Herculean Machines auf der Rackham-Ultratech-Expo, weitere aufgefundene Überwachungsroboter
+  der Achilles Corporation, das gescheiterte Kongressmandat von Juanita Bishop, den Aufruf von Broadcast
+  Cobra zum Bau eines Megaschiffs in HIP 16038 sowie die erfolgreiche Oktoberfest-Belieferungskampagne
+  in Bhagui.
+player_impact_de: Unabhängige Piloten können Baumaterialien für das Megaschiff von Broadcast Cobra in
+  HIP 16038 liefern sowie Waren zum Leavitt Port in Bhagui transportieren und Händler dort beschützen.
+modern_impact_de: 'Diese Woche markiert eine Zäsur: Ein politisches Attentat verändert den Verlauf des
+  Allianz-Präsidentschaftswahlkampfs, während sich der sich ausweitende Spionageroboter-Skandal der Achilles
+  Corporation zu einem systemischen Überwachungsproblem in der Föderation entwickelt.'
+body_de: 'Hier sind die wichtigsten Meldungen dieser Woche.
+
+
+  Fazia Silva, eine der drei Kandidaten im Rennen um das Präsidentenamt der Allianz, wurde tot aufgefunden.
+  Es wird spekuliert, dass es sich bei dem Mord um ein politisches Attentat handelt, motiviert durch Silvas
+  geplante Änderungen der finanziellen Politik der Allianz. Kondolenzbekundungen wurden von Premierminister
+  Edmund Mahon sowie von beiden Wahlkampfrivalen von Frau Silva, Gibson Kincaid und Elijah Beck, übermittelt.
+
+
+  Das Technologieunternehmen Herculean Machines dominierte die jüngste Rackham-Ultratech-Expo, die am
+  Mittwoch, den 3. Oktober, stattfand. Der Milliardär Zachary Rackham zeigte sich begeistert von Herculeans
+  Duradrive und stimmte zu, eine Erstfinanzierung für das Gerät zu gewähren. Der Torc, ein Konkurrenzprodukt
+  von Supratech, konnte weniger überzeugen.
+
+
+  In anderen Nachrichten hat der Federal Security Service weitere Verwaltungsroboter mit geheimen Überwachungsprogrammen
+  entdeckt. In jedem Fall handelte es sich um ein PA912-Modell, hergestellt von der Achilles Corporation.
+  Das Unternehmen hat angekündigt, mit den Ermittlungen des FSS zu kooperieren.
+
+
+  Juanita Bishop ist bei der Wahl in den Föderalen Kongress gescheitert. Viele von Bishops Anhängern haben
+  sie nach der Untersuchung von Gethin Okonkwo verlassen, die keine Verbindung zwischen der Far-God-Sekte
+  und den Thargoids feststellen konnte, während Kongressmitglieder Stellung gegen Frau Bishop bezogen
+  haben, weil sie bürgerliche Unruhen geschürt hat.
+
+
+  Unterdessen hat die Medienorganisation Broadcast Cobra ihre Absicht bekannt gegeben, ein Megaschiff
+  im System HIP 16038 zu bauen. Die Organisation, die auf Politik und Tagesgeschehen spezialisiert ist,
+  strebt mit dem Bau dieses mobilen Studios eine größere Reichweite an und hat eine offene Bestellung
+  für Materialien zur Unterstützung des Baus aufgegeben.
+
+
+  Schließlich hat die Mould Federal Mining Incorporated bestätigt, dass ihr Aufruf für Waren zur Belieferung
+  eines Oktoberfestes im System Bhagui von der galaktischen Community enthusiastisch aufgenommen wurde.
+  Hunderte Piloten unterstützten die Kampagne, indem sie Waren zum Leavitt Port lieferten und Händler
+  im Bhagui-System beschützten.
+
+
+  Und das waren die wichtigsten Meldungen dieser Woche.'
 ---
 
 

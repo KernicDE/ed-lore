@@ -4,13 +4,11 @@ title: Survivors of the Far God
 slug: survivors_of_the_far_god
 date: '3304-10-10'
 source: GitHub
-summary: Journalist Gethin Okonkwo shares details from his three-month undercover
-  experience with the Far God cult, where he was known as Third Witness of the Tenth
-  Chapter. He describes the seductive tranquillity of surrendering identity and expresses
-  relief that believers are returning to hive-chapels after persecution. He notes
-  hundreds died and several chapters remain missing. Okonkwo plans to collaborate
-  with Dr Alfred Ulyanov on a definitive account of the religion.
-player_impact: None
+summary: Journalist Gethin Okonkwo shares details of his three-month undercover experience with the Far
+  God cult, where he was known as Third Witness of the Tenth Chapter. He describes the tranquillity of
+  surrendering identity and relief that believers are returning to hive-chapels after persecution, which
+  killed hundreds. He plans to collaborate with Dr Alfred Ulyanov on a definitive account of the religion.
+player_impact: Not specifically mentioned
 persons:
 - Gethin Okonkwo
 - Alfred Ulyanov
@@ -22,15 +20,68 @@ topics:
 - religion
 - alien contact
 - investigation
-modern_impact: Okonkwo's insider account humanises Far God worshippers and documents
-  the devastating impact of anti-cult persecution, while his collaboration with Ulyanov
-  promises the most comprehensive study of the sect to date.
+modern_impact: Okonkwo's insider account humanises Far God worshippers and documents the devastating impact
+  of anti-cult persecution, while his collaboration with Ulyanov promises the most comprehensive study
+  of the sect to date.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 5e694d79-d97e-5e91-9248-447ca20344f8
 - c43681c3-28b8-51de-aac4-acbaba9a390c
 - 852906f2-b606-50ea-b4f4-d3bd4af8e4d3
+entities:
+- name: Gethin Okonkwo
+  type: person
+  role: Independent journalist who spent three months undercover among Far God worshippers
+- name: Far God cult
+  type: faction
+  role: Doomsayer religious sect worshipping an apocalyptic entity; survived widespread persecution
+- name: Dr Alfred Ulyanov
+  type: person
+  role: Exotheologian collaborating with Okonkwo on a definitive account of the cult
+- name: Church of Eternal Void
+  type: faction
+  role: Other doomsayer cult that has been outlawed
+- name: Thargoids
+  type: faction
+  role: Alien species whose conflict with humanity forms the backdrop to the Far God faith
+arc_id: far-god-cult
+title_de: Überlebende des Fernen Gottes
+summary_de: Der Journalist Gethin Okonkwo teilt Details aus seiner dreimonatigen Undercover-Erfahrung
+  im Kult des Fernen Gottes, wo er als Dritter Zeuge des Zehnten Kapitels bekannt war. Er beschreibt die
+  trügerische Ruhe des Preisgebens der eigenen Identität und seine Erleichterung, dass Gläubige nach der
+  Verfolgung in ihre Wabenkapellen zurückkehren, bei der Hunderte starben. Er plant eine Zusammenarbeit
+  mit Dr. Alfred Ulyanov für eine definitive Darstellung dieser Religion.
+player_impact_de: Nicht spezifisch erwähnt
+modern_impact_de: Okonkwos Insiderbericht vermenschlicht die Anhänger des Fernen Gottes und dokumentiert
+  die verheerenden Auswirkungen der antikultistischen Verfolgung, während seine Zusammenarbeit mit Ulyanov
+  die umfassendste Studie dieses Kults in Aussicht stellt.
+body_de: 'Der unabhängige Journalist Gethin Okonkwo hat weitere Einzelheiten über seine Zeit im Kult des
+  Fernen Gottes mitgeteilt:
+
+
+  „Nach drei Monaten, in denen ich als Anhänger des Fernen Gottes lebte, gewöhne ich mich nun wieder an
+  das Leben als gewöhnlicher Bürger. Dort war ich nur als Dritter Zeuge des Zehnten Kapitels bekannt,
+  wobei das eher ein Titel als ein Name war. In unseren gleichförmigen Roben waren wir alle namenlose
+  Diener der Kommune.“
+
+
+  „Das mag despotisch klingen, doch das Preisgeben der eigenen Identität hatte eine seltsam verführerische
+  Seite. Zeitweise spürte ich beinahe die Gelassenheit, die wahre Anhänger offenbar empfanden.“
+
+
+  „Ich bin erleichtert zu sehen, dass die Gläubigen des Fernen Gottes in ihre Wabenkapellen zurückkehren,
+  nachdem sie Wochen der Verfolgung überlebt haben. Dies war eine Feuertaufe für die Sekte, mit Hunderten
+  Toten und mehreren Kapiteln, die weiterhin vermisst werden.“
+
+
+  „Viele andere Weltuntergangs-Sekten sind inzwischen verblasst oder wurden verboten, wie die Kirche der
+  Ewigen Leere. Doch es scheint, dass der Glaube an den Fernen Gotten Bestand haben wird, vielleicht sogar
+  über unseren Konflikt mit den Thargoids hinaus.“
+
+
+  „Der Exotheologe Dr. Alfred Ulyanov hat mich kontaktiert, um unsere Forschungsergebnisse zu vereinen.
+  Gemeinsam hoffen wir, die definitive Darstellung dieser zähen Religion zu schaffen.“'
 ---
 
 

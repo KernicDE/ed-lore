@@ -17,12 +17,11 @@ description: The Federal Times exposes a corporate espionage operation where Mar
 summary: A corporate blackmail scheme using hacked household robots to spy on Sol system's elite, exposed
   by the Federal Times.
 status: Resolved
-outcome: The Spy Robot Scandal is resolved. The Mars Tribune was permanently shut down over its links
-  to espionage-equipped robots; the Macrosphere Initiative was terminated, and Achilles Corporation removed
-  all espionage software from its products. Investigations were redirected, an FSS agent was suspended,
-  and the Tribune's refutations were rejected. Kingsley Cordova and the Cordova Group remain linked to
-  the surveillance programme. Public confidence in robotics has largely recovered; the notice „Achilles
-  Corp Initiative Concludes“ confirms remediation is complete.
+outcome: The Spy Robot Scandal is closed. The Mars Tribune was shut down for deploying espionage-equipped
+  robots; the Macrosphere Initiative ended; Achilles Corporation stripped spyware from its products. Investigations
+  were redirected, an FSS agent suspended, Tribune denials dismissed, and Kingsley Cordova’s Cordova Group
+  remains tied to surveillance. A fear spike was logged on 3304-10-11, but public trust in robotics has
+  broadly recovered; the notice „Achilles Corp Initiative Concludes“ records completed remediation.
 phases:
 - 'Phase 1: The Whistleblower (3304-11-15)'
 - 'Phase 2: The Kill Switch (3304-11-22)'
@@ -38,14 +37,15 @@ phases:
 - Mars Tribune Refutes Allegations (3304-10-25)
 - Mars Tribune Linked to Spy Robots (3304-10-20)
 - Week in Review (3304-10-13)
+- Increased Fear of Spy Robots (3304-10-11)
 article_count: 16
-outcome_de: Der Spionage-Roboterskandal gilt als abgeschlossen. Der Mars Tribune wurde aufgrund seiner
-  Verbindungen zu Roboter mit Spionageausrüstung dauerhaft geschlossen; die Makrosphären-Initiative wurde
-  beendet, und die Achilles Corporation entfernte sämtliche Spionagesoftware aus ihren Produkten. Die
-  Ermittlungen wurden neu ausgerichtet, ein FSS-Agent wurde suspendiert, und die Dementis des Tribune
-  wurden zurückgewiesen. Kingsley Cordova und die Cordova Group gelten weiterhin als mit dem Überwachungsprogramm
-  verbunden. Das Vertrauen der Öffentlichkeit in die Robotik hat sich weitgehend erholt; die Mitteilung
-  „Achilles Corp Initiative Concludes“ bestätigt die vollständige Sanierung.
+outcome_de: Der Spionageroboter-Skandal ist abgeschlossen. Die Mars Tribune wurde wegen spionageausgestatteter
+  Roboter geschlossen; die Macrosphere-Initiative wurde beendet, und die Achilles Corporation entfernte
+  Spionagesoftware aus ihren Produkten. Ermittlungen wurden neu ausgerichtet, ein FSS-Agent suspendiert,
+  die Dementis der Tribune verworfen; Kingsley Cordova und die Cordova Group gelten weiterhin mit dem
+  Überwachungsprogramm verbunden. Am 3304-10-11 wurde ein Anstieg der Angst registriert, doch das Vertrauen
+  in Robotik hat sich weitgehend erholt; die Mitteilung „Achilles Corp Initiative Concludes“ bestätigt
+  die abgeschlossene Sanierung.
 
 ---
 
