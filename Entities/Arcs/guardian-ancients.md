@@ -4,7 +4,7 @@ name: Guardian-Ancient Research
 type: arc
 start_date: '3303-01-01'
 end_date: null
-article_count: 19
+article_count: 20
 key_entities:
 - Ram Tah
 - Guardian
@@ -27,6 +27,7 @@ phases:
 - Zende Partners Announces Transport Service (3305-04-29)
 - Aegis Forms Partnership with Ram Tah (3305-04-17)
 - Connection to Sirius Corp Uncovered (3304-11-16)
+- Ram Tah Rejects Sirius Corp (3304-11-02)
 summary: The archaeological investigation of the extinct Guardian civilization, their ancient war with
   the Thargoids, and the corporate and military race to exploit recovered alien technology.
 description_de: Die archäologische Bemühung, die ausgestorbene Zivilisation der Guardian und ihren antiken
@@ -38,14 +39,15 @@ summary_de: Die archäologische Untersuchung der ausgestorbenen Guardian-Zivilis
 status: Ongoing
 outcome: Guardian technology is now integrated into human ship modules. Zende Partners, having defeated
   Grupo Embajada in Synuefe EN-H d11-96, controls the contested Guardian commodities and continues seeking
-  further supplies; its transport service is operational. Segnen Exchange plans a new outpost. Aegis,
-  partnered with Ram Tah, advances Guardian research, while an uncovered connection to Sirius Corporation
-  has come to light.
-outcome_de: Guardian-Technologie ist nun in menschliche Schiffsmodule integriert. Zende Partners, das
-  Grupo Embajada in Synuefe EN-H d11-96 besiegte, kontrolliert die umkämpften Guardian-Güter und sucht
-  weiteren Nachschub; sein Transportservice ist einsatzbereit. Segnen Exchange plant einen neuen Außenposten.
-  Aegis, Partner von Ram Tah, treibt die Guardian-Forschung voran, wobei eine aufgedeckte Verbindung zu
-  Sirius Corporation zutage getreten ist.
+  further supplies; its transport service remains operational. Segnen Exchange plans a new outpost. Aegis,
+  partnered with Ram Tah, advances Guardian research. Despite an uncovered connection to Sirius Corporation,
+  Ram Tah has publicly rejected any cooperation with the megacorp as of 3304-11-02.
+outcome_de: Die Guardian-Technologie ist nun in menschliche Schiffsmodule integriert. Zende Partners,
+  das Grupo Embajada in Synuefe EN-H d11-96 besiegt hat, kontrolliert die umstrittenen Guardian-Waren
+  und sucht weiterhin nach zusätzlichen Vorräten; sein Transportservice ist weiterhin einsatzbereit. Segnen
+  Exchange plant einen neuen Außenposten. Aegis treibt in Partnerschaft mit Ram Tah die Guardian-Forschung
+  voran. Trotz einer aufgedeckten Verbindung zur Sirius Corporation hat Ram Tah am 02.11.3304 jegliche
+  Zusammenarbeit mit dem Megakonzern öffentlich abgelehnt.
 significance: high
 
 ---
