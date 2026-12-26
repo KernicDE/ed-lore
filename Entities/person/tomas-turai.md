@@ -5,10 +5,14 @@ type: person
 first_seen_date: '3304-07-07'
 last_seen_date: '3304-09-09'
 mention_count: 4
-bio: Tomas Turai is the father of Jordan Rochester's ex-fiancée. The Turai family is a
-  wealthy and influential Federal dynasty with extensive business interests. Their connection
-  to the Rochester family added complexity to the political scandal surrounding Jupiter
-  Rochester's criminal activities.
+bio: Tomas Turai is the father of Jordan Rochester's ex-fiancée. The Turai family is a wealthy and influential
+  Federal dynasty with extensive business interests. Their connection to the Rochester family added complexity
+  to the political scandal surrounding Jupiter Rochester's criminal activities.
+bio_de: Tomas Turai ist der Vater der Ex-Verlobten von Jordan Rochester. Die Familie Turai ist eine wohlhabende
+  und einflussreiche Dynastie der Föderation mit weitreichenden Geschäftsinteressen. Ihre Verbindung zur
+  Familie Rochester verlieh dem politischen Skandal um die kriminellen Aktivitäten von Jupiter Rochester
+  zusätzliche Komplexität.
+
 ---
 
 

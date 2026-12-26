@@ -5,9 +5,12 @@ type: person
 first_seen_date: '3304-10-11'
 last_seen_date: '3304-10-20'
 mention_count: 4
-bio: 'A Federal admiral affiliated with the Close Encounters Corps and Federal Security
-  Service, Anton Vern oversaw survey operations during a brief but active period in
-  late 3304.'
+bio: A Federal admiral affiliated with the Close Encounters Corps and Federal Security Service, Anton
+  Vern oversaw survey operations during a brief but active period in late 3304.
+bio_de: Ein Admiral der Föderation, der dem Close Encounters Corps und dem Bundesamt für Sicherheit (Federal
+  Security Service) angehörte, leitete Anton Vern die Vermessungseinsätze während einer kurzen, aber aktiven
+  Phase Ende 3304.
+
 ---
 
 
