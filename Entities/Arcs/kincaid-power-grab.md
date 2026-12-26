@@ -4,7 +4,7 @@ name: Kincaid's Power Grab
 type: arc
 start_date: null
 end_date: null
-article_count: 12
+article_count: 13
 key_entities: []
 description: In spring 3305, Alliance President Gibson Kincaid faced an investigation into illegal campaign
   funding while maneuvering to expand presidential authority. Backed by Admiral Frederick Yamamoto, Kincaid
@@ -29,6 +29,7 @@ phases:
 - No Leads in Fazia Silva Case (3304-10-31)
 - Kincaid Wins Election (3304-10-17)
 - Week in Review (3304-10-06)
+- Presidential Candidates Make Final Pledges (3304-10-13)
 summary: What began as a corruption inquiry into Gibson Kincaid's campaign finances escalated into an
   open challenge to the Alliance's command structure. Leveraging his friendship with Admiral Frederick
   Yamamoto, Kincaid took personal control of the Zaonce fleet as a show of strength. The Council of Admirals
@@ -41,17 +42,17 @@ summary_de: Was als Korruptionsuntersuchung gegen Gibson Kincaids Wahlkampffinan
   Ziegler verurteilte ihn als politische Selbstinszenierung, die an Hochverrat grenzt, und Premierminister
   Edmund Mahon forderte Kincaids Rücktritt.
 status: Ongoing
-outcome: Gibson Kincaid's presidency ended in failure in August 3305. Elected in October 3304 amid the
-  unresolved Fazia Silva case and a disputed Council of Admirals appointment, he seized the Zaonce Fleet
-  in an attempted coup, refused to stand down, and was defeated by the Council of Admirals and loyalist
-  Alliance Defence Force forces, dying in the conflict. The Assembly's 3304 restrictions on presidential
+outcome: In the final pledges of the October 3304 election, Gibson Kincaid campaigned for an expanded
+  presidential mandate amid the unresolved Fazia Silva case and a disputed Council of Admirals appointment.
+  He won the presidency, but his August 3305 seizure of the Zaonce Fleet in an attempted coup ended in
+  defeat by the Council and loyalist ADF forces, with his death. The Assembly's 3304 restrictions on presidential
   power endured, preserving Edmund Mahon's civilian leadership of the Alliance.
-outcome_de: Gibson Kincaids Präsidentschaft endete im August 3305 im Scheitern. Im Oktober 3304 trotz
-  des ungeklärten Falls Fazia Silva und einer umstrittenen Ernennung in den Admiralitätsrat gewählt, besetzte
-  er im Rahmen eines Putschversuchs die Zaonce-Flotte, weigerte sich zurückzutreten und wurde vom Admiralitätsrat
-  und loyalen Streitkräften der Allianz-Verteidigungsstreitmacht besiegt; er starb im Konflikt. Die Beschränkungen
-  der Präsidentengewalt durch die Versammlung von 3304 blieben bestehen und bewahrten Edmund Mahons zivile
-  Führung der Allianz.
+outcome_de: In den letzten Wahlkampfversprechen der Oktober-3304-Wahlen warb Gibson Kincaid für ein erweitertes
+  Präsidentenmandat angesichts des ungeklärten Falls Fazia Silva und einer umstrittenen Ernennung zum
+  Admiralitätsrat. Er gewann die Präsidentschaft, doch seine Besetzung der Zaonce-Flotte in einem Putschversuch
+  endete im August 3305 in einer Niederlage durch den Rat und loyalistische Streitkräfte der ADF; er starb
+  im Konflikt. Die Beschränkungen der Präsidentenbefugnisse aus dem Jahr 3304 der Assembly blieben bestehen
+  und sicherten Edmund Mahons zivile Führung der Allianz.
 significance: medium
 
 ---
