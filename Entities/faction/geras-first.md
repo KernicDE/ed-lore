@@ -11,8 +11,11 @@ related_entities:
 - alliance
 - federal-security-service
 - sirius-corporation
-bio: 'A faction in the Geras system, Geras First fought an all-out war against
-  Ndozins State Inc in late 3304 before hostilities abruptly concluded.'
+bio: A faction in the Geras system, Geras First fought an all-out war against Ndozins State Inc in late
+  3304 before hostilities abruptly concluded.
+bio_de: Eine Fraktion im Geras-System, Geras First, führte Ende 3304 einen erbitterten Krieg gegen Ndozins
+  State Inc, bevor die Feindseligkeiten abrupt endeten.
+
 ---
 
 

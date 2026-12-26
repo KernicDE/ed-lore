@@ -11,8 +11,11 @@ related_entities:
 - alliance
 - federal-security-service
 - sirius-corporation
-bio: 'A corporate faction in the Geras system, Ndozins State Inc fought an all-out
-  war against Geras First in late 3304 after months of escalating reciprocal attacks.'
+bio: A corporate faction in the Geras system, Ndozins State Inc fought an all-out war against Geras First
+  in late 3304 after months of escalating reciprocal attacks.
+bio_de: Eine Unternehmensfraktion im System Geras, Ndozins State Inc, führte Ende 3304 nach monatelangen
+  eskalierenden gegenseitigen Angriffen einen umfassenden Krieg gegen Geras First.
+
 ---
 
 

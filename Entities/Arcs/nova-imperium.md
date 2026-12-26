@@ -4,7 +4,7 @@ name: Nova Imperium Crisis
 type: arc
 start_date: '3304-12-18'
 end_date: null
-article_count: 28
+article_count: 29
 key_entities:
 - Kaeso Mordanticus
 - Hadrian Duval
@@ -43,6 +43,7 @@ phases:
 - Week in Review (3304-11-24)
 - Nova Imperium Demands New Emperor (3304-11-24)
 - Report on Nova Imperium Leaked (3304-11-14)
+- Week in Review (3304-11-03)
 summary: The Nova Imperium uprising—an isolationist faction that challenged Emperor Arissa Lavigny-Duval's
   authority, demanded Hadrian Duval's ascension, and was crushed through military defeat followed by mass
   executions in the Imperial Senate.
@@ -50,16 +51,14 @@ summary_de: Der Aufstand der Nova Imperium, eine isolationistische Fraktion, die
   Arissa Lavigny-Duval in Frage stellte und Hadrian Duvals Thronbesteigung forderte, wurde durch eine
   militärische Niederlage und anschließende Massenexekutionen im Imperiumssenat niedergeschlagen.
 status: Resolved
-outcome: Nova Imperium's attempted overthrow of Emperor Arissa Lavigny-Duval has collapsed; the uprising
-  ended at Paresa, concluding the Federal and Imperial military campaigns. Founder Imperator Mordanticus
-  was captured by Senator Patreus and executed before the Senate. Hadrian Duval survived, succeeded as
-  Imperator, and was integrated into the Empire through the Pact of Paresa and his marriage to Princess
-  Aisling Duval, who remains in contact with him.
-outcome_de: Der Umsturzversuch von Nova Imperium gegen Kaiserin Arissa Lavigny-Duval ist gescheitert;
-  der Aufstand endete in Paresa und beendete die militärischen Feldzüge von Föderation und Imperium. Gründer-Imperator
-  Mordanticus wurde von Senator Patreus gefangen genommen und vor dem Senat hingerichtet. Hadrian Duval
-  überlebte, folgte als Imperator nach und wurde durch den Pakt von Paresa sowie seine Heirat mit Prinzessin
-  Aisling Duval, die weiterhin Kontakt zu ihm hält, in das Imperium integriert.
+outcome: The Nova Imperium Crisis stands resolved. Imperator Hadrian Duval, having survived the failed
+  uprising and his predecessor Mordanticus's execution, leads the organisation as a legitimatised Imperial
+  power under the Pact of Paresa. His marriage to Princess Aisling Duval has secured his integration into
+  the Empire, with the two maintaining regular contact.
+outcome_de: Die Nova-Imperium-Krise gilt als beigelegt. Imperator Hadrian Duval, der den gescheiterten
+  Aufstand und die Hinrichtung seines Vorgängers Mordanticus überlebte, führt die Organisation nach dem
+  Pakt von Paresa als legitimierte kaiserliche Macht. Seine Ehe mit Prinzessin Aisling Duval hat seine
+  Eingliederung ins Imperium besiegelt; beide halten regelmäßigen Kontakt.
 significance: high
 
 ---

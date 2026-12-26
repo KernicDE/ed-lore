@@ -17,10 +17,10 @@ description: The Federal Times exposes a corporate espionage operation where Mar
 summary: A corporate blackmail scheme using hacked household robots to spy on Sol system's elite, exposed
   by the Federal Times.
 status: Resolved
-outcome: The spy-robot scandal ended with the permanent closure of the Mars Tribune on 22 November 3304,
-  followed by Achilles Corporation removing espionage software from its robots on 29 November, terminating
-  the Macrosphere Initiative. Investigations had linked Kingsley Cordova and the Cordova Group to the
-  surveillance operation. Public trust in robotic products has since largely recovered.
+outcome: 'The Spy Robot Scandal remains resolved: the Mars Tribune is permanently closed, the Macrosphere
+  Initiative ended, and Achilles Corporation stripped espionage software from its robots. Kingsley Cordova
+  and the Cordova Group remain linked to the surveillance. Public trust in robotic products has largely
+  recovered; the later „Achilles Corp Initiative Concludes“ notice confirms corporate remediation is complete.'
 phases:
 - 'Phase 1: The Whistleblower (3304-11-15)'
 - 'Phase 2: The Kill Switch (3304-11-22)'
@@ -30,12 +30,13 @@ phases:
 - Week in Review (3304-11-17)
 - Cordova Group Linked to Spy Robots (3304-11-15)
 - Mars Tribune Closes (3304-11-22)
+- Achilles Corp Initiative Concludes (3304-12-06)
 article_count: 15
-outcome_de: Der Spionage-Roboterskandal endete mit der endgültigen Schließung der Mars Tribune am 22.
-  November 3304; anschließend entfernte die Achilles Corporation am 29. November die Spionagesoftware
-  aus ihren Robotern und beendete damit die Makrosphären-Initiative. Ermittlungen hatten Kingsley Cordova
-  und die Cordova Group mit der Überwachungsaktion in Verbindung gebracht. Das öffentliche Vertrauen in
-  Robotikprodukte hat sich seitdem weitgehend erholt.
+outcome_de: 'Der Spionage-Roboterskandal gilt als abgeschlossen: Die „Mars Tribune“ ist dauerhaft geschlossen,
+  die „Macrosphere Initiative“ beendet und Achilles Corporation hat Spionagesoftware aus ihren Robotern
+  entfernt. Kingsley Cordova und die Cordova Group bleiben mit der Überwachung verbunden. Das öffentliche
+  Vertrauen in Robotikprodukte hat sich weitgehend erholt; die spätere Mitteilung „Achilles Corp Initiative
+  Concludes“ bestätigt den Abschluss der betrieblichen Sanierung.'
 
 ---
 
