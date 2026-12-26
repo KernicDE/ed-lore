@@ -208,7 +208,11 @@ Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untransl
 - `KIMI_API_KEY` — required, **GitHub Actions Secret only, never in the repo**
 - `KIMI_BASE_URL` (default `https://api.kimi.ai/coding/v1`, Kimi Code overseas; China: `https://api.kimi.com/coding/v1`), `KIMI_MODEL` (default `kimi-for-coding`, Andante/Plus and above; `k3.1-pro` needs Moderato/Plus+, highspeed variants use ~2x quota), `KIMI_RPM_LIMIT`
 
-**Quota guard (Kimi Code Allegretto):** The plan has a rolling 5-hour rate window plus weekly (legacy plans) and monthly quotas shared across all devices/API keys. Since the API exposes no quota endpoint, both scripts track actual `usage.total_tokens` per response in the committed state file `scripts/llm_usage_state.json` and stop when **>50%** of a configured budget is used: `KIMI_TOKEN_BUDGET_5H` (default 2,000,000 tokens per rolling 5h) and `KIMI_TOKEN_BUDGET_WEEK` (default 4,000,000 tokens). **The weekly counter restarts at the real quota reset (Thursday 09:03 Europe/Berlin, as shown by `ai-usage`) — entries from before the last reset are ignored, so a reset always frees the budget again.** Set budgets from the real limits shown in the Kimi Code Console / `/usage`. Token consumption is included in the status mail.
+**Quota guard (dynamic, via `GET /usages` on the Kimi Code API):** The plan uses point-based windows (5h and weekly), shared across all devices/API keys. Before every API call the scripts fetch the live quota; after each call they record the point delta as our own consumption. Rules:
+- **50% of each window's limit**, counting only our own API usage — interactive/other usage never reduces our budget.
+- **Resets are detected from the real `resetTime`** in the response; when it changes, our counter restarts at 0 automatically (no wall-clock assumptions).
+- **Below 6 hours to reset: the full limit (100%) may be used.**
+If the `/usages` endpoint is unavailable, the run proceeds with a logged warning instead of blocking. Token consumption is still tracked for reporting (`scripts/llm_usage_state.json`) and included in the status mail.
 
 **Safety:** LLM returns JSON; the script writes fields with `yaml.safe_dump`, validates all required fields, and reverts a file on validation failure. `validate_enrichment.py` + `build_graph.py` run in the workflow before committing.
 

@@ -33,6 +33,7 @@ import os
 import pathlib
 import sys
 import time
+from datetime import datetime
 
 import httpx
 import yaml
@@ -133,35 +134,94 @@ def record_usage(tokens):
     USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
 
 
-def last_weekly_reset(now):
-    """Weekly quota reset: Thursday 09:03 Europe/Berlin (as shown by ai-usage)."""
-    from datetime import datetime, timedelta
-    from zoneinfo import ZoneInfo
-    dt = datetime.fromtimestamp(now, ZoneInfo("Europe/Berlin"))
-    days = (dt.weekday() - 3) % 7  # Thursday = weekday 3
-    reset = (dt - timedelta(days=days)).replace(hour=9, minute=3, second=0, microsecond=0)
-    if reset > dt:
-        reset -= timedelta(days=7)
-    return reset.timestamp()
+def window_details(quota):
+    """Normalize /usages response: {'5h': detail, 'week': detail}."""
+    details = {}
+    for entry in quota.get("limits", []):
+        if entry.get("window", {}).get("duration") == 300:
+            details["5h"] = entry.get("detail", {})
+    if quota.get("usage"):
+        details["week"] = quota["usage"]
+    return details
 
 
-def budget_exceeded():
-    """True when >50% of the configured 5h or weekly token budget is used.
+def points_used(detail):
+    if "used" in detail:
+        return float(detail["used"])
+    return float(detail["limit"]) - float(detail.get("remaining", detail["limit"]))
 
-    The weekly counter restarts at the real quota reset (Thursday 09:03 local),
-    not on a rolling window - so a reset always frees the budget again.
+
+def seconds_to_reset(detail):
+    if not detail.get("resetTime"):
+        return None
+    target = datetime.fromisoformat(detail["resetTime"].replace("Z", "+00:00")).timestamp()
+    return target - time.time()
+
+
+class QuotaGuard:
+    """Tracks OUR OWN point consumption per quota window via /usages deltas.
+
+    - 50% of the limit per window, independent of other usage (interactive sessions
+      do not reduce our budget; only our own API calls count).
+    - Resets are detected from the real resetTime in the /usages response, never
+      from wall-clock assumptions.
+    - Below 6 hours to reset: the full limit (100%) may be used.
     """
-    now = time.time()
-    requests = load_usage()["requests"]
-    used_5h = sum(r["tokens"] for r in requests if r["ts"] > now - 5 * 3600)
-    used_week = sum(r["tokens"] for r in requests if r["ts"] > last_weekly_reset(now))
-    budget_5h = int(os.environ.get("KIMI_TOKEN_BUDGET_5H") or "500000")
-    budget_week = int(os.environ.get("KIMI_TOKEN_BUDGET_WEEK") or "2000000")
-    if used_5h > 0.5 * budget_5h:
-        return f"5h budget: {used_5h}/{budget_5h} tokens (>50%)"
-    if used_week > 0.5 * budget_week:
-        return f"weekly budget: {used_week}/{budget_week} tokens (>50%)"
-    return None
+
+    def __init__(self):
+        self.windows = load_usage().get("windows", {})
+
+    def save(self):
+        state = load_usage()
+        state["windows"] = self.windows
+        USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
+
+    def sync(self, key, detail):
+        w = self.windows.get(key, {})
+        if detail.get("resetTime") != w.get("resetTime"):
+            w = {"resetTime": detail.get("resetTime"), "used": 0.0}
+        w["limit"] = float(detail["limit"])
+        self.windows[key] = w
+        return w
+
+    def check(self, quota):
+        for key, detail in window_details(quota).items():
+            w = self.sync(key, detail)
+            secs = seconds_to_reset(detail)
+            factor = 1.0 if secs is not None and secs < 6 * 3600 else 0.5
+            if w["used"] >= w["limit"] * factor:
+                raise StopIteration(
+                    f"quota guard ({key}): own {w['used']:.1f}/{w['limit']} points"
+                    f" (> {factor * 100:.0f}% of limit) - stopping"
+                )
+
+    def record(self, before, after):
+        for key in set(window_details(before)) | set(window_details(after)):
+            db = window_details(before).get(key)
+            da = window_details(after).get(key)
+            if not da:
+                continue
+            w = self.windows.setdefault(key, {})
+            if db and db.get("resetTime") != da.get("resetTime"):
+                # reset happened mid-call: the new window starts at 0 for us
+                w["used"] = 0.0
+            elif db:
+                w["used"] = w.get("used", 0.0) + max(0.0, points_used(da) - points_used(db))
+            else:
+                w["used"] = w.get("used", 0.0)
+            w["resetTime"] = da.get("resetTime")
+            w["limit"] = float(da["limit"])
+        self.save()
+
+
+GUARD = None
+
+
+def get_guard():
+    global GUARD
+    if GUARD is None:
+        GUARD = QuotaGuard()
+    return GUARD
 
 
 def parse_json_content(content):
@@ -173,8 +233,14 @@ def parse_json_content(content):
 
 def call_kimi(client, prompt):
     """Call the API. Returns (fields, usage_tokens). Raises StopIteration on quota."""
-    if reason := budget_exceeded():
-        raise StopIteration(f"quota guard: {reason} - stopping")
+    guard = get_guard()
+    try:
+        quota_before = fetch_quota(client)
+    except httpx.HTTPError as err:
+        quota_before = None
+        print(f"quota endpoint unavailable ({err}) - proceeding without guard")
+    if quota_before:
+        guard.check(quota_before)
     payload = {
         "model": os.environ.get("KIMI_MODEL", "kimi-for-coding"),
         "messages": [{"role": "user", "content": prompt}],
@@ -187,11 +253,14 @@ def call_kimi(client, prompt):
     if response.status_code == 429:
         raise RuntimeError("rate limited (429)")
     response.raise_for_status()
-    if remaining_below_half(response.headers):
-        raise StopIteration("less than 50% of the API quota remains - stopping")
     data = response.json()
     usage = data.get("usage", {}).get("total_tokens", 0)
     record_usage(usage)
+    if quota_before:
+        try:
+            guard.record(quota_before, fetch_quota(client))
+        except httpx.HTTPError:
+            pass
     return parse_json_content(data["choices"][0]["message"]["content"]), usage
 
 
