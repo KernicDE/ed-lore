@@ -4,13 +4,11 @@ title: Sirius Corp Makes Public Offer
 slug: sirius_corp_makes_public_offer
 date: '3304-10-26'
 source: GitHub
-summary: Sirius Corporation publicly offers to collaborate with engineer Ram Tah on
-  Guardian-human technology development. CEO Li Yong-Rui pledges to guarantee Ram
-  Tah's safety and use Sirius manufacturing capabilities to bring Guardian technology
-  to the whole galaxy. Business analysts are divided, with some advising Ram Tah to
-  accept for mass production and others warning Sirius seeks a monopoly. Repairs to
-  Phoenix Base following the recent raid have been completed. Ram Tah has not responded.
-player_impact: None
+summary: Sirius Corporation publicly offers to support engineer Ram Tah’s Guardian-human technology research,
+  guaranteeing his safety and promising galaxy-wide production. Analysts disagree over whether this would
+  enable mass distribution or create a Sirius monopoly. Repairs at Phoenix Base are complete, but Ram
+  Tah has not answered the offer.
+player_impact: Not specifically mentioned
 persons:
 - Li Yong-Rui
 - Ram Tah
@@ -18,15 +16,14 @@ groups:
 - Sirius Corporation
 locations:
 - Meene
-- Phoenix Base
 topics:
 - corporate expansion
+- guardian technology
 - engineering
-- research
 - xenoarchaeology
-modern_impact: Sirius's public offer places Ram Tah in a difficult position between
-  potential mass distribution of Guardian technology and the risk of corporate monopoly,
-  while the recent raid makes the safety argument particularly salient.
+modern_impact: This episode highlights the persistent tension between independent scientific access to
+  Guardian-derived technology and megacorporate control. Sirius Corporation’s safety-and-distribution
+  pitch remains relevant to later disputes over Guardian tech, corporate influence, and Ram Tah’s independence.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -35,6 +32,59 @@ related_uuids:
 - 0df0d175-26b5-54ca-a01f-15bcd364aca3
 - db332136-804c-58df-89f9-2ab0eef65d11
 - 30995800-a980-5b52-889e-1809f4bc9cee
+entities:
+- name: Sirius Corporation
+  type: faction
+  role: megacorporation offering resources, security, and manufacturing support to Ram Tah
+- name: Ram Tah
+  type: person
+  role: engineer and researcher specializing in Guardian technology
+- name: Li Yong-Rui
+  type: person
+  role: chief executive officer of Sirius Corporation making the public offer
+- name: Guardian-human technology
+  type: technology
+  role: hybrid technological field developed by Ram Tah and sought for mass production
+- name: Guardians
+  type: faction
+  role: extinct civilization whose technology underpins Ram Tah’s research
+- name: Phoenix Base
+  type: station
+  role: Ram Tah’s base in the Meene system, recently repaired after an armed raid
+arc_id: phoenix-base-attack
+title_de: Sirius Corporation macht öffentliches Angebot
+summary_de: Die Sirius Corporation bietet öffentlich an, die Forschung des Ingenieurs Ram Tah zu Guardian-Mensch-Technologie
+  zu unterstützen, ihm Sicherheit zu garantieren und eine galaxisweite Produktion zu ermöglichen. Analysten
+  sind uneinig, ob dies Massenproduktion oder ein Sirius-Monopol bedeuten würde. Die Reparaturen an der
+  Phoenix Base sind abgeschlossen, doch Ram Tah hat nicht geantwortet.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Dieser Vorfall verdeutlicht den andauernden Konflikt zwischen unabhängigem wissenschaftlichem
+  Zugang zu Guardian-Technologie und megakorporativer Kontrolle. Sirius Corporations Argumente aus Sicherheit
+  und Verbreitung bleiben für spätere Auseinandersetzungen um Guardian-Technologie, Unternehmensmacht
+  und Ram Tahs Unabhängigkeit relevant.
+body_de: 'Die Sirius Corporation hat öffentlich angeboten, mit dem Ingenieur Ram Tah bei der Entwicklung
+  weiterer Guardian-Mensch-Technologie zusammenzuarbeiten.
+
+
+  Li Yong-Rui, der Vorstandsvorsitzende des Konzerns, gab folgende Erklärung ab:
+
+
+  „Ram Tahs Forschungen zu den Guardians sind für die Zukunft der Menschheit von zentraler Bedeutung.
+  Daher möchte ich ihm die Ressourcen der Sirius Corporation zur Verfügung stellen."
+
+
+  „Wie der jüngste Vorfall an der Phoenix Base zeigt, ist Ram Tahs Einrichtung derzeit gefährdet. Wir
+  können nicht nur seine Sicherheit garantieren, sondern mit unseren Produktionsmöglichkeiten die Vorteile
+  der Guardian-Technologie in der gesamten Galaxis verbreiten."
+
+
+  Unter Wirtschaftsanalysten gab es unterschiedliche Reaktionen. Einige rieten Ram Tah, das Angebot anzunehmen,
+  um seine Entwürfe in Massenproduktion zu bringen, während andere davor warnten, dass Sirius Corp ein
+  Monopol auf Guardian-Mensch-Technologie anstrebe.
+
+
+  Eine Antwort von Ram Tah steht bislang noch aus. Die Reparaturen an seiner Basis im Meene-System wurden
+  nach dem versuchten Eindringen bewaffneter Eindringlinge abgeschlossen.'
 ---
 
 

@@ -11,12 +11,18 @@ related_entities:
 - maia-a-3-a
 - maia-b1ba
 - maia-system
-bio: 'Palin Institute is a research active in Elite Dangerous lore from 3302-02-07
-  to 3304-10-27. Frequently associated with Maia, Obsidian Orbital, Maia A 3 a. Key
-  activities include: This article recounts the history of Thargoid contact from the
-  discovery of Unknown Artefacts in 3301 through to recent attacks and the creation
-  of...; Reports of further unprovoked Thargoid attacks in the Pleiades have reached
+bio: 'Palin Institute is a research active in Elite Dangerous lore from 3302-02-07 to 3304-10-27. Frequently
+  associated with Maia, Obsidian Orbital, Maia A 3 a. Key activities include: This article recounts the
+  history of Thargoid contact from the discovery of Unknown Artefacts in 3301 through to recent attacks
+  and the creation of...; Reports of further unprovoked Thargoid attacks in the Pleiades have reached
   the core systems, targeting Imperial and civilian ships in HIP 17225, H...'
+bio_de: 'Das Palin Institute ist eine Forschungseinrichtung, die im Elite-Dangerous-Lore zwischen dem
+  07.02.3302 und dem 27.10.3304 aktiv war. Häufig in Verbindung gebracht mit Maia, Obsidian Orbital und
+  Maia A 3 a. Zu den wichtigsten Aktivitäten gehören: Dieser Artikel erzählt die Geschichte des Kontakts
+  mit den Thargoiden von der Entdeckung unbekannter Artefakte im Jahr 3301 bis hin zu jüngsten Angriffen
+  und der Schaffung von…; Berichte über weitere unprovozierte Thargoid-Angriffe im Plejaden-Sektor haben
+  die Kernsysteme erreicht, die imperiale und zivile Schiffe in HIP 17225, H… ins Visier nahmen.'
+
 ---
 
 

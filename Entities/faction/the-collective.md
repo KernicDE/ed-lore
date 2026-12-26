@@ -11,9 +11,13 @@ related_entities:
 - alliance
 - federal-security-service
 - mars-tribune
-bio: The Collective is a mysterious group of anti-authority hacktivists active in
-  3304. They believe all information should be publicly available and have no spokespersons
-  or apparent leaders, making them nearly impossible to investigate.
+bio: The Collective is a mysterious group of anti-authority hacktivists active in 3304. They believe all
+  information should be publicly available and have no spokespersons or apparent leaders, making them
+  nearly impossible to investigate.
+bio_de: Das Kollektiv ist eine mysteriöse Gruppe antiautoritärer Hacktivisten, die im Jahr 3304 aktiv
+  ist. Die Mitglieder sind der Überzeugung, dass sämtliche Informationen öffentlich zugänglich sein sollten.
+  Das Kollektiv hat weder Sprecher noch erkennbare Anführer, was eine Untersuchung nahezu unmöglich macht.
+
 ---
 
 # The Collective
