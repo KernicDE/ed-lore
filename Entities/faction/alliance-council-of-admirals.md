@@ -11,9 +11,12 @@ related_entities:
 - league-of-reparation
 - alioth
 - donaldson-starport
-bio: 'The supreme military command body of the Alliance, the Council of Admirals suffered
-  a devastating scandal in 3304 when one of its senior members was arrested for collusion
-  with terrorist networks.'
+bio: The supreme military command body of the Alliance, the Council of Admirals suffered a devastating
+  scandal in 3304 when one of its senior members was arrested for collusion with terrorist networks.
+bio_de: Das oberste militärische Kommandogremium der Allianz, der Admiralitätsrat, wurde 3304 von einem
+  verheerenden Skandal erschüttert, als eines seiner hochrangigen Mitglieder wegen Kollaboration mit terroristischen
+  Netzwerken verhaftet wurde.
+
 ---
 
 

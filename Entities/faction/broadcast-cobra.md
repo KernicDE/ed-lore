@@ -11,9 +11,12 @@ related_entities:
 - alliance
 - federal-security-service
 - herculean-machines
-bio: 'An independent media organisation active in late 3304, Broadcast Cobra sought
-  to revolutionise galactic journalism by constructing a mobile broadcasting megaship
-  capable of reaching frontier systems.'
+bio: An independent media organisation active in late 3304, Broadcast Cobra sought to revolutionise galactic
+  journalism by constructing a mobile broadcasting megaship capable of reaching frontier systems.
+bio_de: Eine unabhängige Medienorganisation, die Ende 3304 aktiv war. Broadcast Cobra strebte danach,
+  den galaktischen Journalismus zu revolutionieren, indem sie ein mobiles Übertragungsmegaschiff errichtete,
+  das in Grenzsysteme vordringen konnte.
+
 ---
 
 
