@@ -11,9 +11,12 @@ related_entities:
 - alliance
 - federal-security-service
 - sirius-corporation
-bio: 'A political faction in the Loha system, the New Loha Party fought a brief war
-  against corporate rival Loha Holdings in late 3304, ending a long-standing rivalry
-  that had defined local politics.'
+bio: A political faction in the Loha system, the New Loha Party fought a brief war against corporate rival
+  Loha Holdings in late 3304, ending a long-standing rivalry that had defined local politics.
+bio_de: Eine politische Fraktion im System Loha, kämpfte die New Loha Party Ende 3304 einen kurzen Krieg
+  gegen den konkurrierenden Konzern Loha Holdings und beendete damit eine seit langem bestehende Rivalität,
+  die die lokale Politik geprägt hatte.
+
 ---
 
 
