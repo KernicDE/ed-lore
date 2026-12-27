@@ -4,31 +4,61 @@ title: Unusual Energy Signatures Detected
 slug: unusual_energy_signatures_detected
 date: '3304-08-29'
 source: GitHub
-summary: Engineer Ram Tah identifies three unusual energy signatures originating from
-  the NGC 2451A sector, the IC 2391 sector, and the Synuefe EN-H region. He states
-  they are of a similar nature but their meaning remains a mystery, and encourages
-  independent pilots operating in these regions to investigate.
-player_impact: Pilots can investigate the three sectors for the source of the energy
-  signatures.
+summary: Engineer Ram Tah identifies three unusual energy signatures originating from the NGC 2451A sector,
+  the IC 2391 sector, and the Synuefe EN-H region. He says they are of a similar nature but their meaning
+  remains unknown, and encourages independent pilots in these areas to investigate.
+player_impact: Pilots can travel to the three named sectors and search for the source of the energy signatures.
 persons:
 - Ram Tah
 groups: []
 locations:
-- NGC 2451A sector
-- IC 2391 sector
+- NGC 2451A
+- IC 2391
 - Synuefe EN-H
 topics:
 - exploration
 - investigation
 - research
-modern_impact: Ram Tah's detection of anomalous energy signatures opens a new line
-  of scientific inquiry and may lead to discoveries about unknown phenomena or structures
-  in the galaxy.
+modern_impact: Ram Tah's detection of anomalous energy signatures opens a new line of scientific inquiry
+  and could lead to discoveries about unknown phenomena or structures in the galaxy.
 legacy_weight: 2
 significance: low
 related_uuids:
 - e783725b-8d86-5738-8724-b2a1ffaf6f73
 - 480289fe-b6bf-5762-b6a9-7772ef25226b
+title_de: Ungewöhnliche Energiesignaturen entdeckt
+summary_de: Der Ingenieur Ram Tah identifiziert drei ungewöhnliche Energiesignaturen aus den Sektoren
+  NGC 2451A und IC 2391 sowie der Region Synuefe EN-H. Nach seinen Angaben sind sie von ähnlicher Art,
+  ihre Bedeutung ist jedoch weiterhin rätselhaft. Er ermutigt unabhängige Piloten in diesen Gebieten,
+  sie zu untersuchen.
+player_impact_de: Piloten können die drei genannten Sektoren aufsuchen und dort nach der Quelle der Energiesignaturen
+  suchen.
+modern_impact_de: Ram Tahs Entdeckung anomaler Energiesignaturen eröffnet einen neuen Forschungsansatz
+  und könnte zu Erkenntnissen über bislang unbekannte Phänomene oder Strukturen in der Galaxie führen.
+body_de: 'Drei kürzlich entdeckte Energiesignaturen wurden bestätigt, ähnlicher Art zu sein.
+
+
+  Der Ingenieur Ram Tah gab eine Erklärung gegenüber den Medien ab:
+
+
+  „Im Rahmen meiner Forschung überprüfe ich regelmäßig Daten von Überwachungssatelliten und Schiffen,
+  die untypische Signale aufgefangen haben. Obwohl sich die meisten davon als bedeutungslos erweisen,
+  habe ich diesmal drei Energiesignaturen identifiziert, die meiner Ansicht nach eine weitere Untersuchung
+  verdienen.“
+
+
+  „Die Signale stammen aus dem Sektor NGC 2451A, dem Sektor IC 2391 und der Region Synuefe EN-H. Ich habe
+  keine weiteren Daten, und zum jetzigen Zeitpunkt bleibt die Bedeutung der Signaturen ein Rätsel.“
+
+
+  „Ich ermutige alle unabhängigen Piloten, die sich in diesen Regionen bewegen, sie zu untersuchen. Selbstverständlich
+  bitte ich um Entschuldigung, falls sich dies als vergebliche Bemühung erweist, doch auf der Suche nach
+  wissenschaftlichem Wissen muss selbst die kleinste Gelegenheit genutzt werden.“'
+entities:
+- name: Ram Tah
+  type: person
+  role: Ingenieur, der die Energiesignaturen identifiziert hat und zu ihren Untersuchungen aufruft
+arc_id: null
 ---
 
 

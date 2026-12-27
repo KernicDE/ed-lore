@@ -5,10 +5,15 @@ type: person
 first_seen_date: '3304-08-24'
 last_seen_date: '3304-08-31'
 mention_count: 3
-bio: General Hollis is a pilot in the Elite Dangerous universe, active from 3304-08-24
-  to 3304-08-31. Closely associated with Betel Free, Silver Creative Network, Betel
-  security. General Hollis of Betel security expresses hope for a period of prolonged
-  peace. General Hollis of Betel security states they lack ships for effective intervention.
+bio: General Hollis is a pilot in the Elite Dangerous universe, active from 3304-08-24 to 3304-08-31.
+  Closely associated with Betel Free, Silver Creative Network, Betel security. General Hollis of Betel
+  security expresses hope for a period of prolonged peace. General Hollis of Betel security states they
+  lack ships for effective intervention.
+bio_de: General Hollis ist ein Pilot im Universum von Elite Dangerous, der vom 24.08.3304 bis zum 31.08.3304
+  aktiv war. Er ist eng mit Betel Free, Silver Creative Network und Betel security verbunden. General
+  Hollis von Betel security äußert die Hoffnung auf eine längere Friedensperiode. General Hollis von Betel
+  security erklärt, dass es an Schiffen für einen effektiven Einsatz mangelt.
+
 ---
 
 

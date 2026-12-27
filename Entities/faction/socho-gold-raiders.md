@@ -11,12 +11,18 @@ related_entities:
 - dantec-enterprise
 - rewired
 - pilots-federation
-bio: Socho Gold Raiders is a organization in the Elite Dangerous universe, active
-  from 3304-05-31 to 3304-08-31. Frequently linked with Aegis, Socho, Dantec Enterprise.
-  The Socho system, headquarters of Aegis Core, has been overtaken by the Socho Gold
-  Raiders criminal faction. A courier carrying a message from Aegis scientist Dr Mia
-  Valencourt escaped and broadcast an urgent plea for help, describing how the Raiders
+bio: Socho Gold Raiders is a organization in the Elite Dangerous universe, active from 3304-05-31 to 3304-08-31.
+  Frequently linked with Aegis, Socho, Dantec Enterprise. The Socho system, headquarters of Aegis Core,
+  has been overtaken by the Socho Gold Raiders criminal faction. A courier carrying a message from Aegis
+  scientist Dr Mia Valencourt escaped and broadcast an urgent plea for help, describing how the Raiders
   faked a Thargoid signal to ambush security forces.
+bio_de: Socho Gold Raiders ist eine Organisation im Universum von Elite Dangerous, die vom 31.05.3304
+  bis zum 31.08.3304 aktiv war. Sie steht häufig in Verbindung mit Aegis, Socho und Dantec Enterprise.
+  Das System Socho, der Hauptsitz von Aegis Core, wurde von der kriminellen Fraktion Socho Gold Raiders
+  übernommen. Ein Kurier mit einer Nachricht der Aegis-Wissenschaftlerin Dr. Mia Valencourt entkam und
+  sandte einen dringenden Hilferuf aus, in dem er schilderte, wie die Raiders ein Thargoidensignal vorgetäuscht
+  hatten, um Sicherheitskräfte in einen Hinterhalt zu locken.
+
 ---
 
 

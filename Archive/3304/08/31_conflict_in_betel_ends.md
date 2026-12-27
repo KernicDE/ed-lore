@@ -4,12 +4,11 @@ title: Conflict in Betel Ends
 slug: conflict_in_betel_ends
 date: '3304-08-31'
 source: GitHub
-summary: Authorities confirm the conflict between the Silver Creative Network and
-  Betel Free in the Betel system has ended. Both factions received support from independent
-  combat pilots, but ultimately one faction prevailed. General Hollis of Betel security
-  expresses hope for a period of prolonged peace.
-player_impact: Contributing pilots can collect rewards from Amphipolis in the Betel
-  system.
+summary: Authorities in the Betel system confirmed the end of the conflict between the Silver Creative
+  Network and Betel Free after both factions received support from independent combat pilots. Betel security
+  general Hollis expressed hope for a period of prolonged peace.
+player_impact: Pilots who contributed to the conflict can collect their promised rewards from Amphipolis
+  in the Betel system.
 persons:
 - General Hollis
 groups:
@@ -18,16 +17,61 @@ groups:
 - Betel security
 locations:
 - Betel
-- Amphipolis
 topics:
 - war
-modern_impact: The resolution of the Betel conflict demonstrates how mercenary-supported
-  faction warfare typically concludes with one side achieving dominance, though long-term
-  stability remains uncertain.
+- factions
+- rewards
+- peace
+modern_impact: The article documents a concluded faction war driven by player participation; its immediate
+  practical relevance is historical, while its appeal for lasting peace underscores the uncertain durability
+  of such outcomes.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 6fbe3058-8050-50a0-b7d3-77484a809829
+title_de: Konflikt in Betel beendet
+summary_de: Die Behörden bestätigten das Ende des Konflikts zwischen dem Silver Creative Network und Betel
+  Free im System Betel. Beide Fraktionen erhielten Unterstützung von unabhängigen Kampfpiloten, von denen
+  letztlich eine Seite obsiegte. General Hollis von der Sicherheitsbehörde von Betel hofft auf eine längere
+  Friedenszeit.
+player_impact_de: An dem Konflikt beteiligte Piloten können ihre Belohnungen auf der Station Amphipolis
+  im System Betel abholen.
+modern_impact_de: Der Artikel dokumentiert einen durch Spielerunterstützung entschiedenen Fraktionskonflikt.
+  Seine aktuelle Bedeutung ist vor allem historisch; die Hoffnung auf dauerhaften Frieden verweist zugleich
+  auf die Unsicherheit langfristiger Stabilität.
+body_de: 'Die Behörden des Systems Betel haben bestätigt, dass der Konflikt zwischen dem Silver Creative
+  Network und Betel Free beendet ist.
+
+
+  Beide Fraktionen erhielten Unterstützung von unabhängigen Kampfpiloten, denen großzügige Belohnungen
+  versprochen wurden, doch letztlich konnte es nur einen Sieger geben.
+
+
+  General Hollis von der Sicherheitsbehörde von Betel äußerte sich wie folgt:
+
+
+  „Jetzt, da diese Fehde beigelegt ist, werden wir hoffentlich eine längere Friedenszeit im System erleben.“
+
+
+  Piloten, die an dem Konflikt teilgenommen haben, können ihre Belohnungen nun auf Amphipolis im System
+  Betel abholen.'
+entities:
+- name: Silver Creative Network
+  type: faction
+  role: One of the belligerent factions in the Betel conflict
+- name: Betel Free
+  type: faction
+  role: One of the belligerent factions in the Betel conflict
+- name: General Hollis
+  type: person
+  role: Representative of Betel security who commented on the end of the conflict
+- name: Betel
+  type: system
+  role: Star system where the conflict occurred and rewards are collected
+- name: Amphipolis
+  type: station
+  role: Station from which participating pilots can collect their rewards
+arc_id: null
 ---
 
 

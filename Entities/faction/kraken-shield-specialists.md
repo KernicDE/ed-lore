@@ -11,8 +11,11 @@ related_entities:
 - los
 - asura
 - tir
-bio: 'Kraken Shield Specialists is a organization in the Elite Dangerous universe,
-  active from 3304-08-29 to 3304-08-29. Frequently linked with Los, Tir, Asura. '
+bio: 'Kraken Shield Specialists is a organization in the Elite Dangerous universe, active from 3304-08-29
+  to 3304-08-29. Frequently linked with Los, Tir, Asura. '
+bio_de: Kraken Shield Specialists ist eine Organisation im Universum von Elite Dangerous, die vom 3304-08-29
+  bis zum 3304-08-29 aktiv war. Häufig in Verbindung gebracht mit Los, Tir und Asura.
+
 ---
 
 

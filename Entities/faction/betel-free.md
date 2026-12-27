@@ -11,9 +11,12 @@ related_entities:
 - betel-security
 - carrier-enterprise
 - alliance
-bio: 'One of two factions involved in a brief civil conflict in the Betel system in
-  late 3304, Betel Free ultimately accepted the end of hostilities alongside the Silver
-  Creative Network.'
+bio: One of two factions involved in a brief civil conflict in the Betel system in late 3304, Betel Free
+  ultimately accepted the end of hostilities alongside the Silver Creative Network.
+bio_de: Betel Free war eine von zwei Fraktionen, die Ende 3304 in einen kurzen Bürgerkrieg im System Betel
+  verwickelt waren, und akzeptierte schließlich gemeinsam mit dem Silver Creative Network das Ende der
+  Feindseligkeiten.
+
 ---
 
 

@@ -11,11 +11,16 @@ related_entities:
 - betel-security
 - carrier-enterprise
 - alliance
-bio: Silver Creative Network is a media in the Elite Dangerous universe, active from
-  3304-08-24 to 3304-08-31. Frequently linked with Betel, Betel Free, Carrier Enterprise.
-  Authorities confirm the conflict between the Silver Creative Network and Betel Free
-  in the Betel system has ended. An ongoing feud between the Silver Creative Network
-  and Betel Free escalates into violence in the Betel system.
+bio: Silver Creative Network is a media in the Elite Dangerous universe, active from 3304-08-24 to 3304-08-31.
+  Frequently linked with Betel, Betel Free, Carrier Enterprise. Authorities confirm the conflict between
+  the Silver Creative Network and Betel Free in the Betel system has ended. An ongoing feud between the
+  Silver Creative Network and Betel Free escalates into violence in the Betel system.
+bio_de: Silver Creative Network ist ein Medienunternehmen im Universum von Elite Dangerous, das vom 24.08.3304
+  bis zum 31.08.3304 aktiv war. Es steht häufig in Verbindung mit Betel, Betel Free und Carrier Enterprise.
+  Die Behörden bestätigen, dass der Konflikt zwischen Silver Creative Network und Betel Free im System
+  Betel beendet ist. Eine andauernde Fehde zwischen Silver Creative Network und Betel Free eskaliert im
+  System Betel zu Gewalt.
+
 ---
 
 

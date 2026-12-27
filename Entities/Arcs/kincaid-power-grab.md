@@ -4,7 +4,7 @@ name: Kincaid's Power Grab
 type: arc
 start_date: null
 end_date: null
-article_count: 18
+article_count: 19
 key_entities: []
 description: In spring 3305, Alliance President Gibson Kincaid faced an investigation into illegal campaign
   funding while maneuvering to expand presidential authority. Backed by Admiral Frederick Yamamoto, Kincaid
@@ -35,6 +35,7 @@ phases:
 - Presidential Candidate Murdered (3304-10-05)
 - Candidates for Alliance Presidency Announced (3304-09-14)
 - Assembly to Vote on Proposed Changes (3304-09-07)
+- Alliance President Proposes Changes (3304-09-01)
 summary: What began as a corruption inquiry into Gibson Kincaid's campaign finances escalated into an
   open challenge to the Alliance's command structure. Leveraging his friendship with Admiral Frederick
   Yamamoto, Kincaid took personal control of the Zaonce fleet as a show of strength. The Council of Admirals
@@ -47,17 +48,17 @@ summary_de: Was als Korruptionsuntersuchung gegen Gibson Kincaids Wahlkampffinan
   Ziegler verurteilte ihn als politische Selbstinszenierung, die an Hochverrat grenzt, und Premierminister
   Edmund Mahon forderte Kincaids Rücktritt.
 status: Ongoing
-outcome: Gibson Kincaid’s August 3305 seizure of the Zaonce Fleet failed under Council and loyalist Alliance
-  Defence Force action, ending with his death. The October 3304 presidency, secured after Fazia Silva’s
-  unresolved case and a disputed Council of Admirals appointment, remains a backdrop. Presidential authority
-  curbs endured, Edmund Mahon’s civilian leadership stayed intact, and the Assembly is now set to vote
-  on proposed changes.
-outcome_de: Gibson Kincaids Machtübernahme der Zaonce-Flotte im August 3305 scheiterte durch Einsätze
-  des Rates und loyaler Einheiten der Allianz-Verteidigungsstreitkräfte und endete mit seinem Tod. Seine
-  Wahl zum Präsidenten im Oktober 3304, die von Fazia Silvas ungeklärtem Fall und einer umstrittenen Ernennung
-  im Rat der Admirale überschattet wurde, bleibt Hintergrund. Die Beschränkungen der Präsidentschaftsgewalt
-  blieben bestehen, Edmund Mahons zivile Führung intakt; nun stimmt die Versammlung über geplante Änderungen
-  ab.
+outcome: 'Gibson Kincaid’s August 3305 attempt to seize control of the Zaonce Fleet failed under action
+  by the Alliance Council and loyalist Alliance Defence Force forces, ending with his death. His earlier
+  presidency remains a backdrop: presidential powers stayed curtailed, Prime Minister Edmund Mahon’s civilian
+  leadership remained intact, and Fazia Silva’s unresolved case left its political legacy unsettled. The
+  Alliance Assembly is now set to vote on proposed changes.'
+outcome_de: 'Gibson Kincaids Versuch vom August 3305, die Kontrolle über die Flotte von Zaonce zu übernehmen,
+  scheiterte am Vorgehen des Rates der Allianz und treuer Kräfte der Alliance Defence Force und endete
+  mit seinem Tod. Seine frühere Präsidentschaft bleibt Hintergrund: Die Präsidentschaftsbefugnisse blieben
+  eingeschränkt, die zivile Führung von Premierminister Edmund Mahon bestand weiter, und der ungelöste
+  Fall Fazia Silvas hinterließ ein offenes politisches Erbe. Die Versammlung der Allianz wird nun über
+  vorgeschlagene Änderungen abstimmen.'
 significance: medium
 
 ---

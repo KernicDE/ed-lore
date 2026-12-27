@@ -4,13 +4,11 @@ title: Juanita Bishop runs for Congress
 slug: juanita_bishop_runs_for_congress
 date: '3304-08-31'
 source: GitHub
-summary: Anti-cult campaigner Juanita Bishop announces her candidacy for Federal Congress
-  as an independent candidate, capitalising on her strong following from vocal condemnation
-  of the Far God cult. At a rally, she promises to rid the Federation of Thargoid
-  spies. Dr Jameelah Griffin of the Galactic Interfaith Commune accuses Bishop of
-  building her powerbase on fear and paranoia, and notes that Far God chapters continue
-  to vanish without trace.
-player_impact: None
+summary: Anti-cult campaigner Juanita Bishop announces her independent candidacy for Federal Congress,
+  drawing on her strong following from vocal condemnation of the Far God cult. At a rally, she promises
+  to rid the Federation of Thargoid spies. Dr Jameelah Griffin accuses Bishop of building her powerbase
+  on fear and paranoia and notes that Far God chapters continue to vanish without trace.
+player_impact: Not specifically mentioned
 persons:
 - Juanita Bishop
 - Jameelah Griffin
@@ -21,12 +19,14 @@ groups:
 - Far God cult
 locations: []
 topics:
-- alien contact
 - religion
 - politics
-modern_impact: Bishop's congressional campaign represents the politicisation of anti-xeno
-  sentiment, transforming religious persecution into an electoral platform and raising
-  concerns about the erosion of civil liberties in the Federation.
+- thargoids
+- civil liberties
+modern_impact: Bishop’s congressional campaign illustrates the politicisation of anti-Thargoid sentiment
+  and the transformation of religious persecution into an electoral platform. The accompanying warnings
+  about fearmongering, civil rights and the unexplained disappearance of Far God chapters connect it to
+  wider debates over liberties and extremism in the Federation.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -34,6 +34,61 @@ related_uuids:
 - f12c2ec4-bbcc-55f0-87ac-1594fe3eb363
 - d9093b90-7659-5e5b-ac01-e545fe66530b
 - 334fc5ad-8484-5b75-8418-d393f7045533
+title_de: Juanita Bishop kandidiert für den Kongress
+summary_de: Die Anti-Kult-Kämpferin Juanita Bishop kündigt ihre Kandidatur für den Föderalen Kongress
+  als unabhängige Kandidatin an und nutzt dabei die starke Anhängerschaft, die sie durch ihre scharfe
+  Verurteilung des Far-God-Kults gewonnen hat. Auf einer Kundgebung verspricht sie, die Föderation von
+  Thargoid-Spionen zu befreien. Dr. Jameelah Griffin vom Galactic Interfaith Commune wirft Bishop vor,
+  ihre Machtbasis auf Angst und Paranoia zu gründen, und weist darauf hin, dass Far-God-Gemeinschaften
+  weiterhin spurlos verschwinden.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Bishops Kongresskandidatur zeigt die Politisierung anti-xenophiler bzw. anti-Thargoid-Gesinnung,
+  indem religiöse Verfolgung in ein Wahlkampfprogramm umgewandelt wird. Die Warnungen vor Angstmacherei,
+  einer Verletzung bürgerlicher Rechte und den ungeklärten Verschwinden von Far-God-Gemeinschaften verbinden
+  den Beitrag mit größeren Konflikten um Freiheitsrechte und Extremismus in der Föderation.
+body_de: 'Juanita Bishop, eine führende Kämpferin gegen den Far-God-Kult, hat angekündigt, dass sie für
+  den Föderalen Kongress kandidiert.
+
+
+  Frau Bishops lautstarke Verurteilung der Thargoid-Verehrung hat ihr in vielen föderalen Systemen eine
+  starke Anhängerschaft verschafft. Sie wirbt nun um die Wahl in den Kongress als unabhängige Kandidatin.
+
+
+  Auf einer Kundgebung gegen die Far-God-Sekte wandte sich Frau Bishop an die Menge:
+
+
+  „Ich habe vielleicht keine politische Erfahrung, aber mir liegt der Schutz anständiger Familien vor
+  alien-liebenden Abweichlern am Herzen. Wenn ihr mich in den Kongress wählt, werde ich dafür sorgen,
+  dass unsere Führer uns die Thargoid-Spione vertreiben, die unsere großartige Föderation untergraben!“
+
+
+  Dr. Jameelah Griffin vom Galactic Interfaith Commune gab folgende Antwort:
+
+
+  „Juanita Bishop baut ihre Machtbasis auf der Angst und Paranoia auf, die sie selbst hervorgerufen hat.
+  Wie schon zuvor wird eine harmlose Religion zum Sündenbock für die Übel der Gesellschaft gemacht.“
+
+
+  „Wir sollten uns vielmehr darüber Sorgen machen, dass Far-God-Gemeinschaften weiterhin spurlos verschwinden.
+  Wenn sie bedroht sind, ist es unsere Pflicht, ihnen Schutz zu bieten. Diese Menschen sind keine Außerirdischen,
+  sondern Bürger mit gesetzlichen Rechten, ungeachtet Bishops Bemühungen, sie zu entmenschlichen.“'
+entities:
+- name: Juanita Bishop
+  type: person
+  role: Kandidatin für den Föderalen Kongress und führende Gegnerin des Far-God-Kults
+- name: Far God cult
+  type: faction
+  role: Religiöse Sekte, die Thargoids verehrt
+- name: Federal Congress
+  type: faction
+  role: Legislativorgan der Föderation, für das Bishop kandidiert
+- name: Dr Jameelah Griffin
+  type: person
+  role: Sprecherin des Galactic Interfaith Commune, die Bishops Kampagne kritisiert
+- name: Galactic Interfaith Commune
+  type: faction
+  role: Religiöse Organisation, die sich für den Schutz der Far-God-Gemeinschaften ausspricht
+arc_id: far-god-cult
 ---
 
 

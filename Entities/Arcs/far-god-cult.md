@@ -4,7 +4,7 @@ name: Far God Cult
 type: arc
 start_date: null
 end_date: null
-article_count: 9
+article_count: 11
 key_entities: []
 description: Investigation into the mysterious Far God sect, whose members vanished from known space.
   Abandoned outposts, recovered logs and attacks on their settlements raise questions about their fate
@@ -22,6 +22,8 @@ phases:
 - Week in Review (3304-09-09)
 - Thargoid Sympathiser Arrests Increase (3304-09-08)
 - Far God Campaign Concludes (3304-09-07)
+- Juanita Bishop runs for Congress (3304-08-31)
+- Far God Campaign (3304-08-31)
 summary: Dr Alfred Ulyanov studies the vanished Far God worshippers after explorers find abandoned outposts
   in Etain, revealing their flight, suspended animation and the unclear circumstances of the attacks on
   their settlements.
@@ -29,18 +31,15 @@ summary_de: Dr. Alfred Ulyanov untersucht die verschwundenen Far-God-Anhänger, 
   verlassene Außenposten in Etain entdecken. Die Funde offenbaren ihre Flucht, Kälteschlaf und die unklaren
   Umstände der Angriffe auf ihre Siedlungen.
 status: Ongoing
-outcome: 'The Far God Cult is no longer considered extinct: an official investigation confirmed a surviving
-  remnant, and its disappearance is interpreted as concealment or flight, contradicting claims of abandoned
-  outposts. Public hostility persists, including calls to execute cult worshippers, while arrests of alleged
-  Thargoid sympathisers have risen following the conclusion of the Far God campaign. The cult’s beliefs
-  remain subject to scholarly study; related political fallout included the collapse of Bishop’s congressional
-  bid.'
-outcome_de: 'Der Far-God-Kult gilt nicht mehr als ausgestorben: Eine offizielle Untersuchung bestätigte
-  das Überleben einer Gruppe, deren Verschwinden nun als Verbergung oder Flucht gedeutet wird; Behauptungen
-  über aufgegebene Außenposten sind damit widerlegt. Die öffentliche Feindseligkeit hält an, auch wegen
-  Aufrufen zur Hinrichtung von Anhängern. Nach Abschluss der Far-God-Kampagne steigt zudem die Zahl der
-  Verhaftungen mutmaßlicher Thargoiden-Sympathisanten. Die Glaubensvorstellungen werden weiterhin wissenschaftlich
-  untersucht; zu den Folgen gehörte das Scheitern von Bishops Kandidatur für den Kongress.'
+outcome: The Far God Cult survives as a confirmed remnant, its disappearance attributed to concealment
+  or flight rather than abandonment. Hostility persists, including demands for execution and increased
+  arrests of suspected Thargoid sympathisers after the Far God campaign. Its beliefs remain academically
+  studied, and its political fallout contributed to Juanita Bishop’s congressional bid collapsing.
+outcome_de: Der Far-God-Kult besteht als bestätigter Überrest weiter, wobei sein Verschwinden als Tarnung
+  oder Flucht statt als Aufgabe gedeutet wird. Die Feindseligkeit währt an, darunter Todesforderungen
+  und vermehrte Verhaftungen vermeintlicher Thargoiden-Sympathisanten nach der Far-God-Kampagne. Seine
+  Überzeugungen werden weiterhin wissenschaftlich untersucht; der politische Nachhall trug zum Scheitern
+  von Juanita Bishops Kongresskandidatur bei.
 significance: medium
 
 ---
