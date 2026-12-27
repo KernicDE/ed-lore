@@ -4,13 +4,11 @@ title: The Presidential Power Struggle
 slug: the_presidential_power_struggle
 date: '3304-09-21'
 source: GitHub
-summary: Journalist Vanya Driscoll analyses the Alliance presidential race in The
-  Alliance Tribune. Elijah Beck represents the status quo, Fazia Silva promises economic
-  growth through new financial policies welcomed by corporations, and Gibson Kincaid's
-  proposal for executive powers generates the most controversy. Kincaid claims a single
-  controlling voice will enable the Alliance to challenge rival superpowers. Rumours
-  suggest the Empire and Federation are watching the election more closely than usual.
-player_impact: None
+summary: 'Political journalist Vanya Driscoll analyses the Alliance presidential race: Elijah Beck stands
+  for the status quo, Fazia Silva promises economic growth, and incumbent Gibson Kincaid''s proposal for
+  executive presidential powers is generating controversy but also notable support. Rumours suggest the
+  Empire and Federation are watching the election more closely than usual.'
+player_impact: Not specifically mentioned
 persons:
 - Vanya Driscoll
 - Gibson Kincaid
@@ -23,10 +21,11 @@ groups:
 locations: []
 topics:
 - politics
-modern_impact: Driscoll's analysis frames the election as a genuine power struggle
-  with galactic implications, as Kincaid's executive power bid could transform the
-  Alliance from a consensual union into a centralised superpower rivalling the Empire
-  and Federation.
+- alliance-presidency
+- galactic-power-struggle
+modern_impact: This article marks the beginning of Gibson Kincaid's bid to centralise power in the Alliance
+  presidency, a storyline that eventually leads to the constitutional crisis, his removal from office,
+  and lasting changes to the Alliance's political structure.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -34,6 +33,62 @@ related_uuids:
 - 9e863e7e-1a91-597a-b4dc-876cfc1aba3c
 - d0865fea-f2ad-5f69-a30d-5d82d30413b9
 - 3f27f8ea-f91e-550d-a92c-50ff318293a7
+entities:
+- name: Vanya Driscoll
+  type: person
+  role: political journalist writing for The Alliance Tribune
+- name: Elijah Beck
+  type: person
+  role: Alliance presidential candidate supporting the status quo
+- name: Fazia Silva
+  type: person
+  role: Alliance presidential candidate and entrepreneur promising economic growth
+- name: Gibson Kincaid
+  type: person
+  role: incumbent Alliance president seeking executive powers
+- name: Edmund Mahon
+  type: person
+  role: Prime Minister of the Alliance
+- name: The Alliance Tribune
+  type: faction
+  role: Alliance news publication
+- name: Alliance Assembly
+  type: faction
+  role: parliamentary body considering Kincaid's proposal
+arc_id: kincaid-power-grab
+title_de: Der Machtkampf um die Präsidentschaft
+summary_de: 'Die politische Journalistin Vanya Driscoll analysiert den Präsidentschaftswahlkampf der Allianz:
+  Elijah Beck repräsentiert den Status quo, Fazia Silva verspricht wirtschaftliches Wachstum, und Amtsinhaber
+  Gibson Kincaids Vorschlag für exekutive Befugnisse des Präsidenten sorgt für Kontroversen, findet aber
+  bemerkenswert viel Zustimmung. Gerüchte besagen, dass das Imperium und die Föderation die Wahl genauer
+  als üblich beobachten.'
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Dieser Artikel markiert den Beginn von Gibson Kincaids Bestreben, die Macht im Amt des
+  Allianz-Präsidenten zu zentralisieren – eine Handlungslinie, die letztlich zur Verfassungskrise, zu
+  seiner Absetzung und zu dauerhaften Veränderungen der politischen Struktur der Allianz führte.
+body_de: 'Da sich das Rennen um die Präsidentschaft der Allianz beschleunigt, hat die politische Journalistin
+  Vanya Driscoll eine Analyse in The Alliance Tribune veröffentlicht:
+
+
+  „Die Wahl eines neuen Präsidenten ist gewöhnlich eine zeremonielle Angelegenheit, bei der die Wähler
+  ein öffentliches ‚Gesicht'' für die Allianz bestimmen. Doch dieses Jahr handelt es sich um einen echten
+  Machtkampf – einen, der weitreichende Folgen haben könnte."
+
+
+  „Elijah Beck ist der einzige Kandidat, der mit dem Status quo zufrieden zu sein scheint. Die Unternehmerin
+  Fazia Silva hingegen verspricht, die Wirtschaft anzukurbeln und den Handel zu fördern. Ihre neuen Finanzpolitiken
+  wurden gleichermaßen von interstellaren Konzernen und kleinen Unternehmen begrüßt."
+
+
+  „Präsident Gibson Kincaid sorgt jedoch für die meiste Kontroverse. Sein Vorschlag, dass das Präsidentenamt
+  exekutive Befugnisse umfassen sollte, wird von der Versammlung ernst genommen. Kincaid behauptet, dass
+  eine einzige kontrollierende Stimme es der Allianz ermöglichen werde, ‚die Vorherrschaft unserer Rivalen
+  herauszufordern''."
+
+
+  „Diese kampfbereite Rhetorik findet erstaunlich viel Unterstützung. Viele sind der Ansicht, dass die
+  Allianz stärker sein könnte und dass Premierminister Mahon oft durch Bürokratie behindert wird. Gerüchten
+  zufolge beobachten das Imperium und die Föderation diese Wahl deutlich genauer als üblich."'
 ---
 
 

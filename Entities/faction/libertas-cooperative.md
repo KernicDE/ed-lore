@@ -11,12 +11,19 @@ related_entities:
 - munshin-manatee-meat
 - alliance
 - federal-security-service
-bio: 'Libertas Cooperative is a organization active in Elite Dangerous lore from 3301-09-16
-  to 3304-09-22. Frequently associated with Munshin, Ocrinox''s Orbiter, Munshin Manatee
-  Meat. Key activities include: Weekly summary covering Maddox Hurd''s criminal connections
-  causing investor flight from Herculean Machines, the announcement of Alliance presidenti...;
-  Weekly summary covering Vanya Driscoll''s analysis of Alliance presidential candidates,
-  Lloyd Hardacre''s arrest after his robot exposed corporate fr...'
+bio: 'Libertas Cooperative is a organization active in Elite Dangerous lore from 3301-09-16 to 3304-09-22.
+  Frequently associated with Munshin, Ocrinox''s Orbiter, Munshin Manatee Meat. Key activities include:
+  Weekly summary covering Maddox Hurd''s criminal connections causing investor flight from Herculean Machines,
+  the announcement of Alliance presidenti...; Weekly summary covering Vanya Driscoll''s analysis of Alliance
+  presidential candidates, Lloyd Hardacre''s arrest after his robot exposed corporate fr...'
+bio_de: 'Die Libertas Cooperative ist eine Organisation, die in den Hintergrundgeschichten von Elite Dangerous
+  vom 16.09.3301 bis zum 22.09.3304 aktiv war. Häufig werden damit Munshin, Ocrinox''s Orbiter und Munshin
+  Manatee Meat in Verbindung gebracht. Zu den wichtigsten Aktivitäten zählen: eine Wochenzusammenfassung
+  zu Maddox Hurds kriminellen Verbindungen, die einen Investorenrückzug von Herculean Machines verursachten,
+  sowie die Ankündigung der Präsidentschaftskandidaten der Allianz; eine Wochenzusammenfassung zu Vanya
+  Driscolls Analyse der Präsidentschaftskandidaten der Allianz, Lloyd Hardacres Festnahme, nachdem sein
+  Roboter Unregelmäßigkeiten bei einem Konzern aufgedeckt hatte, und weitere Ereignisse.'
+
 ---
 
 
