@@ -36,6 +36,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # Always checkout the current tip of main when the job starts, not the
+          # stale commit SHA captured at workflow_dispatch trigger time.
+          ref: main
 
       - uses: actions/setup-python@v5
         with:
@@ -97,16 +101,26 @@ jobs:
           fi
           git commit -m "enrich+translate via Kimi API (batch of ${{ inputs.max_articles || 50 }}) [skip ci]"
           pushed=0
-          for i in 1 2 3 4; do
-            if git pull --rebase origin main && git push origin main; then
-              pushed=1
-              break
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            # -X theirs in a rebase resolves conflicting hunks in favour of our
+            # replayed commit (valid freshly generated translations); both sides
+            # are valid for the same article, so this never drops new files.
+            if git rebase -X theirs origin/main; then
+              # Rebuild derived JSONs from the merged Markdown sources so
+              # generated files never conflict or go stale after a merge.
+              python scripts/build_graph.py && git add -A && git commit --amend --no-edit
+              if git push origin main; then
+                pushed=1
+                break
+              fi
+            else
+              git rebase --abort 2>/dev/null || true
             fi
-            git rebase --abort 2>/dev/null || true
             sleep 15
           done
           if [ "$pushed" -ne 1 ]; then
-            echo "ERROR: push failed after 4 attempts" >&2
+            echo "ERROR: push failed after 5 attempts" >&2
             exit 1
           fi
 
