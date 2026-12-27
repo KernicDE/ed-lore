@@ -20,18 +20,22 @@ phases:
 - 'Phase 3: Thargoid Reassertion (3305-07-18)'
 - Thargoids Defend Meta-Alloy Sources (3305-07-25)
 - Thargoid Sensor Disruption Neutralised (3304-11-29)
+- Galactic News  Federal Blockade Ends (3303-09-09)
+- Galactic News  Cold War Thawing (3303-09-02)
 summary: The discovery of alien barnacles producing meta-alloys sparked a superpower race for control
   and became a flashpoint in human-Thargoid relations.
 status: Ongoing
-outcome: Despite the neutralisation of Thargoid sensor disruption on 29 November 3304, meta-alloys remain
-  strategically vital and barnacle sites stay active. The Pleiades persist as contested territory; following
-  the 25 July 3305 confirmation that Thargoids now defend meta-alloy sources, competition for these resources
-  has intensified.
+outcome: Meta-alloys remain strategically vital despite the neutralisation of Thargoid sensor disruption,
+  with barnacle sites active and the Pleiades contested. Since Thargoids were confirmed defending meta-alloy
+  sources, competition for the resources has intensified. The crisis unfolded amid an earlier easing of
+  superpower tensions, including the end of the Federal blockade and a thaw in the Federal–Imperial cold
+  war.
 significance: high
-outcome_de: Nach der Neutralisierung der Thargoid-Sensörstörung am 29. November 3304 bleiben Meta-Legierungen
-  strategisch entscheidend und Barnakel-Standorte weiterhin aktiv. Die Plejaden gelten weiterhin als umkämpftes
-  Gebiet; seit der Meldung vom 25. Juli 3305, „dass Thargoiden nun Meta-Legierungsquellen verteidigen“,
-  hat sich der Wettbewerb um diese Ressourcen verschärft.
+outcome_de: Meta-Legierungen bleiben trotz der Neutralisierung der thargoidischen Sensorstörung strategisch
+  entscheidend; Barnacle-Standorte sind aktiv und die Plejaden umkämpft. Seit bestätigt ist, dass Thargoiden
+  die Quellen verteidigen, hat sich der Wettbewerb verschärft. Die Krise vollzog sich vor dem Hintergrund
+  einer früheren Entspannung zwischen den Supermächten, darunter das Ende der föderalen Blockade und der
+  Tauwetterkurs im föderal-imperialen Kalten Krieg.
 
 ---
 

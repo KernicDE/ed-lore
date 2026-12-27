@@ -11,10 +11,14 @@ related_entities:
 - beaumont-dock
 - synuefai-lx-r-d5-28
 - bd22-4939
-bio: The Spinward Marches Alliance Concern is an Alliance-aligned humanitarian organisation.
-  In 3302 it led a successful relief campaign for the Morrina system following criminal
-  gang activity and civil unrest, and later supported Alliance exploration outposts
-  in the California Nebula.
+bio: The Spinward Marches Alliance Concern is an Alliance-aligned humanitarian organisation. In 3302 it
+  led a successful relief campaign for the Morrina system following criminal gang activity and civil unrest,
+  and later supported Alliance exploration outposts in the California Nebula.
+bio_de: Die Spinward Marches Alliance Concern ist eine der Allianz nahestehende humanitäre Organisation.
+  Im Jahr 3302 leitete sie nach kriminellen Bandenaktivitäten und bürgerlichen Unruhen eine erfolgreiche
+  Hilfskampagne für das Morrina-System und unterstützte später Erkundungsaußenposten der Allianz im California
+  Nebula.
+
 ---
 
 # Spinward Marches Alliance Concern

@@ -11,10 +11,14 @@ related_entities:
 - tranquillity
 - leesti
 - diso
-bio: Guardians of Tranquillity is a organization in the Elite Dangerous universe,
-  active from 3303-11-17 to 3303-11-17. Frequently linked with Independent Leesti
-  for Equality, Tarach Tor, Tranquillity. The Guardians denied the event is an attempt
-  to upstage their rivals.
+bio: Guardians of Tranquillity is a organization in the Elite Dangerous universe, active from 3303-11-17
+  to 3303-11-17. Frequently linked with Independent Leesti for Equality, Tarach Tor, Tranquillity. The
+  Guardians denied the event is an attempt to upstage their rivals.
+bio_de: Guardians of Tranquillity ist eine Organisation im Universum von Elite Dangerous, die vom 17.11.3303
+  bis zum 17.11.3303 aktiv war. Sie steht häufig in Verbindung mit Independent Leesti for Equality, Tarach
+  Tor und Tranquillity. Die Guardians bestritten, dass das Ereignis den Versuch darstellte, ihre Rivalen
+  zu übertreffen.
+
 ---
 
 

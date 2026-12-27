@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 192
+article_count: 184
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -70,6 +70,53 @@ phases:
 - Proactive or Reactive (3304-02-16)
 - Galactic Leaders Renew Appeals for Aid (3304-02-09)
 - Starport Attacks Continue (3304-01-26)
+- HIP 17692 Operation Concludes (3304-01-19)
+- Thargoid Assault Continues (3304-01-13)
+- New Technology from Aegis (3304-01-13)
+- The Liberation of HIP 17692 (3304-01-12)
+- One Year On (3304-01-12)
+- Galactic News  Further Migration to Colonia (3303-12-30)
+- Galactic News  Core Dynamics Campaign Concludes (3303-12-29)
+- 'Galactic News: More Starports Attacked (3303-12-23)'
+- Galactic News  Type 10 Defender Now Available (3303-12-22)
+- Community Goal  Core Dynamics Campaign (3303-12-22)
+- Galactic News  Authorities Urge Public Not to Panic (3303-12-21)
+- Galactic News  Lakon Announces New Ship (3303-12-17)
+- Galactic News  Starports Attacked by Thargoids (3303-12-15)
+- Galactic News  Aegis Initiative off to a Promising Start (3303-12-08)
+- Community Goal  The Colonia Exodus (3303-12-08)
+- Galactic News  Fifth Aegis Campaign Concludes (3303-12-01)
+- Galactic News  New Aegis Initiative (3303-12-02)
+- Community Goal  Fifth Aegis Initiative (3303-11-24)
+- Galactic News  Galactic Authorities Call for Calm (3303-11-18)
+- Galactic News  Previously Unseen Thargoid Ships in Electra (3303-11-16)
+- Galactic News  Taipan AX1 Announced (3303-11-11)
+- Galactic News  Pleiades Rescue Operation Concludes (3303-11-10)
+- Galactic News  Operation Andronicus Concludes (3303-11-10)
+- Community Goal  Rescue Operation in the Pleiades (3303-11-03)
+- Community Goal  Operation Andronicus (3303-11-03)
+- Galactic News  Capital Ships Vulnerable to Thargoid Attack (3303-10-28)
+- Galactic News  Analysis from the Galaxy’s Most Powerful (3303-10-28)
+- Galactic News  Fourth Aegis Campaign Concludes (3303-10-20)
+- Galactic News  Third Aegis Campaign Concludes (3303-10-13)
+- Galactic News  Speculation over Thargoid Ship (3303-10-14)
+- Galactic News  Thargoids Continuing to Adapt (3303-10-13)
+- Community Goal  Fourth Aegis Initiative (3303-10-13)
+- Galactic News  Empire Pulls Out of Pleiades (3303-10-12)
+- Galactic News  Thargoid Threat Continues to Escalate (3303-10-07)
+- Galactic News  Second Aegis Campaign Concludes (3303-10-06)
+- Community Goal  Third Aegis Initiative (3303-10-06)
+- Galactic News  Report from the Front Lines (3303-09-30)
+- Galactic News  Thargoids Adapting Rapidly (3303-10-04)
+- Galactic News  Further Thargoid Attacks (3303-09-30)
+- Galactic News  Engineers' Campaign Concludes (3303-09-29)
+- Community Goal  Second Aegis Initiative (3303-09-29)
+- Galactic News  Federation Addresses Rumours (3303-09-22)
+- Galactic News  Aegis to Widen Remit (3303-09-22)
+- Community Goal  Engineers Appeal for Thargoid Material (3303-09-22)
+- Galactic News  Federal Capital Ship Destroyed by Thargoids (3303-09-16)
+- Galactic News  The Thargoid Situation (3303-08-26)
+- Galactic News  Federal Security Chief Liaising with Aegis (3303-08-19)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -78,19 +125,20 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: Humanity remains at war with the Thargoids, but their repulsion from the core systems on 22 June
-  3304, recovering starports and the concluded repair initiative have eased immediate pressure. Aegis
-  in Sol coordinates research and defence, supporting operations in the Pleiades, Ebor and Merope, while
-  Professor Palin maintains an external foothold in Witch Head. The stranded Gnosis and limited frontier
-  support continue to strain resources. „Mysteries of the Far God“ fuels exotheological unrest, complicating
-  coordination, settlement and regional defence.
-outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoiden, doch deren Vertreibung
-  aus den Kernsystemen am 22. Juni 3304, die wiederhergestellten Raumhäfen und die abgeschlossene Reparaturinitiative
-  haben den unmittelbaren Druck gemindert. Aegis in Sol koordiniert Forschung und Verteidigung und unterstützt
-  Operationen in den Plejaden, Ebor und Merope, während Professor Palin einen externen Stützpunkt im Witch-Head-Sektor
-  unterhält. Die gestrandete Gnosis und die begrenzte Unterstützung an der Grenze beanspruchen weiterhin
-  die Ressourcen. „Mysteries of the Far God“ schürt exotheologische Unruhen und erschwert Koordination,
-  Besiedlung und regionale Verteidigung.
+outcome: Humanity remains at war with the Thargoids, despite their repulsion from the core systems, recovered
+  starports and completed repairs. Aegis in Sol coordinates research and defence, supporting operations
+  in the Pleiades, Ebor and Merope, while Professor Palin maintains a foothold in Witch Head. The successful
+  liberation of HIP 17692 and new anti-Thargoid technology offer limited relief, but the stranded Gnosis,
+  strained frontier support and ongoing attacks sustain pressure. „Mysteries of the Far God“ fuels exotheological
+  unrest, complicating coordination and defence.
+outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoiden, obwohl deren Vertreibung
+  aus den Kernsystemen, die Rückeroberung der Starports und abgeschlossene Reparaturen den unmittelbaren
+  Druck gemildert haben. Aegis in Sol koordiniert Forschung und Verteidigung und unterstützt Operationen
+  in den Plejaden, Ebor und Merope, während Professor Palin in Witch Head einen Außenstützpunkt unterhält.
+  Die erfolgreiche Befreiung von HIP 17692 und neue Anti-Thargoid-Technologie bieten begrenzte Erleichterung.
+  Die gestrandete Gnosis, angespannte Versorgung der Grenzgebiete und anhaltende Angriffe belasten jedoch
+  weiterhin die Ressourcen. „Mysteries of the Far God“ schürt exotheologische Unruhen und erschwert Koordination
+  und Verteidigung.
 significance: high
 
 ---

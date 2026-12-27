@@ -4,34 +4,90 @@ title: Community Goal   Setting up the Candy Shop
 slug: community_goal_setting_up_the_candy_shop
 date: '3303-09-29'
 source: GitHub
-summary: The Candy Crew Guild announces plans to establish a capital shipyard and
-  scientific research vessel in the Irusan system. The organisation has placed an
-  open order for palladium, titanium and robotics for delivery to Bella Port in Irusan.
-player_impact: Deliver palladium, titanium and robotics to Bella Port in the Irusan
-  system.
+summary: The Candy Crew Guild announces plans to establish a capital shipyard and a scientific research
+  vessel in the Irusan system. It requests palladium, titanium and robotics from independent pilots for
+  delivery to Bella Port, with security forces and its own wings protecting trade lanes.
+player_impact: Deliver palladium, titanium and robotics to Bella Port in the Irusan system between 28
+  September 3303 and the end of the one-week campaign to earn rewards.
 persons:
 - Raijiin
 groups:
 - Candy Crew Guild
 locations:
 - Irusan
-- Bella Port
 topics:
+- community goal
 - construction
-- corporate expansion
-- crime
-- research
-- ship
 - trade
+- corporate expansion
 technologies: []
-modern_impact: The Candy Crew Guild's expansion in Irusan demonstrates the growth
-  of independent corporate infrastructure and pilot-driven economic development.
+modern_impact: The campaign illustrates how independent player-backed organisations used Community Goals
+  to expand corporate infrastructure, combining economic development with organised protection of trade
+  routes.
 legacy_weight: 2
 significance: low
 related_uuids:
 - ca62a7f0-8f15-5adc-af97-5589e2f09c09
 - 92e1cd71-0db3-521d-b9a2-9f1076635616
 - 042f3cd8-4931-53e8-b0dd-ffddd5d3ae4d
+title_de: 'Community Goal: Einrichtung des Candy Shop'
+summary_de: Die Candy Crew Guild kündigt Pläne zur Errichtung einer Großschiffswerft und eines wissenschaftlichen
+  Forschungsschiffs im System Irusan an. Unabhängige Piloten werden zur Lieferung von Palladium, Titan
+  und Robotik an Bella Port aufgefordert, während Sicherheitskräfte und eigene Gruppen die Handelsrouten
+  schützen.
+player_impact_de: Liefern Sie Palladium, Titan und Robotik an Bella Port im System Irusan. Die Kampagne
+  beginnt am 28. September 3303 und dauert eine Woche beziehungsweise bis zur vorzeitigen Erreichung des
+  endgültigen Ziels. Die teilnehmenden Piloten werden belohnt.
+modern_impact_de: Die Kampagne zeigt, wie unabhängige, von Spielern getragene Organisationen über Community
+  Goals unternehmerische Infrastruktur ausbauten und dabei wirtschaftliche Entwicklung mit dem organisierten
+  Schutz von Handelsrouten verbanden.
+body_de: 'Die Candy Crew Guild, eine unabhängige Unternehmensorganisation mit Sitz im System Irusan, hat
+  Pläne angekündigt, in ihrem Heimatsystem eine Großschiffswerft und ein wissenschaftliches Forschungsschiff
+  zu errichten. Dazu hat sie eine offene Bestellung über verschiedene Güter aufgegeben, die für den Bau
+  benötigt werden.
+
+
+  Commander Raijiin, der Leiter der Organisation, erläuterte die Einzelheiten der Kampagne.
+
+
+  „Wir benötigen Mengen an Palladium, Titan und Robotik und ermutigen alle fähigen und willigen Piloten,
+  uns zu unterstützen.“
+
+
+  „Wir rechnen damit, dass die Initiative Störenfriede anziehen wird, doch die Sicherheit im System wurde
+  verstärkt und viele unserer eigenen Gruppen patrouillieren auf den Handelsrouten, um sicherzustellen,
+  dass keine Straftat unbestraft bleibt.“
+
+
+  Die Candy Crew Guild hat versprochen, Piloten zu belohnen, die die angeforderten Güter an Bella Port
+  im System Irusan liefern.
+
+
+  Die Kampagne beginnt am 28. September 3303 und läuft eine Woche. Sollte das endgültige Ziel früher als
+  geplant erreicht werden, endet die Kampagne sofort.'
+entities:
+- name: Candy Crew Guild
+  type: faction
+  role: Unabhängige Unternehmensorganisation, die das Bauprojekt initiiert und die Kampagne ausrichtet
+- name: Commander Raijiin
+  type: person
+  role: Leiter der Candy Crew Guild
+- name: Irusan
+  type: system
+  role: Heimatsystem der Organisation und Ziel des Bauprojekts
+- name: Bella Port
+  type: station
+  role: Lieferziel für die angeforderten Güter
+- name: Palladium
+  type: technology
+  role: Angefordertes Baumaterial
+- name: Titan
+  type: technology
+  role: Angefordertes Baumaterial
+- name: Robotik
+  type: technology
+  role: Angeforderte Komponenten für den Bau
+arc_id: null
 ---
 
 

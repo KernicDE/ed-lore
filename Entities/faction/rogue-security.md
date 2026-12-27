@@ -10,10 +10,14 @@ related_entities:
 - run
 - smith-port
 - leif-enterprise
-bio: Rogue Security is a organization in the Elite Dangerous universe, active from
-  3303-12-08 to 3303-12-08. Frequently linked with Run, Rogue Runners, Smith Port.
-  The Rogue Runners have announced the successful conclusion of their campaign to
-  renovate Leif Enterprise asteroid base in the Run system.
+bio: Rogue Security is a organization in the Elite Dangerous universe, active from 3303-12-08 to 3303-12-08.
+  Frequently linked with Run, Rogue Runners, Smith Port. The Rogue Runners have announced the successful
+  conclusion of their campaign to renovate Leif Enterprise asteroid base in the Run system.
+bio_de: Rogue Security ist eine Organisation im Universum von Elite Dangerous, die vom 08.12.3303 bis
+  zum 08.12.3303 aktiv war. Sie wird häufig in Verbindung mit Run, Rogue Runners und Smith Port gebracht.
+  Die Rogue Runners haben den erfolgreichen Abschluss ihrer Kampagne zur Renovierung der Asteroidenbasis
+  Leif Enterprise im System Run angekündigt.
+
 ---
 
 

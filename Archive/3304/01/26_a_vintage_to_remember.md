@@ -4,22 +4,23 @@ title: A Vintage to Remember
 slug: a_vintage_to_remember
 date: '3304-01-26'
 source: GitHub
-summary: Angeli Imperial Enterprises has announced an initiative to construct an orbital
-  family restaurant named DaMorg's Bar and BBQ in the Wangal system. The company has
-  issued an open order for construction and outfitting materials at above-market rates.
-player_impact: Pilots can deliver requested goods to Nelder City in the Wangal system
-  for above-market payment.
+summary: Angeli Imperial Enterprises announced plans to build DaMorg's Bar and BBQ, an orbital family
+  restaurant in the Wangal system. The company offered above-market prices for construction and outfitting
+  materials to support the project.
+player_impact: Pilots can deliver requested construction and outfitting materials to Nelder City in Wangal
+  for above-market payment. The campaign began on 25 January 3304 and was scheduled to last one week,
+  or end early if completed.
 persons: []
 groups:
 - Angeli Imperial Enterprises
 locations:
 - Wangal
-- Nelder City
 topics:
 - construction
 - trade
-modern_impact: Community-driven construction projects like DaMorg's Bar and BBQ show
-  the lighter side of galactic civilization amid ongoing conflict.
+- community-goal
+modern_impact: Community-driven construction projects like DaMorg's Bar and BBQ show the lighter side
+  of galactic civilization amid ongoing conflict.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -29,6 +30,50 @@ related_uuids:
 - 84d3a9a4-3dc8-53de-aa03-4d666e7ebbd4
 - 9d10ca9c-cd1e-5d54-bf0d-c028955c72ed
 - 2845468d-605a-5425-83a5-3e636c260fde
+title_de: Ein Jahrgang zum Erinnern
+summary_de: Angeli Imperial Enterprises kündigte den Bau des orbitalen Familienrestaurants DaMorg's Bar
+  and BBQ im Wangal-System an. Das Unternehmen bot für Baumaterialien und Ausrüstungsgüter über dem Markt
+  liegende Preise.
+player_impact_de: Piloten können die angeforderten Bau- und Ausrüstungsmaterialien gegen über dem Markt
+  liegende Zahlungen in Nelder City im Wangal-System abliefern. Die Kampagne begann am 25. Januar 3304
+  und sollte eine Woche dauern, endet aber sofort, sobald das Endziel erreicht ist.
+modern_impact_de: Von der Community getragene Bauprojekte wie DaMorg's Bar and BBQ zeigen die heitere
+  Seite der galaktischen Zivilisation inmitten anhaltender Konflikte.
+body_de: 'Angeli Imperial Enterprises hat eine Initiative zum Bau eines orbitalen Familienrestaurants
+  im Wangal-System angekündigt. Das Lokal, das den Namen DaMorg''s Bar and BBQ tragen wird, soll Raumfahrern
+  ermöglichen, die besten Speisen und Getränke zu genießen, die Wangal zu bieten hat.
+
+
+  Zur Unterstützung dieser Initiative hat Angeli Imperial Enterprises eine offene Bestellung für verschiedene
+  Bau- und Ausrüstungsmaterialien ausgegeben und versprochen, dafür deutlich über dem Marktpreis zu zahlen.
+  Unabhängige Piloten, die die Initiative unterstützen möchten, werden angewiesen, die angeforderten Güter
+  nach Nelder City im Wangal-System zu liefern.
+
+
+  Ein Sprecher von Angeli Imperial Enterprises gab die folgende Erklärung ab:
+
+
+  „Wir sind bestrebt, unsere hervorragenden Erzeugnisse mit der gesamten Galaxis zu teilen. ‚Wenn reichlich
+  Wein vorhanden ist, nehmen Kummer und Sorge die Flügel.‘ Lasst uns diese Freude nach Wangal bringen
+  … und darüber hinaus!“
+
+
+  Die Kampagne beginnt am 25. Januar 3304 und soll eine Woche laufen. Wenn das Endziel früher als geplant
+  erreicht wird, endet die Kampagne sofort.'
+entities:
+- name: Angeli Imperial Enterprises
+  type: faction
+  role: Initiator of the restaurant construction campaign
+- name: Wangal
+  type: system
+  role: System where the restaurant is to be built and goods delivered
+- name: Nelder City
+  type: station
+  role: Delivery location for requested materials
+- name: DaMorg's Bar and BBQ
+  type: station
+  role: Planned orbital family restaurant
+arc_id: null
 ---
 
 

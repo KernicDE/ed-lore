@@ -11,12 +11,18 @@ related_entities:
 - pleiades-resource-enterprise
 - obsidian-orbital
 - hip-17692
-bio: 'Merope Expeditionary Fleet is a navy active in Elite Dangerous lore from 3302-09-22
-  to 3304-02-23. Frequently associated with Merope, Maia, Pleiades Resource Enterprise.
-  Key activities include: The Empire and Federation have announced a joint initiative
-  to counter Thargoid activity in the HIP 17692 system.; Admiral Denton Patreus has
-  announced the successful conclusion of the joint Federal-Imperial operation in the
-  HIP 17692 system.'
+bio: 'Merope Expeditionary Fleet is a navy active in Elite Dangerous lore from 3302-09-22 to 3304-02-23.
+  Frequently associated with Merope, Maia, Pleiades Resource Enterprise. Key activities include: The Empire
+  and Federation have announced a joint initiative to counter Thargoid activity in the HIP 17692 system.;
+  Admiral Denton Patreus has announced the successful conclusion of the joint Federal-Imperial operation
+  in the HIP 17692 system.'
+bio_de: 'Die Merope Expeditionary Fleet ist eine Marine, die in der Elite-Dangerous-Lore vom 22.09.3302
+  bis zum 23.02.3304 aktiv war. Sie wird häufig mit Merope, Maia und Pleiades Resource Enterprise in Verbindung
+  gebracht. Zu ihren wichtigsten Aktivitäten gehören: Das Imperium und die Föderation haben eine gemeinsame
+  Initiative zur Bekämpfung der Thargoid-Aktivitäten im System HIP 17692 angekündigt. Admiral Denton Patreus
+  hat den erfolgreichen Abschluss der gemeinsamen föderalen-imperialen Operation im System HIP 17692 bekannt
+  gegeben.'
+
 ---
 
 

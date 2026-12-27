@@ -11,9 +11,12 @@ related_entities:
 - guardians-of-tranquillity
 - tarach-tor
 - tranquillity
-bio: 'A progressive faction in the Leesti system, Independent Leesti for Equality organised
-  the Lunch in Leesti gastronomic festival in late 3303 through a massively successful
-  rare food and drink appeal.'
+bio: A progressive faction in the Leesti system, Independent Leesti for Equality organised the Lunch in
+  Leesti gastronomic festival in late 3303 through a massively successful rare food and drink appeal.
+bio_de: Eine fortschrittliche Fraktion im Leesti-System, Independent Leesti for Equality, organisierte
+  im späten Jahr 3303 durch einen überaus erfolgreichen Appell für seltene Lebensmittel und Getränke das
+  gastronomische Festival „Lunch in Leesti“.
+
 ---
 
 

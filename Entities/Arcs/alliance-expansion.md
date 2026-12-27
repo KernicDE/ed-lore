@@ -4,7 +4,7 @@ name: Alliance Expansion
 type: arc
 start_date: '3301-02-22'
 end_date: null
-article_count: 29
+article_count: 31
 key_entities:
 - Edmund Mahon
 - Alliance
@@ -24,17 +24,21 @@ phases:
 - Alliance Initiative (3304-07-27)
 - Alliance Campaign Comes to an End (3304-02-09)
 - Alliance Initiative (3304-02-02)
+- Galactic News  California Campaign Concludes (3303-11-17)
+- Community Goal  Feeding California (3303-11-10)
 summary: The Alliance's transformation from a trade confederation into a major superpower through diplomatic
   expansion, scientific outposts, and economic campaigns.
 summary_de: Die Transformation der Allianz von einem Handelsbund zu einer bedeutenden Supermacht durch
   diplomatische Expansion, wissenschaftliche Außenposten und wirtschaftliche Kampagnen.
 status: Ongoing
-outcome: The Alliance Initiative concluded in February 3304 after the Alliance absorbed numerous independent
-  systems and established a presence in the California Nebula. These territorial and political gains consolidated
-  its position as a recognized third superpower alongside the Federation and the Empire.
+outcome: The Alliance Initiative concluded in February 3304, having incorporated numerous independent
+  systems into the Alliance and established a presence in the California Nebula. These territorial and
+  political gains consolidated its position as a recognised third superpower alongside the Federation
+  and the Empire.
 outcome_de: Die Allianz-Initiative endete im Februar 3304, nachdem die Allianz zahlreiche unabhängige
-  Systeme absorbiert und eine Präsenz im California-Nebel aufgebaut hatte. Diese territorialen und politischen
-  Gewinne festigten ihre Stellung als anerkannte dritte Supermacht neben der Föderation und dem Imperium.
+  Systeme in ihren Verband eingegliedert und im Kaliforniennebel eine Präsenz aufgebaut hatte. Diese territorialen
+  und politischen Gewinne festigten ihre Position als anerkannte dritte Supermacht neben der Föderation
+  und dem Imperium.
 significance: high
 
 ---

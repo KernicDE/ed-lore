@@ -4,7 +4,7 @@ name: Raxxla Mystery
 type: arc
 start_date: '3303-02-03'
 end_date: null
-article_count: 6
+article_count: 7
 key_entities:
 - Children of Raxxla
 - Raxxla
@@ -18,18 +18,19 @@ phases:
 - 'Phase 2: Modern Search (3303-02-03)'
 - 'Phase 3: The Connection (3303-04-27)'
 - Ship Theft Mystery Deepens (3305-05-11)
+- Galactic News  Message Found in Celaeno (3303-11-14)
 summary: The centuries-old search for Raxxla, a mythical world said to hold alien secrets, and its connection
   to the Dynasty Project and Salomé's claims.
 status: Unresolved
-outcome: Raxxla remains undiscovered, and its existence unconfirmed. The Children of Raxxla continue their
-  search, while connections to the Dynasty Project suggest that the legend may have a factual basis. As
-  of 11 May 3305, the ship-theft mystery also remains unresolved; no definitive evidence or confirmed
-  location for Raxxla has emerged.
+outcome: Raxxla remains undiscovered and its existence unconfirmed. A message found in Celaeno adds a
+  lead, while links to the Dynasty Project suggest a factual basis for the legend. The Children of Raxxla
+  continue their search, but neither definitive evidence nor a confirmed location has emerged; the ship-theft
+  mystery also remains unresolved.
 significance: low
-outcome_de: Raxxla ist weiterhin unentdeckt, ihre Existenz bleibt unbestätigt. Die Kinder von Raxxla setzen
-  ihre Suche fort, während Verbindungen zum Dynasty-Projekt darauf hindeuten, dass der Legende ein tatsächlicher
-  Kern zugrunde liegen könnte. Zum 11. Mai 3305 ist auch das Schiffsdiebstahlsrätsel ungelöst; schlüssige
-  Beweise oder ein bestätigter Standort für Raxxla sind nicht zutage getreten.
+outcome_de: Raxxla ist weiterhin unentdeckt, seine Existenz unbestätigt. Eine in Celaeno gefundene Nachricht
+  liefert eine neue Spur, während Verbindungen zum Dynasty Project auf einen sachlichen Kern der Legende
+  hindeuten. Die Children of Raxxla suchen weiter, doch es gibt weder schlüssige Beweise noch einen bestätigten
+  Fundort; auch das Schiffsdiebstahl-Rätsel bleibt ungelöst.
 
 ---
 

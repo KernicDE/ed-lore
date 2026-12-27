@@ -4,25 +4,25 @@ title: Community Goal  The Hallowed Chapter of LHS 2094's Apple Bobbing Blowout
 slug: community_goal_the_hallowed_chapter_of_lhs_2094s_apple_bobbing_blowout
 date: '3303-10-27'
 source: GitHub
-summary: The Hallowed Chapter of LHS 2094 is hosting the galaxy's biggest Halloween
-  party, featuring apple bobbing and other festivities. The event aims to provide
-  a lighthearted diversion from the ongoing Thargoid threat.
-player_impact: Deliver commodities to Patterson Vision in the LHS 2094 system.
+summary: The Hallowed Chapter of LHS 2094 is hosting the galaxy's biggest Halloween party, featuring traditional
+  activities such as apple bobbing. The festivities are intended to provide a lighthearted diversion from
+  the Thargoid threat, and pilots are asked to supply commodities for the event.
+player_impact: Deliver commodities ordered by the Hallowed Chapter of LHS 2094 to Patterson Vision in
+  the LHS 2094 system to earn rewards and support the event.
 persons: []
 groups:
 - Hallowed Chapter of LHS 2094
 locations:
 - LHS 2094
-- Patterson Vision
-- Earth
-- Leesti
 - Maia
 topics:
 - festival
 - trade
+- community-goal
+- thargoids
 technologies: []
-modern_impact: A seasonal community festival demonstrating pilot culture and morale-building
-  events even during times of galactic conflict.
+modern_impact: A seasonal community festival demonstrating pilot culture and morale-building events even
+  during times of galactic conflict.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -31,6 +31,43 @@ related_uuids:
 - 0a5c03ec-4196-5196-8514-1881fe73b7d5
 - e682eab8-3b94-5fbc-af53-b9a379442923
 - 0c4c43c4-ebae-5aa6-bf6e-dd9ef98b6ed7
+title_de: 'Community-Goal: Der Apfelschnappen-Rummel des Kapitels Hallowed von LHS 2094'
+summary_de: Das Kapitel Hallowed von LHS 2094 veranstaltet die größte Halloween-Party der Galaxie mit
+  traditionellen Aktivitäten wie Apfelschnappen. Die Feierlichkeiten sollen eine unbeschwerte Abwechslung
+  zur anhaltenden Thargoid-Bedrohung bieten, und Piloten werden um die Lieferung von Waren gebeten.
+player_impact_de: Liefern Sie die vom Kapitel Hallowed von LHS 2094 angeforderten Waren an Patterson Vision
+  im System LHS 2094, um Belohnungen zu erhalten und die Veranstaltung zu unterstützen.
+modern_impact_de: Ein saisonales Gemeinschaftsfest, das die Kultur der Piloten und stimmungsaufhellende
+  Veranstaltungen selbst in Zeiten galaktischer Konflikte zeigt.
+body_de: "Obwohl Halloween weithin als Brauch angesehen wird, der seine Wurzeln in Erntefesten der fernen\
+  \ Vergangenheit der Erde hat, gilt es in der heutigen Zeit vor allem als Gelegenheit, sich zu entspannen\
+  \ und mit Freunden einen Drink zu teilen. \n\nIn diesem Jahr findet die größte Halloween-Party der Galaxie\
+  \ im System LHS 2094 unter der Schirmherrschaft des Kapitels Hallowed von LHS 2094 statt. Geplant ist\
+  \ eine Reihe traditioneller Aktivitäten, darunter ein Spiel namens Apfelschnappen, obwohl Puristen schnell\
+  \ darauf hinwiesen: „Sich kopfüber in einem Bottich mit Leestian Evil Juice aufzuhängen, ist mit Sicherheit\
+  \ kein Apfelschnappen.“ \n\nDamit die Veranstaltung ein Erfolg wird, hat das Kapitel Hallowed von LHS\
+  \ 2094 eine offene Bestellung über eine Reihe von Waren aufgegeben und versprochen, Piloten zu belohnen,\
+  \ die diese Güter an Patterson Vision im System LHS 2094 liefern. \n\nEin Sprecher des Kapitels Hallowed\
+  \ von LHS 2094 erläuterte den Charakter der Veranstaltung: \n\n„Es besteht das Risiko, dass die Feierlichkeiten\
+  \ von dieser ganzen Thargoid-Geschichte überschattet werden, aber nur weil in Maia feindliche Außerirdische\
+  \ sind, heißt das noch lange nicht, dass wir keinen Spaß haben dürfen. Ich meine, die Thargoids sind\
+  \ da draußen, weit weg ... und die Party findet genau hier statt!“ \n\nDie Kampagne beginnt am 26. Oktober\
+  \ 3303 und läuft eine Woche. Wird das endgültige Ziel früher als geplant erreicht, endet die Kampagne\
+  \ sofort."
+entities:
+- name: Hallowed Chapter of LHS 2094
+  type: faction
+  role: Organiser of the Halloween celebration and issuer of the commodity order
+- name: Patterson Vision
+  type: station
+  role: Delivery point for commodities supporting the event
+- name: LHS 2094
+  type: system
+  role: Host system of the Halloween festivities
+- name: Maia
+  type: system
+  role: System mentioned as a location of hostile Thargoid activity
+arc_id: null
 ---
 
 

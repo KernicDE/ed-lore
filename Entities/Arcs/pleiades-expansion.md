@@ -4,7 +4,7 @@ name: Pleiades Expansion
 type: arc
 start_date: '3302-01-14'
 end_date: null
-article_count: 41
+article_count: 45
 key_entities:
 - Pleiades Nebula
 - Merope
@@ -23,17 +23,30 @@ phases:
 - Aegis Installation Campaign (3304-06-22)
 - Success for Pleiades Restoration Project (3304-06-08)
 - Campaign for Pleiades Starport Restoration (3304-06-01)
+- Sirius Inc Campaign Concludes (3304-01-12)
+- Community Goal  Dionysus Rising (3304-01-05)
+- Galactic News  Angeli Imperial Enterprises Campaign Concludes (3303-12-22)
+- Community Goal  Panum Pisciumque (3303-12-15)
+- Galactic News  Halsey Comments on End of Cold War (3303-10-28)
+- Galactic News  Aegis Expanding (3303-10-21)
+- Galactic News  Federation Withdraws from Pleiades (3303-10-07)
+- Galactic News  Voices of Dissent (3303-09-08)
 summary: The superpower race to colonise and militarise the Pleiades Nebula after barnacle discoveries
   and Thargoid activity made the region strategically vital.
 status: Ongoing
-outcome: Following the Pleiades Restoration Project and the subsequent starport restoration campaign,
-  recovery continues in the Pleiades despite its status as a contested military zone. Aegis maintains
-  research outposts across the region, while all three superpowers keep a permanent military presence.
+outcome: Despite the Pleiades’ status as a contested military zone, recovery continues following the Pleiades
+  Restoration Project, subsequent starport restoration efforts, and local initiatives including Dionysus
+  Rising and Panum Pisciumque. Aegis maintains research outposts and continues expanding, while all three
+  superpowers keep a permanent military presence. The Federation’s withdrawal from the region has not
+  ended its militarization, and campaigns by Sirius Inc and Angeli Imperial Enterprises have concluded.
+  Federal–Imperial tensions eased after the Cold War’s end, though dissent persists.
 significance: high
-outcome_de: Nach dem Projekt zur Wiederherstellung der Plejaden und der anschließenden Kampagne zur Wiederherstellung
-  von Starports gehen die Erholungsbemühungen in den Plejaden weiter, obwohl die Region eine umkämpfte
-  Militärzone bleibt. Aegis unterhält Forschungsaußenposten in der gesamten Region, während alle drei
-  Supermächte eine ständige militärische Präsenz aufrechterhalten.
+outcome_de: Trotz des Status der Plejaden als umkämpfter Militärzone schreitet die Erholung nach dem Pleiades
+  Restoration Project, späteren Hafenwiederherstellungen und lokalen Initiativen wie Dionysus Rising und
+  Panum Pisciumque voran. Aegis unterhält Forschungsaußenposten und expandiert weiter, während alle drei
+  Großmächte eine dauerhafte Militärpräsenz behalten. Der Föderationsrückzug hat die Militarisierung nicht
+  beendet; die Kampagnen von Sirius Inc und Angeli Imperial Enterprises sind abgeschlossen. Die föderal-imperialen
+  Spannungen ließen nach dem Ende des Kalten Krieges nach, doch Dissens besteht fort.
 
 ---
 

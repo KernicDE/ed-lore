@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3303-08-12'
 last_seen_date: '3304-01-12'
 mention_count: 6
-bio: 'Daxton Sung is a key figure in Elite Dangerous lore, active from 3303-08-12
-  to 3304-01-12. Affiliated with Imperial Herald, Aegis, Federation. Notable activities
-  include: The Federation has withdrawn its ships from the Pleiades Nebula, signaling
-  a potential end to the Federal-Imperial cold war.; Following the Federation''s withdrawal,
-  the Empire has pulled its ships from the Pleiades Nebula, signaling the end of the
-  Federal-Imperial cold war.'
+bio: 'Daxton Sung is a key figure in Elite Dangerous lore, active from 3303-08-12 to 3304-01-12. Affiliated
+  with Imperial Herald, Aegis, Federation. Notable activities include: The Federation has withdrawn its
+  ships from the Pleiades Nebula, signaling a potential end to the Federal-Imperial cold war.; Following
+  the Federation''s withdrawal, the Empire has pulled its ships from the Pleiades Nebula, signaling the
+  end of the Federal-Imperial cold war.'
+bio_de: 'Daxton Sung ist eine Schlüsselfigur im Hintergrund von Elite Dangerous und war vom 12.08.3303
+  bis zum 12.01.3304 aktiv. Er ist mit Imperial Herald, Aegis und der Föderation assoziiert. Zu seinen
+  bemerkenswerten Aktivitäten gehören: Die Föderation hat ihre Schiffe aus dem Plejadennebel abgezogen,
+  was auf ein mögliches Ende des Föderal-Imperialen Kalten Krieges hindeutet. Nach dem Abzug der Föderation
+  hat das Imperium seine Schiffe ebenfalls aus dem Plejadennebel abgezogen, womit der Föderal-Imperiale
+  Kalte Krieg offenbar endete.'
+
 ---
 
 

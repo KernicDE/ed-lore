@@ -9,10 +9,14 @@ related_entities:
 - core-dynamics
 - guaras
 - klimuk-ring
-bio: Guaras Blue Creative Partners is a organization in the Elite Dangerous universe,
-  active from 3303-12-22 to 3303-12-22. Frequently linked with Guaras, Core Dynamics,
-  Klimuk Ring. Guaras Blue Creative Partners is overseeing the initiative, asking
-  pilots to deliver titanium, power converters, and superconductors.
+bio: Guaras Blue Creative Partners is a organization in the Elite Dangerous universe, active from 3303-12-22
+  to 3303-12-22. Frequently linked with Guaras, Core Dynamics, Klimuk Ring. Guaras Blue Creative Partners
+  is overseeing the initiative, asking pilots to deliver titanium, power converters, and superconductors.
+bio_de: Guaras Blue Creative Partners ist eine Organisation im Universum von Elite Dangerous, die vom
+  3303-12-22 bis zum 3303-12-22 aktiv war. Sie wird häufig in Verbindung mit Guaras, Core Dynamics und
+  Klimuk Ring gebracht. Guaras Blue Creative Partners leitet die Initiative und bittet unabhängige Piloten,
+  Titan, Stromwandler und Supraleiter zu liefern.
+
 ---
 
 

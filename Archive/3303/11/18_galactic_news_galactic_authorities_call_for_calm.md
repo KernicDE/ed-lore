@@ -4,13 +4,10 @@ title: Galactic News  Galactic Authorities Call for Calm
 slug: galactic_news_galactic_authorities_call_for_calm
 date: '3303-11-18'
 source: GitHub
-summary: As reports of Thargoid attacks continue, galactic leaders have issued statements
-  urging public calm. Emperor Arissa Lavigny-Duval stated the Thargoids are active
-  only in the Pleiades Nebula and may lack the numbers to expand. President Zachary
-  Hudson expressed confidence in Federal-Imperial solidarity. However, Admiral Aden
-  Tanner countered that there is no intelligence on Thargoid long-term plans and asserting
-  they will remain in the Pleiades would be premature and irresponsible.
-player_impact: None
+summary: Galactic leaders have urged calm over continuing Thargoid attacks. Emperor Arissa Lavigny-Duval
+  and President Zachary Hudson suggested that the Thargoids may be contained within the Pleiades Nebula,
+  but Admiral Aden Tanner warned that their long-term intentions remain unknown.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 - Zachary Hudson
@@ -21,17 +18,78 @@ groups:
 locations:
 - Pleiades Nebula
 topics:
-- alien contact
-- succession
+- thargoids
+- politics
+- public reassurance
 arc_id: thargoid-contact
-modern_impact: The divergence between political reassurance and military caution regarding
-  Thargoid intentions highlights the uncertainty and tension surrounding the alien
-  threat.
+modern_impact: The contrast between political reassurance and Aegis’s cautious military assessment illustrates
+  early uncertainty about Thargoid strategy during their 3303 offensive, a threat that would subsequently
+  spread far beyond the Pleiades.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 26462b75-24b8-5f25-b0bf-35be995f0a96
 - e5991f62-a55a-56ce-9547-b21cef5dfef3
+title_de: 'Galaktische Nachrichten: Galaktische Behörden rufen zur Ruhe'
+summary_de: Angesichts anhaltender Thargoid-Angriffe rufen galaktische Führer die Öffentlichkeit zur Ruhe.
+  Kaiserin Arissa Lavigny-Duval und Präsident Zachary Hudson deuten an, dass die Thargoids möglicherweise
+  auf die Plejaden-Nebel beschränkt bleiben, doch Admiral Aden Tanner warnt, dass ihre langfristigen Pläne
+  unbekannt sind.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Gegensatz zwischen politischer Beruhigung und der vorsichtigen militärischen Einschätzung
+  durch Aegis zeigt die anfängliche Unsicherheit über die Thargoid-Strategie während ihrer Offensive von
+  3303, die sich später weit über die Plejaden hinaus ausbreiten sollte.
+body_de: 'Da weiterhin zahlreiche Berichte über Thargoid-Angriffe eingehen, haben die Führer der Galaxie
+  Erklärungen abgegeben und die Öffentlichkeit zur Ruhe aufgerufen.
+
+
+  In einem an mehrere Nachrichtendienste übermittelten Schreiben erklärte Kaiserin Arissa Lavigny-Duval:
+
+
+  „Es ist richtig, dass die Thargoids eine erhebliche Bedrohung darstellen, doch wir müssen das Ausmaß
+  dieser Bedrohung verstehen. Derzeit sind sie nur in den Plejaden aktiv, und es gibt keinen Grund anzunehmen,
+  dass sie über dieses Gebiet hinaus vordringen werden. Tatsächlich ist es durchaus möglich, dass ihnen
+  dafür die Zahlen fehlen.“
+
+
+  Federationspräsident Zachary Hudson vertrat eine ähnliche Position und spielte dabei auf die Solidarität
+  zwischen Föderation und Imperium an:
+
+
+  „Sie haben noch keinen Fuß außerhalb der Plejaden gesetzt, und sollten sie es tun, verfügen wir über
+  die Mittel, um mit ihnen fertigzwerden. Mit der Föderation und dem Imperium an unserer Seite gibt es
+  keinen Feind, den wir nicht besiegen könnten. Die galaktische Gemeinschaft hat nichts zu fürchten.“
+
+
+  Doch die Zuversicht dieser Erklärungen wurde von Admiral Aden Tanner, dem Chefverbindungsoffizier von
+  Aegis, gedämpft, der im Federal Times folgende Einschätzung abgab:
+
+
+  „Wir verfügen über keine Informationen zu den langfristigen Plänen der Thargoids, und es wäre verfrüht
+  – wenn nicht gar unverantwortlich – zu behaupten, dass sie in den Plejaden bleiben werden. Ich kann
+  Ihnen jedoch versichern, dass Aegis diesem Vorgang aktiv nachgeht.“'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Emperor of the Empire
+- name: Zachary Hudson
+  type: person
+  role: President of the Federation
+- name: Aden Tanner
+  type: person
+  role: Aegis chief military liaison
+- name: Aegis
+  type: faction
+  role: Anti-xeno defence organisation
+- name: Empire
+  type: faction
+  role: Superpower reassuring the public
+- name: Federation
+  type: faction
+  role: Superpower reassuring the public
+- name: Thargoids
+  type: faction
+  role: Alien attackers discussed by officials
 ---
 
 

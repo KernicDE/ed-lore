@@ -4,10 +4,11 @@ title: Galactic News  Empire Pulls Out of Pleiades
 slug: galactic_news_empire_pulls_out_of_pleiades
 date: '3303-10-12'
 source: GitHub
-summary: Following the Federation's withdrawal, the Empire has pulled its ships from
-  the Pleiades Nebula, signaling the end of the Federal-Imperial cold war. The conflict
-  began over control of meta-alloys in the Merope system.
-player_impact: None
+summary: Following the Federation's withdrawal, the Empire also recalled its ships from the Pleiades Nebula,
+  effectively ending the Federal-Imperial cold war. The conflict had begun with a struggle over control
+  of meta-alloys in the Merope system and continued as a stalemate marked by proxy conflicts. Rising Thargoid
+  activity and the formation of Aegis appear to have prompted the withdrawals.
+player_impact: Not specifically mentioned
 persons:
 - Daxton Sung
 groups:
@@ -21,17 +22,83 @@ locations:
 topics:
 - alien contact
 - war
+- meta-alloys
 technologies:
 - Majestic-class Interdictor
 - meta-alloys
 arc_id: thargoid-contact
-modern_impact: Thargoid activity escalates, fundamentally changing the galactic security
-  landscape and driving the creation of anti-xeno defence forces.
+modern_impact: The withdrawal marked a major strategic shift in which escalating Thargoid activity took
+  priority over superpower competition. It helped set the stage for coordinated anti-xeno defence and
+  fundamentally changed the galactic security landscape.
 legacy_weight: 5
 significance: high
 related_uuids:
 - f020e08d-d11c-53e5-98bb-e1559abf4324
 - f675e842-06e7-52a1-85e7-459fc8c76f68
+title_de: Galaktische Nachrichten – Das Imperium zieht sich aus den Plejaden zurück
+summary_de: Nach dem Rückzug der Föderation hat auch das Imperium seine Schiffe aus dem Plejaden-Nebel
+  abgezogen und beendet damit faktisch den föderal-imperialen Kalten Krieg. Der Konflikt begann mit dem
+  Streit um die Kontrolle über Meta-Legierungen im System Merope und dauerte als von Stellvertreterkonflikten
+  geprägtes Patt an. Die zunehmenden Thargoid-Aktivitäten und die Gründung von Aegis scheinen die Rückzüge
+  ausgelöst zu haben.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Rückzug markierte einen grundlegenden strategischen Wandel, bei dem die eskalierenden
+  Thargoid-Aktivitäten Vorrang vor dem Machtkampf der Supermächte erhielten. Er bereitete koordinierte
+  Maßnahmen zur Verteidigung gegen Xenos vor und veränderte die galaktische Sicherheitslage nachhaltig.
+body_de: 'Nach Berichten, wonach sich die Föderation aus dem Plejaden-Nebel zurückgezogen hat, bestätigen
+  die Behörden in der Region nun, dass auch das Imperium diesem Beispiel gefolgt ist. Die Entwicklung,
+  die viele vorhergesagt hatten, scheint das Ende des föderal-imperialen Kalten Krieges zu signalisieren.
+
+
+  Der Konflikt zwischen den Supermächten begann mit der Entsendung einer föderalen Flotte in das System
+  Merope, dicht gefolgt von der Positionierung mehrerer Interdiktoren der Majestic-Klasse. Für Beobachter
+  war offensichtlich, dass diese Manöver darauf abzielten, die Kontrolle über die Meta-Legierungen der
+  Region zu erlangen.
+
+
+  In den folgenden Monaten kam es zu einer Reihe von Stellvertreterkonflikten, doch schon bald wurde deutlich,
+  dass die Supermächte in einem Patt feststeckten: Keine Seite war bereit, entweder die Einsätze zu erhöhen
+  oder sich zurückzuziehen.
+
+
+  Im Verlauf des sich hinziehenden Konflikts drückte Daxton Sung, politischer Korrespondent des Imperial
+  Herald, die öffentliche Stimmung wohl am besten aus, als er anmerkte:
+
+
+  „Weder das Imperium noch die Föderation hat bewiesen, dass sie den jeweils anderen am Abbau von Meta-Legierungen
+  hindern kann, um die es angeblich in diesem Konflikt geht. Offen gesagt ist die Lage grotesk.“
+
+
+  Der Auslöser für den Rückzug der Föderation scheint die zunehmende Thargoid-Bedrohung in Verbindung
+  mit der Gründung der tri-supermachtlichen Organisation Aegis gewesen zu sein.
+
+
+  Weder das Imperium noch die Föderation hat sich zum Rückzug seiner Flotten geäußert.'
+entities:
+- name: Empire
+  type: faction
+  role: Superpower that withdrew its ships from the Pleiades Nebula
+- name: Federation
+  type: faction
+  role: Superpower whose earlier withdrawal from the Pleiades prompted the Imperial withdrawal
+- name: Aegis
+  type: faction
+  role: Tri-superpower organisation established to respond to the Thargoid threat
+- name: Daxton Sung
+  type: person
+  role: Political correspondent for The Imperial Herald who criticised the conflict
+- name: The Imperial Herald
+  type: faction
+  role: Imperial news publication whose correspondent commented on the conflict
+- name: Merope
+  type: system
+  role: System at the centre of the dispute over meta-alloy control
+- name: Meta-Alloys
+  type: technology
+  role: Resources whose control was the stated cause of the conflict
+- name: Majestic-class Interdictor
+  type: technology
+  role: Capital ship class deployed during the conflict
 ---
 
 

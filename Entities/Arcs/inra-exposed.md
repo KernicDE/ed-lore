@@ -4,7 +4,7 @@ name: INRA Exposed
 type: arc
 start_date: '3303-10-12'
 end_date: null
-article_count: 4
+article_count: 7
 key_entities:
 - Intergalactic Naval Reserve Arm
 - Nestor Cartesius
@@ -20,19 +20,24 @@ phases:
 - Major Victories against the League of Reparation (3304-07-06)
 - Senator’s Death Raises Questions about INRA (3304-04-28)
 - Imperial Senator Murdered (3304-04-21)
+- Galactic News  Galactic Leaders Condemn INRA (3303-12-14)
+- Galactic News  Further INRA Bases Discovered (3303-10-19)
+- Galactic News  Abandoned INRA Outpost Discovered (3303-10-12)
 summary: The rediscovery of INRA bases and logs revealing covert chemical weapons research, including
   the mycoid fungus tested on living Thargoids, sparking galactic ethical debate.
 status: Resolved
-outcome: INRA’s clandestine activities, including the mycoid fungus and anti-xeno warfare, are publicly
-  exposed and condemned by galactic leaders, with renewed scrutiny following an Imperial senator’s murder.
-  Debate over the ethics of biological weapons continues. The League of Reparation, a radical group linked
-  to the revelations, was eliminated in 3304 after major defeats, ending its organized campaign.
+outcome: INRA’s secret activities, including development of the mycoid fungus and anti-xeno warfare, are
+  publicly exposed and condemned by galactic leaders. Discovered abandoned outposts and further bases
+  have renewed scrutiny of the organization’s clandestine legacy. Debate over biological weapons and the
+  ethics of their use continues. The League of Reparation, a radical group linked to the revelations,
+  was eliminated in 3304, ending its organized campaign.
 significance: high
-outcome_de: INRAs geheime Aktivitäten, darunter der Mykoidpilz und die Anti-Xeno-Kriegsführung, sind öffentlich
-  enthüllt und von galaktischen Staatsführern verurteilt worden; der Mord an einer imperialen Senatorin
-  verstärkt die Prüfung. Die Debatte über die Ethik biologischer Waffen dauert an. Die „Liga der Reparation“,
-  eine mit den Enthüllungen verbundene radikale Gruppe, wurde nach schweren Niederlagen 3304 ausgeschaltet,
-  wodurch ihre organisierte Kampagne endete.
+outcome_de: INRAs geheime Aktivitäten, darunter die Entwicklung des Mykoidpilzes und die Kriegsführung
+  gegen Xenos, sind öffentlich bekannt und von galaktischen Führern verurteilt worden. Entdeckte verlassene
+  Außenposten und weitere Stützpunkte haben die Prüfung des geheimen Vermächtnisses der Organisation verstärkt.
+  Die Debatte über biologische Waffen und die Ethik ihres Einsatzes dauert an. Die radicalen Liga der
+  Wiedergutmachung, eine mit den Enthüllungen verbundene Gruppe, wurde 3304 vernichtet, wodurch ihre organisierte
+  Kampagne endete.
 
 ---
 
