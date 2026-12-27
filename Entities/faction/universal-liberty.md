@@ -11,11 +11,17 @@ related_entities:
 - sol
 - league-of-reparation
 - lave-radio-network
-bio: Universal Liberty is a organization in the Elite Dangerous universe, active from
-  3304-05-26 to 3304-06-17. Frequently linked with Unchain. Princess Aisling Duval's
-  anti-slavery campaign merges with independent charity Universal Liberty to form
-  Unchain. Jarl Toredo, former head of Universal Liberty who was born into slavery,
-  announces the union and calls for the abolition of legal slavery across the Empire.
+bio: Universal Liberty is a organization in the Elite Dangerous universe, active from 3304-05-26 to 3304-06-17.
+  Frequently linked with Unchain. Princess Aisling Duval's anti-slavery campaign merges with independent
+  charity Universal Liberty to form Unchain. Jarl Toredo, former head of Universal Liberty who was born
+  into slavery, announces the union and calls for the abolition of legal slavery across the Empire.
+bio_de: Universal Liberty ist eine Organisation im Universum von Elite Dangerous, die vom 26.05.3304 bis
+  zum 17.06.3304 aktiv war. Sie wird häufig in Verbindung mit Unchain gebracht. Prinzessin Aisling Duvals
+  Kampagne gegen die Sklaverei vereint sich mit der unabhängigen Wohltätigkeitsorganisation Universal
+  Liberty, um Unchain zu bilden. Jarl Toredo, der ehemalige Leiter von Universal Liberty, der in Sklaverei
+  geboren wurde, kündigt die Vereinigung an und fordert die Abschaffung der gesetzlichen Sklaverei im
+  gesamten Imperium.
+
 ---
 
 

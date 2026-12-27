@@ -11,12 +11,18 @@ related_entities:
 - lave-station
 - diso
 - league-of-reparation
-bio: 'Lave Jet Family is a organization active in Elite Dangerous lore from 3304-06-08
-  to 3304-06-17. Frequently associated with Lave Radio Network, Lave, Lave Station.
-  Key activities include: Weekly summary covering Aisling Duval''s anti-slavery campaign
-  merging with Universal Liberty to form Unchain, Lori Jameson''s denunciation of
-  the Le...; Weekly summary covering the murder of INRA descendant Luca Hem by the
-  League of Reparation, Aisling Duval hosting Jordan Rochester and Caspian Leop...'
+bio: 'Lave Jet Family is a organization active in Elite Dangerous lore from 3304-06-08 to 3304-06-17.
+  Frequently associated with Lave Radio Network, Lave, Lave Station. Key activities include: Weekly summary
+  covering Aisling Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori
+  Jameson''s denunciation of the Le...; Weekly summary covering the murder of INRA descendant Luca Hem
+  by the League of Reparation, Aisling Duval hosting Jordan Rochester and Caspian Leop...'
+bio_de: 'Lave Jet Family ist eine Organisation, die laut Elite-Dangerous-Lore vom 08.06.3304 bis zum 17.06.3304
+  aktiv war. Häufig in Verbindung gebracht mit Lave Radio Network, Lave und Lave Station. Zu den wichtigsten
+  Aktivitäten zählen: Wöchentliche Zusammenfassung über die Zusammenführung von Aisling Duvals Anti-Sklaverei-Kampagne
+  mit Universal Liberty zur Gründung von Unchain, Lori Jamesons Verurteilung der Le...; Wöchentliche Zusammenfassung
+  über die Ermordung des INRA-Nachfahren Luca Hem durch die League of Reparation, Aisling Duval, die Jordan
+  Rochester und Caspian Leop... beherbergt.'
+
 ---
 
 

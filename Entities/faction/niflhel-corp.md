@@ -11,9 +11,12 @@ related_entities:
 - aegis
 - alliance-interpol
 - league-of-reparation
-bio: 'A corporate logistics firm active in the Niflhel system in mid-3304, Niflhel Corp
-  coordinated large-scale commodity deliveries to Biruni Port with support from hundreds
-  of independent pilots.'
+bio: A corporate logistics firm active in the Niflhel system in mid-3304, Niflhel Corp coordinated large-scale
+  commodity deliveries to Biruni Port with support from hundreds of independent pilots.
+bio_de: Niflhel Corp war ein Unternehmen für Unternehmenslogistik, das Mitte des Jahres 3304 im Niflhel-System
+  aktiv war, und koordinierte mit Unterstützung von Hunderten unabhängiger Piloten großangelegte Lieferungen
+  von Rohstoffen zum Sternenhafen Biruni Port.
+
 ---
 
 

@@ -4,27 +4,95 @@ title: Worshipping the Thargoids
 slug: worshipping_the_thargoids
 date: '3304-06-16'
 source: GitHub
-summary: Dr Alfred Ulyanov, a leading expert in exotheology, publishes an article
-  on a fringe religion that worships Thargoids as divine messengers of an entity called
-  the Far God. The sect uses hive-chapels adorned with black coral-like substances
-  and Thargoid-inspired altars, with members wearing hooded robes. Ulyanov describes
-  the congregation as intense but unhealthy, noting their identification with a hostile
-  species over humanity.
-player_impact: None
+summary: Dr. Alfred Ulyanov, a leading expert in exotheology, publishes a study of an unnamed sect that
+  venerates Thargoids as divine messengers of an omnipotent, apocalyptic entity called the Far God. He
+  describes its dark hive-chapels, ammonia-soaked interiors and coral-covered altars, and portrays its
+  robed followers as resolute, often unhealthy social outcasts who identify more strongly with Thargoids
+  than with humanity.
+player_impact: Not specifically mentioned
 persons:
 - Alfred Ulyanov
 - Gethin Okonkwo
 groups: []
 locations: []
 topics:
-- alien contact
 - religion
-modern_impact: The Far God cult becomes one of the most notable and controversial
-  religious movements in the galaxy, drawing both academic interest and public hostility.
+- thargoids
+- alien contact
+modern_impact: This is an early detailed account of the Far God cult, which later became a major and controversial
+  religious movement. Its beliefs and distinctive hive-chapels provide context for subsequent encounters
+  with cultists, their persecution and their recurring involvement in Thargoid-related events.
 legacy_weight: 5
 significance: high
 related_uuids:
 - e6e941fd-9a63-5ae3-b88b-2b1fe818f1ff
+title_de: Thargoiden verehren
+summary_de: Dr. Alfred Ulyanov, ein führender Exotheologieexperte, veröffentlicht eine Untersuchung einer
+  namenlosen Sekte, die Thargoiden als göttliche Boten einer allmächtigen, apokalyptischen Entität namens
+  Far God verehrt. Er beschreibt ihre dunklen Bienenstock-Kapellen, den nach Ammoniak stinkenden Innenräumen
+  und korallenbedeckten Altären und schildert die in Roben gekleideten Anhänger als entschlossene, häufig
+  gesundheitlich angeschlagene Außenseiter der Gesellschaft, die sich stärker mit Thargoiden als mit der
+  Menschheit identifizieren.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Dies ist ein früher, ausführlicher Bericht über den Far-God-Kult, der später zu einer
+  bedeutenden und umstrittenen religiösen Bewegung wurde. Seine Glaubensvorstellungen und charakteristischen
+  Bienenstock-Kapellen bilden den Hintergrund für spätere Begegnungen mit Kultanhängern, deren Verfolgung
+  und ihre wiederkehrende Beteiligung an Thargoiden bezogenen Ereignissen.
+body_de: 'Eine Sekte, die Thargoiden verehrt, gerät durch einen neuen wissenschaftlichen Artikel in das
+  Rampenlicht.
+
+
+  Der Autor, Dr. Alfred Ulyanov, ist ein führender Experte auf dem Gebiet der Exotheologie. Gegenüber
+  den Medien fasste er seine Arbeit zusammen:
+
+
+  „Kürzlich hat ein Bericht von Gethin Okonkwo die Entstehung von Untergangskulten im Zusammenhang mit
+  der Rückkehr der Thargoiden hervorgehoben. Aber nur wenige sind so seltsam wie mein derzeitiger Untersuchungsgegenstand
+  – eine Organisation, die die Thargoiden nicht bloß für außerirdisch, sondern für göttlich hält.“
+
+
+  „Diese rätselhafte Sekte hat keinen offiziellen Namen. Der zentrale Glaubenssatz lautet, dass die Thargoiden,
+  denen wir bisher begegnet sind, Boten sind – dunkle Engel, die uns auf die wahre heilige Gegenwart vorbereiten
+  sollen, die bald aus einem anderen Universum in unsere Existenzebene eintreten wird. Sie nennen diese
+  Präsenz den Far God.“
+
+
+  „Wie bei vielen monotheistischen Glaubensstrukturen hält dieser Kult den Far God für unerkennbar und
+  allmächtig, aber auch für apokalyptisch. Nur wahre Gläubige wie sie selbst werden seiner Erscheinung
+  überleben.“
+
+
+  „Den Besuch einer der Bienenstock-Kapellen des Kults erlebt man als verstörend. Abgesehen von einigen
+  pulsierenden grünen Lichtern ist es dort sehr dunkel, und die meisten Oberflächen sind von einer schwarzen,
+  korallenartigen Substanz bedeckt. Die Gebete der Gemeinde richten sich auf einen Altar, der der seesternartigen
+  Form von Thargoiden-Schiffen ähnelt – beinahe wie ein oktogonales Kruzifix. Es lässt sich nicht übersehen,
+  dass der gesamte Ort nach Ammoniak stinkt.“
+
+
+  „Mitglieder des Kults tragen in der Regel einfache Kapuzenroben ohne Kennzeichen. Sie sind intensiv
+  und entschlossen, aber viele wirken ungesund. Offenbar zieht diese Lebensweise Menschen am äußersten
+  Rand der Gesellschaft an, deren geringes Selbstwertgefühl sie für Überzeugungen anfällig macht, die
+  ihre Identität zersetzen.“
+
+
+  „Als Exotheologe fasziniert mich die soziologische Wirkung nicht-menschlicher Einflüsse natürlich. Aber
+  selbst für einen Wissenschaftler ist es schwer, für Menschen, die sich stärker mit einer feindlichen
+  Spezies als mit ihrem eigenen Volk identifizieren, nicht Mitleid und vielleicht ein wenig Abscheu zu
+  empfinden.“'
+entities:
+- name: Alfred Ulyanov
+  type: person
+  role: Exotheologian and author of the academic study
+- name: Gethin Okonkwo
+  type: person
+  role: Author of an earlier report on doomsayer cults
+- name: Far God cult
+  type: faction
+  role: Unnamed sect worshipping the Far God and regarding Thargoids as divine messengers
+- name: Thargoids
+  type: faction
+  role: Alien species venerated by the sect as dark angels and divine messengers
+arc_id: far-god-cult
 ---
 
 

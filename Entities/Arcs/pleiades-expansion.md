@@ -4,7 +4,7 @@ name: Pleiades Expansion
 type: arc
 start_date: '3302-01-14'
 end_date: null
-article_count: 38
+article_count: 39
 key_entities:
 - Pleiades Nebula
 - Merope
@@ -20,16 +20,17 @@ phases:
 - 'Phase 2: Military Bases (3302-09-08)'
 - 'Phase 3: Aegis Research (3303-01-01)'
 - Pleiades Rescue Operation Concludes (3304-08-18)
+- Aegis Installation Campaign (3304-06-22)
 summary: The superpower race to colonise and militarise the Pleiades Nebula after barnacle discoveries
   and Thargoid activity made the region strategically vital.
 status: Ongoing
-outcome: The Pleiades remain a contested military zone following the conclusion of the Pleiades Rescue
-  Operation. Aegis maintains research outposts in the region, while all three superpowers uphold a permanent
-  military presence.
+outcome: Following the Aegis Installation Campaign, the Pleiades remain a contested military zone. Aegis
+  operates research outposts throughout the region, and all three superpowers maintain a permanent military
+  presence.
 significance: high
-outcome_de: Die Plejaden bleiben trotz des Abschlusses der Plejaden-Rettungsoperation eine umkämpfte Militärzone.
-  Aegis unterhält in der Region Forschungsaußenposten, während alle drei Supermächte eine ständige Militärpräsenz
-  aufrechterhalten.
+outcome_de: Nach der Aegis-Installationskampagne bleiben die Plejaden eine umkämpfte militärische Zone.
+  Aegis betreibt Forschungsaußenposten in der gesamten Region, und alle drei Großmächte unterhalten eine
+  ständige militärische Präsenz.
 
 ---
 

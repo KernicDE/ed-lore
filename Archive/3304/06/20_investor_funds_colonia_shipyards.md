@@ -4,12 +4,12 @@ title: Investor Funds Colonia Shipyards
 slug: investor_funds_colonia_shipyards
 date: '3304-06-20'
 source: GitHub
-summary: Billionaire Zachary Rackham, known as 'Calico Zack', donates funds to build
-  new shipyards throughout the Colonia region. Rackham describes the gesture as celebrating
-  his explorer youth. Financial journalist Bryanna Blanco of The Federal Times notes
-  the donation's curious timing before a company-wide audit, suggesting tax implications.
-player_impact: Every planetary port in Colonia except Colonia Hub will soon offer
-  full pilot support services.
+summary: Der Milliardär Zachary Rackham, auch bekannt als ‚Calico Zack‘, spendet einen beträchtlichen
+  Betrag für den Bau neuer Schiffswerften im Colonia-Sektor. Er begründet die Spende als Hommage an seine
+  jugendlichen Reisen als Explorer, während die Finanzjournalistin Bryanna Blanco auf ihren bequemen Zeitpunkt
+  kurz vor einer betriebsweiten Prüfung und mögliche steuerliche Vorteile hinweist.
+player_impact: Unabhängige Piloten profitieren künftig von umfangreichen Unterstützungsdiensten in allen
+  planetaren Häfen der Colonia-Region mit Ausnahme von Colonia Hub.
 persons:
 - Zachary Rackham
 - Bryanna Blanco
@@ -18,13 +18,13 @@ groups:
 - The Federal Times
 locations:
 - Colonia
-- Colonia Hub
 topics:
 - construction
 - exploration
 - economy
-modern_impact: Rackham's investment accelerates Colonia's development, transforming
-  it from an outpost into a self-sufficient deep-space civilisation.
+modern_impact: Die Investition stärkte die Infrastruktur und Selbstversorgung der ferneren Colonia-Gemeinschaft
+  und markiert einen Schritt in der Entwicklung der Region von einer entlegenen Außenstation zu einer
+  eigenständigen tiefen Raumkolonie.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -35,6 +35,58 @@ related_uuids:
 - fe2ef902-f105-5e82-bf79-83ee66c58228
 - 60b7e81b-2c68-5123-9b6c-5a136ba41850
 - 09a1615f-e58a-5a91-9d2e-71b9a4edfbe2
+title_de: Investor finanziert Colonia-Schiffswerften
+summary_de: Der Milliardär Zachary Rackham, auch bekannt als ‚Calico Zack‘, spendet einen beträchtlichen
+  Betrag für den Bau neuer Schiffswerften im Colonia-Sektor. Er begründet die Spende als Hommage an seine
+  jugendlichen Reisen als Explorer, während die Finanzjournalistin Bryanna Blanco auf ihren bequemen Zeitpunkt
+  kurz vor einer betriebsweiten Prüfung und mögliche steuerliche Vorteile hinweist.
+player_impact_de: Unabhängige Piloten profitieren künftig von umfangreichen Unterstützungsdiensten in
+  allen planetaren Häfen der Colonia-Region mit Ausnahme von Colonia Hub.
+modern_impact_de: Die Investition stärkte die Infrastruktur und Selbstversorgung der ferneren Colonia-Gemeinschaft
+  und markiert einen Schritt in der Entwicklung der Region von einer entlegenen Außenstation zu einer
+  eigenständigen tiefen Raumkolonie.
+body_de: 'Der renommierte Milliardär Zachary Rackham, Eigentümer von Rackham Capital Investments, hat
+  eine beträchtliche karitative Spende für den Bau neuer Schiffswerften in der Colonia-Region getätigt.
+
+
+  Herr Rackham, in manchen Kreisen als ‚Calico Zack‘ bekannt, gab folgende Erklärung ab:
+
+
+  „Wenn ich mich an eine Sache erinnere, als ich in einer gebrauchten Sidewinder mit undichtem Lebenserhaltungsmodul
+  und nur fünfzig Credits in der Tasche durch die Galaxie flog, dann ist es der Nervenkitzel der Erkundung.
+  Und Colonia ist die Verkörperung dieses Geistes, der am weitesten entfernte Außenposten der Zivilisation.“
+
+
+  „Deshalb möchte ich ihn unterstützen, indem ich die Entwicklung neuer Schiffswerften finanziere. Jeder
+  planetare Hafen in der Region, ausgenommen Colonia Hub, wird bald in der Lage sein, Piloten die Unterstützungsdienste
+  anzubieten, die sie benötigen. Es ist meine Art, eine Jugend voller Armut und Gefahr zu feiern, indem
+  ich der nächsten Generation von Explorern einen Schub gebe.“
+
+
+  Auch Bryanna Blanco, eine Finanzjournalistin von The Federal Times, veröffentlichte eine Erklärung:
+
+
+  „Offensichtlich sind dies fantastische Nachrichten für Colonia und alle, die in der Region tätig sind.
+  Der Zeitpunkt von Rackhams Spende ist jedoch merkwürdig, da sie kurz vor einer betriebsweiten Prüfung
+  kommt. Eine so gewaltige Summe dem Zugriff der Steuerbehörden zu entziehen, wird diesem alten Piraten
+  – und seiner Schar von Buchhaltern – bestimmt helfen, nachts besser zu schlafen.“'
+entities:
+- name: Zachary Rackham
+  type: person
+  role: Milliardär und Eigentümer von Rackham Capital Investments, Spender des Geldes
+- name: Rackham Capital Investments
+  type: faction
+  role: Investitionsunternehmen von Zachary Rackham
+- name: Bryanna Blanco
+  type: person
+  role: Finanzjournalistin, die die Spende kommentiert
+- name: The Federal Times
+  type: faction
+  role: Nachrichtenmedium, für das Blanco tätig ist
+- name: Colonia Hub
+  type: station
+  role: Von der Versorgungsausweitung ausgenommener Hafen
+arc_id: null
 ---
 
 

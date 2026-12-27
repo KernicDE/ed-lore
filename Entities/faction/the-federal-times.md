@@ -11,10 +11,15 @@ related_entities:
 - rackham-capital-investments
 - colonia-hub
 - federal-intelligence-agency
-bio: The Federal Times is a media in the Elite Dangerous universe, active from 3304-06-20
-  to 3308-09-15. Frequently linked with True Chapters, HIP 22460, Rackham Capital
-  Investments. Financial journalist Bryanna Blanco of The Federal Times notes the
-  donation's curious timing before a company-wide audit, suggesting tax implications.
+bio: The Federal Times is a media in the Elite Dangerous universe, active from 3304-06-20 to 3308-09-15.
+  Frequently linked with True Chapters, HIP 22460, Rackham Capital Investments. Financial journalist Bryanna
+  Blanco of The Federal Times notes the donation's curious timing before a company-wide audit, suggesting
+  tax implications.
+bio_de: The Federal Times ist ein Medienunternehmen im Elite-Dangerous-Universum, das vom 20.06.3304 bis
+  zum 15.09.3308 aktiv war. Häufig in Verbindung gebracht mit True Chapters, HIP 22460 und Rackham Capital
+  Investments. Die Finanzjournalistin Bryanna Blanco von The Federal Times weist auf den merkwürdigen
+  Zeitpunkt der Spende vor einer unternehmensweiten Prüfung hin und deutet auf mögliche steuerliche Auswirkungen.
+
 ---
 
 

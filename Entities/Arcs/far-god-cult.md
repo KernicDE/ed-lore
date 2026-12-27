@@ -4,7 +4,7 @@ name: Far God Cult
 type: arc
 start_date: null
 end_date: null
-article_count: 21
+article_count: 22
 key_entities: []
 description: Investigation into the mysterious Far God sect, whose members vanished from known space.
   Abandoned outposts, recovered logs and attacks on their settlements raise questions about their fate
@@ -34,6 +34,7 @@ phases:
 - Fringe Religion Condemns Far God Cult (3304-07-12)
 - A Thargoid Fifth Column (3304-07-06)
 - Thargoid Worshipping Cult Garners Hostility (3304-06-30)
+- Worshipping the Thargoids (3304-06-16)
 summary: Dr Alfred Ulyanov studies the vanished Far God worshippers after explorers find abandoned outposts
   in Etain, revealing their flight, suspended animation and the unclear circumstances of the attacks on
   their settlements.
@@ -42,14 +43,16 @@ summary_de: Dr. Alfred Ulyanov untersucht die verschwundenen Far-God-Anhänger, 
   Umstände der Angriffe auf ihre Siedlungen.
 status: Ongoing
 outcome: The Far God Cult survives as a confirmed remnant, its disappearance generally attributed to concealment
-  or flight rather than dissolution. Hostility persists, with demands for executions and broader arrests
-  of suspected Thargoid sympathisers. Its beliefs continue to attract academic study. The political backlash
-  also helped bring about the collapse of Juanita Bishop’s congressional campaign.
-outcome_de: Der Far-God-Kult besteht als bestätigter Überrest fort; sein Verschwinden wird im Allgemeinen
-  auf Verbergen oder Flucht und nicht auf Auflösung zurückgeführt. Die Feindseligkeit hält an, einschließlich
-  Forderungen nach Hinrichtungen und ausgedehnteren Verhaftungen mutmaßlicher Thargoiden-Sympathisanten.
-  Seine Überzeugungen werden weiterhin wissenschaftlich untersucht. Der politische Gegenwind trug zudem
-  zum Scheitern von Juanita Bishops Kongresskampagne bei.
+  or flight rather than dissolution. Continued hostility has fuelled demands for executions and wider
+  arrests of suspected Thargoid sympathisers, while its beliefs remain a subject of academic study. The
+  backlash also contributed to the collapse of Juanita Bishop’s congressional campaign. On 16 June 3304,
+  open worship of the Thargoids drew further attention to the cult’s activities.
+outcome_de: Der Far God Cult besteht als bestätigter Restbestand fort; sein Verschwinden wird überwiegend
+  auf Versteck oder Flucht und nicht auf Auflösung zurückgeführt. Anhaltende Feindseligkeiten nähren Forderungen
+  nach Hinrichtungen und weitergehenden Verhaftungen mutmaßlicher Thargoid-Sympathisanten, während seine
+  Glaubensvorstellungen weiterhin wissenschaftlich untersucht werden. Der politische Gegenwind trug auch
+  zum Scheitern von Juanita Bishop‹s Wahlkampf im Kongress bei. Am 16. Juni 3304 lenkte offener Thargoid-Kultus
+  erneut Aufmerksamkeit auf die Aktivitäten des Kults.
 significance: medium
 
 ---

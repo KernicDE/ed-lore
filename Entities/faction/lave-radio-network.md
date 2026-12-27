@@ -11,12 +11,18 @@ related_entities:
 - lave
 - diso
 - lave-system
-bio: 'Lave Radio Network is a media active in Elite Dangerous lore from 3302-03-03
-  to 3304-06-17. Frequently associated with Lave Station, Lave Jet Family, Lave. Key
-  activities include: Weekly summary covering Aisling Duval''s anti-slavery campaign
-  merging with Universal Liberty to form Unchain, Lori Jameson''s denunciation of
-  the Le...; Weekly summary covering the murder of INRA descendant Luca Hem by the
-  League of Reparation, Aisling Duval hosting Jordan Rochester and Caspian Leop...'
+bio: 'Lave Radio Network is a media active in Elite Dangerous lore from 3302-03-03 to 3304-06-17. Frequently
+  associated with Lave Station, Lave Jet Family, Lave. Key activities include: Weekly summary covering
+  Aisling Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori Jameson''s
+  denunciation of the Le...; Weekly summary covering the murder of INRA descendant Luca Hem by the League
+  of Reparation, Aisling Duval hosting Jordan Rochester and Caspian Leop...'
+bio_de: 'Lave Radio Network ist ein Medienunternehmen, das in der Elite-Dangerous-Lore vom 03.03.3302
+  bis zum 17.06.3304 aktiv war. Häufig in Verbindung gebracht mit Lave Station, Lave Jet Family und Lave.
+  Zu den wichtigsten Aktivitäten gehören: wöchentliche Zusammenfassung zu Aisling Duvals Kampagne gegen
+  die Sklaverei, die sich mit Universal Liberty vereinigt, um Unchain zu bilden, Lori Jamesons Verurteilung
+  der Le…; wöchentliche Zusammenfassung zum Mord an Luca Hem, einem Nachkommen der INRA, durch die League
+  of Reparation sowie dazu, dass Aisling Duval Jordan Rochester und Caspian Leop… empfängt'
+
 ---
 
 

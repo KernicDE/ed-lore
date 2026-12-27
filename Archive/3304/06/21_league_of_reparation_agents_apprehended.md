@@ -4,13 +4,11 @@ title: League of Reparation Agents Apprehended
 slug: league_of_reparation_agents_apprehended
 date: '3304-06-21'
 source: GitHub
-summary: Chief Inspector Kay Kilbride foils a League of Reparation assassination attempt
-  on Dinah Law, a descendant of INRA employee Trystan Law. The terrorists were apprehended
-  after taskforce agents were placed at Law's home in anticipation of the attack.
-  Kilbride confirms the captives are being interrogated to identify Nexus, the League's
-  coordinator, expressing confidence this marks the beginning of the end for the terrorist
-  organisation.
-player_impact: None
+summary: Chief Inspector Kay Kilbride foils a League of Reparation assassination attempt on Dinah Law,
+  a descendant of INRA employee Trystan Law, and apprehends several agents after placing taskforce personnel
+  at her home. The captives are being interrogated to identify Nexus, the organisation's coordinator,
+  and Kilbride expresses confidence that this marks the beginning of the end for the League.
+player_impact: Not specifically mentioned
 persons:
 - Kay Kilbride
 - Dinah Law
@@ -24,13 +22,74 @@ locations: []
 topics:
 - terrorism
 - investigation
-modern_impact: The successful sting operation provides the taskforce with captured
-  agents, offering the first real hope of dismantling the League of Reparation.
+- arrests
+modern_impact: The sting operation provides the taskforce with captured agents and interrogation leads
+  that could expose Nexus and dismantle the League of Reparation, advancing one of the era's major terrorism
+  storylines.
 legacy_weight: 4
 significance: high
 related_uuids:
 - a8af82d9-4b8f-5aed-9130-b8e3726e78fe
 - b0b4efc4-0023-5a96-a506-5bcfb8772ddf
+title_de: Agenten der Liga der Wiedergutmachung festgenommen
+summary_de: Chief Inspector Kay Kilbride vereitelt ein Attentat der Liga der Wiedergutmachung auf Dinah
+  Law, eine Nachfahrin der INRA-Mitarbeiterin beziehungsweise des INRA-Mitarbeiters Trystan Law, und lässt
+  mehrere Agenten festnehmen, nachdem Einsatzkräfte der Task Force in ihrem Zuhause positioniert wurden.
+  Die Gefangenen werden verhört, um Nexus, den Koordinator der Organisation, zu identifizieren. Kilbride
+  zeigt sich überzeugt, dass dies der Anfang vom Ende der Liga ist.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die erfolgreiche Falle verschafft der Task Force gefangene Agenten und Verhöransätze,
+  die Nexus entlarven und die Liga der Wiedergutmachung zerschlagen könnten. Damit wird eine der bedeutendsten
+  Terrorismus-Handlungsstränge jener Zeit entscheidend vorangetrieben.
+body_de: 'Ein Mordversuch der Terrororganisation Liga der Wiedergutmachung ist vereitelt worden, und die
+  mutmaßlichen Täter befinden sich in Gewahrsam.
+
+
+  Die Festnahmen wurden von Chief Inspector Kay Kilbride von Alliance Interpol vorgenommen, die Teil der
+  gemeinsamen Task Force ist, die die Liga untersucht. Sie veröffentlichte diese Erklärung:
+
+
+  „Ich kann erfreut bestätigen, dass das jüngste Attentat der Liga der Wiedergutmachung verhindert wurde
+  und dass wir mehrere Mitglieder der Gruppe festgenommen haben.“
+
+
+  „Die Operation bestand darin, den Aufenthaltsort einer gewissen Dinah Law bekanntzugeben, einer Nachfahrin
+  des INRA-Mitarbeiters Trystan Law. Wir erwarteten, dass die Liga ihrer Vorgehensweise folgen und versuchen
+  würde, Ms Law zu beseitigen, weshalb wir mit ihrer Zustimmung Agenten der Task Force in ihrem Zuhause
+  postierten. Glücklicherweise konnten diese die Terroristen überwältigen.“
+
+
+  „Die Gefangenen wurden zu Verhören in eine abgesicherte Interpol-Einrichtung gebracht. Unser vorrangiges
+  Ziel ist es, die Identität von Nexus festzustellen – der Instanz, die den Mitgliedern der Organisation
+  ihre Anweisungen erteilt. Ich habe die Gefangenen bereits vorläufig verhört und einige bedeutende Tatsachen
+  in Erfahrung gebracht.“
+
+
+  „Ich bin überzeugt, dass dies der Anfang vom Ende für die Liga der Wiedergutmachung ist und dass sich
+  die Bemühungen der Task Force bald auszahlen werden.“'
+entities:
+- name: League of Reparation
+  type: faction
+  role: Terrorist organisation whose assassination attempt is foiled
+- name: Kay Kilbride
+  type: person
+  role: Alliance Interpol chief inspector leading the arrests and interrogations
+- name: Alliance Interpol
+  type: faction
+  role: Law enforcement agency participating in the united taskforce
+- name: Dinah Law
+  type: person
+  role: Intended assassination target and descendant of Trystan Law
+- name: Trystan Law
+  type: person
+  role: INRA employee and ancestor of Dinah Law
+- name: INRA
+  type: faction
+  role: Organisation formerly employing Trystan Law
+- name: Nexus
+  type: person
+  role: Entity issuing instructions to League of Reparation members
+arc_id: league-of-reparation
 ---
 
 
