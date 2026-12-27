@@ -4,7 +4,7 @@ name: Federal Politics
 type: arc
 start_date: '3301-03-16'
 end_date: null
-article_count: 79
+article_count: 80
 key_entities:
 - Zachary Hudson
 - Felicia Winters
@@ -20,23 +20,26 @@ phases:
 - 'Phase 3: Term Limits (3308-02-04)'
 - Isolde Rochester becomes Shadow Vice President (3304-12-26)
 - The Bulwark Project (3304-02-16)
+- Galactic News  Halsey's Campaign Reaches Successful Conclusion (3303-02-09)
 summary: The Federal political landscape from Halsey's presidency through Hudson's rise and his subsequent
   attempts to consolidate power beyond constitutional limits.
 status: Ongoing
-outcome: Zachary Hudson remains President of the Federation, with Felicia Winters leading the opposition
-  and Isolde Rochester serving as Shadow Vice President. The eight-year presidential term limit remains
-  in force but is contested following a legal challenge. The Bulwark Project, dating to 3304, is a further
-  point of reference within the current federal political landscape.
+outcome: Jasmina Halsey’s campaign has reached a successful conclusion, marking a notable episode in Federal
+  politics. Zachary Hudson remains President, with Felicia Winters leading the opposition and Isolde Rochester
+  serving as Shadow Vice President. The eight-year presidential term limit remains in force but is contested
+  following a legal challenge. The Bulwark Project, initiated in 3304, remains a point of reference in
+  the current political landscape.
 significance: medium
 description_de: Die turbulente politische Landschaft der Föderation, geprägt von Präsidentschaftsnachfolge-Krisen,
   konstitutionellen Machtkämpfen und dem wandelnden Kräfteverhältnis zwischen Hudsons Republikanischer
   Partei und Winters' Liberaler Partei.
 summary_de: Die politische Landschaft der Föderation von Halseys Präsidentschaft über Hudsons Aufstieg
   bis zu seinen späteren Versuchen, die Macht über verfassungsrechtliche Grenzen hinaus zu konsolidieren.
-outcome_de: Zachary Hudson bleibt Präsident der Föderation, während Felicia Winters die Opposition anführt
-  und Isolde Rochester stellvertretende Schattenpräsidentin ist. Die achtjährige Amtszeitbeschränkung
-  für Präsidenten gilt weiterhin, wird jedoch nach einer Klage angefochten. Das Bulwark Project, das auf
-  das Jahr 3304 zurückgeht, ist ein weiterer Bezugspunkt im gegenwärtigen bundesweiten politischen Umfeld.
+outcome_de: Jasmina Halseys Kampagne hat erfolgreich abgeschlossen und stellt eine bemerkenswerte Episode
+  der föderalen Politik dar. Zachary Hudson bleibt Präsident, Felicia Winters führt die Opposition an
+  und Isolde Rochester ist Schattenvizepräsidentin. Die achtjährige Amtszeitbeschränkung besteht weiterhin,
+  wird jedoch infolge einer juristischen Anfechtung umstritten. Das Bulwark-Projekt von 3304 bleibt ein
+  Bezugspunkt der aktuellen politischen Landschaft.
 
 ---
 

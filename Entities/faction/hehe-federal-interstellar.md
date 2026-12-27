@@ -8,11 +8,16 @@ mention_count: 2
 related_entities:
 - hehe-camorra
 - hehe
-bio: Hehe Federal Interstellar is a organization in the Elite Dangerous universe,
-  active from 3303-08-04 to 3303-08-11. Frequently linked with Hehe, Hehe Camorra.
-  Conflict has erupted between Hehe Federal Interstellar and Hehe Camorra in the Hehe
-  system over territorial control. Authorities report that Hehe Federal Interstellar
-  has defeated Hehe Camorra in the Hehe system conflict.
+bio: Hehe Federal Interstellar is a organization in the Elite Dangerous universe, active from 3303-08-04
+  to 3303-08-11. Frequently linked with Hehe, Hehe Camorra. Conflict has erupted between Hehe Federal
+  Interstellar and Hehe Camorra in the Hehe system over territorial control. Authorities report that Hehe
+  Federal Interstellar has defeated Hehe Camorra in the Hehe system conflict.
+bio_de: Hehe Federal Interstellar ist eine Organisation im Universum von Elite Dangerous, die vom 3303-08-04
+  bis zum 3303-08-11 aktiv war. Häufig in Verbindung gebracht mit Hehe, Hehe Camorra. Zwischen Hehe Federal
+  Interstellar und Hehe Camorra ist im Hehe-System ein Konflikt um die territoriale Kontrolle ausgebrochen.
+  Behörden zufolge hat Hehe Federal Interstellar den Konflikt im Hehe-System gegen Hehe Camorra für sich
+  entschieden.
+
 ---
 
 

@@ -4,10 +4,12 @@ title: Galactic News  Federal Imperial Conflict in Merope
 slug: galactic_news_federal_imperial_conflict_in_merope
 date: '3303-04-29'
 source: GitHub
-summary: Conflict has erupted in the Merope system between the Federal Pleiades Resource
-  Enterprise and the Imperial Merope Expeditionary Fleet, representing the latest
-  proxy war between the superpowers.
-player_impact: None specified.
+summary: Fighting has broken out in Merope between the Federal-aligned Pleiades Resource Enterprise and
+  the Imperial Merope Expeditionary Fleet, marking the latest proxy conflict between the superpowers.
+  The Pleiades Resource Enterprise withdrew from fighting in Maia to engage in Merope, prompting speculation
+  that the Federation ordered the move. Security forces report that the fighting is localised and has
+  not significantly affected civilian settlements.
+player_impact: Not specifically mentioned
 persons:
 - Katherine Ryder
 groups:
@@ -18,10 +20,13 @@ locations:
 - Maia
 topics:
 - war
+- federation
+- empire
+- proxy-conflict
 technologies: []
-arc_id: pleiades-expansion
-modern_impact: The Merope conflict demonstrates how Federal-Imperial proxy warfare
-  shifts between systems in the Pleiades region.
+arc_id: null
+modern_impact: The episode illustrates the shifting, localised nature of Federal-Imperial proxy warfare
+  and early factional manoeuvring in the Pleiades region.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -30,6 +35,57 @@ related_uuids:
 - 5b0343b9-7345-5fdb-a814-eea9cbf64edf
 - 23d548cc-bd29-5d89-b517-9921f31fce79
 - 30ace67b-8ecf-51dc-a9c9-5060d2c97ebc
+title_de: 'Galaktische Nachrichten: Föderaler-imperialer Konflikt in Merope'
+summary_de: In Merope ist es zwischen dem der Föderation zugeordneten Unternehmen Pleiades Resource Enterprise
+  und der imperialen Merope Expeditionary Fleet zu Kämpfen gekommen, die den jüngsten Stellvertreterkrieg
+  zwischen den Supermächten darstellen. Die Pleiades Resource Enterprise zog sich aus den Kämpfen in Maia
+  zurück, um in Merope einzugreifen, was Vermutungen aufkommen lässt, die Föderation habe dies angeordnet.
+  Den Sicherheitskräften zufolge sind die Kämpfe derzeit lokal begrenzt und beeinträchtigen zivile Siedlungen
+  nicht erheblich.
+player_impact_de: Nicht ausdrücklich genannt
+modern_impact_de: Der Vorfall verdeutlicht, wie sich die lokalen, zwischen Föderation und Imperium ausgetragenen
+  Stellvertreterkriege zwischen Systemen verschieben und sich frühe Interessenvertreter in der Plejadenregion
+  positionieren.
+body_de: 'Die Behörden im System Merope haben Kämpfe zwischen der Pleiades Resource Enterprise, einer
+  Organisation der Föderation, und der Merope Expeditionary Fleet, einer Organisation des Imperiums, gemeldet.
+  Die Auseinandersetzung ist die jüngste Entwicklung im andauernden Stellvertreterkrieg zwischen dem Imperium
+  und der Föderation.
+
+
+  Bemerkenswert ist, dass beide Fraktionen bis vor Kurzem in den Maia-Systemkämpfen verstrickt waren.
+  Es wird davon ausgegangen, dass sich die Pleiades Resource Enterprise aus diesem Konflikt ausschließlich
+  zurückgezogen hat, um in Merope gegen Kräfte der Merope Expeditionary Fleet vorzugehen. Dies hat zu
+  Vermutungen geführt, die Föderation habe der Pleiades Resource Enterprise den Befehl zum Einmarsch in
+  Merope erteilt.
+
+
+  Die Sicherheitskräfte in Merope bestätigen, dass die Kämpfe derzeit örtlich begrenzt sind und keinen
+  wesentlichen Einfluss auf zivile Siedlungen haben.
+
+
+  Die freie Journalistin Katherine Ryder äußerte sich zu der Entwicklung:
+
+
+  „Solange die Kämpfe begrenzt bleiben, gibt es keinen Grund zur Besorgnis. Es gibt einen gewaltigen Unterschied
+  zwischen Zusammenstößen zwischen Fraktionen und einem offenen Krieg zwischen den beiden größten Supermächten
+  der Galaxis. Ein umfassender Konflikt zwischen dem Imperium und der Föderation findet vielleicht nie
+  statt.“'
+entities:
+- name: Merope
+  type: system
+  role: System where the conflict takes place
+- name: Maia
+  type: system
+  role: Previous system of conflict between the two factions
+- name: Pleiades Resource Enterprise
+  type: faction
+  role: Federal-aligned organisation fighting in Merope
+- name: Merope Expeditionary Fleet
+  type: faction
+  role: Imperial-aligned organisation fighting in Merope
+- name: Katherine Ryder
+  type: person
+  role: Freelance journalist commenting on the conflict
 ---
 
 

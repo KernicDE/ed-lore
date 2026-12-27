@@ -4,28 +4,66 @@ title: Freelance Report  Formidine Rift Discovery
 slug: freelance_report_formidine_rift_discovery
 date: '3303-04-27'
 source: GitHub
-summary: A decoded message led pilots to the Syreadiae JX-F c0 system in the Formidine
-  Rift, where the bulk cruiser Zurara was discovered with its crew dead from self-sabotage.
-player_impact: Explorers can visit the Zurara in the Syreadiae JX-F c0 system to investigate
-  the haunting discovery.
+summary: A message decoded by The Hamsters, the Children of Raxxla and other groups led pilots to Syreadiae
+  JX-F c0 in the Formidine Rift. There they discovered the bulk cruiser Zurara, whose logs indicated that
+  its crew had sabotaged the ship and then killed themselves.
+player_impact: Independent pilots can travel to the Syreadiae JX-F c0 system, visit the adrift Zurara
+  and examine its remains and logs.
 persons: []
 groups:
 - Children of Raxxla
 - The Hamsters
 locations:
-- Tionisla
 - Syreadiae JX-F c0
+- Tionisla
+- Formidine Rift
 topics:
-- ship
+- exploration
+- mystery
+- message
+- wreck
 technologies: []
-arc_id: raxxla-mystery
-modern_impact: The enduring Raxxla mystery continues to captivate explorers.
+arc_id: formidine-rift
+modern_impact: The Zurara is an enduring site connected to the mysteries of the Formidine Rift and Raxxla,
+  illustrating how community-led decipherment and exploration reveal hidden lore.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 1d718391-dc45-5e08-b3ce-4433a2600fac
 - 4323dd5f-bee6-5082-b484-a455b41aeeb2
 - dcaa1795-2ea5-51ba-8a9e-17482755c038
+title_de: 'Freelance Report: Entdeckung im Formidine Rift'
+summary_de: Eine entschlüsselte Nachricht führte Piloten in das System Syreadiae JX-F c0 im Formidine
+  Rift, wo der Bulk-Kreuzer Zurara entdeckt wurde. Seine Besatzung war durch Selbstsabotage ums Leben
+  gekommen.
+player_impact_de: Unabhängige Piloten können das System Syreadiae JX-F c0 besuchen, die Zurara aufsuchen
+  und die grauenhafte Entdeckung untersuchen.
+modern_impact_de: Das anhaltende Rätsel um Raxxla fesselt weiterhin die Entdeckergeister.
+body_de: 'Vor einigen Tagen entdeckte The Hamsters, eine Gruppe von EM-Übertragungsenthusiasten im System
+  Tionisla, eine merkwürdige Nachricht. Kurz darauf entschlüsselten Children of Raxxla und mehrere andere
+  Gruppen gemeinsam die Nachricht und stellten fest, dass sie auf das System Syreadiae JX-F c0 im sogenannten
+  Formidine Rift verwies.
+
+
+  Bei Reisen in das System entdeckten Piloten einen Bulk-Kreuzer namens Zurara. Die Logbücher des Schiffes
+  zeichneten ein grauenhaftes Bild: Sie wiesen darauf hin, dass die Besatzung das Schiff sabotiert hatte,
+  bevor sie sich selbst das Leben nahm. Seitdem trieb die Zurara ziellos in diesem System.
+
+
+  ABish'
+entities:
+- name: The Hamsters
+  type: faction
+  role: Gruppe von EM-Übertragungsenthusiasten, die die Nachricht entdeckte
+- name: Children of Raxxla
+  type: faction
+  role: Beteiligte Gruppe an der Entschlüsselung der Nachricht
+- name: Syreadiae JX-F c0
+  type: system
+  role: Fundsystem der Zurara
+- name: Tionisla
+  type: system
+  role: Fundort der ursprünglichen Nachricht
 ---
 
 

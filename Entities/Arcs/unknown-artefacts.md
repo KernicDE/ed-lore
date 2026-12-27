@@ -11,19 +11,26 @@ key_entities:
 - federation
 - federal-times
 - blue-hand-gang
-description: The mystery of Unknown Artefacts—later identified as Thargoid sensors—recovered
-  from Federal Navy convoys by the Canonn research group. Their discovery of star
-  system coordinates encoded in the artefacts' signals, and the devices' corrosive
-  effect on starport systems, foreshadowed the Thargoid return.
-summary: The mystery of Unknown Artefacts—later identified as Thargoid probes—that
-  caused equipment malfunctions and hinted at alien presence before open contact.
+description: The mystery of Unknown Artefacts—later identified as Thargoid sensors—recovered from Federal
+  Navy convoys by the Canonn research group. Their discovery of star system coordinates encoded in the
+  artefacts' signals, and the devices' corrosive effect on starport systems, foreshadowed the Thargoid
+  return.
+summary: The mystery of Unknown Artefacts—later identified as Thargoid probes—that caused equipment malfunctions
+  and hinted at alien presence before open contact.
 status: Identified
-outcome: Unknown Artefacts were identified as Thargoid probes. They were harbingers
-  of the Thargoid return and are now studied for intelligence value.
+outcome: Unknown Artefacts, now identified as Thargoid probes, are recognised as harbingers of the Thargoid
+  return. They remain under investigation for their intelligence value, with specialists continuing to
+  assess the latest findings and their implications.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
 - 'Phase 3: Corrosive Effects (3301-12-21)'
+- Galactic News  Specialists Respond to Latest Findings (3303-07-06)
+article_count: 35
+outcome_de: Die sogenannten Unknown Artefacts wurden als Thargoiden-Sonden identifiziert und gelten als
+  Vorboten der Rückkehr der Thargoiden. Sie werden weiterhin auf ihren Nachrichtenwert hin untersucht;
+  Fachleute werten die jüngsten Erkenntnisse und deren Auswirkungen weiter aus.
+
 ---
 
 

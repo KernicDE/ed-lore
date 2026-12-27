@@ -4,10 +4,11 @@ title: Galactic News  Halsey Stages Anti War Protest
 slug: galactic_news_halsey_stages_anti_war_protest
 date: '3303-05-21'
 source: GitHub
-summary: Former Federal President Jasmina Halsey held a public anti-war demonstration
-  in the Alioth system, protesting the ongoing Empire-Federation conflict and directly
-  addressing both leaders.
-player_impact: None specified.
+summary: Former Federal President Jasmina Halsey held an anti-war demonstration in the Alioth system,
+  attended by more than 30,000 people, to protest the Empire-Federation conflict. She condemned the war
+  as economically motivated and appealed directly to President Zachary Hudson and Emperor Arissa Lavigny-Duval
+  to listen to reason. Neither superpower responded.
+player_impact: Not specifically mentioned
 persons:
 - Jasmina Halsey
 - Edmund Mahon
@@ -17,17 +18,18 @@ groups:
 - Alliance
 locations:
 - Alioth
+- Argent’s Claim
 - Nerah City
-- Argent's Claim
 topics:
-- festival
-- succession
-- trade
 - war
+- protest
+- alliance
+- federation-imperial-conflict
 technologies: []
-arc_id: alliance-expansion
-modern_impact: Halsey's anti-war protest in Alioth demonstrates the Alliance's willingness
-  to host dissident voices and challenge superpower militarism.
+arc_id: null
+modern_impact: The protest illustrates Halsey's post-presidential pacifist advocacy and public dissent
+  toward both superpowers, while also highlighting the Alliance's willingness to accommodate such demonstrations
+  under Edmund Mahon's tacit knowledge.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -38,6 +40,68 @@ related_uuids:
 - 7ba50e3b-b05e-5a91-9da4-4447aa50e604
 - 043b09cb-a215-572d-93dd-9554ec2ca250
 - c7d03263-c11f-5f80-aef4-c7ca6c341238
+title_de: 'Galaktische Nachrichten: Halsey veranstaltet Antikriegsprotest'
+summary_de: Die frühere föderale Präsidentin Jasmina Halsey veranstaltete im System Alioth eine Antikriegsdemonstration
+  mit über 30.000 Teilnehmern gegen den Konflikt zwischen dem Imperium und der Föderation. Sie bezeichnete
+  den Krieg als wirtschaftlich motiviert und appellierte direkt an Präsident Zachary Hudson und Kaiserin
+  Arissa Lavigny-Duval, Vernunft walten zu lassen. Keine der beiden Supermächte reagierte.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Protest verdeutlicht Halseys pazifistisches Engagement nach ihrem Präsidentenamt
+  und ihren öffentlichen Widerstand gegen beide Supermächte. Zugleich zeigt er die Bereitschaft der Allianz,
+  eine solche Kundgebung unter Edmund Mahons stillschweigender Kenntnis zu dulden.
+body_de: 'Die frühere föderale Präsidentin Jasmina Halsey hielt gestern eine öffentliche Demonstration
+  im System Alioth ab, um gegen den andauernden Konflikt zwischen dem Imperium und der Föderation zu protestieren.
+
+
+  Mehr als 30.000 Menschen nahmen an der Veranstaltung teil, die mehrere Stunden dauerte und einen der
+  wichtigsten öffentlichen Plätze von Nerah City auf Argent’s Claim in Beschlag nahm.
+
+
+  Eine Reihe hochkarätiger Redner und Aktivisten sprach zu der Menschenmenge, doch Allianz-Ministerpräsident
+  Edmund Mahon fiel durch seine Abwesenheit auf. Politische Kommentatoren wiesen jedoch rasch darauf hin,
+  dass die Demonstration ohne sein Vorwissen, wenn nicht sogar ohne seine ausdrückliche Genehmigung, nicht
+  hätte stattfinden können.
+
+
+  In einer Ansprache an die Zuhörer sagte Halsey:
+
+
+  „Wie ein Historiker des 20. Jahrhunderts einst schrieb, ‚der zugrunde liegende Grund für Krieg ist stets
+  wirtschaftlich‘. Bei diesem Konflikt geht es nicht um Freiheit oder Befreiung – es geht um Ressourcen.
+  Und ich glaube, es sind genug Menschen gestorben, um die Taschen bereits wohlhabender Individuen in
+  der Föderation und im Imperium zu füllen.“
+
+
+  „Ich spreche jetzt direkt zu Ihnen, Präsident Zachary Hudson und Kaiserin Arissa Lavigny-Duval: Es ist
+  nicht zu spät für Sie, der Vernunft Gehör zu schenken.“
+
+
+  Weder das Imperium noch die Föderation entschieden sich, auf Halseys Erklärung zu reagieren.'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President and protest speaker
+- name: Empire
+  type: faction
+  role: Participant in the conflict protested against
+- name: Federation
+  type: faction
+  role: Participant in the conflict protested against
+- name: Alliance
+  type: faction
+  role: Power hosting the demonstration
+- name: Edmund Mahon
+  type: person
+  role: Alliance Prime Minister whose absence and tacit knowledge were noted
+- name: Zachary Hudson
+  type: person
+  role: Federal President addressed by Halsey
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Emperor addressed by Halsey
+- name: Alioth
+  type: system
+  role: Location of the demonstration
 ---
 
 

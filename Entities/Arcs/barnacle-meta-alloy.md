@@ -4,7 +4,7 @@ name: Barnacle Meta-Alloy Crisis
 type: arc
 start_date: '3302-01-15'
 end_date: null
-article_count: 74
+article_count: 70
 key_entities:
 - Canonn Interstellar Research Group
 - Dr Arcanonn
@@ -22,20 +22,23 @@ phases:
 - Thargoid Sensor Disruption Neutralised (3304-11-29)
 - Galactic News  Federal Blockade Ends (3303-09-09)
 - Galactic News  Cold War Thawing (3303-09-02)
+- Galactic News  Sirius Corporation Enters Merope (3303-08-12)
+- Galactic News  Barnacles Targeted by Unknown Ships (3303-06-04)
 summary: The discovery of alien barnacles producing meta-alloys sparked a superpower race for control
   and became a flashpoint in human-Thargoid relations.
 status: Ongoing
-outcome: Meta-alloys remain strategically vital despite the neutralisation of Thargoid sensor disruption,
-  with barnacle sites active and the Pleiades contested. Since Thargoids were confirmed defending meta-alloy
-  sources, competition for the resources has intensified. The crisis unfolded amid an earlier easing of
-  superpower tensions, including the end of the Federal blockade and a thaw in the Federal–Imperial cold
-  war.
+outcome: Meta-alloys remain strategically vital, with barnacle sites active and the Pleiades contested
+  despite neutralised Thargoid sensor disruption. Thargoid defence of meta-alloy sources has intensified
+  competition, while unknown ships have attacked barnacles and Sirius Corporation has expanded operations
+  into Merope. These developments unfold against a backdrop of easing superpower tensions, including the
+  end of the Federal blockade and a Federal–Imperial thaw.
 significance: high
-outcome_de: Meta-Legierungen bleiben trotz der Neutralisierung der thargoidischen Sensorstörung strategisch
-  entscheidend; Barnacle-Standorte sind aktiv und die Plejaden umkämpft. Seit bestätigt ist, dass Thargoiden
-  die Quellen verteidigen, hat sich der Wettbewerb verschärft. Die Krise vollzog sich vor dem Hintergrund
-  einer früheren Entspannung zwischen den Supermächten, darunter das Ende der föderalen Blockade und der
-  Tauwetterkurs im föderal-imperialen Kalten Krieg.
+outcome_de: Meta-Legierungen bleiben strategisch bedeutsam; Barnacle-Standorte sind weiterhin aktiv und
+  die Plejaden umkämpft, obwohl die Störungen durch Thargoid-Sensoren neutralisiert wurden. Der Thargoid-Schutz
+  der Meta-Legierungsquellen hat den Wettbewerb verschärft, während unbekannte Schiffe Barnacles angreifen
+  und die Sirius Corporation ihre Aktivitäten in Merope ausweitet. Diese Entwicklungen erfolgen vor dem
+  Hintergrund sinkender Spannungen zwischen den Großmächten, darunter das Ende der föderalen Blockade
+  und eine Annäherung zwischen Föderation und Imperium.
 
 ---
 

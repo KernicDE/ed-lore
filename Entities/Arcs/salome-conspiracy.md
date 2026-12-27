@@ -4,7 +4,7 @@ name: Salomé Conspiracy
 type: arc
 start_date: '3301-05-06'
 end_date: null
-article_count: 6
+article_count: 7
 key_entities:
 - Kahina Tijani Loren
 - Salomé
@@ -12,19 +12,35 @@ key_entities:
 - Dark Wheel
 - Emperor's Dawn
 - Denton Patreus
-description: The transformation of Senator Kahina Tijani Loren into the revolutionary Commander
-  Salomé, her campaign of destabilisation, and her eventual arrest for the attempted
-  assassination of Admiral Denton Patreus.
+description: The transformation of Senator Kahina Tijani Loren into the revolutionary Commander Salomé,
+  her campaign of destabilisation, and her eventual arrest for the attempted assassination of Admiral
+  Denton Patreus.
 phases:
 - 'Phase 1: Disappearance (3301-05-06)'
 - 'Phase 2: The Salomé Identity (3302-09-19)'
 - 'Phase 3: Arrest and Trial (3302-10-14)'
-summary: Senator Kahina Loren's transformation into Commander Salomé, her links to revolutionary
-  organisations, and her arrest for attempting to assassinate Admiral Denton Patreus.
+- Galactic News  Terrorist Salomé Killed (3303-05-04)
+- Galactic News  Message Received from Col 70 Sector (3303-04-08)
+- Freelance Report  Imperial Commanders Support Salomé (3303-04-01)
+- Galactic News  Perpetrators of Darnielle's Progress Heist Identified (3303-03-24)
+- Galactic News  Loren's Legion Appeal Concludes (3303-03-16)
+- Galactic News  Loren's Legion Appeal Concludes (3303-03-09)
+- Community Goal  Loren's Legion Issues Request (3303-03-02)
+summary: Senator Kahina Loren's transformation into Commander Salomé, her links to revolutionary organisations,
+  and her arrest for attempting to assassinate Admiral Denton Patreus.
 status: Resolved
-outcome: Kahina Loren was found guilty, stripped of her rank, and imprisoned. Her claims
-  about the Dynasty Project were later partially validated.
+outcome: Kahina Loren, also known as Salomé, was killed on 4 May 3303, ending the Salomé Conspiracy’s
+  central figure. She had previously been convicted, stripped of her rank, and imprisoned, despite support
+  from Imperial Commanders and Loren’s Legion. Her claims concerning the Dynasty Project and the Col 70
+  Sector were subsequently partially validated, leaving her narrative partially corroborated even after
+  her death.
 significance: high
+outcome_de: Kahina Loren, auch bekannt als Salomé, wurde am 4. Mai 3303 getötet, womit die zentrale Figur
+  der Salomé-Verschwörung ausfiel. Zuvor war sie trotz Unterstützung imperialer Kommandanten und der Legion
+  Loren verurteilt, ihres Ranges enthoben und inhaftiert worden. Ihre Behauptungen über das Dynasty-Projekt
+  und den Sektor Col 70 wurden später teilweise bestätigt, sodass ihre Darstellung auch nach ihrem Tod
+  teilweise als belegt gilt.
+
 ---
 
 

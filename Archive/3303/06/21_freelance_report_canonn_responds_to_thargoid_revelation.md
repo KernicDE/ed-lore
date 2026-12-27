@@ -4,10 +4,12 @@ title: Freelance Report  Canonn Responds to Thargoid Revelation
 slug: freelance_report_canonn_responds_to_thargoid_revelation
 date: '3303-06-21'
 source: GitHub
-summary: Dr Arcanonn of the Canonn Interstellar Research Group issued a statement
-  from the Gnosis regarding the confirmation that Unknown Ships are of Thargoid origin.
-player_impact: Pilots can join Canonn research efforts from the Gnosis to study Thargoid
-  activity and contribute to scientific understanding.
+summary: Dr. Arcanonn vom Canonn Interstellar Research Group kommentiert von der Gnosis aus die Bestätigung,
+  dass die sogenannten Unknown Ships tatsächlich von Thargoiden stammen. Er betont, dass die Menschheit
+  diese Bedrohung einst gemeistert hat, und verspricht, dass Canonn der Dunkelheit auch bei einem Zusammenbruch
+  der Zivilisation entgegenstehen wird.
+player_impact: Unabhängige Piloten können sich den Forschungsbemühungen von Canonn von der Gnosis aus
+  anschließen, um Thargoidenaktivitäten zu untersuchen und zum wissenschaftlichen Verständnis beizutragen.
 persons:
 - Dr Arcanonn
 groups:
@@ -15,14 +17,16 @@ groups:
 locations:
 - Gnosis
 topics:
-- alien contact
-- research
-- ship
-- treasure hunt
+- thargoiden
+- forschung
+- erstkontakt
+- canonn
 technologies: []
 arc_id: thargoid-contact
-modern_impact: Thargoid activity escalates, fundamentally changing the galactic security
-  landscape and driving the creation of anti-xeno defence forces.
+modern_impact: 'Die offizielle Bestätigung thargoidischer Herkunft der Unknown Ships markiert eine zentrale
+  Zäsur: Aus rätselhaften Artefakten und Schiffsbegegnungen wird eine offen bekannte außerirdische Bedrohung.
+  Die darauf folgende Eskalation prägt bis heute die xeno-bezogene Sicherheits- und Forschungslandschaft
+  der Galaxie.'
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -32,6 +36,56 @@ related_uuids:
 - bffd6b70-d840-5656-9def-91b57b3705ce
 - 1d19b7f6-b71a-5dca-b67e-8a6c4cd41f70
 - c17aa257-71db-5394-9b74-d3c11775b315
+title_de: 'Freelance Report: Canonn reagiert auf die Thargoiden-Enthüllung'
+summary_de: Dr. Arcanonn vom Canonn Interstellar Research Group kommentiert von der Gnosis aus die Bestätigung,
+  dass die sogenannten Unknown Ships tatsächlich von Thargoiden stammen. Er betont, dass die Menschheit
+  diese Bedrohung bereits einmal gemeistert hat, und verspricht, dass Canonn der Dunkelheit auch bei einem
+  Zusammenbruch der Zivilisation entgegenstehen wird.
+player_impact_de: Unabhängige Piloten können sich den Forschungsbemühungen von Canonn von der Gnosis aus
+  anschließen, um Thargoidenaktivitäten zu untersuchen und zum wissenschaftlichen Verständnis beizutragen.
+modern_impact_de: 'Die offizielle Bestätigung thargoidischer Herkunft der Unknown Ships markiert eine
+  zentrale Zäsur: Aus rätselhaften Artefakten und Schiffsbegegnungen wird eine offen bekannte außerirdische
+  Bedrohung. Die darauf folgende Eskalation prägt bis heute die xeno-bezogene Sicherheits- und Forschungslandschaft
+  der Galaxie.'
+body_de: 'Dr. Arcanonn von der Canonn Interstellar Research Group hat von der Gnosis aus eine Erklärung
+  zu der jüngsten Entdeckung abgegeben, dass die sogenannten Unknown Ships tatsächlich von Thargoiden
+  stammen.
+
+
+  „Endlich haben sich die Thargoiden zu erkennen gegeben und sich aus den Schatten ins Sternenlicht bewegt.
+  Wir können nicht vorhersagen, wohin dieser Weg führen wird, doch es gibt sicher kein Zurück mehr. Wir
+  stehen an einem Abgrund und starren in die Tiefe … doch wir können uns mit der Gewissheit trösten, dass
+  die Menschheit dieser Bedrohung bereits einmal gegenüberstand und sie besiegt hat.“
+
+
+  „Die ersten Berichte über Unknown Artefacts – Rätsel im Weltall – scheinen nun so weit zurückzuliegen.
+  Wie hätten wir ahnen können, dass es so weit kommen würde?“
+
+
+  „Seien Sie versichert: Sollte das Schlimmste eintreten, sollten Regierungen fallen und unsere Zivilisation
+  in ihren Grundfesten erschüttert werden, wird Canonn gegen die Dunkelheit kämpfen.“
+
+
+  Starbeaver'
+entities:
+- name: Dr. Arcanonn
+  type: person
+  role: Sprecher und leitende Figur der Canonn-Forschungsgruppe
+- name: Canonn Interstellar Research Group
+  type: faction
+  role: Wissenschaftliche Forschungsgruppe, die Stellung zur Thargoiden-Enthüllung bezieht
+- name: Gnosis
+  type: station
+  role: Megaschiff und Ausgangspunkt der Erklärung
+- name: Unknown Ships
+  type: technology
+  role: Zuvor unidentifizierte Schiffe, deren thargoidische Herkunft bestätigt wurde
+- name: Unknown Artefacts
+  type: technology
+  role: Frühere rätselhafte Artefakte, auf die Arcanonn zurückblickt
+- name: Thargoiden
+  type: faction
+  role: Außerirdische Spezies, deren Herkunft und erneutes Auftreten bestätigt werden
 ---
 
 

@@ -10,11 +10,16 @@ related_entities:
 - yum-kamcabi-purple-life-industry
 - jotunheim
 - big-harrys-monkey-hangout
-bio: Revolutionary Jotunheim Resistance is a organization in the Elite Dangerous universe,
-  active from 3303-06-02 to 3303-06-09. Frequently linked with Yum Kamcabi Purple
-  Life Industry, Jotunheim, Autocracy of Jotunheim. The Revolutionary Jotunheim Resistance
-  successfully drove the Autocracy of Jotunheim from the system, with significant
-  material support from Jasmina Halsey.
+bio: Revolutionary Jotunheim Resistance is a organization in the Elite Dangerous universe, active from
+  3303-06-02 to 3303-06-09. Frequently linked with Yum Kamcabi Purple Life Industry, Jotunheim, Autocracy
+  of Jotunheim. The Revolutionary Jotunheim Resistance successfully drove the Autocracy of Jotunheim from
+  the system, with significant material support from Jasmina Halsey.
+bio_de: Die Revolutionary Jotunheim Resistance ist eine Organisation im Universum von Elite Dangerous,
+  die vom 02.06.3303 bis zum 09.06.3303 aktiv war. Sie wird häufig mit Yum Kamcabi Purple Life Industry,
+  Jotunheim und der Autocracy of Jotunheim in Verbindung gebracht. Die Revolutionary Jotunheim Resistance
+  vertrieb die Autocracy of Jotunheim erfolgreich aus dem System, wobei sie erhebliche materielle Unterstützung
+  von Jasmina Halsey erhielt.
+
 ---
 
 

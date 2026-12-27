@@ -5,15 +5,17 @@ type: faction
 first_seen_date: '3301-02-19'
 last_seen_date: '3301-02-19'
 mention_count: 4
-
 related_entities:
 - pilots-federation
 - lhs-3447-system
 - worlidge-terminal
 - bluford-orbital
 - lhs-3447-b-1-a
-bio: LHS 3447 Dynamic and Co is a corporate faction operating in the LHS 3447 system.
-  It has been involved in trade and industrial activities within the region.
+bio: LHS 3447 Dynamic and Co is a corporate faction operating in the LHS 3447 system. It has been involved
+  in trade and industrial activities within the region.
+bio_de: LHS 3447 Dynamic and Co ist eine Unternehmensfraktion, die im LHS-3447-System tätig ist. Sie war
+  an Handels- und Industrieaktivitäten in der Region beteiligt.
+
 ---
 
 

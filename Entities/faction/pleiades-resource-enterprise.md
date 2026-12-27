@@ -11,12 +11,19 @@ related_entities:
 - merope-expeditionary-fleet
 - obsidian-orbital
 - merope
-bio: 'Pleiades Resource Enterprise is a corporation active in Elite Dangerous lore
-  from 3302-08-11 to 3303-07-07. Frequently associated with Maia, Ant Hill Mob, Merope
-  Expeditionary Fleet. Key activities include: The Federation has issued a public
-  appeal for exploration data in the Pleiades Nebula, coordinated by the Pleiades
-  Resource Enterprise, to gather c...; The Federation announces plans to construct
-  a survey outpost in HIP 17692 to monitor Thargoid activity near the Pleiades.'
+bio: 'Pleiades Resource Enterprise is a corporation active in Elite Dangerous lore from 3302-08-11 to
+  3303-07-07. Frequently associated with Maia, Ant Hill Mob, Merope Expeditionary Fleet. Key activities
+  include: The Federation has issued a public appeal for exploration data in the Pleiades Nebula, coordinated
+  by the Pleiades Resource Enterprise, to gather c...; The Federation announces plans to construct a survey
+  outpost in HIP 17692 to monitor Thargoid activity near the Pleiades.'
+bio_de: 'Pleiades Resource Enterprise ist ein Unternehmen, das in der Hintergrundgeschichte von Elite
+  Dangerous vom 11.08.3302 bis zum 07.07.3303 aktiv war. Es wird häufig in Verbindung mit Maia, Ant Hill
+  Mob und der Merope Expeditionary Fleet gebracht. Zu den wichtigsten Aktivitäten gehören: Die Föderation
+  hat eine öffentliche Aufforderung zur Abgabe von Erkundungsdaten im Plejadennebel herausgegeben, die
+  von Pleiades Resource Enterprise koordiniert wird, um c...; Die Föderation gibt Pläne für den Bau eines
+  Vermessungsaußenpostens in HIP 17692 bekannt, um die Thargoid-Aktivitäten in der Nähe der Plejaden zu
+  überwachen.'
+
 ---
 
 

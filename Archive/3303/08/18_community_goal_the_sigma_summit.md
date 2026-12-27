@@ -4,32 +4,75 @@ title: Community Goal  The Sigma Summit
 slug: community_goal_the_sigma_summit
 date: '3303-08-18'
 source: GitHub
-summary: Secoya Emperor's Grace announces it will host the Sigma Summit, a three-day
-  conference for powerful Imperial figures in the Secoya system. The organisation
-  has placed an open order for luxury commodities including master chefs, Kamitra
-  cigars and Sanuma decorative meat for delivery to Joy Port.
-player_impact: Deliver master chefs, Kamitra cigars and Sanuma decorative meat to
-  Joy Port in the Secoya system.
+summary: Secoya Emperor's Grace announces that it will host the Sigma Summit, a three-day conference for
+  powerful Imperial figures in the Secoya system. The organisation has placed an open order for luxury
+  commodities, including master chefs, Kamitra cigars and Sanuma decorative meat, for delivery to Joy
+  Port.
+player_impact: Deliver master chefs, Kamitra cigars and Sanuma decorative meat to Joy Port in the Secoya
+  system.
 persons:
 - Sal Riley
 groups:
 - Secoya Emperor's Grace
 locations:
 - Secoya
-- Joy Port
 topics:
 - diplomacy
-- sport
-- succession
+- politics
 - trade
-- war
 technologies: []
-modern_impact: The Sigma Summit reinforces the influence of Imperial elite gatherings
-  on policy and showcases the economic pull of luxury commodity markets in the Empire.
+modern_impact: The Sigma Summit illustrates how informal gatherings of Imperial elites can influence policy
+  and demonstrates the economic importance of luxury commodity markets in the Empire.
 legacy_weight: 1
 significance: low
 related_uuids:
 - 90512af7-7a4e-59df-a5ec-1bd93e9fae34
+title_de: Community-Goal – Der Sigma-Gipfel
+summary_de: Secoya Emperor's Grace kündigt an, den Sigma-Gipfel auszurichten, eine dreitägige Konferenz
+  einflussreicher Persönlichkeiten des Imperiums im System Secoya. Die Organisation hat eine offene Bestellung
+  für Luxusgüter aufgegeben, darunter Meisterköche, Kamitra-Zigarren und Sanuma-Zierfleisch, die zum Joy
+  Port geliefert werden sollen.
+player_impact_de: Liefert Meisterköche, Kamitra-Zigarren und Sanuma-Zierfleisch zum Joy Port im System
+  Secoya.
+modern_impact_de: Der Sigma-Gipfel verdeutlicht, wie informelle Zusammenkünfte der imperialen Elite politische
+  Entscheidungen beeinflussen können, und zeigt die wirtschaftliche Bedeutung der Märkte für Luxusgüter
+  im Imperium.
+body_de: 'Secoya Emperor''s Grace wurde als Veranstalter diesjährigen Sigma-Gipfels bekanntgegeben, einer
+  dreitägigen Konferenz für einige der mächtigsten Persönlichkeiten des Imperiums. Es wird erwartet, dass
+  Persönlichkeiten aus den Bereichen Finanzen, Politik und Unterhaltung an der Veranstaltung teilnehmen,
+  die dieses Jahr im System Secoya stattfindet.
+
+
+  Der Gipfel ist nicht unumstritten. Der politische Kommentator Sal Riley verurteilte ihn kürzlich als
+  „eine grotesk verschwenderische und überkommene Selbstbeweihräucherung“. Dennoch hat die Zahl der teilnehmenden
+  einflussreichen Persönlichkeiten Vermutungen genährt, dass beim Gipfel mehr Politik gestaltet wird als
+  im Senat.
+
+
+  Im Vorfeld der Veranstaltung hat Secoya Emperor''s Grace eine offene Bestellung für eine Reihe von Luxusgütern
+  aufgegeben und versprochen, Piloten zu belohnen, die Meisterköche, Kamitra-Zigarren und Sanuma-Zierfleisch
+  zum Joy Port im System Secoya liefern.
+
+
+  Die Kampagne beginnt am 17. August 3303 und läuft eine Woche lang. Sollte das endgültige Ziel früher
+  als geplant erreicht werden, endet die Kampagne sofort.'
+entities:
+- name: Secoya Emperor's Grace
+  type: faction
+  role: Organiser of the Sigma Summit and campaign issuer
+- name: Sal Riley
+  type: person
+  role: Political commentator critical of the summit
+- name: Secoya
+  type: system
+  role: Host system of the Sigma Summit
+- name: Joy Port
+  type: station
+  role: Delivery location for the commodity campaign
+- name: Imperium
+  type: faction
+  role: Imperial elite gathering context
+arc_id: null
 ---
 
 

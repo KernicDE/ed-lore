@@ -19,18 +19,20 @@ phases:
 - 'Phase 3: The Connection (3303-04-27)'
 - Ship Theft Mystery Deepens (3305-05-11)
 - Galactic News  Message Found in Celaeno (3303-11-14)
+- Galactic News  Curious Message Discovered (3303-04-17)
+- Galactic News  Distress Call Received from Col 70 Sector (3303-03-20)
 summary: The centuries-old search for Raxxla, a mythical world said to hold alien secrets, and its connection
   to the Dynasty Project and Salomé's claims.
 status: Unresolved
-outcome: Raxxla remains undiscovered and its existence unconfirmed. A message found in Celaeno adds a
-  lead, while links to the Dynasty Project suggest a factual basis for the legend. The Children of Raxxla
-  continue their search, but neither definitive evidence nor a confirmed location has emerged; the ship-theft
-  mystery also remains unresolved.
+outcome: Raxxla remains undiscovered and unconfirmed. A curious message found in Celaeno and the earlier
+  distress call from the Col 70 sector provide leads, while Dynasty Project links support a factual basis
+  for the legend. The Children of Raxxla continue searching, but no definitive evidence, confirmed location,
+  or resolution to the ship-theft mystery has emerged.
 significance: low
-outcome_de: Raxxla ist weiterhin unentdeckt, seine Existenz unbestätigt. Eine in Celaeno gefundene Nachricht
-  liefert eine neue Spur, während Verbindungen zum Dynasty Project auf einen sachlichen Kern der Legende
-  hindeuten. Die Children of Raxxla suchen weiter, doch es gibt weder schlüssige Beweise noch einen bestätigten
-  Fundort; auch das Schiffsdiebstahl-Rätsel bleibt ungelöst.
+outcome_de: Raxxla bleibt unentdeckt und unbestätigt. Eine in Celaeno gefundene merkwürdige Nachricht
+  und der frühere Notruf aus dem Sektor Col 70 liefern Hinweise, während Verbindungen zum Dynasty-Projekt
+  für eine reale Grundlage der Legende sprechen. Die Children of Raxxla suchen weiter, doch weder eindeutige
+  Beweise, ein bestätigter Ort noch eine Klärung des Raumschiffdiebstahl-Rätsels sind aufgetaucht.
 
 ---
 

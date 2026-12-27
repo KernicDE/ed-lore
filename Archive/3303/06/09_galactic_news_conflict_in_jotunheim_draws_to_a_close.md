@@ -4,10 +4,11 @@ title: Galactic News  Conflict in Jotunheim Draws to a Close
 slug: galactic_news_conflict_in_jotunheim_draws_to_a_close
 date: '3303-06-09'
 source: GitHub
-summary: The Revolutionary Jotunheim Resistance successfully drove the Autocracy of
-  Jotunheim from the system, with significant material support from Jasmina Halsey.
-player_impact: Pilots who participated in the conflict can collect rewards from Big
-  Harry's Monkey Hangout in the Jotunheim system.
+summary: The Revolutionary Jotunheim Resistance successfully drove the Autocracy of Jotunheim from the
+  Jotunheim system, thwarting an attempt to bring it under Imperial control. Its victory was aided by
+  substantial material support mobilised by Jasmina Halsey and combat assistance from independent pilots.
+player_impact: Pilots could fight for either faction, deliver commodities in response to Jasmina Halsey's
+  request, and collect participation rewards from Big Harry's Monkey Hangout in the Jotunheim system.
 persons:
 - Jasmina Halsey
 groups:
@@ -16,14 +17,14 @@ groups:
 - Yum Kamcabi Purple Life Industry
 locations:
 - Jotunheim
-- Big Harry's Monkey Hangout
 topics:
-- independence
-- trade
 - war
+- independence
+- imperium
 technologies: []
-modern_impact: Revolutionary Jotunheim Resistance successfully repels the Autocracy
-  of Jotunheim, preserving system independence with Halsey's support.
+modern_impact: The conflict illustrates how independent pilot intervention and commodity support could
+  determine local system conflicts, while preserving Jotunheim's independence from Imperial control and
+  reinforcing Jasmina Halsey's influence beyond formal political office.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -32,6 +33,60 @@ related_uuids:
 - 1d5c151e-15de-58e4-97e9-761dccdda439
 - 3d04ddca-30ae-553b-9712-2589606ba8c5
 - 705558a5-f1f7-5536-96fa-06d4ff51ece6
+title_de: 'Galaktische Nachrichten: Konflikt in Jotunheim nähert sich dem Ende'
+summary_de: Der Revolutionary Jotunheim Resistance vertrieb erfolgreich die Autocracy of Jotunheim aus
+  dem System Jotunheim und vereitelte damit den Versuch, es unter imperialer Kontrolle zu bringen. Der
+  Sieg wurde maßgeblich durch materielle Unterstützung ermöglicht, die Jasmina Halsey mobilisierte, sowie
+  durch die Kampfbeteiligung unabhängiger Piloten.
+player_impact_de: Piloten konnten auf beiden Seiten kämpfen, Waren im Rahmen von Jasmina Halseys Aufruf
+  liefern und ihre Beteiligungsbelohnungen in Big Harry's Monkey Hangout im System Jotunheim abholen.
+modern_impact_de: Der Konflikt zeigt, wie das Eingreifen unabhängiger Piloten und Warenlieferungen lokale
+  Systemkonflikte entscheiden konnten. Er wahrte die Unabhängigkeit Jotunheims von imperialer Kontrolle
+  und unterstreicht Jasmina Halseys Einfluss jenseits eines formellen politischen Amtes.
+body_de: 'Die Behörden von Jotunheim haben bekannt gegeben, dass die Operation zur Vertreibung der Autocracy
+  of Jotunheim aus dem System erfolgreich war.
+
+
+  Die Organisation war in das System eingedrungen, um es unter imperiale Kontrolle zu bringen. Der Revolutionary
+  Jotunheim Resistance wurde jedoch rasch mobilisiert, um den Eindringlingen entgegenzutreten.
+
+
+  Beide Fraktionen riefen zur Unterstützung auf, und Hunderte unabhängiger Kampfpiloten reagierten. Letztlich
+  ging jedoch der Revolutionary Jotunheim Resistance als Sieger hervor. Die Autocracy of Jotunheim hat
+  sich inzwischen aus dem System zurückgezogen.
+
+
+  Der Erfolg des Widerstandseinsatzes war nicht zuletzt auf die Unterstützung von Jasmina Halsey zurückzuführen.
+  Zahlreiche Piloten reagierten auf ihren Aufruf nach Waren, die anschließend dem Revolutionary Jotunheim
+  Resistance gespendet wurden.
+
+
+  Als sich der Konflikt seinem Ende näherte, dankten Vertreter des Revolutionary Jotunheim Resistance
+  und der Yum Kamcabi Purple Life Industry allen, die ihre Operationen unterstützt hatten.
+
+
+  Piloten, die am Konflikt teilgenommen haben, können ihre Belohnungen nun in Big Harry''s Monkey Hangout
+  im System Jotunheim abholen.'
+entities:
+- name: Jotunheim
+  type: system
+  role: System contested by the two factions
+- name: Autocracy of Jotunheim
+  type: faction
+  role: Faction attempting to bring the system under Imperial control, ultimately defeated and withdrawn
+- name: Revolutionary Jotunheim Resistance
+  type: faction
+  role: Local faction that repelled the incursion and won the conflict
+- name: Jasmina Halsey
+  type: person
+  role: Former Alliance president whose commodity appeal materially supported the resistance
+- name: Yum Kamcabi Purple Life Industry
+  type: faction
+  role: Organisation that thanked supporters alongside the victorious resistance
+- name: Big Harry's Monkey Hangout
+  type: station
+  role: Station where conflict participants could collect rewards
+arc_id: null
 ---
 
 

@@ -11,10 +11,14 @@ related_entities:
 - neville-horizons
 - aegis
 - federal-republican-command
-bio: Kaushpoos Pro-Alliance Union is a organization in the Elite Dangerous universe,
-  active from 3303-08-11 to 3303-08-16. Frequently linked with Alliance, Kaushpoos,
-  Neville Horizons. The Kaushpoos Pro-Alliance Union will oversee the campaign at
-  Neville Horizons in the Kaushpoos system.
+bio: Kaushpoos Pro-Alliance Union is a organization in the Elite Dangerous universe, active from 3303-08-11
+  to 3303-08-16. Frequently linked with Alliance, Kaushpoos, Neville Horizons. The Kaushpoos Pro-Alliance
+  Union will oversee the campaign at Neville Horizons in the Kaushpoos system.
+bio_de: Kaushpoos Pro-Alliance Union ist eine Organisation im Universum von Elite Dangerous, die vom 3303-08-11
+  bis zum 3303-08-16 aktiv war. Sie wird häufig mit der Allianz, Kaushpoos und Neville Horizons in Verbindung
+  gebracht. Die Kaushpoos Pro-Alliance Union wird die Kampagne bei Neville Horizons im System Kaushpoos
+  überwachen.
+
 ---
 
 

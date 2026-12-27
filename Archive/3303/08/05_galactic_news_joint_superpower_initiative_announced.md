@@ -4,12 +4,11 @@ title: Galactic News  Joint Superpower Initiative Announced
 slug: galactic_news_joint_superpower_initiative_announced
 date: '3303-08-05'
 source: GitHub
-summary: Professor Alba Tesreau of the Achenar Research Council announces the formation
-  of Aegis, a joint superpower initiative of scientists from the Empire, Federation
-  and Alliance to coordinate Thargoid research. The organisation will establish its
-  first research outpost in the Pleiades Nebula with substantial funding from all
-  three superpowers.
-player_impact: None
+summary: Professor Alba Tesreau of the Achenar Research Council announces Aegis, a joint initiative of
+  scientists from the Empire, Federation and Alliance to gather intelligence on the Thargoids and coordinate
+  research. Backed by substantial funding from all three superpowers, Aegis will establish its first research
+  outpost in the Pleiades Nebula.
+player_impact: Not specifically mentioned
 persons:
 - Alba Tesreau
 groups:
@@ -20,7 +19,7 @@ groups:
 - Alliance
 locations:
 - Sorbago
-- Achenar
+- HIP 17692
 - Pleiades Nebula
 topics:
 - alien contact
@@ -29,13 +28,85 @@ topics:
 - war
 technologies: []
 arc_id: thargoid-contact
-modern_impact: Thargoid activity escalates, fundamentally changing the galactic security
-  landscape and driving the creation of anti-xeno defence forces.
+modern_impact: Aegis becomes the central cross-superpower institution for anti-Thargoid research and defence,
+  shaping later galactic security efforts and the response to escalating Thargoid activity.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 2f55dc8e-1df5-5942-b1bb-e986bd509dbe
 - c431a756-24ac-578c-9539-678558d55b3d
+title_de: 'Galaktische Nachrichten: Gemeinschaftsinitiative der Supermächte angekündigt'
+summary_de: Professor Alba Tesreau vom Achenar Research Council kündigt Aegis an, eine gemeinsame Initiative
+  von Wissenschaftlern des Imperiums, der Föderation und der Allianz zur Sammlung von Informationen über
+  die Thargoids und zur Koordination der Forschung. Mit erheblicher Finanzierung aller drei Supermächte
+  wird Aegis seinen ersten Forschungsaußenposten im Plejadennebel errichten.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Aegis wird zur zentralen überparteilichen Institution der Supermächte für Thargoid-Forschung
+  und -Verteidigung und prägt spätere Sicherheitsbemühungen sowie die Reaktion auf die zunehmende Thargoid-Aktivität.
+body_de: 'In den letzten Wochen wurden eine Reihe von Programmen ins Leben gerufen, um weitere Informationen
+  über die Thargoids zu sammeln. Während die Föderation in HIP 17692 einen Außenposten zur Überwachung
+  der Thargoid-Aktivitäten eingerichtet hat, hat die unabhängige Organisation Abroin Universal PLC kürzlich
+  eine Kampagne abgeschlossen, um Material für ein Forschungszentrum im Plejadennebel zusammenzubringen.
+
+
+  Aber nicht alle sind der Ansicht, dass solche Initiativen der beste Weg sind. Eine wachsende Zahl von
+  Stimmen fordert eine gemeinsame Initiative der Supermächte, die das vorhandene Wissen und die vorhandenen
+  Ressourcen bündelt.
+
+
+  Nun werden diese Personen ihrem Wunsch bald nachkommen. Bei einer kurzfristig einberufenen Pressekonferenz
+  im Sorbago-System kündigte Professor Alba Tesreau vom Achenar Research Council an, dass sich eine Konföderation
+  von Wissenschaftlern aus dem Imperium, der Föderation und der Allianz zusammengeschlossen hat, um eine
+  neue Organisation zu gründen: Aegis. Die Aufgabe der Organisation wird darin bestehen, weitere Informationen
+  über die Thargoids zu sammeln und alle zukünftigen Forschungsarbeiten zu koordinieren.
+
+
+  Professor Tesreau sagte:
+
+
+  „Ich begrüße zwar die jüngsten Bemühungen, mehr über die Thargoids zu erfahren, aber wir können weit
+  mehr erreichen, wenn wir zusammenarbeiten. Es ist unerlässlich, dass wir unsere Anstrengungen koordinieren
+  und unser Wissen und unsere Fachkenntnisse teilen. Genau dafür wurde Aegis geschaffen.“
+
+
+  „Natürlich hat der Kalte Krieg zwischen der Föderation und dem Imperium die Verwirklichung dieser Initiative
+  erschwert. Glücklicherweise besteht in der wissenschaftlichen Gemeinschaft trotz der Spannungen zwischen
+  unseren Regierungen ein starker Wunsch nach Zusammenarbeit und Kooperation.“
+
+
+  Nachdem Aegis erhebliche Finanzmittel von allen drei Supermächten erhalten hat, wird die Organisation
+  bald ihren ersten Forschungsaußenposten im Plejadennebel errichten.'
+entities:
+- name: Alba Tesreau
+  type: person
+  role: Professor of the Achenar Research Council and spokesperson for the founding of Aegis
+- name: Achenar Research Council
+  type: faction
+  role: Research organisation to which Professor Tesreau belongs
+- name: Aegis
+  type: faction
+  role: New joint organisation for Thargoid intelligence gathering and research coordination
+- name: Empire
+  type: faction
+  role: Superpower funding and participating in Aegis
+- name: Federation
+  type: faction
+  role: Superpower funding and participating in Aegis; operates a monitoring outpost in HIP 17692
+- name: Alliance
+  type: faction
+  role: Superpower funding and participating in Aegis
+- name: Abroin Universal PLC
+  type: faction
+  role: Independent organisation that gathered materials for a Pleiades research centre
+- name: Thargoids
+  type: faction
+  role: Alien species subject of the coordinated research initiative
+- name: Sorbago
+  type: system
+  role: Location of the press conference announcing Aegis
+- name: HIP 17692
+  type: system
+  role: Location of a Federation outpost monitoring Thargoid activity
 ---
 
 

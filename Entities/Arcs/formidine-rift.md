@@ -4,34 +4,39 @@ name: Formidine Rift Mystery
 type: arc
 start_date: '3302-06-18'
 end_date: null
-article_count: 6
+article_count: 9
 key_entities:
 - Commander Finn McMillan
 - Earth Expeditionary Fleet
 - Dynasty Project
 - Zurara
-description: The discovery of the Dynasty Project—a covert mission in the 3270s to install
-  beacons in the Formidine Rift, Conflux, and Hawkin's Gap—and the subsequent search for
-  what happened to the fleet.
-description_de: Die Entdeckung des Dynasty-Projekts – einer geheimen Mission der 3270er Jahre,
-  die Signalfunkfeuer im Formidine Rift, im Conflux und in Hawkin's Gap installieren sollte –
-  sowie die anschließende Suche nach dem Schicksal der Flotte.
+description: The discovery of the Dynasty Project—a covert mission in the 3270s to install beacons in
+  the Formidine Rift, Conflux, and Hawkin's Gap—and the subsequent search for what happened to the fleet.
+description_de: Die Entdeckung des Dynasty-Projekts – einer geheimen Mission der 3270er Jahre, die Signalfunkfeuer
+  im Formidine Rift, im Conflux und in Hawkin's Gap installieren sollte – sowie die anschließende Suche
+  nach dem Schicksal der Flotte.
 phases:
 - 'Phase 1: The Expedition (3302-06-18)'
 - 'Phase 2: The Discovery (3303-04-27)'
 - 'Phase 3: The Dynasty Project (3303-02-03)'
-summary: The search for the truth behind the Dynasty Project, a covert mission to install
-  beacons in remote galactic regions whose ships never returned.
-summary_de: Die Suche nach der Wahrheit über das Dynasty-Projekt, eine geheime Mission, die
-  Funkfeuer in abgelegenen galaktischen Regionen installieren sollte, aus denen keine der
-  Schiffe zurückkehrte.
+- Galactic News  Canonn Campaign Concludes (3303-05-19)
+- Galactic News  Canonn Campaign Extended (3303-05-13)
+- Freelance Report  Formidine Rift Discovery (3303-04-27)
+summary: The search for the truth behind the Dynasty Project, a covert mission to install beacons in remote
+  galactic regions whose ships never returned.
+summary_de: Die Suche nach der Wahrheit über das Dynasty-Projekt, eine geheime Mission, die Funkfeuer
+  in abgelegenen galaktischen Regionen installieren sollte, aus denen keine der Schiffe zurückkehrte.
 status: Resolved
-outcome: The Dynasty Project was confirmed. Shipwrecks, beacons, and abandoned settlements
-  from the 3270s were discovered. The Zurara megaship was found with its crew dead.
-outcome_de: Das Dynasty-Projekt wurde bestätigt. Schiffswracks, Funkfeuer und verlassene
-  Siedlungen aus den 3270er Jahren wurden entdeckt. Das Megaschiff Zurara wurde mit seiner
-  toten Crew aufgefunden.
+outcome: The Formidine Rift Mystery confirmed the existence of the Dynasty Project. Wrecks, beacons, and
+  abandoned settlements dating to the 3270s were discovered, along with the megaship Zurara and its dead
+  crew. The Canonn's subsequent campaign to investigate the findings concluded in May 3303 after an extension,
+  leaving the discoveries established and the mystery largely resolved.
+outcome_de: Das Formidine-Rift-Rätsel bestätigte die Existenz des Dynasty-Projekts. Wracks, Bojen und
+  verlassene Siedlungen aus den 3270ern wurden entdeckt, ebenso das Megaschiff Zurara mit seiner toten
+  Crew. Die anschließende Kampagne des Canonn zur Untersuchung der Funde endete im Mai 3303 nach einer
+  Verlängerung; die Entdeckungen sind gesichert und das Rätsel weitgehend gelöst.
 significance: medium
+
 ---
 
 

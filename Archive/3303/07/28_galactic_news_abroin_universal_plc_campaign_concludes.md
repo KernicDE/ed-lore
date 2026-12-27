@@ -4,29 +4,68 @@ title: Galactic News  Abroin Universal PLC Campaign Concludes
 slug: galactic_news_abroin_universal_plc_campaign_concludes
 date: '3303-07-28'
 source: GitHub
-summary: Abroin Universal PLC confirms the successful conclusion of its appeal for
-  construction materials in the Abroin system. Pilots delivered commodities to Campbell
-  Horizons and eliminated hostiles to protect traders, enabling the organisation to
-  begin constructing a Thargoid research outpost.
-player_impact: None
+summary: Abroin Universal PLC bestätigte den erfolgreichen Abschluss ihres Aufrufs für Baumaterialien
+  im System Abroin. Unabhängige Piloten lieferten Güter nach Campbell Horizons und schützten Händler,
+  wodurch der Grundstein für einen Außenposten zur Erforschung der Thargoid gelegt wurde.
+player_impact: Unabhängige Piloten konnten Baumaterialien und andere Güter zum Stützpunkt Campbell Horizons
+  liefern und feindliche Piloten im System Abroin beseitigen, um Händler zu schützen. Beitragende können
+  ihre Belohnungen anschließend bei Campbell Horizons abholen.
 persons: []
 groups:
 - Abroin Universal PLC
 locations:
 - Abroin
-- Campbell Horizons
 topics:
 - construction
 - research
 - trade
-- war
+- thargoid
 technologies: []
-modern_impact: Successful construction of an independent Thargoid research outpost
-  in Abroin expands scientific infrastructure in the Pleiades region.
+modern_impact: Der Außenposten erweiterte die wissenschaftliche Infrastruktur für die Erforschung der
+  Thargoid und die frühe Wissenschafts- und Ausbreitungsphase im Umfeld der Plejaden.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 2f55dc8e-1df5-5942-b1bb-e986bd509dbe
+title_de: Galaktische Nachrichten – Kampagne von Abroin Universal PLC abgeschlossen
+summary_de: Abroin Universal PLC bestätigte den erfolgreichen Abschluss ihres Aufrufs für Baumaterialien
+  im System Abroin. Unabhängige Piloten lieferten Güter nach Campbell Horizons und schützten Händler,
+  wodurch der Grundstein für einen Außenposten zur Erforschung der Thargoid gelegt wurde.
+player_impact_de: Unabhängige Piloten konnten Baumaterialien und andere Güter zum Stützpunkt Campbell
+  Horizons liefern und feindliche Piloten im System Abroin beseitigen, um Händler zu schützen. Beitragende
+  können ihre Belohnungen anschließend bei Campbell Horizons abholen.
+modern_impact_de: Der Außenposten erweiterte die wissenschaftliche Infrastruktur für die Erforschung der
+  Thargoid und die frühe Wissenschafts- und Ausbreitungsphase im Umfeld der Plejaden.
+body_de: 'Eine Pressemitteilung von Abroin Universal PLC bestätigt, dass der Aufruf des Unternehmens nach
+  Baumaterialien von der galaktischen Gemeinschaft begeistert aufgenommen wurde. Hunderte von Piloten
+  reagierten auf den Aufruf, indem sie Güter nach Campbell Horizons, der Operationsbasis des Unternehmens,
+  lieferten und Piloten im System Abroin beseitigten, um Händler zu schützen.
+
+
+  Als die Kampagne ihrem Ende zuging, gab ein Sprecher des Unternehmens eine kurze Erklärung ab:
+
+
+  „Wir sind mit einer intelligenten, den Weltraum befahrenden Spezies in Kontakt gekommen. Denken Sie
+  nur daran, was wir von ihr lernen könnten! Mit etwas Glück wird dieser Außenposten eine völlig neue
+  Ära wissenschaftlicher Forschung einläuten.“
+
+
+  Piloten, die zu dieser Initiative beigetragen haben, können ihre Belohnungen nun bei Campbell Horizons
+  im System Abroin abholen.'
+entities:
+- name: Abroin Universal PLC
+  type: faction
+  role: Ausrichter des Baumaterial-Aufrufs
+- name: Campbell Horizons
+  type: station
+  role: Operationsbasis und Lieferort
+- name: Abroin
+  type: system
+  role: Schauplatz der Kampagne
+- name: Thargoid
+  type: faction
+  role: Zu erforschende intelligente außerirdische Spezies
+arc_id: pleiades-expansion
 ---
 
 

@@ -10,9 +10,12 @@ related_entities:
 - aegis
 - kaushpoos-pro-alliance-union
 - kaushpoos
-bio: 'Federal Republican Command is a organization in the Elite Dangerous universe,
-  active from 3303-08-16 to 3303-08-16. Frequently linked with Kaushpoos, Alliance,
-  Kaushpoos Pro-Alliance Union. '
+bio: 'Federal Republican Command is a organization in the Elite Dangerous universe, active from 3303-08-16
+  to 3303-08-16. Frequently linked with Kaushpoos, Alliance, Kaushpoos Pro-Alliance Union. '
+bio_de: Federal Republican Command ist eine Organisation im Universum von Elite Dangerous, die von 3303-08-16
+  bis 3303-08-16 aktiv war. Häufig wird sie mit Kaushpoos, der Allianz und der Kaushpoos Pro-Alliance
+  Union in Verbindung gebracht.
+
 ---
 
 

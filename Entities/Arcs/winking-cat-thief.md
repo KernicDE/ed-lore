@@ -4,7 +4,7 @@ name: Winking Cat Thief
 type: arc
 start_date: null
 end_date: null
-article_count: 2
+article_count: 3
 key_entities: []
 description: A series of high-profile art thefts across the galaxy committed by an unidentified criminal
   known by the winking cat motif left at each scene. Beginning with the theft of the New Dawn Collection
@@ -16,20 +16,22 @@ description_de: Eine Reihe spektakulärer Kunstdiebstähle in der gesamten Galax
 phases:
 - Historical Sculptures Stolen (3304-09-20)
 - Theft Baffles Security Experts (3304-06-09)
+- Galactic News  Theft at Darnielle's Progress (3303-02-24)
 summary: An elusive art thief with a winking cat signature steals historically significant artworks, starting
   with Lal Candromir's New Dawn Collection on Eotienses A 3.
 summary_de: Ein flüchtiger Kunstdieb mit dem Signet einer zwinkernden Katze stiehlt historisch bedeutende
   Kunstwerke, beginnend mit Lal Candromirs New-Dawn-Sammlung auf Eotienses A 3.
 status: Ongoing
 outcome: The „Winking Cat“ thief remains unidentified in GalNet records, with neither identity nor fate
-  established. The thefts, which baffled security experts by 9 June 3304, culminated in reported historical
-  sculpture thefts on 20 September 3304. The artefacts are not conclusively recovered; their provenance,
-  location, or destruction remains unverified.
-outcome_de: Die Diebin oder der Dieb „Winking Cat“ ist in den GalNet-Aufzeichnungen weiterhin unidentifiziert;
-  weder Identität noch Schicksal sind geklärt. Die Diebstähle, die am 9. Juni 3304 Sicherheitsexperten
-  vor Rätsel stellten, gipfelten in den gemeldeten Diebstählen historischer Skulpturen am 20. September
-  3304. Die Artefakte sind nicht nachweislich wiederaufgetrieben; Herkunft, Aufenthaltsort oder Zerstörung
-  bleiben unbestätigt.
+  established. The thefts, which baffled security experts by 9 June 3304, included reported thefts of
+  historical sculptures on 20 September 3304; theft at Darnielle’s Progress was reported on 24 February
+  3303. The artefacts are not conclusively recovered, and their provenance, location, or destruction remains
+  unverified.
+outcome_de: Der Dieb der „Winking Cat“ bleibt in den GalNet-Aufzeichnungen unidentifiziert; weder seine
+  Identität noch sein Schicksal ist geklärt. Die Diebstähle, die Sicherheitsexperten bis zum 9. Juni 3304
+  vor Rätsel stellten, umfassten Berichten zufolge am 20. September 3304 entwendete historische Skulpturen;
+  ein Diebstahl auf Darnielle’s Progress wurde am 24. Februar 3303 gemeldet. Die Artefakte sind nicht
+  nachweislich geborgen, und ihre Herkunft, ihren Aufenthaltsort oder ihre Zerstörung bleiben unbestätigt.
 significance: medium
 
 ---
