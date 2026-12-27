@@ -4,11 +4,12 @@ title: Galactic News  Kahina Loren Found Guilty
 slug: galactic_news_kahina_loren_found_guilty
 date: '3302-10-28'
 source: GitHub
-summary: Kahina Tijani Loren was found guilty of attempted assassination of Admiral
-  Denton Patreus and sentenced to life imprisonment at Koontz Asylum in the Daibo
-  system. Her title of Lady was also revoked. Princess Aisling Duval supported the
-  verdict while Ambassador Cuthrick Delaney maintained Loren's innocence.
-player_impact: None
+summary: Kahina Tijani Loren was found guilty of attempting to assassinate Admiral Denton Patreus and
+  sentenced to life imprisonment at Koontz Asylum in the Daibo system. Her title of Lady of the Empire
+  was revoked. Princess Aisling Duval welcomed the verdict, while Ambassador Cuthrick Delaney continued
+  to insist on Loren's innocence, and an anonymous justice source warned that Koontz Asylum amounts to
+  a death sentence.
+player_impact: Not specifically mentioned
 persons:
 - Kahina Tijani Loren
 - Admiral Denton Patreus
@@ -19,12 +20,12 @@ groups:
 - Imperial Citizen
 locations:
 - Prism
-- Koontz Asylum
 - Daibo
 technologies: []
-arc_id: prism-senator
-modern_impact: Loren's conviction and life sentence at Koontz Asylum close a chapter
-  of Imperial political intrigue, though doubts about the trial's fairness persist.
+arc_id: salome-conspiracy
+modern_impact: Loren's conviction and removal from Imperial nobility deepen the Salome conspiracy storyline,
+  portraying Koontz Asylum as effectively a place of permanent disappearance and leaving her alleged guilt
+  and the fairness of her trial politically contested.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -37,6 +38,89 @@ related_uuids:
 - 70f44219-f336-5ce2-9979-4fc2f09a060c
 - 643df8f5-adf8-5b5c-a9b6-b24bf7d19885
 - 4724e8cf-ea08-50a8-9d61-e9e36a44f752
+topics:
+- imperial politics
+- assassination plot
+- imperial justice
+- salome conspiracy
+title_de: 'Galaktische Nachrichten: Kahina Loren für schuldig befunden'
+summary_de: Kahina Tijani Loren wurde des versuchten Mordes an Admiral Denton Patreus für schuldig befunden
+  und zu lebenslanger Haft im Koontz-Asyl im System Daibo verurteilt. Außerdem wurde ihr Titel einer Dame
+  des Imperiums aberkannt. Prinzessin Aisling Duval begrüßte das Urteil, während Botschafter Cuthrick
+  Delaney weiterhin von Lorenz Unschuld überzeugt war und eine anonyme Quelle aus dem Justizapparat das
+  Koontz-Asyl faktisch als Todesurteil bezeichnete.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Lorens Verurteilung und die Aberkennung ihres imperialen Adels status vertiefen die
+  Salome-Verschwörungsgeschichte, stellen das Koontz-Asyl als Ort faktisch endgültigen Verschwindens dar
+  und lassen Zweifel an ihrer Schuld und der Fairness des Prozesses politisch bestehen.
+body_de: 'Heute wurde vor der Prism Hall of Justice verkündet, dass Kahina Tijani Loren des versuchten
+  Mordes an Admiral Denton Patreus für schuldig befunden wurde. Die Verkündung stieß auf Schreie der Bestürzung
+  seitens der zahlreichen Unterstützer Lorenz, die erschienen waren, um das Urteil zu hören.
+
+
+  „Ms Loren wurde zu lebenslanger Haft im Koontz-Asyl im System Daibo verurteilt“, erklärte ein Gerichtsdiener.
+
+
+  Eine durchgesickerte Aufnahme aus dem Pressebereich zeigte Loren im Gespräch mit zwei unbekannten Männern.
+  Ihr Gespräch lautete wie folgt:
+
+
+  „Und was wollen Sie im Gegenzug für Ihren ... Gefallen?“, fragte einer der Männer.
+
+
+  „Patreus’ Kopf auf dem Silbertablett“, antwortete Loren.
+
+
+  Nachdem ihr der Titel der Senatorin bereits aberkannt worden war, wurde nun auch ihr Status als Dame
+  des Imperiums aufgehoben. Nach der Verkündung des Urteils wurde sie in eine gesicherte Haftanstalt gebracht.
+
+
+  Prinzessin Aisling Duval sprach mit The Imperial Citizen über den Prozess:
+
+
+  „Die Frau ist offensichtlich verrückt. Sie hat versucht, Patreus zu töten, aber die Gerechtigkeit ist
+  gesiegt. Die Galaxis ist jetzt ein sicherer Ort.“
+
+
+  Admiral Denton Patreus, der den Gerichtssaal verließ, lächelte und sagte: „Wer Wind sät, der wird Sturm
+  ernten.“
+
+
+  Botschafter Cuthrick Delaney, Verwalter des Systems Prism, sprach kurz mit The Imperial Herald.
+
+
+  „Wir können das Urteil nicht abstreiten, aber wir sind von dem Ausgang bestürzt. Wir sind weiterhin
+  überzeugt, dass Kahina Loren unschuldig ist. Wir werden in unserer Suche nach der Wahrheit keinen Stein
+  unbewegt lassen.“
+
+
+  Eine anonyme, dem imperialen Justizapparat nahestehende Quelle sagte derweil: „Das ist faktisch ein
+  Todesurteil. Aus dem Koontz-Asyl kehrt niemand zurück.“'
+entities:
+- name: Kahina Tijani Loren
+  type: person
+  role: convicted former senator and Lady of the Empire
+- name: Denton Patreus
+  type: person
+  role: admiral and intended assassination target
+- name: Aisling Duval
+  type: person
+  role: Imperial princess who supported the verdict
+- name: Cuthrick Delaney
+  type: person
+  role: ambassador and administrator of the Prism system
+- name: The Imperial Citizen
+  type: faction
+  role: Imperial news outlet
+- name: The Imperial Herald
+  type: faction
+  role: Imperial news outlet
+- name: Daibo
+  type: system
+  role: system containing Koontz Asylum
+- name: Prism
+  type: system
+  role: system administered by Ambassador Delaney
 ---
 
 

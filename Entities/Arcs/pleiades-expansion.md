@@ -4,7 +4,7 @@ name: Pleiades Expansion
 type: arc
 start_date: '3302-01-14'
 end_date: null
-article_count: 48
+article_count: 46
 key_entities:
 - Pleiades Nebula
 - Merope
@@ -41,19 +41,30 @@ phases:
 - Galactic News  Imperial Initiative Succeeds (3303-04-28)
 - Community Goal  Superpower Expansion (3303-04-21)
 - Galactic News  Empire Expands into the Pleiades (3303-03-31)
+- Galactic News  Ant Hill Mob Wins (3302-11-17)
+- Community Goal  Conflict Continues in Maia (3302-11-11)
+- Community Goal  The Battle for Maia Continues (3302-11-10)
+- Galactic News  Pleiades Resource Enterprise Victorious (3302-11-01)
+- Community Goal  Trouble in Maia (3302-10-27)
+- Galactic News  Federal Appeal Comes to an End (3302-10-06)
+- Galactic News  Imperial Appeal Comes to an End (3302-09-29)
+- Galactic News  Enthusiastic Response to Federal Appeal (3302-09-29)
 summary: The superpower race to colonise and militarise the Pleiades Nebula after barnacle discoveries
   and Thargoid activity made the region strategically vital.
 status: Ongoing
-outcome: Recovery in the Pleiades continues after starport restoration and local initiatives, while Aegis
-  maintains research outposts and expands. The Federation, Empire and Alliance retain permanent military
-  bases, keeping the region militarized despite the Federation’s withdrawal and eased Federal–Imperial
-  tensions. Dissent persists, and earlier corporate campaigns have concluded.
+outcome: Recovery in the Pleiades continues through starport restoration and local initiatives, with Aegis
+  maintaining and expanding research outposts. Permanent Federation, Empire and Alliance military bases
+  preserve regional militarization despite the Federal withdrawal, eased Federal–Imperial tensions and
+  persistent dissent. The Federal and Imperial appeals concluded after strong Federal support, while conflicts
+  in Maia and corporate campaigns—including Pleiades Resource Enterprise and Ant Hill Mob victories—have
+  shaped the earlier settlement struggle and since ended.
 significance: high
-outcome_de: Die Erholung in den Plejaden schreitet nach der Wiederherstellung der Raumstationen und lokalen
-  Initiativen fort, während Aegis Forschungsaußenposten unterhält und weiter ausgebaut wird. Föderation,
-  Imperium und Allianz halten permanente Militärbasen, wodurch die Region trotz des Rückzugs der Föderation
-  und entspannter föderal-imperialer Spannungen militarisiert bleibt. Dissens besteht weiterhin, und frühere
-  Unternehmenskampagnen sind beendet.
+outcome_de: Die Erholung in den Plejaden schreitet durch die Wiederherstellung von Sternhäfen und lokale
+  Initiativen fort, während Aegis seine Forschungsaussenposten unterhält und ausbaut. Permanente Militärstützpunkte
+  der Föderation, des Imperiums und der Allianz sichern trotz des Bundesrückzugs, entspannter föderal-imperialer
+  Beziehungen und anhaltender Gegnerschaft die Militarisierung der Region. Die Appelle der Föderation
+  und des Imperiums endeten nach breiter Unterstützung des Bundesappells; frühere Konflikte in Maia und
+  Unternehmenskampagnen, darunter Erfolge von Pleiades Resource Enterprise und Ant Hill Mob, sind beendet.
 
 ---
 

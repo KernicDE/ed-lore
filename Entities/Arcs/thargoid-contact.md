@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 185
+article_count: 187
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -131,6 +131,15 @@ phases:
 - Galactic News  The Thargoids have Returned (3303-06-17)
 - Galactic News  Reports Surface of Mysterious Attacks (3303-05-20)
 - Galactic News  Alien Tsar Makes Statement (3303-04-07)
+- Galactic News  Galactic Leaders Trade Blows (3303-02-03)
+- Galactic News  Aliens Walk among Us! (3303-01-28)
+- Galactic News  Independent Scientists Comment on Sightings (3303-01-16)
+- Galactic News  Superpowers Respond to Strange Sightings (3303-01-13)
+- Freelance Report  Fuel Rats Complete 20,000th Rescue (3303-01-12)
+- Freelance Report  Imperial Factions React to Discovery (3303-01-10)
+- Galactic News  Thargoids Sighted (3303-01-06)
+- Freelance Report  Taking on the Aliens (3302-11-22)
+- Galactic News  Second Mysterious Wreck Discovered (3302-11-05)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -139,19 +148,17 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: Humanity remains at war with the Thargoids despite their repulsion from the core systems, recovered
-  starports and completed repairs. Aegis in Sol coordinates research and defence, supporting operations
-  in the Pleiades, Ebor and Merope, while Professor Palin holds a position in Witch Head. Liberating HIP
-  17692 and developing anti-Thargoid technology provide limited relief. The stranded Gnosis, strained
-  frontier support and continued attacks sustain pressure, while „Mysteries of the Far God“ fuels exotheological
-  unrest and impedes coordination.
-outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoiden, obwohl diese aus den Kernsystemen
-  vertrieben wurden, Raumhäfen zurückerobert und Reparaturen abgeschlossen wurden. Aegis in Sol koordiniert
-  Forschung und Verteidigung, unterstützt Einsätze in den Plejaden, in Ebor und Merope, während Professor
-  Palin eine Position im Witch-Head-Nebel behält. Die Befreiung von HIP 17692 und neue anti-thargoidische
-  Technologien bringen nur begrenzte Entlastung. Die gestrandete Gnosis, überstrapazierte Unterstützung
-  an der Grenze und andauernde Angriffe halten den Druck aufrecht, während „Mysteries of the Far God“
-  exotheologische Unruhe schürt und die Koordination erschwert.
+outcome: Humanity faces confirmed Thargoid contact as alien encounters and hostile incidents mount. Superpowers
+  and independent factions debate responses, while Imperial factions react to the discoveries and scientists
+  assess sightings and wreckage. Reports of aliens among humanity intensify public anxiety and diplomatic
+  friction. Aegis remains unavailable in this early phase, and military defence, research and political
+  coordination remain fragmented.
+outcome_de: Die Menschheit steht nach bestätigtem Thargoiden-Kontakt wachsenden Begegnungen und feindseligen
+  Vorfällen gegenüber. Supermächte und unabhängige Fraktionen ringen um Reaktionen, während imperiale
+  Gruppierungen auf die Funde reagieren und Wissenschaftler Sichtungen sowie Wracks bewerten. Berichte
+  über Außerirdische unter den Menschen verstärken die öffentliche Verunsicherung und diplomatische Spannungen.
+  Aegis existiert in dieser frühen Phase noch nicht; Verteidigung, Forschung und politische Koordination
+  bleiben fragmentiert.
 significance: high
 
 ---

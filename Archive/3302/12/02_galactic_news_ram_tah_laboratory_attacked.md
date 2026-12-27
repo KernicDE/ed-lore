@@ -4,26 +4,26 @@ title: Galactic News  Ram Tah Laboratory Attacked
 slug: galactic_news_ram_tah_laboratory_attacked
 date: '3302-12-02'
 source: GitHub
-summary: The research centre at Felice Dock in the Meene system was severely damaged
-  in an act of vandalism targeting Ram Tah's investigation into the Synuefe XR-H d11-102
-  ruins, prompting relocation to Phoenix Base with strict security.
-player_impact: None
+summary: Das Forschungszentrum an der Felice Dock im Meene-System wurde schwer beschädigt, wobei die Tat
+  als Vandalismus bezeichnet wurde. Ram Tah deutete den Angriff als Versuch, seine Untersuchung der Ruinen
+  von Synuefe XR-H d11-102 zu unterlaufen, und verlegte sein Forschungsprogramm nach Phoenix Base, wo
+  strenge Sicherheitsmaßnahmen gelten und die Anlage seither per Funk verstummt ist.
+player_impact: Not specifically mentioned
 persons:
 - Ram Tah
 groups: []
 locations:
-- Felice Dock
 - Meene
-- Phoenix Base
 - Synuefe XR-H d11-102
 topics:
-- construction
 - crime
-- investigation
 - research
+- ruins
+- security
 technologies: []
-modern_impact: Attack on Ram Tah's laboratory highlights the political and military
-  stakes surrounding ancient site research.
+modern_impact: Der Angriff veranschaulicht früh, wie hart umkämpft die Forschung an den Guardian-Ruinen
+  war, und legt den Grundstein für die spätere politische und militärische Bedeutung von Ram Tahs Arbeit
+  sowie für die streng abgeschirmte Tätigkeit an Phoenix Base.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -32,6 +32,61 @@ related_uuids:
 - 12035fad-cd3c-596b-9151-50ca6b8a95fd
 - 3d84c337-f252-5c4f-9fb4-58cf64f82dfe
 - 19b3bd18-9399-56c6-8df0-25f67df2380b
+title_de: 'Galaktische Nachrichten: Ram Tahs Labor angegriffen'
+summary_de: Das Forschungszentrum an der Felice Dock im Meene-System wurde schwer beschädigt, wobei die
+  Tat als Vandalismus bezeichnet wurde. Ram Tah deutete den Angriff als Versuch, seine Untersuchung der
+  Ruinen von Synuefe XR-H d11-102 zu unterlaufen, und verlegte sein Forschungsprogramm nach Phoenix Base,
+  wo strenge Sicherheitsmaßnahmen gelten und die Anlage seither per Funk verstummt ist.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Der Angriff veranschaulicht früh, wie hart umkämpft die Forschung an den Guardian-Ruinen
+  war, und legt den Grundstein für die spätere politische und militärische Bedeutung von Ram Tahs Arbeit
+  sowie für die streng abgeschirmte Tätigkeit an Phoenix Base.
+body_de: 'Vor einigen Tagen wurde das Forschungszentrum an der Felice Dock im Meene-System schwer beschädigt,
+  was als ‚Akt der Vandalismus‘ bezeichnet wurde. Die Behörden des Sternenhafens bestätigten, dass bei
+  dem Angriff viele Einrichtungen irreparabel beschädigt wurden.
+
+
+  Unsere Leserinnen und Leser werden sich gewiss erinnern, dass Ram Tahs Forschungsprojekt zu den Ruinen
+  des Systems Synuefe XR-H d11-102 an der Felice Dock angesiedelt ist.
+
+
+  Als sie nach der Verzögerung bei den Ermittlungen zu der Straftat gefragt wurden, erklärten die Sicherheitskräfte
+  des Systems, der Fall werde als ‚niedrige Priorität‘ eingestuft und sei „wahrscheinlich das Werk von
+  Gelegenheitsdieben“.
+
+
+  Ram Tah gab folgende Erklärung ab:
+
+
+  „Dies ist eindeutig ein Versuch, meine Forschung an den Synuefe-Ruinen zu untergraben. Seit Beginn meiner
+  Untersuchungen haben mehrere Behörden und Organisationen deutlich ihren Wunsch bekundet, die Fundstätte
+  zu eigenen persönlichen, politischen oder militärischen Zwecken auszunutzen. Das Wissen, das in den
+  Ruinen enthalten ist, gehört nicht einem einzelnen Menschen oder einer einzelnen Organisation – es gehört
+  uns allen.“
+
+
+  „Mein Forschungsprogramm ist nach Phoenix Base verlegt worden. Es wurden strenge Sicherheitsprotokolle
+  eingeführt, und jeder, der sich ohne Einladung nähert, wird beschossen.“
+
+
+  Seit diese Erklärung abgegeben wurde, ist die Forschungseinrichtung an Phoenix Base in völliger Funkstille.'
+entities:
+- name: Ram Tah
+  type: person
+  role: Forscher, dessen Ruinenuntersuchungen Ziel des Angriffs waren
+- name: Felice Dock
+  type: station
+  role: Sternenhafen mit dem beschädigten Forschungszentrum
+- name: Meene
+  type: system
+  role: System, in dem sich Felice Dock befindet
+- name: Synuefe XR-H d11-102
+  type: system
+  role: System mit den untersuchten Ruinen
+- name: Phoenix Base
+  type: station
+  role: Neuer, streng gesicherter Standort des Forschungsprogramms
+arc_id: guardian-ancients
 ---
 
 

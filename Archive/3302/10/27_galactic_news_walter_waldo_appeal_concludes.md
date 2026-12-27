@@ -4,10 +4,11 @@ title: Galactic News  Walter Waldo Appeal Concludes
 slug: galactic_news_walter_waldo_appeal_concludes
 date: '3302-10-27'
 source: GitHub
-summary: Gyvatices Crimson Advanced Holdings announced that its appeal for fish and
-  coffee for a festival honouring Walter Waldo was enthusiastically received, with
-  massive deliveries to Walter Dock in the Gyvatices system.
-player_impact: Pilots who contributed can collect rewards from Walter Dock in the
+summary: Gyvatices Crimson Advanced Holdings announced that its appeal for fish and coffee was enthusiastically
+  received, resulting in massive deliveries to Walter Dock in the Gyvatices system. The commodities will
+  be used for a festival honouring the late entrepreneur Walter Waldo, and contributing pilots can now
+  collect their rewards.
+player_impact: Pilots who contributed to the campaign can collect their rewards from Walter Dock in the
   Gyvatices system.
 persons:
 - Walter Waldo
@@ -15,19 +16,54 @@ groups:
 - Gyvatices Crimson Advanced Holdings
 locations:
 - Gyvatices
-- Walter Dock
 topics:
 - festival
 - trade
-- war
+- commemoration
 technologies: []
-modern_impact: Community-driven commemorative events showcase the cultural side of
-  galactic life beyond combat and trade.
+modern_impact: The article documents a community-driven commemoration that highlights cultural life and
+  personal remembrance alongside trade and conflict in the galaxy.
 legacy_weight: 1
 significance: low
 related_uuids:
 - 3de994aa-4101-5293-b457-fd04696e31e8
 - 87238e8d-d480-5b0a-81d3-65a273e3767c
+title_de: 'Galaktische Nachrichten: Appell für Walter Waldo abgeschlossen'
+summary_de: Gyvatices Crimson Advanced Holdings teilte mit, dass ihr Appell für Fisch und Kaffee begeistert
+  aufgenommen wurde und zu massiven Lieferungen zum Walter Dock im System Gyvatices führte. Die Güter
+  werden für ein Festival zu Ehren des verstorbenen Unternehmers Walter Waldo verwendet. Teilnehmende
+  Piloten können ihre Belohnungen inzwischen abholen.
+player_impact_de: Piloten, die zur Kampagne beigetragen haben, können ihre Belohnungen am Walter Dock
+  im System Gyvatices abholen.
+modern_impact_de: Der Artikel dokumentiert eine von der Community getragene Gedenkveranstaltung und verdeutlicht
+  damit die kulturelle Seite des galaktischen Lebens jenseits von Handel und Konflikten.
+body_de: 'Ein Sprecher von Gyvatices Crimson Advanced Holdings hat angekündigt, dass der Appell des Unternehmens
+  für Fisch und Kaffee von der galaktischen Gemeinschaft begeistert aufgenommen wurde. Dies führte zu
+  einem massiven Ansturm von Lieferungen zum Walter Dock im System Gyvatices. Die Güter werden bei einem
+  besonderen Fisch-und-Kaffee-Festival verwendet, das dem verstorbenen Unternehmer Walter Waldo gewidmet
+  ist.
+
+
+  Gyvatices Crimson Advanced Holdings hat denjenigen seinen Dank ausgesprochen, die die Kampagne unterstützt
+  haben.
+
+
+  Piloten, die zu der Initiative beigetragen haben, können ihre Belohnungen nun am Walter Dock im System
+  Gyvatices abholen.'
+entities:
+- name: Gyvatices Crimson Advanced Holdings
+  type: faction
+  role: Organisation that ran the appeal and organised the festival
+- name: Walter Waldo
+  type: person
+  role: Late entrepreneur honoured by the festival
+- name: Walter Dock
+  type: station
+  role: Station receiving deliveries and distributing rewards
+- name: Gyvatices
+  type: system
+  role: System where Walter Dock is located
+arc_id: null
 ---
 
 

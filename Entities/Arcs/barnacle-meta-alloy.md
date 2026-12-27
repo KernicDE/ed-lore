@@ -4,7 +4,7 @@ name: Barnacle Meta-Alloy Crisis
 type: arc
 start_date: '3302-01-15'
 end_date: null
-article_count: 70
+article_count: 69
 key_entities:
 - Canonn Interstellar Research Group
 - Dr Arcanonn
@@ -24,21 +24,24 @@ phases:
 - Galactic News  Cold War Thawing (3303-09-02)
 - Galactic News  Sirius Corporation Enters Merope (3303-08-12)
 - Galactic News  Barnacles Targeted by Unknown Ships (3303-06-04)
+- Galactic News  Federation Blockades Maia A 3 a (3302-10-27)
+- Galactic News  Alliance Campaign Concludes (3302-10-27)
+- Galactic News  Palin Announces Development (3302-10-26)
+- Community Goal  Alliance Outpost in the California Nebula (3302-10-13)
 summary: The discovery of alien barnacles producing meta-alloys sparked a superpower race for control
   and became a flashpoint in human-Thargoid relations.
 status: Ongoing
-outcome: Meta-alloys remain strategically vital, with barnacle sites active and the Pleiades contested
-  despite neutralised Thargoid sensor disruption. Thargoid defence of meta-alloy sources has intensified
-  competition, while unknown ships have attacked barnacles and Sirius Corporation has expanded operations
-  into Merope. These developments unfold against a backdrop of easing superpower tensions, including the
-  end of the Federal blockade and a Federal–Imperial thaw.
+outcome: Meta-alloys remain strategically vital, with active barnacle sites and a contested Pleiades despite
+  neutralised Thargoid sensor disruption. Intensified Thargoid defence and attacks by unknown ships complicate
+  extraction, while Sirius Corporation expands into Merope. Palin announces a new development, and the
+  Federation blockades Maia A 3 a, straining its easing superpower relations. The Alliance concludes its
+  campaign and establishes an outpost in the California Nebula.
 significance: high
-outcome_de: Meta-Legierungen bleiben strategisch bedeutsam; Barnacle-Standorte sind weiterhin aktiv und
-  die Plejaden umkämpft, obwohl die Störungen durch Thargoid-Sensoren neutralisiert wurden. Der Thargoid-Schutz
-  der Meta-Legierungsquellen hat den Wettbewerb verschärft, während unbekannte Schiffe Barnacles angreifen
-  und die Sirius Corporation ihre Aktivitäten in Merope ausweitet. Diese Entwicklungen erfolgen vor dem
-  Hintergrund sinkender Spannungen zwischen den Großmächten, darunter das Ende der föderalen Blockade
-  und eine Annäherung zwischen Föderation und Imperium.
+outcome_de: Meta-Legierungen bleiben strategisch von zentraler Bedeutung; Barnacle-Standorte sind aktiv,
+  und die Plejaden sind trotz neutralisierter Thargoid-Sensorstörungen umkämpft. Verstärkte Thargoid-Verteidigung
+  und Angriffe unbekannter Schiffe erschweren die Gewinnung, während die Sirius Corporation nach Merope
+  expandiert. Palin kündigt eine neue Entwicklung an, und die Föderation blockiert Maia A 3 a. Die Allianz
+  beendet ihre Kampagne und errichtet einen Außenposten im California-Nebel.
 
 ---
 

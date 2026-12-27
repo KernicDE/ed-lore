@@ -11,9 +11,11 @@ related_entities:
 - autocracy-of-jotunheim
 - revolutionary-jotunheim-resistance
 - jotunheim
-bio: 'A corporate entity based in the Yum Kamcabi system, Yum Kamcabi Purple Life
-  Industry provided crucial financial backing for humanitarian construction efforts
-  during the 3300s.'
+bio: A corporate entity based in the Yum Kamcabi system, Yum Kamcabi Purple Life Industry provided crucial
+  financial backing for humanitarian construction efforts during the 3300s.
+bio_de: Yum Kamcabi Purple Life Industry ist ein Unternehmen mit Sitz im System Yum Kamcabi und stellte
+  im 33. Jahrhundert entscheidende finanzielle Unterstützung für humanitäre Bauvorhaben bereit.
+
 ---
 
 

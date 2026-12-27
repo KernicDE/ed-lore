@@ -19,17 +19,25 @@ summary: The mystery of Unknown Artefacts—later identified as Thargoid probes�
   and hinted at alien presence before open contact.
 status: Identified
 outcome: Unknown Artefacts, now identified as Thargoid probes, are recognised as harbingers of the Thargoid
-  return. They remain under investigation for their intelligence value, with specialists continuing to
-  assess the latest findings and their implications.
+  return. Sirius Corporation’s campaign to address the issue has concluded, while specialists continue
+  investigating the probes’ intelligence value and assessing new findings. Related discoveries, including
+  ancient ruins and the Martian relic, have broadened archaeological research but remain separate from
+  the probes’ established Thargoid origin.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
 - 'Phase 3: Corrosive Effects (3301-12-21)'
 - Galactic News  Specialists Respond to Latest Findings (3303-07-06)
-article_count: 35
-outcome_de: Die sogenannten Unknown Artefacts wurden als Thargoiden-Sonden identifiziert und gelten als
-  Vorboten der Rückkehr der Thargoiden. Sie werden weiterhin auf ihren Nachrichtenwert hin untersucht;
-  Fachleute werten die jüngsten Erkenntnisse und deren Auswirkungen weiter aus.
+- Galactic News  Sirius Corporation Campaign Ends (3303-01-20)
+- Community Goal  Sirius Corp. to Address Unknown Artefact Issue (3303-01-19)
+- Galactic News  Ancient Ruins Discovered (3302-10-31)
+- Galactic News  The Martian Relic (3302-09-30)
+article_count: 38
+outcome_de: Unbekannte Artefakte, die inzwischen als Thargoid-Sonden identifiziert wurden, gelten als
+  Vorboten der Rückkehr der Thargoids. Die Kampagne der Sirius Corporation zur Bewältigung der Angelegenheit
+  ist abgeschlossen, während Fachleute den Erkenntniswert der Sonden weiter untersuchen und neue Ergebnisse
+  auswerten. Verwandte Entdeckungen, darunter antike Ruinen und das Marsrelikt, haben die archäologische
+  Forschung erweitert, bleiben jedoch von der gesicherten thargoiden Herkunft der Sonden zu trennen.
 
 ---
 

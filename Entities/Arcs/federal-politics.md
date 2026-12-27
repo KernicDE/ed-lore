@@ -4,7 +4,7 @@ name: Federal Politics
 type: arc
 start_date: '3301-03-16'
 end_date: null
-article_count: 80
+article_count: 81
 key_entities:
 - Zachary Hudson
 - Felicia Winters
@@ -21,25 +21,26 @@ phases:
 - Isolde Rochester becomes Shadow Vice President (3304-12-26)
 - The Bulwark Project (3304-02-16)
 - Galactic News  Halsey's Campaign Reaches Successful Conclusion (3303-02-09)
+- Community Goal  Halsey to Build Refugee Centre (3303-02-02)
 summary: The Federal political landscape from Halsey's presidency through Hudson's rise and his subsequent
   attempts to consolidate power beyond constitutional limits.
 status: Ongoing
-outcome: Jasmina Halsey’s campaign has reached a successful conclusion, marking a notable episode in Federal
-  politics. Zachary Hudson remains President, with Felicia Winters leading the opposition and Isolde Rochester
-  serving as Shadow Vice President. The eight-year presidential term limit remains in force but is contested
-  following a legal challenge. The Bulwark Project, initiated in 3304, remains a point of reference in
-  the current political landscape.
+outcome: Jasmina Halsey’s political campaign concluded successfully, including her 3303 initiative to
+  build a refugee centre. Zachary Hudson remains Federal President, opposed by Felicia Winters, with Isolde
+  Rochester as Shadow Vice President. The eight-year presidential term limit remains in force but is disputed
+  following a legal challenge. The Bulwark Project, initiated in 3304, continues to serve as a point of
+  reference in Federal politics.
 significance: medium
 description_de: Die turbulente politische Landschaft der Föderation, geprägt von Präsidentschaftsnachfolge-Krisen,
   konstitutionellen Machtkämpfen und dem wandelnden Kräfteverhältnis zwischen Hudsons Republikanischer
   Partei und Winters' Liberaler Partei.
 summary_de: Die politische Landschaft der Föderation von Halseys Präsidentschaft über Hudsons Aufstieg
   bis zu seinen späteren Versuchen, die Macht über verfassungsrechtliche Grenzen hinaus zu konsolidieren.
-outcome_de: Jasmina Halseys Kampagne hat erfolgreich abgeschlossen und stellt eine bemerkenswerte Episode
-  der föderalen Politik dar. Zachary Hudson bleibt Präsident, Felicia Winters führt die Opposition an
-  und Isolde Rochester ist Schattenvizepräsidentin. Die achtjährige Amtszeitbeschränkung besteht weiterhin,
-  wird jedoch infolge einer juristischen Anfechtung umstritten. Das Bulwark-Projekt von 3304 bleibt ein
-  Bezugspunkt der aktuellen politischen Landschaft.
+outcome_de: Jasmina Halseys politische Kampagne endete erfolgreich und umfasste ihre Initiative von 3303
+  zum Bau eines Flüchtlingszentrums. Zachary Hudson bleibt Bundespräsident und steht in Opposition zu
+  Felicia Winters, deren Schatten-Vizepräsidentin Isolde Rochester ist. Die achtjährige Amtszeitbeschränkung
+  für das Präsidentenamt besteht weiterhin, wird jedoch infolge einer juristischen Anfechtung bestritten.
+  Das 3304 initiierte Bulwark-Projekt dient nach wie vor als Bezugspunkt in der Bundes-Politik.
 
 ---
 

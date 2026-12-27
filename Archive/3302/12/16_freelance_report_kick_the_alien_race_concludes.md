@@ -4,10 +4,10 @@ title: Freelance Report  Kick the Alien Race Concludes
 slug: freelance_report_kick_the_alien_race_concludes
 date: '3302-12-16'
 source: GitHub
-summary: The Buckyball Racing Club has announced the winners of the Kick the Alien
-  race, with Commander Nookie Mr.Smith taking first place, and has apologised to the
-  Apocalyptican Faith for treating the crash site as a racetrack.
-player_impact: None
+summary: The Buckyball Racing Club announced the winners of the Kick the Alien (and Run like Hell) race,
+  with Commander Nookie Mr.Smith finishing first. It also apologised to the Apocalyptican Faith for using
+  the sacred crash site as a racetrack, insisting no permanent damage had been caused.
+player_impact: Not specifically mentioned
 persons:
 - Nookie Mr.Smith
 - Raijiin
@@ -19,9 +19,10 @@ locations: []
 topics:
 - alien contact
 - sport
+- community event
 technologies: []
-modern_impact: Conclusion of the Kick the Alien race and apology to the Apocalyptican
-  Faith marks a notable moment in community-driven events.
+modern_impact: A minor but characteristic example of early Thargoid-era community events, blending player-run
+  racing with the growing tensions surrounding alien wreckage and those who revered it.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -31,6 +32,51 @@ related_uuids:
 - 2b019dea-5f92-5622-8783-1bbc1913b9a8
 - a5eafe36-0c7f-5078-a73b-cff63977c6b4
 - 341201c3-8615-56ca-8f14-8701e0e08de3
+title_de: 'Freelance Report: „Kick the Alien“-Rennen beendet'
+summary_de: Der Buckyball Racing Club gab die Gewinner des Rennens „Kick the Alien (and Run like Hell)“
+  bekannt, wobei Commander Nookie Mr.Smith den ersten Platz belegte. Zugleich entschuldigte er sich beim
+  Apocalyptican Faith dafür, den heiligen Absturzort als Rennstrecke genutzt zu haben, und versicherte,
+  dass kein dauerhafter Schaden entstanden sei.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Ein kleines, jedoch typisches Beispiel für Community-Veranstaltungen zu Beginn des Thargoid-Zeitalters,
+  bei dem Spielerveranstaltete Rennen mit den wachsenden Spannungen rund um außerirdische Wracks und deren
+  Verehrer zusammenfielen.
+body_de: 'Der Buckyball Race Club hat die Gewinner des Rennens „Kick the Alien (and Run like Hell)“ bekannt
+  gegeben.
+
+
+  Den ersten Platz belegte Commander Nookie Mr.Smith mit einer Zeit von 6 Minuten und 43 Sekunden. Den
+  zweiten Platz sicherte sich Commander Raijiin, der die Strecke in 6 Minuten und 56 Sekunden absolvierte,
+  während Commander Relooops mit 7 Minuten und 35 Sekunden den dritten Platz errang.
+
+
+  Der Buckyball Racing Club dankte allen Teilnehmern und entschuldigte sich bei Mitgliedern des Apocalyptican
+  Faith, die den Absturzort als heilig betrachten. Die Organisation betonte, dass kein dauerhafter Schaden
+  entstanden sei, und dass sämtliche Rennbanner, Streckenmarkierungen, Hotdog-Stände und Reifenspuren
+  entfernt worden seien.
+
+
+  Alec Turner'
+entities:
+- name: Buckyball Racing Club
+  type: faction
+  role: organiser of the race
+- name: Nookie Mr.Smith
+  type: person
+  role: race winner
+- name: Raijiin
+  type: person
+  role: second-place finisher
+- name: Relooops
+  type: person
+  role: third-place finisher
+- name: Apocalyptican Faith
+  type: faction
+  role: religious group that considered the crash site sacred
+- name: Alec Turner
+  type: person
+  role: author of the report
+arc_id: null
 ---
 
 

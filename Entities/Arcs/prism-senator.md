@@ -4,27 +4,36 @@ name: Prism Senator Affair
 type: arc
 start_date: '3301-03-06'
 end_date: null
-article_count: 17
+article_count: 18
 key_entities:
 - Kahina Tijani Loren
 - Imperial Senate
 - Denton Patreus
 - Prism
-description: The controversial tour and subsequent disappearance of Senator Kahina Tijani
-  Loren of the Prism system, whose Federation visit and mysterious activities foreshadowed
-  her later role as the revolutionary Commander Salomé.
+description: The controversial tour and subsequent disappearance of Senator Kahina Tijani Loren of the
+  Prism system, whose Federation visit and mysterious activities foreshadowed her later role as the revolutionary
+  Commander Salomé.
 phases:
 - 'Phase 1: The Federation Tour (3301-03-06)'
 - 'Phase 2: Return to Empire (3301-04-02)'
 - 'Phase 3: Disappearance (3301-05-06)'
-summary: Senator Kahina Tijani Loren's Federation tour, her cryptic statements, and
-  subsequent disappearance—events that presaged her transformation into the revolutionary
-  figure known as Salomé.
+- Galactic News  Loren Trial Begins (3302-10-26)
+- Galactic News  Patreus Rails against London Treaty (3302-10-21)
+- Galactic News  Kahina Loren Stripped of her Rank (3302-10-14)
+summary: Senator Kahina Tijani Loren's Federation tour, her cryptic statements, and subsequent disappearance—events
+  that presaged her transformation into the revolutionary figure known as Salomé.
 status: Resolved
-outcome: Senator Loren disappeared under mysterious circumstances, later reappearing
-  as Commander Salomé. She was eventually arrested for the attempted assassination of
-  Admiral Patreus and stripped of her title.
+outcome: Senator Kahina Loren, who had disappeared and later returned as Commander Salomé, has been stripped
+  of her rank and title following her arrest for the attempted assassination of Admiral Patreus. Her trial
+  is now under way. Patreus has meanwhile publicly denounced the London Treaty, adding political tension
+  to proceedings surrounding Loren’s downfall.
 significance: medium
+outcome_de: Senatorin Kahina Loren, die zuvor unter mysteriösen Umständen verschwunden war und später
+  als Commander Salomé wieder auftauchte, wurde nach ihrer Festnahme wegen des versuchten Attentats auf
+  Admiral Patreus ihres Ranges und Titels enthoben. Ihr Prozess ist nun eröffnet. Patreus hat unterdessen
+  öffentlich den Londoner Vertrag verurteilt, wodurch die politischen Spannungen im Zusammenhang mit Loren
+  tiefer greifendem Niedergang weiter zunehmen.
+
 ---
 
 

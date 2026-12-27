@@ -4,33 +4,69 @@ title: Community Goal  Conflict Continues in Maia
 slug: community_goal_conflict_continues_in_maia
 date: '3302-11-11'
 source: GitHub
-summary: Early reports from the Maia system indicate that the Ant Hill Mob has delivered
-  a significant blow to the Pleiades Resource Enterprise using its criminal network
-  connections. In response, the Pleiades Resource Enterprise has placed a kill order
-  on wanted ships operating in Maia and surrounding systems.
-player_impact: Pilots can earn rewards by delivering bounty vouchers to Obsidian Orbital
-  in the Maia system.
+summary: Early reports indicate that the Ant Hill Mob has struck a significant blow against the Pleiades
+  Resource Enterprise in Maia by using its criminal network. In response, PRE has placed a kill order
+  on wanted ships in Maia and surrounding systems and offered rewards for bounty vouchers.
+player_impact: Pilots could hunt wanted ships and deliver bounty vouchers to Obsidian Orbital in Maia
+  to receive rewards during the campaign.
 persons: []
 groups:
 - Ant Hill Mob
 - Pleiades Resource Enterprise
 locations:
 - Maia
-- Obsidian Orbital
 topics:
 - crime
-- ship
 - war
+- bounty
 technologies: []
 arc_id: pleiades-expansion
-modern_impact: The Pleiades Resource Enterprise's bounty campaign against the Ant
-  Hill Mob's criminal network in Maia showed how corporate factions used independent
-  pilots to suppress organized crime during territorial disputes.
+modern_impact: The conflict illustrates how corporations and criminal organizations competed for influence
+  in the Pleiades during its expansion, relying on independent pilots to affect local power struggles.
 legacy_weight: 3
 significance: medium
 related_uuids:
 - 7c8ab1e3-7867-5b29-a8c2-0228b3a52274
 - e4c314c7-712f-58c4-b3cc-9ae2c93352c6
+title_de: Community-Goal-Konflikt geht in Maia weiter
+summary_de: Ersten Berichten zufolge hat die Ant Hill Mob in Maia mit Hilfe ihres kriminellen Netzwerks
+  einen erheblichen Schlag gegen die Pleiades Resource Enterprise geführt. Als Reaktion hat die PRE ein
+  Tötungskommando gegen gesuchte Schiffe in Maia und den umliegenden Systemen ausgerufen und Prämien für
+  Fahndungsgutscheine ausgelobt.
+player_impact_de: Unabhängige Piloten konnten gesuchte Schiffe jagen und Fahndungsgutscheine in Obsidian
+  Orbital im System Maia abgeben, um während der Kampagne Belohnungen zu erhalten.
+modern_impact_de: Der Konflikt zeigt, wie Konzerne und kriminelle Organisationen während der Expansion
+  in den Plejaden um Einfluss kämpften und sich dabei auf unabhängige Piloten verließen, um lokale Machtkämpfe
+  zu beeinflussen.
+body_de: 'Ersten Berichten aus dem System Maia zufolge hat die Ant Hill Mob der Pleiades Resource Enterprise
+  einen erheblichen Schlag versetzt. Die Nachricht kommt weniger als 24 Stunden nachdem die kriminelle
+  Organisation eine Operation gestartet hat, um die PRE aus Maia zu vertreiben.
+
+
+  Es wird vermutet, dass die Ant Hill Mob ihre Verbindungen im kriminellen Netzwerk von Maia genutzt hat,
+  um ihre Ziele in erstaunlich kurzer Zeit zu erreichen.
+
+
+  Doch die Pleiades Resource Enterprise ist noch längst nicht aus dem Kampf ausgeschieden. Die Organisation
+  hat ein Tötungskommando gegen alle gesuchten Schiffe ausgerufen, die in Maia und den umliegenden Systemen
+  aktiv sind, und versprochen, Piloten zu belohnen, die Fahndungsgutscheine nach Obsidian Orbital liefern.
+
+
+  Die Kampagne läuft vom 11. bis zum 17. November 3302. Sollte das endgültige Ziel früher als geplant
+  erreicht werden, endet die Kampagne sofort.'
+entities:
+- name: Ant Hill Mob
+  type: faction
+  role: Criminal organization attacking PRE's position in Maia
+- name: Pleiades Resource Enterprise
+  type: faction
+  role: Corporate faction targeted by the Ant Hill Mob and issuer of the bounty campaign
+- name: Maia
+  type: system
+  role: System where the conflict takes place
+- name: Obsidian Orbital
+  type: station
+  role: Station where pilots deliver bounty vouchers for rewards
 ---
 
 

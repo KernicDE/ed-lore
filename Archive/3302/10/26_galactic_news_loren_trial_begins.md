@@ -4,11 +4,10 @@ title: Galactic News  Loren Trial Begins
 slug: galactic_news_loren_trial_begins
 date: '3302-10-26'
 source: GitHub
-summary: The trial of Lady Kahina Tijani Loren began at the Prism Hall of Justice
-  under tight security. Loren was moved to a secure holding area after meeting Ambassador
-  Cuthrick Delaney, while Admiral Denton Patreus arrived hours later for the closed-door
-  trial.
-player_impact: None
+summary: Lady Kahina Tijani Loren’s trial began at the Prism Hall of Justice under tight security, with
+  Loren moved to a secure holding area after meeting Ambassador Cuthrick Delaney. Admiral Denton Patreus
+  arrived hours later, and the proceedings were expected to be closed to the media.
+player_impact: Not specifically mentioned
 persons:
 - Kahina Tijani Loren
 - Ambassador Cuthrick Delaney
@@ -17,14 +16,14 @@ groups:
 - Loren's Legion
 locations:
 - Prism
-- Hiram's Anchorage
 topics:
-- construction
-- ship
-- sport
+- politics
+- trial
+- empire
 technologies: []
-modern_impact: Loren's trial becomes a flashpoint for Imperial power struggles, with
-  Patreus's direct involvement raising questions about judicial independence.
+modern_impact: Loren’s trial is an early stage in the Prism power struggle that later shapes her return
+  to prominence and Patreus’s imperial ambitions, illustrating tensions between local loyalties and Imperial
+  authority.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -35,6 +34,61 @@ related_uuids:
 - 21b2b827-6963-59ed-a393-5fd26f800241
 - 70f44219-f336-5ce2-9979-4fc2f09a060c
 - 4724e8cf-ea08-50a8-9d61-e9e36a44f752
+title_de: 'Galactic News: Der Prozess gegen Loren beginnt'
+summary_de: Der Prozess gegen Lady Kahina Tijani Loren begann unter strengen Sicherheitsvorkehrungen in
+  der Prism Hall of Justice. Nach einem Treffen mit Botschafter Cuthrick Delaney wurde Loren in einen
+  gesicherten Haftbereich gebracht; Admiral Denton Patreus traf Stunden später ein, und die Verhandlung
+  sollte nicht öffentlich stattfinden.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Prozess ist eine frühe Etappe des Machtkampfs in Prism, der später Lores Wiederaufstieg
+  und Patreus’ imperiale Ambitionen prägt. Er verdeutlicht die Spannungen zwischen lokalen Loyalitäten
+  und imperialer Autorität.
+body_de: 'Der Prozess gegen Lady Kahina Tijani Loren hat in der Prism Hall of Justice begonnen.
+
+
+  Bereits zu Beginn dieser Woche trafen mehrere Flottillen schwer bewaffneter Schiffe im System Prism
+  ein. Die Schiffe legten am Sternenhafen Hiram’s Anchorage an, wo imperiale Streitkräfte und die örtliche
+  Organisation Loren’s Legion, die das System Prism kontrolliert, strenge Sicherheitsvorkehrungen durchsetzten.
+
+
+  Große Teile von Hiram’s Anchorage waren im Verlauf der Woche für Zivilisten gesperrt, da man befürchtete,
+  die Anwesenheit Loren’s ebenso wie die von Admiral Denton Patreus könne erneut Instabilität auslösen.
+  Loren’s Rückkehr in ihr Heimatsystem ist für sich genommen bereits umstritten, da sie sich dort nicht
+  mehr aufgehalten hat, seit sie die exekutive Gewalt an Botschafter Cuthrick Delaney abgetreten hat.
+
+
+  Loren wurde kurz dabei gesehen, wie sie sich mit Botschafter Delaney unterhielt. Delaney umarmte Loren,
+  bevor sie in einen gesicherten Haftbereich verbracht wurde. Admiral Patreus traf einige Stunden später
+  ein. Medienvertretern wurde es untersagt, mit Loren oder Patreus zu sprechen, und es ist bekannt, dass
+  der Prozess hinter verschlossenen Türen stattfinden wird.
+
+
+  Die Stimmung in Prism ist gedrückt. Die Unterstützung für Loren ist verhalten, da sich nur wenige bereit
+  erklären, sich vor dem Prozess öffentlich für sie einzusetzen. Doch ebenso deutlich ist, dass auch für
+  Admiral Patreus nur wenig Begeisterung besteht.'
+entities:
+- name: Lady Kahina Tijani Loren
+  type: person
+  role: Defendant and former ruler of Prism
+- name: Cuthrick Delaney
+  type: person
+  role: Ambassador to whom Loren ceded executive power
+- name: Denton Patreus
+  type: person
+  role: Imperial admiral attending the trial
+- name: Loren’s Legion
+  type: faction
+  role: Local organisation controlling the Prism system
+- name: Prism
+  type: system
+  role: System where the trial takes place
+- name: Hiram’s Anchorage
+  type: station
+  role: Starport where the flotillas dock
+- name: Prism Hall of Justice
+  type: station
+  role: Site of Loren’s trial
+arc_id: prism-senator
 ---
 
 

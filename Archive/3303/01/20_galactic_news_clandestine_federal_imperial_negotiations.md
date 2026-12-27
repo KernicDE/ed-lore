@@ -4,23 +4,26 @@ title: Galactic News  Clandestine Federal Imperial Negotiations
 slug: galactic_news_clandestine_federal_imperial_negotiations
 date: '3303-01-20'
 source: GitHub
-summary: Leaked communications suggest secret negotiations may be taking place between
-  the Empire and the Federation. Federal Times reporter Jason Nygaard notes unusual
-  ship movements around Cambridge on Earth.
-player_impact: None
+summary: Leaked communications suggest that secret negotiations may be taking place between the Empire
+  and the Federation despite months of hostility. The Federal Times reporter Jason Nygaard cites unusual
+  ship movements around the historic Cambridge space port, but the purpose of the alleged meetings remains
+  unclear.
+player_impact: Not specifically mentioned
 persons:
 - Jason Nygaard
 groups:
 - Federal Times
 locations:
-- Earth
 - Cambridge
+- Earth
 topics:
 - diplomacy
-- ship
+- espionage
+- empire-federation
+- ship-movements
 technologies: []
-modern_impact: Unverified reports of secret superpower diplomacy amid public Federal-Imperial
-  tensions.
+modern_impact: Unverified reports of secret superpower diplomacy amid public Federal-Imperial tensions;
+  they provide early context for later attempts at formal diplomatic engagement between the two powers.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -29,6 +32,48 @@ related_uuids:
 - f02f048f-667a-5947-9236-9330633d8a5f
 - 5245e25e-8ce0-5df7-b232-de05945dbcd2
 - f4020671-2347-5640-b71c-cf292f863431
+title_de: 'Galaktische Nachrichten: Geheime Verhandlungen zwischen Föderation und Imperium'
+summary_de: Geleakte Kommunikation deutet darauf hin, dass zwischen dem Imperium und der Föderation trotz
+  monatelanger Feindseligkeiten geheime Verhandlungen stattfinden könnten. Der Federal-Times-Reporter
+  Jason Nygaard verweist auf ungewöhnliche Schiffsbewegungen rund um den historischen Sternenhafen Cambridge,
+  doch der Zweck der mutmaßlichen Treffen bleibt unklar.
+player_impact_de: Nicht ausdrücklich erwähnt.
+modern_impact_de: Unbestätigte Berichte über geheime Diplomatie zwischen den Supermächten vor dem Hintergrund
+  öffentlicher Spannungen zwischen der Föderation und dem Imperium; sie liefern einen frühen Kontext für
+  spätere Versuche einer formellen diplomatischen Annäherung.
+body_de: 'Die Feindseligkeiten zwischen dem Imperium und der Föderation verschärfen sich seit Monaten,
+  doch geleakte Kommunikation deutet darauf hin, dass zwischen den beiden Supermächten geheime Verhandlungen
+  stattfinden könnten.
+
+
+  Jason Nygaard, ein Reporter der Federal Times, sagte:
+
+
+  „Wir gehen davon aus, dass die Föderation hinter verschlossenen Türen mit Würdenträgern des Imperiums
+  zusammentrifft. Die Art dieser Treffen ist nicht klar, aber wir haben ungewöhnliche Schiffsbewegungen
+  rund um den historischen Sternenhafen Cambridge beobachtet.“
+
+
+  Cambridge, eine der wenigen alten Städte der Erde, die in ihrer historischen Gestalt erhalten geblieben
+  sind, ist auffälligerweise frei von Überwachung. In seiner langen Geschichte war der Ort mit vielen
+  bemerkenswerten Ereignissen verbunden.'
+entities:
+- name: Empire
+  type: faction
+  role: Superpower allegedly involved in secret negotiations
+- name: Federation
+  type: faction
+  role: Superpower allegedly involved in secret negotiations
+- name: Jason Nygaard
+  type: person
+  role: Federal Times reporter reporting on the alleged meetings
+- name: Federal Times
+  type: faction
+  role: News organisation reporting the alleged negotiations
+- name: Cambridge
+  type: station
+  role: Historic Earth space port near which unusual ship movements were observed
+arc_id: null
 ---
 
 

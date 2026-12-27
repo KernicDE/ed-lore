@@ -4,9 +4,8 @@ title: Galactic News  Appeal for Materials Concludes
 slug: galactic_news_appeal_for_materials_concludes
 date: '3303-01-12'
 source: GitHub
-summary: Balones Gold Touch Systems' appeal for materials to build deep-space probes
-  concludes successfully. The organisation thanks contributors and promises to share
-  any discoveries.
+summary: Balones Gold Touch Systems’ appeal for materials to build deep-space probes concludes successfully.
+  The organisation thanks contributors and promises to share any discoveries.
 player_impact: Collect rewards from Tiedemann Dock in the Balones system.
 persons: []
 groups:
@@ -18,12 +17,48 @@ topics:
 - trade
 - community goal
 technologies: []
-modern_impact: Conclusion of materials appeal for deep-space probe development; no
-  discoveries are reported yet.
+modern_impact: Conclusion of materials appeal for deep-space probe development; no discoveries are reported
+  yet.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 10afaa7d-925e-5db8-9adb-b56704c55a5e
+title_de: Galaktische Nachrichten – Materialappell erfolgreich abgeschlossen
+summary_de: Der Materialappell von Balones Gold Touch Systems zum Bau von Tiefenraumsonden wird erfolgreich
+  abgeschlossen. Die Organisation bedankt sich bei den Beitragenden und verspricht, etwaige Entdeckungen
+  mitzuteilen.
+player_impact_de: Belohnungen bei Tiedemann Dock im System Balones abholen.
+modern_impact_de: Abschluss des Materialappells für die Entwicklung von Tiefenraumsonden; bislang werden
+  keine Entdeckungen gemeldet.
+body_de: 'Ein Sprecher von Balones Gold Touch Systems hat angekündigt, dass ihr Materialappell von der
+  galaktischen Gemeinschaft begeistert angenommen wurde, was zu einem enormen Zustrom von Lieferungen
+  nach Tiedemann Dock führte, dem Stützpunkt der Organisation.
+
+
+  Ein Sprecher der Organisation veröffentlichte folgende Erklärung:
+
+
+  „Balones Gold Touch Systems dankt der galaktischen Gemeinschaft auf das Herzlichste für ihre Unterstützung.“
+
+
+  „Wir wissen, dass ihr Fragen habt, aber wir geben euch kein Versprechen. Es wird Zeit brauchen, diese
+  Geräte zu entwickeln. Und selbst wenn die Sonden ausgeschickt werden, werden wir möglicherweise nichts
+  finden. Aber alles, was wir entdecken, werden wir der galaktischen Gemeinschaft gerne mitteilen.“
+
+
+  Piloten, die zu dieser Initiative beigetragen haben, können ihre Belohnungen nun bei Tiedemann Dock
+  im System Balones abholen.'
+entities:
+- name: Balones Gold Touch Systems
+  type: faction
+  role: Organisation whose successful materials appeal will fund deep-space probe development
+- name: Tiedemann Dock
+  type: station
+  role: Organisation’s base of operations and reward collection point
+- name: Balones
+  type: system
+  role: Location of Tiedemann Dock
+arc_id: null
 ---
 
 

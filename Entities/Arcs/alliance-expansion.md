@@ -29,19 +29,21 @@ phases:
 - Galactic News  Alliance Campaign Concludes (3303-05-12)
 - Community Goal  Alliance Outpost Campaign (3303-05-05)
 - Galactic News  Alliance Continues California Nebula Expansion (3303-04-22)
+- Galactic News  Alliance Campaign Concludes (3303-01-05)
+- Community Goals  Alliance to Build New Outpost (3302-12-22)
 summary: The Alliance's transformation from a trade confederation into a major superpower through diplomatic
   expansion, scientific outposts, and economic campaigns.
 summary_de: Die Transformation der Allianz von einem Handelsbund zu einer bedeutenden Supermacht durch
   diplomatische Expansion, wissenschaftliche Außenposten und wirtschaftliche Kampagnen.
 status: Ongoing
-outcome: The Alliance Expansion concluded in February 3304 with numerous independent systems incorporated
-  into the Alliance and a foothold established in the California Nebula. The campaign’s outpost and expansion
-  initiatives strengthened its territorial and political reach, consolidating its status as a recognised
-  third superpower alongside the Federation and the Empire.
-outcome_de: Die Allianz-Expansion endete im Februar 3304, wobei zahlreiche unabhängige Systeme in die
-  Allianz aufgenommen und ein Standpunkt im California-Nebel errichtet wurden. Die Außenposten- und Expansionsinitiativen
-  des Feldzugs stärkten ihre territoriale und politische Reichweite und festigten ihren Status als anerkannte
-  dritte Großmacht neben der Föderation und dem Imperium.
+outcome: The Alliance Expansion concluded with numerous independent systems incorporated into the Alliance
+  and a foothold in the California Nebula. Community campaigns to construct outposts and promote expansion
+  strengthened its territorial and political reach, consolidating its status as a recognised third superpower
+  alongside the Federation and the Empire.
+outcome_de: Die Allianzexpansion endete mit der Aufnahme zahlreicher unabhängiger Systeme in die Allianz
+  und einer Basis im California-Nebel. Gemeinschaftskampagnen zum Bau von Außenposten und zur Förderung
+  der Expansion stärkten ihre territoriale und politische Reichweite und festigten ihren Status als anerkannte
+  dritte Supermacht neben der Föderation und dem Imperium.
 significance: high
 
 ---

@@ -11,11 +11,16 @@ related_entities:
 - iridium-wing
 - sepp
 - prismatic-imperium
-bio: 9th Legion is a organization in the Elite Dangerous universe, active from 3302-11-05
-  to 3303-01-10. Frequently linked with Colonia Citizens Network, SEPP, Earth Defense
-  Fleet. Imperial factions The Chapterhouse of Inquisition, Lavigny's Legion, and
-  the 9th Legion issue strict no-fire orders to their pilots regarding alien ship
-  encounters.
+bio: 9th Legion is a organization in the Elite Dangerous universe, active from 3302-11-05 to 3303-01-10.
+  Frequently linked with Colonia Citizens Network, SEPP, Earth Defense Fleet. Imperial factions The Chapterhouse
+  of Inquisition, Lavigny's Legion, and the 9th Legion issue strict no-fire orders to their pilots regarding
+  alien ship encounters.
+bio_de: 9th Legion ist eine Organisation im Universum von Elite Dangerous, die vom 05.11.3302 bis zum
+  10.01.3303 aktiv war. Sie wurde häufig mit Colonia Citizens Network, SEPP und Earth Defense Fleet in
+  Verbindung gebracht. Die imperialen Fraktionen The Chapterhouse of Inquisition, Lavigny's Legion und
+  9th Legion erteilen ihren Piloten strikte Schussverbote im Hinblick auf Begegnungen mit außerirdischen
+  Schiffen.
+
 ---
 
 

@@ -26,16 +26,16 @@ summary_de: Die epische Reise der Jaques Station, einer mobilen Orbis-Sternensta
   wurde.
 status: Resolved
 outcome: Jaques Station in the Colonia region is an established megamarket with full outfitting and services,
-  following a population boom. Its 3304 rescue spurred the Colonia Connection and regional settlement;
-  the Colonia Initiative ended on 9 March 3304. Tenth-anniversary celebrations closed on 20 August 3312
-  with partial overall success and stronger regional markets. Six tourist beacons commemorate sites in
-  Colonia, Carcosa, Einheriar, Tir, Luchtaine and Blua Eaec WW-E c14-1293.
-outcome_de: Jaques Station in der Colonia-Region ist nach einem Bevölkerungsboom ein etablierter Megamarkt
-  mit vollständiger Ausstattung und Diensten. Ihre Rettung im Jahr 3304 beflügelte die Colonia Connection
-  und die regionale Besiedlung; die Colonia Initiative endete am 9. März 3304. Die Feierlichkeiten zum
-  zehnten Jahrestag gingen am 20. August 3312 mit teilweisem Gesamterfolg und gestärkten regionalen Märkten
-  zu Ende. Sechs Touristen-Bakens erinnern an Orte in Colonia, Carcosa, Einheriar, Tir, Luchtaine und
-  Blua Eaec WW-E c14-1293.
+  supported by a booming population. Its 3304 rescue catalysed the Colonia Connection and regional settlement.
+  Tenth-anniversary celebrations concluded on 20 August 3312 with partial overall success and strengthened
+  regional markets. Six tourist beacons commemorate sites in Colonia, Carcosa, Einheriar, Tir, Luchtaine
+  and Blua Eaec WW-E c14-1293. Colonia’s outpost locations were officially announced in October 3302.
+outcome_de: Die Jaques-Station in der Colonia-Region ist ein etablierter Megamarkt mit vollständigem Ausrüstungsangebot
+  und sämtlichen Dienstleistungen, gestützt durch ein Bevölkerungswachstum. Ihre Rettung im Jahr 3304
+  beflügelte die Colonia Connection und die regionale Besiedlung. Die Feierlichkeiten zum zehnten Jahrestag
+  endeten am 20. August 3312 mit teilweisigem Gesamterfolg und gestärkten regionalen Märkten. Sechs Tourismusbaken
+  erinnern an Orte in Colonia, Carcosa, Einheriar, Tir, Luchtaine und Blua Eaec WW-E c14-1293. Die Standorte
+  der Colonia-Außenposten wurden im Oktober 3302 offiziell bekannt gegeben.
 phases:
 - 'Phase 1: The Disappearance (3302-05-05)'
 - 'Phase 2: Rediscovery (3302-06-28)'
@@ -48,7 +48,8 @@ phases:
 - Colonia Campaign Concludes (3304-07-06)
 - Colonia Initiative Concludes (3304-03-09)
 - Galactic News  Colonia Population Boom (3303-06-25)
-article_count: 68
+- 'Galactic News: Location of Colonia Outposts Announced (3302-10-14)'
+article_count: 69
 
 ---
 

@@ -10,10 +10,14 @@ related_entities:
 - alliance-council-of-admirals
 - fedmich
 - roberts-port
-bio: Fedmich Electronics Partners is a organization in the Elite Dangerous universe,
-  active from 3303-01-26 to 3303-01-26. Frequently linked with Alliance, Roberts Port,
-  Fedmich. An Alliance convoy transporting personnel and military equipment is attacked
-  in the Fedmich system.
+bio: Fedmich Electronics Partners is a organization in the Elite Dangerous universe, active from 3303-01-26
+  to 3303-01-26. Frequently linked with Alliance, Roberts Port, Fedmich. An Alliance convoy transporting
+  personnel and military equipment is attacked in the Fedmich system.
+bio_de: Fedmich Electronics Partners ist eine Organisation im Elite-Dangerous-Universum, die vom 3303-01-26
+  bis zum 3303-01-26 aktiv war. Sie wird häufig mit der Allianz, Roberts Port und Fedmich in Verbindung
+  gebracht. Ein Konvoi der Allianz, der Personal und militärisches Gerät transportiert, wird im System
+  Fedmich angegriffen.
+
 ---
 
 

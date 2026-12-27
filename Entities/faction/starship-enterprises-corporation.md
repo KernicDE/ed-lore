@@ -9,11 +9,16 @@ related_entities:
 - lp-339-7
 - lp-339-7-4-a
 - whitson-orbital
-bio: Starship Enterprises Corporation is a corporate in the Elite Dangerous universe,
-  active from 3302-12-15 to 3302-12-22. Frequently linked with LP 339-7 4 A, LP 339-7,
-  Whitson Orbital. The Starship Enterprises Corporation's wildlife reserve campaign
-  in the LP 339-7 system has concluded successfully, with commodities delivered to
-  Whitson Orbital for a reserve on LP 339-7 4 A.
+bio: Starship Enterprises Corporation is a corporate in the Elite Dangerous universe, active from 3302-12-15
+  to 3302-12-22. Frequently linked with LP 339-7 4 A, LP 339-7, Whitson Orbital. The Starship Enterprises
+  Corporation's wildlife reserve campaign in the LP 339-7 system has concluded successfully, with commodities
+  delivered to Whitson Orbital for a reserve on LP 339-7 4 A.
+bio_de: Starship Enterprises Corporation ist ein Unternehmen im Universum von Elite Dangerous, das von
+  3302-12-15 bis 3302-12-22 aktiv war. Sie wird häufig mit LP 339-7 4 A, LP 339-7 und Whitson Orbital
+  in Verbindung gebracht. Die Kampagne von Starship Enterprises Corporation für ein Wildreservat im System
+  LP 339-7 wurde erfolgreich abgeschlossen; dabei wurden Güter nach Whitson Orbital geliefert, um ein
+  Reservat auf LP 339-7 4 A zu errichten.
+
 ---
 
 

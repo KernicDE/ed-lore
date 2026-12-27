@@ -4,7 +4,7 @@ name: Imperial Succession Crisis
 type: arc
 start_date: '3301-03-12'
 end_date: null
-article_count: 35
+article_count: 36
 key_entities:
 - Chancellor Anders Blaine
 - Senator Denton Patreus
@@ -18,20 +18,23 @@ phases:
 - An Heir to the Imperial Throne (3304-12-27)
 - Scandal Hits Rochester Family (3304-09-06)
 - The Courtship of Aisling Duval (3304-05-26)
+- Galactic News  Acrimony on Achenar (3302-10-01)
+- Galactic News  Imperial Prima Donnas Flash their Claws (3302-09-30)
 summary: The crisis surrounding Emperor Hengist Duval's failing health and the power vacuum it created
   among Imperial senators and Chancellor Blaine.
 status: Resolved
 outcome: Arissa Lavigny-Duval rules as Emperor following Hengist Duval’s death, with the succession stabilised.
-  Hadrian Duval, Hengist’s nephew, has been publicly identified as an heir to the throne, while a scandal
-  involving the Rochester family continues with unclear implications. Aisling Duval’s courtship has also
-  become a significant development at the Imperial court, adding a new dynamic to political life without
-  displacing Arissa’s position.
+  Hadrian Duval has been publicly identified as a potential heir, while the Rochester family scandal continues
+  with unclear implications. Court politics are marked by acrimony on Achenar and intensifying rivalries
+  among prominent imperial figures. Aisling Duval’s courtship adds a new dynamic at the imperial court
+  but does not challenge Arissa’s position.
 significance: medium
-outcome_de: Arissa Lavigny-Duval regiert als Imperatorin nach dem Tod Hengist Duvals, wobei die Thronfolge
-  stabilisiert ist. Hadrian Duval, Hengists Neffe, wurde öffentlich als Erbe des Throns benannt, während
-  ein Skandal um die Familie Rochester weiterbesteht, dessen Auswirkungen unklar sind. Auch Aisling Duvals
-  Hofwerbung hat sich als bedeutsame Entwicklung am imperialen Hof erwiesen und bringt eine neue Dynamik
-  ins politische Leben, ohne Arissas Position zu verdrängen.
+outcome_de: Arissa Lavigny-Duval herrscht als Kaiserin nach dem Tod Hengist Duvals, wobei die Thronfolge
+  stabilisiert ist. Hadrian Duval wurde öffentlich als möglicher Erbe genannt, während der Skandal um
+  die Familie Rochester mit unklaren Auswirkungen fortbesteht. Die Hofpolitik ist von Animositäten auf
+  Achenar und sich verschärfenden Rivalitäten zwischen prominenten imperialen Persönlichkeiten geprägt.
+  Aisling Duvals Hofwerbung bringt eine neue Dynamik an den imperialen Hof, gefährdet jedoch Arissas Position
+  nicht.
 
 ---
 

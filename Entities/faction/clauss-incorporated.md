@@ -10,8 +10,11 @@ related_entities:
 - njambalba
 - clauss-port
 - santa-muerte
-bio: 'A corporate logistics firm best known for its annual festive gift-transport campaigns
-  between 3301 and 3303, Clauss Incorporated operated under CEO Nicolas St Clauss.'
+bio: A corporate logistics firm best known for its annual festive gift-transport campaigns between 3301
+  and 3303, Clauss Incorporated operated under CEO Nicolas St Clauss.
+bio_de: Clauss Incorporated war eine Logistikfirma, die vor allem für ihre jährlichen festlichen Geschenktransportkampagnen
+  zwischen 3301 und 3303 bekannt ist und unter CEO Nicolas St Clauss operierte.
+
 ---
 
 

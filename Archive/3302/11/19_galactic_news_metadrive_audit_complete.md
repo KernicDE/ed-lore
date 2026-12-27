@@ -4,11 +4,11 @@ title: Galactic News  MetaDrive Audit Complete
 slug: galactic_news_metadrive_audit_complete
 date: '3302-11-19'
 source: GitHub
-summary: The independent audit of defunct technology company MetaDrive Inc. has concluded.
-  Former employee Raan Corsen stole the company's Imperial Eagle, which later crashed
-  in the Alioth system, while a series of 'exodus documents' relating to the late
-  chairman Femi Dakarai could not be located.
-player_impact: None
+summary: The independent audit of defunct technology company MetaDrive Inc. has concluded, with almost
+  all remaining assets acquired. Former employee Raan Corsen stole the company's Imperial Eagle, which
+  subsequently crashed in the Alioth system while fleeing security forces, and a series of 'exodus documents'
+  relating to late chairman Femi Dakarai could not be located.
+player_impact: Not specifically mentioned
 persons:
 - Femi Dakarai
 - Raan Corsen
@@ -18,13 +18,15 @@ groups:
 locations:
 - Alioth
 topics:
-- ship
-- war
+- audit
+- corporate
+- missing-documents
+- theft
 technologies:
 - Imperial Eagle
-modern_impact: The completion of the MetaDrive audit and the disappearance of the
-  'exodus documents' raised questions about hidden assets and the circumstances surrounding
-  Femi Dakarai's death.
+modern_impact: The audit's conclusion, BigSix's insistence that it possesses all necessary documentation,
+  and the disappearance of the 'exodus documents' leave unresolved questions about concealed records,
+  assets, and Dakarai's affairs within the MetaDrive storyline.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -34,6 +36,57 @@ related_uuids:
 - 55d7e247-6e12-5a79-b5de-2715ede50679
 - 86105191-2e27-5dbd-9176-5893e40ef5cd
 - d1123f46-0a01-52ba-bfd8-f94aa6a749f6
+title_de: 'Galaktische Nachrichten: MetaDrive-Prüfung abgeschlossen'
+summary_de: Die unabhängige Prüfung des aufgelösten Technologieunternehmens MetaDrive Inc. ist abgeschlossen,
+  und mit wenigen Ausnahmen wurden alle verbliebenen Vermögenswerte übernommen. Der ehemalige Mitarbeiter
+  Raan Corsen stahl die Imperial Eagle des Unternehmens, die später im System Alioth abstürzte, während
+  eine Reihe sogenannter ‚Exodus-Dokumente‘ zu dem verstorbenen Vorstandsvorsitzenden Femi Dakarai nicht
+  aufgefunden werden konnte.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Der Abschluss der Prüfung, BigSix' Versicherung, sämtliche erforderlichen Unterlagen
+  zu besitzen, und das Verschwinden der ‚Exodus-Dokumente‘ lassen im Rahmen der MetaDrive-Handlung offene
+  Fragen zu zurückgehaltenen Unterlagen, Vermögenswerten und den Angelegenheiten Dakarai.
+body_de: 'Die unabhängige Prüfung des aufgelösten Technologieunternehmens MetaDrive Inc. ist nun abgeschlossen,
+  und abgesehen von einigen weniger bedeutsamen Posten wurden sämtliche verbliebenen Vermögenswerte übernommen.
+
+
+  Einer dieser Posten ist die Imperial Eagle des verstorbenen Vorstandsvorsitzenden Femi Dakarai, die
+  MetaDrive gehörte. In einem seltsamen Wandel der Ereignisse wurde das Schiff von Raan Corsen, einem
+  ehemaligen Mitarbeiter von MetaDrive, gestohlen, der kurz nach Beginn der Prüfung verschwand.
+
+
+  Auch eine Reihe von Dateien zu Dakarai Geschäften wird vermisst. Ein jüngeres Mitglied des Prüfungsteams
+  berichtete, dass eine Reihe sogenannter ‚Exodus-Dokumente‘ nicht aufgefunden werden konnte. Der Mitarbeiter
+  wurde kurz darauf abrupt aus dem Prüfungsteam entfernt.
+
+
+  Ein Sprecher von BigSix, dem Prüfunternehmen, gab folgende Erklärung ab:
+
+
+  „Die Prüfung von MetaDrive ist nun abgeschlossen, und entgegen früheren irreführenden Berichten verfügen
+  wir über sämtliche erforderlichen Unterlagen. Wie sich herausstellte, ist die von Raan Corsen gestohlene
+  Eagle-Raumfähre im System Alioth abgestürzt, während sie vor Sicherheitskräften flüchtete. Das Schiff
+  war vollständig versichert, weshalb BigSix durch seinen Verlust nicht nennenswert beunruhigt ist.“'
+entities:
+- name: MetaDrive Inc.
+  type: faction
+  role: Defunct technology company whose remaining assets were audited
+- name: Femi Dakarai
+  type: person
+  role: Late chairman of MetaDrive Inc.
+- name: Raan Corsen
+  type: person
+  role: Former MetaDrive employee who stole the Imperial Eagle
+- name: Imperial Eagle
+  type: technology
+  role: Spacecraft owned by MetaDrive and stolen by Corsen
+- name: BigSix
+  type: faction
+  role: Auditor conducting the MetaDrive audit
+- name: Alioth
+  type: system
+  role: System where the stolen Imperial Eagle reportedly crashed
+arc_id: metadrive-wake-suppression
 ---
 
 

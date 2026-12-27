@@ -4,25 +4,24 @@ title: Community Goal  Halsey to Build Refugee Centre
 slug: community_goal_halsey_to_build_refugee_centre
 date: '3303-02-02'
 source: GitHub
-summary: Former Federal President Jasmina Halsey announces plans to build a rehabilitation
-  centre for victims of the Federal-Imperial conflict. The Yum Kamcabi Purple Life
-  Industry supports the campaign financially.
-player_impact: Deliver Power Generators, Tantalum and Polymers to Dirichlet Orbital
-  in the Yum Kamcabi system.
+summary: Former Federal President Jasmina Halsey announces plans for a rehabilitation centre for victims
+  of the Federal-Imperial conflict. The Yum Kamcabi Purple Life Industry financially supports the campaign
+  and requests construction commodities.
+player_impact: Deliver Power Generators, Tantalum and Polymers to Dirichlet Orbital in the Yum Kamcabi
+  system for generous rewards.
 persons:
 - Jasmina Halsey
 groups:
 - Yum Kamcabi Purple Life Industry
 locations:
 - Yum Kamcabi
-- Dirichlet Orbital
 topics:
-- construction
 - humanitarian
+- construction
 - trade
 - war
-modern_impact: Humanitarian community goal establishing a refugee and rehabilitation
-  centre for war victims, supported by former Federal President Halsey.
+modern_impact: A humanitarian community goal illustrating Halsey’s post-presidency peace advocacy and
+  providing a refugee and rehabilitation centre for victims of the Federal-Imperial conflict.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -32,6 +31,52 @@ related_uuids:
 - 92ab3791-b482-5d1a-9df1-31af570bc24b
 - 043b09cb-a215-572d-93dd-9554ec2ca250
 - c7d03263-c11f-5f80-aef4-c7ca6c341238
+title_de: 'Community-Goal: Halsey baut Flüchtlingszentrum'
+summary_de: Die ehemalige Bundespräsidentin Jasmina Halsey kündigt den Bau eines Rehabilitationszentrums
+  für Opfer des Konflikts zwischen Föderation und Imperium an. Die Yum Kamcabi Purple Life Industry unterstützt
+  die Kampagne finanziell und fordert Baumaterialien an.
+player_impact_de: Liefere Power Generators, Tantalum und Polymers gegen großzügige Belohnungen nach Dirichlet
+  Orbital im System Yum Kamcabi.
+modern_impact_de: Ein humanitäres Community-Goal, das Halseys Engagement für den Frieden nach ihrer Präsidentschaft
+  veranschaulicht und ein Flüchtlings- und Rehabilitationszentrum für Kriegsopfer schafft.
+body_de: 'Die ehemalige Bundespräsidentin Jasmina Halsey hat Pläne zur Errichtung eines Rehabilitationszentrums
+  für Kriegsopfer angekündigt – insbesondere für jene, die vom anhaltenden Konflikt zwischen Föderation
+  und Imperium betroffen sind. In einer Erklärung sagte Halsey:
+
+
+  „Das Zentrum wird den Opfern selbstverständlich Nahrung und Unterkunft bieten, aber es wird auch dazu
+  dienen, Familien und Freunde wiederzusammenführen. Wo nötig wird es den von Krieg Betroffenen außerdem
+  helfen, in neue Systeme umzusiedeln.“
+
+
+  Humanitäre Gruppen applaudierten Halsey schnell. Seit ihrer Entlassung aus der Clearwater Clinic im
+  Juli des vergangenen Jahres hat sie wiederholt ihr Engagement für den Frieden zum Ausdruck gebracht.
+
+
+  Die Kampagne erhält finanzielle Unterstützung von der Yum Kamcabi Purple Life Industry, die eine offene
+  Bestellung über Power Generators, Tantalum und Polymers für den Bau aufgegeben hat. Piloten, die diese
+  Güter nach Dirichlet Orbital im System Yum Kamcabi liefern, werden großzügig belohnt.
+
+
+  Die Kampagne beginnt am 2. Februar 3303 und läuft eine Woche. Falls das endgültige Ziel früher als geplant
+  erreicht wird, endet die Kampagne sofort.'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President announcing the rehabilitation centre
+- name: Yum Kamcabi Purple Life Industry
+  type: faction
+  role: Financial backer and purchaser of construction commodities
+- name: Yum Kamcabi
+  type: system
+  role: Star system hosting the campaign
+- name: Dirichlet Orbital
+  type: station
+  role: Station receiving the requested commodities
+- name: Clearwater Clinic
+  type: station
+  role: Clinic where Halsey was previously treated
+arc_id: federal-politics
 ---
 
 

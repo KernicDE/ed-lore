@@ -4,10 +4,11 @@ title: Freelance Report  Candy Crew Dominating Buckyball Race
 slug: freelance_report_candy_crew_dominating_buckyball_race
 date: '3302-12-06'
 source: GitHub
-summary: The Candy Crew Guild is dominating the midpoint of the Kick The Alien Buckyball
-  race, with Commander Nookie Mr.Smith leading followed by Commanders Raijiin and
-  Rewision.
-player_impact: None
+summary: At the midpoint of the Kick The Alien (and Run like Hell) race, the Candy Crew Guild dominates
+  the leaderboard, led by Commander Nookie Mr.Smith’s 6 minute 43 second run. Twenty-three competitors
+  have completed the SRV course to an alien shipwreck and back, with at least five more expected to participate.
+player_impact: Independent pilots could take part in the community-organised SRV race by competing for
+  a place on the leaderboard.
 persons:
 - Nookie Mr.Smith
 - Raijiin
@@ -16,13 +17,14 @@ groups:
 - Candy Crew Guild
 locations: []
 topics:
-- alien contact
 - sport
+- alien contact
+- community event
 technologies:
 - SRV
-arc_id: thargoid-contact
-modern_impact: Community racing event organised by the Buckyball Racing Club around
-  an alien crash site, showcasing pilot competition and skill.
+arc_id: null
+modern_impact: The event documents the Buckyball Racing Club’s community racing culture and early interest
+  in alien wreck sites before wider galactic contact with the Thargoids.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -32,6 +34,50 @@ related_uuids:
 - 042f3cd8-4931-53e8-b0dd-ffddd5d3ae4d
 - 341201c3-8615-56ca-8f14-8701e0e08de3
 - ca62a7f0-8f15-5adc-af97-5589e2f09c09
+title_de: 'Freelance-Bericht: Candy Crew dominiert das Buckyball-Rennen'
+summary_de: Auf dem Zwischenstand des Rennens „Kick The Alien (and Run like Hell)“ dominiert die Candy
+  Crew Guild die Bestenliste, angeführt von Commander Nookie Mr.Smith mit einer Zeit von 6 Minuten und
+  43 Sekunden. Dreiundzwanzig Teilnehmer haben die SRV-Strecke zum außerirdischen Wrack und zurück absolviert,
+  mindestens fünf weitere sollen teilnehmen.
+player_impact_de: Unabhängige Piloten konnten am von der Community organisierten SRV-Rennen teilnehmen
+  und sich einen Platz auf der Bestenliste sichern.
+modern_impact_de: Das Ereignis dokumentiert die Community-Rennkultur des Buckyball Racing Club und das
+  frühe Interesse an außerirdischen Wrackstätten vor dem umfassenderen galaktischen Kontakt mit den Thargoids.
+body_de: 'Während das Rennen „Kick The Alien (and Run like Hell)“ seinen Höhepunkt beziehungsweise die
+  Halbzeit erreicht, wird die Spitze der Bestenliste von Mitgliedern der Candy Crew Guild dominiert. Commander
+  Nookie Mr.Smith belegte am Donnerstag den ersten Platz mit einem wahrhaft unglaublichen Lauf über 6
+  Minuten und 43 Sekunden, während die Commander Raijiin und Rewision jeweils bequem auf dem zweiten und
+  dritten Platz liegen.
+
+
+  Bisher haben dreiundzwanzig Teilnehmer ihre SRVs zum Schiffswrack und zurück gejagt, während mindestens
+  fünf weitere voraussichtlich teilnehmen werden.
+
+
+  Doch obwohl Hunderte von SRVs über die Trümmer gerast sind, zeigt das Wrack weiterhin keine Lebenszeichen.
+  Ein Sprecher von Buckyball sagte: „Entweder ist es tot, oder es ist kein Rennsportfan.“
+
+
+  Das Rennen läuft die gesamte kommende Woche weiter.'
+entities:
+- name: Candy Crew Guild
+  type: faction
+  role: Guild dominating the race leaderboard
+- name: Buckyball Racing Club
+  type: faction
+  role: Organisation associated with the race
+- name: Nookie Mr.Smith
+  type: person
+  role: Race leader with a 6 minute 43 second run
+- name: Raijiin
+  type: person
+  role: Commander in second place
+- name: Rewision
+  type: person
+  role: Commander in third place
+- name: SRV
+  type: technology
+  role: Surface reconnaissance vehicle used in the race
 ---
 
 

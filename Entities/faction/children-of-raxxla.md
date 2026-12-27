@@ -11,12 +11,18 @@ related_entities:
 - cemiess
 - hawkins-gap
 - emperors-dawn
-bio: 'Children of Raxxla is a organization active in Elite Dangerous lore from 3302-08-19
-  to 3303-04-27. Frequently associated with Imperial Citizen, Prism, Hawkin''s Gap.
-  Key activities include: Lady Kahina Tijani Loren, former senator of the Prism system,
-  has been charged in connection with the attempted assassination of Admiral Denton
-  Pat...; The Federation''s exploration data appeal was derailed by a competing initiative
-  from the Children of Raxxla, forcing the resignation of Mars High A...'
+bio: 'Children of Raxxla is a organization active in Elite Dangerous lore from 3302-08-19 to 3303-04-27.
+  Frequently associated with Imperial Citizen, Prism, Hawkin''s Gap. Key activities include: Lady Kahina
+  Tijani Loren, former senator of the Prism system, has been charged in connection with the attempted
+  assassination of Admiral Denton Pat...; The Federation''s exploration data appeal was derailed by a
+  competing initiative from the Children of Raxxla, forcing the resignation of Mars High A...'
+bio_de: 'Children of Raxxla ist eine Organisation, die in der Elite-Dangerous-Lore vom 19.08.3302 bis
+  zum 27.04.3303 aktiv ist. Sie wird häufig mit Imperial Citizen, Prism und Hawkin''s Gap in Verbindung
+  gebracht. Zu den wichtigsten Aktivitäten gehören: Lady Kahina Tijani Loren, ehemalige Senatorin des
+  Prism-Systems, wurde im Zusammenhang mit dem versuchten Attentat auf Admiral Denton Pat... angeklagt;
+  das Ersuchen der Föderation um Forschungsdaten wurde durch eine konkurrierende Initiative der Children
+  of Raxxla torpediert, was zum Rücktritt von Mars High A... führte.'
+
 ---
 
 

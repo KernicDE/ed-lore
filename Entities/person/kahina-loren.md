@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3302-09-30'
 last_seen_date: '3303-02-03'
 mention_count: 4
-bio: 'A former Imperial senator from Prism whose dramatic fall from grace and secret
-  identity as Salomé made her one of the most controversial figures in Imperial politics.'
+bio: A former Imperial senator from Prism whose dramatic fall from grace and secret identity as Salomé
+  made her one of the most controversial figures in Imperial politics.
+bio_de: Eine ehemalige imperiale Senatorin aus Prism, deren dramatischer Fall und deren geheime Identität
+  als Salomé sie zu einer der umstrittensten Figuren der imperialen Politik machten.
+
 ---
 
 

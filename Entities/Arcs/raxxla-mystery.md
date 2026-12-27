@@ -4,7 +4,7 @@ name: Raxxla Mystery
 type: arc
 start_date: '3303-02-03'
 end_date: null
-article_count: 7
+article_count: 6
 key_entities:
 - Children of Raxxla
 - Raxxla
@@ -21,18 +21,21 @@ phases:
 - Galactic News  Message Found in Celaeno (3303-11-14)
 - Galactic News  Curious Message Discovered (3303-04-17)
 - Galactic News  Distress Call Received from Col 70 Sector (3303-03-20)
+- Galactic News  Amateurs Partially Decrypt Signal (3302-12-02)
+- Galactic News  Exploration Data Appeals Conclude (3302-12-01)
 summary: The centuries-old search for Raxxla, a mythical world said to hold alien secrets, and its connection
   to the Dynasty Project and Salomé's claims.
 status: Unresolved
-outcome: Raxxla remains undiscovered and unconfirmed. A curious message found in Celaeno and the earlier
-  distress call from the Col 70 sector provide leads, while Dynasty Project links support a factual basis
-  for the legend. The Children of Raxxla continue searching, but no definitive evidence, confirmed location,
-  or resolution to the ship-theft mystery has emerged.
+outcome: Raxxla remains undiscovered and unconfirmed. Partial decryption of a signal by amateurs and a
+  message found in Celaeno, alongside an earlier Col 70 distress call, offer leads; Dynasty Project links
+  support a factual basis for the legend. Exploration data appeals have concluded, but the Children of
+  Raxxla have found no confirmed location, definitive evidence, or resolution to the ship-theft mystery.
 significance: low
-outcome_de: Raxxla bleibt unentdeckt und unbestätigt. Eine in Celaeno gefundene merkwürdige Nachricht
-  und der frühere Notruf aus dem Sektor Col 70 liefern Hinweise, während Verbindungen zum Dynasty-Projekt
-  für eine reale Grundlage der Legende sprechen. Die Children of Raxxla suchen weiter, doch weder eindeutige
-  Beweise, ein bestätigter Ort noch eine Klärung des Raumschiffdiebstahl-Rätsels sind aufgetaucht.
+outcome_de: Raxxla bleibt unentdeckt und unbestätigt. Die teilweise Entschlüsselung eines Signals durch
+  Amateure und eine in Celaeno gefundene Nachricht bieten gemeinsam mit einem früheren Notsignal aus dem
+  Col-70-Sektor Ansatzpunkte; Verbindungen zum Dynasty-Projekt stützen eine sachliche Grundlage der Legende.
+  Die Einsprüche gegen die Erforschungsdaten sind abgeschlossen, doch die Children of Raxxla haben weder
+  einen bestätigten Standort noch eindeutige Beweise oder eine Lösung des Schiffsdiebstahlrätsels gefunden.
 
 ---
 
