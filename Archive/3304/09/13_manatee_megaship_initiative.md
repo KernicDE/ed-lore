@@ -4,13 +4,13 @@ title: Manatee Megaship Initiative
 slug: manatee_megaship_initiative
 date: '3304-09-13'
 source: GitHub
-summary: The Libertas Cooperative announces plans to construct a manatee farming megaship
-  for food supplier Munshin Manatee Meat. Progenitor Selena Conley states the project
-  will bring Munshin's fine meat to a wider consumer base. An open order is placed
-  for land enrichment systems, animal monitors, aquaponic systems, and marine equipment
-  to be delivered to Ocrinox's Orbiter in the Munshin system.
-player_impact: Independent pilots can deliver commodities to Ocrinox's Orbiter in
-  the Munshin system and earn rewards. The campaign runs for one week.
+summary: The Libertas Cooperative announces plans to construct a manatee farming megaship for food supplier
+  Munshin Manatee Meat, bringing the system’s specialty meat to a wider market. An open order for agricultural
+  and marine commodities is issued through Ocrinox's Orbiter in Munshin, alongside a kill order on wanted
+  ships.
+player_impact: Independent pilots could deliver land enrichment systems, animal monitors, aquaponic systems,
+  and marine equipment to Ocrinox's Orbiter in the Munshin system for rewards, and could support the associated
+  kill order against wanted ships during the one-week Community-Goal window.
 persons:
 - Selena Conley
 groups:
@@ -18,17 +18,73 @@ groups:
 - Munshin Manatee Meat
 locations:
 - Munshin
-- Ocrinox's Orbiter
 topics:
 - construction
 - trade
-modern_impact: The manatee megaship project demonstrates innovative approaches to
-  food production in space, potentially creating a new model for agricultural megaships
-  across the galaxy.
+- community-goal
+- food-production
+modern_impact: This article preserves a typical 3304-era construction Community Goal and shows early corporate
+  interest in large-scale food production aboard megaships, framing manatee meat as a regional luxury
+  expanded toward interstellar distribution.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 01d52c81-19d8-57db-8338-9343341748c1
+title_de: Initiative zum Manatee-Megaschiff
+summary_de: Die Libertas Cooperative kündigt Pläne an, im Auftrag des Lebensmittellieferanten Munshin
+  Manatee Meat eine Manatee-Farm als Megaschiff zu errichten. Ziel ist es, das Delikatessenfleisch aus
+  Munshin einem deutlich breiteren Absatzmarkt zuzuführen; dafür werden Landanreicherungssysteme, Tierüberwachungsgeräte,
+  Aquaponiksysteme und Meeresgeräte nach Ocrinox's Orbiter im System Munshin geliefert.
+player_impact_de: Unabhängige Piloten konnten Landanreicherungssysteme, Tierüberwachungsgeräte, Aquaponiksysteme
+  und Meeresgeräte an Ocrinox's Orbiter im System Munshin liefern und Belohnungen erhalten. Zusätzlich
+  gab es eine Tötungsgenehmigung für Schiffe auf der Fahndungsliste, um die Lieferungen während des einwöchigen
+  Community-Goals abzusichern.
+modern_impact_de: Der Artikel dokumentiert ein klassisches Community-Goal der Bau- und Handelslogik aus
+  dem Jahr 3304 und zeigt, wie regionale Spezialitäten durch Megaschiffe zur galaxisweiten Ware werden
+  sollten. Für heutige Archive markiert er einen frühen Fall industrieller Nahrungsmittelproduktion im
+  All und die kommerzielle Expansion kleinerer Anbieter über Lieferkampagnen.
+body_de: 'Die Libertas Cooperative hat angekündigt, im Auftrag des Lebensmittellieferanten Munshin Manatee
+  Meat eine Manatee-Farm zu errichten. Diese soll die Form eines Megaschiffs haben, auf dem die Tiere
+  gezüchtet, verarbeitet und für die Verteilung vorbereitet werden.
+
+
+  Progenitorin Selena Conley von der Libertas Cooperative gab die folgende Erklärung ab:
+
+
+  „Seit Jahren hatten die Menschen in Munshin das Glück, das feinste Fleisch der Galaxis zu genießen.
+  Wir sind stolz darauf, mit Munshin Manatee Meat zusammenzuarbeiten, um ihr Produkt einer deutlich breiteren
+  Verbraucherbasis zugänglich zu machen.“
+
+
+  Um den Bau der Manatee-Farm zu ermöglichen, hat die Libertas Cooperative eine offene Bestellung für
+  Landanreicherungssysteme, Tierüberwachungsgeräte, Aquaponiksysteme und Meeresgeräte aufgegeben. Sie
+  verspricht, Piloten zu belohnen, die diese Waren nach Ocrinox''s Orbiter im System Munshin liefern.
+  Die Organisation hat außerdem eine Tötungsgenehmigung für alle Schiffe auf ihrer Fahndungsliste erlassen,
+  damit diejenigen, die Material beisteuern, dies sicher tun können.
+
+
+  Die Kampagne beginnt am 13. September 3304 und läuft eine Woche. Falls das endgültige Ziel früher als
+  geplant erreicht wird, endet die Kampagne sofort.'
+entities:
+- name: Libertas Cooperative
+  type: faction
+  role: announces and organizes construction of the manatee-farming megaship
+- name: Munshin Manatee Meat
+  type: faction
+  role: food supplier whose product is to be bred, processed, and distributed
+- name: Selena Conley
+  type: person
+  role: Progenitor of the Libertas Cooperative issuing the statement
+- name: manatee farm megaship
+  type: technology
+  role: proposed mobile farming and processing facility for manatee meat
+- name: Ocrinox's Orbiter
+  type: station
+  role: delivery destination for ordered commodities
+- name: Munshin
+  type: system
+  role: location of Ocrinox's Orbiter and the manatee meat operation
+arc_id: null
 ---
 
 

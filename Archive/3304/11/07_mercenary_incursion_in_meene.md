@@ -4,12 +4,11 @@ title: Mercenary Incursion in Meene
 slug: mercenary_incursion_in_meene
 date: '3304-11-07'
 source: GitHub
-summary: A mercenary group is intercepted by Meene Defence Force security forces while
-  attacking Phoenix Base, home of engineer Ram Tah. Security Chief Harper Vargas suspects
-  the incident is connected to a previous attempted raid. Li Yong-Rui, CEO of Sirius
-  Corporation, uses the attack to urge Ram Tah to accept Sirius's protection and collaboration
-  offer.
-player_impact: None
+summary: A known mercenary group attacked Meene Defence Force units in The Meene, but was defeated before
+  inflicting serious damage. Security Chief Harper Vargas believes Phoenix Base was the primary target
+  and links the assault to a repelled raid weeks earlier. Li Yong-Rui uses the incident to press Ram Tah
+  to accept Sirius Corporation protection and collaboration on Guardian-human technologies.
+player_impact: Not specifically mentioned
 persons:
 - Harper Vargas
 - Ram Tah
@@ -18,14 +17,15 @@ groups:
 - Meene Defence Force
 - Sirius Corporation
 locations:
-- Meene
+- The Meene
 - Phoenix Base
 topics:
 - crime
 - xenoarchaeology
-modern_impact: The mercenary attack on Phoenix Base raises serious concerns about
-  corporate espionage targeting Guardian technology research and prompts debate over
-  Ram Tah's need for protection.
+- corporate-interest
+- guardian-technology
+modern_impact: The failed raid underscores the vulnerability of Phoenix Base and Ram Tah's Guardian research,
+  framing later debates over corporate protection, espionage risks, and control of Guardian-derived technology.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -34,6 +34,65 @@ related_uuids:
 - db332136-804c-58df-89f9-2ab0eef65d11
 - 30995800-a980-5b52-889e-1809f4bc9cee
 - 5ce245a3-6cab-529d-81eb-e7015b0bbe28
+title_de: Söldnerüberfall in Meene
+summary_de: Eine bekannte Söldnergruppe griff in The Meene Einheiten der Meene-Verteidigungsstreitmacht
+  an, wurde jedoch besiegt, bevor schwere Schäden entstanden. Sicherheitschef Harper Vargas hält Phoenix
+  Base für das primäre Ziel und verbindet den Angriff mit einer Wochen zuvor zurückgeschlagenen Razzia.
+  Li Yong-Rui nutzt den Vorfall, um Ram Tah erneut zum Schutz und zur Zusammenarbeit mit der Sirius Corporation
+  zu drängen.
+player_impact_de: Nicht explizit erwähnt
+modern_impact_de: Der gescheiterte Überfall unterstreicht die Verletzlichkeit von Phoenix Base und Ram
+  Tahs Guardian-Forschung; er rahmt spätere Debatten um unternehmerischen Schutz, Spionagerisiken und
+  die Kontrolle guardianbasierter Technologien ein.
+body_de: 'Eine Söldnergruppe ist im System The Meene von Sicherheitskräften abgefangen worden.
+
+
+  Sicherheitschef Harper Vargas von der Meene-Verteidigungsstreitmacht berichtete:
+
+
+  „Vor sechs Stunden wurden unsere Streitkräfte von einer kleinen Flotte einer bekannten Söldnergruppe
+  angegriffen. Glücklicherweise konnten wir sie besiegen, bevor sie schwere Schäden anrichten konnten.“
+
+
+  „Es besteht kein Zweifel, dass das primäre Ziel der Söldner Phoenix Base war. Wir vermuten, dass dieser
+  Vorfall mit einer Razzia auf die Basis zusammenhängt, die vor einigen Wochen zurückgeschlagen wurde.“
+
+
+  Li Yong-Rui, CEO der Sirius Corporation, äußerte sich zum Vorfall:
+
+
+  „Ich bin erleichtert, dass der Angriff vereitelt wurde, aber dies zeigt nur, wie prekär Ram Tahs Lage
+  ist. Ich fordere ihn auf, mein Angebot anzunehmen, mit der Sirius Corporation zusammenzuarbeiten – nicht
+  nur für seine eigene Sicherheit, sondern auch um künftige Guardian-Mensch-Technologien zu schützen.“'
+entities:
+- name: Harper Vargas
+  type: person
+  role: Security Chief of the Meene Defence Force commenting on the interception
+- name: Meene Defence Force
+  type: faction
+  role: Local security forces that intercepted the mercenary fleet
+- name: known mercenary group
+  type: faction
+  role: Attacker whose small fleet targeted Phoenix Base
+- name: Phoenix Base
+  type: station
+  role: Primary suspected target and base associated with Ram Tah
+- name: Ram Tah
+  type: person
+  role: Engineer whose situation and Guardian research are central to the incident
+- name: Li Yong-Rui
+  type: person
+  role: CEO of Sirius Corporation urging cooperation and protection
+- name: Sirius Corporation
+  type: faction
+  role: Corporation offering protection and collaboration to Ram Tah
+- name: Guardian-human technologies
+  type: technology
+  role: Research field cited as needing safeguarding
+- name: The Meene
+  type: system
+  role: System where the interception occurred
+arc_id: phoenix-base-attack
 ---
 
 
