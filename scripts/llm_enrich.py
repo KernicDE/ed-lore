@@ -13,7 +13,8 @@ Environment:
     KIMI_API_KEY     required (never commit it)
     KIMI_BASE_URL    default https://api.kimi.ai/coding/v1 (Kimi Code, overseas;
                      China: https://api.kimi.com/coding/v1)
-    KIMI_MODEL       default kimi-for-coding (available from Andante/Plus up)
+    KIMI_MODEL       default k3.2-flash (Kimi Code Coding API model ID; note
+                     kimi-for-coding maps to K2.8 Preview on this endpoint)
     KIMI_JSON_MODE   default 1 (response_format json_object; set 0 to disable)
     KIMI_RPM_LIMIT   requests-per-minute pacing (default 60); the script uses
                      at most half of it.
@@ -283,7 +284,7 @@ def call_kimi(client, prompt, max_attempts=4):
         log_error("llm_enrich", "quota_endpoint", str(err), exc=err)
     if quota_before:
         guard.check(quota_before)
-    model = os.environ.get("KIMI_MODEL", "kimi-for-coding")
+    model = os.environ.get("KIMI_MODEL", "k3.2-flash")
     messages = [{"role": "user", "content": prompt}]
     json_mode = os.environ.get("KIMI_JSON_MODE", "1") != "0"
     rpm = float(os.environ.get("KIMI_RPM_LIMIT", "60")) * 0.5

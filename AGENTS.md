@@ -206,7 +206,7 @@ Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untransl
 
 **Config (env / GitHub Secrets):**
 - `KIMI_API_KEY` — required, **GitHub Actions Secret only, never in the repo**
-- `KIMI_BASE_URL` (default `https://api.kimi.ai/coding/v1`, Kimi Code overseas; China: `https://api.kimi.com/coding/v1`), `KIMI_MODEL` (default `kimi-for-coding`, Andante/Plus and above; `k3.1-pro` needs Moderato/Plus+, highspeed variants use ~2x quota), `KIMI_RPM_LIMIT`
+- `KIMI_BASE_URL` (default `https://api.kimi.ai/coding/v1`, Kimi Code overseas; China: `https://api.kimi.com/coding/v1`), `KIMI_MODEL` (default `k3.2-flash`, lowest quota usage and several times more token budget than K2.8/K3.1 Pro; overridable via GitHub Actions variable `KIMI_MODEL`; `kimi-for-coding` = K2.8 Preview, `k3.1-pro` = flagship with higher quota cost, highspeed variants use 2x/3x quota), `KIMI_RPM_LIMIT`
 
 **Quota guard (dynamic, via `GET /usages` on the Kimi Code API):** The plan uses point-based windows (5h and weekly), shared across all devices/API keys. Before every API call the scripts fetch the live quota; after each call they record the point delta as our own consumption. Rules:
 - **50% of each window's limit**, counting only our own API usage — interactive/other usage never reduces our budget.
@@ -214,7 +214,9 @@ Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untransl
 - **Below 6 hours to reset: the full limit (100%) may be used.**
 If the `/usages` endpoint is unavailable, the run proceeds with a logged warning instead of blocking. Token consumption is still tracked for reporting (`scripts/llm_usage_state.json`) and included in the status mail.
 
-**Safety:** LLM returns JSON; the script writes fields with `yaml.safe_dump`, validates all required fields, and reverts a file on validation failure. `validate_enrichment.py` + `build_graph.py` run in the workflow before committing.
+**Safety & error isolation:** JSON mode (`response_format: json_object`) is on by default (`KIMI_JSON_MODE=0` disables); `call_kimi` retries JSON parse failures with correction feedback and logs raw-response excerpts. Files are written atomically and validated before commit; failed articles/entities/arcs are reverted individually without discarding other items' work. `build_graph.py` also normalizes dict locations/entities and isolates per-article build errors. Run state is saved incrementally after every item. Failed articles are tracked via `fail_counts` in `scripts/llm_usage_state.json` and deprioritized in later runs so they don't starve the queue.
+
+**Error log & resilient commit:** All errors (API, JSON parse, validation, follow-up, graph build) are appended to `logs/llm_errors.jsonl` (tracked in git, includes run URL and raw-response excerpts) and summarized on the Actions Step Summary page via `scripts/llm_errors.py summary`. Workflow steps use `continue-on-error` and Commit & push runs `if: always()` (except dry-run / quota-debug), so all successful work is committed even if individual items or steps fail.
 
 **Follow-up automation (`scripts/llm_followup.py`):** After each run it translates `bio_de` for entities linked to the processed articles (cap 20/run) and updates touched arcs — `article_count` recomputed, new phases appended, outcome/outcome_de regenerated concisely (max 80 words). New arcs are created when the article LLM response proposes a new slug plus an `arc_new` object.
 
