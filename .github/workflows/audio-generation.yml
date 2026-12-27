@@ -42,7 +42,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install Python deps
-        run: pip install pyyaml edge-tts requests httpx tqdm
+        run: pip install pyyaml ptts requests httpx tqdm
 
       - name: Fetch new articles
         run: python3 scripts/fetch.py --api-only --no-overwrite
@@ -82,24 +82,33 @@ jobs:
           key: audio-manifest-de-${{ github.run_id }}
           restore-keys: audio-manifest-de-
 
+      - name: Cache Phonon models
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface
+          key: phonon-models-v1
+
       - name: Generate audio (EN)
         run: |
           if [ "${{ github.event.inputs.full_rebuild }}" == "true" ]; then
-            echo "Running FULL rebuild — all missing audio files..."
-            python3 scripts/generate_audio.py --batch-size 0 --concurrency 8
+            echo "Running extended rebuild batch (up to 3h)..."
+            python3 scripts/generate_audio.py --batch-size 0 --max-runtime 10800
           else
-            echo "Running timed batch — generate as many missing files as possible in ~55 min..."
-            python3 scripts/generate_audio.py --batch-size 0 --max-runtime 3300 --concurrency 8
+            echo "Running timed batch — generate new audio for up to 25 min..."
+            python3 scripts/generate_audio.py --batch-size 0 --max-runtime 1500
           fi
 
       - name: Generate audio (DE)
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
         run: |
           if [ "${{ github.event.inputs.full_rebuild }}" == "true" ]; then
-            echo "Running FULL rebuild — all missing DE audio files..."
-            python3 scripts/generate_audio.py --lang de --batch-size 0 --concurrency 8
+            echo "Running extended DE rebuild batch (up to 2h)..."
+            python3 scripts/generate_audio.py --lang de --batch-size 0 --max-runtime 7200
           else
-            echo "Running timed batch — generate as many missing DE files as possible in ~10 min..."
-            python3 scripts/generate_audio.py --lang de --batch-size 0 --max-runtime 600 --concurrency 8
+            echo "Running timed DE batch — generate new audio for up to 15 min..."
+            python3 scripts/generate_audio.py --lang de --batch-size 0 --max-runtime 900
           fi
 
       - name: Sync audio to R2 (EN)

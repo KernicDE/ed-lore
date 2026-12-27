@@ -494,6 +494,14 @@ export default function ContextPanel({
           </div>
         </div>
       )}
+
+      <div style={{ padding: '4px 8px 10px', fontFamily: 'var(--font-mono)', fontSize: 10, lineHeight: 1.5, color: 'var(--text-secondary)', opacity: 0.75 }}>
+        {lang === 'de' ? 'Stimmen:' : 'Voices:'}{' '}
+        <a href="https://gradium.ai/phonon" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>Phonon</a>{' '}
+        by Gradium (Maeve / Mika) · DE: phonon-40m-de{' '}
+        <a href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>CC BY-NC 4.0</a>
+        {' '}(MP3)
+      </div>
     </div>
   );
 }

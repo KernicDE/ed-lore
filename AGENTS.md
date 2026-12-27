@@ -47,9 +47,9 @@ This project is **"The GalNet Chronicle"** — an archive and knowledge system f
 | Package manager | `pnpm` |
 | Deployment | GitHub Actions → GitHub Pages |
 | Audio hosting | Cloudflare R2 (public bucket) |
-| TTS | edge-tts (`en-GB-SoniaNeural`, DE: `de-DE-KatjaNeural`) |
+| TTS | Gradium Phonon (`ptts`, local CPU): EN `phonon-31m-en` voice `Maeve` (Apache-2.0), DE `phonon-40m-de` voice `Mika` (CC BY-NC 4.0, gated → `HF_TOKEN` secret) |
 
-Python dependencies: `pyyaml`, `httpx`, `tqdm`, `edge-tts`, `requests`
+Python dependencies: `pyyaml`, `httpx`, `tqdm`, `ptts`, `requests` (plus `ffmpeg` for WAV→MP3 encoding)
 
 ---
 
@@ -63,7 +63,7 @@ ed-lore/
 │   ├── build_graph.py         # Builds lore_graph.json + split client JSONs + version.json
 │   ├── fetch.py               # Async article fetcher from Frontier API
 │   ├── enrich.py              # Bulk enrichment (initial import only)
-│   ├── generate_audio.py      # TTS audio generation (edge-tts)
+│   ├── generate_audio.py      # TTS audio generation (Phonon / ptts)
 │   ├── sync_audio_to_r2.py    # Upload MP3s to Cloudflare R2 with MD5/etag dedup
 │   ├── validate_enrichment.py # Validates article frontmatter
 │   ├── audit_api_vs_archive.py # Compares API with local archive
@@ -234,7 +234,7 @@ Test without API key: `python scripts/llm_enrich.py --dry-run` and `python scrip
 
 1. `audio-generation` workflow runs hourly (or manual trigger)
 2. Restores MP3 cache + manifest cache from GitHub Actions Cache
-3. Generates missing/changed audio via `scripts/generate_audio.py` (edge-tts)
+3. Generates missing/changed audio via `scripts/generate_audio.py` (Phonon via `ptts` on CPU; manifest hash covers model + voice + text; dates are spoken as "16 December 3311" / "16. Dezember 3311"). Scheduled runs cap synthesis at 25 min EN + 15 min DE (newest first); manual `full_rebuild` caps at 3 h EN + 2 h DE (GitHub job limit is 6 h). DE requires GitHub Secret `HF_TOKEN` and CC BY-NC 4.0 attribution to Gradium. Public repo → GitHub-hosted runner minutes are free.
 4. Uploads MP3s to **Cloudflare R2** via `scripts/sync_audio_to_r2.py`
    - Uses MD5/etag comparison to skip already-uploaded files
 5. Removes MP3s from build, builds Astro site, deploys
@@ -349,7 +349,7 @@ Some devices have multiple GitHub accounts logged in via `gh` (e.g. `KernicDE` +
 
 | Task | Command |
 |------|---------|
-| Install Python deps | `pip install pyyaml httpx tqdm edge-tts requests` |
+| Install Python deps | `pip install pyyaml httpx tqdm ptts requests` (+ system `ffmpeg`) |
 | Fetch / refresh archive | `python scripts/fetch.py` *(destructive)* |
 | Validate enrichment | `python scripts/validate_enrichment.py` |
 | Build graph + client JSONs | `python scripts/build_graph.py` |

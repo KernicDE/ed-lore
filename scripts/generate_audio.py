@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
 """
 generate_audio.py — Incremental TTS audio generation for GalNet articles.
-Uses edge-tts. Supports English (en-GB-SoniaNeural) and German
-(de-DE-KatjaNeural, articles with body_de only). Parallel processing.
+Uses Gradium Phonon (ptts, local CPU inference) with Maeve (EN) and Mika (DE,
+articles with body_de only). WAV output is encoded to MP3 via ffmpeg.
 """
 import argparse
-import asyncio
 import hashlib
 import json
+import os
 import re
+import subprocess
 import sys
 import time
 from pathlib import Path
 
 import yaml
-import edge_tts
+import ptts
 
 BASE_DIR = Path(__file__).parent.parent
 ARCHIVE_DIR = BASE_DIR / "Archive"
@@ -24,15 +25,16 @@ AUDIO_DIR = BASE_DIR / "website" / "public" / "audio"
 AUDIO_DIR_DE = BASE_DIR / "website" / "public" / "audio-de"
 MANIFEST_PATH = BASE_DIR / "scripts" / "audio_manifest.json"
 MANIFEST_DE_PATH = BASE_DIR / "scripts" / "audio_manifest_de.json"
-CONCURRENCY = 8
 
 # Per-language configuration. DE audio is generated from the `body_de`
-# frontmatter field and stored in a parallel manifest/directory so the
-# English pipeline stays byte-for-byte unchanged.
+# frontmatter field and stored in a parallel manifest/directory.
+# DE uses phonon-40m-de (CC BY-NC 4.0, gated on Hugging Face -> HF_TOKEN required).
 LANG_CONFIG = {
     "en": {
         "lang": "en",
-        "voice": "en-GB-SoniaNeural",
+        "model": "hf://gradium/phonon-31m-en",
+        "quant": "q8_0",
+        "voice": "Maeve",
         "manifest": MANIFEST_PATH,
         "audio_dir": AUDIO_DIR,
         "date_joiner": "on",
@@ -42,7 +44,9 @@ LANG_CONFIG = {
     },
     "de": {
         "lang": "de",
-        "voice": "de-DE-KatjaNeural",
+        "model": "hf://gradium/phonon-40m-de",
+        "quant": "q8_0",
+        "voice": "Mika",
         "manifest": MANIFEST_DE_PATH,
         "audio_dir": AUDIO_DIR_DE,
         "date_joiner": "vom",
@@ -104,9 +108,30 @@ def sanitize_for_tts(text: str) -> str:
     return text.strip()
 
 
+MONTHS_DE = [
+    "Januar", "Februar", "März", "April", "Mai", "Juni",
+    "Juli", "August", "September", "Oktober", "November", "Dezember",
+]
+MONTHS_EN = [
+    "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+]
+
+
+def spoken_date(date: str, lang: str) -> str:
+    m = re.match(r'^(\d{4})-(\d{2})-(\d{2})$', str(date).strip())
+    if m and lang in ("de", "en"):
+        year, month, day = int(m.group(1)), int(m.group(2)), int(m.group(3))
+        if 1 <= month <= 12 and 1 <= day <= 31:
+            if lang == "de":
+                return f"{day}. {MONTHS_DE[month - 1]} {year}"
+            return f"{day} {MONTHS_EN[month - 1]} {year}"
+    return str(date)
+
+
 def build_tts_text(fm: dict, body: str, cfg: dict) -> str:
-    title = fm.get("title", "Untitled")
-    date = fm.get("date", "")
+    title = (fm.get("title_de") if cfg["lang"] == "de" else None) or fm.get("title", "Untitled")
+    date = spoken_date(fm.get("date", ""), cfg["lang"])
     arc_id = fm.get("arc_id")
     # DE runs prefer the translated *_de impact fields, falling back to EN
     impact_suffix = "_de" if cfg["lang"] == "de" else ""
@@ -138,35 +163,47 @@ def build_tts_text(fm: dict, body: str, cfg: dict) -> str:
     return tts_text
 
 
-def compute_hash(text: str) -> str:
-    return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
+def compute_hash(text: str, model: str, voice: str) -> str:
+    return hashlib.sha256(f"{model}|{voice}|{text}".encode("utf-8")).hexdigest()[:16]
 
 
-async def generate_one(uuid: str, text: str, output_path: Path, semaphore: asyncio.Semaphore, voice: str) -> tuple[str, bool]:
-    async with semaphore:
-        try:
-            communicate = edge_tts.Communicate(text, voice=voice)
-            await communicate.save(str(output_path))
-            return uuid, True
-        except Exception as e:
-            print(f"  ERROR {uuid}: {e}", file=sys.stderr)
-            # Remove partial/empty output so a failed run can't leave a
-            # corrupt MP3 behind for the sync step to upload.
-            if output_path.exists():
+def generate_one(tts: "ptts.TTS", text: str, output_path: Path) -> bool:
+    wav_path = output_path.with_suffix(".tmp.wav")
+    try:
+        tts.save(str(wav_path), text)
+        subprocess.run(
+            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav_path),
+             "-codec:a", "libmp3lame", "-q:a", "4", str(output_path)],
+            check=True,
+        )
+        return output_path.exists() and output_path.stat().st_size > 0
+    except Exception as e:
+        print(f"  ERROR {output_path.stem}: {e}", file=sys.stderr)
+        # Remove partial/empty output so a failed run can't leave a
+        # corrupt MP3 behind for the sync step to upload.
+        for p in (output_path, wav_path):
+            if p.exists():
                 try:
-                    output_path.unlink()
+                    p.unlink()
                 except OSError:
                     pass
-            return uuid, False
+        return False
+    finally:
+        if wav_path.exists():
+            try:
+                wav_path.unlink()
+            except OSError:
+                pass
 
 
-async def main():
+def main():
     parser = argparse.ArgumentParser(description="Generate TTS audio for GalNet articles")
     parser.add_argument("--lang", choices=["en", "de"], default="en",
                         help="Language to generate (de = articles with body_de only)")
     parser.add_argument("--batch-size", type=int, default=0, help="Max articles to generate (0 = all)")
-    parser.add_argument("--sort", choices=["recent", "oldest"], default="oldest", help="Process order")
-    parser.add_argument("--concurrency", type=int, default=CONCURRENCY, help="Parallel requests")
+    parser.add_argument("--sort", choices=["recent", "oldest"], default="recent", help="Process order")
+    parser.add_argument("--threads", type=int, default=0,
+                        help="CPU threads for Phonon (0 = all available cores)")
     parser.add_argument("--max-runtime", type=int, default=0, help="Max runtime in seconds (0 = no limit)")
     args = parser.parse_args()
 
@@ -205,18 +242,16 @@ async def main():
             else:
                 articles.append((fm.get("uuid"), fm, extract_body(md_file)))
 
-    print(f"[{args.lang}] Found {len(articles)} articles. Manifest has {len(manifest)} entries.")
+    print(f"[{args.lang}] Found {len(articles)} articles. Manifest has {len(manifest)} entries.", flush=True)
 
-    # Sort by date
     reverse = args.sort == "recent"
     articles.sort(key=lambda x: str(x[1].get("date", "")), reverse=reverse)
 
-    # Build work queue
     queue = []
     missing_files = 0
     for uuid, fm, body in articles:
         tts_text = build_tts_text(fm, body, cfg)
-        text_hash = compute_hash(tts_text)
+        text_hash = compute_hash(tts_text, cfg["model"], voice)
         output_path = audio_dir / f"{uuid}.mp3"
         if manifest.get(uuid) == text_hash and output_path.exists():
             continue
@@ -228,7 +263,6 @@ async def main():
         if args.batch_size > 0 and len(queue) >= args.batch_size:
             break
 
-    # Clean up stale manifest entries and MP3s for deleted articles
     valid_uuids = {uuid for uuid, _, _ in articles}
     stale = [u for u in list(manifest.keys()) if u not in valid_uuids]
     removed_mp3s = 0
@@ -244,46 +278,48 @@ async def main():
             print(f"  Also removed {removed_mp3s} stale MP3 files")
         manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
-    print(f"Need to generate: {len(queue)} articles (skipped {len(articles) - len(queue)})")
+    print(f"Need to generate: {len(queue)} articles (skipped {len(articles) - len(queue)})", flush=True)
     if missing_files:
         print(f"  ({missing_files} had manifest entries but missing MP3 files)")
     if not queue:
         print("Nothing to do — all audio up to date.")
         return
 
+    if args.lang == "de" and not os.environ.get("HF_TOKEN"):
+        print("HF_TOKEN is not set — phonon-40m-de is gated on Hugging Face. Skipping DE run.", file=sys.stderr, flush=True)
+        return
+
     start_time = time.monotonic()
-    semaphore = asyncio.Semaphore(args.concurrency)
+    ptts.set_num_threads(args.threads or (os.cpu_count() or 4))
+    tts = ptts.TTS(cfg["model"], lang=cfg["lang"], voice=voice, quant=cfg["quant"])
     generated = failed = 0
 
-    batch_size = 50
-    for i in range(0, len(queue), batch_size):
-        batch = queue[i:i+batch_size]
-        tasks = [generate_one(uuid, text, path, semaphore, voice) for uuid, text, path, _ in batch]
-        results = await asyncio.gather(*tasks)
+    for i, (uuid, text, output_path, text_hash) in enumerate(queue, 1):
+        if generate_one(tts, text, output_path):
+            manifest[uuid] = text_hash
+            generated += 1
+        else:
+            failed += 1
 
-        for (uuid, _, _, text_hash), (result_uuid, success) in zip(batch, results):
-            if success:
-                manifest[result_uuid] = text_hash
-                generated += 1
-            else:
-                failed += 1
-
-        manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
-        total_done = len([u for u, h in manifest.items() if any(u == q[0] for q in queue)])
-        print(f"  Batch {i//batch_size + 1}/{(len(queue) + batch_size - 1)//batch_size}: "
-              f"{generated} generated, {failed} failed")
+        if i % 10 == 0 or i == len(queue):
+            manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+            elapsed = time.monotonic() - start_time
+            print(f"  Progress {i}/{len(queue)}: {generated} generated, {failed} failed "
+                  f"({elapsed:.0f}s elapsed, {elapsed / i:.1f}s/article)", flush=True)
 
         if args.max_runtime > 0:
             elapsed = time.monotonic() - start_time
             if elapsed >= args.max_runtime:
+                manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
                 remaining = len(queue) - (generated + failed)
-                print(f"\n⏱️  Runtime limit reached ({int(elapsed)}s). "
+                print(f"\nRuntime limit reached ({int(elapsed)}s). "
                       f"{remaining} articles remaining for next run.")
                 break
 
+    manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(f"\nDone: {generated} generated, {failed} failed")
     print(f"Audio files: {len(manifest)} in manifest, {len(list(audio_dir.glob('*.mp3')))} on disk")
 
 
 if __name__ == "__main__":
-    asyncio.run(main())
+    main()
