@@ -4,13 +4,11 @@ title: Lori Jameson Denounces Terrorist Organisation
 slug: lori_jameson_denounces_terrorist_organisation
 date: '3304-06-16'
 source: GitHub
-summary: Engineer Lori Jameson makes a public statement denying any connection to
-  the League of Reparation, which claims to seek justice for her ancestor Commander
-  John Jameson. Recorded at Jameson Memorial, she calls the acts misguided, unnecessary
-  and evil, and appeals directly to Nexus to stop. Senior Agent Tanya Ramirez confirms
-  Lori Jameson is cooperating with the investigation and is entirely unconnected to
-  the League.
-player_impact: None
+summary: Engineer Lori Jameson publicly denied any connection to the League of Reparation and condemned
+  its genealogical terrorism, appealing directly to Nexus to end its campaign of revenge. Senior Agent
+  Tanya Ramirez confirmed that Jameson was cooperating with the investigation and that she, her family
+  and her associates had no links to the organisation.
+player_impact: Not specifically mentioned
 persons:
 - Lori Jameson
 - John Jameson
@@ -21,17 +19,63 @@ groups:
 - Imperial Internal Security Service
 locations:
 - Jameson Memorial
-- Shinrarta Dezhra
 topics:
 - terrorism
 - investigation
-modern_impact: Lori Jameson's public denunciation distances her family from the terrorist
-  organisation while humanising the victims of genealogical terrorism.
+modern_impact: Jameson's denunciation distances the Jameson family from the League while framing its attacks
+  as terrorism inflicted on innocent people rather than legitimate vengeance for John Jameson.
 legacy_weight: 2
 significance: low
 related_uuids:
 - e1242f6c-1a65-52aa-b73b-90d58f8d4086
 - 3422afa3-30f2-5ba6-a072-d7dde266572f
+title_de: Lori Jameson verurteilt Terrororganisation
+summary_de: Die Ingenieurin Lori Jameson dementiert öffentlich jede Verbindung zur League of Reparation
+  und verurteilt deren genealogischen Terrorismus. Zudem appelliert sie direkt an Nexus, den Rachefeldzug
+  zu beenden. Oberagentin Tanya Ramirez bestätigt Jamesons Kooperation mit den Ermittlungen und ihre Unverbundenheit
+  mit der Organisation.
+player_impact_de: Wird nicht speziell erwähnt
+modern_impact_de: Jamesons Verurteilung trennt ihre Familie von der League und stellt deren Angriffe als
+  Terror gegen unschuldige Menschen dar, nicht als berechtigte Rache für John Jameson.
+body_de: "Die Ingenieurin Lori Jameson hat eine öffentliche Erklärung zur League of Reparation abgegeben.\
+  \ Die Terrororganisation behauptet, für den Verrat an ihrer Ahnin, der legendären Pilotin Commander\
+  \ John Jameson, Gerechtigkeit suchen zu wollen. \n\nIhre Botschaft wurde im Jameson Memorial aufgezeichnet\
+  \ und von mehreren Mediensendern ausgestrahlt: \n\n„Es gibt viele Spekulationen darüber, welche Verbindung\
+  \ ich mit der sogenannten League of Reparation haben könnte, die in den letzten Wochen eine Reihe von\
+  \ Menschen ermordet hat. Die Antwort lautet: keinerlei. Wie alle von Ihnen bin ich angewidert von dieser\
+  \ bizarren Form genealogischen Terrorismus.“ \n\n„Ich bin nicht bereit, in einem öffentlichen Forum\
+  \ über meine Familie zu sprechen, aber ich möchte, dass alle wissen, dass ich persönlich entsetzt bin\
+  \ und alles in meiner Macht Stehende tue, um den Behörden zu helfen.“ \n\n„Ich bin sicher, dass Nexus\
+  \ – wer oder was auch immer es sein mag – dieser Botschaft lauscht. Daher sage ich ihm: Hör auf. Diese\
+  \ Taten der Rache für meinen Urgroßvater sind fehlgeleitet, unnötig und böse. Wenn ihr seinen Namen\
+  \ wirklich ehren wollt, lasst uns in Frieden und ohne Angst leben.“ \n\nOberagentin Tanya Ramirez, Mitglied\
+  \ der dreier Supermächte angehörenden Taskforce zur Bekämpfung der League, fügte hinzu: \n\n„Ich kann\
+  \ bestätigen, dass Lori Jameson mit unseren Ermittlungen kooperiert. Wir sind vollkommen davon überzeugt,\
+  \ dass sie, ihre Familie und ihre Bekannten in keiner Weise mit der League of Reparation verbunden sind.\
+  \ Wir hoffen, dass ihre Botschaft Nexus zur Besinnung bringt und diese sinnlose Gewalt beendet.“"
+entities:
+- name: Lori Jameson
+  type: person
+  role: Engineer denouncing the League of Reparation
+- name: League of Reparation
+  type: faction
+  role: Terrorist organisation claiming to seek justice for John Jameson
+- name: John Jameson
+  type: person
+  role: Lori Jameson's great-grandfather, whose betrayal the League cites
+- name: Nexus
+  type: person
+  role: Apparent leader or figurehead of the League addressed by Jameson
+- name: Jameson Memorial
+  type: station
+  role: Location where the statement was recorded
+- name: Tanya Ramirez
+  type: person
+  role: Senior Agent confirming Jameson's cooperation and innocence
+- name: Tri-power taskforce
+  type: faction
+  role: Joint force dedicated to stopping the League of Reparation
+arc_id: league-of-reparation
 ---
 
 

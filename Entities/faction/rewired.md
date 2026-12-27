@@ -11,9 +11,12 @@ related_entities:
 - socho-gold-raiders
 - socho
 - alliance-interpol
-bio: 'An independent news feed known for prolific output and guerrilla-style journalism,
-  Rewired has broken major stories across the galaxy despite criticism over its rapid-fire
-  publishing pace.'
+bio: An independent news feed known for prolific output and guerrilla-style journalism, Rewired has broken
+  major stories across the galaxy despite criticism over its rapid-fire publishing pace.
+bio_de: Ein unabhängiger Nachrichtendienst, der für seine überaus produktive Berichterstattung und Guerilla-Journalismus
+  bekannt ist, hat Rewired trotz Kritik an seinem rasanten Veröffentlichungstempo bedeutende Enthüllungen
+  in der gesamten Galaxis veröffentlicht.
+
 ---
 
 
