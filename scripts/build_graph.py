@@ -16,6 +16,11 @@ from collections import defaultdict, Counter
 
 import yaml
 
+try:
+    from llm_errors import log_error
+except ImportError:  # imported as scripts.build_graph
+    from scripts.llm_errors import log_error
+
 BASE_DIR = Path(__file__).parent.parent
 ARCHIVE_DIR = BASE_DIR / "Archive"
 COMMUNITY_DIR = BASE_DIR / "Community"
@@ -353,7 +358,9 @@ def extract_body(path: Path) -> str:
 def normalize_entity(name) -> str | None:
     if isinstance(name, dict):
         name = name.get("name", "")
-    name = str(name).strip()
+    if not isinstance(name, str):
+        return None
+    name = name.strip()
     if not name or len(name) < 3:
         return None
     name = MERGE_ALIASES.get(name, name)
@@ -362,7 +369,11 @@ def normalize_entity(name) -> str | None:
     return name
 
 
-def normalize_location(name: str) -> str | None:
+def normalize_location(name) -> str | None:
+    if isinstance(name, dict):
+        name = name.get("name", "")
+    if not isinstance(name, str):
+        return None
     name = name.strip()
     if not name or len(name) < 3:
         return None
@@ -403,7 +414,8 @@ def _process_single_article(
     date_raw = fm.get("date", "")
     date = str(date_raw) if date_raw else ""
     uuid = fm.get("uuid", "")
-    arc_id = fm.get("arc_id")
+    arc_id = fm.get("arc_id") if isinstance(fm.get("arc_id"), str) and fm.get("arc_id") else None
+    list_field = lambda key: fm.get(key) if isinstance(fm.get(key), list) else []
 
     # Determine which mention trackers to use
     is_official = source_type == "official"
@@ -416,7 +428,7 @@ def _process_single_article(
     # Normalise entities
     clean_entities = []
     seen = set()
-    for e in fm.get("entities", []):
+    for e in list_field("entities"):
         c = normalize_entity(e)
         if c and c not in seen:
             clean_entities.append(c)
@@ -431,7 +443,7 @@ def _process_single_article(
 
     # Normalise groups
     clean_groups = []
-    for g in fm.get("groups") or []:
+    for g in list_field("groups"):
         c = normalize_entity(g)
         if not c:
             continue
@@ -449,7 +461,7 @@ def _process_single_article(
     # Normalise locations
     clean_locations = []
     seen_locs = set()
-    for loc in fm.get("locations") or []:
+    for loc in list_field("locations"):
         c = normalize_location(loc)
         if c and c not in seen_locs:
             clean_locations.append(c)
@@ -463,10 +475,13 @@ def _process_single_article(
                 d["last_seen"] = date
 
     # Normalise persons
-    for p in fm.get("persons") or []:
+    clean_persons = []
+    for p in list_field("persons"):
         c = normalize_entity(p)
         if not c:
             continue
+        if c not in clean_persons:
+            clean_persons.append(c)
         d = per_tracker[c]
         d["mentions"] += 1
         d["articles"].append(uuid)
@@ -476,10 +491,13 @@ def _process_single_article(
             d["last_seen"] = date
 
     # Normalise technologies
-    for t in fm.get("technologies") or []:
+    clean_technologies = []
+    for t in list_field("technologies"):
         c = normalize_entity(t)
         if not c:
             continue
+        if c not in clean_technologies:
+            clean_technologies.append(c)
         d = tech_tracker[c]
         d["mentions"] += 1
         d["articles"].append(uuid)
@@ -513,30 +531,30 @@ def _process_single_article(
         "entities": clean_entities,
         "groups": clean_groups,
         "locations": clean_locations,
-        "topics": fm.get("topics") or [],
+        "topics": [t for t in list_field("topics") if isinstance(t, str)],
         "arc_id": arc_id,
         "arc_chapter": fm.get("arc_chapter"),
         "title_de": fm.get("title_de", ""),
-    "summary": fm.get("summary", ""),
+        "summary": fm.get("summary", ""),
         "summary_de": fm.get("summary_de", ""),
         "player_impact": fm.get("player_impact", ""),
         "player_impact_de": fm.get("player_impact_de", ""),
         "modern_impact": fm.get("modern_impact", ""),
         "modern_impact_de": fm.get("modern_impact_de", ""),
         "body_de": fm.get("body_de", ""),
-        "persons": fm.get("persons") or [],
-        "technologies": fm.get("technologies") or [],
+        "persons": clean_persons,
+        "technologies": clean_technologies,
         "legacy_weight": fm.get("legacy_weight", 2),
         "significance": fm.get("significance", "low"),
-        "related_uuids": fm.get("related_uuids") or [],
+        "related_uuids": fm.get("related_uuids") if isinstance(fm.get("related_uuids"), list) else [],
         "body_full": body,
         "body_preview": body[:500] + "..." if len(body) > 500 else body,
         "word_count": len(body.split()),
-        "archive_path": str(article_path.relative_to(BASE_DIR)),
+        "archive_path": str(article_path.relative_to(BASE_DIR)) if article_path.is_relative_to(BASE_DIR) else str(article_path),
     }
     graph["articles"].append(record)
 
-    if date:
+    if date and len(date.split("-")) == 3:
         y, m, _ = date.split("-")
         graph["timeline_index"].setdefault(y, {}).setdefault(m, []).append(uuid)
 
@@ -593,21 +611,31 @@ def build() -> dict[str, Any]:
         lambda: {"mentions": 0, "articles": [], "first_seen": None, "last_seen": None}
     )
 
+    def _process_safe(article_path, category, source_type):
+        try:
+            _process_single_article(
+                article_path, graph,
+                entity_mentions, group_mentions, location_mentions,
+                person_mentions, technology_mentions, arc_mentions,
+                community_entity_mentions, community_group_mentions,
+                community_location_mentions, community_person_mentions,
+                community_technology_mentions,
+                category=category, source_type=source_type,
+            )
+        except Exception as err:
+            try:
+                rel = str(article_path.relative_to(BASE_DIR))
+            except ValueError:
+                rel = str(article_path)
+            log_error("build_graph", "article_skipped", str(err), path=rel, exc=err)
+
     # Process official GalNet articles
     article_paths = list(ARCHIVE_DIR.rglob("*.md"))
     print(f"Processing {len(article_paths)} official articles...")
     for i, article_path in enumerate(sorted(article_paths)):
         if (i + 1) % 500 == 0:
             print(f"  ... {i + 1}")
-        _process_single_article(
-            article_path, graph,
-            entity_mentions, group_mentions, location_mentions,
-            person_mentions, technology_mentions, arc_mentions,
-            community_entity_mentions, community_group_mentions,
-            community_location_mentions, community_person_mentions,
-            community_technology_mentions,
-            category="galnet", source_type="official",
-        )
+        _process_safe(article_path, "galnet", "official")
 
     # Process community chronicles
     if CHRONICLES_DIR.exists():
@@ -616,15 +644,7 @@ def build() -> dict[str, Any]:
         for i, article_path in enumerate(sorted(chronicle_paths)):
             if (i + 1) % 100 == 0:
                 print(f"  ... {i + 1}")
-            _process_single_article(
-                article_path, graph,
-                entity_mentions, group_mentions, location_mentions,
-                person_mentions, technology_mentions, arc_mentions,
-                community_entity_mentions, community_group_mentions,
-                community_location_mentions, community_person_mentions,
-                community_technology_mentions,
-                category="chronicle", source_type="community",
-            )
+            _process_safe(article_path, "chronicle", "community")
 
     # Process community CMDR logs
     if CMDR_LOGS_DIR.exists():
@@ -633,15 +653,7 @@ def build() -> dict[str, Any]:
         for i, article_path in enumerate(sorted(log_paths)):
             if (i + 1) % 100 == 0:
                 print(f"  ... {i + 1}")
-            _process_single_article(
-                article_path, graph,
-                entity_mentions, group_mentions, location_mentions,
-                person_mentions, technology_mentions, arc_mentions,
-                community_entity_mentions, community_group_mentions,
-                community_location_mentions, community_person_mentions,
-                community_technology_mentions,
-                category="cmdr-log", source_type="community",
-            )
+            _process_safe(article_path, "cmdr-log", "community")
 
     graph["articles"].sort(key=lambda a: a.get("date", "") or "")
     print(f"Indexed {len(graph['articles'])} total articles.")

@@ -29,18 +29,25 @@ def main():
     if os.path.exists(state_file):
         state = json.load(open(state_file))
 
+    failed = state.get("failed", [])
     lines = [
         f"Workflow-Status: {job_status}",
         "",
-        f"Artikel verarbeitet: {state.get('articles_done', 0)}",
+        f"Artikel verarbeitet: {state.get('articles_done', 0)} (davon fehlgeschlagen: {len(failed)})",
         f"Entitaeten uebersetzt: {state.get('entities_done', 0)}",
         f"Arcs aktualisiert: {state.get('arcs_done', 0)}",
         f"Tokens (Artikel / Follow-up): {state.get('tokens_this_run', 0)} / {state.get('tokens_followup', 0)}",
         "",
     ]
     for item in state.get("processed", []):
-        lines.append(f"- {item['path']} (arc: {item.get('arc_id') or '-'})")
-    lines += ["", f"Details: {run_url}"]
+        lines.append(f"- OK {item['path']} (arc: {item.get('arc_id') or '-'})")
+    for item in failed:
+        lines.append(f"- FEHLER {item.get('path')}: {item.get('error')}")
+    lines += [
+        "",
+        "Alle Fehlerdetails (inkl. Raw-Responses): logs/llm_errors.jsonl im Repository",
+        f"Details: {run_url}",
+    ]
 
     msg = EmailMessage()
     msg["Subject"] = f"[ed-lore] Enrich & Translate: {job_status} ({state.get('articles_done', 0)} Artikel)"

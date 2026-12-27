@@ -14,8 +14,13 @@ Environment:
     KIMI_BASE_URL    default https://api.kimi.ai/coding/v1 (Kimi Code, overseas;
                      China: https://api.kimi.com/coding/v1)
     KIMI_MODEL       default kimi-for-coding (available from Andante/Plus up)
+    KIMI_JSON_MODE   default 1 (response_format json_object; set 0 to disable)
     KIMI_RPM_LIMIT   requests-per-minute pacing (default 60); the script uses
                      at most half of it.
+
+Errors are logged to logs/llm_errors.jsonl and failed articles are reverted
+individually; all other articles keep their changes and run state is saved
+incrementally after every article.
 
 Quota guard (Kimi Code Allegretto): quota is a rolling 5-hour rate window plus a
 weekly/monthly subscription quota shared across all devices and API keys. The script
@@ -31,12 +36,15 @@ import argparse
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 from datetime import datetime
 
 import httpx
 import yaml
+
+from llm_errors import log_error, raw_excerpt
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ARCHIVE = ROOT / "Archive"
@@ -59,9 +67,10 @@ Return a single JSON object with these keys:
 - player_impact: what independent pilots could concretely do (or "Not specifically mentioned")
 - modern_impact: why this matters for lore/players today
 - entities: list of {{"name", "type", "role"}} for people/factions/technologies/systems/stations mentioned (type: person|faction|technology|system|station)
-- locations: list of star systems or significant places (real places only, no sentence fragments)
-- topics: 2-4 lowercase tags
-- arc_id: an existing arc id from the list above, or null, or a NEW slug if the article
+- locations: list of star system or place NAME STRINGS ONLY (e.g. ["Bhagui", "Shinrarta Dezhra"]),
+  NEVER objects/dicts, no sentence fragments
+- topics: 2-4 lowercase tag strings
+- arc_id: an existing arc id string from the list above, or null, or a NEW lowercase slug if the article
   clearly starts a new storyline. When using a new slug, also provide arc_new with keys
   name, description, description_de, summary, summary_de, outcome, outcome_de
   (concise, max 80 words each).
@@ -69,7 +78,7 @@ Return a single JSON object with these keys:
 - summary_de, player_impact_de, modern_impact_de: full German translations
 - body_de: complete German translation of the article body, no shortening
 
-Rules: German quotation marks „…" and ‚…'; proper names untranslated (Thargoid, Aegis, NMLA, person/system names); terminology: Frameshiftantrieb, Flottenträger, Sternenhafen, Megaschiff, unabhängige Piloten, Supermacht, Allianz/Imperium/Föderation, Pilotenföderation, Community-Goal. Encyclopaedic, factual tone. Respond with JSON only."""
+Rules: Use German quotation marks „…“ (opening „, closing “) and ‚…‘ — never unescaped ASCII double quotes (") inside JSON string values. Proper names untranslated (Thargoid, Aegis, NMLA, person/system names); terminology: Frameshiftantrieb, Flottenträger, Sternenhafen, Megaschiff, unabhängige Piloten, Supermacht, Allianz/Imperium/Föderation, Pilotenföderation, Community-Goal. Encyclopaedic, factual tone. Respond with a single valid JSON object only."""
 
 
 def frontmatter(path):
@@ -97,10 +106,25 @@ def find_candidates(limit):
             unenriched.append(entry)
         elif any(fm.get(k) in (None, "") for k in REQUIRED_DE):
             untranslated.append(entry)
-    # newest first, unenriched take priority
+    # newest first, unenriched take priority; within each group prefer articles
+    # with fewer previous failures so stubborn items do not starve the queue
     unenriched.sort(reverse=True)
     untranslated.sort(reverse=True)
+    fail_counts = load_usage().get("fail_counts", {})
+    unenriched.sort(key=lambda e: fail_counts.get(str(e[1].relative_to(ROOT)), 0))
+    untranslated.sort(key=lambda e: fail_counts.get(str(e[1].relative_to(ROOT)), 0))
     return (unenriched + untranslated)[:limit]
+
+
+def record_failure(rel, failed):
+    state = load_usage()
+    counts = state.get("fail_counts", {})
+    if failed:
+        counts[rel] = counts.get(rel, 0) + 1
+    else:
+        counts.pop(rel, None)
+    state["fail_counts"] = counts
+    USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
 
 
 def remaining_below_half(headers):
@@ -225,88 +249,233 @@ def get_guard():
 
 
 def parse_json_content(content):
+    if not content or not content.strip():
+        raise ValueError("empty response content")
     text = content.strip()
     if text.startswith("```"):
-        text = text.split("\n", 1)[1].rsplit("```", 1)[0]
-    return json.loads(text)
+        text = re.sub(r"^```(?:json)?\s*\n?", "", text, count=1)
+        text = re.sub(r"\n?```\s*$", "", text).strip()
+    try:
+        return json.loads(text)
+    except json.JSONDecodeError:
+        start = text.find("{")
+        if start > 0:
+            try:
+                obj, _ = json.JSONDecoder().raw_decode(text[start:])
+                return obj
+            except json.JSONDecodeError:
+                pass
+        raise
 
 
-def call_kimi(client, prompt):
-    """Call the API. Returns (fields, usage_tokens). Raises StopIteration on quota."""
+def call_kimi(client, prompt, max_attempts=4):
+    """Call the API with JSON-mode, retry-with-feedback and error logging.
+
+    Returns (fields, usage_tokens_total). Raises StopIteration on quota guard
+    stop, or the last error when all attempts failed.
+    """
     guard = get_guard()
+    quota_before = None
     try:
         quota_before = fetch_quota(client)
-    except httpx.HTTPError as err:
-        quota_before = None
+    except Exception as err:
         print(f"quota endpoint unavailable ({err}) - proceeding without guard")
+        log_error("llm_enrich", "quota_endpoint", str(err), exc=err)
     if quota_before:
         guard.check(quota_before)
-    payload = {
-        "model": os.environ.get("KIMI_MODEL", "kimi-for-coding"),
-        "messages": [{"role": "user", "content": prompt}],
-    }
-    if os.environ.get("KIMI_JSON_MODE") == "1":
-        payload["response_format"] = {"type": "json_object"}
-    if os.environ.get("KIMI_REASONING_EFFORT"):
-        payload["reasoning_effort"] = os.environ["KIMI_REASONING_EFFORT"]
-    response = client.post("/chat/completions", json=payload)
-    if response.status_code == 400:
-        print(f"API 400 body: {response.text[:500]}")
-    if response.status_code == 429:
-        raise RuntimeError("rate limited (429)")
-    response.raise_for_status()
-    data = response.json()
-    usage = data.get("usage", {}).get("total_tokens", 0)
-    record_usage(usage)
-    if quota_before:
+    model = os.environ.get("KIMI_MODEL", "kimi-for-coding")
+    messages = [{"role": "user", "content": prompt}]
+    json_mode = os.environ.get("KIMI_JSON_MODE", "1") != "0"
+    rpm = float(os.environ.get("KIMI_RPM_LIMIT", "60")) * 0.5
+    delay = 60.0 / rpm
+    total_usage = 0
+    last_err = None
+    for attempt in range(max_attempts):
+        payload = {"model": model, "messages": messages}
+        if json_mode:
+            payload["response_format"] = {"type": "json_object"}
+        if os.environ.get("KIMI_REASONING_EFFORT"):
+            payload["reasoning_effort"] = os.environ["KIMI_REASONING_EFFORT"]
         try:
-            guard.record(quota_before, fetch_quota(client))
-        except httpx.HTTPError:
-            pass
-    return parse_json_content(data["choices"][0]["message"]["content"]), usage
+            response = client.post("/chat/completions", json=payload)
+        except httpx.HTTPError as err:
+            last_err = err
+            log_error("llm_enrich", "api_network", str(err), attempt=attempt + 1, exc=err)
+            if attempt < max_attempts - 1:
+                time.sleep(max(15.0, delay * (2 ** attempt)))
+                continue
+            raise
+
+        if response.status_code == 400 and json_mode and "response_format" in response.text:
+            log_error("llm_enrich", "json_mode_fallback", response.text[:500], detail="disabling response_format")
+            json_mode = False
+            continue
+        if response.status_code == 429 or response.status_code >= 500:
+            err = RuntimeError(f"HTTP {response.status_code}: {response.text[:300]}")
+            log_error("llm_enrich", "api_http", str(err), attempt=attempt + 1, exc=err)
+            last_err = err
+            if attempt < max_attempts - 1:
+                time.sleep(max(30.0, delay * (2 ** (attempt + 2))))
+                continue
+            raise err
+        if response.status_code >= 400:
+            log_error("llm_enrich", "api_http", f"HTTP {response.status_code}: {response.text[:500]}", attempt=attempt + 1)
+        response.raise_for_status()
+        data = response.json()
+        usage = data.get("usage", {}).get("total_tokens", 0) or 0
+        total_usage += usage
+        record_usage(usage)
+        if quota_before:
+            try:
+                quota_after = fetch_quota(client)
+                guard.record(quota_before, quota_after)
+                quota_before = quota_after
+                guard.check(quota_before)
+            except StopIteration:
+                raise
+            except Exception:
+                pass
+        content = ""
+        try:
+            content = data["choices"][0]["message"]["content"] or ""
+            fields = parse_json_content(content)
+            if not isinstance(fields, dict):
+                raise ValueError("LLM response JSON is not an object")
+            return fields, total_usage
+        except (json.JSONDecodeError, ValueError, KeyError, IndexError, TypeError) as err:
+            last_err = err
+            pos = err.pos if isinstance(err, json.JSONDecodeError) else None
+            log_error("llm_enrich", "json_parse", str(err), raw=raw_excerpt(content, pos), attempt=attempt + 1, exc=err)
+            if attempt < max_attempts - 1:
+                messages.append({"role": "assistant", "content": content or "(empty response)"})
+                messages.append({
+                    "role": "user",
+                    "content": (
+                        f"Your response was not valid JSON ({err}). Return ONLY the complete corrected JSON object "
+                        "with all required keys. Use German quotation marks „…“ for quotes inside text values and "
+                        "never put unescaped ASCII double quotes inside JSON strings."
+                    ),
+                })
+                time.sleep(delay)
+    raise last_err or RuntimeError("LLM call failed without response")
+
+
+def _text(value):
+    return value.strip() if isinstance(value, str) else ""
+
+
+def atomic_write(path, content):
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(content, encoding="utf-8")
+    os.replace(tmp, path)
+
+
+SLUG_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,80}$")
 
 
 def create_arc(arc_id, arc):
     """Create a new arc file from the LLM-provided arc_new object."""
+    if not isinstance(arc, dict) or not SLUG_RE.match(arc_id):
+        raise ValueError(f"invalid arc definition for {arc_id}")
     record = {
-        "id": arc_id, "name": arc["name"], "type": "arc",
+        "id": arc_id, "name": _text(arc.get("name")) or arc_id, "type": "arc",
         "start_date": None, "end_date": None, "article_count": 0,
         "key_entities": [],
-        "description": arc.get("description", ""),
-        "description_de": arc.get("description_de", ""),
+        "description": _text(arc.get("description")),
+        "description_de": _text(arc.get("description_de")),
         "phases": [],
-        "summary": arc.get("summary", ""),
-        "summary_de": arc.get("summary_de", ""),
+        "summary": _text(arc.get("summary")),
+        "summary_de": _text(arc.get("summary_de")),
         "status": "Ongoing",
-        "outcome": arc.get("outcome", ""),
-        "outcome_de": arc.get("outcome_de", ""),
+        "outcome": _text(arc.get("outcome")),
+        "outcome_de": _text(arc.get("outcome_de")),
         "significance": "medium",
     }
     path = ROOT / "Entities" / "Arcs" / f"{arc_id}.md"
-    path.write_text("---\n" + yaml.safe_dump(record, allow_unicode=True, sort_keys=False, width=100) + "---\n", encoding="utf-8")
+    atomic_write(path, "---\n" + yaml.safe_dump(record, allow_unicode=True, sort_keys=False, width=100) + "---\n")
     print(f"NEW ARC {arc_id}")
+    return path
+
+
+def sanitize_locations(raw_locs):
+    result = []
+    for item in raw_locs if isinstance(raw_locs, list) else []:
+        if isinstance(item, dict):
+            item = item.get("name")
+        name = _text(item)
+        if len(name) >= 3 and name not in result:
+            result.append(name)
+    return result
+
+
+def sanitize_entities(raw_entities):
+    result = []
+    for item in raw_entities if isinstance(raw_entities, list) else []:
+        if isinstance(item, str) and item.strip():
+            result.append({"name": item.strip(), "type": "unknown", "role": ""})
+        elif isinstance(item, dict) and _text(item.get("name")):
+            result.append({
+                "name": _text(item["name"]),
+                "type": _text(item.get("type")) or "unknown",
+                "role": _text(item.get("role")),
+            })
+    return result
 
 
 def apply_fields(path, fields):
+    if not isinstance(fields, dict):
+        raise ValueError(f"{path}: LLM response is not a JSON object")
     head, full = frontmatter(path)
     fm = yaml.safe_load(head)
-    new = {k: v for k, v in fields.items() if k in (*REQUIRED_EN, *REQUIRED_DE, "entities", "locations", "arc_id")}
-    if "arc_id" in new and not new["arc_id"]:
-        new["arc_id"] = None
-    if new.get("arc_id") and not (ROOT / "Entities" / "Arcs" / f"{new['arc_id']}.md").exists():
-        arc = fields.get("arc_new")
-        if arc and arc.get("name"):
-            create_arc(new["arc_id"], arc)
-        else:
-            new["arc_id"] = None
+    new = {k: v for k, v in fields.items() if k in (*REQUIRED_EN, *REQUIRED_DE)}
+    new["locations"] = sanitize_locations(fields.get("locations"))
+    new["entities"] = sanitize_entities(fields.get("entities"))
+    topics = fields.get("topics")
+    if isinstance(topics, str):
+        topics = [topics]
+    new["topics"] = [t.strip().lower() for t in topics if isinstance(t, str) and t.strip()][:4] if isinstance(topics, list) else []
+
+    arc_id = fields.get("arc_id")
+    arc_to_create = None
+    if arc_id and isinstance(arc_id, str):
+        if not SLUG_RE.match(arc_id):
+            raise ValueError(f"{path}: invalid arc_id slug {arc_id!r}")
+        arc_file = ROOT / "Entities" / "Arcs" / f"{arc_id}.md"
+        if not arc_file.exists():
+            arc = fields.get("arc_new")
+            if isinstance(arc, dict) and _text(arc.get("name")):
+                arc_to_create = arc
+            else:
+                arc_id = None
+    else:
+        arc_id = None
+    new["arc_id"] = arc_id
     fm.update(new)
-    for key in (*REQUIRED_EN, *REQUIRED_DE):
-        if fm.get(key) in (None, ""):
-            raise ValueError(f"{path}: missing {key}")
+
+    for key in (*REQUIRED_DE, "summary", "player_impact", "modern_impact"):
+        if not isinstance(fm.get(key), str) or not fm[key].strip():
+            raise ValueError(f"{path}: missing or non-string {key}")
+    if not fm.get("topics"):
+        raise ValueError(f"{path}: missing topics")
+
     dumped = yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=100).rstrip("\n")
-    path.write_text("---\n" + dumped + full[full.index("\n---", 3):], encoding="utf-8")
-    # verify the written file parses
-    yaml.safe_load(path.read_text(encoding="utf-8").split("\n---")[0])
+    content = "---\n" + dumped + full[full.index("\n---", 3):]
+    # verify frontmatter parses before touching the real file
+    parsed = yaml.safe_load(content.split("---", 2)[1])
+    if not isinstance(parsed, dict):
+        raise ValueError(f"{path}: serialized frontmatter is not a mapping")
+
+    arc_path = None
+    try:
+        if arc_to_create is not None:
+            arc_path = create_arc(arc_id, arc_to_create)
+        atomic_write(path, content)
+        yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1])
+    except Exception:
+        atomic_write(path, full)
+        if arc_path is not None and arc_path.exists():
+            arc_path.unlink()
+        raise
 
 
 def fetch_quota(client):
@@ -347,50 +516,56 @@ def main():
     arc_ids = [p.stem for p in (ROOT / "Entities" / "Arcs").glob("*.md")]
     done = 0
     processed = []
+    failed = []
     tokens_run = 0
+
+    def save_progress():
+        write_state({
+            "processed": processed, "articles_done": done,
+            "tokens_this_run": tokens_run, "failed": failed,
+        })
+
     with httpx.Client(
         base_url=os.environ.get("KIMI_BASE_URL", "https://api.kimi.ai/coding/v1"),
         headers={"Authorization": f"Bearer {os.environ['KIMI_API_KEY']}"},
         timeout=300,
     ) as client:
         for date, path in candidates:
+            rel = str(path.relative_to(ROOT))
             head, full = frontmatter(path)
-            fm = yaml.safe_load(head)
-            body = full.split("\n---", 1)[1].strip() if "\n---" in full else ""
-            prompt = PROMPT.format(
-                title=fm["title"], date=date,
-                existing={k: fm.get(k) for k in REQUIRED_EN if fm.get(k)},
-                body=body, arcs="\n".join(arc_ids),
-            )
-            for attempt in range(4):
-                try:
-                    fields, usage = call_kimi(client, prompt)
-                    tokens_run += usage
-                    break
-                except StopIteration as stop:
-                    print(str(stop))
-                    print(f"Stopped early: {done} article(s) processed.")
-                    write_state({"processed": processed, "articles_done": done, "tokens_this_run": tokens_run})
-                    return
-                except (RuntimeError, httpx.HTTPError, json.JSONDecodeError) as err:
-                    if attempt == 3:
-                        print(f"SKIP {path.name}: {err}")
-                        fields = None
-                    else:
-                        time.sleep(delay * (2 ** (attempt + 1)))
-            if fields is None:
-                continue
             try:
+                fm = yaml.safe_load(head)
+                body = full.split("\n---", 1)[1].strip() if "\n---" in full else ""
+                prompt = PROMPT.format(
+                    title=fm["title"], date=date,
+                    existing={k: fm.get(k) for k in REQUIRED_EN if fm.get(k)},
+                    body=body, arcs="\n".join(arc_ids),
+                )
+                fields, usage = call_kimi(client, prompt)
+                tokens_run += usage
                 apply_fields(path, fields)
                 done += 1
-                processed.append({"path": str(path.relative_to(ROOT)), "arc_id": fields.get("arc_id")})
-                print(f"OK {path.relative_to(ROOT)}")
-            except (ValueError, yaml.YAMLError) as err:
-                print(f"VALIDATION FAILED {path.name}: {err} - reverting")
-                path.write_text(full, encoding="utf-8")
+                record_failure(rel, False)
+                processed.append({"path": rel, "arc_id": fields.get("arc_id") if isinstance(fields.get("arc_id"), str) else None})
+                print(f"OK {rel}")
+            except StopIteration as stop:
+                print(str(stop))
+                save_progress()
+                print(f"Stopped early: {done} article(s) processed.")
+                return
+            except Exception as err:
+                try:
+                    atomic_write(path, full)
+                except Exception as revert_err:
+                    log_error("llm_enrich", "revert_failed", str(revert_err), path=rel, exc=revert_err)
+                log_error("llm_enrich", "article_failed", str(err), path=rel, exc=err)
+                record_failure(rel, True)
+                failed.append({"path": rel, "error": str(err)[:500]})
+            finally:
+                save_progress()
             time.sleep(delay)
-    print(f"Done: {done}/{len(candidates)} article(s) processed.")
-    write_state({"processed": processed, "articles_done": done, "tokens_this_run": tokens_run})
+    print(f"Done: {done}/{len(candidates)} article(s) processed ({len(failed)} failed).")
+    save_progress()
 
 
 def write_state(state):
@@ -399,7 +574,7 @@ def write_state(state):
     if os.path.exists(state_file):
         existing = json.load(open(state_file))
     existing.update(state)
-    with open(state_file, "w") as fh:
+    with open(state_file, "w", encoding="utf-8") as fh:
         json.dump(existing, fh)
 
 
