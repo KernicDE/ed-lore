@@ -4,7 +4,7 @@ name: Imperial Succession Crisis
 type: arc
 start_date: '3301-03-12'
 end_date: null
-article_count: 33
+article_count: 34
 key_entities:
 - Chancellor Anders Blaine
 - Senator Denton Patreus
@@ -16,14 +16,17 @@ phases:
 - 'Phase 1: Patreus Challenges Blaine (3301-03-12)'
 - 'Phase 2: Blaine Holds the Line (3301-03-14)'
 - An Heir to the Imperial Throne (3304-12-27)
+- Scandal Hits Rochester Family (3304-09-06)
 summary: The crisis surrounding Emperor Hengist Duval's failing health and the power vacuum it created
   among Imperial senators and Chancellor Blaine.
 status: Resolved
-outcome: Arissa Lavigny-Duval reigns as Emperor following Hengist Duval's death, with the succession stabilised.
-  Hengist's nephew Hadrian Duval has since been publicly identified as an heir to the Imperial throne.
+outcome: Arissa Lavigny-Duval rules as Emperor following Hengist Duval’s death, with the succession stabilised.
+  Hengist’s nephew Hadrian Duval has been publicly identified as an heir to the Imperial throne. A scandal
+  affecting the Rochester family has emerged, though its implications for the succession remain unclear.
 significance: medium
-outcome_de: Nach Hengist Duvals Tod regiert Arissa Lavigny-Duval als Kaiserin; die Thronfolge ist stabilisiert.
-  Hengists Neffe Hadrian Duval wurde seither öffentlich als ein Thronerbe vorgestellt.
+outcome_de: Arissa Lavigny-Duval herrscht nach dem Tod Hengist Duvals als Kaiserin, wobei die Thronfolge
+  stabilisiert ist. Hengists Neffe Hadrian Duval wurde öffentlich als Thronerbe identifiziert. Ein Skandal
+  um die Familie Rochester ist aufgekommen, dessen Auswirkungen auf die Thronfolge jedoch unklar bleiben.
 
 ---
 

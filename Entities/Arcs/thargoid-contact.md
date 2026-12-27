@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 193
+article_count: 194
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -24,6 +24,7 @@ phases:
 - Merope Defence Initiative (3305-02-14)
 - Mysteries of the Far God (3304-12-08)
 - Palin Institute Campaign (3304-10-18)
+- Gnosis Stranded (3304-09-07)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -32,17 +33,17 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: Humanity remains at war with the Thargoids. Aegis coordinates research and defence; the Witch
-  Head enclave preserves a human foothold beyond Thargoid space, where Professor Palin now bases himself
-  following the Palin Institute Campaign of 18 October 3304. The Merope Defence Initiative secures Merope.
-  The latest development, "Mysteries of the Far God", extends the crisis into exotheological unrest, adding
-  social uncertainty to central coordination, frontier settlement and regional defence.
-outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoids. Aegis koordiniert Forschung
-  und Verteidigung; die Enklave im Witch Head bewahrt einen menschlichen Stützpunkt jenseits des Thargoid-Raums,
-  wo sich Professor Palin nach der Kampagne des Palin-Instituts vom 18. Oktober 3304 niederließ. Die Merope-Verteidigungsinitiative
-  sichert Merope. Die jüngste Entwicklung „Mysterien des Fernen Gottes“ weitet die Krise auf exotheologische
-  Unruhen aus und fügt zentraler Koordination, Grenzlandbesiedlung und regionaler Verteidigung soziale
-  Unsicherheit hinzu.
+outcome: Humanity remains at war with the Thargoids. Aegis coordinates research and defence; the Merope
+  Defence Initiative secures Merope, and the Witch Head enclave preserves a human foothold beyond Thargoid
+  space, where Professor Palin is based. The stranded Gnosis, with its associated loss of frontier support,
+  compounds these pressures. The ongoing „Mysteries of the Far God“ crisis adds exotheological unrest
+  and social uncertainty to central coordination, settlement and regional defence.
+outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoiden. Aegis koordiniert Forschung
+  und Verteidigung; die Merope Defence Initiative sichert Merope, und die Witch-Head-Enklave bewahrt einen
+  menschlichen Standpunkt jenseits des Thargoidengebiets, in dem Professor Palin stationiert ist. Die
+  Gestrandung der Gnosis und der damit verbundene Verlust vorderer Unterstützung verschärfen diese Belastungen.
+  Die anhaltende Krise „Mysteries of the Far God“ fügt der zentralen Koordination, der Besiedlung und
+  der regionalen Verteidigung exotheologische Unruhen und gesellschaftliche Unsicherheit hinzu.
 significance: high
 
 ---

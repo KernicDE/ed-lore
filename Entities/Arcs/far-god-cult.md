@@ -4,7 +4,7 @@ name: Far God Cult
 type: arc
 start_date: null
 end_date: null
-article_count: 6
+article_count: 9
 key_entities: []
 description: Investigation into the mysterious Far God sect, whose members vanished from known space.
   Abandoned outposts, recovered logs and attacks on their settlements raise questions about their fate
@@ -19,6 +19,9 @@ phases:
 - Bishop’s Congressional Bid Collapses (3304-10-04)
 - Inside the Far God Cult (3304-09-21)
 - Calls to Execute Far God Worshippers (3304-09-13)
+- Week in Review (3304-09-09)
+- Thargoid Sympathiser Arrests Increase (3304-09-08)
+- Far God Campaign Concludes (3304-09-07)
 summary: Dr Alfred Ulyanov studies the vanished Far God worshippers after explorers find abandoned outposts
   in Etain, revealing their flight, suspended animation and the unclear circumstances of the attacks on
   their settlements.
@@ -26,19 +29,18 @@ summary_de: Dr. Alfred Ulyanov untersucht die verschwundenen Far-God-Anhänger, 
   verlassene Außenposten in Etain entdecken. Die Funde offenbaren ihre Flucht, Kälteschlaf und die unklaren
   Umstände der Angriffe auf ihre Siedlungen.
 status: Ongoing
-outcome: The Far God Cult is no longer considered extinct. Official investigation concluded 29 September
-  3304; survivor testimony confirms a remnant survived, contradicting Ulyanov's 28 November 3304 report
-  of abandoned outposts. Its disappearance is now interpreted as concealment or flight. Public calls for
-  the execution of cult worshippers (13 September 3304) underscore ongoing hostility. Related events include
-  the collapse of Bishop's congressional bid (4 October 3304) and insider revelations (21 September 3304).
-  The cult's belief system remains subject to scholarly study.
-outcome_de: Die Kult des Fernen Gottes gilt nicht länger als ausgestorben. Die offizielle Untersuchung
-  wurde am 29. September 3304 abgeschlossen; Überlebendenberichte bestätigen, dass ein Restbestand überlebte,
-  was Ulyanovs Bericht über verlassene Außenposten vom 28. November 3304 widerspricht. Das Verschwinden
-  des Kults gilt nun als Versteckung oder Flucht. Öffentliche Forderungen nach Hinrichtung der Anhänger
-  (13. September 3304) verdeutlichen anhaltende Feindseligkeit. Zugehörige Ereignisse sind der Zusammenbruch
-  von Bishops Kongresskandidatur (4. Oktober 3304) und interne Enthüllungen (21. September 3304). Das
-  Glaubenssystem des Kults bleibt Gegenstand wissenschaftlicher Untersuchung.
+outcome: 'The Far God Cult is no longer considered extinct: an official investigation confirmed a surviving
+  remnant, and its disappearance is interpreted as concealment or flight, contradicting claims of abandoned
+  outposts. Public hostility persists, including calls to execute cult worshippers, while arrests of alleged
+  Thargoid sympathisers have risen following the conclusion of the Far God campaign. The cult’s beliefs
+  remain subject to scholarly study; related political fallout included the collapse of Bishop’s congressional
+  bid.'
+outcome_de: 'Der Far-God-Kult gilt nicht mehr als ausgestorben: Eine offizielle Untersuchung bestätigte
+  das Überleben einer Gruppe, deren Verschwinden nun als Verbergung oder Flucht gedeutet wird; Behauptungen
+  über aufgegebene Außenposten sind damit widerlegt. Die öffentliche Feindseligkeit hält an, auch wegen
+  Aufrufen zur Hinrichtung von Anhängern. Nach Abschluss der Far-God-Kampagne steigt zudem die Zahl der
+  Verhaftungen mutmaßlicher Thargoiden-Sympathisanten. Die Glaubensvorstellungen werden weiterhin wissenschaftlich
+  untersucht; zu den Folgen gehörte das Scheitern von Bishops Kandidatur für den Kongress.'
 significance: medium
 
 ---

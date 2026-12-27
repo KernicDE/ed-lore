@@ -4,7 +4,7 @@ name: Duradrive Expo
 type: arc
 start_date: null
 end_date: null
-article_count: 5
+article_count: 6
 key_entities: []
 description: Herculean Machines and Supratech compete at the Rackham Ultratech Expo with their personal
   computer prototypes, the Duradrive and the Torc. The Duradrive performs flawlessly while the Torc's
@@ -19,21 +19,22 @@ phases:
 - Commodities Appeal Concludes (3304-09-27)
 - Appeal for Computing Commodities (3304-09-20)
 - Investors Abandon Herculean Machines (3304-09-14)
+- Fire Destroys Supratech Facility (3304-09-08)
 summary: Herculean Machines' Duradrive outperforms Supratech's Torc at the Rackham Ultratech Expo, securing
   Zachary Rackham's funding.
 summary_de: Der Duradrive von Herculean Machines übertrifft den Torc von Supratech auf der Rackham-Ultratech-Expo
   und sichert sich Rackhams Finanzierung.
 status: Ongoing
-outcome: Following its victory at the Duradrive Expo on 5 October 3304, Herculean Machines dominates the
-  personal computing market, having recovered from the investor exodus of 14 September and the commodities
-  appeal of 20–27 September through substantial funding and reinforced market leadership. Rival Supratech,
-  which resumed development in late September, suffered lasting reputational damage and remains weakened
-  in the galactic technology sector.
-outcome_de: Nach dem Sieg auf der Duradrive-Expo am 5. Oktober 3304 dominiert Herculean Machines den Markt
-  für Personal Computing. Das Unternehmen erholte sich von der Investorenflucht vom 14. September sowie
-  der Warenaufrufaktion vom 20. bis 27. September dank erheblicher Finanzierung und gefestigter Marktführung.
-  Der Rivale Supratech, der Ende September die Entwicklung wieder aufgenommen hatte, erlitt einen bleibenden
-  Imageschaden und bleibt im galaktischen Technologiesektor geschwächt.
+outcome: Following a fire that destroyed its facility on 8 September 3304, Supratech suffered lasting
+  reputational damage and remains weakened. After a partial recovery from late September, it could not
+  prevent Herculean Machines from winning the Duradrive Expo on 5 October. Herculean Machines now dominates
+  personal computing, having overcome an investor exodus and commodities appeal through substantial funding
+  and reinforced market leadership.
+outcome_de: Nach einem Brand, der am 8. September 3304 eine Supratech-Einrichtung zerstörte, erlitt das
+  Unternehmen anhaltenden Reputationsschaden und blieb geschwächt. Seine Teilerholung Ende September verhinderte
+  nicht den Sieg von Herculean Machines auf der Duradrive Expo am 5. Oktober. Herculean Machines dominiert
+  nun den Markt für Personalcomputer, nachdem es den Anlegerabzug und den Rohstoffaufruf durch erhebliche
+  Mittel und eine gestärkte Marktführerschaft überwunden hat.
 significance: medium
 
 ---
