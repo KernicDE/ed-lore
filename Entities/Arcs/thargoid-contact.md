@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 204
+article_count: 192
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -35,6 +35,41 @@ phases:
 - Aegis Installation Operation Complete (3304-06-29)
 - Thargoids Repelled from Core Systems (3304-06-22)
 - Starports Recover from Thargoid Strikes (3304-06-22)
+- Starport Repair Initiative Concludes (3304-06-08)
+- Starport Repair Initiative Announced (3304-06-01)
+- Anarchy in Socho (3304-05-31)
+- Aegis Hails Eagle Eye Success (3304-06-01)
+- Aegis Responds to Concern over Thargoid Incursions (3304-05-10)
+- Defending the Sim Archive (3304-05-04)
+- Antal’s Pessimism Triggers Backlash (3304-05-04)
+- Pirates vs Thargoids (3304-04-14)
+- Support for Aisling Duval (3304-04-13)
+- Week in Review (3304-04-07)
+- Genesis of the Thargoids (3304-04-07)
+- Privateers Alliance Campaign (3304-04-06)
+- Aisling Duval Criticises Aegis (3304-04-06)
+- Independent Pilots Respond to Thargoid Revelations (3304-04-01)
+- Anti Thargoid Megaships Deployed by Aegis (3304-03-31)
+- Thargoid Sites Go Quiet (3304-03-30)
+- Week in Review (3304-03-31)
+- Aegis Thargoid Report Causes Ripples (3304-03-25)
+- Socho Operation Complete (3304-03-23)
+- Week in Review (3304-03-24)
+- Thargoid Surveillance Continues (3304-03-17)
+- Non Human Signal Sources in Huveang De (3304-03-17)
+- The Purge of Socho (3304-03-16)
+- Week in Review (3304-03-10)
+- Thargoid Surveillance in the Pleiades (3304-03-10)
+- Protecting Colonia (3304-03-02)
+- Week in Review (3304-03-04)
+- Lakon Releases Alliance Chieftain (3304-03-02)
+- Federal Imperial Operation Concludes (3304-03-02)
+- Arming Colonia (3304-03-02)
+- Thargoids Targeting Aegis Laboratories (3304-02-25)
+- Anti Thargoid Operation (3304-02-23)
+- Proactive or Reactive (3304-02-16)
+- Galactic Leaders Renew Appeals for Aid (3304-02-09)
+- Starport Attacks Continue (3304-01-26)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -43,19 +78,19 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: Humanity remains at war with the Thargoids, although their repulsion from the core systems on
-  22 June 3304 and recovering starports have eased immediate pressure. Aegis in Sol coordinates research
-  and defence, supporting operations in the Pleiades, Ebor and Merope, while Professor Palin maintains
-  an external foothold in Witch Head. The stranded Gnosis and limited frontier support continue to strain
-  resources. „Mysteries of the Far God“ fuels exotheological unrest, complicating coordination, settlement
-  and regional defence.
+outcome: Humanity remains at war with the Thargoids, but their repulsion from the core systems on 22 June
+  3304, recovering starports and the concluded repair initiative have eased immediate pressure. Aegis
+  in Sol coordinates research and defence, supporting operations in the Pleiades, Ebor and Merope, while
+  Professor Palin maintains an external foothold in Witch Head. The stranded Gnosis and limited frontier
+  support continue to strain resources. „Mysteries of the Far God“ fuels exotheological unrest, complicating
+  coordination, settlement and regional defence.
 outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoiden, doch deren Vertreibung
-  aus den Kernsystemen am 22. Juni 3304 und die Genesung der Sternenports haben den unmittelbaren Druck
-  gemindert. Aegis in Sol koordiniert Forschung und Verteidigung und unterstützt Einsätze in den Plejaden,
-  Ebor und Merope, während Professor Palin einen externen Stützpunkt im Witch-Head-Sektor unterhält. Die
-  gestrandete Gnosis und die begrenzte Unterstützung der Grenzgebiete belasten weiterhin die Ressourcen.
-  „Mysteries of the Far God“ schürt exotheologische Unruhen und erschwert Koordination, Besiedlung und
-  regionale Verteidigung.
+  aus den Kernsystemen am 22. Juni 3304, die wiederhergestellten Raumhäfen und die abgeschlossene Reparaturinitiative
+  haben den unmittelbaren Druck gemindert. Aegis in Sol koordiniert Forschung und Verteidigung und unterstützt
+  Operationen in den Plejaden, Ebor und Merope, während Professor Palin einen externen Stützpunkt im Witch-Head-Sektor
+  unterhält. Die gestrandete Gnosis und die begrenzte Unterstützung an der Grenze beanspruchen weiterhin
+  die Ressourcen. „Mysteries of the Far God“ schürt exotheologische Unruhen und erschwert Koordination,
+  Besiedlung und regionale Verteidigung.
 significance: high
 
 ---

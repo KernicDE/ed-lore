@@ -4,7 +4,7 @@ name: INRA Exposed
 type: arc
 start_date: '3303-10-12'
 end_date: null
-article_count: 7
+article_count: 4
 key_entities:
 - Intergalactic Naval Reserve Arm
 - Nestor Cartesius
@@ -18,17 +18,21 @@ phases:
 - 'Phase 3: Political Fallout (3303-12-14)'
 - League of Reparation Eliminated (3304-07-28)
 - Major Victories against the League of Reparation (3304-07-06)
+- Senator’s Death Raises Questions about INRA (3304-04-28)
+- Imperial Senator Murdered (3304-04-21)
 summary: The rediscovery of INRA bases and logs revealing covert chemical weapons research, including
   the mycoid fungus tested on living Thargoids, sparking galactic ethical debate.
 status: Resolved
-outcome: INRA’s activities are publicly exposed and condemned by galactic leaders, while the mycoid fungus
-  drives debate over anti-xeno warfare ethics. The League of Reparation, a radical group linked to these
-  revelations, was eliminated in 3304 following major defeats, ending its organized campaign.
+outcome: INRA’s clandestine activities, including the mycoid fungus and anti-xeno warfare, are publicly
+  exposed and condemned by galactic leaders, with renewed scrutiny following an Imperial senator’s murder.
+  Debate over the ethics of biological weapons continues. The League of Reparation, a radical group linked
+  to the revelations, was eliminated in 3304 after major defeats, ending its organized campaign.
 significance: high
-outcome_de: INRAs Aktivitäten sind öffentlich bekannt und werden von galaktischen Führern verurteilt,
-  während der Mykoidpilz Debatten über die Ethik der Anti-Xeno-Kriegsführung prägt. Die Liga der Wiedergutmachung,
-  eine mit diesen Enthüllungen verbundene radikale Gruppierung, wurde nach schweren Niederlagen im Jahr
-  3304 vernichtet, wodurch ihre organisierte Kampagne endete.
+outcome_de: INRAs geheime Aktivitäten, darunter der Mykoidpilz und die Anti-Xeno-Kriegsführung, sind öffentlich
+  enthüllt und von galaktischen Staatsführern verurteilt worden; der Mord an einer imperialen Senatorin
+  verstärkt die Prüfung. Die Debatte über die Ethik biologischer Waffen dauert an. Die „Liga der Reparation“,
+  eine mit den Enthüllungen verbundene radikale Gruppe, wurde nach schweren Niederlagen 3304 ausgeschaltet,
+  wodurch ihre organisierte Kampagne endete.
 
 ---
 

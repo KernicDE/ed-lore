@@ -4,16 +4,13 @@ title: Week in Review
 slug: week_in_review
 date: '3304-05-20'
 source: GitHub
-summary: This week's major stories include the murder of Fleet Admiral Tulimaq Buchanan
-  of the Alliance Council of Admirals by the League of Reparation, linked to his ancestor's
-  role in INRA. Fringe doomsayer cults are rising in the core systems due to Thargoid
-  fears. Scientists in Colonia led by Professor Alexei de la Vega are investigating
-  regional expansion potential. A convoy in the core systems was attacked by pirates,
-  with search-and-rescue teams requesting pilot assistance. The Moritasgus Imperial
-  Corporation successfully completed a commodities appeal in Veroklist.
-player_impact: Pilots can assist the Colonia microresources campaign, the salvage
-  and rescue operation for the attacked convoy, or collect rewards from the Veroklist
-  campaign.
+summary: Fleet Admiral Tulimaq Buchanan of the Alliance Council of Admirals was murdered by the League
+  of Reparation, which linked the killing to his ancestor’s senior role in INRA. Other stories cover the
+  spread of apocalyptic cults, Colonia population research, a pirate attack on a convoy, and the successful
+  Moritasgus Imperial Corporation commodities campaign.
+player_impact: Independent pilots could deliver specialised materials for the Colonia research campaign,
+  help search the convoy debris for survivors, and collect rewards from the completed Veroklist commodities
+  and trader-protection campaign.
 persons:
 - Alexei de la Vega
 - Tulimaq Buchanan
@@ -29,20 +26,15 @@ groups:
 locations:
 - Colonia
 - Veroklist
-- Lave
-- Carnoeck
 topics:
-- alien contact
-- corporate expansion
-- humanitarian
-- investigation
+- terrorism
 - piracy
 - research
-- trade
-- terrorism
-arc_id: thargoid-contact
-modern_impact: Multiple concurrent crises — terrorism, piracy, and xeno-threats —
-  demonstrate the complex security challenges facing the galaxy in 3304.
+- religion
+arc_id: league-of-reparation
+modern_impact: Buchanan’s assassination established the League of Reparation as a significant threat to
+  Alliance leadership and connected contemporary terrorism to INRA’s legacy. The week’s stories also illustrate
+  how Thargoid fears, frontier expansion, piracy, and corporate trade shaped galactic life in 3304.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -55,6 +47,88 @@ related_uuids:
 - bc9e14d5-7cec-5ac2-94ff-97924daba473
 - eafee362-5cd2-5695-92e8-6e36bd423651
 - 726bcfa9-d6e9-5e5b-b168-63c6a950bb7a
+title_de: Wochenrückblick
+summary_de: Flottenadmiral Tulimaq Buchanan aus dem Rat der Admiräle der Allianz wurde von der League
+  of Reparation ermordet, die den Anschlag mit der hohen Position seines Vorfahren in der INRA begründete.
+  Weitere Meldungen betreffen die Ausbreitung apokalyptischer Sekten, Forschungen zur Bevölkerungskapazität
+  von Colonia, einen Piratenangriff auf einen Konvoi und die erfolgreiche Warenkampagne der Moritasgus
+  Imperial Corporation.
+player_impact_de: Unabhängige Piloten konnten spezialisierte Materialien für die Forschungskampagne in
+  Colonia liefern, bei der Suche nach Überlebenden im Trümmerfeld des Konvois helfen und die Belohnungen
+  der bereits abgeschlossenen Waren- und Handelsschutzkampagne in Veroklist abholen.
+modern_impact_de: Die Ermordung Buchanans machte die League of Reparation zu einer bedeutenden Bedrohung
+  für die Führung der Allianz und verknüpfte den zeitgenössischen Terrorismus mit dem Erbe der INRA. Die
+  weiteren Meldungen zeigen, wie Thargoid-Ängste, Expansion in Grenzregionen, Piraterie und Unternehmenshandel
+  das galaktische Leben im Jahr 3304 prägten.
+body_de: 'Hier sind die wichtigsten Meldungen dieser Woche.
+
+
+  Ein Mitglied des Rat der Admiräle, der den Verteidigungsverband der Allianz befehligt, wurde ermordet.
+  Die League of Reparation hat die Verantwortung übernommen. Es wurde bestätigt, dass ein Vorfahre des
+  Opfers, Flottenadmiral Buchanan, ein hoher Kommandeur der INRA war. Außerdem wird vermutet, dass die
+  Attentäter der League von wohlgesinnten Personen in einflussreichen Positionen unterstützt werden.
+
+
+  Inzwischen verkünden zunehmend religiöse Bewegungen in den Kernsystemen, dass die Menschheit kurz vor
+  der Vernichtung stehe. Die Rückkehr der Thargoids hat Dutzende radikaler Gruppen hervorgebracht, und
+  obwohl sich ihre Natur unterscheidet, lautet ihre Botschaft stets dieselbe: Die Apokalypse steht bevor.
+  Die Behörden reagierten darauf, indem sie erneut erklärten, die Thargoid-Bedrohung werde kontrolliert.
+
+
+  Wissenschaftler in Colonia untersuchen das Potenzial der Region, künftig größere Bevölkerungszahlen
+  zu tragen. Professor Alexei de la Vega, der die Forschungsarbeit leitet, veröffentlichte folgende Erklärung:
+  „In den vergangenen Jahren ist die Bevölkerung der Region rasant gewachsen. Daher hat es Priorität zu
+  untersuchen, wie Colonia noch mehr Menschen ernähren könnte und welche Infrastruktur dafür erforderlich
+  wäre. Für diese Forschung benötigen wir eine Reihe spezialisierter Materialien, für die wir bereit sind,
+  üppig zu zahlen.“
+
+
+  Weiteren Nachrichten zufolge wurde ein Konvoi, der sich durch die Kernsysteme bewegte, von einer Piratengruppe
+  angegriffen. Die örtlichen Behörden bitten um Unterstützung bei der Suche nach Überlebenden. Such- und
+  Rettungsteams wurden ausgeschickt, doch die Menge an Trümmern ist erheblich, weshalb unabhängige Piloten
+  in der Region aufgefordert werden, ihre Unterstützung anzubieten.
+
+
+  Schließlich gab ein Sprecher der Moritasgus Imperial Corporation bekannt, dass ihre Warenaufruf von
+  der galaktischen Gemeinschaft enthusiastisch aufgenommen wurde. Hunderte Piloten unterstützten die Initiative,
+  indem sie Waren nach Vaucouleurs Vision lieferten und Händler im Veroklist-System schützten.
+
+
+  Und das waren die wichtigsten Meldungen dieser Woche.'
+entities:
+- name: Tulimaq Buchanan
+  type: person
+  role: Murdered Fleet Admiral of the Alliance Council of Admirals
+- name: Council of Admirals
+  type: faction
+  role: Alliance body commanding the Alliance Defence Force
+- name: Alliance Defence Force
+  type: faction
+  role: Alliance military force commanded by the Council of Admirals
+- name: League of Reparation
+  type: faction
+  role: Organisation claiming responsibility for Buchanan’s murder
+- name: INRA
+  type: faction
+  role: Organisation in which Buchanan’s ancestor served as a senior commander
+- name: Thargoids
+  type: faction
+  role: Alien species whose return fuels apocalyptic movements
+- name: Alexei de la Vega
+  type: person
+  role: Professor leading research into Colonia’s future capacity
+- name: Colonia
+  type: system
+  role: Region investigated for its capacity to support larger populations
+- name: Moritasgus Imperial Corporation
+  type: faction
+  role: Corporation whose commodities appeal succeeded
+- name: Vaucouleurs Vision
+  type: station
+  role: Station receiving commodities from supporting pilots
+- name: Veroklist
+  type: system
+  role: System where traders were protected during the campaign
 ---
 
 

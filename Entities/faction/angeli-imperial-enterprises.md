@@ -11,12 +11,19 @@ related_entities:
 - potagos-port
 - blido-piru
 - kanai-enterprise
-bio: 'Angeli Imperial Enterprises is a corporation active in Elite Dangerous lore
-  from 3303-12-15 to 3304-04-29. Frequently associated with Wangal, Nelder City, Potagos
-  Port. Key activities include: This week''s major stories include the murder of Imperial
-  Senator Nestor Cartesius at his home on Capitol, with a note reading ''For Jameson''
-  left at...; This week''s major stories include Simguru Pranav Antal addressing the
-  possibility of humanity losing the Thargoid conflict and proposing the Sim-Ar...'
+bio: 'Angeli Imperial Enterprises is a corporation active in Elite Dangerous lore from 3303-12-15 to 3304-04-29.
+  Frequently associated with Wangal, Nelder City, Potagos Port. Key activities include: This week''s major
+  stories include the murder of Imperial Senator Nestor Cartesius at his home on Capitol, with a note
+  reading ''For Jameson'' left at...; This week''s major stories include Simguru Pranav Antal addressing
+  the possibility of humanity losing the Thargoid conflict and proposing the Sim-Ar...'
+bio_de: 'Angeli Imperial Enterprises ist ein Unternehmen, das in der Hintergrundgeschichte von Elite Dangerous
+  vom 15.12.3303 bis zum 29.04.3304 aktiv war. Häufig assoziiert mit Wangal, Nelder City und Potagos Port.
+  Zu den wichtigsten Aktivitäten gehören: Die wichtigsten Meldungen dieser Woche beinhalten den Mord am
+  imperialen Senator Nestor Cartesius in seinem Wohnhaus auf Capitol; an der Stelle wurde eine Notiz mit
+  dem Wortlaut „Für Jameson“ hinterlassen ...; Die wichtigsten Meldungen dieser Woche beinhalten Simguru
+  Pranav Antal, der sich mit der Möglichkeit auseinandersetzt, dass die Menschheit den Thargoidenkonflikt
+  verlieren könnte, und die Sim-Ar ... vorschlägt.'
+
 ---
 
 

@@ -4,13 +4,11 @@ title: Angeli Imperial Enterprises Campaign Concludes
 slug: angeli_imperial_enterprises_campaign_concludes
 date: '3304-02-02'
 source: GitHub
-summary: Angeli Imperial Enterprises has announced the successful conclusion of its
-  construction initiative for DaMorg's Bar and BBQ in the Wangal system. A massive
-  influx of deliveries to Nelder City enabled the project. Spokesperson Patrician
-  Mitchell praised participating pilots and recommended several wines and beers from
-  the establishment.
-player_impact: Pilots who contributed can collect their rewards from Nelder City in
-  the Wangal system.
+summary: Angeli Imperial Enterprises has announced the successful conclusion of its campaign for construction
+  and outfitting materials for DaMorg's Bar and BBQ. Numerous deliveries by independent pilots to Nelder
+  City in the Wangal system made the project's completion possible, and participants can now collect their
+  rewards.
+player_impact: Contributing pilots can collect their rewards from Nelder City in the Wangal system.
 persons:
 - Patrician Mitchell
 groups:
@@ -20,9 +18,11 @@ locations:
 - Nelder City
 topics:
 - construction
-- war
-modern_impact: Community-funded orbital restaurants like DaMorg's Bar and BBQ add
-  character and civilian amenities to the galactic landscape.
+- community-goal
+- trade
+- imperial
+modern_impact: Community-funded civilian projects such as DaMorg's Bar and BBQ illustrate how independent
+  pilots shaped local amenities and commercial life beyond military conflicts.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -32,6 +32,46 @@ related_uuids:
 - 84d3a9a4-3dc8-53de-aa03-4d666e7ebbd4
 - 9d10ca9c-cd1e-5d54-bf0d-c028955c72ed
 - 2845468d-605a-5425-83a5-3e636c260fde
+title_de: Kampagne von Angeli Imperial Enterprises abgeschlossen
+summary_de: Angeli Imperial Enterprises hat den erfolgreichen Abschluss ihrer Kampagne für Bau- und Ausrüstungsmaterial
+  angekündigt. Zahlreiche Lieferungen unabhängiger Piloten an Nelder City im System Wangal ermöglichten
+  die Fertigstellung des Projekts; die Teilnehmer können ihre Belohnungen nun abholen.
+player_impact_de: Piloten, die zur Initiative beigetragen haben, können ihre Belohnungen in Nelder City
+  im System Wangal abholen.
+modern_impact_de: Von der Community finanzierte zivile Projekte wie DaMorg's Bar and BBQ zeigen, wie unabhängige
+  Piloten zur lokalen Infrastruktur und zum Geschäftsleben jenseits militärischer Konflikte beitrugen.
+body_de: 'Angeli Imperial Enterprises hat bekannt gegeben, dass ihr Aufruf zu Bau- und Ausrüstungsmaterial
+  von der galaktischen Gemeinschaft begeistert aufgenommen wurde. Dies führte zu einem enormen Andrang
+  von Lieferungen nach Nelder City, der Basis der Organisation.
+
+
+  Patrician Mitchell, Sprecher von Angeli Imperial Enterprises, veröffentlichte die folgende Erklärung:
+
+
+  „Dank der Bemühungen der unabhängigen Piloten der Galaxis wird DaMorg''s Bar and BBQ in Kürze seinen
+  Geschäftsbetrieb aufnehmen. Ich kann persönlich den Mortisagus Merlot, den Hazara Stout, den Senor Ping
+  Pinot und den Crighton Cabernet empfehlen.“
+
+
+  Piloten, die zu dieser Initiative beigetragen haben, können ihre Belohnungen nun in Nelder City im System
+  Wangal abholen.'
+entities:
+- name: Angeli Imperial Enterprises
+  type: faction
+  role: Organisation behind the construction campaign
+- name: DaMorg's Bar and BBQ
+  type: station
+  role: Establishment supplied through the construction initiative
+- name: Patrician Mitchell
+  type: person
+  role: Spokesperson for Angeli Imperial Enterprises
+- name: Nelder City
+  type: station
+  role: Base of operations and reward collection point
+- name: Wangal
+  type: system
+  role: Star system containing Nelder City
+arc_id: null
 ---
 
 

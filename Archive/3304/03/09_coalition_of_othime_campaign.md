@@ -4,13 +4,13 @@ title: Coalition of Othime Campaign
 slug: coalition_of_othime_campaign
 date: '3304-03-09'
 source: GitHub
-summary: The Coalition of Othime has announced plans to develop refinery facilities
-  in the Othime system by constructing a new asteroid base. The base will support
-  large ships such as the Anaconda and Imperial Cutter, allowing Othime to compete
-  with other refineries in the sector. The organisation has placed orders for commodities
-  and kill orders on wanted ships to protect traders.
-player_impact: Pilots can deliver commodities to support the asteroid base construction
-  and earn rewards. Kill orders on wanted ships are also available.
+summary: The Coalition of Othime plans to construct a new asteroid base to expand the system's refinery
+  facilities and accommodate large cargo ships such as the Anaconda and Imperial Cutter. To supply the
+  project and protect contributors, it has issued an open commodity order and kill orders against ships
+  on its wanted list.
+player_impact: Independent pilots can deliver requested commodities for the construction campaign and
+  earn rewards. They can also pursue wanted ships covered by the faction's kill orders, helping protect
+  traders involved in the initiative.
 persons: []
 groups:
 - Coalition of Othime
@@ -19,13 +19,61 @@ locations:
 topics:
 - construction
 - trade
-modern_impact: The Othime asteroid base expansion demonstrates how local factions
-  invest in infrastructure to compete in regional commodity markets.
+- bounty-hunting
+modern_impact: The campaign illustrates how local factions used infrastructure projects and Community
+  Goals to expand economic capacity and compete for trade revenue, while linking industrial development
+  to security operations.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 665cbf33-b7d1-5180-b6b1-add9b94ca81c
 - d34ef1b2-8a49-5082-acb9-4dd4b13b10e4
+title_de: Kampagne der Coalition of Othime
+summary_de: Die Coalition of Othime plant den Bau einer neuen Asteroidenbasis, um die Raffineriekapazitäten
+  des Systems auszubauen und große Raumschiffe wie die Anaconda und die Imperial Cutter bedienen zu können.
+  Zur Versorgung des Projekts und zum Schutz der Beteiligten hat sie eine offene Rohstoffbestellung sowie
+  Kopfgeldaufträge gegen Schiffe auf ihrer Fahndungsliste ausgegeben.
+player_impact_de: Unabhängige Piloten können die benötigten Rohstoffe für die Baukampagne liefern und
+  Belohnungen verdienen. Zudem können sie Schiffe aufspüren und vernichten, für die die Fraktion Kopfgeld
+  ausgesetzt hat, und so die Händler schützen, die an der Initiative beteiligt sind.
+modern_impact_de: Die Kampagne zeigt, wie lokale Fraktionen Infrastrukturprojekte und Community-Goals
+  nutzten, um ihre wirtschaftliche Kapazität zu vergrößern und im Wettbewerb um Handelserlöse voranzukommen.
+  Dabei wurde die industrielle Entwicklung eng mit Sicherheitsmaßnahmen verbunden.
+body_de: 'Die Coalition of Othime hat Pläne für die Entwicklung von Raffinerieeinrichtungen in ihrem Heimatsystem
+  durch den Bau einer neuen Asteroidenbasis bekannt gegeben.
+
+
+  Ein Sprecher der Coalition erklärte:
+
+
+  „Othime ist stark auf seine Raffinerien angewiesen, doch diese sind auf kleine und mittlere Frachtschiffe
+  beschränkt, was den Umsatz begrenzt, den wir erzielen können. Eine neue Asteroidenbasis würde es uns
+  ermöglichen, große Schiffe wie die Anaconda und die Imperial Cutter zu bedienen, und uns in die Lage
+  versetzen, mit anderen Raffinerien im Sektor zu konkurrieren.“
+
+
+  Die Organisation hat eine offene Bestellung für verschiedene Rohstoffe aufgegeben und Kopfgeldaufträge
+  gegen alle Schiffe auf ihrer Fahndungsliste ausgesetzt, um sicherzustellen, dass jene, die Material
+  für die Kampagne liefern, dies gefahrlos tun können. Piloten, die zur Initiative beitragen, werden großzügig
+  belohnt.
+
+
+  Die Kampagne beginnt am 8. März 3304 und läuft eine Woche lang. Sollte das endgültige Ziel früher als
+  geplant erreicht werden, endet die Kampagne sofort.'
+entities:
+- name: Coalition of Othime
+  type: faction
+  role: Organisation funding and promoting the construction of the new asteroid base
+- name: Othime
+  type: system
+  role: Home system of the Coalition and location of the planned refinery expansion
+- name: Anaconda
+  type: technology
+  role: Large ship that the new base would be able to support
+- name: Imperial Cutter
+  type: technology
+  role: Large ship that the new base would be able to support
+arc_id: null
 ---
 
 

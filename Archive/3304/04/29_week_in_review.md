@@ -4,14 +4,13 @@ title: Week in Review
 slug: week_in_review
 date: '3304-04-29'
 source: GitHub
-summary: This week's major stories include Simguru Pranav Antal addressing the possibility
-  of humanity losing the Thargoid conflict and proposing the Sim-Archive as a means
-  of preservation. The murder of Senator Nestor Cartesius has led to widespread speculation
-  connecting it to the INRA and Commander Jameson's legacy. The Vadimo Patrons of
-  Law announced an elaborate soirée in Vadimo. Angeli Imperial Enterprises successfully
-  completed its campaign to build a Bowman-class science vessel.
-player_impact: Pilots who supported the Angeli Imperial Enterprises campaign can collect
-  rewards from Kanai Enterprise in Blido Piru.
+summary: This week's major stories include Simguru Pranav Antal addressing the possibility of humanity
+  losing the Thargoid conflict and proposing the Sim-Archive as a means of preservation. The murder of
+  Senator Nestor Cartesius has fuelled speculation linking it to the INRA and John Jameson's legacy, while
+  the Vadimo Patrons of Law announced a soirée in response to the crisis. Angeli Imperial Enterprises
+  also completed its campaign to build a Bowman-class science vessel.
+player_impact: Pilots who supported the Angeli Imperial Enterprises campaign can collect rewards from
+  Kanai Enterprise in Blido Piru.
 persons:
 - Nestor Cartesius
 - Pranav Antal
@@ -25,18 +24,14 @@ groups:
 locations:
 - Vadimo
 - Blido Piru
-- Kanai Enterprise
 topics:
 - alien contact
-- construction
 - crime
-- safety
-- trade
-- war
-arc_id: thargoid-contact
-modern_impact: The convergence of Thargoid fears, historical INRA revelations, and
-  community celebrations illustrates the multifaceted social response to the ongoing
-  conflict.
+- construction
+- community
+arc_id: null
+modern_impact: The convergence of Thargoid fears, historical INRA revelations, and community celebrations
+  illustrates the multifaceted social response to the ongoing conflict.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -48,6 +43,84 @@ related_uuids:
 - 546fef3e-8f58-58a7-ad5f-5c7bae7f1045
 - a0e282a1-8ae9-595d-bc62-83eea75ed16f
 - d20c7f2c-2229-5299-9a85-fd34ea293dbf
+title_de: Wochenrückblick
+summary_de: Zu den wichtigsten Meldungen dieser Woche gehören Simguru Pranav Antals Stellungnahme zur
+  möglichen Niederlage der Menschheit im Thargoid-Konflikt und sein Vorschlag, das Sim-Archiv als Mittel
+  zur Bewahrung einzusetzen. Der Mord an Senator Nestor Cartesius hat Spekulationen über Verbindungen
+  zur INRA und zum Vermächtnis von Commander Jameson ausgelöst. Die Vadimo Patrons of Law kündigten eine
+  aufwendige Soirée im System Vadimo an. Angeli Imperial Enterprises schloss außerdem erfolgreich seine
+  Kampagne zum Bau eines Wissenschaftsschiffs der Bowman-Klasse ab.
+player_impact_de: Piloten, die die Kampagne von Angeli Imperial Enterprises unterstützt haben, können
+  ihre Belohnungen bei Kanai Enterprise in Blido Piru abholen.
+modern_impact_de: Das Zusammentreffen von Thargoid-Ängsten, historischen Enthüllungen über die INRA und
+  gemeinschaftlichen Feierlichkeiten veranschaulicht die vielfältigen gesellschaftlichen Reaktionen auf
+  den anhaltenden Konflikt.
+body_de: 'Hier sind die wichtigsten Meldungen dieser Woche.
+
+
+  Simguru Pranav Antal, der Anführer von Utopia, hat sich zu der Möglichkeit geäußert, dass die Menschheit
+  den Konflikt gegen die Thargoids verlieren könnte. In einer öffentlichen Erklärung deutete er an, dass
+  das Sim-Archiv – ein digitales Verzeichnis menschlicher Erinnerungen – der Schlüssel zum Überleben der
+  Menschheit sein könnte, sollten die Thargoids die menschliche Spezies überwältigen.
+
+
+  Unterdessen hat der Mord am imperialen Senator Nestor Cartesius weitreichende Spekulationen in der Öffentlichkeit
+  ausgelöst. Ein Kommentator vermutete, der Täter sei „motiviert durch die Entdeckung von John Jamesons
+  Schiff und die Logbücher, die beweisen, dass er von der INRA manipuliert und geopfert wurde“. Ein Angehöriger
+  des Imperial Internal Security Service bestätigte, dass die Organisation forensische Spuren vom Tatort
+  verfolge.
+
+
+  In anderen Nachrichten haben die Vadimo Patrons of Law Pläne angekündigt, im System Vadimo eine aufwendige
+  Soirée auszurichten. Eine Sprecherin der Organisation sagte: „Wir haben aggressive Aliens vor der Haustür,
+  und niemand scheint so recht zu wissen, was dagegen zu tun ist. Also dachten wir uns – warum nicht einfach
+  eine große Party schmeißen?“
+
+
+  Schließlich gab Angeli Imperial Enterprises bekannt, dass seine Kampagne zum Bau eines Wissenschaftsschiffs
+  der Bowman-Klasse von der galaktischen Gemeinschaft enthusiastisch aufgenommen wurde. Zahlreiche Piloten
+  unterstützten die Initiative, indem sie Güter zu Kanai Enterprise lieferten und Agitatoren in Blido
+  Piru beseitigten, wodurch sie die Sicherheit der Händler gewährleisteten.
+
+
+  Und das waren die wichtigsten Meldungen dieser Woche.'
+entities:
+- name: Pranav Antal
+  type: person
+  role: Simguru and leader of Utopia
+- name: Utopia
+  type: faction
+  role: Group led by Pranav Antal
+- name: Sim-Archive
+  type: technology
+  role: Digital repository of human memories proposed as a means of preservation
+- name: Nestor Cartesius
+  type: person
+  role: Imperial senator whose murder prompted widespread speculation
+- name: John Jameson
+  type: person
+  role: Historical figure referenced in speculation about the murder
+- name: INRA
+  type: faction
+  role: Organisation alleged to have manipulated and sacrificed John Jameson
+- name: Imperial Internal Security Service
+  type: faction
+  role: Organisation investigating the murder through forensic leads
+- name: Vadimo Patrons of Law
+  type: faction
+  role: Organisation hosting a soirée in the Vadimo system
+- name: Angeli Imperial Enterprises
+  type: faction
+  role: Organisation behind the Bowman-class science vessel campaign
+- name: Kanai Enterprise
+  type: station
+  role: Station where campaign supporters can collect rewards
+- name: Vadimo
+  type: system
+  role: System where the planned soirée will take place
+- name: Blido Piru
+  type: system
+  role: System where commodities were delivered and agitators eliminated
 ---
 
 

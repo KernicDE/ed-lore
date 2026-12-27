@@ -4,15 +4,15 @@ title: Fresh Knowledge From New Guardian Sites
 slug: fresh_knowledge_from_new_guardian_sites
 date: '3304-03-11'
 source: GitHub
-summary: Following the discovery of new Guardian sites, engineer Ram Tah is seeking
-  help to learn more about the Guardians. He has developed a decryption algorithm
-  for Guardian codices, available at stations in the Meene system except Felice Dock.
-  Pilots need Guardian artefacts to access the data, which can be found at Guardian
-  sites defended by drones. Ram Tah will reimburse pilots who return with complete
-  series of Guardian logs.
-player_impact: Pilots can obtain Ram Tah's decryption algorithm from stations in the
-  Meene system, collect Guardian artefacts from Guardian sites, and return with complete
-  Guardian log series for reimbursement.
+summary: Nach der Entdeckung neuer Guardian-Standorte bittet Ingenieur Ram Tah die galaktische Gemeinschaft
+  um Unterstützung bei der Erforschung der untergegangenen Zivilisation. Er hat einen Entschlüsselungsalgorithmus
+  für Guardian-Kodizes entwickelt, der an Stationen im Meene-System mit Ausnahme von Felice Dock erhältlich
+  ist. Piloten benötigen Guardian-Artefakte für den Zugang zu den Daten und können für vollständige Serien
+  von Guardian-Protokollen eine Entschädigung erhalten.
+player_impact: Piloten können Ram Tahs Entschlüsselungsalgorithmus an Stationen im Meene-System außer
+  Felice Dock erhalten, mit Guardian-Artefakten von den durch Drohnen verteidigten Guardian-Standorten
+  die dortigen Kodizes entschlüsseln und vollständige Serien von Guardian-Protokollen zur Entschädigung
+  nach Meene zurückbringen.
 persons:
 - Ram Tah
 groups:
@@ -21,17 +21,67 @@ locations:
 - Meene
 - Felice Dock
 topics:
-- engineering
-- war
 - xenoarchaeology
+- engineering
+- guardians
 arc_id: guardian-ancients
-modern_impact: Guardian site research expands scientific understanding of ancient
-  alien civilisations and their technology.
+modern_impact: Die Erforschung der Guardian-Standorte vertieft die Kenntnisse über eine untergegangene
+  Außerirdischenzivilisation, deren Protokolle, Artefakte und Technologien auch später für unabhängige
+  Piloten und die xenoarchäologische Forschung von Bedeutung bleiben.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 6d0a0c79-d245-5515-87d8-aa120c2dce84
 - 89fa155d-ed55-5c47-b667-e01b4652130c
+title_de: Frisches Wissen von neuen Guardian-Standorten
+summary_de: Nach der Entdeckung neuer Guardian-Standorte bittet Ingenieur Ram Tah die galaktische Gemeinschaft
+  um Unterstützung bei der Erforschung der untergegangenen Zivilisation. Er hat einen Entschlüsselungsalgorithmus
+  für Guardian-Kodizes entwickelt, der an Stationen im Meene-System mit Ausnahme von Felice Dock erhältlich
+  ist. Piloten benötigen Guardian-Artefakte für den Zugang zu den Daten und können für vollständige Serien
+  von Guardian-Protokollen eine Entschädigung erhalten.
+player_impact_de: Piloten können Ram Tahs Entschlüsselungsalgorithmus an Stationen im Meene-System außer
+  Felice Dock erhalten, mit Guardian-Artefakten von den durch Drohnen verteidigten Guardian-Standorten
+  die dortigen Kodizes entschlüsseln und vollständige Serien von Guardian-Protokollen zur Entschädigung
+  nach Meene zurückbringen.
+modern_impact_de: Die Erforschung der Guardian-Standorte vertieft die Kenntnisse über eine untergegangene
+  Außerirdischenzivilisation, deren Protokolle, Artefakte und Technologien auch später für unabhängige
+  Piloten und die xenoarchäologische Forschung von Bedeutung bleiben.
+body_de: 'Nach der jüngsten Entdeckung neuer Guardian-Standorte bittet der Ingenieur Ram Tah die galaktische
+  Gemeinschaft um Hilfe, um mehr über die längst untergegangene Zivilisation zu erfahren.
+
+
+  Weitere Einzelheiten erläuterte er in seiner neuesten Ankündigung:
+
+
+  „Ich habe einen Entschlüsselungsalgorithmus entwickelt, der die Kodizes an den Guardian-Standorten übersetzen
+  wird. Allerdings werden Piloten daran erinnert, dass der Zugriff auf Guardian-Daten nur möglich ist,
+  wenn sie eines ihrer Artefakte besitzen.“
+
+
+  Piloten können Ram Tahs Entschlüsselungsalgorithmus an jeder Station im Meene-System mit Ausnahme von
+  Felice Dock erhalten. Die von Ram Tah erwähnten Artefakte finden sich an Guardian-Standorten. Kommandanten
+  wird gewarnt, auf der Hut zu sein, da die Standorte durch Guardian-Drohnen verteidigt werden könnten.
+
+
+  Ram Tah erklärte außerdem: „Ich werde jeden Piloten mehr als gern entschädigen, der erfolgreich mit
+  einer vollständigen Serie von Guardian-Protokollen in das Meene-System zurückkehrt. Es gibt noch so
+  viel mehr, das wir über die Guardians und ihre Geschichte entdecken können, und dies könnte ein bedeutender
+  Wendepunkt für unser Verständnis sein.“'
+entities:
+- name: Ram Tah
+  type: person
+  role: Ingenieur, der die galaktische Gemeinschaft um Hilfe bei der Erforschung der Guardians bittet
+    und eine Entschädigung für vollständige Protokollserien anbietet
+- name: Meene
+  type: system
+  role: System, in dem Ram Tahs Entschlüsselungsalgorithmus erhältlich ist und Protokollserien zurückgebracht
+    werden sollen
+- name: Felice Dock
+  type: station
+  role: Station im Meene-System, an der der Entschlüsselungsalgorithmus nicht erhältlich ist
+- name: Entschlüsselungsalgorithmus
+  type: technology
+  role: Von Ram Tah entwickeltes Verfahren zum Übersetzen der Kodizes an Guardian-Standorten
 ---
 
 

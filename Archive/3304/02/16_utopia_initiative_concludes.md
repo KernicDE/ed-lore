@@ -4,24 +4,23 @@ title: Utopia Initiative Concludes
 slug: utopia_initiative_concludes
 date: '3304-02-16'
 source: GitHub
-summary: The Utopia enclave has announced the successful conclusion of its Sim-Archive
-  maintenance campaign. A huge influx of deliveries to Chargaff Orbital will be used
-  for essential maintenance. Pranav Antal thanked supporters and expressed hope that
-  digitizing human consciousness might one day transcend physical existence.
-player_impact: Pilots who contributed can collect their rewards from Chargaff Orbital
-  in the Airman Di system.
+summary: The Utopia enclave announced the successful conclusion of its Sim-Archive maintenance campaign
+  after widespread community support and heavy deliveries to Chargaff Orbital. Pranav Antal thanked contributors
+  and expressed hope that digitising human consciousness could one day transcend physical existence.
+player_impact: Pilots who contributed can collect their rewards from Chargaff Orbital in the Airman Di
+  system.
 persons:
 - Pranav Antal
 groups:
 - Utopia
 locations:
 - Airman Di
-- Chargaff Orbital
 topics:
 - trade
-- war
-modern_impact: Utopia's Sim-Archive maintenance ensures the preservation of digitized
-  human memories for at least another century.
+- community-goal
+modern_impact: The maintenance secures the preservation of digitised human memories in the Sim-Archive
+  for at least another century, while reinforcing Utopia's longer-term ambition of transcending physical
+  existence through consciousness digitisation.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -30,6 +29,51 @@ related_uuids:
 - a67e8033-1128-5103-9440-e2ef7609ac4c
 - 7df21833-aa87-5941-92ce-9de1d458f258
 - dfe24bf3-2734-565d-ac46-d128aa41c570
+title_de: Utopie-Initiative abgeschlossen
+summary_de: Die Enklave Utopia hat den erfolgreichen Abschluss ihrer Instandhaltungskampagne für das Sim-Archiv
+  bekannt gegeben, nachdem die Gemeinschaft der Galaxie breite Unterstützung gezeigt und umfangreiche
+  Lieferungen an Chargaff Orbital geliefert hatte. Pranav Antal dankte den Unterstützern und äußerte die
+  Hoffnung, dass die Digitalisierung des menschlichen Bewusstseins eines Tages die Überwindung des physischen
+  Daseins ermöglichen könnte.
+player_impact_de: Piloten, die zur Initiative beigetragen haben, können ihre Belohnungen an Chargaff Orbital
+  im System Airman Di abholen.
+modern_impact_de: Die Instandhaltung gewährleistet, dass die im Sim-Archiv aufbewahrten digitalisierten
+  menschlichen Erinnerungen für mindestens weitere hundert Jahre erhalten bleiben. Zugleich verdeutlicht
+  sie Utopias langfristiges Bestreben, das Bewusstsein zu digitalisieren und das physische Dasein zu überwinden.
+body_de: 'Ein Sprecher der Enklave Utopia hat bekannt gegeben, dass ihre Kampagne die volle Unterstützung
+  der galaktischen Gemeinschaft erhalten hat, was zu einem enormen Zustrom von Lieferungen an Chargaff
+  Orbital geführt hat. Die Waren werden zur Durchführung wichtiger Instandhaltungsarbeiten am Sim-Archiv
+  verwendet, einem Archiv digitalisierter Erinnerungen.
+
+
+  Als sich die Kampagne ihrem Ende näherte, gab Pranav Antal folgende Erklärung ab:
+
+
+  „Unser Dank gilt allen, die diese Kampagne unterstützt haben, die uns dabei helfen wird, das Sim-Archiv
+  für mindestens weitere hundert Jahre zu bewahren. Doch obwohl das Archiv von einzigartiger Bedeutung
+  ist, stellt es nicht die Grenze unserer Bestrebungen dar. Ich hoffe, dass wir eines Tages in der Lage
+  sein werden, das menschliche Bewusstsein zu digitalisieren und so unser physisches Selbst zu überwinden.“
+
+
+  Piloten, die zur Initiative beigetragen haben, können ihre Belohnungen nun an Chargaff Orbital im System
+  Airman Di abholen.'
+entities:
+- name: Utopia
+  type: faction
+  role: Enclave conducting the Sim-Archive maintenance campaign
+- name: Pranav Antal
+  type: person
+  role: Utopia leader who thanked campaign supporters
+- name: Sim-Archive
+  type: technology
+  role: Repository of digitised memories maintained by the campaign
+- name: Chargaff Orbital
+  type: station
+  role: Station receiving deliveries and distributing rewards
+- name: Airman Di
+  type: system
+  role: Star system containing Chargaff Orbital
+arc_id: null
 ---
 
 

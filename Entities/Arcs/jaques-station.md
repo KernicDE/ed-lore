@@ -25,17 +25,17 @@ summary_de: Die epische Reise der Jaques Station, einer mobilen Orbis-Sternensta
   in den Tiefraum katapultiert wurde und später geborgen wurde – und zum Symbol menschlicher Widerstandskraft
   wurde.
 status: Resolved
-outcome: Jaques Station, located in the Colonia region, is fully established as a megamarket with outfitting
-  and services. Its rescue in 3304 initiated the Colonia Connection highway and regional colonization.
-  The tenth-anniversary celebrations concluded on 3312-08-20 after supply initiatives and festivals, with
-  Colonia receiving a partial overall success and boosted regional markets. Six commemorative tourist
-  beacons now mark locations in Colonia, Carcosa, Einheriar, Tir, Luchtaine and Blua Eaec WW-E c14-1293.
-outcome_de: Jaques Station in der Region Colonia ist vollständig als Megamarkt mit Ausrüstung und Dienstleistungen
-  etabliert. Seine Rettung im Jahr 3304 leitete die Autobahn Colonia Connection und die Besiedlung der
-  Region ein. Die Feierlichkeiten zum zehnten Jahrestag endeten am 20.08.3312 nach Versorgungsinitiativen
-  und Festivals; die Versorgungsaktion gilt insgesamt als Teilerfolg, stärkte jedoch die regionalen Märkte.
-  Sechs Gedenk-Touristenbaken befinden sich nun in Colonia, Carcosa, Einheriar, Tir, Luchtaine und Blua
-  Eaec WW-E c14-1293.
+outcome: Jaques Station in the Colonia region is a fully established megamarket offering outfitting and
+  services. Its rescue in 3304 initiated the Colonia Connection and regional colonization; the Colonia
+  Initiative formally concluded on 3304-03-09. Tenth-anniversary celebrations ended on 20 August 3312
+  with partial overall success and stronger regional markets. Six commemorative tourist beacons mark sites
+  in Colonia, Carcosa, Einheriar, Tir, Luchtaine and Blua Eaec WW-E c14-1293.
+outcome_de: Die Jaques Station in der Region Colonia ist ein vollständig etablierter Megamarkt mit Ausrüstung
+  und Dienstleistungen. Ihre Rettung im Jahr 3304 leitete die Colonia Connection und die regionale Besiedlung
+  ein; die Colonia-Initiative wurde offiziell am 9. März 3304 abgeschlossen. Die zehnjährigen Jubiläumsfeierlichkeiten
+  endeten am 20. August 3312 mit einem teilweise erfolgreichen Gesamtergebnis und gestärkten regionalen
+  Märkten. Sechs Gedenk-Touristenfeuer markieren Orte in Colonia, Carcosa, Einheriar, Tir, Luchtaine und
+  Blua Eaec WW-E c14-1293.
 phases:
 - 'Phase 1: The Disappearance (3302-05-05)'
 - 'Phase 2: Rediscovery (3302-06-28)'
@@ -46,7 +46,8 @@ phases:
 - 'Phase 7: Anniversary Festival Begins (3312-08-06)'
 - 'Phase 8: Anniversary Concludes with Megamarket (3312-08-20)'
 - Colonia Campaign Concludes (3304-07-06)
-article_count: 66
+- Colonia Initiative Concludes (3304-03-09)
+article_count: 67
 
 ---
 

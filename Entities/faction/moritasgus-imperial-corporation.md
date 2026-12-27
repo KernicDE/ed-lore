@@ -11,10 +11,15 @@ related_entities:
 - aegis
 - iiss
 - utopia
-bio: Moritasgus Imperial Corporation is an Imperial corporate entity that oversees security
-  and correctional infrastructure contracts. In May 3304 it was awarded the contract
-  to construct a new Riker-Class Prison Ship in the Veroklist system, placing commodity
-  orders for Imperial slaves and non-lethal weapons to staff the facility.
+bio: Moritasgus Imperial Corporation is an Imperial corporate entity that oversees security and correctional
+  infrastructure contracts. In May 3304 it was awarded the contract to construct a new Riker-Class Prison
+  Ship in the Veroklist system, placing commodity orders for Imperial slaves and non-lethal weapons to
+  staff the facility.
+bio_de: Moritasgus Imperial Corporation ist eine imperiale Unternehmenseinheit, die Verträge über Sicherheits-
+  und Justizvollzugsinfrastruktur überwacht. Im Mai 3304 wurde ihr der Auftrag zum Bau eines neuen Gefängnisschiffs
+  der Riker-Klasse im System Veroklist erteilt. Dazu bestellte sie Waren für imperiale Sklaven und nichttödliche
+  Waffen zur Ausstattung und Besetzung der Einrichtung.
+
 ---
 
 

@@ -4,13 +4,11 @@ title: Independent Pilots Respond to Thargoid Revelations
 slug: independent_pilots_respond_to_thargoid_revelations
 date: '3304-04-01'
 source: GitHub
-summary: Following the recent Aegis report on Thargoid history, members of the Pilots'
-  Federation have made public statements expressing fear, practical concerns about
-  trade impacts, existential dread about exploration, and defiant resolve. Some commanders
-  were disturbed to learn Thargoids have existed for millions of years and that the
-  Guardians struggled to stop them. Others struck a belligerent tone, citing Aegis's
-  new weapons and megaships as reasons for confidence.
-player_impact: None explicitly stated.
+summary: Following Aegis’s report on Thargoid history, independent pilots expressed existential fear,
+  concern for mining-dependent trade and anxiety that exploration space already belongs to the aliens.
+  A seasoned commander responded defiantly, arguing that Aegis’s new weapons and megaships give humanity
+  the means to defeat them.
+player_impact: Not specifically mentioned
 persons: []
 groups:
 - Aegis
@@ -23,13 +21,67 @@ topics:
 - trade
 - xenoarchaeology
 arc_id: thargoid-contact
-modern_impact: The Aegis report on Thargoid history provoked diverse reactions among
-  pilots, from existential anxiety to renewed determination to fight.
+modern_impact: The article illustrates how the revelation of the Thargoids’ ancient history and their
+  conflict with the Guardians shaped public attitudes during the renewed Thargoid conflict, dividing pilots
+  between fear and confidence in Aegis.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 797e13f9-3fab-5ab8-b393-b0e70211d0b7
 - 7e02cc99-1592-5c72-9d0f-c3be3b0a7b6f
+title_de: Unabhängige Piloten reagieren auf Thargoid-Enthüllungen
+summary_de: Nach dem Bericht von Aegis zur Thargoid-Geschichte äußerten unabhängige Piloten existenzielle
+  Angst, Sorge um den vom Bergbau abhängigen Handel und die Befürchtung, dass der erkundete Raum den Aliens
+  bereits gehört. Ein erfahrener Commander reagierte trotzig und argumentierte, dass Aegis’ neue Waffen
+  und Megaschiffe der Menschheit die Mittel zur Niederschlagung der Bedrohung gäben.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Artikel veranschaulicht, wie die Enthüllung der uralten Geschichte der Thargoids
+  und ihres Konflikts mit den Guardians während des erneuten Thargoid-Konflikts die öffentliche Stimmung
+  prägte und die Piloten zwischen Angst und Zuversicht in Aegis spaltete.
+body_de: 'Nach dem jüngsten Bericht von Aegis zur Geschichte der Thargoids haben viele Mitglieder der
+  Pilotenföderation öffentliche Erklärungen abgegeben.
+
+
+  „Alles ist jetzt anders“, sagte ein Commander. „Es war schon beunruhigend genug, als die Thargoids zurückkehrten.
+  Herauszufinden, dass sie seit Millionen von Jahren existieren und dass selbst die Guardians Schwierigkeiten
+  hatten, sie aufzuhalten … Das ist, als würde man einem gesagt, dass die alten Götter, die rachsüchtigen,
+  die von oben schlagen, die ganze Zeit real waren.“
+
+
+  Andere Piloten äußerten praktischere Bedenken hinsichtlich der Auswirkungen auf die galaktische Gemeinschaft:
+
+
+  „Was mich beunruhigt, ist der Zeitpunkt, an dem sie ihre Abbauoperationen hochfahren, was wohl auf dem
+  Plan steht“, sagte ein erfahrener Händler. „Ich transportiere Erze und Metalle zwischen Dutzenden von
+  Planeten. Wenn diese Planeten von ihren Mineralien leergeräumt werden, ist mein Lebensunterhalt zum
+  Teufel.“
+
+
+  Es gab auch emotionale Äußerungen von jenen, die die Weltraumerkundung schätzen:
+
+
+  „Ich habe mir ein Schiff gekauft, um herauszufinden, was da draußen ist, verstehen Sie? Um ins Schwarze
+  zu reisen. Aber jetzt, wo ich weiß, dass die Thargoids schon lange vor uns dort waren und überall, wohin
+  wir gehen, ihr Unwesen treiben könnten … Das Schwarze gehört ihnen bereits, es hat ihnen immer gehört!“
+
+
+  Ein erfahrener Commander schlug jedoch einen kriegerischen Ton an:
+
+
+  „Der Bericht von Aegis sagt uns nur eines: Diese außerirdischen Abschaumhaufen lassen sich besiegen.
+  Die Guardians haben es einmal geschafft – jetzt sind wir dran. Ich habe in den Plejaden gegen die Thargoids
+  gekämpft und weiß, dass sie nicht unbesiegbar sind. Mit den neuen Waffen von Aegis und jetzt ihren Megaschiffen
+  können wir dafür sorgen, dass diese Insekten wünschen, sie wären in ihren Höhlen geblieben.“'
+entities:
+- name: Aegis
+  type: faction
+  role: Released the historical report on the Thargoids and developed new anti-Thargoid weapons and megaships
+- name: Thargoids
+  type: faction
+  role: Ancient alien species whose history and threat are discussed
+- name: Guardians
+  type: faction
+  role: Ancient civilisation that previously fought the Thargoids
 ---
 
 

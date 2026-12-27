@@ -4,13 +4,12 @@ title: Ships Destroyed by the League of Reparation
 slug: ships_destroyed_by_the_league_of_reparation
 date: '3304-06-02'
 source: GitHub
-summary: The Pilots Federation reports five independent ships have been attacked by
-  the League of Reparation with total crew loss. Three attacks occurred in Alliance-controlled
-  systems, one in a Federal system, and one in Imperial space. The message 'FOR JAMESON'
-  was laser-etched into drifting hull fragments. Captain Niamh Seutonia reveals League
-  agents receive orders via encrypted channels from a source codenamed 'Nexus', suggesting
-  central coordination rather than autonomous cells.
-player_impact: None
+summary: The Pilots Federation reports that the League of Reparation destroyed five independent ships,
+  killing all crew members. Three attacks occurred in Alliance systems, one in a Federal system and one
+  in Imperial space, with “FOR JAMESON” laser-etched into hull fragments from each wreck. Captain Niamh
+  Seutonia says the targets had ancestral INRA connections and that orders reach League agents through
+  encrypted channels from a source codenamed Nexus, indicating central coordination.
+player_impact: Not specifically mentioned
 persons:
 - Niamh Seutonia
 - John Jameson
@@ -21,14 +20,82 @@ groups:
 locations: []
 topics:
 - terrorism
-modern_impact: The League's coordinated attacks on INRA descendants, marked with 'FOR
-  JAMESON', signal a sophisticated terrorist operation with a central command structure.
+- league-of-reparation
+- inra
+- nexus
+modern_impact: The attacks established the League of Reparation as a centrally coordinated terrorist organisation
+  targeting descendants of INRA personnel, while the recurring “FOR JAMESON” signature tied the campaign
+  to Commander Jameson and the hidden history of INRA. The Nexus clue became an early step toward identifying
+  the League’s leadership and understanding the wider conspiracy.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 3422afa3-30f2-5ba6-a072-d7dde266572f
 - a8af82d9-4b8f-5aed-9130-b8e3726e78fe
 - 1f133226-e32f-5511-9bbd-bffc26348cb3
+title_de: Schiffe von der Liga der Reparation zerstört
+summary_de: Die Pilotenföderation meldet, dass die Liga der Reparation fünf unabhängige Schiffe zerstört
+  und dabei die gesamte Besatzung getötet hat. Drei Angriffe fanden in Systemen der Allianz, einer in
+  einem System der Föderation und einer im Raum des Imperiums statt. Auf Fragmenten aller fünf Schiffe
+  wurde mit einem Laser „FOR JAMESON“ eingebrannt. Hauptmann Niamh Seutonia erklärt, die Angriffe richteten
+  sich gegen Menschen mit Vorfahren, die der INRA angehörten, und die Befehle der Liga kämen über verschlüsselte
+  Kommunikationskanäle von einer Quelle mit dem Decknamen Nexus.
+player_impact_de: Nicht konkret genannt
+modern_impact_de: Die Angriffe zeigten, dass die Liga der Reparation als zentral koordinierte terroristische
+  Organisation gegen Nachfahren von INRA-Angehörigen vorging. Die wiederholte Botschaft „FOR JAMESON“
+  verband ihre Kampagne mit Commander Jameson und der verborgenen Geschichte der INRA. Der Hinweis auf
+  Nexus war ein früher Schritt, um die Führung der Liga und das größere Komplott zu verstehen.
+body_de: 'Die Pilotenföderation hat gemeldet, dass fünf unabhängige Schiffe von der terroristischen Organisation
+  Liga der Reparation angegriffen wurden, wobei sämtliche Besatzungsmitglieder ums Leben kamen.
+
+
+  Über genaue Namen oder Orte wurden keine Angaben gemacht, außer dass drei der Schiffe in von der Allianz
+  kontrollierten Systemen angegriffen wurden, eines in einem System der Föderation und eines im Raum des
+  Imperiums.
+
+
+  Die Pilotenföderation bestätigte außerdem, dass die Botschaft ‚FOR JAMESON‘ auf treibenden Rumpffragmenten
+  aller fünf Schiffe mit einem Laser eingebrannt worden war.
+
+
+  Hauptmann Niamh Seutonia, Mitglied der aus allen drei Supermächten bestehenden Einsatztruppe zur Untersuchung
+  der Liga, veröffentlichte diese Erklärung:
+
+
+  „Wir behandeln diese Vorfälle als terroristische Aktionen der Liga der Reparation, die sich gegen Menschen
+  mit verwandtschaftlichen Verbindungen zur INRA richten. An alle fünf Orte wurden Analysten entsandt.“
+
+
+  „Inzwischen haben wir festgestellt, dass die Agenten der Liga ihre Befehle über mehrfach weitergeleitete,
+  verschlüsselte Kommunikationskanäle von einer Quelle erhalten, die den Decknamen ‚Nexus‘ verwendet.
+  Dies deutet auf einen zentralen Koordinationspunkt hin und nicht auf autonome Zellen. Ob Nexus eine
+  Einzelperson, eine Gruppe oder eine Fraktion ist, ist noch nicht bekannt.“
+
+
+  „Wir sind uns bewusst, dass die Bürger in der gesamten Allianz, im Imperium und in der Föderation durch
+  diese schrecklichen Angriffe beunruhigt sind. Wir versichern Ihnen, dass die Einsatztruppe hart daran
+  arbeitet, mehr über diese Gruppe herauszufinden und sie zu beseitigen. Bis dahin bitten wir alle, wachsam
+  zu bleiben und relevante Informationen den örtlichen Behörden zu melden.“'
+entities:
+- name: Pilots Federation
+  type: faction
+  role: Reporting authority on the five attacks
+- name: League of Reparation
+  type: faction
+  role: Terrorist organisation carrying out the attacks
+- name: Niamh Seutonia
+  type: person
+  role: Captain and member of the tri-power taskforce
+- name: INRA
+  type: faction
+  role: Organisation whose personnel’s descendants were targeted
+- name: Nexus
+  type: person
+  role: Codename of the source issuing encrypted orders to League agents
+- name: Jameson
+  type: person
+  role: Figure referenced by the message etched into wreckage
+arc_id: league-of-reparation
 ---
 
 

@@ -4,7 +4,7 @@ name: Federal Politics
 type: arc
 start_date: '3301-03-16'
 end_date: null
-article_count: 78
+article_count: 79
 key_entities:
 - Zachary Hudson
 - Felicia Winters
@@ -19,23 +19,24 @@ phases:
 - 'Phase 2: The Power Struggle (3301-06-02)'
 - 'Phase 3: Term Limits (3308-02-04)'
 - Isolde Rochester becomes Shadow Vice President (3304-12-26)
+- The Bulwark Project (3304-02-16)
 summary: The Federal political landscape from Halsey's presidency through Hudson's rise and his subsequent
   attempts to consolidate power beyond constitutional limits.
 status: Ongoing
-outcome: Zachary Hudson remains President of the Federation, while Felicia Winters leads the opposition.
-  The eight-year presidential term limit remains in force but contested following a challenge. Isolde
-  Rochester now serves as Shadow Vice President, strengthening Winters’s Liberal Party opposition to Hudson’s
-  administration.
+outcome: Zachary Hudson remains President of the Federation, with Felicia Winters leading the opposition
+  and Isolde Rochester serving as Shadow Vice President. The eight-year presidential term limit remains
+  in force but is contested following a legal challenge. The Bulwark Project, dating to 3304, is a further
+  point of reference within the current federal political landscape.
 significance: medium
 description_de: Die turbulente politische Landschaft der Föderation, geprägt von Präsidentschaftsnachfolge-Krisen,
   konstitutionellen Machtkämpfen und dem wandelnden Kräfteverhältnis zwischen Hudsons Republikanischer
   Partei und Winters' Liberaler Partei.
 summary_de: Die politische Landschaft der Föderation von Halseys Präsidentschaft über Hudsons Aufstieg
   bis zu seinen späteren Versuchen, die Macht über verfassungsrechtliche Grenzen hinaus zu konsolidieren.
-outcome_de: Zachary Hudson bleibt Präsident der Föderation, während Felicia Winters die Opposition anführt.
-  Die achtjährige Präsidentschaftszeitbeschränkung bleibt nach einer Anfechtung weiterhin in Kraft, ist
-  jedoch umstritten. Isolde Rochester ist nun Schattenvizepräsidentin und stärkt damit die Opposition
-  der Liberalen Partei unter Winters gegen Hudsons Regierung.
+outcome_de: Zachary Hudson bleibt Präsident der Föderation, während Felicia Winters die Opposition anführt
+  und Isolde Rochester stellvertretende Schattenpräsidentin ist. Die achtjährige Amtszeitbeschränkung
+  für Präsidenten gilt weiterhin, wird jedoch nach einer Klage angefochten. Das Bulwark Project, das auf
+  das Jahr 3304 zurückgeht, ist ein weiterer Bezugspunkt im gegenwärtigen bundesweiten politischen Umfeld.
 
 ---
 

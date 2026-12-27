@@ -4,26 +4,24 @@ title: Rind Gold Electronics Org Campaign
 slug: rind_gold_electronics_org_campaign
 date: '3304-04-13'
 source: GitHub
-summary: The Empire has announced an initiative to bolster military strength through
-  a new pilot-training programme. The Rind Gold Electronics Org is overseeing the
-  initiative, which uses a state-of-the-art training programme developed by a research
-  group in Achenar to cultivate reflexes, coordination, perception and cognitive abilities.
-  The organisation has placed orders for research materials and mined resources to
-  construct a dedicated training centre.
-player_impact: Pilots can deliver research materials and mined resources to support
-  the construction of the training centre and earn rewards.
+summary: The Empire has launched an initiative to strengthen its military through a new pilot-training
+  programme overseen by Rind Gold Electronics Org. A research group in Achenar developed the programme,
+  and the organisation is requesting research materials and mined resources to build training apparatus
+  and a dedicated training centre.
+player_impact: Pilots can deliver research materials and mined resources to support the manufacture of
+  training equipment and construction of the centre, earning rewards in return.
 persons: []
 groups:
 - Rind Gold Electronics Org
 locations:
 - Achenar
-- Rind
-- Wegner Market
 topics:
-- research
+- training
+- military
 - construction
-modern_impact: Investment in next-generation pilot training reflects the Empire's
-  long-term military preparedness strategy.
+- empire
+modern_impact: The campaign illustrates Imperial investment in elite pilot training and the effort to
+  cultivate combat skills from a young age, adding context to the Empire's long-term military preparedness.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -32,6 +30,48 @@ related_uuids:
 - 9665e067-39ba-5291-ad4e-d19f356c2e60
 - 07e20d67-df6b-5dc6-8ac9-c8e744e9a973
 - 7cd9f984-fa18-5712-9bc4-cd7321937486
+title_de: Kampagne von Rind Gold Electronics Org
+summary_de: Das Imperium hat eine Initiative zur Stärkung seiner militärischen Macht durch ein neues Pilotentraining
+  gestartet, die von Rind Gold Electronics Org betreut wird. Ein Forschungsteam in Achenar hat das Programm
+  entwickelt, und die Organisation fordert Forschungsmaterialien und abgebaute Ressourcen zur Herstellung
+  von Trainingsgeräten und zum Bau eines eigenen Trainingszentrums.
+player_impact_de: Piloten können Forschungsmaterialien und abgebaute Ressourcen liefern, um die Herstellung
+  der Trainingsgeräte und den Bau des Zentrums zu unterstützen, und dafür Belohnungen erhalten.
+modern_impact_de: Die Kampagne veranschaulicht die Investitionen des Imperiums in die Ausbildung herausragender
+  Piloten und das Bestreben, Kampffähigkeiten bereits im Jugendalter zu entwickeln. Sie liefert damit
+  Kontext für die langfristige militärische Vorsorge des Imperiums.
+body_de: 'Das Imperium hat eine Initiative zur Stärkung der militärischen Macht der Supermacht angekündigt.
+  Im Mittelpunkt der Initiative steht ein neues Ausbildungsprogramm, das darauf ausgelegt ist, die nächste
+  Generation von Raumschiffpiloten hervorzubringen.
+
+
+  Eine Sprecherin von Rind Gold Electronics Org, der Organisation, die die Initiative betreut, gab folgende
+  Erklärung ab:
+
+
+  „In den vergangenen sechs Monaten hat eine in Achenar ansässige Forschungsgruppe ein hochmodernes Ausbildungsprogramm
+  entwickelt, das die Reflexe, die Koordination, die Wahrnehmung und die kognitiven Fähigkeiten der Bewerber
+  schulen soll. Vorläufige Tests zeigen, dass Schüler im ersten Jugendalter, die nicht mit überflüssigem
+  Wissen belastet sind, außerordentlich gut auf das Programm ansprechen, sodass Kampfpiloten von beispielloser
+  Fähigkeit hervorgehen.“
+
+
+  Zur Unterstützung dieser Initiative hat Rind Gold Electronics Org eine offene Bestellung über Forschungsmaterialien
+  aufgegeben, aus denen wichtige Geräte hergestellt werden sollen. Die Organisation hat außerdem zu einer
+  Reihe abgebauter Ressourcen aufgerufen, mit denen ein eigenes Trainingszentrum für das neue Programm
+  gebaut werden soll.
+
+
+  Die Kampagne beginnt am 12. April 3304 und läuft eine Woche lang. Wenn das endgültige Ziel früher als
+  geplant erreicht wird, endet die Kampagne sofort.'
+entities:
+- name: Rind Gold Electronics Org
+  type: faction
+  role: Organisation overseeing the pilot-training initiative and requesting materials
+- name: Achenar
+  type: system
+  role: Location of the research group that developed the training programme
+arc_id: null
 ---
 
 

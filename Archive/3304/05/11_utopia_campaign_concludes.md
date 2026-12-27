@@ -4,12 +4,11 @@ title: Utopia Campaign Concludes
 slug: utopia_campaign_concludes
 date: '3304-05-11'
 source: GitHub
-summary: The Utopia campaign to construct a military installation in the Narri system
-  has concluded. Traders delivered construction materials to Bobko City for building
-  defences to protect the Sim-Archive. Independent pilots also protected the operation
-  by eliminating pirate vessels. Dr Leigh Constantinides thanked supporters on behalf
-  of Utopia.
-player_impact: Pilots who contributed can collect rewards from Bobko City in the Narri
+summary: The Utopia campaign to construct a military installation in the Narri system has concluded. Traders
+  delivered construction materials to Bobko City for defences protecting the Sim-Archive, while independent
+  pilots fought pirate vessels. Dr Leigh Constantinides thanked supporters on behalf of Utopia.
+player_impact: Independent pilots could deliver construction materials to Bobko City and eliminate pirate
+  vessels threatening the operation. Contributors can collect their rewards from Bobko City in the Narri
   system.
 persons:
 - Leigh Constantinides
@@ -23,8 +22,8 @@ topics:
 - construction
 - piracy
 - trade
-modern_impact: Utopia's ongoing efforts to protect the Sim-Archive reflect growing
-  awareness of the need to safeguard humanity's cultural and historical knowledge.
+modern_impact: The campaign highlights Utopia's commitment to safeguarding the Sim-Archive and preserving
+  humanity's cultural and historical knowledge through both construction and military protection.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -33,6 +32,49 @@ related_uuids:
 - a67e8033-1128-5103-9440-e2ef7609ac4c
 - 7df21833-aa87-5941-92ce-9de1d458f258
 - dfe24bf3-2734-565d-ac46-d128aa41c570
+title_de: Utopia-Kampagne abgeschlossen
+summary_de: Die Utopia-Kampagne zum Bau einer militärischen Anlage im System Narri ist abgeschlossen.
+  Händler lieferten Baumaterialien nach Bobko City, um Verteidigungsanlagen für das Sim-Archive zu errichten,
+  während unabhängige Piloten Piratenschiffe bekämpften. Dr Leigh Constantinides dankte den Unterstützern
+  im Namen von Utopia.
+player_impact_de: Unabhängige Piloten konnten Baumaterialien nach Bobko City liefern und Piratenschiffe
+  vernichten, die die Operation bedrohten. Teilnehmer können ihre Belohnungen in Bobko City im System
+  Narri abholen.
+modern_impact_de: Die Kampagne unterstreicht Utopias Engagement für den Schutz des Sim-Archive und die
+  Bewahrung des kulturellen und historischen Wissens der Menschheit durch Bauvorhaben und militärischen
+  Schutz.
+body_de: 'Die Utopia-Kampagne zum Bau einer militärischen Anlage in ihrem Heimalsystem ist nun abgeschlossen.
+  Zahlreiche Händler lieferten eine enorme Menge an Baumaterial nach Bobko City, das zum Bau von Verteidigungsanlagen
+  für das Sim-Archive verwendet wird. Andere unabhängige Piloten schützten die Operation, indem sie Piratenschiffe
+  vernichteten.
+
+
+  Utopias Sprecherin Dr Leigh Constantinides drückte ihre Dankbarkeit aus:
+
+
+  „Im Namen von Utopia möchte ich allen danken, die so hart gearbeitet haben, um dieses Projekt zu unterstützen.
+  Wir hoffen, dass dies das Sim-Archive zum Wohl all unserer Nachfahren schützen wird.“
+
+
+  Piloten, die zu der Initiative beigetragen haben, können ihre Belohnungen nun in Bobko City im System
+  Narri abholen.'
+entities:
+- name: Utopia
+  type: faction
+  role: Organisation conducting the construction campaign and protecting the Sim-Archive
+- name: Sim-Archive
+  type: technology
+  role: Archive whose defences are to be strengthened by the new installation
+- name: Bobko City
+  type: station
+  role: Station receiving construction materials and distributing rewards
+- name: Narri
+  type: system
+  role: Star system where the military installation is being constructed
+- name: Leigh Constantinides
+  type: person
+  role: Utopia spokesperson who thanked contributors
+arc_id: null
 ---
 
 

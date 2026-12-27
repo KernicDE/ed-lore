@@ -4,12 +4,11 @@ title: Thargoid Sites Go Quiet
 slug: thargoid_sites_go_quiet
 date: '3304-03-30'
 source: GitHub
-summary: Admiral Aden Tanner has announced that Thargoid structures under surveillance
-  in the Pleiades Nebula are currently dormant, with no energy-level fluctuations
-  detected for several days. The Eagle Eye initiative has allowed Aegis to predict
-  attack locations. The Vanguard and Acropolis will remain on standby in HIP 21559
-  and Irandan until needed.
-player_impact: None explicitly stated.
+summary: Admiral Aden Tanner has reported that the monitored Thargoid structures in the Pleiades Nebula
+  are dormant, with no energy fluctuations detected for several days. Eagle Eye continues to help Aegis
+  predict Thargoid attack targets, while the Vanguard and Acropolis remain on standby in HIP 21559 and
+  Irandan.
+player_impact: Not specifically mentioned
 persons:
 - Aden Tanner
 groups:
@@ -22,13 +21,60 @@ topics:
 - alien contact
 - war
 arc_id: thargoid-contact
-modern_impact: Temporary lulls in Thargoid activity demonstrate the value of surveillance
-  initiatives like Eagle Eye for predicting attack patterns.
+modern_impact: The report illustrates how Eagle Eye shifted Aegis from reactive defense toward anticipating
+  Thargoid attacks, and shows how surveillance of Thargoid structures informed early anti-Thargoid strategy.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 613369fc-8a96-5141-9446-e67c8c970f83
 - ad32caa7-0556-526c-9821-04e4f71e2021
+title_de: Thargoid-Standorte verstummen
+summary_de: Admiral Aden Tanner hat mitgeteilt, dass die überwachten Thargoid-Strukturen im Pleiadennebel
+  derzeit ruhen, da seit mehreren Tagen keine Energieschwankungen festgestellt wurden. Eagle Eye hilft
+  Aegis weiterhin bei der Vorhersage von Thargoid-Angriffszielen, während Vanguard und Acropolis in HIP
+  21559 und Irandan in Bereitschaft bleiben.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Bericht zeigt, wie Eagle Eye Aegis von reaktiver Abwehr zu vorausschauendem Schutz
+  vor Thargoid-Angriffen übergehen ließ, und verdeutlicht, wie die Überwachung von Thargoid-Strukturen
+  die frühe Strategie gegen die Thargoids prägte.
+body_de: 'Admiral Aden Tanner, Aegis’ oberster militärischer Verbindungsoffizier, hat eine Erklärung zu
+  den Thargoid-Strukturen abgegeben, die derzeit im Pleiadennebel überwacht werden.
+
+
+  „Das zweifellos positivste Ergebnis unserer Eagle-Eye-Initiative ist, dass sie es uns ermöglicht hat,
+  die Orte zu bestimmen, die die Thargoids anzugreifen beabsichtigen. Dies hat sich in unserem laufenden
+  Kampf gegen die Thargoids als von unschätzbarem Wert erwiesen.“
+
+
+  „Es scheint jedoch, dass die Standorte derzeit inaktiv sind, da seit mehreren Tagen keine Energieschwankungen
+  festgestellt wurden. Hoffentlich bedeutet dies, dass wir mit einer vorübergehenden Atempause von Thargoid-Angriffen
+  rechnen können.“
+
+
+  „Unsere militärischen Flaggschiffe, die Vanguard und die Acropolis, werden in HIP 21559 und Irandan
+  in Bereitschaft bleiben, bis sie gebraucht werden.“'
+entities:
+- name: Aden Tanner
+  type: person
+  role: Aegis chief military liaison issuing the statement
+- name: Aegis
+  type: faction
+  role: Organization coordinating the anti-Thargoid response
+- name: Eagle Eye
+  type: technology
+  role: Initiative used to predict Thargoid attack locations
+- name: Vanguard
+  type: station
+  role: Military flagship on standby in HIP 21559
+- name: Acropolis
+  type: station
+  role: Military flagship on standby in Irandan
+- name: HIP 21559
+  type: system
+  role: Standby location of the Vanguard
+- name: Irandan
+  type: system
+  role: Standby location of the Acropolis
 ---
 
 

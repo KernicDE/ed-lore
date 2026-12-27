@@ -10,17 +10,25 @@ key_entities:
 - felicia-winters
 - zachary-hudson
 - knights-of-the-black
-description: The presidency of Jasmina Halsey, her controversial disappearance aboard
-  Starship One, and the subsequent political upheaval that reshaped Federal politics.
-summary: The presidency and mysterious disappearance of Jasmina Halsey aboard Starship
-  One, and the conspiracy theories that followed.
+description: The presidency of Jasmina Halsey, her controversial disappearance aboard Starship One, and
+  the subsequent political upheaval that reshaped Federal politics.
+summary: The presidency and mysterious disappearance of Jasmina Halsey aboard Starship One, and the conspiracy
+  theories that followed.
 status: Resolved
-outcome: Halsey survived the Starship One disaster and eventually returned to public
-  life as a Federal Ambassador, advocating for inter-superpower cooperation.
+outcome: Jasmina Halsey survived the Starship One disaster and later returned to public life as a Federal
+  Ambassador, advocating inter-superpower cooperation. Profiled in 3304 under the theme “Peace in Her
+  Time”, she remains a prominent advocate of diplomacy rather than a restoration candidate for the presidency.
 phases:
 - 'Phase 1: The Presidency (3301-03-16)'
 - 'Phase 2: The Disappearance (3301-05-26)'
 - 'Phase 3: The Return (3307-01-20)'
+- Peace in Her Time  A Profile of Jasmina Halsey (3304-04-20)
+article_count: 20
+outcome_de: Jasmina Halsey überlebte die Katastrophe der Starship One und kehrte später als föderale Botschafterin
+  ins öffentliche Leben zurück, wobei sie sich für die Zusammenarbeit der Supermächte einsetzt. Im Jahr
+  3304 unter dem Motto „Peace in Her Time“ porträtiert, gilt sie weiterhin als prominente Verfechterin
+  der Diplomatie und nicht als Kandidatin für eine Rückkehr ins Präsidentenamt.
+
 ---
 
 

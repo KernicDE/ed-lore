@@ -4,13 +4,11 @@ title: Aegis Thargoid Report Causes Ripples
 slug: aegis_thargoid_report_causes_ripples
 date: '3304-03-25'
 source: GitHub
-summary: A recent Aegis report outlining the Thargoids' history and their interactions
-  with the Guardians has elicited varied responses. Federal President Zachary Hudson
-  and Imperial Admiral Denton Patreus both concluded the Thargoids will reject diplomacy
-  and called for increased military defence. Professor Palin expressed hope that Ram
-  Tah's Guardian-based weaponry might help humanity replicate the Guardians' success
-  in defeating the Thargoids.
-player_impact: None explicitly stated.
+summary: A recent Aegis report on Thargoid history and interactions with the Guardians provoked varied
+  reactions. President Zachary Hudson and Admiral Denton Patreus concluded that diplomacy was futile and
+  called for stronger military defence, while Professor Palin hoped Ram Tah's Guardian-based weaponry
+  could help humanity defeat the Thargoids.
+player_impact: Not specifically mentioned
 persons:
 - Zachary Hudson
 - Denton Patreus
@@ -20,21 +18,78 @@ groups:
 - Aegis
 - Federation
 - Empire
-locations:
-- Colonia
+locations: []
 topics:
 - alien contact
 - diplomacy
 - war
 - xenoarchaeology
 arc_id: thargoid-contact
-modern_impact: The Aegis report on Thargoid-Guardian history shapes superpower military
-  strategy, reinforcing the view that diplomacy with Thargoids is impossible.
+modern_impact: The report reinforced the superpowers' shift towards military confrontation with the Thargoids,
+  while also establishing Guardian technology and Ram Tah's research as a potential source of effective
+  anti-Thargoid weapons.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 7896b379-c6fc-55cd-b218-90cd84259061
 - a4e37086-881f-5440-95b3-8b5dcb2efcb3
+title_de: Aegis-Thargoid-Bericht sorgt für Aufsehen
+summary_de: Ein neuer Bericht von Aegis über die Geschichte der Thargoiden und ihre Beziehungen zu den
+  Guardians löste unterschiedliche Reaktionen aus. Präsident Zachary Hudson und Admiral Denton Patreus
+  hielten Diplomatie für aussichtslos und forderten eine stärkere militärische Verteidigung, während Professor
+  Palin hoffte, dass Ram Tahs auf Guardian-Technologie beruhende Waffen der Menschheit beim Sieg über
+  die Thargoiden helfen könnten.
+player_impact_de: Nicht ausdrücklich erwähnt.
+modern_impact_de: Der Bericht verstärkte die militärische Ausrichtung der Supermächte im Konflikt mit
+  den Thargoiden. Zugleich etablierte er Guardian-Technologie und Ram Tahs Forschung als potenzielle Grundlage
+  wirksamer Waffen gegen die Thargoiden.
+body_de: 'Ein neuer Bericht von Aegis, der die Geschichte der Thargoiden und ihre Beziehungen zu den Guardians
+  darlegt, hat eine Vielzahl unterschiedlicher Reaktionen hervorgerufen.
+
+
+  Federal President Zachary Hudson veröffentlichte eine kurze Stellungnahme:
+
+
+  „Es ist nun klar, dass mit dieser außerirdischen Bedrohung nicht zu reden ist. Die Föderation bleibt
+  der Auslöschung jeder Bedrohung für unsere Bürger verpflichtet.“
+
+
+  Imperial Admiral Denton Patreus vertrat eine ähnliche Ansicht:
+
+
+  „Diese neuen Informationen machen deutlich, dass die Thargoiden jeden diplomatischen Annäherungsversuch
+  ablehnen werden. Wir müssen unsere Anstrengungen verdoppeln, um uns gegen ihre Feindseligkeit zu verteidigen.“
+
+
+  Professor Palin hingegen bemerkte:
+
+
+  „Der Bericht von Aegis warnt uns und stattet uns vielleicht auch aus. Wir wissen jetzt, dass die Guardians
+  Technologien entwickelt haben, die der Aggression der Thargoiden widerstehen konnten. Daher ist es nicht
+  unvernünftig zu hoffen, dass die Waffen, die Ram Tah auf Grundlage von Guardian-Entwürfen entwickelt,
+  uns helfen könnten, den Erfolg der Guardians zu wiederholen und die Thargoiden zu besiegen.“'
+entities:
+- name: Aegis
+  type: faction
+  role: Published the report on Thargoid history and Guardian interactions
+- name: Zachary Hudson
+  type: person
+  role: Federal President advocating military action against the Thargoids
+- name: Denton Patreus
+  type: person
+  role: Imperial Admiral rejecting diplomatic overtures to the Thargoids
+- name: Federation
+  type: faction
+  role: Superpower committed to eliminating threats to its citizens
+- name: Thargoids
+  type: faction
+  role: Alien species assessed by Aegis and the superpowers
+- name: Guardians
+  type: faction
+  role: Ancient civilisation whose conflict with and technologies against the Thargoids are discussed
+- name: Alba Tesreau
+  type: person
+  role: ''
 ---
 
 

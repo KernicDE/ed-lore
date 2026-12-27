@@ -11,9 +11,11 @@ related_entities:
 - bobko-city
 - aegis
 - iiss
-bio: 'A local faction in the Narri system, the Narri Justice Party oversaw construction
-  of a Utopian military installation to defend the Sim-Archive from Thargoid attack
-  in mid-3304.'
+bio: A local faction in the Narri system, the Narri Justice Party oversaw construction of a Utopian military
+  installation to defend the Sim-Archive from Thargoid attack in mid-3304.
+bio_de: Die Narri Justice Party, eine lokale Fraktion im Narri-System, überwachte Mitte 3304 den Bau einer
+  militärischen Einrichtung der Utopia, die das Sim-Archive vor Angriffen der Thargoiden schützen sollte.
+
 ---
 
 

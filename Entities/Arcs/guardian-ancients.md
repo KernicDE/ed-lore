@@ -4,7 +4,7 @@ name: Guardian-Ancient Research
 type: arc
 start_date: '3303-01-01'
 end_date: null
-article_count: 22
+article_count: 26
 key_entities:
 - Ram Tah
 - Guardian
@@ -30,6 +30,14 @@ phases:
 - Ram Tah Rejects Sirius Corp (3304-11-02)
 - Aegis Offers Security to Ram Tah (3304-11-30)
 - The XG Project (3304-09-12)
+- New Designs from Technology Brokers (3304-04-07)
+- Thargoid Revelations (3304-03-23)
+- Fresh Knowledge From New Guardian Sites (3304-03-11)
+- The Guardians  The Galaxy Reacts (3304-03-08)
+- Ram Tah Announces New Discoveries (3304-03-07)
+- Ram Tah Searching for New Guardian Sites (3304-02-28)
+- Ram Tah Campaign Concludes (3304-02-16)
+- Ram Tah's Last Hurrah (3304-02-09)
 summary: The archaeological investigation of the extinct Guardian civilization, their ancient war with
   the Thargoids, and the corporate and military race to exploit recovered alien technology.
 description_de: Die archäologische Bemühung, die ausgestorbene Zivilisation der Guardian und ihren antiken
@@ -39,17 +47,17 @@ summary_de: Die archäologische Untersuchung der ausgestorbenen Guardian-Zivilis
   mit den Thargoids und das militärische und wirtschaftliche Wettrennen um die Ausbeutung der geborgenen
   außerirdischen Technologie.
 status: Ongoing
-outcome: Guardian technology is integrated into human ship modules. Zende Partners controls the contested
-  Guardian commodities in Synuefe EN-H d11-96 and maintains its transport service while seeking supplies;
-  Segnen Exchange plans an outpost. Partnered with Ram Tah, Aegis advances Guardian research despite its
-  discovered Sirius Corporation links. Ram Tah rejects cooperation with Sirius as of 3304-11-02, while
-  the XG Project marks a new research development from 3304-09-12.
-outcome_de: Wächtertechnologie ist in menschliche Schiffsmodule integriert. Zende Partners kontrolliert
-  die umstrittenen Wächter-Commodities in Synuefe EN-H d11-96 und unterhält seinen Transportservice, während
-  weitere Vorräte gesucht werden; Segnen Exchange plant einen Außenposten. Gemeinsam mit Ram Tah treibt
-  Aegis die Wächterforschung voran, trotz entdeckter Verbindungen zur Sirius Corporation. Ram Tah lehnt
-  Stand 02.11.3304 eine Zusammenarbeit mit Sirius ab; das XG-Projekt markiert eine neue Forschungsentwicklung
-  vom 12.09.3304.
+outcome: Guardian technology is integrated into human ship modules, following Ram Tah’s discoveries and
+  expanding site research. Partnered with Ram Tah, Aegis advances Guardian research through the XG Project
+  despite its discovered Sirius Corporation links, while Ram Tah rejects cooperation with Sirius. Zende
+  Partners controls the contested Guardian commodities in Synuefe EN-H d11-96 and maintains its transport
+  service while seeking supplies; Segnen Exchange plans an outpost.
+outcome_de: Guardian-Technologie ist in menschliche Schiffsmodule integriert, aufbauend auf Ram Tahs Entdeckungen
+  und der Erforschung weiterer Stätten. Gemeinsam mit Ram Tah treibt Aegis die Guardian-Forschung durch
+  das XG-Projekt voran, trotz entdeckter Verbindungen zur Sirius Corporation, während Ram Tah eine Zusammenarbeit
+  mit Sirius ablehnt. Zende Partners kontrolliert die umstrittenen Guardian-Handelsgüter in Synuefe EN-H
+  d11-96 und unterhält seinen Transportdienst bei gleichzeitiger Suche nach Vorräten; Segnen Exchange
+  plant einen Außenposten.
 significance: high
 
 ---

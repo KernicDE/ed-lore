@@ -11,8 +11,11 @@ related_entities:
 - achenar
 - inra
 - angeli-imperial-enterprises
-bio: 'An Imperial corporate faction active in early 3304, Rind Gold Electronics Org
-  successfully established a pilot-training centre at Wegner Market in the Rind system.'
+bio: An Imperial corporate faction active in early 3304, Rind Gold Electronics Org successfully established
+  a pilot-training centre at Wegner Market in the Rind system.
+bio_de: Rind Gold Electronics Org, eine imperiale Unternehmensfraktion, die Anfang 3304 aktiv war, errichtete
+  erfolgreich ein Pilotenschulungszentrum in Wegner Market im Rind-System.
+
 ---
 
 

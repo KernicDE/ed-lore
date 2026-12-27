@@ -4,13 +4,13 @@ title: Aegis Hails Eagle Eye Success
 slug: aegis_hails_eagle_eye_success
 date: '3304-06-01'
 source: GitHub
-summary: Aegis announces its Eagle Eye initiative is proving successful, helping repel
-  Thargoid forces from systems in the Pleiades Nebula. The orbital surveillance installations
-  monitor transmissions from Thargoid surface sites and share data with independent
-  pilots. Admiral Aden Tanner tells the Federal Times that without this data, more
-  starports would have been attacked, citing successful resistance in Lwalama and
-  Lalande 4141 due to early warnings.
-player_impact: Eagle Eye data helps pilots anticipate and resist Thargoid incursions.
+summary: Aegis announces its Eagle Eye initiative is proving successful, helping repel Thargoid forces
+  from systems in the Pleiades Nebula. The orbital surveillance installations monitor transmissions from
+  Thargoid surface sites and share data with independent pilots. Admiral Aden Tanner tells the Federal
+  Times that without this data, more starports would have been attacked, citing successful resistance
+  in Lwalama and Lalande 4141 due to early warnings.
+player_impact: Independent pilots can use Eagle Eye surveillance data to anticipate Thargoid incursions,
+  defend starports and engage Thargoid forces in combat.
 persons:
 - Aden Tanner
 groups:
@@ -23,13 +23,65 @@ locations:
 topics:
 - alien contact
 - war
-modern_impact: The Eagle Eye network becomes a critical early-warning system for Thargoid
-  incursions, enabling coordinated defence and saving numerous starports from attack.
+- surveillance
+modern_impact: Eagle Eye established a lasting early-warning capability in the anti-Thargoid conflict
+  and exemplified Aegis's reliance on cooperation with the independent pilot community.
 legacy_weight: 5
 significance: high
 related_uuids:
 - db044a6e-332e-5023-8f20-a1c27974d897
 - d33c2337-8ce6-5941-ade9-90a742c87559
+title_de: Aegis feiert den Erfolg von Eagle Eye
+summary_de: Aegis verkündet, dass die Initiative Eagle Eye ein großer Erfolg ist und zur Vertreibung von
+  Thargoid-Kräften aus Systemen im Pleiades-Nebel beigetragen hat. Die orbitalen Überwachungsanlagen überwachen
+  Übertragungen von bekannten Thargoid-Oberflächenstandorten und stellen die Daten unabhängigen Piloten
+  zur Verfügung. Admiral Aden Tanner erklärt gegenüber der Federal Times, dass ohne diese Daten weitere
+  Sternenhäfen angegriffen worden wären, und verweist auf den erfolgreichen Widerstand in Lwalama und
+  Lalande 4141 dank früher Warnungen.
+player_impact_de: Unabhängige Piloten können die Überwachungsdaten von Eagle Eye nutzen, um Thargoid-Einfälle
+  vorherzusehen, Sternenhäfen zu verteidigen und Thargoid-Kräfte im Kampf anzugreifen.
+modern_impact_de: Eagle Eye schuf eine dauerhafte Frühwarnkapazität im Konflikt gegen die Thargoids und
+  verdeutlichte Aegis' Abhängigkeit von der Zusammenarbeit mit der unabhängigen Piloten-Community.
+body_de: 'Aegis hat verkündet, dass sich die Initiative Eagle Eye als großer Erfolg erweist und zur Vertreibung
+  von Thargoid-Kräften aus Systemen im Pleiades-Nebel beigetragen hat.
+
+
+  Die orbitalen Überwachungsanlagen von Eagle Eye wurden im Laufe dieses Jahres errichtet, um Übertragungen
+  von bekannten Thargoid-Oberflächenstandorten zu überwachen. Diese Daten werden anschließend unabhängigen
+  Piloten zur Verfügung gestellt.
+
+
+  In einem Interview mit der Federal Times erklärte Admiral Aden Tanner:
+
+
+  „Ich habe keinen Zweifel daran, dass ohne diese Überwachungsdaten weitere Sternenhäfen in den Pleiaden
+  angegriffen und beschädigt worden wären. Erst letzte Woche konnten Thargoid-Einfälle in den Systemen
+  Lwalama und Lalande 4141 dank der Frühwarnungen von Eagle Eye energisch abgewehrt werden.“
+
+
+  „Wir alle schulden den mutigen Kommandanten, die die Thargoids im Kampf bekämpft haben, einen großen
+  Dank. Aegis wurde gegründet, um der Galaxis Schutz zu bieten, und mit der Hilfe tapferer Mitglieder
+  der galaktischen Gemeinschaft werden wir zweifellos siegen.“'
+entities:
+- name: Aegis
+  type: faction
+  role: Organisation that established and operates Eagle Eye
+- name: Eagle Eye
+  type: technology
+  role: Orbital surveillance network monitoring Thargoid transmissions
+- name: Aden Tanner
+  type: person
+  role: Admiral who assessed Eagle Eye's success
+- name: Federal Times
+  type: faction
+  role: News publication that interviewed Admiral Tanner
+- name: Lwalama
+  type: system
+  role: System where Thargoid incursions were resisted
+- name: Lalande 4141
+  type: system
+  role: System where Thargoid incursions were resisted
+arc_id: thargoid-contact
 ---
 
 

@@ -4,7 +4,7 @@ name: Autonomy's Mass Emancipation Operation
 type: arc
 start_date: null
 end_date: null
-article_count: 1
+article_count: 2
 key_entities: []
 description: In 3305, Tilbery Construction bought 4,000 Imperial slaves in Eotienses for a water treatment
   project. Unchain protested the risks of mass transport and questioned CEO Garrett Kline's experience.
@@ -16,6 +16,7 @@ description_de: Im Jahr 3305 kaufte Tilbery Construction in Eotienses 4.000 impe
   von Autonomy und wurde so zum Auftakt der Kontroverse über vertragsbasierte imperiale Sklaverei.
 phases:
 - Mass Purchase of Imperial Slaves (3305-06-08)
+- Federal Initiative Concludes (3304-02-23)
 summary: Tilbery Construction presented the purchase as a practical way to staff Port Isabelle's water
   treatment facility, while Unchain highlighted transport risks and the lack of information about the
   company. Autonomy's subsequent connection transformed the corporate transaction into an emancipation
@@ -26,16 +27,17 @@ summary_de: Tilbery Construction stellte den Kauf als praktische Möglichkeit da
   das Unternehmensgeschäft in eine Befreiungsaktion und lenkte den Blick auf die Möglichkeit, das Vertragswesen
   des Imperiums zur Befreiung von Sklaven zu nutzen.
 status: Ongoing
-outcome: Autonomy’s mass purchase of Imperial slaves opened the public phase of its wider emancipation
-  campaign rather than resolving the controversy. The operation demonstrated that a seemingly routine
-  corporate purchase could be repurposed for liberation. Transport conditions and the treatment of those
-  involved nevertheless remained central ethical concerns, so the controversy endured despite the purchase’s
-  emancipatory purpose.
-outcome_de: Der Massenkauf imperialer Sklaven durch Autonomy eröffnete die öffentliche Phase der umfassenderen
-  Emanzipationskampagne Autonomys, anstatt die Kontroverse zu beenden. Die Operation zeigte, dass ein
-  scheinbar routinemäßiger Unternehmenskauf für die Befreiung umgenutzt werden konnte. Die Transportbedingungen
-  und die Behandlung der Beteiligten blieben dennoch zentrale ethische Anliegen, sodass die Kontroverse
-  trotz der emanzipatorischen Absicht des Kaufs andauerte.
+outcome: Autonomy’s mass purchase of Imperial slaves inaugurated the public phase of its emancipation
+  campaign and showed how a routine corporate acquisition could serve liberation. It did not, however,
+  settle the controversy. Transport conditions and treatment of those involved remained central ethical
+  concerns, leaving criticism unresolved despite the operation’s emancipatory purpose. The conclusion
+  of the Federal Initiative on 23 February 3304 is a separate development and does not indicate a resolution
+  of this controversy.
+outcome_de: Autonomys Massenkauf imperialer Sklaven eröffnete die öffentliche Phase seiner Emanzipationskampagne
+  und zeigte, wie ein gewöhnlicher Unternehmenserwerb der Befreiung dienen konnte. Die Kontroverse wurde
+  dadurch jedoch nicht beendet. Transportbedingungen und Umgang mit den Betroffenen blieben zentrale ethische
+  Anliegen, weshalb die Kritik trotz des emanzipatorischen Ziels anhielt. Der am 23. Februar 3304 abgeschlossene
+  Federal Initiative ist eine separate Entwicklung und bedeutet keine Beilegung dieser Kontroverse.
 significance: medium
 
 ---

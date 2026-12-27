@@ -4,17 +4,13 @@ title: Week in Review
 slug: week_in_review
 date: '3304-03-04'
 source: GitHub
-summary: This week's major stories include the discovery of a new Thargoid Scout Marauder
-  vessel in the Pleiades and core system fringes, reported to be more manoeuvrable
-  but less resistant to weapons fire than Interceptors. Aegis confirmed Thargoids
-  are specifically targeting starports with Aegis laboratories, and defensive measures
-  have been increased. Colonia authorities decided to build a new security installation,
-  while Arek Crimson Vision Corporation launched a weapons campaign for Colonia. Admiral
-  Denton Patreus announced the successful conclusion of a joint Federal-Imperial operation
-  in the Pleiades Sector OI-T c3-7 and Arietis Sector XE-Z b4 systems.
-player_impact: Pilots who contributed to the Federal-Imperial operation can collect
-  rewards from Orcus Crag in Pleiades Sector OI-T c3-7 and PRE Logistics Support Beta
-  in Arietis Sector XE-Z b4.
+summary: Independent pilots confirmed a new Thargoid vessel, the Scout Marauder, in the Pleiades and on
+  the fringes of the core systems. Aegis identified Aegis laboratories as the specific target of recent
+  starport attacks, while Colonia strengthened its security and Admiral Patreus declared a joint Federal-Imperial
+  operation successful.
+player_impact: Pilots who contributed to the Federal-Imperial operation could collect rewards from Orcus
+  Crag in Pleiades Sector OI-T c3-7 and PRE Logistics Support Beta in Arietis Sector XE-Z b4. Independent
+  pilots could also continue supporting Colonia’s security and military campaigns against Thargoid hostility.
 persons:
 - Aden Tanner
 - Denton Patreus
@@ -26,26 +22,91 @@ groups:
 - Federation
 - Empire
 locations:
-- Pleiades Nebula
-- Colonia
 - Pleiades Sector OI-T c3-7
 - Arietis Sector XE-Z b4
-- Orcus Crag
-- PRE Logistics Support Beta
+- Colonia
 topics:
 - alien contact
-- construction
-- corporate expansion
-- ship
-- war
+- thargoid war
+- colonia
+- military operation
 arc_id: thargoid-contact
-modern_impact: The emergence of Thargoid Scout Marauders and targeted attacks on Aegis
-  facilities reveal an evolving and strategically aware alien threat.
+modern_impact: The Scout Marauder’s appearance and the deliberate targeting of Aegis laboratories demonstrated
+  that the Thargoids were adapting both their tactics and their strategic objectives. These developments
+  contributed to the escalation of the First Thargoid War and to the later reassessment of Aegis’s role
+  in humanity’s defence.
 legacy_weight: 5
 significance: high
 related_uuids:
 - b4a761d3-429d-5f0d-a30b-cda9b895740a
 - ef62b21e-1237-55a9-a914-3b80779440c5
+title_de: Rückblick auf die Woche
+summary_de: Unabhängige Piloten bestätigten ein neues Thargoid-Schiff, den Scout Marauder, in den Plejaden
+  und am Rand der Kernsysteme. Aegis stellte fest, dass Aegis-Laboratorien das konkrete Ziel der jüngsten
+  Angriffe auf Sternenhäfen waren; währenddessen verstärkte Colonia seine Sicherheit, und Admiral Patreus
+  erklärte eine gemeinsame föderal-imperiale Operation für erfolgreich.
+player_impact_de: Piloten, die sich an der gemeinsamen föderal-imperialen Operation beteiligt hatten,
+  konnten ihre Belohnungen auf Orcus Crag in Pleiades Sector OI-T c3-7 und auf PRE Logistics Support Beta
+  in Arietis Sector XE-Z b4 abholen. Unabhängige Piloten konnten zudem weiterhin Colonias Sicherheits-
+  und Militärkampagnen gegen die Thargoid-Feindseligkeiten unterstützen.
+modern_impact_de: Das Auftreten des Scout Marauder und die gezielte Angriffe auf Aegis-Laboratorien zeigten,
+  dass die Thargoids sowohl ihre Taktik als auch ihre strategischen Ziele anpassten. Diese Entwicklungen
+  trugen zur Eskalation des Ersten Thargoid-Krieges und zur späteren Neubewertung der Rolle von Aegis
+  bei der Verteidigung der Menschheit bei.
+body_de: "Hier sind die wichtigsten Nachrichten dieser Woche. \n\nBerichte unabhängiger Piloten bestätigen,\
+  \ dass in den Plejaden sowie am Rand der Kernsysteme ein neuer Typ von Thargoid-Schiff entdeckt wurde.\
+  \ Das Schiff, das von der Pilotenföderation als Thargoid Scout Marauder bezeichnet wird, soll manövrierfähiger\
+  \ als der Thargoid Interceptor, dafür aber weniger widerstandsfähig gegen Waffenfeuer sein. \n\nUnterdessen\
+  \ haben analytische Berichte von Aegis eine Regel hinter den jüngsten Angriffen der Thargoids auf Sternenhäfen\
+  \ bestätigt, bei denen Tausende Menschen getötet und die Infrastruktur lahmgelegt wurden. Admiral Aden\
+  \ Tanner, Aegis’ oberster militärischer Verbindungsmann, bestätigte, dass die Thargoids gezielt Sternenhäfen\
+  \ angreifen, in denen sich Aegis-Laboratorien befinden. Die Verteidigungsmaßnahmen an allen Sternenhäfen\
+  \ mit einer Aegis-Präsenz wurden verstärkt. \n\nDie Behörden in Colonia haben beschlossen, die Sicherheit\
+  \ durch den Bau einer neuen Sicherheitsanlage in der Region zu erhöhen. Die Arek Crimson Vision Corporation\
+  \ hat parallel eine Kampagne gestartet, um die militärische Stärke Colonias durch die Bereitstellung\
+  \ von Waffen für die Region zu stärken. Beide Initiativen sind eine direkte Reaktion auf die anhaltende\
+  \ Feindseligkeit der Thargoids. \n\nSchließlich hat Admiral Denton Patreus bekanntgegeben, dass die\
+  \ gemeinsame föderal-imperiale Operation in den Systemen Pleiades Sector OI-T c3-7 und Arietis Sector\
+  \ XE-Z b4 ihre Ziele erreicht hat. Zahlreiche unabhängige Piloten unterstützten die Kampagne, indem\
+  \ sie Thargoids vernichteten und Schwarze Boxen sowie persönliche Hinterlassenschaften von Thargoid-Angriffsorten\
+  \ bargen. \n\nUnd das waren die wichtigsten Nachrichten dieser Woche."
+entities:
+- name: Thargoid Scout Marauder
+  type: technology
+  role: Newly confirmed Thargoid vessel
+- name: Thargoid Interceptor
+  type: technology
+  role: Vessel used as a comparison for the Scout Marauder
+- name: Pilots Federation
+  type: faction
+  role: Assigned the Scout Marauder designation
+- name: Aegis
+  type: faction
+  role: Published analysis of starport attacks and increased its defences
+- name: Aden Tanner
+  type: person
+  role: Aegis chief military liaison
+- name: Arek Crimson Vision Corporation
+  type: faction
+  role: Launched a campaign to supply weapons to Colonia
+- name: Denton Patreus
+  type: person
+  role: Admiral who announced the joint operation’s success
+- name: Orcus Crag
+  type: station
+  role: Reward collection location
+- name: PRE Logistics Support Beta
+  type: station
+  role: Reward collection location
+- name: Pleiades Sector OI-T c3-7
+  type: system
+  role: Site of the joint operation
+- name: Arietis Sector XE-Z b4
+  type: system
+  role: Site of the joint operation
+- name: Colonia
+  type: system
+  role: Region expanding its security and military strength
 ---
 
 

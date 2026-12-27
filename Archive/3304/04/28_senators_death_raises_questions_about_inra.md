@@ -4,14 +4,11 @@ title: Senator’s Death Raises Questions about INRA
 slug: senators_death_raises_questions_about_inra
 date: '3304-04-28'
 source: GitHub
-summary: The murder of Imperial Senator Nestor Cartesius has sparked widespread speculation
-  about the INRA. Dr Oskar Kincaid, an Alliance historian, examined the INRA’s history
-  of biochemical warfare against Thargoids and rumours of experimentation. Editor
-  Jast Fernández suggested the killer was motivated by the discovery of Commander
-  Jameson’s ship logs proving the INRA manipulated and sacrificed him. Senator Pal
-  Vespasian appealed for the Cartesius family to be given space to grieve. Captain
-  Niamh Seutonia stated the IISS is pursuing forensic leads.
-player_impact: None explicitly stated.
+summary: The murder of Imperial Senator Nestor Cartesius has sparked speculation about the Intergalactic
+  Naval Reserve Arm and its historical activities. Commentators link the case to the INRA’s alleged biochemical
+  warfare against the Thargoids and to logs suggesting it manipulated and sacrificed Commander Jameson,
+  while Senator Pal Vespasian appeals for the family’s privacy and the IISS pursues forensic leads.
+player_impact: Not specifically mentioned
 persons:
 - Nestor Cartesius
 - Oskar Kincaid
@@ -23,22 +20,101 @@ groups:
 - Alliance
 - IISS
 - INRA
-locations:
-- Capitol
+locations: []
 topics:
-- alien contact
 - crime
 - investigation
-- research
-- war
-arc_id: thargoid-contact
-modern_impact: The murder of Senator Cartesius catalyzed public interest in INRA’s
-  dark history and the legacy of Commander Jameson’s betrayal.
+- thargoids
+- inra
+arc_id: inra-exposed
+modern_impact: The killing ties a contemporary Imperial murder investigation to renewed public scrutiny
+  of the INRA’s anti-Thargoid operations and the betrayal of Commander Jameson, developments central to
+  later revelations about the organisation.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 7df21833-aa87-5941-92ce-9de1d458f258
 - a67e8033-1128-5103-9440-e2ef7609ac4c
+title_de: Der Tod eines Senators wirft Fragen über die INRA auf
+summary_de: Der Mord an dem imperialen Senator Nestor Cartesius hat zu weit verbreiteten Spekulationen
+  über die Intergalactic Naval Reserve Arm geführt. Kommentatoren verbinden den Fall mit der vermuteten
+  biochemischen Kriegsführung der INRA gegen die Thargoiden und mit Aufzeichnungen, denen zufolge sie
+  Commander Jameson manipuliert und geopfert hat, während Senator Pal Vespasian um Ruhe für die Familie
+  bittet und der IISS forensischen Hinweisen nachgeht.
+player_impact_de: Nicht konkret genannt
+modern_impact_de: Die Tat verknüpft eine aktuelle imperialistische Mordermittlung mit erneuter öffentlicher
+  Kritik an den Operationen der INRA gegen die Thargoiden und am Verrat an Commander Jameson, Ereignissen,
+  die für spätere Enthüllungen über die Organisation von zentraler Bedeutung sind.
+body_de: 'Der Mord an dem imperialen Senator Nestor Cartesius hat zu weit verbreiteter öffentlicher Spekulation
+  und zu einem verstärkten Interesse an den Aktivitäten der Intergalactic Naval Reserve Arm geführt.
+
+
+  Dr. Oskar Kincaid, ein Historiker der Allianz, beleuchtete den Hintergrund des Falls:
+
+
+  „Die INRA wird schon immer mit Argwohn betrachtet. Zeitgenössische Aufzeichnungen deuten darauf hin,
+  dass sie während der ursprünglichen Invasion in den 3100ern an biochemischer Kriegsführung gegen die
+  Thargoiden beteiligt war. Es gab sogar Gerüchte über Experimente an lebenden Thargoid-Probanden, doch
+  damals sahen viele darin die einzige Möglichkeit, einer überlegenen feindlichen Macht Einhalt zu gebieten.“
+
+
+  „Warum eine so düstere Operation aus anderthalb Jahrhunderten nun zum Tod eines imperialen Senators
+  führen sollte, ist eine Frage der Vermutung. Doch es gibt zahlreiche dokumentierte Fälle nachträglicher
+  Vergeltung, in denen eine Familie – oder ihre Anhänger – von einer anderen Buße verlangt. Der Lauf der
+  Geschichte wird oft vom Fluss der Blutlinien abgelenkt.“
+
+
+  Jast Fernández, Chefredakteur eines unabhängigen Medienunternehmens, äußerte sich offener:
+
+
+  „Es ist klar, dass der Mörder durch die jüngste Entdeckung von Commander Jamesons Schiff und die Aufzeichnungen
+  motiviert wurde, die beweisen, dass er von der INRA manipuliert und geopfert wurde. Wenn einer von Cartesius’
+  Urgroßeltern dafür verantwortlich war, wird er dadurch natürlich zum Ziel. Und obwohl man Mord schwer
+  billigen kann, ist es auch schwer, hier keinen moralisch grauen Bereich zu sehen. Der Verrat der INRA
+  an Jameson ist ein monströses Unrecht, das nach Sühne schreit.“
+
+
+  Imperiale Nachrichtendienste übermittelten einen Appell von Senator Pal Vespasian:
+
+
+  „Der Verlust meines Freundes und Kollegen im Senat ist eine schreckliche Tragödie. Ich bitte darum,
+  dass Nestors Familie den nötigen Raum erhält, um zu trauern.“
+
+
+  Captain Niamh Seutonia, die die IISS-Ermittlungen leitet, veröffentlichte ebenfalls eine kurze Erklärung:
+
+
+  „Vermutungen über Senator Cartesius’ Tod sind in dieser Phase nicht hilfreich. Wir verfolgen derzeit
+  forensische Hinweise vom Tatort und führen gleichzeitig Hintergrundrecherchen durch. Ich werde die Öffentlichkeit
+  über die Tatsachen auf dem Laufenden halten.“'
+entities:
+- name: Nestor Cartesius
+  type: person
+  role: Murdered Imperial Senator
+- name: Intergalactic Naval Reserve Arm
+  type: faction
+  role: Organisation whose past activities are scrutinised after the murder
+- name: Dr Oskar Kincaid
+  type: person
+  role: Alliance historian commenting on the case
+- name: Thargoids
+  type: faction
+  role: Alien species allegedly targeted by the INRA’s biochemical warfare
+- name: Jast Fernández
+  type: person
+  role: Chief editor of an independent media outlet
+- name: Commander Jameson
+  type: person
+  role: Commander allegedly manipulated and sacrificed by the INRA
+- name: Pal Vespasian
+  type: person
+  role: Imperial senator appealing for privacy for the Cartesius family
+- name: Niamh Seutonia
+  type: person
+  role: IISS captain leading the murder investigation
+- name: IISS
+  type: faction
+  role: Imperial intelligence agency conducting the investigation
 ---
 
 

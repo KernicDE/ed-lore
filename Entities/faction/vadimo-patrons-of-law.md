@@ -11,11 +11,16 @@ related_entities:
 - inra
 - imperial-internal-security-service
 - utopia
-bio: Vadimo Patrons of Law is a organization in the Elite Dangerous universe, active
-  from 3304-04-27 to 3304-05-04. Frequently linked with Vadimo, Sikorsky Station,
-  Imperial Internal Security Service. The Vadimo Patrons of Law announced an elaborate
-  soirée in Vadimo. The Vadimo Patrons of Law, an Imperial organisation based in Vadimo,
-  has announced plans to host an elaborate soirée.
+bio: Vadimo Patrons of Law is a organization in the Elite Dangerous universe, active from 3304-04-27 to
+  3304-05-04. Frequently linked with Vadimo, Sikorsky Station, Imperial Internal Security Service. The
+  Vadimo Patrons of Law announced an elaborate soirée in Vadimo. The Vadimo Patrons of Law, an Imperial
+  organisation based in Vadimo, has announced plans to host an elaborate soirée.
+bio_de: Vadimo Patrons of Law ist eine Organisation im Universum von Elite Dangerous, die vom 27.04.3304
+  bis zum 04.05.3304 aktiv war. Sie wird häufig in Verbindung mit Vadimo, Sikorsky Station und dem Imperial
+  Internal Security Service genannt. Die Vadimo Patrons of Law kündigten eine aufwendige Soirée in Vadimo
+  an. Die in Vadimo ansässige imperiale Organisation Vadimo Patrons of Law kündigte Pläne an, eine aufwendige
+  Soirée auszurichten.
+
 ---
 
 
