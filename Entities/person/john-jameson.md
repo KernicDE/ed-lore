@@ -5,12 +5,17 @@ type: person
 first_seen_date: '3303-12-14'
 last_seen_date: '3304-07-29'
 mention_count: 12
-bio: 'John Jameson is a Commander in Elite Dangerous lore, active from 3303-12-14
-  to 3304-07-29. Affiliated with INRA, League of Reparation. Notable activities include:
-  Following the discovery of further INRA outposts, Emperor Arissa Lavigny-Duval and
-  Alliance Prime Minister Edmund Mahon have denounced the now-defu...; The murder
-  of Imperial Senator Nestor Cartesius has sparked widespread speculation about the
-  INRA.'
+bio: 'John Jameson is a Commander in Elite Dangerous lore, active from 3303-12-14 to 3304-07-29. Affiliated
+  with INRA, League of Reparation. Notable activities include: Following the discovery of further INRA
+  outposts, Emperor Arissa Lavigny-Duval and Alliance Prime Minister Edmund Mahon have denounced the now-defu...;
+  The murder of Imperial Senator Nestor Cartesius has sparked widespread speculation about the INRA.'
+bio_de: 'John Jameson ist ein Commander im Hintergrund von Elite Dangerous und war vom 14.12.3303 bis
+  zum 29.07.3304 aktiv. Er ist der INRA und der League of Reparation zugeordnet. Zu seinen bemerkenswerten
+  Aktivitäten gehören: Nach der Entdeckung weiterer INRA-Außenposten haben Kaiserin Arissa Lavigny-Duval
+  und der Allianz-Premierminister Edmund Mahon die inzwischen außer Funktion befindliche ... verurteilt;
+  die Ermordung des imperialen Senators Nestor Cartesius hat zu weitreichenden Spekulationen über die
+  INRA geführt.'
+
 ---
 
 

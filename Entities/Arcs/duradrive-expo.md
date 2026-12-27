@@ -4,7 +4,7 @@ name: Duradrive Expo
 type: arc
 start_date: null
 end_date: null
-article_count: 8
+article_count: 9
 key_entities: []
 description: Herculean Machines and Supratech compete at the Rackham Ultratech Expo with their personal
   computer prototypes, the Duradrive and the Torc. The Duradrive performs flawlessly while the Torc's
@@ -22,20 +22,22 @@ phases:
 - Fire Destroys Supratech Facility (3304-09-08)
 - Computer Designers’ Rivalry Escalates (3304-09-01)
 - Computer Firms Promote New Designs (3304-08-25)
+- New Computer Designs Announced (3304-08-17)
 summary: Herculean Machines' Duradrive outperforms Supratech's Torc at the Rackham Ultratech Expo, securing
   Zachary Rackham's funding.
 summary_de: Der Duradrive von Herculean Machines übertrifft den Torc von Supratech auf der Rackham-Ultratech-Expo
   und sichert sich Rackhams Finanzierung.
 status: Ongoing
-outcome: Herculean Machines won the Duradrive Expo and dominates personal computing, its market leadership
-  reinforced by substantial funding despite an investor exodus and a commodities appeal. Supratech recovered
-  only partially from the 8 September 3304 fire that destroyed its facility and remains weakened by reputational
-  damage. Computer firms are now promoting new designs, reflecting continuing competition in the sector.
-outcome_de: Herculean Machines gewann die Duradrive Expo und dominiert den Markt für persönliche Computer,
-  deren Marktführerschaft durch erhebliche Finanzierung trotz eines Abzugs von Investoren und einer Rohstoffkampagne
-  gestärkt wurde. Supratech erholte sich nur teilweise von dem Brand am 8. September 3304, der seine Produktionsstätte
-  zerstörte, und bleibt durch Imageverluste geschwächt. Computerunternehmen bewerben nun neue Konstruktionen,
-  was den anhaltenden Wettbewerb in der Branche widerspiegelt.
+outcome: Herculean Machines dominates personal computing after winning the Duradrive Expo, with substantial
+  funding reinforcing its market leadership despite an investor exodus. Supratech remains weakened by
+  reputational damage from the 8 September 3304 fire and has only partially recovered. Computer firms
+  continue promoting new designs, including recent announcements, reflecting ongoing competition in the
+  sector.
+outcome_de: Herculean Machines dominiert nach seinem Sieg auf der Duradrive Expo den persönlichen Computermarkt,
+  wobei umfangreiche Finanzmittel seine Marktführerschaft trotz eines Investorenexodus stärken. Supratech
+  leidet weiterhin unter dem Reputationsschaden durch den Brand am 8. September 3304 und hat sich nur
+  teilweise erholt. Computerhersteller stellen weiterhin neue Entwürfe vor, was den anhaltenden Wettbewerb
+  in der Branche widerspiegelt.
 significance: medium
 
 ---

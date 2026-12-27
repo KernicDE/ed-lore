@@ -9,10 +9,15 @@ related_entities:
 - federal-intelligence-agency
 - far-god-cult
 - rana
-bio: Interstellar Association of Universities is a organization in the Elite Dangerous
-  universe, active from 3304-08-18 to 3304-08-18. Frequently linked with Far God cult,
-  Rana, Federal Intelligence Agency. Professor Siobhan Vogel of the Interstellar Association
-  of Universities files a formal complaint, calling the arrest a dangerous precedent.
+bio: Interstellar Association of Universities is a organization in the Elite Dangerous universe, active
+  from 3304-08-18 to 3304-08-18. Frequently linked with Far God cult, Rana, Federal Intelligence Agency.
+  Professor Siobhan Vogel of the Interstellar Association of Universities files a formal complaint, calling
+  the arrest a dangerous precedent.
+bio_de: Interstellar Association of Universities ist eine Organisation im Universum von Elite Dangerous,
+  die vom 18.08.3304 bis zum 18.08.3304 aktiv war. Sie steht häufig in Verbindung mit dem Far-God-Kult,
+  Rana und der Federal Intelligence Agency. Professor Siobhan Vogel von der Interstellar Association of
+  Universities reicht eine formelle Beschwerde ein und bezeichnet die Verhaftung als gefährlichen Präzedenzfall.
+
 ---
 
 

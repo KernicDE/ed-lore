@@ -5,10 +5,13 @@ type: person
 first_seen_date: '3304-07-14'
 last_seen_date: '3304-08-17'
 mention_count: 3
-bio: Tori Theopolis is a emperor in the Elite Dangerous universe, active from 3304-07-14
-  to 3304-08-17. Closely associated with Federal Grand Lottery, Cobra Wing, Church
-  of Eternal Void. Spokesperson Tori Theopolis asks citizens to check with lottery
-  players they know.
+bio: Tori Theopolis is a emperor in the Elite Dangerous universe, active from 3304-07-14 to 3304-08-17.
+  Closely associated with Federal Grand Lottery, Cobra Wing, Church of Eternal Void. Spokesperson Tori
+  Theopolis asks citizens to check with lottery players they know.
+bio_de: Tori Theopolis ist eine Kaiserin im Universum von Elite Dangerous und war vom 14.07.3304 bis zum
+  17.08.3304 aktiv. Sie ist eng verbunden mit Federal Grand Lottery, Cobra Wing und Church of Eternal
+  Void. Sprecherin Tori Theopolis bittet die Bürger, sich bei ihnen bekannten Lottospielern zu erkundigen.
+
 ---
 
 

@@ -4,14 +4,11 @@ title: A Profile of Jordan Rochester
 slug: a_profile_of_jordan_rochester
 date: '3304-07-07'
 source: GitHub
-summary: Political journalist Cassia Carvalho compiles a profile of Federal Ambassador
-  Jordan Rochester for the Imperial Herald. The Rochester family traces back to Apollo
-  Rochester, the biggest landowner on Biggs Colony in Altair. Family matriarch Isolde
-  Rochester is a Congress member and Liberal Party supporter of Shadow President Felicia
-  Winters. Jordan's siblings include Jupiter Rochester (Core Dynamics executive),
-  Juno (Vice Admiral), Jocasta (Post Captain), and Jonah (the black sheep). At 34,
-  Jordan has overseen several high-level Federal diplomatic negotiations.
-player_impact: None
+summary: Political journalist Cassia Carvalho profiles Federal Ambassador Jordan Rochester, tracing his
+  family’s 200-year history from tycoon Apollo Rochester to its current political, corporate and naval
+  prominence. She highlights Jordan’s diplomatic career, his family’s ties to Felicia Winters and Core
+  Dynamics, and the questions raised by his engagement to Princess Aisling Duval.
+player_impact: Not specifically mentioned
 persons:
 - Jordan Rochester
 - Cassia Carvalho
@@ -26,17 +23,15 @@ groups:
 - Federal Diplomatic Corps
 - Liberal Party
 locations:
-- Biggs Colony
 - Altair
-- Sol
-- Mars
-- Olympus Village
+- Biggs Colony
 topics:
 - diplomacy
 - politics
-modern_impact: The profile establishes the Rochester family's deep political and corporate
-  roots in the Federation, contextualising the significance of Jordan's engagement
-  to an Imperial princess.
+- rochester-family
+modern_impact: The profile establishes the Rochester family’s deep political, corporate and military roots
+  in the Federation, contextualising the significance of Jordan Rochester’s engagement to an Imperial
+  princess and their later prominence in Federation politics.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -47,6 +42,117 @@ related_uuids:
 - d5e38d22-4fdf-50d4-9487-5f7c5162d42a
 - bf7e0803-3232-5106-beda-5e9cbfd0234e
 - 71380724-9d28-5323-b4f9-da0fd87a0f93
+title_de: Ein Porträt von Jordan Rochester
+summary_de: Die politische Journalistin Cassia Carvalho porträtiert den föderalen Botschafter Jordan Rochester
+  und zeichnet die über 200 Jahre alte Geschichte seiner Familie vom Tycoon Apollo Rochester bis zur heutigen
+  politischen, wirtschaftlichen und militärischen Bedeutung nach. Sie hebt Jordans diplomatische Laufbahn,
+  die Verbindungen seiner Familie zu Felicia Winters und Core Dynamics sowie die Fragen hervor, die seine
+  Verlobung mit Prinzessin Aisling Duval aufwirft.
+player_impact_de: Nicht konkret genannt
+modern_impact_de: Das Porträt legt die tief verwurzelte politische, wirtschaftliche und militärische Stellung
+  der Familie Rochester in der Föderation dar. Dadurch wird die Bedeutung von Jordan Rochesters Verlobung
+  mit einer imperialen Prinzessin und der späteren Prominenz der Familie in der Politik der Föderation
+  verständlich.
+body_de: 'Angesichts des öffentlichen Interesses an der Verlobung von Prinzessin Aisling Duval mit dem
+  föderalen Botschafter Jordan Rochester hat die politische Journalistin Cassia Carvalho für den Imperial
+  Herald ein Porträt verfasst:
+
+
+  „Jordan Rochester ist inzwischen im gesamten Imperium ein bekannter Name, obwohl nur wenige vor seiner
+  Verlobung mit Prinzessin Duval von ihm gehört hatten. In der Föderation jedoch wird der Name Rochester
+  seit über zweihundert Jahren mit Erfolg in Verbindung gebracht.“
+
+
+  „Der Name Rochester lässt sich auf den selbstgemachten Tycoon Apollo Rochester zurückführen, der der
+  größte Grundbesitzer der Biggs-Kolonie im Altair-System war. Jede nachfolgende Generation strebte nach
+  Ruhm und Reichtum, und der Ausdruck ‚so reich wie ein Rochester‘ ist inzwischen im allgemeinen Sprachgebrauch.“
+
+
+  „Das Oberhaupt der Familie ist Isolde Rochester. Sie ist Abgeordnete des Kongresses, eine einflussreiche
+  Persönlichkeit der Liberalen Partei und eine entschiedene Unterstützerin der Schattenpräsidentin Felicia
+  Winters. Isolde zog fünf Kinder auf, darunter Jordan, und ihre Erfolge inspirierten ihren Sohn, eine
+  politische Laufbahn einzuschlagen.“
+
+
+  „Jordans Geschwister wählten andere Wege. Der Älteste, Jupiter Rochester, ist Vorstandsmitglied von
+  Core Dynamics und verfügt über ein persönliches Vermögen in Milliardenhöhe. Vor fünfzehn Jahren schloss
+  auch er eine prominente Ehe, mit dem Schauspieler Tomas Turai. Inzwischen haben sie zwei heranwachsende
+  Kinder, die Tochter Kali und den Sohn Kalen.“
+
+
+  „Jordans Schwestern Juno und Jocasta haben beeindruckende Marinekarrieren hinter sich und tragen die
+  Dienstgrade Vice Admiral beziehungsweise Post Captain. Nur Jordans jüngerer Bruder Jonah besitzt keinen
+  Titel. Es heißt, er sei das schwarze Schaf der Familie.“
+
+
+  „Obwohl er erst 34 Jahre alt ist, hat Jordan bereits Maßstäbe gesetzt. Er hat mehrere hochrangige Verhandlungen
+  im Auftrag des Federal Diplomatic Corps geleitet und ist inzwischen ein vertrauenswürdiger Gesandter,
+  der für seinen Charme und sein diplomatisches Geschick bekannt ist.“
+
+
+  „Seine Zukunft dürfte mindestens ebenso interessant werden. Wie wird er die Rollen eines föderalen Staatsmannes
+  und eines imperialen Gemahls miteinander vereinbaren? Und welche weiterreichenden Folgen hat es, wenn
+  sich die Dynastie Rochester mit dem Haus Duval verbündet? Mehr noch als seine Vorgänger hat Jordan Rochester
+  bereits dafür gesorgt, dass sich die Geschichte den Namen seiner Familie merken wird.“'
+entities:
+- name: Jordan Rochester
+  type: person
+  role: Federal ambassador and fiancé of Princess Aisling Duval
+- name: Cassia Carvalho
+  type: person
+  role: Political journalist and author of the profile
+- name: Aisling Duval
+  type: person
+  role: Imperial princess and Jordan Rochester’s fiancée
+- name: Apollo Rochester
+  type: person
+  role: Tycoon and ancestor of the Rochester family
+- name: Isolde Rochester
+  type: person
+  role: Family matriarch, Congress member and Liberal Party figure
+- name: Jupiter Rochester
+  type: person
+  role: Jordan’s eldest brother and Core Dynamics executive
+- name: Tomas Turai
+  type: person
+  role: Actor and Jupiter Rochester’s husband
+- name: Kali
+  type: person
+  role: Jupiter Rochester’s daughter
+- name: Kalen
+  type: person
+  role: Jupiter Rochester’s son
+- name: Juno Rochester
+  type: person
+  role: Jordan’s sister and Vice Admiral
+- name: Jocasta Rochester
+  type: person
+  role: Jordan’s sister and Post Captain
+- name: Jonah Rochester
+  type: person
+  role: Jordan’s younger brother, described as the family’s black sheep
+- name: Felicia Winters
+  type: person
+  role: Shadow President supported by Isolde Rochester
+- name: Federal Diplomatic Corps
+  type: faction
+  role: Federal diplomatic service for which Jordan Rochester works
+- name: Congress
+  type: faction
+  role: Federal legislative body of which Isolde Rochester is a member
+- name: Liberal Party
+  type: faction
+  role: Federal political party in which Isolde Rochester is influential
+- name: Core Dynamics
+  type: faction
+  role: Corporation employing Jupiter Rochester as an executive
+- name: House of Duval
+  type: faction
+  role: Imperial ruling dynasty connected through Jordan’s engagement
+- name: Altair
+  type: system
+  role: Home system of Biggs Colony
+arc_id: rochester-scandal
 ---
 
 

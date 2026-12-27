@@ -5,12 +5,17 @@ type: person
 first_seen_date: '3303-10-19'
 last_seen_date: '3304-08-11'
 mention_count: 10
-bio: 'Nestor Cartesius is a Senator in Elite Dangerous lore, active from 3303-10-19
-  to 3304-08-11. Affiliated with Imperial Internal Security Service, INRA. Notable
-  activities include: The murder of Imperial Senator Nestor Cartesius has sparked
-  widespread speculation about the INRA.; Further abandoned INRA outposts have been
-  discovered, revealing that the mycoid fungus was an unplanned by-product of research
-  and was tested on li...'
+bio: 'Nestor Cartesius is a Senator in Elite Dangerous lore, active from 3303-10-19 to 3304-08-11. Affiliated
+  with Imperial Internal Security Service, INRA. Notable activities include: The murder of Imperial Senator
+  Nestor Cartesius has sparked widespread speculation about the INRA.; Further abandoned INRA outposts
+  have been discovered, revealing that the mycoid fungus was an unplanned by-product of research and was
+  tested on li...'
+bio_de: 'Nestor Cartesius ist ein Senator im Hintergrund von Elite Dangerous, der von 3303-10-19 bis 3304-08-11
+  aktiv war. Er war dem Imperial Internal Security Service und INRA zugehörig. Zu seinen bemerkenswerten
+  Aktivitäten gehören: Die Ermordung des imperialen Senators Nestor Cartesius hat weitreichende Spekulationen
+  über INRA ausgelöst. Weitere verlassene INRA-Außenposten wurden entdeckt, die zeigen, dass der Mykoidpilz
+  ein ungeplantes Nebenprodukt der Forschung war und an Li... getestet wurde.'
+
 ---
 
 

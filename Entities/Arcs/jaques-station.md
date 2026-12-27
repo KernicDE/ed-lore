@@ -12,54 +12,30 @@ key_entities:
 - colonia-co-operative
 - fuel-rats
 - lakon-spaceways
-description: The epic saga of Jaques Station, the galaxy's only travelling starport.
-  Its ambitious attempted jump to Beagle Point ended in disaster and disappearance,
-  but the station was eventually rediscovered in what became the Colonia region, sparking
-  a new wave of colonization.
-description_de: Die epische Saga der Jaques Station, der einzigen reisenden Sternenstation
-  der Galaxis. Ihr ehrgeiziger versuchter Sprung nach Beagle Point endete in Katastrophe
-  und Verschwinden, doch die Station wurde schließlich in der Region wiederentdeckt,
-  die als Colonia bekannt wurde, und löste eine neue Welle der Kolonisierung aus.
-summary: The epic journey of Jaques Station, a mobile Orbis starport that was accidentally
-  launched into deep space and later recovered, becoming a symbol of human resilience.
-summary_de: Die epische Reise der Jaques Station, einer mobilen Orbis-Sternenstation,
-  die versehentlich in den Tiefraum katapultiert wurde und später geborgen wurde –
-  und zum Symbol menschlicher Widerstandskraft wurde.
+description: The epic saga of Jaques Station, the galaxy's only travelling starport. Its ambitious attempted
+  jump to Beagle Point ended in disaster and disappearance, but the station was eventually rediscovered
+  in what became the Colonia region, sparking a new wave of colonization.
+description_de: Die epische Saga der Jaques Station, der einzigen reisenden Sternenstation der Galaxis.
+  Ihr ehrgeiziger versuchter Sprung nach Beagle Point endete in Katastrophe und Verschwinden, doch die
+  Station wurde schließlich in der Region wiederentdeckt, die als Colonia bekannt wurde, und löste eine
+  neue Welle der Kolonisierung aus.
+summary: The epic journey of Jaques Station, a mobile Orbis starport that was accidentally launched into
+  deep space and later recovered, becoming a symbol of human resilience.
+summary_de: Die epische Reise der Jaques Station, einer mobilen Orbis-Sternenstation, die versehentlich
+  in den Tiefraum katapultiert wurde und später geborgen wurde – und zum Symbol menschlicher Widerstandskraft
+  wurde.
 status: Resolved
-outcome: Jaques Station was located in the Colonia region. The rescue effort established
-  the Colonia Connection highway and sparked colonization of the region. In 3312,
-  the settlement celebrated its tenth anniversary with corporate backing from Lakon
-  Spaceways and a major supply initiative launched from Facece, its historic starting
-  system. Brewer Corporation provided the cargo megaships that transported commodities
-  and rare goods to Colonia, though the effort was ultimately deemed a partial success.
-  The Pilots' Federation subsequently directed its members to Colonia to await the
-  Colonia Council's final instructions for the celebrations. On 3312-08-06, the anniversary
-  festival officially began across the Colonia enclave, with colonists welcoming visitors,
-  major starports hosting events, and the Council confirming that the commodities received
-  had boosted regional markets. Vox Galactica reported that new tourist beacons would
-  be placed around the region to commemorate significant events from Colonia's first
-  decade. The celebrations concluded on 3312-08-20 when the Colonia Council confirmed
-  that Jaques Station had become a full megamarket with outfitting and services, and
-  that six tourist beacons had been placed in Colonia, Carcosa, Einheriar, Tir, Luchtaine
-  and Blua Eaec WW-E c14-1293.
-outcome_de: Die Jaques Station wurde in der Region Colonia lokalisiert. Die Rettungsaktion
-  etablierte die Handelsroute der Colonia-Verbindung und löste die Kolonisierung der
-  Region aus. 3312 feierte die Siedlung ihren zehnten Jahrestag mit Rückhalt durch
-  Konzerne wie Lakon Spaceways und einer großen Versorgungsinitiative, die von Facece
-  aus startete – ihrem historischen Ausgangssystem. Die Brewer Corporation stellte die
-  Fracht-Megaschiffe, die Waren und Seltene Güter nach Colonia transportierten; die
-  Aktion wurde letztlich jedoch nur als Teilerfolg gewertet. Die Pilots' Federation
-  wies ihre Mitglieder anschließend nach Colonia, um die abschließenden Anweisungen
-  des Colonia Council für die Feierlichkeiten abzuwarten. Am 6. August 3312 begann das
-  Jubiläumsfestival offiziell in der gesamten Enklave Colonia – Kolonisten begrüßten
-  Besucher, große Sternenstationen richteten Veranstaltungen aus, und der Council bestätigte,
-  dass die erhaltenen Waren die regionalen Märkte angekurbelt hätten. Vox Galactica berichtete,
-  dass neue Touristen-Beacons in der Region platziert werden, um bedeutende Ereignisse
-  aus dem ersten Jahrzehnt Colonias zu würdigen. Die Feierlichkeiten gingen am 20. August
-  3312 zu Ende, als der Colonia Council bestätigte, dass die Jaques Station zu einem
-  vollwertigen Megamarkt mit Outfitting- und Serviceleistungen geworden sei und dass
-  sechs Touristen-Beacons in Colonia, Carcosa, Einheriar, Tir, Luchtaine und Blua Eaec
-  WW-E c14-1293 platziert worden seien.
+outcome: Jaques Station, located in the Colonia region, is fully established as a megamarket with outfitting
+  and services. Its rescue in 3304 initiated the Colonia Connection highway and regional colonization.
+  The tenth-anniversary celebrations concluded on 3312-08-20 after supply initiatives and festivals, with
+  Colonia receiving a partial overall success and boosted regional markets. Six commemorative tourist
+  beacons now mark locations in Colonia, Carcosa, Einheriar, Tir, Luchtaine and Blua Eaec WW-E c14-1293.
+outcome_de: Jaques Station in der Region Colonia ist vollständig als Megamarkt mit Ausrüstung und Dienstleistungen
+  etabliert. Seine Rettung im Jahr 3304 leitete die Autobahn Colonia Connection und die Besiedlung der
+  Region ein. Die Feierlichkeiten zum zehnten Jahrestag endeten am 20.08.3312 nach Versorgungsinitiativen
+  und Festivals; die Versorgungsaktion gilt insgesamt als Teilerfolg, stärkte jedoch die regionalen Märkte.
+  Sechs Gedenk-Touristenbaken befinden sich nun in Colonia, Carcosa, Einheriar, Tir, Luchtaine und Blua
+  Eaec WW-E c14-1293.
 phases:
 - 'Phase 1: The Disappearance (3302-05-05)'
 - 'Phase 2: Rediscovery (3302-06-28)'
@@ -69,6 +45,9 @@ phases:
 - 'Phase 6: Pilots Federation Mobilisation (3312-07-27)'
 - 'Phase 7: Anniversary Festival Begins (3312-08-06)'
 - 'Phase 8: Anniversary Concludes with Megamarket (3312-08-20)'
+- Colonia Campaign Concludes (3304-07-06)
+article_count: 66
+
 ---
 
 

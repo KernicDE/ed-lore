@@ -4,12 +4,11 @@ title: Classic Children's Show Returns
 slug: classic_childrens_show_returns
 date: '3304-07-28'
 source: GitHub
-summary: The classic children's animated show Andromedaries, about spacefaring camel-like
-  lifeforms from another galaxy, is being remade for modern audiences after 40 years.
-  Blackshadow Productions promises a dark, blood-soaked journey of psychological discovery.
-  Original creator Vienna Langhorne expresses dismay. Fan society president Ogden
-  Smith defends the reboot as returning to the gritty drama fans enjoyed as children.
-player_impact: None
+summary: The classic children's animated show Andromedaries, about spacefaring camel-like lifeforms from
+  another galaxy, is being remade for modern audiences after 40 years. Blackshadow Productions promises
+  a dark, blood-soaked journey of psychological discovery, drawing dismay from original creator Vienna
+  Langhorne and support from fan society president Ogden Smith.
+player_impact: Not specifically mentioned
 persons:
 - Vienna Langhorne
 - Ogden Smith
@@ -19,12 +18,66 @@ groups:
 locations: []
 topics:
 - culture
-modern_impact: The Andromedaries reboot exemplifies the tension between nostalgic
-  fandom and creative reinterpretation in galactic entertainment.
+- entertainment
+- media
+modern_impact: The Andromedaries reboot exemplifies the tension between nostalgic fandom and creative
+  reinterpretation in galactic entertainment.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 920160cf-a2bd-51ac-b6f0-545d575cdc14
+title_de: Klassische Kinderserie kehrt zurück
+summary_de: Die klassische Zeichentrickserie Andromedaries für Kinder, die vom weltraumfahrenden, kamelförmigen
+  Lebensformen aus einer anderen Galaxie handelt, wird 40 Jahre später für ein modernes Publikum neu verfilmt.
+  Blackshadow Productions verspricht eine düstere, blutdurchtränkte Reise psychologischer Erkenntnis,
+  was ursprüngliche Schöpferin Vienna Langhorne entsetzt, während Fanklub-Präsident Ogden Smith das Reboot
+  unterstützt.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Das Reboot von Andromedaries veranschaulicht das Spannungsverhältnis zwischen nostalgischer
+  Fangemeinde und kreativer Neuinterpretation im galaktischen Unterhaltungswesen.
+body_de: 'Eine Kindersendung, die vor 40 Jahren große Beliebtheit erlangte, wird für ein modernes Publikum
+  neu verfilmt.
+
+
+  Das Zeichentrickprogramm, in dem es um weltraumfahrende, kamelförmige Lebensformen aus einer anderen
+  Galaxie ging, hieß Andromedaries. Nach vielen Jahren hat seine treue Fangemeinde Geld aufgebracht, damit
+  eine unabhängige Unterhaltungsgesellschaft die Rechte erwerben kann.
+
+
+  In einer Pressemitteilung von Blackshadow Productions heißt es:
+
+
+  „Diese neue Version von Andromedaries wird alte und neue Fans gleichermaßen begeistern. Wir werden eine
+  düstere, blutdurchtränkte Reise psychologischer Erkenntnis unternehmen und all die Prüfungen und Belastungen
+  der intergalaktischen Reise zeigen.“
+
+
+  Vienna Langhorne, die Schöpferin und Chefautorin der ursprünglichen Serie, kommentierte:
+
+
+  „Es geht um Kamele im Weltraum, zum Himmel noch einmal! Was machen diese Vollidioten da mit der Serie?“
+
+
+  Ogden Smith, Präsident der Andromedaries Superlative Society, sagte gegenüber den Medien:
+
+
+  „Bei allem gebührenden Respekt für Vienna Langhorne, aber sie versteht die Serie nicht so, wie wir sie
+  verstehen. Die neue Version wird den Zuschauern jenes dramatische, realistische und ernste Erlebnis
+  zurückbringen, das wir schon als Kinder genossen haben.“'
+entities:
+- name: Blackshadow Productions
+  type: faction
+  role: Independent entertainment company producing the reboot
+- name: Vienna Langhorne
+  type: person
+  role: Original creator and head writer critical of the reboot
+- name: Ogden Smith
+  type: person
+  role: President of the Andromedaries Superlative Society
+- name: Andromedaries Superlative Society
+  type: faction
+  role: Fan society supporting the reboot
+arc_id: null
 ---
 
 

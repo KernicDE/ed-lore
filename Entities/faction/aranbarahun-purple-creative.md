@@ -11,9 +11,13 @@ related_entities:
 - alliance
 - federal-intelligence-agency
 - league-of-reparation
-bio: 'A cultural and logistics faction operating in the booming Aranbarahun system,
-  Aranbarahun Purple Creative organised commodity drives and construction projects during
-  the politically turbulent summer of 3304.'
+bio: A cultural and logistics faction operating in the booming Aranbarahun system, Aranbarahun Purple
+  Creative organised commodity drives and construction projects during the politically turbulent summer
+  of 3304.
+bio_de: Aranbarahun Purple Creative ist eine Kultur- und Logistikfraktion, die im boomenden System Aranbarahun
+  aktiv ist. Im politisch turbulenten Sommer des Jahres 3304 organisierte sie Güterbeschaffungskampagnen
+  und Bauprojekte.
+
 ---
 
 

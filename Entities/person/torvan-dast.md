@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-02-02'
 last_seen_date: '3304-08-05'
 mention_count: 6
-bio: 'Torvan Dast is a key figure in Elite Dangerous lore, active from 3304-02-02
-  to 3304-08-05. Affiliated with Alliance. Notable activities include: Weekly summary
-  covering the dismantling of the League of Reparation and Riri McAllister''s arrest,
-  the Church of Eternal Void being declared illegal...; Weekly summary covering the
-  foiled assassination attempt on Aisling Duval, Riri McAllister being shot during
+bio: 'Torvan Dast is a key figure in Elite Dangerous lore, active from 3304-02-02 to 3304-08-05. Affiliated
+  with Alliance. Notable activities include: Weekly summary covering the dismantling of the League of
+  Reparation and Riri McAllister''s arrest, the Church of Eternal Void being declared illegal...; Weekly
+  summary covering the foiled assassination attempt on Aisling Duval, Riri McAllister being shot during
   her trial, the FIA investigation into ...'
+bio_de: 'Torvan Dast ist eine zentrale Figur in der Geschichte von Elite Dangerous, die von 3304-02-02
+  bis 3304-08-05 aktiv war. Sie war der Allianz angehörig. Zu ihren bedeutsamen Aktivitäten gehören: Wöchentliche
+  Zusammenfassungen zur Zerschlagung der League of Reparation und zur Verhaftung von Riri McAllister,
+  zur Verkündung der Illegalität der Church of Eternal Void …; wöchentliche Zusammenfassungen zur vereitelten
+  Mordanschlag auf Aisling Duval, zu Riri McAllister, die während ihres Prozesses erschossen wurde, und
+  zur Untersuchung der FIA bezüglich …'
+
 ---
 
 

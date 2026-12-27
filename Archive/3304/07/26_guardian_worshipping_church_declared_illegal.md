@@ -4,13 +4,12 @@ title: Guardian Worshipping Church Declared Illegal
 slug: guardian_worshipping_church_declared_illegal
 date: '3304-07-26'
 source: GitHub
-summary: The Church of Eternal Void is declared illegal in every system where it operates.
-  Cardinal Hieronymous and senior members are arrested for inciting violence against
-  the Far God sect. The death toll among Far God worshippers is now in the hundreds.
-  Councillor Quinn Damico praises the declaration. Juanita Bishop condemns it as a
-  perversion of justice. Dr Jameelah Griffin of the Galactic Interfaith Commune states
-  the Far God sect is the victim, not the aggressor.
-player_impact: None
+summary: The Guardian-worshipping Church of Eternal Void is outlawed in every system where it operates,
+  and Cardinal Hieronymous and senior members are arrested for inciting violence against the Thargoid-worshipping
+  Far God sect. With hundreds of Far God followers dead, Councillor Quinn Damico welcomes the ban, Juanita
+  Bishop condemns it as a perversion of justice, and Dr Jameelah Griffin identifies the Far God sect as
+  the victim.
+player_impact: Not specifically mentioned
 persons:
 - Cardinal Hieronymous
 - Quinn Damico
@@ -22,17 +21,83 @@ groups:
 - Galactic Interfaith Commune
 locations: []
 topics:
-- alien contact
 - religion
 - crime
-modern_impact: The Church of Eternal Void's ban represents a rare government intervention
-  against religious incitement, but also raises concerns about the state's role in
-  regulating belief systems during wartime.
+- alien contact
+modern_impact: The ban illustrates how authorities responded to the violence surrounding the Far God cult
+  during the Thargoid conflict and remains relevant to its later history. It also highlights the tension
+  between protecting religious freedom and intervening against belief systems linked to incitement and
+  bloodshed.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 166e5c41-db27-50de-a201-b4ba6503642b
 - 5b63a140-f545-5aa1-a7db-556be53ae92b
+title_de: Kirche der Guardian-Verehrung für illegal erklärt
+summary_de: Die Guardian-verehrende Church of Eternal Void wird in allen Systemen, in denen sie tätig
+  ist, für illegal erklärt; Kardinal Hieronymous und hochrangige Mitglieder werden wegen Anstiftung zur
+  Gewalt gegen die Thargoid-verehrende Far-God-Sekte verhaftet. Nachdem Hunderte Anhänger der Sekte getötet
+  wurden, begrüßt Stadträtin Quinn Damico das Verbot, Juanita Bishop verurteilt es als Perversion der
+  Gerechtigkeit, und Dr. Jameelah Griffin bezeichnet die Far-God-Sekte als Opfer.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Das Verbot verdeutlicht, wie staatliche Stellen auf die Gewalt rund um den Far-God-Kult
+  während des Thargoid-Konflikts reagierten, und ist für dessen spätere Geschichte relevant. Zugleich
+  zeigt es den Konflikt zwischen Religionsfreiheit und staatlichem Eingreifen gegen Glaubensgemeinschaften,
+  deren Umfeld mit Anstiftung und Blutvergießen in Verbindung gebracht wird.
+body_de: 'Die Church of Eternal Void, eine Randgruppe, die die Guardians verehrt, wurde in jedem System,
+  in dem sie tätig ist, für illegal erklärt.
+
+
+  Kardinal Hieronymous und andere hochrangige Mitglieder der Kirche wurden verhaftet, weil sie zu Gewalttaten
+  gegen die sogenannte ‚Far God‘-Sekte angestiftet haben sollen, die die Thargoids verehrt. Die Zahl der
+  Todesopfer in den Reihen der Far-God-Sekte geht inzwischen in die Hunderte, viele weitere Menschen sind
+  verletzt.
+
+
+  Stadträtin Quinn Damico lobte die Verlautbarung:
+
+
+  „Alle Bürger haben das Recht, die Religion auszuüben, die sie wählen, sofern diese Religion keinen Mord
+  billigt. Die Behörden haben das Richtige getan, um weiteres Blutvergießen zu verhindern.“
+
+
+  Die Entscheidung wurde von Juanita Bishop verurteilt, die eine Kampagne gegen die Far-God-Sekte leitet:
+
+
+  „Also dürfen diese kranken Thargoid-Liebhaber frei herumlaufen, während diejenigen hinter Gitter kommen,
+  die den Mut haben, sich ihnen entgegenzustellen. Illegal sollten jene Verräter sein, die den Feind anbeten!
+  Diese Perversion der Gerechtigkeit wird uns noch treffen, merkt meine Worte.“
+
+
+  Dr. Jameelah Griffin von der Galactic Interfaith Commune erklärte:
+
+
+  „Die Fähigkeit, zwischen Gesetzen und Glaubensüberzeugungen zu unterscheiden, ist das Kennzeichen einer
+  zivilisierten Gesellschaft. In diesem Fall betrachten wir die Far-God-Sekte trotz der umstrittenen Natur
+  ihres Glaubens als das Opfer und nicht als den Angreifer.“'
+entities:
+- name: Church of Eternal Void
+  type: faction
+  role: Outlawed Guardian-worshipping group whose senior members were arrested
+- name: Cardinal Hieronymous
+  type: person
+  role: Church leader arrested for inciting violence against the Far God sect
+- name: Far God sect
+  type: faction
+  role: Thargoid-worshipping religious group targeted by violence
+- name: Quinn Damico
+  type: person
+  role: Councillor who praises the declaration and arrests
+- name: Juanita Bishop
+  type: person
+  role: Anti-Far God campaign leader who condemns the decision
+- name: Jameelah Griffin
+  type: person
+  role: Galactic Interfaith Commune representative who describes the Far God sect as the victim
+- name: Galactic Interfaith Commune
+  type: faction
+  role: Interfaith organisation commenting on the persecution
+arc_id: far-god-cult
 ---
 
 

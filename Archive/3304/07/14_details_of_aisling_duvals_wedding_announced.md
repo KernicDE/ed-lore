@@ -4,13 +4,12 @@ title: Details of Aisling Duval's Wedding Announced
 slug: details_of_aisling_duvals_wedding_announced
 date: '3304-07-14'
 source: GitHub
-summary: The wedding of Princess Aisling Duval and Federal Ambassador Jordan Rochester
-  is scheduled for 25 August 3304 at the Imperial Palace on Emerald in the Cemiess
-  system. Invitations extend to all strata of society, with honour guards from both
-  the Federal Navy and Imperial Navy. Senator Zemina Torval continues her public disapproval,
-  calling it a PR exercise. Former Federal President Jasmina Halsey, now an Alliance
-  advisor, expresses enthusiasm for the peace opportunities the marriage represents.
-player_impact: None
+summary: The wedding of Princess Aisling Duval and Federal Ambassador Jordan Rochester is scheduled for
+  25 August 3304 at the Imperial Palace on Emerald in the Cemiess system. Invitations extend to all strata
+  of society, with honour guards from both the Federal Navy and Imperial Navy. Senator Zemina Torval continues
+  her public disapproval, calling it a PR exercise, while former Federal President Jasmina Halsey expresses
+  enthusiasm for the peace opportunities the marriage represents.
+player_impact: Not specifically mentioned
 persons:
 - Aisling Duval
 - Jordan Rochester
@@ -24,13 +23,11 @@ groups:
 - Alliance
 locations:
 - Cemiess
-- Emerald
-- Imperial Palace
 topics:
 - diplomacy
 - politics
-modern_impact: The wedding announcement crystallises both support and opposition to
-  the cross-superpower union, with political figures across the galaxy taking sides.
+modern_impact: The wedding announcement crystallises both support and opposition to the cross-superpower
+  union, with political figures across the galaxy taking sides.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -38,6 +35,55 @@ related_uuids:
 - 6794e4d2-d654-5896-9bca-ec103cd2a5f4
 - d5e38d22-4fdf-50d4-9487-5f7c5162d42a
 - 9d504b23-ad0b-5f30-b024-01047817945d
+title_de: Details zur Hochzeit von Aisling Duval bekanntgegeben
+summary_de: Die Hochzeit von Prinzessin Aisling Duval und dem föderalen Botschafter Jordan Rochester ist
+  für den 25. August 3304 im Imperial Palace auf Emerald im System Cemiess geplant. Die Einladungen richten
+  sich an alle Gesellschaftsschichten, und Ehrengarden der Flotten der Föderation und des Imperiums sollen
+  teilnehmen. Senatorin Zemina Torval kritisiert das Ereignis weiterhin öffentlich als PR-Maßnahme, während
+  die ehemalige föderale Präsidentin Jasmina Halsey die Friedenschancen der Verbindung begrüßt.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die Hochzeitsankündigung verdeutlicht sowohl die Unterstützung als auch den Widerstand
+  gegen die Verbindung zwischen zwei Supermächten und zeigt, wie sich politische Persönlichkeiten im gesamten
+  Galaxy positionieren.
+body_de: "Die Hochzeit von Prinzessin Aisling Duval und dem föderalen Botschafter Jordan Rochester ist\
+  \ inzwischen weitgehend durchgeplant, und ein Termin für die Zeremonie wurde bestätigt. \n\nEin offizielles\
+  \ Verlautbarungschreiben wurde sowohl in der Federal Times als auch im Imperial Herald veröffentlicht:\
+  \ \n\n„Ihre Kaiserliche Hoheit Prinzessin Aisling Duval und der ehrenwerte Botschafter Jordan Rochester\
+  \ haben die Freude, die Begehung ihrer Hochzeit am Samstag, dem 25. August 3304, im Imperial Palace\
+  \ auf Emerald im System Cemiess bekanntzugeben.“ \n\n„Vertretern aller Gesellschaftsschichten wurden\
+  \ Einladungen zugesandt. Ein Ehrengarde aus Schiffen der föderalen Flotte und der imperialen Flotte\
+  \ wird anwesend sein. Das Paar wünscht sich, dass alle Bürger des Galaxy gemeinsam ihre Verbindung feiern.“\
+  \ \n\nEs gibt Kritik an Prinzessin Duvals Wahl des Ehepartners, und einige imperiale Bürger äußern ihre\
+  \ Enttäuschung über die bevorstehende Hochzeit. Senatorin Zemina Torval äußerte ihre Missbilligung weiterhin\
+  \ öffentlich: \n\n„Das ist nichts weiter als eine PR-Maßnahme, die ausschließlich politischem und finanziellem\
+  \ Vorteil dient. Die Prinzessin sollte die Politik des Imperiums nicht zum eigenen Nutzen untergraben.“\
+  \ \n\nDoch es gibt ebenso große Unterstützung für das, was viele für eine aufrichtige Liebe halten.\
+  \ Die ehemalige föderale Präsidentin Jasmina Halsey, die derzeit als Beraterin der Allianz tätig ist,\
+  \ erklärte: \n\n„Ich bin sehr begeistert von den Chancen auf Frieden, die diese Ehe bringen wird. Diese\
+  \ Beziehung steht für eine neue Ära der Freundschaft, von der die gesamte Menschheit profitieren wird.“"
+entities:
+- name: Aisling Duval
+  type: person
+  role: Imperial princess and bride
+- name: Jordan Rochester
+  type: person
+  role: Federal Ambassador and groom
+- name: Zemina Torval
+  type: person
+  role: Imperial Senator criticising the wedding
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President and Alliance advisor supporting the marriage
+- name: Cemiess
+  type: system
+  role: Location of the Imperial Palace where the wedding will take place
+- name: Federal Navy
+  type: faction
+  role: Providing vessels for the wedding honour guard
+- name: Imperial Navy
+  type: faction
+  role: Providing vessels for the wedding honour guard
+arc_id: rochester-scandal
 ---
 
 

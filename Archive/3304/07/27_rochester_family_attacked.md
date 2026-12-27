@@ -4,15 +4,13 @@ title: Rochester Family Attacked
 slug: rochester_family_attacked
 date: '3304-07-27'
 source: GitHub
-summary: Members of the Rochester family come under personal and political attack
-  following Jordan Rochester's engagement to Aisling Duval. Kali Rochester, Jordan's
-  teenage niece, is physically assaulted by students chanting anti-Imperial slogans
-  at Olympus Village University. Her father Jupiter Rochester, a Core Dynamics executive,
-  faces criticism from shareholders as Core Dynamics stock drops 18 per cent. Congress
-  members demand assurances from Isolde Rochester that the Federation will not relinquish
-  influence to the Empire. Isolde defends the marriage as the start of a new era of
-  cooperation.
-player_impact: None
+summary: Mitglieder der Familie Rochester werden nach der Verlobung von Botschafter Jordan Rochester mit
+  Prinzessin Aisling Duval persönlich und politisch attackiert. Seine Nichte Kali wird auf dem Campus
+  der Olympus Village University angegriffen, während sein Bruder Jupiter Rochester als Vorstand von Core
+  Dynamics wegen des um 18 Prozent gefallenen Aktienkurses in der Kritik steht. Im Kongress verlangt man
+  Zusicherungen, dass die Föderation durch die Verbindung keinen Einfluss an das Imperium verliert, während
+  Isolde Rochester die Ehe als Beginn einer neuen Kooperation verteidigt.
+player_impact: Not specifically mentioned
 persons:
 - Jordan Rochester
 - Kali Rochester
@@ -26,18 +24,16 @@ groups:
 - Federal Congress
 - Liberal Party
 locations:
-- Olympus Village
-- Mars
-- Sol
-- Altair
-- Biggs Colony
+- Olympus Village University
 topics:
-- crime
 - politics
-- corporate expansion
-modern_impact: The attacks on the Rochester family demonstrate how cross-superpower
-  political unions can trigger nationalist backlash, affecting both personal safety
-  and corporate interests.
+- crime
+- corporate
+- federation
+modern_impact: Die Angriffe zeigen, wie eine Verbindung zwischen den beiden Supermächten nationalistische
+  Gegenspieler auf politischer, gesellschaftlicher und wirtschaftlicher Ebene provoziert. Der Konflikt
+  bildet einen frühen Abschnitt des Rochester-Skandals und der Spannungen um die Beziehung zwischen Jordan
+  Rochester und Aisling Duval.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -47,6 +43,58 @@ related_uuids:
 - 71380724-9d28-5323-b4f9-da0fd87a0f93
 - 732cda56-878b-56fa-a537-27eff4a56990
 - 00be4816-785d-537c-9e05-ba4677220927
+title_de: Familie Rochester angegriffen
+summary_de: Mitglieder der Familie Rochester werden nach der Verlobung von Botschafter Jordan Rochester
+  mit Prinzessin Aisling Duval persönlich und politisch attackiert. Seine Nichte Kali wird auf dem Campus
+  der Olympus Village University angegriffen, während sein Bruder Jupiter Rochester als Vorstand von Core
+  Dynamics wegen des um 18 Prozent gefallenen Aktienkurses in der Kritik steht. Im Kongress verlangt man
+  Zusicherungen, dass die Föderation durch die Verbindung keinen Einfluss an das Imperium verliert, während
+  Isolde Rochester die Ehe als Beginn einer neuen Kooperation verteidigt.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Die Angriffe zeigen, wie eine Verbindung zwischen den beiden Supermächten nationalistische
+  Gegenspieler auf politischer, gesellschaftlicher und wirtschaftlicher Ebene provoziert. Der Konflikt
+  bildet einen frühen Abschnitt des Rochester-Skandals und der Spannungen um die Beziehung zwischen Jordan
+  Rochester und Aisling Duval.
+body_de: "Mitglieder der Familie Rochester sind persönlichen und politischen Angriffen ausgesetzt, nachdem\
+  \ sich der föderale Botschafter Jordan Rochester mit Prinzessin Aisling Duval verlobt hat.\n\nMehrere\
+  \ Medien berichteten über einen Vorfall, in den Jordans nichten Kali verwickelt war: \n\n„Auf dem Campus\
+  \ der Olympus Village University wurde gestern ein körperlicher Angriff auf Kali Rochester gemeldet.\
+  \ Studenten umringten Frau Rochester und bedrängten sie, während sie ant-i-imperiale Parolen skandierten.\
+  \ Der Angriff wurde durch ihr privates Sicherheitsteam abgewehrt.“\n\nIn der Zwischenzeit erschien Kalis\
+  \ Vater Jupiter Rochester in einem Finanzbericht der Federal Times: \n\n„Die Aktie von Core Dynamics\
+  \ ist diesen Monat um 18 Prozent gefallen, zweifellos aufgrund der Verbindung der Familie des Vorstandsvorsitzenden\
+  \ mit einer imperialen Prinzessin. Jupiter Rochester gerät sowohl von Aktionären als auch vom Management\
+  \ unter Beschuss, die befürchten, dass eine der Stützen der Föderation an Integrität verliert.“\n\n\
+  Auch im Kongress wurden Fragen an Isolde Rochester, die Mutter von Jordan Rochester, gestellt. Viele\
+  \ Abgeordnete verlangten Zusicherungen, dass die Föderation nach der Hochzeit keinen Einfluss oder kein\
+  \ Territorium an das Imperium abtreten werde.\n\nIsolde Rochester veröffentlichte folgende Erklärung:\
+  \ \n\n„Konservative Kräfte reagieren immer negativ auf Veränderungen, selbst wenn diese Veränderung\
+  \ im Interesse der Gesellschaft liegt. Die Beziehung meines Sohnes zu Ihrer Kaiserlichen Hoheit steht\
+  \ nicht nur für eine Verbindung zwischen den Rochesters und dem Hause Duval, sondern für den Beginn\
+  \ einer neuen Ära der Zusammenarbeit, die uns alle stärken wird.“"
+entities:
+- name: Jordan Rochester
+  type: person
+  role: Föderaler Botschafter und Verlobter von Aisling Duval
+- name: Aisling Duval
+  type: person
+  role: Imperiale Prinzessin
+- name: Kali Rochester
+  type: person
+  role: Nichte Jordan Rochesters und Opfer eines Angriffs
+- name: Jupiter Rochester
+  type: person
+  role: Vater von Kali und Vorstandsvorsitzender von Core Dynamics
+- name: Isolde Rochester
+  type: person
+  role: Mutter Jordan Rochesters, die die Beziehung ihres Sohnes öffentlich verteidigt
+- name: Core Dynamics
+  type: faction
+  role: Föderales Unternehmen, dessen Aktienkurs infolge des Skandals fällt
+- name: Olympus Village University
+  type: station
+  role: Bildungseinrichtung, auf deren Campus Kali Rochester angegriffen wird
+arc_id: rochester-scandal
 ---
 
 

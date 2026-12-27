@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-07-12'
 last_seen_date: '3304-07-29'
 mention_count: 6
-bio: 'Cardinal Hieronymous is a Admiral in Elite Dangerous lore, active from 3304-07-12
-  to 3304-07-29. Affiliated with Far God cult, Church of Eternal Void, Alliance. Notable
-  activities include: The Church of Eternal Void, which worships the Guardians, declares
-  war on the Far God cult.; Weekly summary covering Admiral Varma''s arrest, the Church
-  of Eternal Void declaring war on the Far God cult, Aisling Duval''s wedding date
-  announce...'
+bio: 'Cardinal Hieronymous is a Admiral in Elite Dangerous lore, active from 3304-07-12 to 3304-07-29.
+  Affiliated with Far God cult, Church of Eternal Void, Alliance. Notable activities include: The Church
+  of Eternal Void, which worships the Guardians, declares war on the Far God cult.; Weekly summary covering
+  Admiral Varma''s arrest, the Church of Eternal Void declaring war on the Far God cult, Aisling Duval''s
+  wedding date announce...'
+bio_de: 'Kardinal Hieronymous ist ein Admiral in der Lore von Elite Dangerous und war vom 12.07.3304 bis
+  zum 29.07.3304 aktiv. Er ist dem Far God cult, der Church of Eternal Void und der Allianz angehörig.
+  Zu seinen bemerkenswerten Aktivitäten gehören: Die Church of Eternal Void, die die Guardians verehrt,
+  erklärt dem Far God cult den Krieg.; Wöchentliche Zusammenfassung zur Verhaftung von Admiral Varma,
+  zur Kriegserklärung der Church of Eternal Void an den Far God cult und zur Ankündigung des Hochzeitstermins
+  von Aisling Duval…'
+
 ---
 
 

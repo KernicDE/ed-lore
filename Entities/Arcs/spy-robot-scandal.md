@@ -17,12 +17,9 @@ description: The Federal Times exposes a corporate espionage operation where Mar
 summary: A corporate blackmail scheme using hacked household robots to spy on Sol system's elite, exposed
   by the Federal Times.
 status: Resolved
-outcome: The Spy Robot Scandal is closed. The Mars Tribune was shut down for espionage-equipped robots;
-  the Macrosphere Initiative ended and Achilles Corporation stripped spyware from its products. Investigations
-  were redirected, an FSS agent suspended, Tribune denials dismissed, and Kingsley Cordova's group remains
-  linked to surveillance. A fear spike was logged on 3304-10-11, but public trust in robotics largely
-  recovered. Subsequently, a robot exposed corporate fraud on 3304-09-20; the notice „Achilles Corp Initiative
-  Concludes“ confirms completed remediation.
+outcome: 'The Spy Robot Scandal is closed: the Mars Tribune was shut down, the Macrosphere Initiative
+  concluded after Achilles removed spyware, and public trust in robotics largely recovered. Kingsley Cordova’s
+  group remains linked to surveillance. A rogue robot remains missing since 3304-08-11, its fate unresolved.'
 phases:
 - 'Phase 1: The Whistleblower (3304-11-15)'
 - 'Phase 2: The Kill Switch (3304-11-22)'
@@ -42,14 +39,12 @@ phases:
 - Further Surveillance Robots Discovered (3304-10-05)
 - Robot Surveillance Program Discovered (3304-09-28)
 - Robot Exposes Corporate Fraud (3304-09-20)
-article_count: 16
-outcome_de: Der Spionage-Roboterskandal ist abgeschlossen. Der Mars Tribune wurde wegen Spionage-roboter
-  geschlossen; die Makrosphären-Initiative endete, und die Achilles Corporation entfernte Spyware aus
-  ihren Produkten. Ermittlungen wurden neu ausgerichtet, ein FSS-Agent suspendiert und Dementis des Tribune
-  verworfen; Kingsley Cordovas Gruppe bleibt mit Überwachung verbunden. Am 3304-10-11 wurde ein Angstanstieg
-  registriert, doch das Vertrauen in Robotik hat sich weitgehend erholt. Später deckte ein Roboter am
-  3304-09-20 einen Betrugskomplex auf; die Mitteilung „Achilles Corp Initiative Concludes“ bestätigt die
-  abgeschlossene Sanierung.
+- Rogue Robot Missing (3304-08-11)
+article_count: 17
+outcome_de: 'Der Spionage-Roboter-Skandal ist abgeschlossen: Die Mars Tribune wurde geschlossen, die Macrosphere-Initiative
+  nach der Entfernung von Spionagesoftware durch Achilles beendet und das öffentliche Vertrauen in Robotik
+  weitgehend wiederhergestellt. Kingsley Cordovas Gruppe steht weiterhin im Zusammenhang mit Überwachung.
+  Ein außer Kontrolle geratener Roboter gilt seit dem 3304-08-11 als vermisst; sein Schicksal ist ungeklärt.'
 
 ---
 
