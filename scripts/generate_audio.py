@@ -9,6 +9,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 import time
@@ -167,12 +168,23 @@ def compute_hash(text: str, model: str, voice: str) -> str:
     return hashlib.sha256(f"{model}|{voice}|{text}".encode("utf-8")).hexdigest()[:16]
 
 
-def generate_one(tts: "ptts.TTS", text: str, output_path: Path) -> bool:
+def find_ffmpeg() -> str | None:
+    found = shutil.which("ffmpeg")
+    if found:
+        return found
+    try:
+        import imageio_ffmpeg
+        return imageio_ffmpeg.get_ffmpeg_exe()
+    except Exception:
+        return None
+
+
+def generate_one(tts: "ptts.TTS", text: str, output_path: Path, ffmpeg_bin: str) -> bool:
     wav_path = output_path.with_suffix(".tmp.wav")
     try:
         tts.save(str(wav_path), text)
         subprocess.run(
-            ["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav_path),
+            [ffmpeg_bin, "-y", "-loglevel", "error", "-i", str(wav_path),
              "-codec:a", "libmp3lame", "-q:a", "4", str(output_path)],
             check=True,
         )
@@ -289,13 +301,19 @@ def main():
         print("HF_TOKEN is not set — phonon-40m-de is gated on Hugging Face. Skipping DE run.", file=sys.stderr, flush=True)
         return
 
+    ffmpeg_bin = find_ffmpeg()
+    if not ffmpeg_bin:
+        print("ERROR: ffmpeg not found (install ffmpeg or imageio-ffmpeg). Aborting before TTS synthesis.", file=sys.stderr, flush=True)
+        sys.exit(1)
+    print(f"Using ffmpeg: {ffmpeg_bin}", flush=True)
+
     start_time = time.monotonic()
     ptts.set_num_threads(args.threads or (os.cpu_count() or 4))
     tts = ptts.TTS(cfg["model"], lang=cfg["lang"], voice=voice, quant=cfg["quant"])
     generated = failed = 0
 
     for i, (uuid, text, output_path, text_hash) in enumerate(queue, 1):
-        if generate_one(tts, text, output_path):
+        if generate_one(tts, text, output_path, ffmpeg_bin):
             manifest[uuid] = text_hash
             generated += 1
         else:
@@ -319,6 +337,8 @@ def main():
     manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
     print(f"\nDone: {generated} generated, {failed} failed")
     print(f"Audio files: {len(manifest)} in manifest, {len(list(audio_dir.glob('*.mp3')))} on disk")
+    if generated == 0 and failed > 0:
+        sys.exit(1)
 
 
 if __name__ == "__main__":

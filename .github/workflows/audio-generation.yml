@@ -16,8 +16,8 @@ permissions:
   id-token: write
 
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: audio-generation
+  cancel-in-progress: false
 
 jobs:
   build-and-deploy:
@@ -42,7 +42,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install Python deps
-        run: pip install pyyaml ptts requests httpx tqdm
+        run: pip install pyyaml ptts imageio-ffmpeg requests httpx tqdm
 
       - name: Fetch new articles
         run: python3 scripts/fetch.py --api-only --no-overwrite
@@ -89,6 +89,7 @@ jobs:
           key: phonon-models-v1
 
       - name: Generate audio (EN)
+        continue-on-error: true
         run: |
           if [ "${{ github.event.inputs.full_rebuild }}" == "true" ]; then
             echo "Running extended rebuild batch (up to 3h)..."
@@ -161,7 +162,7 @@ jobs:
           git config user.email "github-actions@github.com"
           git add scripts/audio_manifest.json scripts/audio_manifest_de.json
           git diff --cached --quiet || git commit -m "Update audio manifests [skip ci]"
-          git push origin main || true
+          (git pull --rebase origin main && git push origin main) || true
 
       - name: Save EN audio cache
         uses: actions/cache@v5
@@ -190,6 +191,9 @@ jobs:
   deploy:
     needs: build-and-deploy
     runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

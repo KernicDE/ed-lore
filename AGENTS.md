@@ -350,7 +350,7 @@ Some devices have multiple GitHub accounts logged in via `gh` (e.g. `KernicDE` +
 
 | Task | Command |
 |------|---------|
-| Install Python deps | `pip install pyyaml httpx tqdm ptts requests` (+ system `ffmpeg`) |
+| Install Python deps | `pip install pyyaml httpx tqdm ptts imageio-ffmpeg requests` (or system `ffmpeg`) |
 | Fetch / refresh archive | `python scripts/fetch.py` *(destructive)* |
 | Validate enrichment | `python scripts/validate_enrichment.py` |
 | Build graph + client JSONs | `python scripts/build_graph.py` |
