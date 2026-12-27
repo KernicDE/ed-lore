@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3304-08-10'
 last_seen_date: '3304-08-19'
 mention_count: 4
-bio: 'Superintendent of Aegis Research, Marla Poulsen coordinated humanitarian rescue
-  operations during the Thargoid conflict in the Pleiades Nebula.'
+bio: Superintendent of Aegis Research, Marla Poulsen coordinated humanitarian rescue operations during
+  the Thargoid conflict in the Pleiades Nebula.
+bio_de: Superintendentin von Aegis Research koordinierte Marla Poulsen humanitäre Rettungsoperationen
+  während des Thargoid-Konflikts im Plejadennebel.
+
 ---
 
 

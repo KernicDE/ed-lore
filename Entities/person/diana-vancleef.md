@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-08-17'
 last_seen_date: '3304-08-26'
 mention_count: 3
-bio: Diana VanCleef is a scientist in the Elite Dangerous universe, active from 3304-08-17
-  to 3304-08-26. Closely associated with Colonia Council, Colonia Research Division.
-  Scientific adviser Professor Diana VanCleef states the facility will provide reliable
-  sustainable food for the region. Professor Diana VanCleef states the facility will
-  provide biofoods and super-grains and contain a dedicated research laboratory for
-  developing new biotech crops.
+bio: Diana VanCleef is a scientist in the Elite Dangerous universe, active from 3304-08-17 to 3304-08-26.
+  Closely associated with Colonia Council, Colonia Research Division. Scientific adviser Professor Diana
+  VanCleef states the facility will provide reliable sustainable food for the region. Professor Diana
+  VanCleef states the facility will provide biofoods and super-grains and contain a dedicated research
+  laboratory for developing new biotech crops.
+bio_de: Diana VanCleef ist eine Wissenschaftlerin im Universum von Elite Dangerous, die von 3304-08-17
+  bis 3304-08-26 aktiv war. Sie ist eng mit Colonia Council und Colonia Research Division verbunden. Die
+  wissenschaftliche Beraterin Professor Diana VanCleef erklärt, die Anlage werde zuverlässig und nachhaltig
+  Lebensmittel für die Region bereitstellen. Professor Diana VanCleef zufolge wird die Anlage Biokost
+  und Supergetreide liefern und ein eigenes Forschungslabor zur Entwicklung neuer Biotech-Nutzpflanzen
+  enthalten.
+
 ---
 
 

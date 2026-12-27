@@ -4,13 +4,11 @@ title: Computer Firms Promote New Designs
 slug: computer_firms_promote_new_designs
 date: '3304-08-25'
 source: GitHub
-summary: Rival technology companies Supratech and Herculean Machines release press
-  statements promoting new personal computer designs. CEO Scorpio DeVorrow describes
-  the Torc's holographic technology and flexible crystalline structure. Owner Maddox
-  Hurd emphasises the Duradrive's toughness and durability. Both companies confirm
-  they will exhibit at the Rackham Ultratech Expo on 3 October, sponsored by Rackham
-  Capital Investments.
-player_impact: None
+summary: 'Supratech and Herculean Machines promote rival personal-computer designs: Supratech CEO Scorpio
+  DeVorrow presents the Torc''s holographic technology and flexible crystalline structure, while Herculean
+  Machines owner Maddox Hurd emphasises the Duradrive''s toughness and durability. Both companies plan
+  to exhibit fully functional prototypes at the Rackham Ultratech Expo on 3 October.'
+player_impact: Not specifically mentioned
 persons:
 - Scorpio DeVorrow
 - Maddox Hurd
@@ -19,21 +17,65 @@ groups:
 - Supratech
 - Herculean Machines
 - Rackham Capital Investments
-locations:
-- Mars
-- Teorge
-- Vega Devese
+locations: []
 topics:
-- corporate expansion
+- corporate rivalry
 - technology
-modern_impact: The intensifying rivalry between Supratech and Herculean Machines challenges
-  the personal computing duopoly, promising innovation in wearable holographics and
-  rugged devices.
+- product development
+modern_impact: The intensifying rivalry between Supratech and Herculean Machines challenges the personal
+  computing duopoly, promising innovation in wearable holographics and rugged devices.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 49853107-955f-559c-9f20-c306b8423506
 - 493f0e6e-d257-5536-bc17-df5c97d32d7c
+title_de: Computerfirmen werben für neue Modelle
+summary_de: 'Supratech und Herculean Machines werben für konkurrierende Personalcomputer-Designs: Supratech-CEO
+  Scorpio DeVorrow stellt die holographische Technologie und die flexible kristalline Struktur des Torc
+  vor, während Maddox Hurd, Eigentümer von Herculean Machines, die Robustheit und Haltbarkeit des Duradrive
+  betont. Beide Unternehmen planen, am 3. Oktober voll funktionsfähige Prototypen auf der Rackham Ultratech
+  Expo vorzustellen.'
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Die sich verschärfende Rivalität zwischen Supratech und Herculean Machines stellt das
+  Duopol im Personalcomputer-Markt infrage und verspricht Innovationen bei tragbaren Holographik-Geräten
+  und robusten Geräten.
+body_de: "Die rivalisierenden Technologieunternehmen Supratech und Herculean Machines haben Pressemitteilungen\
+  \ veröffentlicht, in denen sie für neue Personalcomputer-Designs werben. \n\nScorpio DeVorrow, CEO von\
+  \ Supratech, sagte gegenüber den Medien Folgendes über das bevorstehende Produkt seines Unternehmens:\
+  \ \n\n„Der Torc nutzt hochmoderne holographische Technologie, die Sie in eine personalisierte Welt eintauchen\
+  \ lässt. Seine Holo-Interfaces reagieren auf feinste Gesten, und seine flexible kristalline Struktur\
+  \ macht ihn so elegant wie Schmuck. Im Vergleich dazu sind die Geräte der Konkurrenz so primitiv wie\
+  \ Stift und Papier.“ \n\nMaddox Hurd, Eigentümer von Herculean Machines, gab ebenfalls eine Erklärung\
+  \ ab: \n\n„Ausgefallene Hologramme mögen hübsch aussehen, aber darauf kommt es nicht an. Entscheidend\
+  \ ist, dass man dem standhält, was das Leben einem entgegenwirft. Der Duradrive ist für diejenigen gedacht,\
+  \ die hart arbeiten und von ihren Werkzeugen erwarten, dass sie dieser Herausforderung gewachsen sind.\
+  \ Egal, wie zäh Sie sich selbst halten – der Duradrive ist zäher.“ \n\nBeide Unternehmen haben bestätigt,\
+  \ dass sie am Mittwoch, den 3. Oktober, auf der Rackham Ultratech Expo vertreten sein werden. Die von\
+  \ Rackham Capital Investments gesponserte Technologiemesse konzentriert sich auf den Markt für persönliche\
+  \ Geräte. Beide Unternehmen streben an, bis zur Messe voll funktionsfähige Prototypen fertigzustellen."
+entities:
+- name: Supratech
+  type: faction
+  role: Technology company developing the Torc
+- name: Herculean Machines
+  type: faction
+  role: Technology company developing the Duradrive
+- name: Scorpio DeVorrow
+  type: person
+  role: CEO of Supratech
+- name: Maddox Hurd
+  type: person
+  role: Owner of Herculean Machines
+- name: Torc
+  type: technology
+  role: Holographic personal computer
+- name: Duradrive
+  type: technology
+  role: Rugged personal computer
+- name: Rackham Capital Investments
+  type: faction
+  role: Sponsor of the Rackham Ultratech Expo
+arc_id: duradrive-expo
 ---
 
 

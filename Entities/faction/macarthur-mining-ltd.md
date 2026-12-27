@@ -11,10 +11,15 @@ related_entities:
 - federal-intelligence-agency
 - aegis
 - alliance
-bio: MacArthur Mining Ltd is a mining corporation whose operations include automated
-  extraction systems such as the DG090 mining robot. In August 3304 one of its units
-  malfunctioned on Homeland in the Beta Hydri system, self-activating and carving a
-  path of destruction across a settlement before burrowing underground.
+bio: MacArthur Mining Ltd is a mining corporation whose operations include automated extraction systems
+  such as the DG090 mining robot. In August 3304 one of its units malfunctioned on Homeland in the Beta
+  Hydri system, self-activating and carving a path of destruction across a settlement before burrowing
+  underground.
+bio_de: 'MacArthur Mining Ltd ist ein Bergbauunternehmen, dessen Tätigkeiten automatisierte Abbausysteme
+  wie den Bergbauroboter DG090 umfassen. Im August 3304 kam es bei einer seiner Einheiten auf Homeland
+  im System Beta Hydri zu einer Fehlfunktion: Sie aktivierte sich selbst, zog eine Schneise der Verwüstung
+  durch eine Siedlung und grub sich anschließend in die Erde ein.'
+
 ---
 
 
