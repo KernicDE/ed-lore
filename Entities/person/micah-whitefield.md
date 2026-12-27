@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3304-08-04'
 last_seen_date: '3304-09-29'
 mention_count: 12
-bio: 'Micah Whitefield is a Scientist in Elite Dangerous lore, active from 3304-08-04
-  to 3304-09-29. Affiliated with Federal Intelligence Agency, Far God cult, Alliance.
-  Notable activities include: Weekly summary covering the foiled assassination attempt
-  on Aisling Duval, Riri McAllister being shot during her trial, the FIA investigation
-  into ...; The FIA apprehends further Far God cult members to determine if they communicate
-  with Thargoids.'
+bio: 'Micah Whitefield is a Scientist in Elite Dangerous lore, active from 3304-08-04 to 3304-09-29. Affiliated
+  with Federal Intelligence Agency, Far God cult, Alliance. Notable activities include: Weekly summary
+  covering the foiled assassination attempt on Aisling Duval, Riri McAllister being shot during her trial,
+  the FIA investigation into ...; The FIA apprehends further Far God cult members to determine if they
+  communicate with Thargoids.'
+bio_de: 'Micah Whitefield ist ein Wissenschaftler im Lore von Elite Dangerous, aktiv von 3304-08-04 bis
+  3304-09-29. Er ist mit der Federal Intelligence Agency, dem Far-God-Kult und der Allianz verbunden.
+  Zu den bemerkenswerten Aktivitäten zählen: Wöchentliche Zusammenfassung über das vereitelte Attentat
+  auf Aisling Duval, Riri McAllister, die während ihres Prozesses erschossen wurde, die FIA-Ermittlungen
+  zu …; Die FIA ergreift weitere Mitglieder des Far-God-Kults, um zu ermitteln, ob sie mit den Thargoiden
+  kommunizieren.'
+
 ---
 
 

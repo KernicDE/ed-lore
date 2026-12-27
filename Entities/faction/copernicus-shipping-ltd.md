@@ -11,9 +11,12 @@ related_entities:
 - burnell-station
 - alliance
 - libertas-cooperative
-bio: 'A logistics firm active in late 3304, Copernicus Shipping Ltd maintained close
-  ties to the Federal Security Service and Achilles Corporation while operating from
-  Burnell Station.'
+bio: A logistics firm active in late 3304, Copernicus Shipping Ltd maintained close ties to the Federal
+  Security Service and Achilles Corporation while operating from Burnell Station.
+bio_de: Ein Logistikunternehmen, das Ende 3304 aktiv war, unterhielt die Copernicus Shipping Ltd enge
+  Verbindungen zum Föderalen Sicherheitsdienst und zur Achilles Corporation, während es vom Sternenhafen
+  Burnell Station aus operierte.
+
 ---
 
 

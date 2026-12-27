@@ -5,9 +5,12 @@ type: person
 first_seen_date: '3304-09-20'
 last_seen_date: '3304-09-29'
 mention_count: 4
-bio: 'A business magnate and founder of Copernicus Shipping Ltd, Lloyd Hardacre
-  was arrested for corporate fraud in 3304 after his personal robot unexpectedly exposed
-  incriminating evidence.'
+bio: A business magnate and founder of Copernicus Shipping Ltd, Lloyd Hardacre was arrested for corporate
+  fraud in 3304 after his personal robot unexpectedly exposed incriminating evidence.
+bio_de: Der Geschäftsmagnat und Gründer der Copernicus Shipping Ltd, Lloyd Hardacre, wurde 3304 wegen
+  Wirtschaftsbetrugs verhaftet, nachdem sein persönlicher Roboter unerwartet belastendes Beweismaterial
+  zutage gefördert hatte.
+
 ---
 
 
