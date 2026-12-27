@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 199
+article_count: 202
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -30,6 +30,9 @@ phases:
 - Eagle Eye Installations Offline (3304-08-17)
 - Pleiades Rescue Operation (3304-08-10)
 - Ebor Research Outpost (3304-07-13)
+- Thargoid Assault on the Deciat System (3304-06-29)
+- Aegis Reduces Tech Broker Requirements (3304-06-29)
+- Aegis Installation Operation Complete (3304-06-29)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -38,19 +41,18 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: Humanity remains at war with the Thargoids. Aegis, with its core in Sol, coordinates research
-  and defence after Eagle Eye installations went offline, alongside Pleiades rescue efforts and activity
-  at Ebor Research Outpost. The Merope Defence Initiative secures Merope, while the Witch Head enclave
-  preserves an external human foothold and hosts Professor Palin. The stranded Gnosis and dwindling frontier
-  support intensify pressure. „Mysteries of the Far God“ continues to fuel exotheological unrest, complicating
-  coordination, settlement and regional defence.
-outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoiden. Aegis mit Kern in Sol
-  koordiniert Forschung und Verteidigung nach dem Ausfall der Eagle-Eye-Stationen, begleitet von Rettungseinsätzen
-  in Plejaden und Aktivitäten am Außenposten Ebor. Die Merope-Verteidigungsinitiative sichert Merope,
-  während die Witch-Head-Enklave einen Fußpunkt außerhalb thargoidischen Raums bewahrt und Professor Palin
-  beherbergt. Die gestrandete Gnosis und schwindende Grenzunterstützung verstärken den Druck. „Mysteries
-  of the Far God“ schürt weiter esotheologische Unruhe und erschwert Koordination, Siedlung und regionale
-  Verteidigung.
+outcome: Humanity remains at war with the Thargoids, including the June 3304 assault on Deciat. Aegis,
+  based in Sol, coordinates research and defence after completing an installation operation and reducing
+  tech-broker requirements, supporting efforts in Pleiades, Ebor and Merope. Witch Head remains an external
+  foothold with Professor Palin, while the stranded Gnosis and limited frontier support increase pressure.
+  „Mysteries of the Far God“ continues to fuel exotheological unrest, complicating coordination, settlement
+  and regional defence.
+outcome_de: Die Menschheit befindet sich weiterhin im Krieg mit den Thargoiden, unter anderem infolge
+  des Überfalls auf Deciat im Juni 3304. Aegis mit Sitz in Sol koordiniert nach Abschluss einer Anlagenoperation
+  und der Senkung der Tech-Broker-Anforderungen Forschung und Verteidigung sowie die Bemühungen in den
+  Plejaden, bei Ebor und in Merope. Witch Head bleibt mit Professor Palin ein äußerer Brückenkopf. Die
+  gestrandete Gnosis und die schwache Grenzunterstützung verschärfen den Druck, während „Mysteries of
+  the Far God“ exotheologische Unruhen schürt und Koordination, Besiedlung und Verteidigung erschwert.
 significance: high
 
 ---

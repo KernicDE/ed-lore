@@ -9,11 +9,15 @@ related_entities:
 - blue-creative-company
 - fousang
 - akers-orbital
-bio: Fousang security is a organization in the Elite Dangerous universe, active from
-  3304-06-29 to 3304-06-29. Frequently linked with Blue Creative Company, Fousang,
-  Akers Orbital. Criminal organisations are exploiting the Thargoid threat to increase
-  raids on civilian traffic in the Fousang system. Wing Commander Horatio Montange
-  reports stretched security resources.
+bio: Fousang security is a organization in the Elite Dangerous universe, active from 3304-06-29 to 3304-06-29.
+  Frequently linked with Blue Creative Company, Fousang, Akers Orbital. Criminal organisations are exploiting
+  the Thargoid threat to increase raids on civilian traffic in the Fousang system. Wing Commander Horatio
+  Montange reports stretched security resources.
+bio_de: Fousang security ist eine Organisation im Elite-Dangerous-Universum, die vom 29.06.3304 bis zum
+  29.06.3304 aktiv war. Sie steht häufig in Verbindung mit Blue Creative Company, Fousang und Akers Orbital.
+  Kriminelle Organisationen nutzen die Thargoidenbedrohung aus, um Überfälle auf den zivilen Verkehr im
+  Fousang-System zu verstärken. Wing Commander Horatio Montange berichtet von überstrapazierten Sicherheitskräften.
+
 ---
 
 

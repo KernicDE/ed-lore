@@ -4,13 +4,13 @@ title: Colonia Scientific Installation Project
 slug: colonia_scientific_installation_project
 date: '3304-06-29'
 source: GitHub
-summary: Scientists in Colonia announce plans to build a scientific outpost to monitor
-  the region's population and resources. Professor Alexei de la Vega warns that Colonia's
-  rapid population growth could lead to serious resource depletion. Tir Technology
-  Services is running a campaign to deliver commodities to Bolden's Enterprise in
-  the Tir system.
-player_impact: Independent pilots can deliver commodities to Bolden's Enterprise in
-  the Tir system. The campaign runs for one week.
+summary: Scientists in Colonia plan to build a scientific outpost to monitor the region’s population and
+  resources. Professor Alexei de la Vega warns that rapid population growth could cause severe resource
+  depletion, and Tir Technology Services is collecting commodities at Bolden’s Enterprise in the Tir system
+  to support the project.
+player_impact: Independent pilots can deliver commodities to Bolden’s Enterprise in the Tir system. The
+  campaign begins on 28 June 3304, runs for one week and ends immediately if the final target is reached
+  early.
 persons:
 - Alexei de la Vega
 groups:
@@ -18,17 +18,68 @@ groups:
 locations:
 - Colonia
 - Tir
-- Bolden's Enterprise
 topics:
 - construction
 - research
-- exploration
-modern_impact: The resource management outpost addresses Colonia's growing pains,
-  ensuring sustainable development of humanity's most remote settlement.
+- colonia
+- community-goal
+modern_impact: The project illustrates Colonia’s early efforts to manage rapid growth sustainably and
+  plan the infrastructure needed to support humanity’s most remote settlement.
 legacy_weight: 3
 significance: medium
 related_uuids:
 - 37a69743-987e-5990-848f-308a9738a453
+title_de: Wissenschaftliches Installationsprojekt in Colonia
+summary_de: Wissenschaftler in Colonia planen den Bau eines wissenschaftlichen Außenpostens zur Überwachung
+  der Bevölkerung und der Ressourcen der Region. Professor Alexei de la Vega warnt vor einer ernsten Ressourcenknappheit
+  durch starkes Bevölkerungswachstum. Tir Technology Services sammelt Güter bei Bolden’s Enterprise im
+  System Tir zur Unterstützung des Projekts.
+player_impact_de: Unabhängige Piloten können Güter nach Bolden’s Enterprise im System Tir liefern. Die
+  Kampagne beginnt am 28. Juni 3304 und läuft eine Woche. Wird das endgültige Ziel früher erreicht, endet
+  sie sofort.
+modern_impact_de: Das Projekt verdeutlicht Colonias frühe Bemühungen um eine nachhaltige Bewältigung seines
+  schnellen Wachstums und um die Planung der Infrastruktur, die für die unterstützung der entlegensten
+  Siedlung der Menschheit erforderlich ist.
+body_de: 'Wissenschaftler in Colonia haben Pläne für den Bau eines wissenschaftlichen Außenpostens im
+  System bekannt gegeben, um die Bevölkerung und die Ressourcen der Region zu überwachen.
+
+
+  Professor Alexei de la Vega, der das Projekt leitet, veröffentlichte diese Erklärung:
+
+
+  „Unsere jüngste Untersuchung des Bevölkerungsanstiegs in der Region hat alarmierende Zahlen ergeben.
+  Wenn Colonias Bevölkerung weiterhin im derzeitigen Tempo wächst, könnte dies irgendwann in der Zukunft
+  zu einer ernsten Erschöpfung der Ressourcen führen.“
+
+
+  „Die Überwachung der Infrastruktur, Terraforming, Logistik und andere Fragen erfordern die Errichtung
+  eines eigenen Zentrums für Ressourcenmanagement. Dadurch können wir die zusammengefassten Daten untersuchen
+  und eine strukturierte Lösung ausarbeiten, um mögliche Probleme zu vermeiden.“
+
+
+  Die Kampagne wird von Tir Technology Services durchgeführt, einer der Partnerorganisationen von Colonia.
+  Diese hat Piloten gebeten, Güter nach Bolden’s Enterprise im System Tir zu liefern.
+
+
+  Die Kampagne beginnt am 28. Juni 3304 und läuft eine Woche. Wird das endgültige Ziel früher als geplant
+  erreicht, endet die Kampagne sofort.'
+entities:
+- name: Alexei de la Vega
+  type: person
+  role: Professor heading the scientific outpost project
+- name: Tir Technology Services
+  type: faction
+  role: Organisation running the supply campaign
+- name: Tir
+  type: system
+  role: System containing the campaign delivery location
+- name: Colonia
+  type: system
+  role: Region for which the outpost is planned
+- name: Bolden’s Enterprise
+  type: station
+  role: Delivery destination for campaign commodities
+arc_id: null
 ---
 
 

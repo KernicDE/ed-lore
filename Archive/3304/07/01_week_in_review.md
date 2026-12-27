@@ -4,12 +4,15 @@ title: Week in Review
 slug: week_in_review
 date: '3304-07-01'
 source: GitHub
-summary: Weekly summary covering Chief Inspector Kay Kilbride's murder by the League
-  of Reparation, reactions to Aisling Duval and Jordan Rochester's engagement, Aegis
-  reducing technology broker requirements for anti-Thargoid gear, Thargoid assault
-  on Deciat, hostility toward the Far God cult, Colonia outpost plans, and successful
-  conclusion of the Aegis military facility operation in the Pleiades.
-player_impact: None
+summary: A weekly review reporting the murder of Chief Inspector Kay Kilbride by the League of Reparation,
+  reactions to Aisling Duval's engagement to Jordan Rochester, and Aegis easing technology broker requirements
+  for anti-Thargoid equipment. It also covers the Thargoid assault on Deciat, hostility toward the Far
+  God cult, plans for a Colonia outpost, and the successful completion of an Aegis construction initiative
+  in the Pleiades.
+player_impact: Independent pilots were called upon to defend Deciat against a large-scale Thargoid assault,
+  and could obtain advanced anti-Thargoid weaponry and hardware more easily through technology brokers.
+  The related Pleiades construction initiative had already concluded after pilots delivered mined resources
+  to The Oracle and protected traders.
 persons:
 - Kay Kilbride
 - Mara Klatt
@@ -26,25 +29,20 @@ groups:
 - Imperial Navy
 - Federal Navy
 locations:
-- Colonia
-- Deciat
-- Garay Terminal
-- Imperial Palace
-- Emerald
-- Cemiess
-- The Oracle
-- Pleiades Nebula
-- Turner's World
 - New Rossyth
+- Turner's World
+- Deciat
+- Colonia
+- Pleiades Nebula
 topics:
-- alien contact
-- construction
-- crime
-- research
 - terrorism
-- war
-modern_impact: This week spans terrorism, cross-superpower diplomacy, Thargoid warfare,
-  and religious tensions, reflecting the multifaceted crises facing the galaxy.
+- thargoid war
+- politics
+- construction
+modern_impact: The review captures the convergence of terrorism, Imperial-Federal diplomacy, Thargoid
+  warfare, religious persecution, and frontier expansion in 3304. Several of these developments laid groundwork
+  for later lore, including the League of Reparation investigations, Far God cult tensions, and Aegis's
+  expanding military role.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -54,6 +52,111 @@ related_uuids:
 - ce4bd32c-e1cd-55e9-a220-4f15c711f86d
 - 9fd16cfc-fc44-55ca-9deb-4b0129f50261
 - d5e38d22-4fdf-50d4-9487-5f7c5162d42a
+title_de: Wochenrückblick
+summary_de: Der Wochenrückblick behandelt den Mord an Chefinspektorin Kay Kilbride durch die League of
+  Reparation, die Reaktionen auf die Verlobung von Aisling Duval mit Jordan Rochester und die Erleichterungen
+  von Aegis bei den Voraussetzungen der Technologiehändler für Ausrüstung gegen Thargoids. Außerdem geht
+  es um den Thargoid-Angriff auf Deciat, die Feindseligkeiten gegenüber dem Kult des Fernen Gottes, Pläne
+  für einen Außenposten in Colonia und den erfolgreichen Abschluss der Bauinitiative von Aegis in den
+  Plejaden.
+player_impact_de: Unabhängige Piloten wurden zur Verteidigung von Deciat gegen den groß angelegten Thargoid-Angriff
+  aufgerufen und konnten über Technologiehändler leichter an fortschrittliche Waffen und Ausrüstung gegen
+  Thargoids gelangen. Die zugehörige Bauinitiative in den Plejaden war bereits abgeschlossen, nachdem
+  Piloten abgebaute Ressourcen zu The Oracle geliefert und Händler im System geschützt hatten.
+modern_impact_de: Der Rückblick veranschaulicht das Zusammentreffen von Terrorismus, imperial-föderalistischer
+  Diplomatie, Thargoid-Krieg, religiöser Verfolgung und Grenzlandexpansion im Jahr 3304. Mehrere dieser
+  Entwicklungen schufen Grundlagen für spätere Handlungsstränge, darunter die Untersuchungen zur League
+  of Reparation, die Spannungen rund um den Kult des Fernen Gottes und die wachsende militärische Rolle
+  von Aegis.
+body_de: 'Hier sind die wichtigsten Meldungen dieser Woche.
+
+
+  Chefinspektorin Kay Kilbride wurde von der Terrororganisation League of Reparation ermordet. Der Vorfall
+  ereignete sich in der Stadt New Rossyth auf Turner''s World. Nach dem Tod von Inspektorin Kilbride beauftragte
+  Alliance Interpol stellvertretende Inspektorin Mara Klatt damit, die Rolle der Verbindungsperson zum
+  Einsatzteam zu übernehmen.
+
+
+  Die Nachricht, dass Prinzessin Aisling Duval und der föderale Botschafter Jordan Rochester heiraten
+  werden, löste unterschiedliche Reaktionen aus. Aus dem Imperialen Palast wurde ein Glückwunschschreiben
+  verschickt, doch Kaiserin Arissa Lavigny-Duval äußerte sich nicht. Senatorin Zemina Torval sprach ihre
+  Missbilligung offen aus, während Senator Caspian Leopold, der Gerüchten zufolge um Aisling Duval geworben
+  hatte, die Verlobung eher unterstützte.
+
+
+  Aegis kündigte an, Technologiehändlern zu gestatten, ihre Anforderungen an benötigte Güter zu reduzieren,
+  um die allgemeine Kampffähigkeit gegen die Thargoids zu steigern. Ein Sprecher von Aegis erklärte, die
+  galaktische Gemeinschaft habe sich mit großem Einsatz dem Widerstand gegen die Thargoids verschrieben,
+  weshalb Aegis unabhängigen Piloten den Erwerb fortschrittlicher Waffen und Ausrüstung erleichtern werde.
+
+
+  Inzwischen bestätigte ein Notfallbericht von Aegis, dass die Thargoids einen groß angelegten Angriff
+  auf das System Deciat gestartet haben. Die Organisation rief alle Mitglieder der galaktischen Gemeinschaft
+  zur Hilfe bei der Verteidigung des Systems auf, in dem sich der Sternenhafen Garay Terminal befindet.
+
+
+  Eine Randreligion, die die Thargoids verehrt, ist zum Ziel von Feindseligkeiten geworden. Große Zahlen
+  ziviler Demonstranten reagierten wütend auf die offen Thargoid-freundliche Haltung der Sekte. Die Behörden
+  reagierten mit der Versicherung, dass die Mitglieder der Sekte harmlos seien, und wiesen darauf hin,
+  dass Straftaten gegen sie strafrechtlich verfolgt werden könnten.
+
+
+  In anderen Nachrichten kündigten Wissenschaftler in Colonia Pläne an, einen Außenposten zur Überwachung
+  der Bevölkerung und der Ressourcen der Region zu errichten. Professor Alexei de la Vega, der das Projekt
+  leitet, erklärte, der geplante Außenposten solle sich darauf konzentrieren, dass die sich ständig ausdehnende
+  Region langfristig über ausreichende Ressourcen verfügt.
+
+
+  Schließlich hat eine Aktion zur Unterstützung des Baus einer militärischen Einrichtung von Aegis im
+  Nebel der Plejaden erfolgreich ihr Ende gefunden. Hunderte Piloten unterstützten die Initiative, indem
+  sie abgebaute Ressourcen zu The Oracle lieferten und Händler im System beschützten.
+
+
+  Das waren die wichtigsten Nachrichten dieser Woche.'
+entities:
+- name: Kay Kilbride
+  type: person
+  role: Chief Inspector murdered by the League of Reparation
+- name: League of Reparation
+  type: faction
+  role: Terrorist organisation responsible for Kilbride's murder
+- name: Mara Klatt
+  type: person
+  role: Deputy Inspector appointed taskforce liaison
+- name: Alliance Interpol
+  type: faction
+  role: Alliance law enforcement body reassessing taskforce liaison duties
+- name: Aisling Duval
+  type: person
+  role: Imperial princess whose engagement prompted political reactions
+- name: Jordan Rochester
+  type: person
+  role: Federal ambassador engaged to Aisling Duval
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Emperor who made no public comment on the engagement
+- name: Zemina Torval
+  type: person
+  role: Senator who openly disapproved of the engagement
+- name: Caspian Leopold
+  type: person
+  role: Senator supportive of the engagement despite earlier courting rumours
+- name: Aegis
+  type: faction
+  role: Organisation easing equipment requirements and coordinating the Deciat defence
+- name: Thargoids
+  type: faction
+  role: Alien aggressors assaulting Deciat and worshipped by a fringe sect
+- name: Garay Terminal
+  type: station
+  role: Starport in Deciat threatened by the Thargoid assault
+- name: Alexei de la Vega
+  type: person
+  role: Professor leading plans for a Colonia monitoring outpost
+- name: The Oracle
+  type: station
+  role: Station receiving mined resources for the Aegis facility
+arc_id: null
 ---
 
 

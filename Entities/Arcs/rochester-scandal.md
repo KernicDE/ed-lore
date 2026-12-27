@@ -4,7 +4,7 @@ name: Rochester Scandal
 type: arc
 start_date: null
 end_date: null
-article_count: 8
+article_count: 9
 key_entities: []
 description: A personal and political scandal surrounding Princess Aisling Duval's secret relationship
   with Jarl Toredo and her planned marriage to Federal Ambassador Jordan Rochester.
@@ -19,6 +19,7 @@ phases:
 - An Interview with Aisling Duval (3304-07-19)
 - Details of Aisling Duval's Wedding Announced (3304-07-14)
 - A Profile of Jordan Rochester (3304-07-07)
+- Galaxy Reacts to Federal Imperial Betrothal (3304-06-28)
 summary: Duval's planned marriage to Jordan Rochester collapsed after Toredo revealed their affair, while
   Isolde Rochester's role and the wider consequences for Imperial–Federal relations became subjects of
   public speculation.
@@ -26,15 +27,16 @@ summary_de: Duvals geplante Ehe mit Jordan Rochester zerbrach, nachdem Toredo ih
   Isolde Rochesters Rolle und die weiteren Folgen für die Beziehungen zwischen Imperium und Föderation
   wurden Gegenstand öffentlicher Spekulation.
 status: Ongoing
-outcome: The Rochester scandal culminated in revelations of Aisling Duval’s secret relationship, following
-  the foiled assassination plot, attacks on the Rochester family, Jarl Toredo’s resignation from Unchain,
-  and the cancellation of Duval’s wedding to Jahanna Watkins. The marriage’s potential effects on Federation–Empire
-  relations remain unknown, while its diplomatic and broader political consequences are likewise unresolved.
-outcome_de: Der Rochester-Skandal gipfelte in der Enthüllung von Aisling Duvals heimlicher Beziehung.
-  Ihm waren ein vereitelter Attentatsversuch, Angriffe auf die Familie Rochester, Jarl Toredos Rücktritt
-  von Unchain und die Absage von Duvals Hochzeit mit Jahanna Watkins vorausgegangen. Die möglichen Auswirkungen
-  der Ehe auf die Beziehungen zwischen Föderation und Imperium bleiben ebenso unbekannt wie die diplomatischen
-  und weitergehenden politischen Folgen.
+outcome: The Rochester scandal exposed Aisling Duval’s secret relationship, alongside a foiled assassination
+  plot, attacks on the Rochester family, Jarl Toredo’s resignation from Unchain, and the cancellation
+  of Duval’s wedding to Jahanna Watkins. The galactic reaction to the Federal–Imperial betrothal became
+  a focal point of debate. The cancelled marriage’s potential impact on Federation–Empire relations remains
+  unknown, and its diplomatic and broader political consequences are unresolved.
+outcome_de: Der Rochester-Skandal legte Aisling Duvals geheime Beziehung offen, neben einem vereitelten
+  Attentatsplan, Anschlägen auf die Familie Rochester, Jarl Toredos Rücktritt von Unchain und der Absage
+  von Duvals Hochzeit mit Jahanna Watkins. Die galaktische Reaktion auf die föderal-imperiale Verlobung
+  wurde zum zentralen Debattenpunkt. Die Auswirkungen der abgesagten Ehe auf die Beziehungen zwischen
+  Föderation und Imperium sind unbekannt, ihre diplomatischen und politischen Folgen ungeklärt.
 significance: medium
 
 ---
