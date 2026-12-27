@@ -16,8 +16,10 @@ Environment:
     KIMI_MODEL       default k3.2-flash (Kimi Code Coding API model ID; note
                      kimi-for-coding maps to K2.8 Preview on this endpoint)
     KIMI_JSON_MODE   default 1 (response_format json_object; set 0 to disable)
-    KIMI_RPM_LIMIT   requests-per-minute pacing (default 60); the script uses
-                     at most half of it.
+    KIMI_RPM_LIMIT   requests-per-minute pacing (default 60); a global thread-safe
+                     pacer keeps all workers combined at <=50% of this limit.
+    KIMI_WORKERS     parallel worker threads (default 4; per-request pacing and
+                     per-article file isolation still apply)
 
 Errors are logged to logs/llm_errors.jsonl and failed articles are reverted
 individually; all other articles keep their changes and run state is saved
@@ -39,7 +41,9 @@ import os
 import pathlib
 import re
 import sys
+import threading
 import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 
 import httpx
@@ -118,14 +122,15 @@ def find_candidates(limit):
 
 
 def record_failure(rel, failed):
-    state = load_usage()
-    counts = state.get("fail_counts", {})
-    if failed:
-        counts[rel] = counts.get(rel, 0) + 1
-    else:
-        counts.pop(rel, None)
-    state["fail_counts"] = counts
-    USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
+    with _STATE_LOCK:
+        state = load_usage()
+        counts = state.get("fail_counts", {})
+        if failed:
+            counts[rel] = counts.get(rel, 0) + 1
+        else:
+            counts.pop(rel, None)
+        state["fail_counts"] = counts
+        USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
 
 
 def remaining_below_half(headers):
@@ -144,19 +149,38 @@ def remaining_below_half(headers):
 
 
 USAGE_FILE = ROOT / "scripts" / "llm_usage_state.json"
+_STATE_LOCK = threading.RLock()
+_PACE_LOCK = threading.Lock()
+_NEXT_START = [0.0]
+_APPLY_LOCK = threading.Lock()
+
+
+def pace_request():
+    """Global request-start pacer: keeps all worker threads combined at <=50% of RPM."""
+    rpm = float(os.environ.get("KIMI_RPM_LIMIT", "60")) * 0.5
+    interval = 60.0 / max(rpm, 1.0)
+    with _PACE_LOCK:
+        now = time.time()
+        if now < _NEXT_START[0]:
+            time.sleep(_NEXT_START[0] - now)
+            now = time.time()
+        _NEXT_START[0] = max(now, _NEXT_START[0]) + interval
 
 
 def load_usage():
-    if USAGE_FILE.exists():
-        return json.load(open(USAGE_FILE))
-    return {"requests": []}
+    with _STATE_LOCK:
+        if USAGE_FILE.exists():
+            with open(USAGE_FILE, encoding="utf-8") as fh:
+                return json.load(fh)
+        return {"requests": []}
 
 
 def record_usage(tokens):
-    state = load_usage()
-    state["requests"].append({"ts": time.time(), "tokens": tokens})
-    state["requests"] = [r for r in state["requests"] if r["ts"] > time.time() - 8 * 86400]
-    USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
+    with _STATE_LOCK:
+        state = load_usage()
+        state["requests"].append({"ts": time.time(), "tokens": tokens})
+        state["requests"] = [r for r in state["requests"] if r["ts"] > time.time() - 8 * 86400]
+        USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
 
 
 def window_details(quota):
@@ -197,9 +221,10 @@ class QuotaGuard:
         self.windows = load_usage().get("windows", {})
 
     def save(self):
-        state = load_usage()
-        state["windows"] = self.windows
-        USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
+        with _STATE_LOCK:
+            state = load_usage()
+            state["windows"] = self.windows
+            USAGE_FILE.write_text(json.dumps(state), encoding="utf-8")
 
     def sync(self, key, detail):
         w = self.windows.get(key, {})
@@ -244,9 +269,10 @@ GUARD = None
 
 def get_guard():
     global GUARD
-    if GUARD is None:
-        GUARD = QuotaGuard()
-    return GUARD
+    with _STATE_LOCK:
+        if GUARD is None:
+            GUARD = QuotaGuard()
+        return GUARD
 
 
 def parse_json_content(content):
@@ -283,7 +309,8 @@ def call_kimi(client, prompt, max_attempts=4):
         print(f"quota endpoint unavailable ({err}) - proceeding without guard")
         log_error("llm_enrich", "quota_endpoint", str(err), exc=err)
     if quota_before:
-        guard.check(quota_before)
+        with _STATE_LOCK:
+            guard.check(quota_before)
     model = os.environ.get("KIMI_MODEL", "k3.2-flash")
     messages = [{"role": "user", "content": prompt}]
     json_mode = os.environ.get("KIMI_JSON_MODE", "1") != "0"
@@ -298,6 +325,7 @@ def call_kimi(client, prompt, max_attempts=4):
         if os.environ.get("KIMI_REASONING_EFFORT"):
             payload["reasoning_effort"] = os.environ["KIMI_REASONING_EFFORT"]
         try:
+            pace_request()
             response = client.post("/chat/completions", json=payload)
         except httpx.HTTPError as err:
             last_err = err
@@ -329,9 +357,10 @@ def call_kimi(client, prompt, max_attempts=4):
         if quota_before:
             try:
                 quota_after = fetch_quota(client)
-                guard.record(quota_before, quota_after)
+                with _STATE_LOCK:
+                    guard.record(quota_before, quota_after)
+                    guard.check(quota_before)
                 quota_before = quota_after
-                guard.check(quota_before)
             except StopIteration:
                 raise
             except Exception:
@@ -366,7 +395,7 @@ def _text(value):
 
 
 def atomic_write(path, content):
-    tmp = path.with_name(path.name + ".tmp")
+    tmp = path.with_name(f"{path.name}.{os.getpid()}.{threading.get_ident()}.tmp")
     tmp.write_text(content, encoding="utf-8")
     os.replace(tmp, path)
 
@@ -486,9 +515,37 @@ def fetch_quota(client):
     return response.json()
 
 
+def _process_one(client, date, path, arc_ids):
+    rel = str(path.relative_to(ROOT))
+    head, full = frontmatter(path)
+    try:
+        fm = yaml.safe_load(head)
+        body = full.split("\n---", 1)[1].strip() if "\n---" in full else ""
+        prompt = PROMPT.format(
+            title=fm["title"], date=date,
+            existing={k: fm.get(k) for k in REQUIRED_EN if fm.get(k)},
+            body=body, arcs="\n".join(arc_ids),
+        )
+        fields, usage = call_kimi(client, prompt)
+        with _APPLY_LOCK:
+            apply_fields(path, fields)
+        arc_id = fields.get("arc_id") if isinstance(fields.get("arc_id"), str) else None
+        return {"ok": True, "rel": rel, "usage": usage, "arc_id": arc_id}
+    except StopIteration:
+        raise
+    except Exception as err:
+        try:
+            atomic_write(path, full)
+        except Exception as revert_err:
+            log_error("llm_enrich", "revert_failed", str(revert_err), path=rel, exc=revert_err)
+        log_error("llm_enrich", "article_failed", str(err), path=rel, exc=err)
+        return {"ok": False, "rel": rel, "usage": 0, "error": str(err)[:500]}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--max-articles", type=int, default=10)
+    parser.add_argument("--workers", type=int, default=int(os.environ.get("KIMI_WORKERS", "4")))
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--quota-debug", action="store_true", help="print live /usages data and exit")
     args = parser.parse_args()
@@ -512,8 +569,7 @@ def main():
     if not os.environ.get("KIMI_API_KEY"):
         sys.exit("KIMI_API_KEY is not set")
 
-    rpm = float(os.environ.get("KIMI_RPM_LIMIT", "60")) * 0.5
-    delay = 60.0 / rpm
+    workers = max(1, args.workers)
     arc_ids = [p.stem for p in (ROOT / "Entities" / "Arcs").glob("*.md")]
     done = 0
     processed = []
@@ -526,57 +582,68 @@ def main():
             "tokens_this_run": tokens_run, "failed": failed,
         })
 
+    def record_result(res):
+        nonlocal done, tokens_run
+        tokens_run += res.get("usage", 0)
+        if res["ok"]:
+            done += 1
+            record_failure(res["rel"], False)
+            processed.append({"path": res["rel"], "arc_id": res["arc_id"]})
+            print(f"OK {res['rel']}")
+        else:
+            record_failure(res["rel"], True)
+            failed.append({"path": res["rel"], "error": res["error"]})
+        save_progress()
+
+    print(f"Processing with {workers} parallel workers (global RPM cap {float(os.environ.get('KIMI_RPM_LIMIT', '60')) * 0.5:.0f})")
+    quota_stopped = False
     with httpx.Client(
         base_url=os.environ.get("KIMI_BASE_URL", "https://api.kimi.ai/coding/v1"),
         headers={"Authorization": f"Bearer {os.environ['KIMI_API_KEY']}"},
         timeout=300,
     ) as client:
-        for date, path in candidates:
-            rel = str(path.relative_to(ROOT))
-            head, full = frontmatter(path)
-            try:
-                fm = yaml.safe_load(head)
-                body = full.split("\n---", 1)[1].strip() if "\n---" in full else ""
-                prompt = PROMPT.format(
-                    title=fm["title"], date=date,
-                    existing={k: fm.get(k) for k in REQUIRED_EN if fm.get(k)},
-                    body=body, arcs="\n".join(arc_ids),
-                )
-                fields, usage = call_kimi(client, prompt)
-                tokens_run += usage
-                apply_fields(path, fields)
-                done += 1
-                record_failure(rel, False)
-                processed.append({"path": rel, "arc_id": fields.get("arc_id") if isinstance(fields.get("arc_id"), str) else None})
-                print(f"OK {rel}")
-            except StopIteration as stop:
-                print(str(stop))
-                save_progress()
-                print(f"Stopped early: {done} article(s) processed.")
-                return
-            except Exception as err:
+        executor = ThreadPoolExecutor(max_workers=workers)
+        futures = {executor.submit(_process_one, client, date, path, arc_ids) for date, path in candidates}
+        try:
+            for fut in as_completed(futures):
                 try:
-                    atomic_write(path, full)
-                except Exception as revert_err:
-                    log_error("llm_enrich", "revert_failed", str(revert_err), path=rel, exc=revert_err)
-                log_error("llm_enrich", "article_failed", str(err), path=rel, exc=err)
-                record_failure(rel, True)
-                failed.append({"path": rel, "error": str(err)[:500]})
-            finally:
-                save_progress()
-            time.sleep(delay)
+                    record_result(fut.result())
+                except StopIteration as stop:
+                    print(str(stop))
+                    quota_stopped = True
+                    for pending in futures:
+                        pending.cancel()
+                    break
+        finally:
+            executor.shutdown(wait=True, cancel_futures=True)
+            # drain any futures that completed while shutting down
+            for fut in futures:
+                if fut.done() and not fut.cancelled():
+                    try:
+                        res = fut.result()
+                    except Exception:
+                        continue
+                    if isinstance(res, dict):
+                        seen_paths = {x["path"] for x in processed} | {x["path"] for x in failed}
+                        if res["rel"] not in seen_paths:
+                            record_result(res)
+            save_progress()
+    if quota_stopped:
+        print(f"Stopped early: {done} article(s) processed.")
+        return
     print(f"Done: {done}/{len(candidates)} article(s) processed ({len(failed)} failed).")
     save_progress()
 
 
 def write_state(state):
-    state_file = os.environ.get("RUN_STATE_FILE", "/tmp/llm_run_state.json")
-    existing = {}
-    if os.path.exists(state_file):
-        existing = json.load(open(state_file))
-    existing.update(state)
-    with open(state_file, "w", encoding="utf-8") as fh:
-        json.dump(existing, fh)
+    with _STATE_LOCK:
+        state_file = os.environ.get("RUN_STATE_FILE", "/tmp/llm_run_state.json")
+        existing = {}
+        if os.path.exists(state_file):
+            existing = json.load(open(state_file))
+        existing.update(state)
+        with open(state_file, "w", encoding="utf-8") as fh:
+            json.dump(existing, fh)
 
 
 if __name__ == "__main__":

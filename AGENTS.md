@@ -195,14 +195,15 @@ Monitor deployment status at: https://github.com/KernicDE/ed-lore/actions
 
 ## 6b. Automated Enrichment & Translation (Kimi API)
 
-Workflow: `.github/workflows/enrich-translate.yml` (hourly at minute 23 + manual `workflow_dispatch`). Commits use `[skip ci]`; the hourly audio workflow builds and deploys the new content (no deploy/audio collisions).
+Workflow: `.github/workflows/enrich-translate.yml` (every 15 min via cron + manual `workflow_dispatch`). Commits use `[skip ci]`; the hourly audio workflow builds and deploys the new content (no deploy/audio collisions).
 Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untranslated (no `*_de` fields) articles, newest first, and enriches/translates them via the Kimi API (OpenAI-compatible).
 
-**Throttling (50% headroom rule):**
-- Per-run cap: 10 articles by default (configurable via `max_articles` / `--max-articles`)
-- Serial requests at max **50% of `KIMI_RPM_LIMIT`** (default limit 60 → 30 req/min)
-- Early stop when response headers report **<50% remaining quota** (`x-ratelimit-remaining-*` vs `x-ratelimit-limit-*`)
-- 429 responses: exponential backoff, article skipped after 4 attempts
+**Throttling (50% headroom rule, still enforced with parallel workers):**
+- Per-run cap: 100 articles by default (configurable via `max_articles` / `--max-articles` or Actions variable `MAX_ARTICLES`; manual input default is 100)
+- Parallel workers: default **4** (`KIMI_WORKERS` / `--workers` / Actions variable `KIMI_WORKERS`). Local file/arc writes are serialized via a lock, shared counters/state only updated from the main thread, and usage/quota file writes are mutex-protected.
+- Global request-start pacer across all threads at max **50% of `KIMI_RPM_LIMIT`** (default limit 60 → 30 req/min combined, NOT per thread)
+- Early stop on dynamic quota guard limit: pending futures are cancelled, already-finished results are kept and committed, run exits 0 cleanly
+- 429/5xx/network/JSON parse errors: retries with backoff (4 attempts) inside `call_kimi`; article skipped (and logged) only after final failure
 
 **Config (env / GitHub Secrets):**
 - `KIMI_API_KEY` — required, **GitHub Actions Secret only, never in the repo**

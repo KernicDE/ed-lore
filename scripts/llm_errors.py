@@ -11,11 +11,13 @@ import json
 import os
 import pathlib
 import sys
+import threading
 from collections import Counter
 from datetime import datetime, timezone
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ERROR_LOG = ROOT / "logs" / "llm_errors.jsonl"
+_LOG_LOCK = threading.Lock()
 
 
 def raw_excerpt(text, pos=None, radius=2000):
@@ -53,9 +55,10 @@ def log_error(script, stage, error, *, path=None, detail=None, raw=None, attempt
         entry["attempt"] = attempt
 
     try:
-        ERROR_LOG.parent.mkdir(parents=True, exist_ok=True)
-        with ERROR_LOG.open("a", encoding="utf-8") as fh:
-            fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
+        with _LOG_LOCK:
+            ERROR_LOG.parent.mkdir(parents=True, exist_ok=True)
+            with ERROR_LOG.open("a", encoding="utf-8") as fh:
+                fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
     except OSError as write_err:
         print(f"WARNING: could not write error log {ERROR_LOG}: {write_err}")
 
