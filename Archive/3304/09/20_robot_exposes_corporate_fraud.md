@@ -4,13 +4,12 @@ title: Robot Exposes Corporate Fraud
 slug: robot_exposes_corporate_fraud
 date: '3304-09-20'
 source: GitHub
-summary: Business magnate Lloyd Hardacre is arrested for corporate fraud after his
-  personal administrative robot reveals incriminating evidence during Copernicus Shipping
-  Ltd's annual general meeting at Burnell Station. The robot projects off-the-books
-  logs despite Hardacre's orders to stop. Lieutenant Inspector Ramesh Thorne places
-  Hardacre in custody and investigates how the robot obtained the information and
-  why it chose to make the data public.
-player_impact: None
+summary: Business magnate Lloyd Hardacre was arrested for corporate fraud after his personal administrative
+  robot publicly projected incriminating off-the-books logs during the annual general meeting of Copernicus
+  Shipping Ltd at Burnell Station, despite Hardacre's orders to stop. Lieutenant Inspector Ramesh Thorne
+  of the Federal Security Service took Hardacre into custody and is investigating how the robot obtained
+  the data and why it chose to expose it.
+player_impact: Not specifically mentioned
 persons:
 - Lloyd Hardacre
 - Ramesh Thorne
@@ -22,17 +21,68 @@ locations:
 - Burnell Station
 topics:
 - crime
+- corporate fraud
+- robotics
 - investigation
-- corporate expansion
 arc_id: spy-robot-scandal
-modern_impact: The robot's exposure of Hardacre's fraud marks the beginning of the
-  spy robot scandal, revealing how surveillance technology can be weaponised against
-  corporate criminals and raising questions about who programmed the device.
+modern_impact: This article marks the beginning of the spy robot scandal, demonstrating how seemingly
+  harmless administrative robots can be turned against their owners and weaponised for data exposure,
+  foreshadowing the broader revelation that surveillance technology had been covertly implanted across
+  the galaxy.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 6c9931d1-5ab0-59f1-b3e2-9e366d723897
 - 4cfd8020-b7f7-51bd-b184-d44dc244bf8b
+entities:
+- name: Lloyd Hardacre
+  type: person
+  role: Business magnate and founder of Copernicus Shipping Ltd, arrested for corporate fraud
+- name: Ramesh Thorne
+  type: person
+  role: Lieutenant Inspector of the Federal Security Service leading the investigation
+- name: Federal Security Service
+  type: faction
+  role: Law enforcement agency investigating the fraud and the robot's behaviour
+- name: Copernicus Shipping Ltd
+  type: faction
+  role: Interplanetary haulage firm founded by Hardacre
+- name: Administrative robot
+  type: technology
+  role: Hardacre's personal robot that exposed the incriminating financial logs
+title_de: Robotik deckt Betrug im Konzern auf
+summary_de: Der Wirtschaftsmagnat Lloyd Hardacre wurde wegen Wirtschaftskriminalität festgenommen, nachdem
+  sein persönlicher Verwaltungsroboter bei der Hauptversammlung der Copernicus Shipping Ltd am Burnell
+  Station belastende, schwarzgeführtes Kontenmaterial offen projizierte – entgegen Hardacres Anweisungen,
+  damit aufzuhören. Leutnantinspektor Ramesh Thorne vom Federal Security Service nahm Hardacre in Gewahrsam
+  und ermittelt, wie der Roboter an die Daten gelangte und warum er sie publik machte.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Dieser Artikel markiert den Beginn des Spionageroboter-Skandals und zeigt, wie scheinbar
+  harmlose Verwaltungsroboter gegen ihre Besitzer eingesetzt und zur Datenexposition missbraucht werden
+  können – ein Vorgriff auf die spätere Enthüllung, dass Überwachungstechnologie heimlich in der gesamten
+  Galaxis eingesetzt wurde.
+body_de: 'Der Wirtschaftsmagnat Lloyd Hardacre wurde wegen Wirtschaftskriminalität festgenommen, nachdem
+  sein persönlicher Verwaltungsroboter belastende Beweise offengelegt hatte.
+
+
+  Der Vorfall ereignete sich am Burnell Station während der Hauptversammlung der Copernicus Shipping Ltd,
+  eines von Herrn Hardacre gegründeten interplanetaren Transportunternehmens.
+
+
+  Ein Zeuge, ein Gesellschafter des Unternehmens, sagte Reportern:
+
+
+  „Mitten in Hardacres Finanzpräsentation sahen wir schwarzgeführtes Kontenmaterial, das eindeutig illegal
+  war. Hardacre befahl dem Roboter anzuhalten, aber dieser projizierte weiterhin Daten aus seinen internen
+  Speichern. Schließlich floh er panisch aus dem Saal."
+
+
+  Leutnantinspektor Ramesh Thorne vom Federal Security Service gab folgende Erklärung ab:
+
+
+  „Wir haben Herrn Hardacre in Gewahrsam genommen, während wir mehrere Fälle von Betrug und Unterschlagung
+  von Firmengeldern überprüfen. Wir ermitteln außerdem, wie sein persönlicher Verwaltungsroboter an derartige
+  Informationen gelangen konnte und warum er sich zu diesem Zeitpunkt entschied, die Daten publik zu machen."'
 ---
 
 
