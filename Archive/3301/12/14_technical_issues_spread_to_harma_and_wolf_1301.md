@@ -4,22 +4,22 @@ title: Technical Issues spread to Harma and Wolf 1301
 slug: technical_issues_spread_to_harma_and_wolf_1301
 date: '3301-12-14'
 source: GitHub
-summary: Gabriel Enterprise in Harma and Saunders's Dive in Wolf 1301 report extensive
-  technical failures including system malfunctions and blackouts, part of a spreading
-  wave of station problems.
-player_impact: None
+summary: Gabriel Enterprise in Harma and Saunders's Dive in Wolf 1301 reported extensive technical failures,
+  including system malfunctions and blackouts. The incidents continued a spreading wave of starport disruptions
+  that had already affected numerous other stations.
+player_impact: Not specifically mentioned
 persons: []
 groups: []
 locations:
 - Harma
-- Gabriel Enterprise
 - Wolf 1301
-- Saunders's Dive
 topics:
-- construction
+- station-malfunctions
+- unknown-artefacts
+- starports
 technologies: []
-modern_impact: Further evidence linking Unknown Artefacts to station malfunctions,
-  deepening the mystery of their destructive effects.
+modern_impact: The widening station failures provided further evidence of the disruptive effects associated
+  with Unknown Artefacts and deepened the mystery surrounding their sale and distribution.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -32,6 +32,40 @@ related_uuids:
 - 211e113b-2d49-544c-a46f-b5375d0ba99b
 - 52444e59-f624-5f76-8190-b9e4b1bacbbf
 - e0e036bb-ed6c-57b0-8632-2b1d2ca524fc
+title_de: Technische Störungen breiten sich auf Harma und Wolf 1301 aus
+summary_de: Gabriel Enterprise in Harma und Saunders's Dive in Wolf 1301 meldeten umfangreiche technische
+  Störungen, darunter Systemausfälle und Blackouts. Die Vorfälle setzten eine sich ausbreitende Reihe
+  von Störungen fort, die bereits zahlreiche andere Sternenhäfen betroffen hatte.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Die sich ausweitenden Störungen der Sternenhäfen lieferten weitere Hinweise auf die
+  mit den Unknown Artefacts verbundenen Störeffekte und vertieften das Rätsel um deren Verkauf und Verbreitung.
+body_de: 'Die Behörden von Gabriel Enterprise im System Harma haben mitgeteilt, dass die Station die neueste
+  von rätselhaften technischen Problemen betroffenen Anlagen ist. Zuvor kam es in dem Sternenhafen zu
+  einer ganzen Reihe von Fehlfunktionen und Ausfällen. Inzwischen haben Mitarbeiter von Saunders''s Dive
+  in Wolf 1301 eine ähnliche Erklärung veröffentlicht, in der sie umfangreiche technische Probleme während
+  der vergangenen 24 Stunden melden. Ein Mitglied des Technikteams von Saunders''s Dive sagte:
+
+
+  „Wie an den anderen Sternenhäfen auch: Systemausfälle, Blackouts und der ganze Kram. Wenn das so weitergeht,
+  werden bald die Hälfte aller Sternenhäfen in der Galaxis außer Betrieb sein. Jemand muss herausfinden,
+  was zur Hölle hier los ist, und zwar schnell!“
+
+
+  Wir werden Sie weiterhin mit aktuellen Berichten zu dieser Angelegenheit auf dem Laufenden halten.'
+entities:
+- name: Gabriel Enterprise
+  type: station
+  role: Starport affected by technical failures in Harma
+- name: Saunders's Dive
+  type: station
+  role: Starport affected by technical failures in Wolf 1301
+- name: Harma
+  type: system
+  role: System containing Gabriel Enterprise
+- name: Wolf 1301
+  type: system
+  role: System containing Saunders's Dive
+arc_id: unknown-artefacts
 ---
 
 

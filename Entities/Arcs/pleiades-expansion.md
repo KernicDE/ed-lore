@@ -4,7 +4,7 @@ name: Pleiades Expansion
 type: arc
 start_date: '3302-01-14'
 end_date: null
-article_count: 48
+article_count: 47
 key_entities:
 - Pleiades Nebula
 - Merope
@@ -59,21 +59,29 @@ phases:
 - Freelance Report  Taskforce Athena Locks Down Segovan (3302-07-11)
 - Freelance Report  Federal Expansion Ignites Controversy (3302-07-09)
 - Community Goal  Federal Expansion Campaign Begins (3302-07-07)
+- Explorers' Association Appeal Successful (3301-11-18)
+- Starport Project Enters Final Phase (3301-11-12)
+- Positive Response to Explorers' Association Request (3301-11-04)
+- Nascent Starport Targeted by Pirates (3301-10-29)
+- Construction of New Starport Begins (3301-10-28)
+- From Dreams to Reality (3301-10-22)
 summary: The superpower race to colonise and militarise the Pleiades Nebula after barnacle discoveries
   and Thargoid activity made the region strategically vital.
 status: Ongoing
-outcome: Recovery in the Pleiades continues through starport restoration and local initiatives, while
-  Aegis maintains and expands research outposts. The Federation and Empire retain early footholds in Pleiades
-  Sector IH-V C2-16 and AB-W B2-4, respectively, and permanent military bases of all three superpowers
-  sustain regional militarization despite Federal withdrawal and eased Federal–Imperial tensions. Past
-  dissent, corporate campaigns and their associated conflicts and appeals are concluded historical matters.
+outcome: The Explorers’ Association appeal succeeded, launching a new starport whose construction has
+  entered its final phase despite pirate attacks. Recovery in the Pleiades continues through starport
+  restoration, local initiatives and expanded Aegis research outposts. The Federation and Empire retain
+  early footholds in Pleiades Sector IH-V C2-16 and AB-W B2-4, respectively, while permanent bases of
+  all three superpowers sustain militarization despite Federal withdrawal and eased Federal–Imperial tensions.
+  Earlier dissent and corporate campaigns remain concluded historical matters.
 significance: high
-outcome_de: Die Erholung in den Plejaden schreitet durch die Wiederherstellung von Raumhäfen und lokale
-  Initiativen fort, während Aegis seine Forschungsaußenposten unterhält und ausbaut. Die Föderation und
-  das Imperium behalten ihre frühen Stützpunkte in Pleiades Sector IH-V C2-16 beziehungsweise AB-W B2-4,
-  und dauerhafte Militärbasen aller drei Supermächte erhalten die Militarisierung der Region trotz des
-  föderalen Rückzugs und abgeklärter föderal-imperialer Spannungen. Frühere Unruhen, Unternehmenskampagnen
-  sowie die zugehörigen Konflikte und Appelle sind abgeschlossene historische Vorgänge.
+outcome_de: Der Antrag der Explorers’ Association war erfolgreich, woraufhin ein neues Starport errichtet
+  wurde und sich seine Bauarbeiten trotz Piratenangriffen in der Endphase befinden. Die Erholung in den
+  Plejaden geht durch Starport-Wiederherstellungen, lokale Initiativen und den Ausbau der Forschungsaußenposten
+  von Aegis weiter. Die Föderation und das Imperium behalten ihre frühen Stützpunkte in Pleiades Sector
+  IH-V C2-16 beziehungsweise AB-W B2-4, während ständige Basen aller drei Supermächte die Militarisierung
+  aufrechterhalten, trotz des föderalen Rückzugs und entspannter Beziehungen zwischen Föderation und Imperium.
+  Frühere Meinungsverschiedenheiten und Unternehmenskampagnen sind abgeschlossene historische Angelegenheiten.
 
 ---
 

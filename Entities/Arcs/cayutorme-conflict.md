@@ -10,18 +10,25 @@ key_entities:
 - Kyle Kurowski
 - Admiral Lucius Lavigny
 - Imperial Navy
-description: The Imperial Navy's campaign to disband the mercenary Cayutorme Syndicate,
-  a fleet of independent pilots operating as a criminal organisation in the Cayutorme system.
+description: The Imperial Navy's campaign to disband the mercenary Cayutorme Syndicate, a fleet of independent
+  pilots operating as a criminal organisation in the Cayutorme system.
 phases:
 - 'Phase 1: The Ultimatum (3301-11-04)'
 - 'Phase 2: Open Conflict (3301-11-05)'
 - 'Phase 3: Order Restored (3301-11-11)'
-summary: The Imperial Navy's military campaign against the Cayutorme Syndicate, a mercenary
-  fleet that refused disbandment and engaged Imperial forces.
+- Order Restored to Cayutorme (3301-11-11)
+- Frontline Report  Cayutorme (3301-11-09)
+- Duelling Narratives in Cayutorme Conflict (3301-11-05)
+- Cayutorme Syndicate Seeks Support (3301-11-04)
+summary: The Imperial Navy's military campaign against the Cayutorme Syndicate, a mercenary fleet that
+  refused disbandment and engaged Imperial forces.
 status: Resolved
-outcome: The Cayutorme Syndicate was defeated. Order was restored to the Cayutorme system.
-  Kyle Kurowski's fate remains unclear.
+outcome: The Cayutorme Syndicate has been defeated and order restored to the Cayutorme system. Kyle Kurowski's
+  fate remains unclear.
 significance: medium
+outcome_de: Das Cayutorme-Syndikat ist besiegt, und im Cayutorme-System ist die Ordnung wiederhergestellt.
+  Das Schicksal von Kyle Kurowski bleibt unklar.
+
 ---
 
 

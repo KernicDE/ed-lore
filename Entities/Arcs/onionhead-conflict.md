@@ -4,7 +4,7 @@ name: Onionhead Conflict
 type: arc
 start_date: '3301-02-24'
 end_date: null
-article_count: 13
+article_count: 16
 key_entities:
 - President Halsey
 - Defence Force of Tanmark
@@ -19,24 +19,29 @@ phases:
 - 'Phase 2: Tanmark Posse Crackdown (3301-03-03)'
 - Galactic News  Research Initiative Trumps Federal Campaign (3302-04-07)
 - Community Goal  The Onionhead Clash (3302-03-31)
+- Galactic News  Faction's Appeal Successful (3302-01-21)
+- Onionhead Appeal Successful (3301-11-25)
+- Onionhead Appeal Attracts Pirates (3301-11-19)
+- Faction Issues Appeal for Onionhead (3301-11-19)
 summary: The struggle over Lucan Onionhead cultivation and distribution, pitting Federal drug enforcement
   against frontier farmers and criminal organizations.
 status: Ongoing
-outcome: Onionhead remains banned in Federation space but continues to thrive in independent systems.
-  Suppression efforts such as the Onionhead Clash have given way to galactic research, shifting emphasis
-  from eradication to study. Federal drug enforcement nevertheless retains the lasting precedents established
-  by the conflict, while the substance’s wider distribution and legal status remain unchanged.
+outcome: Onionhead remains banned in Federation space but thrives in independent systems, with appeals
+  to support its trade having repeatedly succeeded. Suppression campaigns have given way to galactic research,
+  shifting emphasis from eradication to study. Federal drug enforcement retains the conflict’s legal precedents,
+  while Onionhead’s wider distribution and legal status remain unchanged.
 significance: medium
 description_de: Der Konflikt um Anbau, Vertrieb und Legalität von Lucan-Onionhead – einer psychoaktiven
   Pflanze, die auf Kappa Fornacis beheimatet ist. Der Konflikt stellt die föderalen Behörden, die die
   Droge verbieten, gegen Grenzfarmer und kriminelle Organisationen, die sie als lukrative Cashcrop betrachten.
 summary_de: Der Konflikt um Anbau und Vertrieb von Lucan-Onionhead, in dem die föderale Drogenbekämpfung
   gegen Grenzfarmer und kriminelle Organisationen antritt.
-outcome_de: Onionhead ist im Föderationsraum weiterhin verboten, gedeiht jedoch in unabhängigen Systemen.
-  Unterdrückungsmaßnahmen wie der Konflikt um Onionhead sind Galaktischen Forschungsvorhaben gewichen,
-  wodurch sich der Schwerpunkt von der Ausrottung auf die Erforschung verlagert hat. Die Vorbilder für
-  das bundesstaatliche Drogendurchsetzungsrecht bestehen fort, während sich die weitere Verbreitung und
-  die rechtliche Stellung der Substanz nicht verändert haben.
+outcome_de: Onionhead bleibt im Föderationsraum verboten, gedeiht jedoch in unabhängigen Systemen weiter,
+  wobei Bittkampagnen zur Unterstützung seines Handels wiederholt erfolgreich waren. Unterdrückungsmaßnahmen
+  haben galaktischen Forschungsbemühungen Platz gemacht, wobei sich der Schwerpunkt von der Ausmerzung
+  auf die Untersuchung verlagert hat. Die Bundesdrogenbekämpfung bewahrt die Rechtspräzedenzfälle des
+  Konflikts, während sich die weitergehende Verbreitung und der Rechtsstatus von Onionhead nicht verändert
+  haben.
 
 ---
 

@@ -18,11 +18,11 @@ description: The mystery of Unknown Artefacts—later identified as Thargoid sen
 summary: The mystery of Unknown Artefacts—later identified as Thargoid probes—that caused equipment malfunctions
   and hinted at alien presence before open contact.
 status: Identified
-outcome: Unknown Artefacts are recognised as Thargoid probes and regarded as harbingers of the Thargoid
-  return. Their technological plague crippled starports until meta-alloys remedied the malfunctions. Ishmael
-  Palin’s research appeal has concluded, and he has retired from active research; the Firefly Fandango
-  theory has been disproven. Canonn remains active in related investigations. Ancient ruins and the Martian
-  relic have broadened archaeological research but are unrelated to the probes’ established Thargoid origin.
+outcome: Unknown Artefacts are recognised as Thargoid probes and regarded as harbingers of the Thargoids’
+  return. The station malfunctions they caused were remedied by meta-alloys. Ishmael Palin’s research
+  appeal has concluded, and he has retired from active research; the Firefly Fandango theory has been
+  disproven. Canonn continues related investigations. Ancient ruins and the Martian relic have expanded
+  archaeological research but are unrelated to the probes’ Thargoid origin.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
@@ -70,13 +70,34 @@ phases:
 - Galactic News  Ishmael Palin to Depart for Maia b1ba (3302-02-07)
 - Freelance Report  Detail of Dr Arcanonn Death Threats Revealed (3302-02-05)
 - Galactic News  Professor Ishmael Palin Announces Breakthrough (3302-01-28)
-article_count: 62
-outcome_de: Unbekannte Artefakte gelten als Thargoid-Sonden und werden als Vorboten der Rückkehr der Thargoiden
-  betrachtet. Ihre technologische Seuche lähmte Raumhäfen, bis Meta-Legierungen die Störungen beseitigten.
-  Ishmael Palins Forschungsaufruf ist beendet, und er hat sich aus der aktiven Forschung zurückgezogen;
-  die „Firefly-Fandango“-Theorie wurde widerlegt. Canonn betreibt weiterhin verwandte Untersuchungen.
-  Antike Ruinen und das Marsrelikt haben die archäologische Forschung erweitert, stehen jedoch in keinem
-  Zusammenhang mit der nachgewiesenen Thargoid-Herkunft der Sonden.
+- Obsidian Orbital Continuing to Deteriorate (3302-01-14)
+- Personnel at Obsidian Orbital Confirm Starport Still Operational (3302-01-07)
+- Services Suspended at Gabriel Enterprise (3302-01-04)
+- Scientist's Appeal Successful (3301-12-23)
+- The Canonn Supports Palin's Effort (3301-12-21)
+- Technical Issues Spread to Maia (3301-12-21)
+- Technical Issues spread to Harma and Wolf 1301 (3301-12-14)
+- The Canonn Calls for Halt to Artefact Sales (3301-12-04)
+- CIRG Sends Scientists to Bond Hub (3301-11-26)
+- Services Suspended at Gaiman Dock and Weyn Dock (3301-11-25)
+- More Malfunction Reports (3301-11-19)
+- Market Value of Unknown Artefacts Increases (3301-11-16)
+- Trouble in Varati (3301-11-02)
+- Armed Intruders Apprehended at Christian Dock (3301-11-02)
+- Technical Issues in 64 Arietis (3301-10-29)
+- Station Services Suspended at Gurragchaa Gateway (3301-10-28)
+- CIRG Researcher Addresses Artefact Developments (3301-10-29)
+- Federation Scientist Initiates Independent Research Programme (3301-10-26)
+- Technical Trouble in 49 Arietis (3301-10-23)
+- Technical Issues in Warkushanui Intensify (3301-10-22)
+- Canonn Interstellar Research Group Announces Breakthrough (3301-10-13)
+article_count: 72
+outcome_de: Unknown Artefacts gelten als Thargoid-Sonden und werden als Vorboten der Rückkehr der Thargoiden
+  gewertet. Die durch sie verursachten Störungs­phänomene an Raumstationen konnten mithilfe von Meta-Legierungen
+  behoben werden. Ishmael Palins Forschungsaufruf ist abgeschlossen, und er hat sich aus der aktiven Forschung
+  zurückgezogen; die Firefly-Fandango-Theorie erwies sich als widerlegt. Canonn führt verwandte Untersuchungen
+  fort. Die antiken Ruinen und das Mars-Relikt haben die archäologische Forschung erweitert, stehen jedoch
+  in keinem Zusammenhang mit dem nachgewiesenen Thargoid-Ursprung der Sonden.
 
 ---
 

@@ -4,27 +4,27 @@ title: Commemorative Space Race
 slug: commemorative_space_race
 date: '3301-10-26'
 source: GitHub
-summary: 'The Buckyball Racing Club, sponsored by Leesti Azure Milk, announced the
-  Kessel Run commemorative race from October 31 to November 15, 3301. Starting at
-  George Lucas station in Leesti and ending in the Jabbah system, participants must
-  dock at every station named ''Kessel'' in any order. Three racing classes are offered:
-  Regulation Solo Sidewinder, Regulation Solo Cobra Mk III, and Open Unlimited Spec.'
-player_impact: Pilots can participate in the Kessel Run race across multiple systems.
-  The event offers different ship classes, making it accessible to pilots with varying
-  resources and experience levels.
+summary: 'Sponsored by Leesti Azure Milk, the Buckyball Racing Club announced the Kessel Run, a commemorative
+  race inspired by Star Wars, running from 31 October to 15 November 3301. Participants departing George
+  Lucas Station in Leesti and finishing in the Jabbah system must dock at every station and outpost named
+  Kessel. Three racing classes are available: Regulation Solo Sidewinder, Regulation Solo Cobra Mk III,
+  and Open Unlimited Spec.'
+player_impact: Independent pilots can enter the race in one of three ship-class formats, plan their own
+  route to visit every Kessel-named station and outpost in any order, and complete the course from Leesti
+  to Jabbah within the event period.
 persons:
 - Stern Winter
 groups:
 - Buckyball Racing Club
 locations:
 - Leesti
-- George Lucas Station
 - Jabbah
-- Kessel
 topics:
 - sport
-modern_impact: Community racing event commemorating classic science fiction and engaging
-  pilots in competitive exploration.
+- racing
+- commemoration
+modern_impact: The event documents early organised community racing and the Buckyball Racing Club's use
+  of classic science-fiction references to create long-distance pilot competitions.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -36,6 +36,54 @@ related_uuids:
 - 1c1feefa-bc9d-5e47-bd31-cc81d66584fe
 - 042f3cd8-4931-53e8-b0dd-ffddd5d3ae4d
 - 2b019dea-5f92-5622-8783-1bbc1913b9a8
+title_de: Gedenk-Raumrennen
+summary_de: 'Der Buckyball Racing Club, gesponsert von Leesti Azure Milk, kündigte das von Star Wars inspirierte
+  Gedenkrennen Kessel Run an, das vom 31. Oktober bis zum 15. November 3301 stattfand. Die Teilnehmer
+  starteten an der George Lucas Station in Leesti und mussten zum Ziel im System Jabbah an jedem Sternenhafen
+  und Außenposten namens Kessel andocken. Angeboten wurden drei Renklassen: Regulation Solo Sidewinder,
+  Regulation Solo Cobra Mk III und Open Unlimited Spec.'
+player_impact_de: Unabhängige Piloten konnten an dem Rennen in einem von drei Schiffsklassenformaten teilnehmen,
+  ihre Route zur Ansteuerung aller Kessel genannten Sternenhäfen und Außenposten frei in beliebiger Reihenfolge
+  planen und die Strecke von Leesti bis Jabbah innerhalb des Veranstaltungszeitraums zurücklegen.
+modern_impact_de: Das Ereignis dokumentiert frühe organisierte Community-Rennen und die Verwendung klassischer
+  Science-Fiction-Bezüge durch den Buckyball Racing Club zur Gestaltung langreichweitiger Wettbewerbe
+  für Piloten.
+body_de: 'Zur Erinnerung an ‚Star Wars‘, die klassische audiovisuelle Unterhaltungsserie des 20. und 21.
+  Jahrhunderts, präsentiert der Buckyball Racing Club, gesponsert von Leesti Azure Milk, den ersten Teil
+  eines neuen galaktischen Rennens: den Kessel Run.
+
+
+  Das Rennen läuft vom 31. Oktober 3301 um 00:00 Uhr GMT bis zum 15. November 3301 um 23:59 Uhr GMT. Es
+  beginnt an der George Lucas Station in Leesti und endet im System Jabbah, einige hundert Lichtjahre
+  außerhalb der Blase. Zwischen Start und Ziel müssen die Teilnehmer an jedem Sternenhafen und Außenposten
+  namens ‚Kessel‘ andocken, und zwar in beliebiger Reihenfolge.
+
+
+  Es gibt drei Renklassen: Regulation Solo Sidewinder, Regulation Solo Cobra Mk III und die Klasse Open
+  Unlimited Spec.
+
+
+  Commander Stern Winter'
+entities:
+- name: Buckyball Racing Club
+  type: faction
+  role: Organiser of the commemorative race
+- name: Leesti Azure Milk
+  type: faction
+  role: Sponsor of the race
+- name: George Lucas Station
+  type: station
+  role: Starting station of the race
+- name: Leesti
+  type: system
+  role: System containing the race's starting station
+- name: Jabbah
+  type: system
+  role: System containing the finish of the race
+- name: Commander Stern Winter
+  type: person
+  role: Author of the announcement
+arc_id: null
 ---
 
 

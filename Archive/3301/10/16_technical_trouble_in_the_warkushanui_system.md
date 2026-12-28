@@ -4,24 +4,23 @@ title: Technical Trouble in the Warkushanui System
 slug: technical_trouble_in_the_warkushanui_system
 date: '3301-10-16'
 source: GitHub
-summary: Multiple starports in the Warkushanui system began experiencing technical
-  issues including power outages, communications problems, and docking system malfunctions.
-  Technician Sam Norris at Coats Hub reported that Gurragchaa Gateway appeared to
-  be suffering worse conditions, though stable comms could not be established to confirm
-  the extent.
-player_impact: Pilots visiting Warkushanui should be aware of potential technical
-  issues at stations in the system. Services were not yet suspended, but conditions
-  may deteriorate.
+summary: Several starports in the Warkushanui system are experiencing technical problems, including power
+  outages, communications failures, and docking-system malfunctions. Coats Hub technician Sam Norris suspects
+  that Gurragchaa Gateway is affected even more severely, but stable communications with it have not been
+  possible. Station services remain operational for now.
+player_impact: Pilots visiting Warkushanui should be prepared for possible station malfunctions and difficulties
+  with docking or communications. Services have not been suspended, but conditions could worsen.
 persons:
 - Sam Norris
 locations:
-- Coats Hub
-- Gurragchaa Gateway
 - Warkushanui
 topics:
-- construction
-modern_impact: Early indicator of the technological plague that would later spread
-  across multiple systems.
+- station malfunctions
+- communications
+- technology
+- cerberus plague
+modern_impact: This report is an early indication of the technological problems that later spread across
+  numerous systems as the Cerberus plague.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -30,6 +29,50 @@ related_uuids:
 - eb123ec1-f206-55d3-9064-7aa1643f3934
 - ad64e49b-87f3-5290-852b-7ba4de078c47
 - e3646c96-7552-5811-b056-dd57f3e4b783
+title_de: Technische Probleme im Warkushanui-System
+summary_de: Mehrere Sternenhäfen im Warkushanui-System leiden unter technischen Problemen, darunter Stromausfälle,
+  Störungen der Kommunikation und Fehlfunktionen der Andocksystene. Sam Norris, Techniker in Coats Hub,
+  vermutet, dass die Situation in Gurragchaa Gateway noch schlimmer ist, doch eine stabile Kommunikation
+  mit der Station ist nicht möglich. Die Dienste der Stationen sind derzeit weiterhin verfügbar.
+player_impact_de: Piloten, die Warkushanui besuchen, sollten sich auf mögliche technische Störungen an
+  den Stationen sowie Schwierigkeiten beim Andocken oder bei der Kommunikation einstellen. Die Dienste
+  sind noch nicht eingestellt, doch sich könnte sich die Lage verschlechtern.
+modern_impact_de: Dieser Bericht ist ein früher Hinweis auf die technologischen Störungen, die sich später
+  als Cerberus-Plage auf zahlreiche Systeme ausbreiteten.
+body_de: 'Berichten aus dem Warkushanui-System zufolge leidet gegenwärtig eine Reihe von Sternenhäfen
+  in der Region unter technischen Problemen. Laut Sam Norris, einem Techniker in Coats Hub, müssen sich
+  die Bewohner des Systems mit einer Vielzahl von Störungen auseinandersetzen:
+
+
+  „Wir hatten Stromausfälle, zeitweilige Probleme mit unserer Kommunikation und Störungen der Andocksystene,
+  aber ich habe Grund zu der Annahme, dass es in Gurragchaa Gateway noch schlimmer ist. Ich konnte dort
+  seit einiger Zeit keine stabile Kommunikationsverbindung mehr aufbauen, weshalb ich nicht genau weiß,
+  wie die Situation dort aussieht.“
+
+
+  Norris wurde gefragt, worauf er die Ursache der Probleme vermute:
+
+
+  „Keine Ahnung. Die Generatoren funktionieren einwandfrei, und ich habe keine Probleme mit der Infrastruktur
+  feststellen können. Wir müssen also einige Tests durchführen, bevor wir sicher sein können.“
+
+
+  Nach derzeitigem Kenntnisstand wirken sich die Störungen in Warkushanui nicht auf die Dienste der Stationen
+  aus.'
+entities:
+- name: Warkushanui
+  type: system
+  role: Star system experiencing widespread station technical problems
+- name: Sam Norris
+  type: person
+  role: Technician at Coats Hub and source for the report
+- name: Coats Hub
+  type: station
+  role: Station where Norris is based and one of the locations experiencing problems
+- name: Gurragchaa Gateway
+  type: station
+  role: Starport suspected of being affected more severely
+arc_id: cerberus-plague
 ---
 
 

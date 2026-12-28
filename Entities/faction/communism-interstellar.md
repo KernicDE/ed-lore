@@ -11,9 +11,12 @@ related_entities:
 - lorens-legion
 - black-birds-squadron
 - aislings-angels
-bio: 'Communism Interstellar is a organization in the Elite Dangerous universe, active
-  from 3302-01-12 to 3302-01-12. Frequently linked with Adle''s Armada, Guardians
-  of Harmony, Utopia. '
+bio: 'Communism Interstellar is a organization in the Elite Dangerous universe, active from 3302-01-12
+  to 3302-01-12. Frequently linked with Adle''s Armada, Guardians of Harmony, Utopia. '
+bio_de: Communism Interstellar ist eine Organisation im Elite-Dangerous-Universum, die vom 12.01.3302
+  bis zum 12.01.3302 aktiv war. Häufig in Verbindung gebracht mit Adle's Armada, Guardians of Harmony
+  und Utopia.
+
 ---
 
 

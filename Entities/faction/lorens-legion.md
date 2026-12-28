@@ -11,12 +11,18 @@ related_entities:
 - pioneers-cooperative
 - utopia
 - communism-interstellar
-bio: 'Loren''s Legion is a organization active in Elite Dangerous lore from 3302-01-12
-  to 3303-03-16. Frequently associated with Prism, Hiram''s Anchorage, Adle''s Armada.
-  Key activities include: Imperial investigator Cornelius Gendymion releases a statement
-  suggesting Federal Times reporter Elaine Boyd''s investigations into the Antares
-  and ...; Loren''s Legion places an open order for tantalum to satisfy a spike in
-  client demand.'
+bio: 'Loren''s Legion is a organization active in Elite Dangerous lore from 3302-01-12 to 3303-03-16.
+  Frequently associated with Prism, Hiram''s Anchorage, Adle''s Armada. Key activities include: Imperial
+  investigator Cornelius Gendymion releases a statement suggesting Federal Times reporter Elaine Boyd''s
+  investigations into the Antares and ...; Loren''s Legion places an open order for tantalum to satisfy
+  a spike in client demand.'
+bio_de: 'Loren''s Legion ist eine Organisation, die im Hintergrundgeschehen von Elite Dangerous vom 12.01.3302
+  bis zum 16.03.3303 aktiv ist. Sie steht häufig in Verbindung mit Prism, Hiram''s Anchorage und Adle''s
+  Armada. Zu den wichtigsten Aktivitäten gehören: Der kaiserliche Ermittler Cornelius Gendymion gibt eine
+  Erklärung ab, in der er die Ermittlungen der Federal-Times-Reporterin Elaine Boyd zu Antares und … andeutet;
+  Loren''s Legion gibt eine offene Bestellung über Tantal auf, um einem sprunghaften Anstieg der Kundennachfrage
+  nachzukommen.'
+
 ---
 
 

@@ -18,18 +18,25 @@ phases:
 - 'Phase 3: Wreckage Claims (3302-01-13)'
 - Galactic News  Memorial to the Highliner Antares Unveiled (3302-07-01)
 - Freelance Report  Game of Shadows (3302-03-15)
+- Galactic News  Sirius Corporation Responds to Calls for Clarity (3302-01-25)
+- Galactic News  Sirius Corporation Reveals Results of Analysis (3302-01-21)
+- Sirius Corporation Confirms Discovery of Antares Wreckage (3302-01-13)
+- Sirius Corporation Begins Analysing Wreckage (3301-12-31)
+- The Search for the Antares (3301-12-22)
 summary: The disappearance of the Highliner Antares during its maiden voyage in 3251, a mystery that spawned
   conspiracy theories and multiple false claims of wreckage discovery.
 status: Unresolved
-outcome: The fate of the Highliner Antares remains unresolved. No wreckage has been confirmed, and Sirius
-  Corporation continues to deny responsibility, while a memorial unveiled in July 3302 honours those lost.
-  The incident prompted enhanced hyperdrive safety features. The freelance report „Game of Shadows“ is
-  associated with the ongoing mystery.
+outcome: Sirius Corporation discovered confirmed wreckage of the Highliner Antares and analysed it, responding
+  to demands for transparency. Despite these findings and the corporation’s continued denial of responsibility,
+  the disaster’s full circumstances remain unresolved. A memorial unveiled in July 3302 honours those
+  lost, and the incident prompted enhanced hyperdrive safety features. The freelance report „Game of Shadows“
+  remains associated with the continuing mystery.
 significance: medium
-outcome_de: Das Schicksal der Highliner Antares bleibt ungeklärt. Es wurde kein Wrack bestätigt, und die
-  Sirius Corporation bestreitet weiterhin jede Verantwortung, während ein im Juli 3302 enthülltes Denkmal
-  der Verlorenen gedenkt. Der Vorfall führte zu verbesserten Sicherheitsvorkehrungen für Hyperantriebe.
-  Der Freelance Report „Game of Shadows“ wird mit dem anhaltenden Rätsel in Verbindung gebracht.
+outcome_de: Die Sirius Corporation entdeckte bestätigte Wrackteile der Highliner Antares und analysierte
+  sie, um auf Forderungen nach Transparenz zu reagieren. Trotz dieser Erkenntnisse und der fortgesetzten
+  Abstreitung jeglicher Verantwortung sind die genauen Umstände des Unglücks weiterhin ungeklärt. Eine
+  im Juli 3302 enthüllte Gedenkstätte ehrt die Opfer; der Vorfall führte zu verbesserten Sicherheitsvorrichtungen
+  für Hyperantriebe. Der freie Bericht „Game of Shadows“ bleibt mit dem anhaltenden Rätsel verbunden.
 
 ---
 

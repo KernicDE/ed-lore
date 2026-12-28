@@ -11,9 +11,12 @@ related_entities:
 - lorens-legion
 - communism-interstellar
 - black-birds-squadron
-bio: 'Independent Pilots Consortium is a organization in the Elite Dangerous universe,
-  active from 3302-01-12 to 3302-01-12. Frequently linked with Adle''s Armada, Guardians
-  of Harmony, Utopia. '
+bio: 'Independent Pilots Consortium is a organization in the Elite Dangerous universe, active from 3302-01-12
+  to 3302-01-12. Frequently linked with Adle''s Armada, Guardians of Harmony, Utopia. '
+bio_de: Independent Pilots Consortium ist eine Organisation im Universum von Elite Dangerous, die vom
+  12.01.3302 bis zum 12.01.3302 aktiv war. Sie wird häufig in Verbindung mit Adle's Armada, Guardians
+  of Harmony und Utopia gebracht.
+
 ---
 
 

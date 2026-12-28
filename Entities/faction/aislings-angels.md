@@ -11,12 +11,18 @@ related_entities:
 - emperors-grace
 - chona
 - cemiess
-bio: 'Aisling''s Angels is a organization active in Elite Dangerous lore from 3301-03-30
-  to 3302-01-12. Frequently associated with Imperial Slavers Association. Key activities
-  include: Aisling Duval appeared on the Imperial talk show ''A Fireside Chat With
-  Serena'' and praised her ''Angels'' for cleaning up unruly elements on Cemiess.;
-  Senator Zemina Torval defeated Aisling Duval in their slavery wager, with the Imperial
-  Slavers Association acquiring 2,387,567 unregulated slaves c...'
+bio: 'Aisling''s Angels is a organization active in Elite Dangerous lore from 3301-03-30 to 3302-01-12.
+  Frequently associated with Imperial Slavers Association. Key activities include: Aisling Duval appeared
+  on the Imperial talk show ''A Fireside Chat With Serena'' and praised her ''Angels'' for cleaning up
+  unruly elements on Cemiess.; Senator Zemina Torval defeated Aisling Duval in their slavery wager, with
+  the Imperial Slavers Association acquiring 2,387,567 unregulated slaves c...'
+bio_de: 'Aisling''s Angels ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous
+  vom 30.03.3301 bis zum 12.01.3302 aktiv war. Sie wird häufig mit der Imperial Slavers Association in
+  Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: Aisling Duval trat in der imperialen
+  Talkshow „A Fireside Chat With Serena“ auf und lobte ihre „Angels“ dafür, dass sie unruhige Elemente
+  auf Cemiess beseitigt hatten. Senatorin Zemina Torval besiegte Aisling Duval in ihrer Wette über die
+  Sklaverei, wobei die Imperial Slavers Association 2.387.567 unregulierte Sklaven c…'
+
 ---
 
 

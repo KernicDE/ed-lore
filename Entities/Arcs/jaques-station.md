@@ -25,15 +25,16 @@ summary_de: Die epische Reise der Jaques Station, einer mobilen Orbis-Sternensta
   in den Tiefraum katapultiert wurde und später geborgen wurde – und zum Symbol menschlicher Widerstandskraft
   wurde.
 status: Resolved
-outcome: Jaques Station in Colonia is an established megamarket with full outfitting, services and a booming
-  population. Its rescue catalysed the Colonia Connection and regional settlement. Anniversary celebrations
-  concluded on 20 August 3312 with partial success and stronger regional markets. Six tourist beacons
-  commemorate sites in Colonia, Carcosa, Einheriar, Tir, Luchtaine and Blua Eaec WW-E c14-1293.
-outcome_de: Jaques Station in Colonia ist ein etablierter Megamarkt mit vollständiger Ausstattung, Dienstleistungen
-  und einer boomenden Bevölkerung. Ihre Rettung beflügelte die Colonia Connection und die regionale Besiedlung.
-  Die Jubiläumsfeierlichkeiten endeten am 20. August 3312 mit teilweisem Erfolg und stärkeren regionalen
-  Märkten. Sechs Touristenbaken erinnern an Orte in Colonia, Carcosa, Einheriar, Tir, Luchtaine und Blua
-  Eaec WW-E c14-1293.
+outcome: Jaques Station in Colonia remains an established megamarket with full outfitting and services
+  and a thriving population. Its rescue helped catalyse the Colonia Connection and regional settlement.
+  Anniversary celebrations ended on 20 August 3312 with partial success and stronger regional markets,
+  while six tourist beacons commemorate key sites. The station’s wider context is now shaped by a technological
+  plague claiming additional starports, threatening infrastructure and trade networks.
+outcome_de: Jaques Station in Colonia bleibt ein etablierter Megamarkt mit vollständiger Ausrüstung, Dienstleistungen
+  und einer wachsenden Bevölkerung. Ihre Rettung trug zur Schaffung der Colonia Connection und zur regionalen
+  Besiedlung bei. Die Jubiläumsfeiern endeten am 20. August 3312 mit Teilerfolgen und stärkeren regionalen
+  Märkten; sechs Touristenbaken erinnern an bedeutende Orte. Die technologische Seuche, die weitere Starports
+  befällt, bedroht nun zunehmend Infrastruktur und Handelsnetze.
 phases:
 - 'Phase 1: The Disappearance (3302-05-05)'
 - 'Phase 2: Rediscovery (3302-06-28)'
@@ -54,7 +55,8 @@ phases:
 - Galactic News  Jaques Speaks (3302-06-30)
 - Galactic News  No Sign of Jaques Station (3302-05-26)
 - Freelance Report  Attempt to Sabotage Jaques Station Thwarted (3302-05-20)
-article_count: 76
+- More Starports Fall Victim to Technological Plague (3302-01-20)
+article_count: 77
 
 ---
 

@@ -11,12 +11,18 @@ related_entities:
 - rishair
 - cosmic-state
 - hammer-arms
-bio: 'Emperor''s Grace is a organization active in Elite Dangerous lore from 3301-03-26
-  to 3304-07-15. Frequently associated with Alliance, HR 706. Key activities include:
-  Weekly summary covering Admiral Varma''s arrest, the Church of Eternal Void declaring
-  war on the Far God cult, Aisling Duval''s wedding date announce...; Forensic accountants
-  working for Princess Arissa Lavigny-Duval uncovered that rogue members of Silver
-  Allied Network channelled attack funds throug...'
+bio: 'Emperor''s Grace is a organization active in Elite Dangerous lore from 3301-03-26 to 3304-07-15.
+  Frequently associated with Alliance, HR 706. Key activities include: Weekly summary covering Admiral
+  Varma''s arrest, the Church of Eternal Void declaring war on the Far God cult, Aisling Duval''s wedding
+  date announce...; Forensic accountants working for Princess Arissa Lavigny-Duval uncovered that rogue
+  members of Silver Allied Network channelled attack funds throug...'
+bio_de: 'Emperor''s Grace ist eine in der Lore von Elite Dangerous vom 26.03.3301 bis 15.07.3304 aktive
+  Organisation. Häufig wird sie mit der Allianz und HR 706 in Verbindung gebracht. Zu den wichtigsten
+  Aktivitäten gehören: Ein wöchentlicher Bericht über Admiral Varmas Verhaftung, die Kriegserklärung der
+  Church of Eternal Void an den Far-God-Kult und die Ankündigung des Hochzeitstermins von Aisling Duval
+  ...; forensische Buchhalter im Dienst von Prinzessin Arissa Lavigny-Duval deckten auf, dass abtrünnige
+  Mitglieder des Silver Allied Network Angriffsgelder durch ... leiteten'
+
 ---
 
 

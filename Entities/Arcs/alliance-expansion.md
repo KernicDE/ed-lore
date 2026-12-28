@@ -35,21 +35,20 @@ phases:
 - Galactic News  Alliance Initiative Successful (3302-04-21)
 - Community Goal  Alliance to Establish New Outpost (3302-04-14)
 - Freelance Report  Diplomatic Summit in Alioth (3302-03-22)
+- Prime Minister Mahon Holds Influence over 1,000 Systems (3301-10-12)
 summary: The Alliance's transformation from a trade confederation into a major superpower through diplomatic
   expansion, scientific outposts, and economic campaigns.
 summary_de: Die Transformation der Allianz von einem Handelsbund zu einer bedeutenden Supermacht durch
   diplomatische Expansion, wissenschaftliche Außenposten und wirtschaftliche Kampagnen.
 status: Ongoing
-outcome: The Alliance has expanded substantially, absorbing numerous independent systems and establishing
-  a foothold in the California Nebula. New outposts, including in HIP 19072, and successful community
-  initiatives have broadened its territorial and political reach. A diplomatic summit in Alioth further
-  underscored its growing influence, consolidating its position as a recognised third superpower alongside
-  the Federation and the Empire.
-outcome_de: Die Allianz hat sich erheblich ausgedehnt, zahlreiche unabhängige Systeme einbezogen und sich
-  einen Stützpunkt im Kaliforniennebel gesichert. Neue Außenposten, unter anderem in HIP 19072, sowie
-  erfolgreiche Gemeinschaftsinitiativen haben ihre territoriale und politische Reichweite vergrößert.
-  Ein diplomatischer Gipfel in Alioth unterstrich ihren wachsenden Einfluss und festigte ihre Position
-  als anerkannte dritte Supermacht neben der Föderation und dem Imperium.
+outcome: The Alliance holds substantial territory and recognized third-superpower status alongside the
+  Federation and Empire, reinforced by a California Nebula foothold, expanded outposts and diplomatic
+  activity. Prime Minister Mahon’s influence now extends over more than 1,000 systems, marking the arc’s
+  central political milestone.
+outcome_de: Die Allianz kontrolliert ein bedeutendes Gebiet und gilt neben der Föderation und dem Imperium
+  als anerkannte dritte Supermacht, gestützt durch ihren Fuß in der Kaliforniennebel-Region, zusätzliche
+  Außenposten und diplomatische Aktivitäten. Premier Mahons Einfluss erstreckt sich inzwischen auf mehr
+  als 1.000 Systeme und bildet den zentralen politischen Meilenstein des Handlungsstrangs.
 significance: high
 
 ---

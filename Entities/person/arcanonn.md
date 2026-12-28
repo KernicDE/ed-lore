@@ -5,9 +5,13 @@ type: person
 first_seen_date: '3302-01-08'
 last_seen_date: '3302-01-25'
 mention_count: 3
-bio: 'A leading researcher with the Canonn Interstellar Research Group, Dr Arcanonn
-  confirmed the discovery of alien barnacle structures in the Pleiades Nebula and pioneered
-  early meta-alloy investigations in early 3302.'
+bio: A leading researcher with the Canonn Interstellar Research Group, Dr Arcanonn confirmed the discovery
+  of alien barnacle structures in the Pleiades Nebula and pioneered early meta-alloy investigations in
+  early 3302.
+bio_de: Als führender Forscher der Canonn Interstellar Research Group bestätigte Dr Arcanonn die Entdeckung
+  außerirdischer Barnacle-Strukturen im Plejadennebel und leistete Anfang 3302 Pionierarbeit bei den frühen
+  Untersuchungen von Meta-Legierungen.
+
 ---
 
 

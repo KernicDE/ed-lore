@@ -4,14 +4,12 @@ title: Nascent Starport Targeted by Pirates
 slug: nascent_starport_targeted_by_pirates
 date: '3301-10-29'
 source: GitHub
-summary: Pirates began targeting traders and contractors in the Kaushpoos system,
-  threatening the construction of the new Pleiades Nebula starport. The Explorer's
-  Association set aside a cash reserve to reimburse bounty hunters and appealed for
-  palladium deliveries for the next construction phase. Both combat pilots and traders
-  are needed to keep the project on track.
-player_impact: Bounty hunters can earn rewards clearing pirates from Kaushpoos, while
-  traders can deliver palladium for the starport construction. Both activities support
-  the first deep-space outpost in the Pleiades Nebula.
+summary: Pirates began targeting traders and contractors in the Kaushpoos system, threatening the construction
+  of a new Ocellus starport in the Pleiades Nebula. The Explorers' Association appealed for experienced
+  combat pilots to eliminate the pirates and for palladium deliveries to support the next construction
+  phase, offering bounty-hunter reimbursements from a dedicated cash reserve.
+player_impact: Combat pilots could hunt pirates in Kaushpoos and claim reimbursement from the Explorers'
+  Association, while traders could deliver palladium needed for the station's next construction phase.
 groups:
 - Explorer's Association
 locations:
@@ -22,14 +20,56 @@ topics:
 - exploration
 - piracy
 arc_id: pleiades-expansion
-modern_impact: First deep-space starport construction in the Pleiades Nebula, opening
-  new frontiers for exploration and potentially first contact.
+modern_impact: The project established the first deep-space starport construction effort in the Pleiades
+  Nebula, expanding humanity's presence in a region later central to Thargoid contact and conflict.
 legacy_weight: 3
 significance: medium
 related_uuids:
 - 6cb9cc20-5e96-5ba6-9826-7863853ee7a3
 - db64d9bc-0b05-540c-8b4a-bb5c228f4b93
 - 12f4da65-9c2d-59ce-963c-ee406bf4c1b7
+title_de: Piraten visieren jungen Sternenhafen an
+summary_de: Piraten begannen, Händler und Auftragnehmer im System Kaushpoos anzugreifen, und gefährdeten
+  damit den Bau eines neuen Ocellus-Sternenhafens im Pleiades-Nebel. Die Explorers' Association rief erfahrene
+  Kampfpiloten zur Bekämpfung der Piraten sowie zur Lieferung von Palladium für die nächste Bauphase auf
+  und stellte eine eigene Rücklage für die Erstattung von Kopfgeldern bereit.
+player_impact_de: Kampfpiloten konnten Piraten in Kaushpoos bekämpfen und sich die dafür gezahlten Kopfgelder
+  von der Explorers' Association erstatten lassen. Händler konnten Palladium liefern, das für die nächste
+  Bauphase benötigt wurde.
+modern_impact_de: Das Projekt begründete den ersten Bau eines Sternenhafens im Weltraum jenseits der nahen
+  Kernsysteme im Pleiades-Nebel und erweiterte die menschliche Präsenz in einer Region, die später für
+  den Thargoid-Kontakt und die Konflikte mit ihnen zentral wurde.
+body_de: "Letzte Woche kündigte die Explorers' Association Pläne für den Bau eines Sternenhafens im Pleiades-Nebel\
+  \ an und rief zur Bereitstellung von Ressourcen auf. Die Reaktion auf die Bitte war positiv, und die\
+  \ Arbeiten am Überbau der Station haben inzwischen begonnen. Da das Projekt kurz vor der Einleitung\
+  \ seiner zweiten Phase steht, hat die Explorers' Association eine weitere Bitte ausgesprochen, diesmal\
+  \ um Unterstützung praktischerer Art: \n\n„Wir waren begeistert von der Resonanz auf unsere Bitte und\
+  \ freuen uns außerordentlich, dass unser Traum vom Bau eines Ocellus-Sternenhafens im Pleiades-Nebel\
+  \ endlich Wirklichkeit wird. Projekte dieser Art ziehen unweigerlich Gelegenheitsbanditen an, und leider\
+  \ ist unseres keine Ausnahme. Piraten haben begonnen, sich im System Kaushpoos zu sammeln, wo sie Händler\
+  \ und Auftragnehmer auf ihren Wegen zur und von der Baustelle überfallen. Glücklicherweise hatten wir\
+  \ mit einer solchen Entwicklung gerechnet und eine Geldrücklage speziell zur Erstattung von Kopfgeldern\
+  \ an Kopfgeldjäger zurückgelegt. Erfahrene Kampfpiloten sind eingeladen, ins System Kaushpoos zu kommen\
+  \ und uns bei der Beseitigung dieser Störenfriede zu helfen. Außerdem benötigen wir Palladium für die\
+  \ nächste Bauphase, sodass auch diejenigen, die den Handel dem Kampf vorziehen, zu diesem spannenden\
+  \ Projekt beitragen können.“ \n\nPiloten, die an der Aktion teilnehmen möchten, werden aufgefordert,\
+  \ ins System Kaushpoos zu reisen."
+entities:
+- name: Explorers' Association
+  type: faction
+  role: Initiator of the Pleiades starport project and issuer of the combat and resource appeals
+- name: Kaushpoos
+  type: system
+  role: Location of pirate attacks and the requested pilot operation
+- name: Pleiades Nebula
+  type: system
+  role: Region selected for the new Ocellus starport
+- name: Ocellus starport
+  type: station
+  role: Planned starport whose construction is being protected and supplied
+- name: Palladium
+  type: technology
+  role: Resource requested for the next construction phase
 ---
 
 

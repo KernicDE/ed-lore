@@ -10,9 +10,12 @@ related_entities:
 - maia
 - obsidian-orbital
 - pleiades-nebula
-bio: 'Xenological Research Institute is a research in the Elite Dangerous universe,
-  active from 3302-01-22 to 3302-01-22. Frequently linked with Pleiades Nebula, Obsidian
-  Orbital, Interstellar Press. '
+bio: 'Xenological Research Institute is a research in the Elite Dangerous universe, active from 3302-01-22
+  to 3302-01-22. Frequently linked with Pleiades Nebula, Obsidian Orbital, Interstellar Press. '
+bio_de: Xenological Research Institute ist ein Forschungsinstitut im Universum von Elite Dangerous, das
+  vom 22.01.3302 bis zum 22.01.3302 aktiv war. Es wird häufig mit Pleiades Nebula, Obsidian Orbital und
+  Interstellar Press in Verbindung gebracht.
+
 ---
 
 

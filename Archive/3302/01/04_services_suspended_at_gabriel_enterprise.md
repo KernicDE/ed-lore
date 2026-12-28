@@ -4,45 +4,32 @@ title: Services Suspended at Gabriel Enterprise
 slug: services_suspended_at_gabriel_enterprise
 date: '3302-01-04'
 source: GitHub
-summary: Technical issues at Gabriel Enterprise in the Harma system have worsened,
-  leading to suspension of all services except docking and shipyard access. Seven
-  starports are now closed due to mysterious malfunctions, with additional stations
-  across multiple systems experiencing technical issues.
-player_impact: Pilots should avoid affected starports or expect limited services.
-  The article provides a complete list of stations with suspended or degrading services.
+summary: Technical issues at Gabriel Enterprise in the Harma system have worsened, forcing the suspension
+  of all services except docking and shipyard access. Seven starports are now closed due to mysterious
+  malfunctions, while additional stations across several systems report technical problems.
+player_impact: Pilots should avoid affected starports or expect limited services. The article lists the
+  stations where services are suspended and those experiencing technical issues.
 locations:
+- Harma
+- Warkushanui
 - 49 Arietis
 - 64 Arietis
 - Arawere
-- Diaguandri
-- Harma
-- Nganji
-- Peregrina
 - Pic Tok
 - Rhea
-- Sol
 - Varati
-- Warkushanui
-- Gabriel Enterprise
-- Gaiman Dock
-- Gurragchaa Gateway
-- Weyn Dock
-- Korolyov Hub
-- Lobachevsky Outpost
-- Carter Port
-- Coats Hub
-- Bond Hub
-- Hinz Hub
 - Ngobe
-- Tsunenaga Dock
-- Li Qing Jao
-- Ray Gateway
-- Vizcaino Enterprise
-- Talos 2
+- Iapodes
+- Sol
+- Diaguandri
+- Nganji
+- Peregrina
 topics:
-- construction
-modern_impact: Documents the early spread of the technological plague that would later
-  be linked to Unknown Artefacts.
+- technology
+- starports
+- malfunctions
+modern_impact: Documents the early spread of the technological plague that would later be linked to Unknown
+  Artefacts and interstellar technological crises.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -54,6 +41,163 @@ related_uuids:
 - 417ff98b-d09e-5a0c-a64e-6f2c64a7a0d6
 - 52444e59-f624-5f76-8190-b9e4b1bacbbf
 - e0e036bb-ed6c-57b0-8632-2b1d2ca524fc
+title_de: Dienstleistungen bei Gabriel Enterprise eingestellt
+summary_de: Die technischen Probleme in Gabriel Enterprise im System Harma haben sich verschlimmert, wodurch
+  alle Dienste außer Andocken und Schiffswerftzugang eingestellt wurden. Sieben Sternenhäfen sind nun
+  aufgrund mysteriöser Störungen geschlossen, während weitere Stationen in verschiedenen Systemen technische
+  Probleme melden.
+player_impact_de: Piloten sollten betroffene Sternenhäfen meiden oder mit eingeschränkten Diensten rechnen.
+  Der Artikel listet die Stationen auf, an denen Dienste ausgesetzt wurden oder technische Probleme auftreten.
+modern_impact_de: Dokumentiert die frühe Ausbreitung der technologischen Seuche, die später mit Unknown
+  Artefacts in Verbindung gebracht wurde.
+body_de: 'Offizielle Vertreter von Gabriel Enterprise im System Harma berichten, dass sich die technischen
+  Probleme am Sternenhafen verschlimmert haben. Dies führt zur sofortigen Einstellung aller Dienste außer
+  dem Andocken und dem Zugang zur Schiffswerft. Damit steigt die Zahl der durch die mysteriösen Störungen
+  geschlossenen Sternenhäfen auf sieben. Im Folgenden finden Sie eine vollständige Liste der betroffenen
+  Stationen und Systeme.
+
+
+  Stationen, an denen die Dienste ausgesetzt wurden:
+
+
+  Gabriel Enterprise, System Harma
+
+
+  Gurragchaa Gateway, System Warkushanui
+
+
+  Gaiman Dock, System 49 Arietis
+
+
+  Weyn Dock, System 64 Arietis
+
+
+  Korolyov Hub, System Arawere
+
+
+  Lobachevsky Outpost, System Pic Tok
+
+
+  Carter Port, System Rhea
+
+
+  Stationen mit technischen Problemen:
+
+
+  Coats Hub, Warkushanui
+
+
+  Bond Hub, Varati
+
+
+  Hinz Hub, Ngobe
+
+
+  Tsunenaga Dock, Iapodes
+
+
+  Li Qing Jao, Sol
+
+
+  Ray Gateway, System Diaguandri
+
+
+  Vizcaino Enterprise, System Nganji
+
+
+  Talos 2, System Peregrina
+
+
+  Wir werden Sie weiterhin mit aktuellsten Berichten zu dieser Angelegenheit versorgen.'
+entities:
+- name: Gabriel Enterprise
+  type: station
+  role: Starport suspending most services
+- name: Harma
+  type: system
+  role: System containing Gabriel Enterprise
+- name: Gurragchaa Gateway
+  type: station
+  role: Affected starport
+- name: Warkushanui
+  type: system
+  role: Affected system
+- name: Gaiman Dock
+  type: station
+  role: Affected starport
+- name: 49 Arietis
+  type: system
+  role: Affected system
+- name: Weyn Dock
+  type: station
+  role: Affected starport
+- name: 64 Arietis
+  type: system
+  role: Affected system
+- name: Korolyov Hub
+  type: station
+  role: Affected starport
+- name: Arawere
+  type: system
+  role: Affected system
+- name: Lobachevsky Outpost
+  type: station
+  role: Affected station
+- name: Pic Tok
+  type: system
+  role: Affected system
+- name: Carter Port
+  type: station
+  role: Affected starport
+- name: Rhea
+  type: system
+  role: Affected system
+- name: Coats Hub
+  type: station
+  role: Station experiencing technical issues
+- name: Bond Hub
+  type: station
+  role: Station experiencing technical issues
+- name: Varati
+  type: system
+  role: Affected system
+- name: Hinz Hub
+  type: station
+  role: Station experiencing technical issues
+- name: Ngobe
+  type: system
+  role: Affected system
+- name: Tsunenaga Dock
+  type: station
+  role: Station experiencing technical issues
+- name: Iapodes
+  type: system
+  role: Affected system
+- name: Li Qing Jao
+  type: station
+  role: Station experiencing technical issues
+- name: Sol
+  type: system
+  role: Affected system
+- name: Ray Gateway
+  type: station
+  role: Station experiencing technical issues
+- name: Diaguandri
+  type: system
+  role: Affected system
+- name: Vizcaino Enterprise
+  type: station
+  role: Station experiencing technical issues
+- name: Nganji
+  type: system
+  role: Affected system
+- name: Talos 2
+  type: station
+  role: Station experiencing technical issues
+- name: Peregrina
+  type: system
+  role: Affected system
+arc_id: unknown-artefacts
 ---
 
 

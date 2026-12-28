@@ -11,9 +11,12 @@ related_entities:
 - lorens-legion
 - communism-interstellar
 - aislings-angels
-bio: 'Black Birds Squadron is a organization in the Elite Dangerous universe, active
-  from 3302-01-12 to 3302-01-12. Frequently linked with Adle''s Armada, Guardians
-  of Harmony, Utopia. '
+bio: 'Black Birds Squadron is a organization in the Elite Dangerous universe, active from 3302-01-12 to
+  3302-01-12. Frequently linked with Adle''s Armada, Guardians of Harmony, Utopia. '
+bio_de: Black Birds Squadron ist eine Organisation im Universum von Elite Dangerous, die vom 12.01.3302
+  bis zum 12.01.3302 aktiv war. Sie wird häufig in Verbindung mit Adle's Armada, Guardians of Harmony
+  und Utopia gebracht.
+
 ---
 
 

@@ -4,14 +4,12 @@ title: Pilots Call for Starship Lighting Enquiry
 slug: pilots_call_for_starship_lighting_enquiry
 date: '3301-10-19'
 source: GitHub
-summary: Over 220,000 pilots signed a petition calling for an inquiry into the lack
-  of anti-collision lights on starships and emergency lighting on system-authority
-  vessels. Jenson Zanetti, chairman of the Pilots Federation Safety Board, stated
-  that implementing such lighting would massively decrease fatal collisions in and
+summary: Over 220,000 pilots signed a petition calling for an inquiry into the lack of anti-collision
+  lights on starships and emergency lighting on system-authority vessels. Pilots Federation Safety Board
+  chairman Jenson Zanetti stated that the proposals would significantly reduce fatal collisions in and
   around space stations.
-player_impact: If adopted, the proposals would require anti-collision lights on all
-  starships and lighting equipment on authority vessels, improving safety near stations.
-  The petition is currently under review.
+player_impact: Independent pilots could sign and support the petition; no specific obligation to fit equipment
+  existed while the petition was under review.
 persons:
 - Devenish
 - Jenson Zanetti
@@ -21,11 +19,12 @@ groups:
 - Pilots Federation
 - Pilots Federation Safety Board
 topics:
-- investigation
 - safety
-- ship
-modern_impact: Safety initiative demonstrating pilot concerns about collision risks
-  near busy stations.
+- petition
+- lighting
+- pilotenföderation
+modern_impact: The petition illustrates early pilot concern about collision hazards near busy stations
+  and later practices such as signalling and improved visibility around landing infrastructure.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -35,6 +34,53 @@ related_uuids:
 - 74e18530-2c01-5d2c-95f1-4dda006e8473
 - df1ccc53-abbd-5e33-ad74-afda1febde98
 - 2a2cdaef-e094-5db7-974b-7360e6fe87cc
+title_de: Piloten fordern Untersuchung zur Beleuchtung von Raumschiffen
+summary_de: Über 220.000 Piloten unterzeichneten eine Petition, die eine Untersuchung des Mangels an Anti-Kollisionsleuchten
+  an Raumschiffen und von Notbeleuchtung auf Schiffen der Systemautoritäten forderte. Jenson Zanetti,
+  Vorsitzender des Sicherheitsausschusses der Pilotenföderation, erklärte, die Vorschläge würden tödliche
+  Zusammenstöße in und um Sternenhäfen erheblich verringern.
+player_impact_de: Unabhängige Piloten konnten die Petition unterzeichnen und unterstützen; solange sie
+  geprüft wurde, bestand keine konkrete Verpflichtung zur Ausrüstung ihrer Schiffe.
+modern_impact_de: Die Petition verdeutlicht frühe Bedenken von Piloten hinsichtlich der Kollisionsgefahren
+  nahe stark frequentierter Sternenhäfen und steht im Zusammenhang mit späteren Praktiken zur Verbesserung
+  der Sichtbarkeit und Kommunikation im Landeverkehr.
+body_de: 'Mehr als 220.000 Piloten haben eine Petition unterzeichnet, in der eine Untersuchung des Mangels
+  an Anti-Kollisionsleuchten an Raumschiffen und von Notbeleuchtung auf Schiffen der Systemautoritäten
+  gefordert wird. Jenson Zanetti, Vorsitzender des Sicherheitsausschusses der Pilotenföderation, erklärte:
+
+
+  „Im Laufe ihrer Laufbahn werden die meisten Piloten irgendwann von einem Schiff einer Autorität oder
+  eines privaten Besitzers erfasst, das sie nicht gesehen haben. Das kann für beide Seiten verheerend
+  sein. Wenn unsere Vorschläge umgesetzt werden, erwarten wir einen erheblichen Rückgang der Zahl tödlicher
+  Zusammenstöße in und um Sternenhäfen.“
+
+
+  Die Petition fordert, dass alle Schiffe der Systemautoritäten mit Beleuchtungseinrichtungen ausgestattet
+  werden, damit Piloten diese wichtigen Fahrzeuge besser erkennen können, sowie mit Anti-Kollisionsleuchten
+  an allen Raumschiffen. Abschließend wird in der Petition ausgeführt, dass die Leuchten nur innerhalb
+  der Schusswaffenverbotszone eines Sternenhafens und bei eingeschalteten Hauptscheinwerfern des Schiffs
+  verwendet werden müssten.
+
+
+  Commander Devenish, Alliance News Network'
+locations: []
+entities:
+- name: Jenson Zanetti
+  type: person
+  role: Chairman of the Pilots Federation Safety Board
+- name: Pilots Federation Safety Board
+  type: faction
+  role: Safety body backing proposals for additional lighting
+- name: System authority vessels
+  type: faction
+  role: Vessels proposed to be fitted with emergency lighting
+- name: Anti-collision lights
+  type: technology
+  role: Proposed lighting for starships to improve visibility and prevent collisions
+- name: Devenish
+  type: person
+  role: Commander and reporter for the Alliance News Network
+arc_id: null
 ---
 
 

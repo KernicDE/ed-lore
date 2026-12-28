@@ -4,25 +4,30 @@ title: Freelance Report  Officials Deny Funding 'Turbo Hour' Endurance Race
 slug: freelance_report_officials_deny_funding_turbo_hour_endurance_race
 date: '3302-01-22'
 source: GitHub
-summary: Officials at Kanwar Horizons in the Turbo system denied funding an unsanctioned
-  Buckyball Racing Club event called the 'Turbo Hour Endurance Race', which is rumored
-  to coincide with the station's annual air show. Station entertainment director Hector
-  LeMans dismissed the allegations and warned racers about strict speed limits.
-player_impact: Pilots interested in the Turbo Hour Endurance Race or the air show
-  should visit Kanwar Horizons in the Turbo system from January 25 to February 12.
+summary: Officials at Kanwar Horizons in the Turbo system strenuously denied funding or supporting the
+  Buckyball Racing Club’s unsanctioned 'Turbo Hour Endurance Race', despite rumours of secret backing
+  and free ship resprays. Station entertainment director Hector LeMans dismissed the claims, criticised
+  the racers’ conduct and emphasised strictly enforced speed limits.
+player_impact: Pilots can attend the air show and starship exhibition at Kanwar Horizons in the Turbo
+  system from 25 January to 12 February 3302, or participate in the associated Buckyball Racing Club endurance
+  race, while expecting normal speed limits, fuel prices and repair costs at the stations.
 persons:
 - Hector LeMans
 groups:
 - Buckyball Racing Club
 locations:
 - Turbo
-- Kanwar Horizons
 - 49 D Orionis
 - Unkulcay
 - Vasak
 topics:
 - sport
-modern_impact: Community racing event highlighting player-organized sporting competitions.
+- racing
+- buckyball
+- air-show
+modern_impact: An early example of officially unsanctioned, community-organised ship racing being promoted
+  through GalNet and embedded in a station event, illustrating Buckyball Racing Club’s role in Elite Dangerous
+  player culture.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -33,6 +38,68 @@ related_uuids:
 - 05a4e4ff-2d34-5753-ad96-a78107ac99c7
 - 1c1feefa-bc9d-5e47-bd31-cc81d66584fe
 - 2b019dea-5f92-5622-8783-1bbc1913b9a8
+title_de: 'Freelance Report: Behörden bestreiten Finanzierung des Ausdauerrennens ‚Turbo Hour‘'
+summary_de: Die Verantwortlichen von Kanwar Horizons im System Turbo dementierten entschieden, dass sie
+  die Unterstützung oder Finanzierung des nicht offiziell genehmigten Buckyball-Racing-Club-Ereignisses
+  ‚Turbo Hour Endurance Race‘ unterstützen oder finanzieren. Der Unterhaltungsdirektor der Station, Hector
+  LeMans, wies Gerüchte über heimliche Geldgeber und kostenlose Schiffsneulackierungen zurück, kritisierte
+  das Verhalten der Rennfahrer und verwies auf strikt durchgesetzte Geschwindigkeitsbegrenzungen.
+player_impact_de: Piloten können die Flugshow und die Raumschiffausstellung auf Kanwar Horizons im System
+  Turbo vom 25. Januar bis zum 12. Februar 3302 besuchen oder am zugehörigen Ausdauerrennen des Buckyball
+  Racing Club teilnehmen. An den Stationen sind jedoch die üblichen Geschwindigkeitsbegrenzungen sowie
+  normale Treibstoff- und Reparaturpreise zu erwarten.
+modern_impact_de: Ein frühes Beispiel für ein offiziell nicht genehmigtes, von der Community organisiertes
+  Schiffsrennen, das über GalNet beworben und in eine Stationsveranstaltung eingebettet wurde. Der Artikel
+  verdeutlicht die Bedeutung des Buckyball Racing Club für die Spielerkultur von Elite Dangerous.
+body_de: 'Die Verantwortlichen von Kanwar Horizons im System Turbo haben die Vorwürfe, an einer nicht
+  offiziell genehmigten Veranstaltung des Buckyball Racing Club namens ‚Turbo Hour Endurance Race‘ beteiligt
+  zu sein, entschieden dementiert. Das Rennen soll offenbar parallel zur jährlichen Flugshow und Raumschiffausstellung
+  der Station stattfinden.
+
+
+  Der Unterhaltungsdirektor der Station, Hector LeMans, bezeichnete die Behauptungen als „absurd“, die
+  Turbo Blue Netcoms Exchange finanziere das Rennen heimlich, um größere Menschenmengen anzulocken. „Unsere
+  Flugshow ist eine gesunde Unterhaltung, und wir wollen sie nicht durch diese Buckyballer und ihre ‚auf
+  Hochtouren laufenden‘ Eskapaden ruinieren“, sagte er.
+
+
+  LeMans richtete eine deutliche Botschaft an alle, die von den Gerüchten über kostenlose Schiffsneulackierungen
+  für die Gewinner in Versuchung geraten könnten: „Ich bin sicher, dass sich die Behörden in den Systemen
+  49 D Orionis, Unkulcay und Vasak mir anschließen, wenn ich sage, dass die Rennfahrer auf unseren Stationen
+  dieselben strikt durchgesetzten Geschwindigkeitsbegrenzungen sowie normalen Marktpreise für Treibstoff
+  und Reparaturen vorfinden wie jeder andere gesetzestreue Pilot.“
+
+
+  Die Flugshow findet vom 25. Januar bis zum 12. Februar statt.
+
+
+  Commander furrycat'
+entities:
+- name: Hector LeMans
+  type: person
+  role: Entertainment director at Kanwar Horizons who denied official involvement in the race
+- name: Buckyball Racing Club
+  type: faction
+  role: Organisation behind the unsanctioned endurance race
+- name: Turbo Blue Netcoms Exchange
+  type: faction
+  role: Alleged secret financial backer of the race
+- name: Kanwar Horizons
+  type: station
+  role: Station hosting the air show and starship exhibition
+- name: Turbo
+  type: system
+  role: System containing Kanwar Horizons
+- name: 49 D Orionis
+  type: system
+  role: System cited by LeMans regarding enforced speed limits
+- name: Unkulcay
+  type: system
+  role: System cited by LeMans regarding enforced speed limits
+- name: Vasak
+  type: system
+  role: System cited by LeMans regarding enforced speed limits
+arc_id: null
 ---
 
 

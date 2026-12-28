@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 180
+article_count: 174
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -147,6 +147,7 @@ phases:
 - Galactic News  Mysterious Wreckage Discovered (3302-08-31)
 - Galactic News  Explorers Urged to be Cautious (3302-08-26)
 - Galactic News  The Thargoids (3302-08-12)
+- Unidentified Signal in Pleiades Nebula (3302-01-14)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -155,17 +156,14 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: 'Confirmed Thargoid contact remains the central crisis: wreckage in the Pleiades and subsequent
-  sightings have prompted Imperial ship deployments, cautious exploration guidance and official responses
-  from galactic leaders. The Federation’s appeal for exploration data seeks to clarify the phenomenon,
-  while public speculation and scepticism persist. Humanity remains anxious and politically divided; Aegis
-  is still unavailable, and research, defence and diplomatic coordination stay fragmented.'
-outcome_de: 'Der bestätigte Kontakt mit den Thargoiden bleibt die zentrale Krise: Trümmerfunde im Plejaden-Sektor
-  und spätere Sichtungen haben imperiale Truppenverlegungen, Warnungen vor vorschnellen Erkundungen und
-  Stellungnahmen galaktischer Führer ausgelöst. Die Föderation wirbt um Erkundungsdaten, um das Phänomen
-  zu klären; öffentliche Spekulation und Skepsis halten dennoch an. Die Menschheit bleibt verunsichert
-  und politisch gespalten. Aegis steht weiterhin nicht zur Verfügung, Forschung, Verteidigung und diplomatische
-  Abstimmung sind fragmentiert.'
+outcome: An unidentified signal in the Pleiades Nebula reinforces the central Thargoid crisis. Wreckage,
+  sightings, Imperial deployments and official statements continue to drive caution, while the Federation
+  seeks exploration data. Public scepticism and speculation persist. Humanity remains anxious and divided;
+  Aegis is unavailable, and research, defence and diplomacy lack coordination.
+outcome_de: Ein unidentifiziertes Signal im Plejadennebel verstärkt die zentrale Thargoid-Krise. Wrackteile,
+  Sichtungen, kaiserliche Einsätze und offizielle Erklärungen bestimmen weiterhin die Vorsicht, während
+  die Föderation Explorationsdaten sucht. Skepsis und Spekulationen bleiben. Die Menschheit ist besorgt
+  und gespalten; Aegis steht nicht zur Verfügung, und Forschung, Verteidigung und Diplomatie sind unkoordiniert.
 significance: high
 
 ---

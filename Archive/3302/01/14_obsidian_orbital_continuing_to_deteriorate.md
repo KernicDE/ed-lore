@@ -4,17 +4,19 @@ title: Obsidian Orbital Continuing to Deteriorate
 slug: obsidian_orbital_continuing_to_deteriorate
 date: '3302-01-14'
 source: GitHub
-summary: The situation at Obsidian Orbital has worsened, with the station's technical
-  team reporting that the starport is on the verge of suspending services due to escalating
-  malfunctions caused by the technological plague.
-player_impact: Pilots visiting Obsidian Orbital should prepare for potential service
-  suspensions. The station may soon limit operations like other affected starports.
+summary: The situation at Obsidian Orbital has worsened, with the station's technical team reporting that
+  the starport is on the verge of suspending services due to escalating malfunctions caused by the technological
+  plague.
+player_impact: Pilots visiting Obsidian Orbital should prepare for potential service suspensions. The
+  station may soon limit operations like other affected starports.
 locations:
 - Obsidian Orbital
 topics:
 - safety
-modern_impact: Documents the deteriorating situation at a community-built station
-  during the technological plague crisis.
+- technological-plague
+- stations
+modern_impact: Documents the deteriorating situation at a community-built station during the technological
+  plague crisis.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -25,6 +27,30 @@ related_uuids:
 - 3b53790d-1669-583c-8720-2ab6d525de1c
 - 5b61c1b0-5a50-5b1f-8f13-d87c382cd4ee
 - bc8e029c-7dab-5988-a01e-183a9e764163
+title_de: Obsidian Orbital verschlechtert sich weiter
+summary_de: Die Lage auf der Obsidian Orbital hat sich verschlechtert. Das technische Personal der Station
+  meldet, dass der Sternenhafen aufgrund eskalierender Störungen durch die technologische Seuche kurz
+  vor der Einstellung seiner Dienste steht.
+player_impact_de: Piloten, die Obsidian Orbital besuchen, sollten sich auf mögliche Dienstunterbrechungen
+  einstellen. Die Station könnte wie andere betroffene Sternenhäfen bald ihren Betrieb einschränken.
+modern_impact_de: Dokumentiert die sich verschlechternde Lage einer von der Community gebauten Station
+  während der Krise der technologischen Seuche.
+body_de: 'Jüngste Berichte von der Obsidian Orbital, einem der von den rätselhaften Störungen betroffenen
+  Sternenhäfen, die sich über die Galaxie ausbreiten, deuten darauf hin, dass sich die Lage am Sternenhafen
+  verschlechtert hat. Laut dem technischen Personal der Station ist der Sternenhafen nur noch einen Hauch
+  davon entfernt, seine Dienste einstellen zu müssen:
+
+
+  „Trotz unserer größten Anstrengungen wird es nur noch schlimmer. Wir erleben alle möglichen Störungen,
+  und wenn sich die Lage nicht bald bessert, müssen wir damit beginnen, Stationdienste abzuschalten.“
+
+
+  Wir werden Sie weiterhin mit aktuellsten Berichten zu diesem Thema versorgen.'
+entities:
+- name: Obsidian Orbital
+  type: station
+  role: Affected starport experiencing escalating malfunctions
+arc_id: unknown-artefacts
 ---
 
 

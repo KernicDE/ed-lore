@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3301-07-07'
 last_seen_date: '3302-01-26'
 mention_count: 4
-bio: 'A celebrated Fuel Rat rescue pilot active in 3301 and 3302, Anuranium participated
-  in two of the organisation''s most challenging extractions.'
+bio: A celebrated Fuel Rat rescue pilot active in 3301 and 3302, Anuranium participated in two of the
+  organisation's most challenging extractions.
+bio_de: Anuranium war ein gefeierten Rettungspilot der Fuel Rats, der in den Jahren 3301 und 3302 aktiv
+  war und an zwei der anspruchsvollsten Rettungsaktionen der Organisation teilnahm.
+
 ---
 
 

@@ -4,10 +4,11 @@ title: Fake Gem Scam Discovered
 slug: fake_gem_scam_discovered
 date: '3301-12-17'
 source: GitHub
-summary: A massive fraud involving fake precious gems originating from the Prism system
-  has been uncovered, with security services admitting thousands of fakes were sold
-  and costing the economy millions of credits.
-player_impact: None
+summary: Authorities uncovered large-scale fraud involving counterfeit precious gems originating from
+  the Prism region, with thousands already sold. Security services acknowledged being caught off guard
+  by the scale and pledged to pursue those responsible, estimating losses to the local economy in the
+  millions of credits.
+player_impact: Not specifically mentioned
 persons: []
 groups: []
 locations:
@@ -15,10 +16,10 @@ locations:
 topics:
 - crime
 - trade
-- war
+- fraud
 technologies: []
-modern_impact: Highlights ongoing commodity fraud in the galaxy and the challenges
-  facing local security services.
+modern_impact: A minor historical example of commodity fraud and the limitations of local security enforcement,
+  with no known lasting effect on gameplay or major Galactic lore.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -27,6 +28,32 @@ related_uuids:
 - f1eec212-43b2-5e3e-b2b2-c44e42af613a
 - b8671162-b34d-58fd-8bd5-230949120c23
 - 90d72da5-20ce-5cb6-8243-183445b5489b
+title_de: Betrug mit gefälschten Edelsteinen aufgedeckt
+summary_de: Den Behörden wurde ein großangelegter Betrug mit gefälschten Edelsteinen aufgedeckt, die aus
+  der Region um das System Prism stammen sollen. Tausende Fälschungen wurden bereits verkauft, während
+  die Sicherheitsdienste ihr Unvermögen einräumten, das Ausmaß rechtzeitig zu erkennen. Die Verluste für
+  die Wirtschaft des Systems werden auf Millionen Credits geschätzt.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Ein kleineres historisches Beispiel für Warenhandelsbetrug und die Grenzen lokaler Sicherheitsdienste,
+  ohne bekannten nachhaltigen Einfluss auf das Gameplay oder wichtige GalNet-Handlungsstränge.
+body_de: 'In den vergangenen Stunden ist diese Reporterin eine Nachricht über einen umfangreichen Betrug
+  mit gefälschten Edelsteinen erreicht, die aus der Region um das System Prism stammen. Ein Sprecher der
+  Sicherheitsdienste gab zu, dass man vom Ausmaß des Problems überrascht worden sei und bereits Tausende
+  Fälschungen verkauft worden seien:
+
+
+  „Wir werden die Täter dieser Verbrechen aufspüren, die der Wirtschaft des Systems Millionen von Credits
+  gekostet haben.“
+
+
+  Derzeit laufen Bemühungen, die Quelle dieser täuschend echten Fälschungen zu ermitteln und ihren Handel
+  einzustellen. Der Sprecher versprach, dass diejenigen, die mit diesen falschen Edelsteinen handeln,
+  nach geltendem Recht bestraft würden.'
+entities:
+- name: Prism
+  type: system
+  role: Region associated with the origin of the counterfeit gems
+arc_id: null
 ---
 
 

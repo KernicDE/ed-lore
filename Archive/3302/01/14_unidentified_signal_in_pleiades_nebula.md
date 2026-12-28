@@ -4,19 +4,17 @@ title: Unidentified Signal in Pleiades Nebula
 slug: unidentified_signal_in_pleiades_nebula
 date: '3302-01-14'
 source: GitHub
-summary: A fragmentary, unidentified signal was received at Obsidian Orbital in the
-  Maia system. The signal originated approximately 23 light years away, but a local
-  black hole prevented vector determination. Only a degraded string of numbers was
-  extracted, possibly coordinates. Pilots in the region are advised to remain vigilant.
-player_impact: Pilots in the Pleiades Nebula are advised to watch for unidentified
-  signals and offer assistance if needed. The coordinates may lead to a discovery.
+summary: A fragmentary, unidentified signal was received at Obsidian Orbital in the Maia system. It apparently
+  originated in a star system approximately 23 light years away, but interference from a local black hole
+  prevented determination of its transmission vector. Only a degraded string of numbers could be extracted,
+  which some interpreted as possible coordinates.
+player_impact: Pilots in the Pleiades region were advised to watch for unidentified signals and offer
+  assistance where needed. The extracted numbers could potentially help locate the signal’s source.
 locations:
 - Maia
-- Obsidian Orbital
-- Pleiades Nebula
-arc_id: pleiades-expansion
-modern_impact: Early indicator of mysterious activity in the Pleiades that would later
-  connect to barnacle and Thargoid discoveries.
+arc_id: thargoid-contact
+modern_impact: The signal forms part of the early chain of mysterious events in the Pleiades that preceded
+  the wider investigation of Unknown Artefacts, barnacles and eventually Thargoid contact.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -28,6 +26,39 @@ related_uuids:
 - 53594924-78d7-5691-8335-36668f095cf3
 - 5b61c1b0-5a50-5b1f-8f13-d87c382cd4ee
 - bc8e029c-7dab-5988-a01e-183a9e764163
+topics:
+- unknown signal
+- pleiades
+- coordinates
+title_de: Unidentifiziertes Signal im Plejadennebel
+summary_de: Im System Maia wurde am Sternenhafen Obsidian Orbital ein fragmentiertes, unidentifiziertes
+  Signal empfangen. Es stammte offenbar aus einem Sternsystem in etwa 23 Lichtjahren Entfernung, doch
+  Interferenzen eines lokalen Schwarzen Lochs verhinderten die Bestimmung seines Übertragungsvektors.
+  Extrahiert werden konnte nur eine stark verzerrte Zahlenfolge, die einige als mögliche Koordinaten deuteten.
+player_impact_de: Piloten in der Region der Plejaden wurden aufgefordert, nach unidentifizierten Signalen
+  Ausschau zu halten und bei Bedarf Hilfe zu leisten. Die extrahierten Zahlen könnten dabei helfen, die
+  Quelle des Signals ausfindig zu machen.
+modern_impact_de: Das Signal gehört zu einer frühen Reihe rätselhafter Ereignisse in den Plejaden, denen
+  Untersuchungen von Unknown Artefacts und Barnacles sowie letztlich der Thargoid-Kontakt folgten.
+body_de: 'Das Flugbetriebsteam am Obsidian Orbital im System Maia hat ein fragmentiertes Signal empfangen.
+  Die Quelle des Signals wurde nicht identifiziert, doch seine Stärke deutet darauf hin, dass es aus einem
+  Sternsystem stammt, das sich etwa 23 Lichtjahre von Maia entfernt befindet. Leider hat es durch Interferenzen
+  eines lokalen Schwarzen Lochs unmöglich gemacht, einen Vektor für die Übertragung zu bestimmen.
+
+
+  Das Signal, das nur wenige Sekunden lang anhielt, war so stark verzerrt, dass lediglich eine kurze Zahlenfolge
+  extrahiert werden konnte. Einige vermuten, dass die Zahlen irgendeine Art von Koordinaten sein könnten:
+  b?n?r? ??a??t L??: 2?.?? ??n?: 9?.??
+
+
+  Piloten in der Region werden dazu aufgefordert, stets Ausschau zu halten und bei Bedarf Hilfe anzubieten.'
+entities:
+- name: Obsidian Orbital
+  type: station
+  role: Received the fragmentary signal through its flight operations team
+- name: Maia
+  type: system
+  role: System containing Obsidian Orbital and reference point for estimating the signal’s origin
 ---
 
 

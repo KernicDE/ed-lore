@@ -4,10 +4,11 @@ title: Increased Smuggling Activity in Epsilon Indi
 slug: increased_smuggling_activity_in_epsilon_indi
 date: '3301-11-11'
 source: GitHub
-summary: Authorities at London Relay in Epsilon Indi report a dramatic spike in smuggling
-  linked to 'Revolution Incorporated' requesting explosives, coinciding with the upcoming
-  security summit.
-player_impact: None
+summary: Authorities in Epsilon Indi report a sharp rise in smuggling activity centered on London Relay,
+  which has requested explosives linked to Revolution Incorporated. An anonymous source attributes the
+  spike to the group's demand and notes that the deliveries are unwanted ahead of the security summit.
+  Revolution Incorporated's cryptic response references "old Guy," an allusion to Guy Fawkes.
+player_impact: Not specifically mentioned
 persons: []
 groups:
 - Federal Times
@@ -16,14 +17,13 @@ locations:
 - Epsilon Indi
 - London Relay
 topics:
-- construction
-- corporate expansion
 - crime
-- diplomacy
-- independence
+- terrorism
+- summit
+- explosives
 technologies: []
-modern_impact: Smuggling surge during a major security summit highlights the brazenness
-  of criminal elements and potential terrorism threats.
+modern_impact: The article foreshadows the bombings associated with the Galactic Summit and illustrates
+  how apparently conventional smuggling demand can conceal preparations for politically motivated violence.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -34,6 +34,47 @@ related_uuids:
 - 345cb822-35d0-50ee-a245-6e79e65f2844
 - a48634df-3075-59f8-9e3b-08fed2398a11
 - b5bc1a10-cf65-58fb-9f72-2b0ed3c5b11b
+title_de: Zunahme der Schmuggelaktivitäten in Epsilon Indi
+summary_de: Die Behörden von Epsilon Indi melden einen deutlichen Anstieg des Schmuggels, der sich auf
+  London Relay konzentriert, wo Sprengstoff im Zusammenhang mit Revolution Incorporated angefordert wurde.
+  Eine anonyme Quelle führt den Anstieg auf die Nachfrage der Gruppe zurück und weist darauf hin, dass
+  die Lieferungen vor dem bevorstehenden Sicherheitsgipfel unerwünscht sind. Die kryptische Antwort von
+  Revolution Incorporated verweist auf „old Guy“, eine Anspielung auf Guy Fawkes.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Artikel lässt die Anschläge im Umfeld des Galaktischen Gipfels vorausahnen und verdeutlicht,
+  wie scheinbar gewöhnliche Schmuggelnachfrage die Vorbereitung politisch motivierter Gewalttaten verdecken
+  kann.
+body_de: 'Die Behörden im System Epsilon Indi haben im vergangenen Monat einen deutlichen Anstieg des
+  Schmuggels gemeldet. Das Personal der Station London Relay – die vermutlich den Schwerpunkt der Schmuggelaktivitäten
+  bildet – lehnte es ab, Einzelheiten zu nennen. Eine anonyme Quelle am Sternenhafen erklärte jedoch:
+
+
+  „Anscheinend hat eine Gruppe namens ‚Revolution Incorporated‘ eine Anfrage nach Sprengstoff gestellt,
+  und deshalb hat es diesen Anstieg gegeben. Die Behörden der Station wollen natürlich nicht, dass die
+  Leute erfahren, dass die Station voller Sprengstoff ist, besonders jetzt, wo die Gipfelkonferenz bald
+  beginnt. Aber ich habe gehört, dass die Anfrage ziemlich enthusiastisch beantwortet wurde.“
+
+
+  Die Federal Times wandte sich mit der Bitte um eine Stellungnahme zu dieser Aussage an Revolution Incorporated,
+  erhielt jedoch nur eine knappe, kryptische Antwort:
+
+
+  „Die Menschen haben begonnen, old Guy und seine Freunde zu vergessen. Wir finden, es ist Zeit, dass
+  sie jemand wieder daran erinnert.“'
+entities:
+- name: Epsilon Indi
+  type: system
+  role: Star system where the increased smuggling is reported
+- name: London Relay
+  type: station
+  role: Station believed to be the focus of the smuggling and explosives deliveries
+- name: Revolution Incorporated
+  type: faction
+  role: Group requesting explosives and issuing a cryptic statement about reminding people of Guy Fawkes
+- name: Federal Times
+  type: faction
+  role: Publication that approached Revolution Incorporated for a response
+arc_id: galactic-summit
 ---
 
 
