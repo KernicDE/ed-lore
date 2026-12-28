@@ -4,24 +4,21 @@ title: Sirius Exploration Survey Completes
 slug: sirius_exploration_survey_completes
 date: '3301-03-02'
 source: GitHub
-summary: The Sirius Corporation announced the completion of the reconnaissance phase
-  of its latest colonisation project. Hundreds of scout ships gathered data on tens
-  of thousands of potential candidate systems, with several dozen promising targets
-  identified. Scientists, sociologists and logistics officers are analysing the data
-  to select the best candidates for colonisation.
-player_impact: None directly; the survey results may lead to new colonisation opportunities
-  in the surveyed regions.
+summary: The Sirius Corporation announced the completion of the reconnaissance phase of its latest colonisation
+  project. Hundreds of scout ships surveyed tens of thousands of candidate systems and identified several
+  dozen promising targets, which specialists are now evaluating.
+player_impact: Not specifically mentioned
 persons: []
 groups:
 - Sirius Corporation
-locations:
-- Sirius
+locations: []
 topics:
 - corporate expansion
+- colonisation
 - exploration
 - research
-modern_impact: Sirius Corporation's systematic colonisation surveys established the
-  foundation for future expansion into uninhabited systems.
+modern_impact: Sirius Corporation's systematic colonisation surveys laid groundwork for its later expansion
+  and illustrate corporate-driven settlement beyond the established powers.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -31,6 +28,28 @@ related_uuids:
 - ad95a9f7-e1ac-53ac-8803-fec2e9305a16
 - b8672130-0141-52f4-9188-4fe0efb5846b
 - 9964a785-b685-5db1-9d24-daaf889ec3e9
+title_de: Explorationssondierung von Sirius abgeschlossen
+summary_de: Die Sirius Corporation verkündete den Abschluss der Erkundungsphase ihres neuesten Kolonisationsprojekts.
+  Hunderte Spähschiffe erfassten Daten über Zehntausende potenzieller Kandidatensysteme und identifizierten
+  mehrere Dutzend vielversprechende Ziele, die nun von Fachleuten ausgewertet werden.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die systematischen Kolonisationserhebungen der Sirius Corporation schufen eine Grundlage
+  für ihre spätere Expansion und veranschaulichen die unternehmensgetriebene Besiedlung jenseits der etablierten
+  Mächte.
+body_de: 'Die Sirius Corporation freut sich, bekannt zu geben, dass die Erkundungsphase ihres neuesten
+  Kolonisationsprojekts nun abgeschlossen ist.
+
+
+  Hunderte hochqualifizierte Spähschiffe nahmen an der Sondierung teil, bei der Daten über Zehntausende
+  potenzieller Kandidatensysteme gesammelt wurden. Erste Hinweise deuten darauf hin, dass mindestens mehrere
+  Dutzend potenzielle Zielgebiete entdeckt wurden, wobei diese Zahl sicher sinken wird, während die Wissenschaftler,
+  Soziologen und Logistikoffiziere der Sirius Corporation weiterhin Petabytes an Daten durchforsten, um
+  die vielversprechendsten Kandidaten für die Kolonisation zu ermitteln.'
+entities:
+- name: Sirius Corporation
+  type: faction
+  role: Corporate sponsor of the colonisation survey
+arc_id: null
 ---
 
 

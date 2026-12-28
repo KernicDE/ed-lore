@@ -4,14 +4,14 @@ title: Silver United Succeed at Securing Zaonce
 slug: silver_united_succeed_at_securing_zaonce
 date: '3301-05-05'
 source: GitHub
-summary: Silver United Solutions deputised 5,535 pilots over a weekend to crush the
-  Zaonce Jet Gang and other pirate crews terrorising the Old Worlds. Inspired by the
-  Alliance Elite Diplomatic Corps' earlier aid to Reorte, the initiative succeeded
-  in driving criminals from Zaonce. To celebrate, Silver United organised a discount
-  on all Faulcon DeLacy ships at Ridley Scott Station, including a limited number
+summary: Silver United Solutions deputised 5,535 pilots over a weekend to crush the Zaonce Jet Gang and
+  other pirate crews terrorising the Old Worlds. Inspired by the Alliance Elite Diplomatic Corps' earlier
+  aid to Reorte, the initiative succeeded in driving criminals from Zaonce. To celebrate, Silver United
+  organised a discount on all Faulcon DeLacy ships at Ridley Scott Station, including a limited number
   of Pythons.
-player_impact: Pilots were deputised to fight pirates in Zaonce. A celebratory sale
-  on Faulcon DeLacy ships including Pythons is available at Ridley Scott Station.
+player_impact: Pilots could accept bounties and rewards to hunt pirates in Zaonce and were temporarily
+  deputised. Afterwards, a celebratory discount on Faulcon DeLacy ships, including a limited number of
+  Pythons, was offered at Ridley Scott Station.
 persons: []
 groups:
 - Silver United Solutions
@@ -19,17 +19,19 @@ groups:
 - Zaonce Jet Gang
 locations:
 - Zaonce
-- Lave
 - Reorte
-- Ridley Scott Station
+- Lave
 technologies:
 - Python
 - Faulcon DeLacy ships
 topics:
 - crime
 - piracy
-modern_impact: Successful player-driven anti-piracy coalition that restored order
-  in the Old Worlds and demonstrated the power of deputised pilot fleets.
+- community-goal
+- alliances
+modern_impact: The campaign is an early example of a successful community-organised anti-piracy operation
+  that used deputisation and rewards to mobilise independent pilots. It also illustrates the strong player-driven
+  defence of the Old Worlds during the early years of Elite Dangerous.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -39,6 +41,61 @@ related_uuids:
 - d053a0f6-8748-5beb-9cde-eadde89d5778
 - 460a7068-a7a1-55fc-a73b-35c3a7fcd6e0
 - 5e09253c-56dc-5373-bf00-fc22ac44243d
+title_de: Silver United sichert sich erfolgreich den Sieg in Zaonce
+summary_de: Silver United Solutions ernannte über ein Wochenende hinweg 5.535 Piloten zu Hilfssheriffs,
+  um die Zaonce Jet Gang und andere Piratenbanden zu zerschlagen, die die Alten Welten terrorisierten.
+  Inspiriert von der früheren Hilfe des Alliance Elite Diplomatic Corps für Reorte gelang es der Initiative,
+  die Kriminellen aus Zaonce zu vertreiben. Zum Feiern bot Silver United auf der Ridley-Scott-Station
+  einen Rabatt auf alle Schiffe von Faulcon DeLacy an, darunter eine begrenzte Anzahl von Pythons.
+player_impact_de: Piloten konnten Kopfgelder und Belohnungen annehmen, um Piraten in Zaonce zu jagen,
+  und wurden vorübergehend zu Hilfssheriffs ernannt. Anschließend gab es auf der Ridley-Scott-Station
+  einen Rabatt auf Faulcon-DeLacy-Schiffe sowie eine begrenzte Anzahl verfügbarer Pythons.
+modern_impact_de: Die Kampagne ist ein frühes Beispiel für eine erfolgreiche, von der Community organisierte
+  Anti-Piraten-Operation, die durch Ernennung zu Hilfssheriffs und Belohnungen unabhängige Piloten mobilisierte.
+  Sie veranschaulicht außerdem die starke spielergetriebene Verteidigung der Alten Welten in den Anfangsjahren
+  von Elite Dangerous.
+body_de: 'Nachdem sie Monate lang von bösartigen Verbrechern terrorisiert worden waren, die die Alten
+  Welten offenbar in eine Art ‚Neue Karibik‘ verwandeln wollten, schlossen sich die Bewohner des Lave-Sternhaufens
+  endlich zusammen. Am vergangenen Wochenende begannen sie, gegen das gesetzlose Gesindel vorzugehen,
+  das in diesem Sektor plünderte und brandschatzte.
+
+
+  Inspiriert von der kürzlich freiwillig geleisteten Hilfe des Alliance Elite Diplomatic Corps für die
+  Menschen in Reorte beschloss Silver United Solutions, beträchtliche Belohnungen für alle Piloten auszuschreiben,
+  die mutig genug waren, bei der Vertreibung der als Jet Gang bekannten Verbrecher aus Zaonce zu helfen.
+
+
+  Die Initiative war ein überwältigender Erfolg. Im Verlauf des Wochenendes wurden 5.535 Piloten vorübergehend
+  zu Hilfssheriffs ernannt, was dazu führte, dass die Zaonce Jet Gang und viele andere örtliche Piratenbanden
+  von der rohen Gewalt der provisorischen Flotte zerschlagen wurden.
+
+
+  Zur Feier ihres Erfolgs hat Silver United Solutions einen Sondernachlass auf alle von Faulcon DeLacy
+  hergestellten Schiffe organisiert, die von der Ridley-Scott-Station in Zaonce aus verkauft werden. Für
+  die Dauer des Angebots steht eine begrenzte Anzahl von Pythons zur Verfügung.'
+entities:
+- name: Silver United Solutions
+  type: faction
+  role: Initiator of the anti-piracy campaign
+- name: Alliance Elite Diplomatic Corps
+  type: faction
+  role: Group whose aid to Reorte inspired the initiative
+- name: Zaonce Jet Gang
+  type: faction
+  role: Pirate gang targeted in Zaonce
+- name: Faulcon DeLacy
+  type: faction
+  role: Ship manufacturer whose vessels were discounted
+- name: Python
+  type: technology
+  role: Faulcon DeLacy ship offered in limited numbers
+- name: Zaonce
+  type: system
+  role: System where the anti-piracy campaign took place
+- name: Ridley Scott Station
+  type: station
+  role: Station hosting the celebratory ship sale
+arc_id: null
 ---
 
 

@@ -4,14 +4,11 @@ title: Extraordinary Transmission Contesting Dr Arcanonn
 slug: extraordinary_transmission_contesting_dr_arcanonn
 date: '3301-05-23'
 source: GitHub
-summary: An anonymous transmission was broadcast simultaneously across radio stations
-  throughout inhabited space, accusing Dr. Arcanonn of being a charismatic manipulator
-  exploiting supporters for personal goals. The message cited Arcanonn's indirect
-  acknowledgement of terrorism and described his research methods as unsafe. It called
-  on citizens to withdraw support from Canonn. Station owners denied knowledge of
-  how the broadcast was routed into their programmes.
-player_impact: None directly; the mysterious broadcast sows discord within the scientific
-  community investigating Unknown Artefacts.
+summary: An anonymous transmission was broadcast simultaneously across radio stations throughout inhabited
+  space without their approval, denouncing Dr. Arcanonn as a charismatic manipulator exploiting supporters
+  for personal goals. It cited his indirect acknowledgement of terrorism, criticised his unsafe research
+  methods and called for support for his group to be withdrawn.
+player_impact: Not specifically mentioned
 persons:
 - Dr. Arcanonn
 groups:
@@ -21,8 +18,11 @@ locations:
 topics:
 - research
 - terrorism
-modern_impact: First organised opposition to Arcanonn's leadership, revealing fractures
-  in the scientific community and raising questions about who orchestrated the attack.
+- unknown artefacts
+- propaganda
+modern_impact: The broadcast represents an early organised challenge to Arcanonn’s leadership of the Canonn
+  research community. It illustrates the deepening divisions over Unknown Artefact research and terrorism,
+  while leaving the source and technical execution of the transmission unexplained.
 legacy_weight: 2
 significance: medium
 related_uuids:
@@ -31,6 +31,60 @@ related_uuids:
 - 0d43ffc6-323d-52a2-b50a-99e8b1ad9395
 - a8bb509b-31ad-5327-8f8e-21b531565fb8
 - 5abf750a-81f7-5db8-902c-f46f404406d7
+title_de: Außergewöhnliche Übertragung richtet sich gegen Dr. Arcanonn
+summary_de: Eine anonyme Übertragung wurde gleichzeitig über Radiosender im gesamten bewohnten Raum ausgestrahlt,
+  ohne deren Zustimmung. Sie bezichtigte Dr. Arcanonn, ein charismatischer Manipulator zu sein, der seine
+  Anhänger für persönliche Ziele ausnutzt. Das die Botschaft zitierte Verhalten Arcanonns wurde als indirekte
+  Anerkennung von Terrorismus gewertet, und seine Forschungsmethoden wurden als unsicher bezeichnet. Die
+  Bürger wurden aufgefordert, ihre Unterstützung für Canonn zurückzuziehen.
+player_impact_de: Nicht ausdrücklich genannt
+modern_impact_de: Die Übertragung stellt einen frühen organisierten Widerstand gegen Arcanonns Führungsrolle
+  im Forschungsumfeld von Canonn dar. Sie verdeutlicht die sich vertiefenden Spaltungen in der Debatte
+  über Unknown-Artefact-Forschung und Terrorismus. Wer hinter der Botschaft steckt und wie die koordinierte
+  Übertragung technisch möglich wurde, bleibt ungeklärt.
+body_de: 'Nach den jüngsten terroristischen Aktivitäten in 78 Ursae Majoris erhielt GalNet zahlreiche
+  Berichte über eine einzelne Übertragung bezüglich Dr. Arcanonn, die gleichzeitig über verschiedene Radiosender
+  im gesamten bekannten bewohnten Raum ausgestrahlt wurde, ohne deren Zustimmung.
+
+
+  GalNet wurde eine Aufnahme der Audionachricht zur Verfügung gestellt:
+
+
+  „Es ist gleichgültig, wer ich bin. Meine Botschaft ist klar und einfach. Ihr seid alle von einer charismatischen
+  Person hinters Licht geführt worden, die sich Wissenschaftler nennt, voller fehlgeleiteter Ambitionen
+  und unter dem Namen Dr. Arcanonn auftritt. Er macht sich das Bild zunutze, das ihr von ihm im Kopf habt:
+  friedliebend und vernünftig zum Wohle aller. Doch eure Unterstützung wird benutzt und schamlos ausgenutzt.
+  Aber wem solltet ihr vertrauen? Welchen Wert haben meine mahnenden Worte, meine Stimme der Vernunft?“
+
+
+  „Seht euch nur seine letzte Erklärung an, in der er indirekt Terrorismus anerkennt und deutlich zeigt,
+  dass er bereit ist, alles zu tun, um seine eigenen Ziele zu erreichen.“
+
+
+  Die Stimme fährt fort und beschreibt die verschiedenen unsicheren Versuche des Forschers, die Geheimnisse
+  des Artefakts zu entschlüsseln. Zugleich bezeichnet sie den Wissensdurst des Doktors als maskierten
+  Versuch, zwischen ihnen Zwietracht zu säen. Die Nachricht schließt mit einem Aufruf, die Unterstützung
+  der Gruppe zu beenden:
+
+
+  „Lasst euch nicht narren. Öffnet die Augen und seht die offensichtliche Wahrheit, die sich vor euch
+  entfaltet. Ich appelliere an eure Vernunft! Lasst nicht die Geschichte sich wiederholen! Erinnert euch!“
+
+
+  Es ist noch immer unbekannt, wie die koordinierte Übertragung erreicht wurde, obwohl sie einen erheblichen
+  Aufwand darstellt.
+
+
+  Auch die jeweiligen Senderbetreiber untersuchen, wie die Übertragung in ihre Programme eingespeist wurde.
+  Sie bestreiten, vorher davon gewusst oder die Durchführung dieser Übertragung unterstützt zu haben.'
+entities:
+- name: Dr. Arcanonn
+  type: person
+  role: Researcher whose leadership and methods are denounced
+- name: Canonn
+  type: faction
+  role: Research group whose support the transmission urges citizens to withdraw
+arc_id: unknown-artefacts
 ---
 
 

@@ -4,38 +4,39 @@ name: The Blight
 type: arc
 start_date: '3305-10-14'
 end_date: null
-article_count: 18
+article_count: 20
 key_entities:
 - Genevieve Kane
 - Adalyn Cross
 - Interstellar Association for Agriculture
 - Vandermeer Corporation
-description: A devastating crop disease of unknown origin that spread across multiple
-  agricultural worlds, threatening billions with famine before an agronomic treatment
-  was developed and distributed.
-description_de: Eine verheerende Erntekrankheit unbekannten Ursprungs, die sich über
-  mehrere landwirtschaftliche Welten ausbreitete und Milliarden Menschen mit einer
-  Hungersnot bedrohte, bevor ein agronomisches Gegenmittel entwickelt und verteilt
-  wurde.
+description: A devastating crop disease of unknown origin that spread across multiple agricultural worlds,
+  threatening billions with famine before an agronomic treatment was developed and distributed.
+description_de: Eine verheerende Erntekrankheit unbekannten Ursprungs, die sich über mehrere landwirtschaftliche
+  Welten ausbreitete und Milliarden Menschen mit einer Hungersnot bedrohte, bevor ein agronomisches Gegenmittel
+  entwickelt und verteilt wurde.
 phases:
 - 'Phase 1: The Mystery (3305-10-14)'
 - 'Phase 2: Synthetic Source (3305-10-20)'
 - 'Phase 3: The Cure (3305-10-31)'
-summary: A devastating crop blight that threatened galactic food security, traced to
-  a synthetic contaminant, and ultimately cured through scientific collaboration and
-  mass distribution of an agronomic treatment.
-summary_de: Eine verheerende Ernteseuche, die die galaktische Ernährungssicherheit
-  bedrohte, auf einen synthetischen Schadstoff zurückgeführt und schließlich durch
-  wissenschaftliche Zusammenarbeit sowie die Massenverteilung eines agronomischen
-  Gegenmittels überwunden wurde.
+- Containing the Contagion (3301-02-26)
+- Duval Distributes Doctors in Furbaide (3301-02-24)
+summary: A devastating crop blight that threatened galactic food security, traced to a synthetic contaminant,
+  and ultimately cured through scientific collaboration and mass distribution of an agronomic treatment.
+summary_de: Eine verheerende Ernteseuche, die die galaktische Ernährungssicherheit bedrohte, auf einen
+  synthetischen Schadstoff zurückgeführt und schließlich durch wissenschaftliche Zusammenarbeit sowie
+  die Massenverteilung eines agronomischen Gegenmittels überwunden wurde.
 status: Resolved
-outcome: The agronomic treatment eliminated the mutated blight pathogen. Mass production
-  and distribution prevented widespread famine, though affected systems required months
-  to fully recover.
-outcome_de: Das agronomische Gegenmittel beseitigte den mutierten Erreger der Ernteseuche.
-  Massenproduktion und -verteilung verhinderten eine weit verbreitete Hungersnot,
-  wenngleich die betroffenen Systeme Monate benötigten, um sich vollständig zu erholen.
+outcome: The Blight crisis has been contained through medical and agronomic intervention. Distribution
+  of doctors and agronomic treatments eliminated the mutated pathogen and suppressed the contagion, while
+  mass production and distribution of food prevented widespread famine. Affected systems nevertheless
+  required months to recover fully.
+outcome_de: Die Blight-Krise wurde durch medizinische und agronomische Maßnahmen eingedämmt. Der Einsatz
+  von Ärzten und agronomischen Behandlungen beseitigte das mutierte Pathogen und unterdrückte die Ansteckung,
+  während die Massenproduktion und -verteilung von Nahrungsmitteln eine weit verbreitete Hungersnot verhinderte.
+  Die betroffenen Systeme benötigten dennoch Monate, um sich vollständig zu erholen.
 significance: high
+
 ---
 
 

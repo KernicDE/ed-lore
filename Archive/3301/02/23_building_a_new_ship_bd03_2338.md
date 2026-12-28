@@ -4,13 +4,12 @@ title: Building a New Ship   BD+03 2338
 slug: building_a_new_ship_bd03_2338
 date: '3301-02-23'
 source: GitHub
-summary: President Halsey refused Admiral Vincent's request for additional forces
-  to attack Polahukuna. In response, the Federal Navy and Core Dynamics announced
-  plans to commission a new capital ship, to be built in the recently recaptured shipyards
-  of BD+03 2338. Admiral Vincent's personal contingent will remain in the system to
-  protect the construction site.
-player_impact: Pilots can support the Federal Navy and Core Dynamics in protecting
-  the capital ship construction in BD+03 2338, or potentially disrupt it.
+summary: President Halsey refused Admiral Vincent's request for additional forces to attack Polahukuna.
+  In response, the Federal Navy and Core Dynamics announced plans to commission a new capital ship at
+  the recently recaptured shipyards of BD+03 2338, with Vincent's personal contingent guarding the construction
+  site.
+player_impact: Pilots can support the Federal Navy and Core Dynamics in protecting the capital ship construction
+  in BD+03 2338, or potentially disrupt it.
 persons:
 - Admiral Vincent
 - Jasmina Halsey
@@ -19,12 +18,14 @@ groups:
 - Federal Navy
 locations:
 - BD+03 2338
+- Polahukuna
 topics:
 - war
 - politics
-modern_impact: The construction of a new Federal capital ship in BD+03 2338 represented
-  a significant military investment despite Halsey's reluctance to commit additional
-  forces to Polahukuna.
+- military
+- shipbuilding
+modern_impact: The construction of a new Federal capital ship in BD+03 2338 represented a significant
+  military investment despite Halsey's reluctance to commit additional forces to Polahukuna.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -36,6 +37,42 @@ related_uuids:
 - df250e77-95ad-5b74-8d41-7b759ceddd3e
 - 1b595dd2-6d2f-5109-a581-58e28c039218
 - 372139df-9e72-50dc-a03c-72bdef751ba2
+title_de: Bau eines neuen Schiffs – BD+03 2338
+summary_de: Präsidentin Halsey lehnte Admiral Vincents Bitte um zusätzliche Streitkräfte für den Angriff
+  auf Polahukuna ab. Daraufhin kündigten die Föderationsmarine und Core Dynamics den Bau eines neuen Hauptkampfschiffs
+  an, der in den kürzlich zurückeroberten Werften von BD+03 2338 stattfinden soll. Admiral Vincents persönliches
+  Kontingent bleibt zum Schutz der Baustelle im System.
+player_impact_de: Unabhängige Piloten können die Föderationsmarine und Core Dynamics beim Schutz des Baus
+  des Hauptkampfschiffs in BD+03 2338 unterstützen oder das Projekt möglicherweise stören.
+modern_impact_de: Der Bau eines neuen föderalen Hauptkampfschiffs in BD+03 2338 stellte trotz Halseys
+  Zurückhaltung, weitere Streitkräfte für Polahukuna bereitzustellen, eine bedeutende militärische Investition
+  dar.
+body_de: 'Trotz Admiral Vincents deutlichen Worten während der gestrigen Pressekonferenz hat Präsidentin
+  Halsey die Bitte des Admirals abgelehnt, zusätzliche Streitkräfte für den Angriff auf Polahukuna zu
+  entsenden.
+
+
+  Als Reaktion darauf haben die Föderationsmarine und Core Dynamics ihre Absicht erklärt, den Bau eines
+  neuen Hauptkampfschiffs in Auftrag zu geben. Das neue Schiff soll in den kürzlich zurückeroberten Werften
+  von BD+03 2338 gebaut werden, und das persönliche Kontingent des Admirals bleibt vor Ort, um den Bau
+  des neuen Schiffs zu schützen.'
+entities:
+- name: President Halsey
+  type: person
+  role: Refused the request for additional forces
+- name: Admiral Vincent
+  type: person
+  role: Requested reinforcements and assigned his contingent to guard construction
+- name: Federal Navy
+  type: faction
+  role: Announced the new capital ship project with Core Dynamics
+- name: Core Dynamics
+  type: faction
+  role: Partner in the capital ship construction project
+- name: BD+03 2338
+  type: system
+  role: Location of the recaptured shipyards and construction project
+arc_id: halsey-presidency
 ---
 
 

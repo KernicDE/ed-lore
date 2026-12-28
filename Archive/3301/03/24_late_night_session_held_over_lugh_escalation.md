@@ -4,14 +4,10 @@ title: Late Night Session Held Over Lugh Escalation
 slug: late_night_session_held_over_lugh_escalation
 date: '3301-03-24'
 source: GitHub
-summary: A heated late-night Congressional session grilled President Halsey over her
-  mishandling of Federal interests, including the heavy-handed Onionhead ban, the
-  bombing of Panem, loss of frontier systems to pirates, and recent blunders in Lugh.
-  Shadow President Hudson accused Halsey of murdering thousands of Federal citizens
-  after the Navy handed her victory on a silver platter, demanding the incompetence
-  stop immediately.
-player_impact: Federal pilots operating in Lugh and frontier systems face political
-  uncertainty as Congress debates Halsey's leadership.
+summary: A heated late-night Congressional session saw members of both parties confront President Halsey
+  over her handling of Federal interests. Shadow President Hudson accused her of squandering a Navy victory
+  in Lugh and causing thousands of Federal deaths.
+player_impact: Not specifically mentioned
 persons:
 - Jasmina Halsey
 - Zachary Hudson
@@ -24,9 +20,8 @@ locations:
 topics:
 - politics
 - war
-modern_impact: The Congressional confrontation over Halsey's leadership marked a critical
-  turning point in the Federal power struggle that would eventually remove her from
-  office.
+modern_impact: The confrontation illustrates the political crisis surrounding Halsey's presidency during
+  the Lugh conflict and foreshadows her eventual removal from office.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -39,6 +34,44 @@ related_uuids:
 - 5ff99938-fb18-5efd-bbf5-60725235e72e
 - 4e3b073a-562f-591a-a980-a91838aa35ff
 - e81c56ec-2a4d-5cb7-a681-e1665d53578a
+title_de: Nächtliche Sondersitzung wegen der Eskalation in Lugh
+summary_de: Eine erregte nächtliche Sitzung des Kongresses führte zu heftigen Vorwürfen gegen Präsidentin
+  Halsey wegen ihrer Politik in den Federalen Angelegenheiten. Schattenpräsident Hudson beschuldigte sie,
+  den Sieg der Marine in Lugh verspielt und Tausende Todesopfer unter eigenen Bürgern verursacht zu haben.
+player_impact_de: Es wird nichts Konkretes genannt, was unabhängige Piloten unternehmen könnten.
+modern_impact_de: Die Konfrontation verdeutlicht die politische Krise um Halseys Präsidentschaft im Zusammenhang
+  mit dem Lugh-Konflikt und weist auf ihren späteren Sturz voraus.
+body_de: 'Die Debatte im Kongress eskalierte heute Nacht, als Mitglieder beider Parteien die Präsidentin
+  wegen ihrer Misswirtschaft der Interessen der Föderation während der vergangenen sechs Monate scharf
+  kritisierten. Besonders heiße Themen waren das überzogene Verbot von Onionhead, der daraus resultierende
+  Bombenanschlag auf Panem, der Verlust mehrerer Grenzsysteme an Piraten und politische Apathie sowie
+  ihre jüngsten Pannen im Umgang mit dem Angriff auf Lugh. Schattenpräsident Hudson ging sogar so weit
+  zu bemerken: „Die Federal Navy hat Ihnen den Sieg in Lugh auf dem Silbertablett serviert, und wie bedanken
+  Sie sich dafür? Sie ermorden Tausende unserer eigenen Leute! Die Inkompetenz muss aufhören, und zwar
+  sofort!“'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: President criticized for her handling of Federal interests
+- name: Zachary Hudson
+  type: person
+  role: Shadow President who condemned Halsey's conduct in Lugh
+- name: Federation
+  type: faction
+  role: Superpower whose interests were debated in Congress
+- name: Federal Navy
+  type: faction
+  role: Navy accused by Halsey's critics of having its Lugh victory squandered
+- name: Congress
+  type: faction
+  role: Legislative body holding the late-night session
+- name: Lugh
+  type: system
+  role: Site of the disputed attack and naval victory
+- name: Panem
+  type: system
+  role: Site of a bombing linked to the Onionhead ban
+arc_id: lugh-independence
 ---
 
 

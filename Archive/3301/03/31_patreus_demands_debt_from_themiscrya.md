@@ -4,15 +4,11 @@ title: Patreus Demands Debt from Themiscrya
 slug: patreus_demands_debt_from_themiscrya
 date: '3301-03-31'
 source: GitHub
-summary: Senator Denton Patreus has demanded repayment of a heavy debt from the Nationals
-  of Themiscrya, who borrowed from him last year to initiate regime change. The Nationals
-  have stabilised the region but cannot meet their obligations. They fortified their
-  headquarters on Lily May and acquired a satellite defence system for Bamford Station,
-  which was sold to them by Patreus's representatives. Patreus has given a 7-day grace
-  period before sending bailiffs to reclaim his property. It is unclear whether Patreus
-  retains remote access to the defence system.
-player_impact: Pilots in Themiscrya should monitor the situation as Patreus may deploy
-  forces to reclaim his assets, potentially triggering conflict.
+summary: Senator Denton Patreus has demanded repayment of a heavy debt from the Nationals of Themiscrya,
+  who borrowed from him last year to initiate regime change. Although the Nationals have stabilised the
+  system, they cannot meet their obligations and have been given seven days to reach an agreement before
+  Patreus sends bailiffs to reclaim his property.
+player_impact: Not specifically mentioned
 persons:
 - Denton Patreus
 groups:
@@ -23,8 +19,12 @@ locations:
 - Bamford Station
 topics:
 - politics
-modern_impact: Patreus's debt collection tactics in Themiscrya exemplified his willingness
-  to use financial leverage as a tool of Imperial expansion and control.
+- imperial
+- finance
+- conflict
+modern_impact: The dispute illustrates how Imperial senators used private loans and financial pressure
+  to extend their influence over small systems, with Patreus's later career making such tactics part of
+  his broader pattern of coercive expansion.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -33,6 +33,54 @@ related_uuids:
 - 27f7de2c-3d4a-5640-a4b8-806d03cb6d81
 - 37ec2f6b-0279-58e6-9ba8-c409f851742b
 - 65bc95ff-68c1-521d-aa1d-9b3f23d1a531
+title_de: Patreus fordert Schulden von Themiscrya
+summary_de: Senator Denton Patreus hat von den Nationals of Themiscrya die Rückzahlung einer hohen Schuld
+  gefordert, die diese im vergangenen Jahr zur Einleitung eines Regierungswechsels aufgenommen hatten.
+  Obwohl die Nationals das System stabilisiert haben, können sie ihren Verpflichtungen nicht nachkommen
+  und haben sieben Tage Zeit, eine Einigung zu erzielen, bevor Patreus Gerichtsvollzieher zur Rückforderung
+  seines Eigentums schickt.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Streit verdeutlicht, wie imperiale Senatoren private Kredite und finanziellen Druck
+  nutzten, um ihren Einfluss auf kleine Systeme auszuweiten. Angesichts Patreus' späterer Laufbahn erscheinen
+  diese Methoden als Teil seines breiteren Musters erzwungener Expansion.
+body_de: 'Das kleine System Themiscrya ist in einen Streit mit dem imperialen Senator Denton Patreus geraten.
+  Nach Angaben aus kreisen, die der Situation nahestehen, liehen sich die Nationals of Themiscrya im vergangenen
+  Jahr erhebliche Summen von Senator Patreus, um in Themiscrya einen Regierungswechsel einzuleiten. Nun
+  hat der Senator die Rückzahlung der Schuld verlangt, und die Nationals of Themiscrya befinden sich in
+  der unglücklichen Lage, ihren Verpflichtungen nicht nachkommen zu können.
+
+
+  Seit sie im vergangenen Juni die Regierung von Themiscrya übernommen haben, haben die Nationals of Themiscrya
+  zahlreiche Maßnahmen eingeführt, die der Stabilisierung der zuvor volatilen Region dienen sollten. Eine
+  dieser Maßnahmen bestand in der massiven Befestigung sowohl ihres Hauptquartiers auf Lily May als auch
+  des Satelliten-Verteidigungssystems von Themiscrya an Bord von Bamford Station. Unglücklicherweise wurde
+  das Verteidigungssystem Themiscrya ursprünglich von Vertretern Senator Patreus'' verkauft. Ob Patreus
+  Fernzugriff auf das Satelliten-Verteidigungssystem hat oder nicht, bleibt abzuwarten.
+
+
+  Senator Patreus hat den Nationals of Themiscrya eine Schonfrist von sieben Tagen eingeräumt, in der
+  sie sich mit dem Finanzteam des Senators einigen können. Sollte keine Einigung erzielt werden, hat Senator
+  Patreus angekündigt, Gerichtsvollzieher zu entsenden, um sein Eigentum zurückzufordern.'
+entities:
+- name: Denton Patreus
+  type: person
+  role: Imperial senator and creditor demanding repayment
+- name: Nationals of Themiscrya
+  type: faction
+  role: Governing faction unable to repay its debt
+- name: Themiscrya
+  type: system
+  role: System where the debt dispute takes place
+- name: Lily May
+  type: station
+  role: Headquarters of the Nationals, heavily fortified
+- name: Bamford Station
+  type: station
+  role: Location of Themiscrya's satellite defence system
+- name: Satellite defence system
+  type: technology
+  role: Defence installation sold by Patreus's representatives and potentially accessible to him remotely
+arc_id: null
 ---
 
 

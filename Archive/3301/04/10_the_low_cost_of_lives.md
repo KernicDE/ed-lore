@@ -4,13 +4,11 @@ title: The Low Cost of Lives
 slug: the_low_cost_of_lives
 date: '3301-04-10'
 source: GitHub
-summary: Senator Arissa Lavigny-Duval's office revealed that interrogation of the
-  would-be assassin yielded the name of the organisation behind the attack on Emperor
-  Hengist Duval. Investigators Count von Auerburg, Earl Rednam and Earl Khaelmin were
-  dispatched and have identified where to concentrate efforts next. Arissa vowed to
-  catch those responsible and make them pay.
-player_impact: None directly; Arissa's investigation into the assassination attempt
-  continues, with new leads emerging.
+summary: Senator Arissa Lavigny-Duval's office confirmed that interrogation of the would-be assassin identified
+  the organisation behind the attack on Emperor Hengist Duval. Count von Auerburg, Earl Rednam and Earl
+  Khaelmin have traced the investigation's next steps, and Arissa vowed to bring those responsible to
+  account.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 - Count von Auerburg
@@ -23,8 +21,10 @@ groups:
 locations: []
 topics:
 - investigation
-modern_impact: Arissa's systematic investigation into her father's assassination attempt
-  demonstrated her methodical approach to justice and security.
+- assassination-attempt
+- imperial-politics
+modern_impact: This investigation helped uncover the conspiracy behind the attack on Emperor Hengist Duval,
+  a chain of events that ultimately developed into the Emperor's Dawn crisis.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -34,6 +34,56 @@ related_uuids:
 - d1c99133-8d75-5ced-bfcc-000c4f1263c9
 - 187a9035-1fae-5b9f-b3a5-93921aa46dea
 - 7de915cb-51b3-5885-a170-73a56654e534
+title_de: Die niedrigen Kosten von Leben
+summary_de: Das Büro von Senatorin Arissa Lavigny-Duval bestätigte, dass das Verhör des Attentäters die
+  Organisation hinter dem Anschlag auf Imperator Hengist Duval identifiziert hat. Count von Auerburg,
+  Earl Rednam und Earl Khaelmin haben die nächsten Ermittlungsschritte ermittelt, und Arissa kündigte
+  an, die Verantwortlichen zur Rechenschaft zu ziehen.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Diese Ermittlungen trugen dazu bei, die Verschwörung hinter dem Anschlag auf Imperator
+  Hengist Duval aufzudecken – eine Entwicklung, die sich schließlich zur Krise von Emperor’s Dawn ausweitete.
+body_de: 'Das Büro von Senatorin Arissa Lavigny-Duval veröffentlichte heute Morgen eine Erklärung, in
+  der es darüber informierte, welche Informationen von Mitgliedern des Imperialen Hofes gesammelt wurden,
+  die dem Hause Duval loyal sind.
+
+
+  „Die Prinzessin ist ihren Verbündeten für die Unterstützung, die sie ihr in dieser schwierigen Zeit
+  zukommen lassen, zutiefst dankbar.“
+
+
+  „Wie erwartet ist es dem Verhör des Mörders nicht gelungen, brauchbare Informationen darüber zu gewinnen,
+  wer den Anschlag in Auftrag gegeben hat. Glücklicherweise konnte der ehemalige Attentäter dazu bewegt
+  werden, den Namen der Organisation preiszugeben, die ihn mit dem Anschlag beauftragt hatte.“
+
+
+  „Mitglieder des Imperialen Hofes wurden entsandt, um die Angelegenheit genauer zu untersuchen. Dank
+  der Arbeit von Count von Auerburg, Earl Rednam und Earl Khaelmin wissen wir jetzt, wo wir unsere Bemühungen
+  als Nächstes konzentrieren müssen.“
+
+
+  „Habt keine Angst, treue Bürger. Schon jetzt bereitet die Prinzessin die nächste Phase der Ermittlungen
+  vor. Die Prinzessin wird die Verantwortlichen finden, und sie wird sie für ihre Vergehen zur Rechenschaft
+  ziehen.“'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Senator leading the investigation
+- name: Count von Auerburg
+  type: person
+  role: Investigator loyal to the House of Duval
+- name: Earl Rednam
+  type: person
+  role: Investigator loyal to the House of Duval
+- name: Earl Khaelmin
+  type: person
+  role: Investigator loyal to the House of Duval
+- name: House of Duval
+  type: faction
+  role: Imperial ruling house supporting the investigation
+- name: Imperial Court
+  type: faction
+  role: Provided investigators for the inquiry
+arc_id: emperors-dawn
 ---
 
 

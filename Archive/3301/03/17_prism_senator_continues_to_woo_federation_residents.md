@@ -4,29 +4,26 @@ title: Prism Senator Continues to Woo Federation Residents
 slug: prism_senator_continues_to_woo_federation_residents
 date: '3301-03-17'
 source: GitHub
-summary: Senator Kahina Tijani Loren's unofficial entourage toured the outer gas giants
-  of the Sol system, greeted by hundreds of privately owned Federation-registered
-  vessels. Mars diplomatic representatives turned down interview requests, with one
-  aide privately dismissing Loren as a 'jumped-up Imperial prima donna'. At a Merchants
-  Guild reception on Titan, Loren responded to accusations of Imperial arrogance by
-  saying 'We Imperials often do get accused of being arrogant and overbearing, but
-  at least we're good at it.'
-player_impact: None directly; Loren's tour continues to generate public interest and
-  diplomatic friction between the Empire and Federation.
+summary: Lady Kahina Tijani Loren's unofficial entourage toured the outer gas giants of the Sol system,
+  where hundreds of privately owned Federation-registered vessels greeted her in place of an official
+  welcome. Mars diplomatic representatives refused interview requests, while Loren dismissed accusations
+  of Imperial arrogance with a pointed quip at a Merchants Guild reception on Titan.
+player_impact: Not specifically mentioned
 persons:
 - Kahina Tijani Loren
 groups:
 - Merchants Guild
 locations:
-- Mars
-- Prism
 - Sol
+- Mars
 - Titan
 topics:
 - diplomacy
+- politics
+- empire
 arc_id: prism-senator
-modern_impact: The Prism Senator's activities highlight cross-superpower political
-  intrigue.
+modern_impact: An early example of the Prism Senator's self-promotional diplomacy and her talent for turning
+  Federation hostility into publicity, foreshadowing her later rise within Imperial politics.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -34,6 +31,46 @@ related_uuids:
 - f4020671-2347-5640-b71c-cf292f863431
 - 9a67ca54-3a34-5ba0-b9f3-e8620c464b6a
 - b22bb690-c244-57c4-83a9-7df2aed19a60
+title_de: Prism-Senatorin wirbt weiter um Föderationsbürger
+summary_de: Die inoffizielle Begleitdelegation von Lady Kahina Tijani Loren bereiste die äußeren Gasriesen
+  des Sol-Systems und wurde dort von Hunderten privat eigener, bei der Föderation registrierter Schiffe
+  begrüßt. Die diplomatischen Vertreter auf Mars lehnten Interviewanfragen ab, während Loren Vorwürfe
+  imperialer Arroganz bei einer Merchants-Guild-Rezeption auf Titan mit einem spöttischen Bonmot beantwortete.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Ein frühes Beispiel für die selbstinszenierte Diplomatie der Prism-Senatorin und ihr
+  Talent, föderale Abwehr in Öffentlichkeit umzumünzen – ein Vorläufer ihres späteren Aufstiegs in der
+  imperialen Politik.
+body_de: 'Das inoffizielle Gefolge von Lady Kahina Tijani Loren hat eine Tour durch die äußeren Gasriesen
+  des Sol-Systems begonnen. Hunderte privat eigener, bei der Föderation registrierter Schiffe sind erschienen,
+  um die Senatorin zu begrüßen, und ersetzen so einen offiziellen Empfang, während sie ihren Weg durch
+  das Sol-System trotz anhaltender Apathie der Behörden fortsetzt.
+
+
+  Anfragen nach Interviews seitens der diplomatischen Vertreter auf Mars wurden abgelehnt, doch ein ziemlich
+  gestresster Mitarbeiter wurde mit den Worten zitiert: „Hören Sie. Wir haben nicht die geringste Absicht,
+  für eine hochmütige, aufgeblasene imperiale Primadonna, die nicht einmal ihre Formalitäten richtig erledigt,
+  irgendwelche Kunststücke hinzulegen. Das ist off the record, ja?“
+
+
+  Als man sie darauf bei einer Merchants-Guild-Rezeption auf Titan ansprach, wurde Lady Kahina mit den
+  Worten zitiert: „Wir Imperialen werden oft der Arroganz und Selbstherrlichkeit beschuldigt, aber wenigstens
+  sind wir gut darin.“'
+entities:
+- name: Kahina Tijani Loren
+  type: person
+  role: Imperial senator conducting an unofficial tour of Sol
+- name: Empire
+  type: faction
+  role: Loren's superpower of origin
+- name: Federation
+  type: faction
+  role: Superpower whose officials remain apathetic toward Loren
+- name: Merchants Guild
+  type: faction
+  role: Hosted the reception on Titan where Loren responded to criticism
+- name: Sol
+  type: system
+  role: Site of Loren's tour of the outer gas giants
 ---
 
 

@@ -4,14 +4,12 @@ title: Alliance Terraforming Initiative Set to Enter Final Stage
 slug: alliance_terraforming_initiative_set_to_enter_final_stage
 date: '3301-03-03'
 source: GitHub
-summary: The Big G Corporation and the Alliance of Independent Systems announced that
-  a dozen planets in the Alliance terraforming programme are ready for final biochemical
-  transformation. The first set includes Djaujas A 1, Khona 3, Dohkwithi A 1, Hip
-  54692 3 and Milelbis 4. Big G Corp will handle the process using their patented
-  World Blending Technology, while independent contractors are encouraged to visit
-  Big G representatives to fill stock orders.
-player_impact: Pilots can visit Big G representatives to take advantage of stock orders
-  for the terraforming programme.
+summary: The Big G Corporation and the Alliance of Independent Systems announced that twelve planets in
+  the Alliance terraforming programme are ready for their final stage of biochemical transformation. The
+  first five were named, with Big G expected to oversee the process using its secretive World Blending
+  Technology.
+player_impact: Pilots can visit Big G representatives to take advantage of stock orders connected with
+  the terraforming programme.
 persons: []
 groups:
 - Alliance
@@ -24,9 +22,12 @@ locations:
 - Hip 54692
 - Milelbis
 topics:
+- terraforming
 - corporate expansion
-modern_impact: Alliance terraforming initiatives demonstrated the superpower's commitment
-  to expanding habitable worlds through corporate partnerships.
+- alliance
+modern_impact: The initiative illustrates the Alliance's early use of corporate partnerships and proprietary
+  technology to expand its supply of habitable worlds, an approach that remained central to its later
+  growth.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -37,6 +38,69 @@ related_uuids:
 - 0b831f1a-625d-5020-b660-21963973c7f3
 - e2a08ba7-b894-5212-9fd5-3c1e955a59d2
 - 85b23ebd-1a8e-5ccb-b99f-d8545b4ec018
+title_de: Allianz-Terraforming-Initiative tritt in die letzte Phase ein
+summary_de: Die Big G Corporation und die Allianz unabhängiger Systeme kündigten an, dass zwölf Planeten
+  im Terraforming-Programm der Allianz bereit für die letzte Phase der biochemischen Umwandlung sind.
+  Die ersten fünf wurden genannt; Big G soll den Prozess mit seiner geheimen World Blending Technology
+  überwachen.
+player_impact_de: Piloten können Big-G-Vertreter aufsuchen, um von den mit dem Terraforming-Programm verbundenen
+  Lageraufträgen zu profitieren.
+modern_impact_de: Die Initiative veranschaulicht, wie die Allianz früh auf Partnerschaften mit Unternehmen
+  und patentierte Technologien setzte, um ihre Zahl bewohnbarer Welten zu erhöhen – ein Ansatz, der auch
+  für ihr späteres Wachstum zentral blieb.
+body_de: 'Die Big G Corporation gibt gemeinsam mit der Allianz unabhängiger Systeme erfreut bekannt, dass
+  ein Dutzend Planeten, die am Terraforming-Programm der Allianz beteiligt sind, endlich bereit sind,
+  ihre letzte Phase der biochemischen Umwandlung zu durchlaufen.
+
+
+  Die erste Gruppe von Planeten, die die letzte Stufe des Terraformings durchlaufen wird, umfasst:
+
+
+  Djaujas A 1 in Djaujas
+
+
+  Khona 3 in Khona
+
+
+  Dohkwithi A 1 in Dohkwithi
+
+
+  Hip 54692 3 in Hip 54692
+
+
+  Milelbis 4 in Milelbis
+
+
+  Während erwartet wird, dass Big G Corp den größten Teil des Terraforming-Prozesses mit ihrer patentierten
+  und streng geheimen World Blending Technology übernimmt, werden unabhängige Auftragnehmer ermutigt,
+  Big-G-Vertreter aufzusuchen, um von den verschiedenen Lageraufträgen zu profitieren, die das Unternehmen
+  abzudecken sucht.'
+entities:
+- name: Big G Corporation
+  type: faction
+  role: Terraforming contractor overseeing biochemical transformation and stock orders
+- name: Alliance of Independent Systems
+  type: faction
+  role: Superpower behind the terraforming programme
+- name: World Blending Technology
+  type: technology
+  role: Big G's patented and secretive terraforming process
+- name: Djaujas
+  type: system
+  role: System containing one of the first planets selected
+- name: Khona
+  type: system
+  role: System containing one of the first planets selected
+- name: Dohkwithi
+  type: system
+  role: System containing one of the first planets selected
+- name: Hip 54692
+  type: system
+  role: System containing one of the first planets selected
+- name: Milelbis
+  type: system
+  role: System containing one of the first planets selected
+arc_id: alliance-expansion
 ---
 
 

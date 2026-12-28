@@ -4,12 +4,10 @@ title: Patreus and the Princess Share Food for Thought
 slug: patreus_and_the_princess_share_food_for_thought
 date: '3301-04-13'
 source: GitHub
-summary: Senator Denton Patreus and Aisling Duval were spotted dining at the exclusive
-  pop-up restaurant Fodder on Capitol, consuming several bottles of Chateau De Aegaeon
-  over a three-hour meal. Afterward, the pair reportedly retired to Patreus's ship,
-  the Imperial Freedom, which departed Capitol for Eotienses with Aisling onboard.
-player_impact: None directly; the dinner fuels speculation about a political alliance
-  between Patreus and Aisling Duval.
+summary: Senator Denton Patreus und Aisling Duval wurden in dem exklusiven Pop-up-Restaurant Fodder auf
+  Capitol beim gemeinsamen Abendessen beobachtet. Anschließend reisten beide offenbar gemeinsam mit Patreus’
+  Schiff Imperial Freedom nach Eotienses, was Spekulationen über eine politische Allianz schürte.
+player_impact: Not specifically mentioned
 persons:
 - Denton Patreus
 - Aisling Duval
@@ -21,8 +19,10 @@ technologies:
 - Imperial Freedom
 topics:
 - scandal
-modern_impact: The public dinner between Patreus and Aisling fuelled rumours of an
-  alliance that could reshape Imperial power dynamics.
+- politics
+- imperial-politics
+modern_impact: Das Treffen gilt als frühes Indiz für die spätere politische Verbindung zwischen Patreus
+  und Aisling Duval und für den Machtkampf um die imperial succession.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -34,6 +34,41 @@ related_uuids:
 - cd44ff20-bbeb-5d6e-8b37-ca49aa0dd119
 - c079c37f-e398-5bbf-9e37-1f8e91cc2fcb
 - 876e7bf2-06e6-5635-bd66-4a3deef5ca05
+title_de: Patreus und die Prinzessin teilen Nahrung für den Geist
+summary_de: Senator Denton Patreus und Aisling Duval wurden in dem exklusiven Pop-up-Restaurant Fodder
+  auf Capitol beim gemeinsamen Abendessen beobachtet. Anschließend reisten beide offenbar gemeinsam mit
+  Patreus’ Schiff Imperial Freedom nach Eotienses, was Spekulationen über eine politische Allianz schürte.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Das Treffen gilt als frühes Indiz für die spätere politische Verbindung zwischen Patreus
+  und Aisling Duval und für den Machtkampf um die imperial succession.
+body_de: 'Denton Patreus und Aisling Duval wurden spät in der vergangenen Nacht beim gemeinsamen Abendessen
+  in Capitol beobachtet, und zwar in dem sehr exklusiven Pop-up-Restaurant Fodder. Das Lieblings-Powerpaar
+  des Imperiums schien eine gute Zeit zu haben; im Verlauf seines dreistündigen Essens leerte das Paar
+  mehrere Flaschen Chateau De Aegaeon.
+
+
+  Aisling sah umwerfend aus in einem roten Spitzenkleid mit passenden Accessoires. Senator Patreus war
+  seiner gewohnt schneidigen Art treu, obwohl er für sein Abendessen mit der Volksprinzessin einen legereren,
+  aufgeknöpften Look gewählt hatte.
+
+
+  Nach dem Essen sollen das Paar an Bord des Schiffs des Senators, der Imperial Freedom, zurückgekehrt
+  sein, die heute Morgen Capitol in Richtung Eotienses verlassen hat. Der Capitol Space Control zufolge
+  befand sich Aisling an Bord der Imperial Freedom, als das Schiff startete.'
+entities:
+- name: Denton Patreus
+  type: person
+  role: Senator und Dinnergast
+- name: Aisling Duval
+  type: person
+  role: Prinzessin und Dinnergästin
+- name: Capitol Space Control
+  type: station
+  role: Raumfahrtkontrolle, die Aislings Anwesenheit an Bord bestätigte
+- name: Imperial Freedom
+  type: technology
+  role: Patreus’ Schiff, mit dem beide nach Eotienses reisten
+arc_id: imperial-succession
 ---
 
 

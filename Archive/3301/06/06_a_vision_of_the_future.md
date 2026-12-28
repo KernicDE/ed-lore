@@ -4,14 +4,13 @@ title: A Vision of the Future
 slug: a_vision_of_the_future
 date: '3301-06-06'
 source: GitHub
-summary: Utopia's compound on Antal has long displayed technology years ahead of its
-  time. Under Simguru Pranav Antal, the Utopian Commune Programme expanded to Polevnic,
-  Neris, HIP 117972, and HIP 1389. Hundreds of thousands of scientists and engineers
-  have joined, developing new technologies for mass production. Utopia requires approximately
-  30 million tonnes of assorted metals monthly and offers bonuses to traders who deliver
-  large supplies to Lobachevsky Station in Antal.
-player_impact: Traders can deliver assorted metals to Lobachevsky Station in Antal
-  for monthly bonuses from Utopia.
+summary: Utopia’s compound on Antal has long displayed technology years ahead of its time. Under Simguru
+  Pranav Antal, the Utopian Commune Programme expanded to Polevnic, Neris, HIP 117972, and HIP 1389. Hundreds
+  of thousands of scientists and engineers have joined, developing new technologies for mass production.
+  Utopia requires approximately 30 million tonnes of assorted metals monthly and offers bonuses to traders
+  who deliver large supplies to Lobachevsky Station in Antal.
+player_impact: Traders can deliver assorted metals to Lobachevsky Station in Antal for monthly bonuses
+  from Utopia.
 persons:
 - Pranav Antal
 - Rishi Antal
@@ -23,13 +22,12 @@ locations:
 - Neris
 - HIP 117972
 - HIP 1389
-- Lobachevsky Station
 topics:
 - research
 - trade
 - technology
-modern_impact: Utopia's rapid expansion and advanced technology programme positions
-  it as a growing independent power with ambitious communal ideals.
+modern_impact: Utopia's rapid expansion and advanced technology programme positions it as a growing independent
+  power with ambitious communal ideals.
 legacy_weight: 2
 significance: medium
 related_uuids:
@@ -47,6 +45,68 @@ related_uuids:
 - 818ec1ae-34ea-506b-abcf-d49e814ecb7b
 - e5fa89b9-6ab5-53c2-b702-5a8aa22c8d1c
 - 26a31dfd-d033-556b-b32e-c953ca6d77c5
+title_de: Eine Vision der Zukunft
+summary_de: Utopias Anlage auf Antal zeigt seit Langem Technologien, die ihrer Zeit weit voraus sind.
+  Unter Simguru Pranav Antal wurde das Utopian Commune Programme auf Polevnic, Neris, HIP 117972 und HIP
+  1389 ausgeweitet. Hunderttausende Wissenschaftler und Ingenieure sind beigetreten und entwickeln neue
+  Technologien für die Massenproduktion. Utopia benötigt monatlich rund 30 Millionen Tonnen verschiedener
+  Metalle und bietet Händlern Boni für große Lieferungen an die Lobachevsky Station in Antal.
+player_impact_de: Händler können verschiedene Metalle an die Lobachevsky Station in Antal liefern und
+  erhalten dafür monatliche Boni von Utopia.
+modern_impact_de: Utopias rasche Expansion und sein fortschrittliches Technologieprogramm machen es zu
+  einer wachsenden unabhängigen Macht mit ehrgeizigen kommunalen Idealen.
+body_de: 'Jahrzehntelang galt der Utopian-Komplex auf Antal als ein Ort, an dem Menschen die Zukunft besuchen
+  konnten. Technologien, die ihrer Zeit um Jahre voraus waren, wurden offen zur Schau gestellt und waren
+  für jedermann sichtbar. Die Geheimnisse, die die Utopian-Ingenieure aufdeckten, standen allen zur freien
+  Erforschung zur Verfügung, ungeachtet der faktionellen Neigungen derjenigen, die ihre Geheimnisse erforschen
+  wollten.
+
+
+  Diese Informationsfreiheit, diese Bereitschaft, Wissen und Ideen zu teilen, ist es, die es Utopia ermöglicht
+  hat, sich zu einem lebendigen Netzwerk technologischer Kommunen zu entwickeln, das der Galaxie dabei
+  helfen wird, eine bessere Zukunft zu erreichen.
+
+
+  In den letzten fünf Jahren haben Hunderttausende Wissenschaftler, Programmierer und Ingenieure ihren
+  Weg in den Utopian-Lebensstil begonnen. Ihre harte Arbeit und ihr Engagement wurden mit einer Fülle
+  neuer Technologien belohnt, die die Galaxie revolutionieren werden, sobald die Massenproduktion erreicht
+  ist.
+
+
+  Natürlich ist Massenproduktion ohne die richtigen Materialien schwierig. Utopia schätzt, dass seine
+  Werkstätten monatlich rund 30 Millionen Tonnen verschiedener Metalle benötigen. Bislang war kein einzelner
+  Lieferant in der Lage, diese Anforderungen zu erfüllen. Daher wird Utopia jeden Monat eine Reihe von
+  Boni für alle interstellaren Händler anbieten, die den Utopianern große Mengen an Metall bringen.
+
+
+  Alle, die am Utopian-Projekt mitwirken möchten, werden gebeten, Metalle an die Lobachevsky Station in
+  Antal zu liefern.'
+entities:
+- name: Utopia
+  type: faction
+  role: Communal movement developing advanced technologies and seeking metal supplies
+- name: Pranav Antal
+  type: person
+  role: Simguru and leader of Utopia
+- name: Antal
+  type: system
+  role: Location of Utopia's compound and Lobachevsky Station
+- name: Polevnic
+  type: system
+  role: Site of Utopian Commune Programme expansion
+- name: Neris
+  type: system
+  role: Site of Utopian Commune Programme expansion
+- name: HIP 117972
+  type: system
+  role: Site of Utopian Commune Programme expansion
+- name: HIP 1389
+  type: system
+  role: Site of Utopian Commune Programme expansion
+- name: Lobachevsky Station
+  type: station
+  role: Designated delivery location for assorted metals
+arc_id: null
 ---
 
 

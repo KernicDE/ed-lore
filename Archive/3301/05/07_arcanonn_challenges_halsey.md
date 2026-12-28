@@ -4,14 +4,12 @@ title: Arcanonn Challenges Halsey
 slug: arcanonn_challenges_halsey
 date: '3301-05-07'
 source: GitHub
-summary: Dr Arcanonn and the Canonn team intensified research on the recovered Unknown
-  Artefact with assistance from scientists and commanders across populated space.
-  Despite tests including exposure to Hafnium 178, the object defies analysis. Arcanonn
-  publicly accused Federal authorities of withholding information about the artefact's
-  origins, demanding transparency on behalf of humanity and warning of both huge scientific
-  potential and great dangers.
-player_impact: Pilots can assist Canonn research efforts. The artefacts emit damaging
-  radiation and should be transported with caution.
+summary: Dr Arcanonn and the Canonn team intensified research into the recovered Unknown Artefact with
+  assistance from scientists, engineers and commanders across populated space. Despite extensive analysis,
+  including exposure to Hafnium 178, the object continued to resist explanation. Arcanonn publicly accused
+  the Federal authorities of withholding information and demanded transparency about its origins.
+player_impact: Independent pilots could travel to assist Arcanonn and the Canonn team with their research.
+  Artefacts emitted damaging radiation and therefore had to be handled and transported with caution.
 persons:
 - Dr Arcanonn
 groups:
@@ -23,17 +21,72 @@ technologies:
 - Hafnium 178
 - frame-shift drive
 topics:
-- exploration
 - research
+- exploration
+- alien-artefacts
 arc_id: unknown-artefacts
-modern_impact: Arcanonn's challenge to Federal secrecy over Unknown Artefacts established
-  the narrative of government cover-ups regarding alien technology.
+modern_impact: Arcanonn’s public challenge to Federal secrecy became an early milestone in the Unknown
+  Artefact storyline and helped establish the enduring theme of government cover-ups surrounding alien
+  technology.
 legacy_weight: 4
 significance: high
 related_uuids:
 - c3354a34-d6bc-582d-9055-3f366156fde9
 - dde2fa58-f63e-5e2b-b35f-5fdd1efd8edb
 - 0d43ffc6-323d-52a2-b50a-99e8b1ad9395
+title_de: Arcanonn fordert Halsey heraus
+summary_de: Dr. Arcanonn und das Canonn-Team intensivierten die Untersuchung des geborgenen Unbekannten
+  Artefakts und erhielten dabei Unterstützung von Wissenschaftlern und Kommandanten aus dem besiedelten
+  Raum. Trotz zahlreicher Tests, darunter die Einwirkung von Hafnium 178, blieb das Objekt jeder Analyse
+  bisher unzugänglich. Arcanonn warf den föderalen Behörden öffentlich vor, Informationen über seine Herkunft
+  zurückzuhalten, und forderte Transparenz im Namen der Menschheit.
+player_impact_de: Unabhängige Piloten konnten Arcanonn und die Forschungsbemühungen von Canonn unterstützen.
+  Die Artefakte gaben schädliche Strahlung ab und mussten daher mit Vorsicht transportiert werden.
+modern_impact_de: Arcanonns öffentlicher Vorstoß gegen die Geheimhaltung der Föderation bezüglich der
+  Unbekannten Artefakte prägte den Handlungsstrang von staatlichen Vertuschungen fremder Technologie nachhaltig.
+body_de: 'Die Forschungen an dem kürzlich geborgenen Unbekannten Artefakt haben sich intensiviert. Wissenschaftler,
+  Ingenieure und Kommandanten strömen aus dem gesamten besiedelten Raum herbei, um Dr. Arcanonn und sein
+  Team zu unterstützen. Politische Zugehörigkeiten werden in der Suche nach Antworten vorübergehend vergessen.
+
+
+  Zahlreiche Theorien wurden aufgestellt, darunter die Vermutung, es könne sich um eine Art Stasiskapsel,
+  eine außerirdische Sonden-Expedition oder sogar einen exotischen Frameshiftantrieb handeln. Experten
+  haben die seltsamen Geräusche des Objekts untersucht und es einer Vielzahl von Tests unterzogen, darunter
+  die Einwirkung einer Probe von Hafnium 178, die im Namen der Wissenschaft aus einem weiteren Konvoi
+  der Föderation „befreit“ wurde.
+
+
+  Das geheimnisvolle Objekt trotzt weiterhin allen Versuchen der Analyse. In einem umstrittenen Schritt
+  wirft Dr. Arcanonn den föderalen Behörden öffentlich vor, Informationen über das Unbekannte Artefakt
+  zurückzuhalten.
+
+
+  Er wird mit folgenden Worten zitiert: „Im Namen der gesamten Menschheit fordern mein Team und ich Antworten.
+  Die potenziellen Auswirkungen der Existenz des Artefakts sind gewaltig. Wir wissen noch sehr wenig,
+  aber es ist offensichtlich, dass die zugrunde liegende Technologie sich erheblich von unserer eigenen
+  unterscheidet.“
+
+
+  Kommandant Arcanonn schließt sein Appell mit den Worten: „Das Potenzial für wissenschaftliche Fortschritte
+  ist enorm, ebenso jedoch die Gefahren. Die Föderation muss sich zu Wort melden und uns mitteilen, was
+  sie über dieses Objekt und seine Herkunft weiß. Die Zeit der Geheimhaltung ist vorbei.“'
+entities:
+- name: Dr Arcanonn
+  type: person
+  role: Researcher leading the investigation and publicly accusing Federal authorities of withholding
+    information
+- name: Canonn
+  type: faction
+  role: Research team investigating the Unknown Artefact
+- name: Unknown Artefact
+  type: technology
+  role: Mysterious alien object subjected to scientific analysis
+- name: Federation
+  type: faction
+  role: Superpower accused of withholding information about the artefact
+- name: Hafnium 178
+  type: technology
+  role: Material used in tests on the artefact
 ---
 
 

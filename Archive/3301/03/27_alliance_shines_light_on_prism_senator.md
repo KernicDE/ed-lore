@@ -4,16 +4,10 @@ title: Alliance Shines Light on Prism Senator
 slug: alliance_shines_light_on_prism_senator
 date: '3301-03-27'
 source: GitHub
-summary: Alliance representatives from Alioth sent an open letter inviting Senator
-  Kahina Tijani Loren to visit Alliance star-systems, promising her trip would be
-  free of 'bungling bureaucracy, petty-minded procrastinators and deranged docking
-  debacles.' The invitation was placed on the diplomatic agenda after assurances that
-  paperwork would be checked and landing pads reserved. Loren is currently on Earth,
-  having been greeted by cheering crowds at Cambridge spaceport before meeting Ambassador
-  Waite in London. The Mail on Mars praised her for improving Imperial-Federation
-  relations more than decades of ambassadors.
-player_impact: None directly; Loren's tour continues to generate cross-superpower
-  diplomatic interest and speculation about her true agenda.
+summary: Alliance representatives from Alioth publicly invited Senator Kahina Tijani Loren to visit Alliance
+  systems, promising a trip free of bureaucratic mishaps and docking problems. While Loren continued her
+  well-received tour of Earth, the Mail on Mars praised her for improving Imperial–Federation relations.
+player_impact: Not specifically mentioned
 persons:
 - Kahina Tijani Loren
 - Ambassador Waite
@@ -21,16 +15,17 @@ groups:
 - Alliance
 locations:
 - Alioth
-- Cambridge
-- Mars
-- Prism
-- London
 - Earth
+- Cambridge spaceport
+- London
 topics:
 - diplomacy
+- prism senator
+- inter-superpower relations
 arc_id: prism-senator
-modern_impact: The Prism Senator's activities highlight cross-superpower political
-  intrigue.
+modern_impact: The visit illustrates the early diplomacy and cross-superpower intrigue surrounding the
+  Prism Senator, a figure whose later history became central to the Salome conspiracy and wider lore surrounding
+  Jaques Station.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -40,6 +35,60 @@ related_uuids:
 - 460a7068-a7a1-55fc-a73b-35c3a7fcd6e0
 - c2694e4f-6082-57fd-a7ce-9ddec5165b3f
 - 4e4e905b-73b7-54be-a20b-4c447f8ff3e7
+title_de: Allianz wirft ein Licht auf die Prism-Senatorin
+summary_de: Vertreter der Allianz aus Alioth luden Senatorin Kahina Tijani Loren in einem offenen Brief
+  öffentlich in Allianzsysteme ein und versprachen eine Reise ohne bürokratische Pannen und Andockprobleme.
+  Während Loren ihre gut aufgenommene Tour durch die Erde fortsetzte, lobte die Mail on Mars ihren Beitrag
+  zur Verbesserung der Beziehungen zwischen Imperium und Föderation.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Besuch verdeutlicht die frühe Diplomatie und die Supermächte übergreifende Intrige
+  rund um die Prism-Senatorin, deren spätere Geschichte für die Salome-Verschwörung und den weiteren Hintergrund
+  rund um Jaques Station zentral wurde.
+body_de: 'In einem offenen Brief mit der Adresszeile ‚Zu den Händen von Senatorin Kahina Tijani Loren‘
+  haben Vertreter der Allianz aus Alioth ihr eine Einladung in ihre Sternensysteme ausgesprochen, verbunden
+  mit der Zusicherung, dass ihre Reise frei sein werde von „schlampiger Bürokratie, kleingeistigen Verzögerungstätern
+  und wahnsinnigen Andockdebakeln“.
+
+
+  Offenbar wurde Lady Kahinas Besuch auf die Tagesordnung eines kürzlichen diplomatischen Austauschs zwischen
+  der Allianz und der Föderation gesetzt, bei dem Vertreter der Allianz ausdrücklich darum gebeten haben,
+  dass „jemand Kompetentes die Unterlagen im Detail prüfen und man möglichst im Voraus Landeplattformen
+  reservieren könne“.
+
+
+  Lady Kahina wird derzeit auf der Erde beherbergt, wo sie bei ihrer Ankunft am historischen Cambridge-Sternenhafen
+  von enthusiastisch jubelnden Menschenmengen begrüßt und anschließend nach London gebracht wurde, um
+  dort Ambassador Waite zu treffen.
+
+
+  Sogar die Mail on Mars bemerkte dazu: „Wir sollten mehr Senatorinnen und Senatoren zu einem Besuch herkommen
+  lassen; sie hat in einem Monat mehr für die Beziehungen zwischen Imperium und Föderation getan, als
+  all diese Botschafter in Jahrzehnten geschafft haben.“'
+entities:
+- name: Kahina Tijani Loren
+  type: person
+  role: Imperial senator known as the Prism Senator, invited by the Alliance
+- name: Alliance
+  type: faction
+  role: Superpower extending a diplomatic invitation to Loren
+- name: Alioth
+  type: system
+  role: System represented by the Alliance officials who sent the invitation
+- name: Federation
+  type: faction
+  role: Superpower involved in the diplomatic exchange with the Alliance
+- name: Empire
+  type: faction
+  role: Loren's superpower, whose relations with the Federation benefit from her tour
+- name: Ambassador Waite
+  type: person
+  role: Diplomat who met Loren in London
+- name: Mail on Mars
+  type: faction
+  role: Publication praising Loren's diplomatic effect
+- name: Earth
+  type: system
+  role: Planet where Loren was being entertained
 ---
 
 

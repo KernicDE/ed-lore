@@ -4,14 +4,11 @@ title: Imperial Citizens are Meant to Fly
 slug: imperial_citizens_are_meant_to_fly
 date: '3301-04-11'
 source: GitHub
-summary: Princess Arissa Lavigny-Duval ordered the construction of a sizeable fleet
-  of Imperial Clippers at Syromyatnikov Horizons shipyards in Nu, jointly overseen
-  by the Citizens of Tradition and Gutamaya Corporation. The move follows her mobilisation
-  of Counts and Earls to Facece to investigate the assassination attempt on Emperor
-  Hengist Duval. Arissa stated the fleet would be 'a lance of light' to purge darkness
-  and corruption from the Empire.
-player_impact: None directly; Arissa's military buildup signals her intention to take
-  a more active security role in Imperial affairs.
+summary: Princess Arissa Lavigny-Duval ordered the construction of a sizeable fleet of Imperial Clippers
+  at the Syromyatnikov Horizons shipyards in Nu, with Citizens of Tradition and Gutamaya Corporation jointly
+  overseeing the project. She described the fleet as a cure for the Empire's corruption and a means to
+  restore its people's honour.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 - Emperor Hengist Duval
@@ -20,15 +17,15 @@ groups:
 - Gutamaya Corporation
 locations:
 - Facece
-- Nu
-- Syromyatnikov Horizons
 technologies:
 - Imperial Clipper
 topics:
+- military buildup
 - investigation
-- corporate expansion
-modern_impact: Arissa's construction of a personal fleet demonstrated her transition
-  from political figure to active military power in the Imperial succession struggle.
+- imperial politics
+modern_impact: The order marked Arissa Lavigny-Duval's development from a political figure into an independent
+  military power, foreshadowing her central role in the Imperial succession struggle and her eventual
+  rise to the throne.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -37,6 +34,58 @@ related_uuids:
 - 2c3a3f21-aa45-532e-96c3-1c53cc3fd1de
 - d1c99133-8d75-5ced-bfcc-000c4f1263c9
 - 0c0a2b8a-3621-51fb-926a-49298b2abcc3
+title_de: Imperialbürger sind zum Fliegen bestimmt
+summary_de: Prinzessin Arissa Lavigny-Duval ordnete den Bau einer großen Flotte von Imperial Clippers
+  in den Werften von Syromyatnikov Horizons in Nu an. Citizens of Tradition und die Gutamaya Corporation
+  sollen das Projekt gemeinsam überwachen. Die Flotte bezeichnete sie als Heilmittel gegen die Korruption
+  im Imperium und als Mittel zur Wiederherstellung der Ehre ihres Volkes.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Die Baumaßnahme zeigte Arissa Lavigny-Duvals Wandel von einer politischen Figur zu einer
+  eigenständigen militärischen Macht. Damit deutete sich ihre spätere zentrale Rolle im imperialen Thronfolgestreit
+  und ihre schließliche Thronbesteigung an.
+body_de: 'Offensichtlich betrieb die Senatorin aus Facece kein leeres politisches Theater, als sie erklärte,
+  sie werde diejenigen finden, die für den Anschlag auf ihren Vater verantwortlich seien. Auf Arissas
+  Befehl hin sind zahlreiche Counts und Earls nach Facece geströmt, um bei den Ermittlungen sowohl gegen
+  ihre Adelskollegen als auch gegen die Bürger unter ihrer Obhut zu helfen.
+
+
+  Nun, in einer Bewegung, die zweifellos durch die laufenden Ermittlungen angeregt wurde, gibt es Berichte
+  aus Nu, wonach Prinzessin Lavigny-Duval den Bau einer beachtlichen Flotte von Imperial Clippers in den
+  Werften von Syromyatnikov Horizons angeordnet hat. Das Büro der Senatorin in Facece erklärte, das Projekt
+  werde gemeinsam von den Citizens of Tradition und der Gutamaya Corporation überwacht.
+
+
+  Auf die Frage, warum sie für nötig halte, eine eigene persönliche Flotte aufzubauen, erklärte die Prinzessin:
+
+
+  „Ein Gift läuft durch die Adern unserer großen Nation, ein Vergiftungsprozess, der uns alle durch unsere
+  eigene Habsucht und unsere Abneigung zu verschlingen droht. Diese Flotte stellt die Heilung dar. Sie
+  wird eine Lanze des Lichts sein, die das Dunkel wirksam vertreibt, das unsere Heimat zu verschlingen
+  und unsere Kinder zu korrumpieren droht. Mit dieser Flotte werde ich die Ehre unseres Volkes wiederherstellen,
+  und indem ich das tue, werde ich einen wahren und dauerhaften Frieden in die Straßen des Imperiums bringen.“'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperial Princess and Senator ordering the fleet's construction
+- name: Citizens of Tradition
+  type: faction
+  role: Faction jointly overseeing the shipbuilding project
+- name: Gutamaya Corporation
+  type: faction
+  role: Ship manufacturer jointly overseeing the project
+- name: Imperial Clippers
+  type: technology
+  role: Ships forming the fleet ordered by Arissa
+- name: Syromyatnikov Horizons
+  type: station
+  role: Shipyards constructing the fleet
+- name: Nu
+  type: system
+  role: System where the shipyards are located
+- name: Facece
+  type: system
+  role: System where nobles are assisting the investigation
+arc_id: imperial-succession
 ---
 
 

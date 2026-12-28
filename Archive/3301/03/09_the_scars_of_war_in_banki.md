@@ -4,14 +4,13 @@ title: The Scars of War in Banki
 slug: the_scars_of_war_in_banki
 date: '3301-03-09'
 source: GitHub
-summary: The Federation won the war in Banki by offering greater incentives to commanders,
-  but survivors face a struggle for survival. The Banki Gold Gang suffered hundreds
-  killed and thousands wounded, with medical supplies stretched thin. The victors
-  now face a destitute populace, disease outbreak and threat of famine. Governor Christopher
-  Kailson of Gold Advanced Partners issued a plea for commanders to supply Banki's
-  needs to ease suffering.
-player_impact: Pilots can deliver supplies to Banki to help the war-torn population
-  recover from the conflict.
+summary: The Federation won the war in the Banki system largely by offering greater incentives to commanders,
+  but both sides' survivors now struggle to endure. The Banki Gold Gang suffered hundreds killed and thousands
+  wounded, while the victorious Federation must confront destitution, disease and the threat of famine.
+  Governor Christopher Kailson of Gold Advanced Partners urged commanders to deliver supplies and relieve
+  suffering.
+player_impact: Pilots could deliver supplies to Banki to support its war-torn population and help ease
+  suffering among the ill, orphaned and poor.
 persons:
 - Christopher Kailson
 - CMDR John Paul Wilson
@@ -24,8 +23,10 @@ locations:
 topics:
 - war
 - medicine
-modern_impact: The aftermath of the Banki war illustrated how mercenary-dependent
-  conflicts leave populations devastated regardless of which side 'wins'.
+- humanitarian-aid
+- federation
+modern_impact: The aftermath illustrates how mercenary-driven conflicts can devastate civilian populations
+  regardless of which side wins, and shows how commander incentives shaped early Federal military campaigns.
 legacy_weight: 2
 significance: medium
 related_uuids:
@@ -34,6 +35,66 @@ related_uuids:
 - 85cf9186-db93-5b83-9005-b93e35f40528
 - 4ce471c6-afd4-5570-8422-b2d939bb8d7a
 - 6c47d012-0c17-53a0-8508-284cfdd3035b
+title_de: Die Narben des Krieges in Banki
+summary_de: Die Föderation gewann den Krieg im System Banki vor allem durch größere Anreize für Kommandanten,
+  doch die Überlebenden beider Seiten kämpfen nun ums Überleben. Die Banki Gold Gang erlitt Hunderte Tote
+  und Tausende Verwundete, während die siegreiche Föderation mit Armut, Krankheit und der drohenden Hungersnot
+  konfrontiert ist. Gouverneur Christopher Kailson von Gold Advanced Partners rief Kommandanten dazu auf,
+  Vorräte zu liefern und das Leid zu lindern.
+player_impact_de: Piloten konnten Vorräte nach Banki liefern, um die vom Krieg gezeichnete Bevölkerung
+  zu unterstützen und die Not der Kranken, Waisen und Armen zu lindern.
+modern_impact_de: Die Nachwirkungen verdeutlichen, wie Söldnerabhängige Konflikte die Zivilbevölkerung
+  unabhängig vom Sieger verheeren können, und zeigen, wie Anreize für Kommandanten frühe militärische
+  Feldzüge der Föderation beeinflussten.
+body_de: 'Die Föderation mag den Krieg im System Banki gewonnen haben, doch die Überlebenden auf beiden
+  Seiten kämpfen noch immer ums Überleben.
+
+
+  Nach einem langen und erbitterten Konflikt war es der Föderation gelungen, durch größere Anreize für
+  Kommandanten, die bereit waren, auf ihrer Seite zu kämpfen, einen Sieg – und eine Basis – zu erringen.
+  Diese Strategie zog Scharen von Kommandanten aus der gesamten Galaxis an und kippte das Kräfteverhältnis
+  entscheidend zugunsten der Federal Navy.
+
+
+  Letztlich wurde die Lage für die Banki Gold Gang sehr düster. Hunderte wurden getötet, Tausende verwundet,
+  und die medizinische Versorgung wurde gefährlich dünn. Trotz des Kriegssiegs muss sich die Föderation
+  nun mit einer verarmten Bevölkerung, einem Krankheitsausbruch und der am Horizont drohenden Hungersnot
+  auseinandersetzen.
+
+
+  Der CEO von Gold Advanced Partners und derzeitige Gouverneur von Banki, Christopher Kailson, hat diesen
+  leidenschaftlichen Hilferuf veröffentlicht:
+
+
+  „Banki braucht die Unterstützung der Kommandanten jetzt mehr denn je. Schon die Lieferung einer kleinen
+  Menge dessen, was Banki benötigt, wird dazu beitragen, das Leid der Kranken, der Waisen und der Armen
+  zu lindern.“
+
+
+  – CMDR John Paul Wilson'
+entities:
+- name: Federation
+  type: faction
+  role: Victorious side in the Banki conflict now responsible for the war-ravaged population
+- name: Banki
+  type: system
+  role: Star system where the conflict occurred and postwar relief is needed
+- name: Banki Gold Gang
+  type: faction
+  role: Losing faction that suffered heavy casualties and severe shortages
+- name: Federal Navy
+  type: faction
+  role: Beneficiary of the commanders' support that tipped the war in the Federation's favour
+- name: Gold Advanced Partners
+  type: faction
+  role: Corporate group led by Banki's governor
+- name: Christopher Kailson
+  type: person
+  role: CEO of Gold Advanced Partners and governor of Banki who appealed for aid
+- name: John Paul Wilson
+  type: person
+  role: Commander credited as the article's author
+arc_id: null
 ---
 
 

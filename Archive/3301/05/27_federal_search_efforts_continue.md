@@ -4,15 +4,13 @@ title: Federal Search Efforts Continue
 slug: federal_search_efforts_continue
 date: '3301-05-27'
 source: GitHub
-summary: Three ships from Starship One's Guardian Wing made contact with Navy HQ but
-  could not explain the disappearance. Despite extensive searches along Spaceflight
-  One's secured route, no trace was found. Core Dynamics and Sirius Corporation specialists
-  analysed wake and uplink data, theorising a rare misjump or catastrophic drive failure.
-  A Guardian Wing crew member described a terrible shock wave during hyperspace entry
-  that caused uncontrolled exit into deep space. The Federal Navy requested pilots
-  sign up for search and rescue duty at Leoniceno Orbital in Azaleach.
-player_impact: Pilots can join the search and rescue operation by signing up at Leoniceno
-  Orbital in Azaleach.
+summary: Three ships from Starship One's Guardian Wing survived the disappearance but could not explain
+  it, and extensive searches along the Spaceflight One route found no trace. Core Dynamics and Sirius
+  Corporation specialists suspected a rare misjump or catastrophic drive failure, while a crew member
+  described a shock wave and uncontrolled exit from hyperspace. The Federal Navy called on pilots to join
+  the search and rescue effort at Leoniceno Orbital in Azaleach.
+player_impact: Pilots could enlist in the Federal Navy's search and rescue team aboard Leoniceno Orbital
+  in Azaleach and search along the Starflight One route.
 persons:
 - Jasmina Halsey
 groups:
@@ -20,19 +18,19 @@ groups:
 - Federal Navy
 - Sirius Corporation
 locations:
-- Sirius
 - Azaleach
-- Leoniceno Orbital
 technologies:
 - Starship One
 - Spaceflight One
 - Guardian Wing
 topics:
-- humanitarian
 - investigation
+- humanitarian
+- federal-politics
 arc_id: halsey-presidency
-modern_impact: The search for Starship One established the mystery surrounding Halsey's
-  disappearance and involved major corporations in the investigation.
+modern_impact: The article records the opening of the Starship One mystery and the disappearance of President
+  Halsey, which became a defining event of Federal politics and led to long-running consequences for the
+  Federation.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -42,6 +40,78 @@ related_uuids:
 - d110815c-1a54-5fd8-bec0-4f2b78aab73e
 - 0c6eb69b-2530-558a-856f-66e86f6d5756
 - 4b999aae-0e94-540f-a7aa-d1ef91f178de
+title_de: Föderale Suchbemühungen gehen weiter
+summary_de: Drei Schiffe des Guardian Wing der Starship One überlebten das Verschwinden, konnten es jedoch
+  nicht erklären, und ausgedehnte Suchen entlang der Spaceflight-One-Route blieben erfolglos. Fachleute
+  von Core Dynamics und Sirius Corporation vermuteten einen seltenen Fehlsprung oder einen katastrophalen
+  Antriebsausfall, während ein Besatzungsmitglied eine Schockwelle und einen unkontrollierten Austritt
+  aus dem Hyperraum beschrieb. Die Federal Navy rief Piloten dazu auf, sich bei Leoniceno Orbital in Azaleach
+  an der Such- und Rettungsaktion zu beteiligen.
+player_impact_de: Piloten konnten sich an Bord von Leoniceno Orbital in Azaleach für das Such- und Rettungsteam
+  der Federal Navy verpflichten und entlang der Starflight-One-Route suchen.
+modern_impact_de: Der Artikel dokumentiert den Beginn des Starship-One-Rätsels und das Verschwinden von
+  Präsidentin Halsey, das zu einem prägenden Ereignis der föderalen Politik wurde und lang anhaltende
+  Folgen für die Föderation hatte.
+body_de: 'Es sind fast 48 Stunden seit dem Verschwinden der Starship One vergangen. Frühe Berichte deuteten
+  darauf hin, dass das Schiff mit seiner gesamten Besatzung verloren gegangen sei, und in diesem Fall
+  freut sich GalNet, mitteilen zu können, dass die frühen Berichte falsch waren. Drei Schiffe des Guardian
+  Wing der Starship One nahmen kurz nach dem ursprünglichen Verschwinden Kontakt mit dem Hauptquartier
+  der Marine auf. Leider konnten sie nichts zur letztlichen Bestimmung der Starship One beitragen.
+
+
+  Obwohl Tausende föderale Aufklärer die Sektoren entlang der gesicherten Route der Starship One, bezeichnet
+  als Spaceflight One, durchkämmen, wurde keine Spur des vermissten Schiffs gefunden.
+
+
+  Spezialistenteams von Core Dynamics und der Sirius Corporation versuchen derzeit, die Nachwehen- und
+  Uplink-Daten zu analysieren, die die Begleitschiffe des Guardian Wing der Präsidentin in den Momenten
+  vor dem Sprung aller vier Schiffe aufgezeichnet haben. Die Theorien reichen von einem seltenen Fehlsprung
+  bis zu einer Art katastrophalen Antriebsausfall. Leider sind die bisherigen Ergebnisse nicht schlüssig
+  in Bezug darauf, was mit Präsidentin Halsey und ihrer Begleitmannschaft geschehen sein mag.
+
+
+  Ein Mitglied der Besatzung eines Schiffs des Guardian Wing der Präsidentin, das anonym bleiben wollte,
+  sprach exklusiv mit GalNet über die letzten Momente vor dem Verschwinden der Präsidentin.
+
+
+  „So etwas habe ich noch nie gesehen. Eine Minute lang war alles in Ordnung. Prüfungen vor dem Sprung?
+  Normal. Antriebsleistung? Normal. Unsere Antriebe waren mit der Starship One gekoppelt, wie üblich.
+  Der Eintritt in den Hyperraum schien zunächst normal, aber dann gab es eine fürchterliche Schockwelle
+  und unser Schiff begann zu taumeln. Wir verließen den Hyperraum unkontrolliert und im tiefen Weltraum
+  – so etwas habe ich noch nie erlebt. Unser Schiff hatte Schaden erlitten. Wir konnten die Starship One
+  nicht über Funk erreichen, schafften es aber, mit den anderen beiden Mitgliedern des Guardian Wing Kontakt
+  aufzunehmen. Zuerst durchsuchten wir den tiefen Weltraum um unsere Positionen, dann sprangen wir so
+  schnell wie möglich zum Rendezvouspunkt am Ziel. Nichts. Nicht einmal Wrackteile.“
+
+
+  Die Federal Navy bittet alle Piloten, die daran interessiert sind, bei der Suche entlang der Starflight-One-Route
+  zu helfen, sich an Bord von Leoniceno Orbital in Azaleach für den aktiven Dienst als Mitglied des Such-
+  und Rettungsteams zu melden.'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Missing Federal president
+- name: Federal Navy
+  type: faction
+  role: Organising the search and rescue operation
+- name: Core Dynamics
+  type: faction
+  role: Analysing wake and uplink data
+- name: Sirius Corporation
+  type: faction
+  role: Analysing wake and uplink data
+- name: Starship One
+  type: technology
+  role: Missing presidential ship
+- name: Guardian Wing
+  type: faction
+  role: Presidential escort whose surviving crews reported the incident
+- name: Leoniceno Orbital
+  type: station
+  role: Sign-up point for search and rescue volunteers
+- name: Azaleach
+  type: system
+  role: Location of the search and rescue sign-up point
 ---
 
 

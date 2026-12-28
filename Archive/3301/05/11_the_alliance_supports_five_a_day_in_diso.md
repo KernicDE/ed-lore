@@ -4,14 +4,11 @@ title: The Alliance Supports Five a Day in Diso!
 slug: the_alliance_supports_five_a_day_in_diso
 date: '3301-05-11'
 source: GitHub
-summary: The Green Party of Diso's rejuvenation project for Birmingham succeeded spectacularly
-  when 5,187 commanders delivered over 15 million tonnes of machinery in just 65 hours.
-  Top contributors included Broker Mrozak, Broker HawX, Tycoon Ace Rimzy, Tycoon Thalios
-  Abraxas and Broker Del Boy. An increased supply of Diso Ma Corn has been released
-  to markets aboard Shifnalport to stimulate the Old World sector economy.
-player_impact: Pilots who signed up and delivered machinery to the Green Party of
-  Diso contributed to the project's success. Diso Ma Corn supply has increased at
-  Shifnalport.
+summary: The Green Party of Diso's rejuvenation project for Birmingham succeeded spectacularly when 5,187
+  commanders delivered 15,010,547 tonnes of machinery in just 65 hours. An increased supply of Diso Ma
+  Corn has been released to markets aboard Shifnalport to stimulate the Old World sector economy.
+player_impact: Independent pilots could support the Green Party of Diso by transporting machinery to Diso,
+  helping the faction deliver its promised increased supply of Diso Ma Corn at Shifnalport.
 persons:
 - Broker Mrozak
 - Broker HawX
@@ -30,8 +27,11 @@ technologies:
 - Machinery
 topics:
 - trade
-modern_impact: Demonstrates the scale of player-driven economic initiatives in the
-  Old Worlds, with thousands of commanders delivering millions of tonnes in mere days.
+- community goal
+- economy
+- alliance
+modern_impact: An early example of large-scale player-driven economic activity in the Old Worlds, showing
+  how thousands of commanders could deliver millions of tonnes of commodities within days.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -40,6 +40,58 @@ related_uuids:
 - afc9a94b-b11c-56b0-8e7a-e5f9b450371b
 - 0b396735-3acc-5e46-a6c1-dc75e63959d9
 - 3aff70ec-55de-540f-af20-db881cf820d4
+title_de: Die Allianz unterstützt fünf am Tag in Diso!
+summary_de: 'Das Wiederbelebungsprojekt der Green Party of Diso für Birmingham war spektakulär erfolgreich:
+  5.187 Kommandanten lieferten in nur 65 Stunden 15.010.547 Tonnen Maschinen. Der erhöhte Vorrat an Diso-Ma-Corn
+  wurde auf den Märkten an Bord von Shifnalport freigegeben, um die Wirtschaft des Old-World-Sektors anzukurbeln.'
+player_impact_de: Unabhängige Piloten konnten die Green Party of Diso unterstützen, indem sie Maschinen
+  nach Diso transportierten und so dazu beitrugen, dass der versprochene erhöhte Vorrat an Diso-Ma-Corn
+  in Shifnalport bereitgestellt wurde.
+modern_impact_de: Ein frühes Beispiel für groß angelegte, von Spielern getriebene wirtschaftliche Aktivitäten
+  in den Old Worlds, das zeigt, wie Tausende Kommandanten innerhalb von Tagen Millionen Tonnen an Gütern
+  liefern konnten.
+body_de: 'Am Freitag kündigte die Green Party of Diso ihre Pläne an, die schwache finanzielle Lage von
+  Birmingham zu beleben. Die Nachricht wurde von unabhängigen Händlern aus der ganzen Galaxis gut aufgenommen,
+  von denen viele sich sofort auf den Weg nach Diso machten, um die Green Party of Diso beim Transport
+  von Maschinen zu unterstützen.
+
+
+  Insgesamt meldeten sich 5.187 Kommandanten, um dem Wiederbelebungsprojekt beizustehen, und gemeinsam
+  gelang es ihnen, im Verlauf von nur 65 Stunden die erstaunliche Menge von 15.010.547 Tonnen Maschinen
+  nach Diso zu liefern. Die Green Party of Diso möchte insbesondere Broker Mrozak, Broker HawX, Tycoon
+  Ace Rimzy, Tycoon Thalios Abraxas und Broker Del Boy für ihre herausragenden Bemühungen zur Ankurbelung
+  der Wirtschaft Birminghams danken.
+
+
+  Wie versprochen wurde nun ein erhöhtes Angebot an Diso-Ma-Corn auf den Märkten an Bord von Shifnalport
+  freigegeben. Es wird erhofft, dass das zusätzliche Maisangebot nicht nur zur Belebung der Wirtschaft
+  von Diso beiträgt, sondern auch das Wirtschaftswachstum im gesamten Old-World-Sektor fördert.'
+entities:
+- name: Green Party of Diso
+  type: faction
+  role: Organised the rejuvenation project for Birmingham and Diso
+- name: Broker Mrozak
+  type: person
+  role: Recognised top contributor
+- name: Broker HawX
+  type: person
+  role: Recognised top contributor
+- name: Tycoon Ace Rimzy
+  type: person
+  role: Recognised top contributor
+- name: Tycoon Thalios Abraxas
+  type: person
+  role: Recognised top contributor
+- name: Broker Del Boy
+  type: person
+  role: Recognised top contributor
+- name: Diso
+  type: system
+  role: System where the rejuvenation project was centred
+- name: Shifnalport
+  type: station
+  role: Station where increased Diso Ma Corn supplies were released
+arc_id: null
 ---
 
 

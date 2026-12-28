@@ -4,16 +4,12 @@ title: Unknown Explorer Returns From NGC 3199 Nebula
 slug: unknown_explorer_returns_from_ngc_3199_nebula
 date: '3301-03-27'
 source: GitHub
-summary: Commander Swift Arrow announced his return from the NGC 3199 Nebula, claiming
-  to be the first to fully map the entire NGC 3199 Sector and the second explorer
-  to visit it. All but 5 of the 750 systems were fully scanned for the first time.
-  The 35,000 light-year journey took approximately 5 weeks. Multiple factions including
-  Sirius Corporation, Patron's Principles, Chapter of Isinor, Alioth Independents,
-  and Sublime Order of Van Maanen's Star bid on the data, with Patron's Principles
-  paying 37.3 million credits. The total data value was nearly 71 million credits.
-  Swift Arrow plans to release a guide to the sector.
-player_impact: Explorers can use Swift Arrow's upcoming guide to plan trips to the
-  NGC 3199 sector, identifying points of interest and systems to avoid.
+summary: Commander Swift Arrow announced his return from the NGC 3199 Nebula after claiming to be the
+  first explorer to fully map the sector and the second to visit the nebula. Of its 750 systems, all but
+  five were fully scanned for the first time during the 35,000-light-year, roughly five-week expedition,
+  and the exploration data sold for just under 71 million credits.
+player_impact: Explorers can use Swift Arrow's forthcoming guide to NGC 3199 to plan expeditions, identify
+  recommended points of interest, and avoid systems he advises against visiting.
 persons:
 - Commander Swift Arrow
 - Commander Celmascant
@@ -25,12 +21,14 @@ groups:
 - Alioth Independents
 - Sublime Order of Van Maanen's Star
 locations:
-- Alioth
-- Sirius
+- NGC 3199
+- Butterfly Nebula
 topics:
 - exploration
-modern_impact: Commander Swift Arrow's comprehensive mapping of the NGC 3199 Sector
-  set a benchmark for systematic deep-space exploration.
+- cartography
+- independent-pilots
+modern_impact: Commander Swift Arrow's comprehensive mapping of the NGC 3199 Sector set a benchmark for
+  systematic deep-space exploration.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -45,6 +43,68 @@ related_uuids:
 - c0449407-9fe0-5061-bb86-286175a89cd4
 - 8806e067-8bcd-5c92-b341-e71c2c379b90
 - 88762111-9b1e-5467-90ce-7c1efe5c7315
+title_de: Unbekannter Entdecker kehrt aus dem Nebel NGC 3199 zurück
+summary_de: Commander Swift Arrow verkündete seine Rückkehr aus dem Nebel NGC 3199 und beansprucht für
+  sich, der erste Entdecker zu sein, der den gesamten Sektor vollständig kartiert hat, sowie der zweite
+  Entdecker, der den Nebel besucht hat. Von den 750 Systemen wurden alle bis auf fünf erstmals vollständig
+  gescannt. Die rund 35.000 Lichtjahre lange Expedition dauerte etwa fünf Wochen. Mehrere Fraktionen,
+  darunter die Sirius Corporation, Patron's Principles, der Chapter of Isinor, die Alioth Independents
+  und der Sublime Order of Van Maanen's Star, lieferten Gebote auf die Daten ab; Patron's Principles zahlte
+  37,3 Millionen Credits. Der Gesamtwert der Daten lag knapp unter 71 Millionen Credits. Swift Arrow plant
+  die Veröffentlichung eines Reiseführers für den Sektor.
+player_impact_de: Entdecker können Swift Arrows bevorstehenden Reiseführer nutzen, um Reisen in den Sektor
+  NGC 3199 zu planen, interessante Punkte zu identifizieren und Systeme zu meiden, von denen abgeraten
+  wird.
+modern_impact_de: Commander Swift Arrows umfassende Kartierung des Sektors NGC 3199 setzte einen Maßstab
+  für systematische Erkundung des tiefen Weltraums.
+body_de: 'In einer Pressemitteilung, die GalNet zur Veröffentlichung zugesandt wurde, verkündet Commander
+  Swift Arrow seine kürzliche Rückkehr aus dem Nebel NGC 3199. Swift Arrow beansprucht für sich, der erste
+  Entdecker zu sein, der den gesamten Sektor NGC 3199 vollständig kartiert hat, und der zweite Entdecker,
+  der den Nebel besucht hat (der erste war Commander Celmascant). Laut den bei der Universal Cartographics
+  eingereichten Daten wurden alle Systeme des Sektors NGC 3199 bis auf fünf von 750 Systemen von Swift
+  Arrow erstmals vollständig gescannt.
+
+
+  Die 35.000 Lichtjahre lange Reise begann mit einem Ausflug zum Schmetterlingsnebel, bevor es weiter
+  nach NGC 3199 und schließlich zurück in den zivilisierten Raum ging. Die Reise dauerte ungefähr fünf
+  Wochen. Vertreter der Sirius Corporation, von Patron''s Principles, des Chapter of Isinor, der Alioth
+  Independents und des Sublime Order of Van Maanen''s Star haben großes Interesse an Swift Arrows Erkenntnissen
+  bekundet. Die Daten wurden stückweise an diese Organisationen verkauft, die für bestimmte Systeme mit
+  hohem Wert Gebote zwischen 7,1 und 11,2 Millionen Credits abgaben. Der mit Abstand höchste Bieter war
+  jedoch Patron''s Principles, die für den Löwenanteil der Daten sagenhafte 37,3 Millionen Credits zahlten.
+  Der Gesamtwert der Erkundungsdaten lag knapp unter 71 Millionen Credits.
+
+
+  Swift Arrow gab eine Erklärung ab, in der er mitteilte, dass er beabsichtigt, in Kürze einen Reiseführer
+  für den Sektor NGC 3199 zu veröffentlichen. Dieser soll künftigen Entdeckern bei weiteren Untersuchungen
+  des Gebietes helfen und enthält unter anderem eine kurze Liste empfohlener interessanter Orte sowie
+  von Systemen, die gemieden werden sollten.'
+entities:
+- name: Swift Arrow
+  type: person
+  role: Explorer who mapped NGC 3199 and sold the survey data
+- name: Celmascant
+  type: person
+  role: First explorer to visit the nebula, according to Swift Arrow
+- name: Universal Cartographics
+  type: faction
+  role: Received the submitted exploration data
+- name: Sirius Corporation
+  type: faction
+  role: Bid on Swift Arrow's exploration findings
+- name: Patron's Principles
+  type: faction
+  role: Largest bidder, paying 37.3 million credits
+- name: Chapter of Isinor
+  type: faction
+  role: Bid on Swift Arrow's exploration findings
+- name: Alioth Independents
+  type: faction
+  role: Bid on Swift Arrow's exploration findings
+- name: Sublime Order of Van Maanen's Star
+  type: faction
+  role: Bid on Swift Arrow's exploration findings
+arc_id: null
 ---
 
 

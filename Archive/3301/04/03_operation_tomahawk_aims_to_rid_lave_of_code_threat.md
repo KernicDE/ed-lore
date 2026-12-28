@@ -4,13 +4,12 @@ title: Operation Tomahawk Aims to Rid Lave of CODE Threat
 slug: operation_tomahawk_aims_to_rid_lave_of_code_threat
 date: '3301-04-03'
 source: GitHub
-summary: As the war in Lave continues between CODE and Cosmic State, Cosmic State
-  has allied with Adle's Armada in Operation Tomahawk. CODE is reportedly charging
-  traders for 'travel passes' in the Lave system, claiming they provide protection
-  against CODE attacks. Cosmic State asserts that CMDRs Silk and Kudach are heading
-  the operation to free Lave and potentially Leesti from the CODE threat.
-player_impact: Pilots can support Operation Tomahawk to combat CODE's extortion racket
-  in Lave and Leesti, or trade carefully in Lave where travel passes may be demanded.
+summary: Als der Krieg in Lave zwischen CODE und Cosmic State andauert, geht Cosmic State in der Operation
+  Tomahawk ein Bündnis mit Adle's Armada ein. CODE soll Händlern zeitlich begrenzte „travel passes“ abverlangen,
+  die Schutz vor eigenen Angriffen bieten sollen. Laut Cosmic State führen die CMDRs Silk und Kudach die
+  Operation, um Lave und möglicherweise auch Leesti von CODE zu befreien.
+player_impact: Unabhängige Piloten konnten die Operation Tomahawk unterstützen, um CODEs Erpressungsgeschäft
+  zu bekämpfen, oder im Lave-System vorsichtig handeln, wo unter Umständen „travel passes“ verlangt werden.
 persons:
 - CMDR Silk
 - CMDR Kudach
@@ -25,8 +24,10 @@ locations:
 topics:
 - piracy
 - war
-modern_impact: Operation Tomahawk demonstrated early organised resistance to CODE's
-  dominance in the Lave cluster, a precursor to later conflicts over the Old Worlds.
+- alliance
+- extortion
+modern_impact: Die Operation Tomahawk zeigt frühen organisierten Widerstand gegen CODEs Vorherrschaft
+  im Lave-Sektor und gehört zu den Vorgeschichten späterer Konflikte um die Old Worlds.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -38,6 +39,57 @@ related_uuids:
 - 1c9c7836-bdad-5e5d-911a-35fb9c4d5b73
 - 8983bd0b-577d-5ebe-8409-84849417ce65
 - 0a5c03ec-4196-5196-8514-1881fe73b7d5
+title_de: Operation Tomahawk soll Lave von der CODE-Bedrohung befreien
+summary_de: Als der Krieg in Lave zwischen CODE und Cosmic State andauert, geht Cosmic State in der Operation
+  Tomahawk ein Bündnis mit Adle's Armada ein. CODE soll Händlern zeitlich begrenzte „travel passes“ abverlangen,
+  die Schutz vor eigenen Angriffen bieten sollen. Laut Cosmic State führen die CMDRs Silk und Kudach die
+  Operation, um Lave und möglicherweise auch Leesti von CODE zu befreien.
+player_impact_de: Unabhängige Piloten können die Operation Tomahawk unterstützen, um CODEs Erpressungsgeschäft
+  zu bekämpfen, oder im Lave-System vorsichtig handeln, wo unter Umständen „travel passes“ verlangt werden.
+modern_impact_de: Die Operation Tomahawk demonstrierte frühen organisierten Widerstand gegen CODEs Vorherrschaft
+  im Lave-Sektor und war ein Vorläufer späterer Konflikte um die Old Worlds.
+body_de: 'Während der Krieg in Lave zwischen CODE und Cosmic State andauert, sind Berichte aufgetaucht,
+  denen zufolge Cosmic State Adle''s Armada als ungewöhnliche Verbündete gewählt hat – in einem Vorhaben,
+  das als Operation Tomahawk bezeichnet wird.
+
+
+  Der Vorwurf lautet, dass CODE Händlern und anderen Durchreisenden im System Lave „travel passes“ abverlangt.
+  Diese gelten nur für einen bestimmten Zeitraum und sollen Schutz vor Angriffen von CODE bieten.
+
+
+  Diese Berichte scheinen zu bestätigen, dass kein Besucher in Lave sicher ist, sofern er nicht einen
+  „travel pass“ von CODE erworben hat. Wie die Reaktion der Allianz auf diese Praxis zu diesem Zeitpunkt
+  ausfällt, ist unklar. Allerdings erscheint es wahrscheinlich, dass sie diese Praxis nicht gutheißt,
+  solange die Gelder nicht in die lavianische Wirtschaft fließen.
+
+
+  GalNet wandte sich sowohl an CODE als auch an Cosmic State, um eine Stellungnahme zu erhalten. Während
+  von CODE keine Antwort eingegangen ist, versicherte Cosmic State, dass die CMDRs Silk und Kudach die
+  Operation Tomahawk leiten und damit das Ziel verfolgen, Lave – und möglicherweise nun auch Leesti –
+  von der wahrgenommenen CODE-Bedrohung zu befreien.'
+entities:
+- name: CODE
+  type: faction
+  role: Piratengruppierung, die Händlern „travel passes“ verkauft
+- name: Cosmic State
+  type: faction
+  role: Gegner von CODE und Initiator der Operation Tomahawk
+- name: Adle's Armada
+  type: faction
+  role: Verbündete von Cosmic State in der Operation Tomahawk
+- name: Silk
+  type: person
+  role: CMDR und Mitführer der Operation Tomahawk
+- name: Kudach
+  type: person
+  role: CMDR und Mitführer der Operation Tomahawk
+- name: Lave
+  type: system
+  role: Schauplatz des Konflikts und von CODEs Erpressungspraktiken
+- name: Leesti
+  type: system
+  role: Weiterer mögliches Ziel der Befreiungsoperation
+arc_id: null
 ---
 
 

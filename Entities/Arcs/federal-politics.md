@@ -4,7 +4,7 @@ name: Federal Politics
 type: arc
 start_date: '3301-03-16'
 end_date: null
-article_count: 84
+article_count: 92
 key_entities:
 - Zachary Hudson
 - Felicia Winters
@@ -40,28 +40,42 @@ phases:
 - Meet the Powers – Zachary Hudson (3301-07-30)
 - Meet the Powers – Felicia Winters (3301-07-29)
 - Governor Joel Xander Removed from Office and Arrested (3301-07-19)
+- Federal President Hudson Looks to the Future (3301-06-13)
+- Winters Sends Envoys to Utopia (3301-06-12)
+- Who is Brad Mitchell – The New Federal VP! (3301-06-11)
+- Getting Serious About Tascheter (3301-06-10)
+- The Federation Unites in the Face of Tragedy (3301-06-09)
+- Federation Goes All In (3301-06-10)
+- The Rising Cost of Getting High (3301-06-07)
+- Zachary Hudson Becomes the New President of the Federation (3301-06-02)
+- Federal Congress Prepares for Vote (3301-06-01)
+- Hudson has Medical Meeting in Mongan (3301-04-14)
+- Exphiay Entertains Shadow President (3301-04-10)
+- Hudson Takes Tour of Brightlight Facilities in Hors (3301-04-07)
+- Federal Military Lobby for Tax Reduction on Private Pilots (3301-03-11)
+- Core Dynamics Assist Federal Navy in BD+03 2338 (3301-02-27)
 summary: The Federal political landscape from Halsey's presidency through Hudson's rise and his subsequent
   attempts to consolidate power beyond constitutional limits.
 status: Ongoing
-outcome: Zachary Hudson remains Federal President, opposed by Felicia Winters, with Isolde Rochester as
-  Shadow Vice President. The disputed eight-year term limit stands; Winters rejects war with the Empire.
-  The Bulwark Project and fleet expansion dominate policy, alongside scrutiny of presidential fleet upgrades,
-  a Farragut’s loss, Starship One wreckage and a Federal Times reporter named as a murder suspect. Hudson’s
-  administration is also linked to corruption concerns after ex-Governor Joel Xander’s removal, arrest
-  and charges of venality and abuse of office. Halsey’s campaign and the 3303 refugee initiative succeeded.
+outcome: Zachary Hudson remains Federal President, with Brad Mitchell as Vice President, and faces opposition
+  from Felicia Winters, whose Shadow Vice President is Isolde Rochester. The disputed eight-year term
+  limit stands; Winters rejects war with the Empire. The Bulwark Project and fleet expansion dominate
+  policy amid scrutiny of fleet upgrades, a Farragut’s loss and Starship One wreckage. Ex-Governor Joel
+  Xander’s removal and corruption charges deepen concerns about Hudson’s administration. Halsey’s campaign
+  and the 3303 refugee initiative succeeded.
 significance: medium
 description_de: Die turbulente politische Landschaft der Föderation, geprägt von Präsidentschaftsnachfolge-Krisen,
   konstitutionellen Machtkämpfen und dem wandelnden Kräfteverhältnis zwischen Hudsons Republikanischer
   Partei und Winters' Liberaler Partei.
 summary_de: Die politische Landschaft der Föderation von Halseys Präsidentschaft über Hudsons Aufstieg
   bis zu seinen späteren Versuchen, die Macht über verfassungsrechtliche Grenzen hinaus zu konsolidieren.
-outcome_de: Zachary Hudson bleibt Bundespräsident, wird von Felicia Winters bekämpft und hat Isolde Rochester
-  als Schatten-Vizepräsidentin. Die umstrittene Amtszeitbegrenzung von acht Jahren besteht; Winters lehnt
-  Krieg mit dem Imperium ab. Das Bulwark-Projekt und der Flottenausbau prägen die Politik, während die
-  Präsidentenflotte, der Verlust einer Farragut, Trümmer der Starship One und eine als Mordverdächtige
-  genannte Federal-Times-Reporterin Kritik auslösen. Auch der abgesetzte, verhaftete Ex-Gouverneur Joel
-  Xander, der wegen Käuflichkeit und Amtsmissbrauch angeklagt ist, belastet Hudsons Regierung. Halseys
-  Kampagne und die Flüchtlingsinitiative von 3303 gelangen.
+outcome_de: Zachary Hudson bleibt Föderationspräsident, mit Brad Mitchell als Vizepräsident, und wird
+  von Felicia Winters herausgefordert, deren Stellvertreterin Isolde Rochester ist. Das umstrittene Achtkalmandat
+  bleibt bestehen; Winters lehnt einen Krieg mit dem Imperium ab. Das Bulwark-Projekt und der Flottenausbau
+  bestimmen die Politik, begleitet von Kritik an Flottenerweiterungen, dem Verlust einer Farragut und
+  den Starship-One-Wrackteilen. Die Absetzung und Anklage wegen Korruption des früheren Gouverneurs Joel
+  Xander verschärft den Verdacht gegen Hudsons Regierung. Halseys Kampagne und die Flüchtlingsinitiative
+  von 3303 gelangen.
 
 ---
 

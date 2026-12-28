@@ -4,14 +4,12 @@ title: For Some, President Halsey's Disappearance Is Not Case Closed
 slug: for_some_president_halseys_disappearance_is_not_case_closed
 date: '3301-06-14'
 source: GitHub
-summary: The Knights of the Black, a group sworn to defend human systems against alien
-  aggression, doubts the official explanation for President Halsey's disappearance.
-  Their founder noted that Winters insisted on mechanical failure from the beginning
-  while Hudson believed sabotage until becoming President himself. He suggested the
-  Federation is covering up something and that such a well-orchestrated strike would
-  indicate an alien threat. Though not actively searching for Starship One, the group
-  claims they are 'keeping our eyes peeled.'
-player_impact: None
+summary: The Knights of the Black, a group sworn to defend human systems against alien aggression, doubts
+  the official explanation for President Halsey’s disappearance. Its founder pointed to Felicia Winters’s
+  insistence on mechanical failure and Zachary Hudson’s initial claims of sabotage, suggesting a Federal
+  cover-up, while not ruling out alien involvement. The group is not actively searching for Starship One
+  but says it remains watchful.
+player_impact: Not specifically mentioned
 persons:
 - Jasmina Halsey
 - Felicia Winters
@@ -19,15 +17,14 @@ persons:
 groups:
 - Knights of the Black
 - Federal Navy
-locations:
-- Mars
-- Sol
+locations: []
 topics:
 - investigation
 - conspiracy
+- federation-politics
 arc_id: halsey-presidency
-modern_impact: Conspiracy theories about Starship One's disappearance persist despite
-  official rulings, with some groups suspecting alien involvement or Federal cover-up.
+modern_impact: Conspiracy theories about Starship One’s disappearance persist despite official rulings,
+  with some groups suspecting alien involvement or a Federal cover-up.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -39,6 +36,53 @@ related_uuids:
 - 3682c79f-1dad-579d-8f98-c17c4236215c
 - 41b3581b-5fc7-5b67-afe5-a6a50289096a
 - 7999f4d6-46e6-5745-8282-155fa49b2ae4
+title_de: Für manche ist die Verschwinden von Präsident Halsey kein abgeschlossener Fall
+summary_de: Die Knights of the Black, eine Gruppierung, die geschworen hat, menschliche Systeme vor außerirdischer
+  Aggression zu verteidigen, zweifelt die offizielle Erklärung für das Verschwinden von Präsidentin Halsey
+  an. Ihr Gründer verwies auf Felicia Winters’ Behauptung eines mechanischen Ausfalls und Zachary Hudsons
+  anfänglichen Verdacht der Sabotage, was für ihn auf eine Vertuschung durch die Föderation hindeutet.
+  Die Gruppe sucht nicht aktiv nach Starship One, behält die Angelegenheit aber im Auge.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Verschwörungstheorien über das Verschwinden von Starship One bestehen trotz offizieller
+  Entscheidungen fort; manche Gruppen vermuten außerirdische Beteiligung oder eine Vertuschung durch die
+  Föderation.
+body_de: 'Während die Föderation das Verschwinden von Präsidentin Halsey als abgeschlossenen Fall betrachtet,
+  bezweifeln einige Gruppen weiterhin die offizielle Darstellung. Die Knights of the Black, deren Mitglieder
+  geschworen haben, alle menschlichen Systeme vor außerirdischer Aggression zu verteidigen, sind eine
+  solche Gruppierung.
+
+
+  Nach Angaben des Gründers der Gruppe: „Wir sind nicht ganz davon überzeugt, dass Halseys Verschwinden
+  das Werk einer außerirdischen Spezies ist, aber wir sind auch nicht davon überzeugt, dass es ein Unfall
+  war. Denken Sie daran, dass Felicia Winters schon von Anfang an darauf bestand, dass Starship One aufgrund
+  eines mechanischen Ausfalls verloren ging. Zachary Hudson schien ziemlich überzeugt von Sabotage, bis
+  er selbst Präsident wurde. Für mich sieht es so aus, als ob die Föderation etwas vertuscht.“
+
+
+  Er fuhr fort: „Ein so präzise durchgeführter Anschlag gegen einen unserer Anführer der Menschheit wäre
+  ein klares Zeichen für eine außerirdische Bedrohung, die wir sehr ernst nehmen.“
+
+
+  Obwohl die Knights nicht aktiv nach Starship One suchen, erklären sie: „Wir halten die Augen offen.“'
+entities:
+- name: Federation
+  type: faction
+  role: Superpower that treats Halsey’s disappearance as settled and is accused of a cover-up
+- name: Knights of the Black
+  type: faction
+  role: Anti-alien defence group questioning the official explanation
+- name: President Halsey
+  type: person
+  role: Federal president whose disappearance is disputed
+- name: Felicia Winters
+  type: person
+  role: Politician who attributed Starship One’s loss to mechanical failure
+- name: Zachary Hudson
+  type: person
+  role: President who initially suspected sabotage
+- name: Starship One
+  type: technology
+  role: Missing presidential vessel
 ---
 
 

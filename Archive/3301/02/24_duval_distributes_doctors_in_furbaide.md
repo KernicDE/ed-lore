@@ -4,13 +4,12 @@ title: Duval Distributes Doctors in Furbaide
 slug: duval_distributes_doctors_in_furbaide
 date: '3301-02-24'
 source: GitHub
-summary: Aisling Duval arrived at Effinger Port in Furbaide with dozens of Imperially
-  trained doctors and nurses to assist overworked medical staff fighting the Volungu
-  Blight. The Imperial biomedical expertise is hoped to shed light on the disease's
-  genetic makeup, which has resisted known drug therapies and stumped local staff.
-  The death toll has reached thousands and continues to climb with no cure in sight.
-player_impact: Pilots can support the medical effort in Furbaide by delivering medicines
-  or assisting with the Blight containment operation.
+summary: Aisling Duval arrived at Effinger Port in Furbaide with dozens of Imperially trained doctors
+  and nurses, offering free treatment to victims of the Volungu Blight. It is hoped their biomedical expertise
+  will reveal details of the disease's genetic makeup, which has resisted known drugs and baffled local
+  staff. With the death toll in the thousands and no cure in sight, the situation is expected to worsen.
+player_impact: Pilots can support the medical effort in Furbaide by delivering medicines or assisting
+  with Blight containment operations.
 persons:
 - Aisling Duval
 groups: []
@@ -19,9 +18,10 @@ locations:
 - Effinger Port
 topics:
 - medicine
-modern_impact: Aisling Duval's humanitarian intervention in Furbaide burnished her
-  public image as a compassionate leader while providing much-needed medical expertise
-  during the Blight crisis.
+- humanitarian aid
+- aisling duval
+modern_impact: Aisling Duval's humanitarian intervention strengthened her public image as a compassionate
+  leader while providing vital medical expertise during the Blight crisis.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -30,6 +30,44 @@ related_uuids:
 - a5189f53-e5af-5297-aea2-94c08cbfceda
 - 65bc95ff-68c1-521d-aa1d-9b3f23d1a531
 - 454447f5-366f-5431-a902-8d7e12de0889
+title_de: Duval entsendet Ärzte nach Furbaide
+summary_de: Aisling Duval ist im Effinger Port in Furbaide mit Dutzenden kaiserlich ausgebildeten Ärzten
+  und Krankenschwestern eingetroffen, die kostenlose Behandlung für die Opfer der Volungu-Seuche anbieten.
+  Ihre biomedizinische Expertise soll Aufschluss über den genetischen Aufbau der Krankheit geben, die
+  gegen bekannte Medikamente resistent ist und die örtlichen Ärzte ratlos lässt. Bei bereits Tausenden
+  Toten und ohne Aussicht auf ein Heilmittel wird eine Verschlechterung der Lage erwartet.
+player_impact_de: Unabhängige Piloten können die medizinische Hilfe in Furbaide unterstützen, indem sie
+  Medikamente liefern oder an Eindämmungsmaßnahmen gegen die Seuche mitwirken.
+modern_impact_de: Aisling Duvals humanitäres Eingreifen festigte ihr öffentliches Image als mitfühlende
+  Führerin und brachte der Blight-Krise dringend benötigte medizinische Fachkenntnis.
+body_de: 'Aisling Duval ließ heute in Furbaide von sich reden, als sie im Effinger Port eintraf, um dem
+  überforderten medizinischen Personal Beistand zu leisten, das sich derzeit im Kampf gegen die hoch ansteckende
+  und tödliche Volungu-Seuche befindet. Gemeinsam mit ihrem üblichen Gefolge brachte die Diva Duval Dutzende
+  kaiserlich ausgebildeter Ärzte und Krankenschwestern mit, die alle ihre Dienste kostenlos jedem anbieten
+  werden, der von der Seuche betroffen ist.
+
+
+  Man hofft, dass die biomedizinische Expertise der kaiserlichen Ärzte etwas Licht auf den genetischen
+  Aufbau der Krankheit werfen wird, deren aggressive Übertragung und Resistenz gegen bekannte Medikamente
+  das örtliche medizinische Personal völlig ratlos zurücklassen.
+
+
+  Die Zahl der Todesopfer durch die Krankheit geht inzwischen in die Tausende, und ohne Heilmittel in
+  Aussicht ist zu erwarten, dass sich die Lage erst verschlimmern wird, bevor sie sich bessert.'
+entities:
+- name: Aisling Duval
+  type: person
+  role: Imperial princess providing medical aid
+- name: Effinger Port
+  type: station
+  role: Arrival point of Duval's medical mission
+- name: Furbaide
+  type: system
+  role: System affected by the Volungu Blight
+- name: Volungu Blight
+  type: technology
+  role: Virulent disease killing thousands
+arc_id: blight
 ---
 
 

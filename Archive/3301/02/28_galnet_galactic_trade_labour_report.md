@@ -4,17 +4,12 @@ title: GalNet Galactic Trade Labour Report
 slug: galnet_galactic_trade_labour_report
 date: '3301-02-28'
 source: GitHub
-summary: 'Three trade and labour updates: (1) Semi-professional miners from Sol have
-  increased demand for Mineral Extractors in LAWD 26, with the Union of Toofla Progressive
-  Party offering excellent rates and selling gold at discounted prices. (2) The Sirius
-  Corporation announced 8 new colonisation candidate systems identified by explorers,
-  with a deadline approaching for submissions to Nourse Orbital in Lambda Andromedae.
-  (3) Core Dynamics seeks a large copper supply for the new Federal capital ship at
-  Hudson Dock in BD+03 2338, but faces pirate and mercenary interference, with requests
-  for Federal Navy security funding still pending.'
-player_impact: Traders can sell Mineral Extractors in LAWD 26, explorers can submit
-  data to Lambda Andromedae before the deadline, and miners can deliver copper to
-  BD+03 2338.
+summary: 'Three trade and labour updates: miners from Sol have driven up demand for Mineral Extractors
+  in LAWD 26, the Sirius Corporation has identified eight new colonisation candidate systems, and Core
+  Dynamics is seeking copper for a new Federal capital ship despite pirate and mercenary interference.'
+player_impact: Pilots can sell Mineral Extractors to Stone's Legacy in LAWD 26, buy discounted gold there,
+  submit exploration data at Nourse Orbital in Lambda Andromedae before the deadline, or deliver copper
+  to Hudson Dock in BD+03 2338.
 persons: []
 groups:
 - Core Dynamics
@@ -23,19 +18,18 @@ groups:
 - Universal Cartographics
 - Union of Toofla Progressive Party
 locations:
+- Sol
 - LAWD 26
 - Lambda Andromedae
-- Nourse Orbital
 - BD+03 2338
-- Hudson Dock
-- Sol
-- Sirius
 topics:
+- trade
 - exploration
 - piracy
-modern_impact: The GalNet trade report aggregated multiple economic opportunities
-  and challenges across Federal and corporate space during a period of expanding colonial
-  ambitions.
+- colonisation
+modern_impact: The report illustrates the early 3301 expansion of corporate colonisation efforts and Federal
+  military construction, alongside recurring economic opportunities and security risks for independent
+  pilots.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -52,6 +46,86 @@ related_uuids:
 - fada10ab-0ee9-59bc-a16d-aa4b916dc65c
 - 55d7e247-6e12-5a79-b5de-2715ede50679
 - 9964a785-b685-5db1-9d24-daaf889ec3e9
+title_de: GalNet Galaktischer Handels- und Arbeitsbericht
+summary_de: 'Drei Handels- und Arbeitsmeldungen: Minenarbeiter aus Sol haben die Nachfrage nach Mineral
+  Extractors in LAWD 26 stark steigen lassen, die Sirius Corporation hat acht neue Kolonisationskandidatensysteme
+  identifiziert, und Core Dynamics sucht trotz Störungen durch Piraten und Söldner nach Kupfer für ein
+  neues Schiff der Föderations-Hauptstreitmacht.'
+player_impact_de: Piloten können Mineral Extractors bei Stone's Legacy in LAWD 26 verkaufen, dort vergünstigtes
+  Gold kaufen, Forschungsdaten vor Ablauf der Frist auf Nourse Orbital in Lambda Andromedae einreichen
+  oder Kupfer an Hudson Dock in BD+03 2338 liefern.
+modern_impact_de: Der Bericht verdeutlicht die Expansion der Kolonisationsbemühungen von Unternehmen und
+  den Aufbau der militärischen Kapazitäten der Föderation im Jahr 3301 sowie die damit verbundenen wirtschaftlichen
+  Chancen und Sicherheitsrisiken für unabhängige Piloten.
+body_de: 'Ein Zustrom semiprofessioneller Minenarbeiter aus Sol hat zu einer erheblichen Steigerung der
+  Nachfrage nach Mineral Extractors in LAWD 26 geführt. Um diese Nachfrage zu decken, bietet die Union
+  of Toofla Progressive Party derzeit ausgezeichnete Konditionen für alle Mineral Extractors, die bei
+  Stone''s Legacy verkauft werden. Als wäre das noch nicht großzügig genug, verkauft die Union of Toofla
+  Progressive Party zur Anwerbung neuer potenzieller Handelspartner außerdem große Mengen Gold zu Spottpreisen.
+  Darüber hinaus hat die Union of Toofla Progressive Party garantiert, den Preis für lokal gewonnenes
+  Gold weiter zu senken, wenn sie es schafft, sich als bedeutender Akteur auf den lokalen Märkten zu etablieren.
+
+
+  *****
+
+
+  Die Sirius Corporation veröffentlichte heute eine Erklärung, in der sie mitteilte, dass dank der unermüdlichen
+  Arbeit Hunderter Entdecker acht neue Kolonisationskandidatensysteme identifiziert wurden. Die Wissenschaftler
+  der Sirius Corporation hoffen, viele weitere potenzielle Standorte zu entdecken, während sie die Petabytes
+  an Daten weiter analysieren, die sie in der vergangenen Woche erhalten haben. Entdecker, die am Kolonisationsprojekt
+  der Sirius Corporation mithelfen möchten, haben nur noch wenige Stunden Zeit, ihre Einreichungen bei
+  Universal Cartographics auf Nourse Orbital in Lambda Andromedae vorzunehmen.
+
+
+  * *
+
+
+  Trotz erheblicher Störungen durch Piraten und imperiale Söldner ist Core Dynamics weiterhin auf der
+  Suche nach einer großen Kupfermenge für den Bau des neuen Schiffs der Föderations-Hauptstreitmacht an
+  Bord von Hudson Dock in BD+03 2338. Es wird angenommen, dass Core Dynamics zusätzliche Mittel von der
+  Federal Navy angefragt hat, um private Sicherheitskräfte zum Schutz der Kupferlieferanten im System
+  anzuheuern. Zum Zeitpunkt der Veröffentlichung waren die Mittel noch nicht bewilligt worden.'
+entities:
+- name: Union of Toofla Progressive Party
+  type: faction
+  role: Buying Mineral Extractors and selling discounted gold in LAWD 26
+- name: Stone's Legacy
+  type: station
+  role: Station buying Mineral Extractors
+- name: Sirius Corporation
+  type: faction
+  role: Overseeing the identification of colonisation candidate systems
+- name: Universal Cartographics
+  type: faction
+  role: Receiving explorer submissions
+- name: Nourse Orbital
+  type: station
+  role: Station receiving exploration submissions
+- name: Core Dynamics
+  type: faction
+  role: Sourcing copper for a new Federal capital ship
+- name: Federal Navy
+  type: faction
+  role: Asked to fund private security for copper traders
+- name: Hudson Dock
+  type: station
+  role: Construction site for the new Federal capital ship
+- name: Mineral Extractors
+  type: technology
+  role: Mining equipment in high demand
+- name: Sol
+  type: system
+  role: Origin of the influx of semi-professional miners
+- name: LAWD 26
+  type: system
+  role: System with increased demand for Mineral Extractors
+- name: Lambda Andromedae
+  type: system
+  role: System containing Nourse Orbital
+- name: BD+03 2338
+  type: system
+  role: System where Core Dynamics is sourcing copper
+arc_id: null
 ---
 
 

@@ -4,26 +4,21 @@ title: The Federation Unites in the Face of Tragedy
 slug: the_federation_unites_in_the_face_of_tragedy
 date: '3301-06-09'
 source: GitHub
-summary: Despite fears that Hudson's rise would destabilise the Federation, the majority
-  of Federal worlds have stabilised since he assumed office. Political pundits had
-  predicted internal strife following Halsey's disappearance, but personal politics
-  were largely put aside. The overwhelming majority of Federal organisations chose
-  to stand united for the good of the Federation. How long this coalition will last
-  remains uncertain, but for now Federal residents can rest easy knowing the Federation
-  stands united.
-player_impact: None
+summary: Despite concerns that Zachary Hudson's presidency would further destabilise the Federation, most
+  Federal worlds and organisations have remained calm and united following Jasmina Halsey's disappearance.
+  It remains unclear how long this unity will last.
+player_impact: Not specifically mentioned
 persons:
 - Zachary Hudson
 - Jasmina Halsey
 groups:
 - Federation
-locations:
-- Mars
-- Sol
+locations: []
 topics:
 - politics
-modern_impact: Unexpected Federal unity following Hudson's ascension temporarily stabilises
-  the superpower despite fears of internal strife.
+- federation
+modern_impact: Unexpected Federal unity following Hudson's ascension temporarily stabilises the superpower
+  despite fears of internal strife.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -35,6 +30,43 @@ related_uuids:
 - 1a9e9b40-03e9-55ca-8402-9039b5c55901
 - 0044ac89-dd97-5198-9eeb-55ddd5202574
 - 41b3581b-5fc7-5b67-afe5-a6a50289096a
+title_de: Die Föderation schließt sich angesichts der Tragödie zusammen
+summary_de: Trotz Befürchtungen, dass Zachary Hudsons Präsidentschaft die Föderation weiter destabilisieren
+  würde, sind die meisten föderalen Welten und Organisationen nach dem Verschwinden von Jasmina Halsey
+  weitgehend ruhig und geeint geblieben. Wie lange diese Einigkeit bestehen bleibt, ist unklar.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Die unerwartete Einigkeit der Föderation nach Hudsons Amtsantritt stabilisiert die Supermacht
+  vorübergehend trotz Befürchtungen über interne Konflikte.
+body_de: 'Trotz der Befürchtungen mancher, der jüngste Führungswechsel könne eine weitere Destabilisierung
+  der Föderation zur Folge haben, scheinen die meisten föderalen Welten insgesamt bereit zu sein, abzuwarten,
+  was für ein Präsident Zachary Hudson sein wird.
+
+
+  Politische Kommentatoren wie auch Soziologen hatten ihre Besorgnis geäußert, dass die Föderation seit
+  dem Verschwinden der früheren Präsidentin Jasmina Halsey nahezu sicher eine Phase internen Konflikts
+  durchmachen würde, während sich die Landschaft föderaler Macht an die neue Realität anpasste.
+
+
+  Zu aller Überraschung hat sich die Lage vor Ort seit der Amtsübernahme von Präsident Hudson jedoch tatsächlich
+  stabilisiert. Angesichts des tragischen Verlustes scheinen persönliche politische Interessen beiseitegelegt
+  worden zu sein, und die überwältigende Mehrheit föderaler Organisationen hat sich entschieden, für das
+  Wohl der Föderation geeint zusammenzustehen.
+
+
+  Wie lange diese neue Koalition bestehen wird, bleibt abzuwarten. Vorerst können die Bewohner der Föderation
+  jedoch beruhigt sein in dem Wissen, dass die Föderation zumindest in diesem kurzen Augenblick für das
+  Wohl der gesamten Menschheit geeint ist.'
+entities:
+- name: Zachary Hudson
+  type: person
+  role: Federal President whose assumption of office is followed by unexpected political unity
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President whose disappearance prompted the leadership change
+- name: Federation
+  type: faction
+  role: Superpower facing concerns about instability that largely remains united
+arc_id: federal-politics
 ---
 
 

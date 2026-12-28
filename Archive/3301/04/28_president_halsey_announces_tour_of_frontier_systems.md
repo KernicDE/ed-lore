@@ -4,29 +4,27 @@ title: President Halsey Announces Tour of Frontier Systems
 slug: president_halsey_announces_tour_of_frontier_systems
 date: '3301-04-28'
 source: GitHub
-summary: President Jasmina Halsey announced a tour of Federal frontier systems to
-  build stronger links between Sol and distant colonies. Frontier systems have long
-  complained that Mars Congress failed to support fledgling colonies. Local leaders
-  will discuss how Sol can better support frontier governments and enterprises. Announced
-  destinations include Hip 53688, Tinia, 78 Ursae Majoris, Su and Furuhjlem I-645.
-player_impact: None directly; pilots in listed frontier systems may see increased
-  Federal presence during the President's tour.
+summary: President Jasmina Halsey announced a tour of Federal frontier systems to build stronger links
+  between Sol and distant colonies. Frontier systems have long complained that the Mars Congress failed
+  to support fledgling colonies. Local leaders will discuss how Sol can better support frontier governments
+  and enterprises. Announced destinations include Hip 53688, Tinia, 78 Ursae Majoris, Su and Furuhjlem
+  I-645.
+player_impact: None directly; pilots in listed frontier systems may see increased Federal presence during
+  the President's tour.
 persons:
 - Jasmina Halsey
 groups: []
 locations:
 - Sol
-- Mars
 - Hip 53688
 - Tinia
 - 78 Ursae Majoris
-- Su
 - Furuhjlem I-645
 topics:
 - diplomacy
 - politics
-modern_impact: Halsey's frontier tour was conceived as a political lifeline to boost
-  her abysmal approval ratings, but would ultimately lead to her disappearance.
+modern_impact: Halsey's frontier tour was conceived as a political lifeline to boost her abysmal approval
+  ratings, but would ultimately lead to her disappearance.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -43,6 +41,50 @@ related_uuids:
 - 6184c3e8-42fc-5280-8501-a409ced15497
 - 25fa737c-97f7-5527-82e8-ad3144d88779
 - c0449407-9fe0-5061-bb86-286175a89cd4
+title_de: Präsidentin Halsey kündigt Tour durch Grenzsysteme an
+summary_de: Präsidentin Jasmina Halsey kündigte eine Tour durch föderale Grenzsysteme an, um die Verbindungen
+  zwischen Sol und entlegenen Kolonien zu stärken. Grenzsysteme beklagen seit Langem, dass der Marskongress
+  junge Kolonien nicht ausreichend unterstützt. Lokale Führer werden erörtern, wie Sol Regierungen und
+  Unternehmen an der Grenze besser unterstützen kann. Angekündigte Ziele sind Hip 53688, Tinia, 78 Ursae
+  Majoris, Su und Furuhjlem I-645.
+player_impact_de: Keine unmittelbaren Auswirkungen; unabhängige Piloten in den genannten Grenzsystemen
+  könnten während der Präsidententour eine verstärkte föderale Präsenz beobachten.
+modern_impact_de: Halseys Grenztour sollte als politische Rettungsleine für ihre katastrophalen Umfragewerte
+  dienen, führte jedoch letztlich zu ihrem Verschwinden.
+body_de: "Das Präsidentenbüro hat heute bekannt gegeben, dass Präsidentin Halsey demnächst eine Tour durch\
+  \ die föderalen Grenzsysteme unternehmen wird. \n\nDas angebliche Ziel der Reise besteht darin, stärkere\
+  \ Verbindungen zwischen Sol und ihren zahlreichen Nachkommen zu schaffen. Seit Jahren beklagen föderale\
+  \ Grenzsysteme, dass der Marskongress junge föderale Kolonien konsequent unzureichend unterstützt. \n\
+  \nWährend der Tour erhalten lokale Führer die Möglichkeit, Präsidentin Halsey zu treffen und zu besprechen,\
+  \ was Sol tun kann, um lokale Regierungen, Unternehmen an der Grenze und föderale Bewohner besser zu\
+  \ unterstützen. \n\nZu den angekündigten Reisezielen gehören unter anderem Hip 53688, Tinia, 78 Ursae\
+  \ Majoris, Su und Furuhjlem I-645. Weitere Ziele sollen zu einem späteren Zeitpunkt hinzugefügt werden."
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Präsidentin der Föderation, die eine Tour durch Grenzsysteme ankündigt
+- name: Föderation
+  type: faction
+  role: Politische Supermacht, deren Marskongress für die Grenzkolonien zuständig ist
+- name: Sol
+  type: system
+  role: Zentrum der Föderation und Ausgangspunkt der politischen Unterstützung
+- name: Hip 53688
+  type: system
+  role: Angekündigtes Reiseziel der Präsidenten-Tour
+- name: Tinia
+  type: system
+  role: Angekündigtes Reiseziel der Präsidenten-Tour
+- name: 78 Ursae Majoris
+  type: system
+  role: Angekündigtes Reiseziel der Präsidenten-Tour
+- name: Su
+  type: system
+  role: Angekündigtes Reiseziel der Präsidenten-Tour
+- name: Furuhjlem I-645
+  type: system
+  role: Angekündigtes Reiseziel der Präsidenten-Tour
+arc_id: halsey-presidency
 ---
 
 

@@ -4,7 +4,7 @@ name: Kumo Crew Rise
 type: arc
 start_date: '3301-06-05'
 end_date: null
-article_count: 34
+article_count: 35
 key_entities:
 - Archon Delaine
 - Kumo Crew
@@ -44,22 +44,27 @@ phases:
 - Peace and Prosperity through Production (3301-07-03)
 - Terror in the Pegasi Sector (3301-06-24)
 - The Science of a Safer Society (3301-06-23)
+- Chaos in the Kumo Crew (3301-06-18)
+- Only The Strong Survive The Frontier (3301-06-12)
+- Kumo Crew – Uniting the Pegasi Pirates (3301-06-05)
+- Galaxy's Most Wanted – Who is Archon Delaine (3301-06-03)
+- Unrest on the Frontier (3301-05-14)
 summary: Archon Delaine's transformation of the Kumo Crew from a loose pirate confederation into an organised
   political and military force controlling the Pegasi Sector.
 summary_de: Archon Delaines Transformation der Kumo Crew von einer lockeren Piratenvereinigung zu einer
   organisierten politischen und militärischen Kraft, die den Pegasi-Sektor kontrolliert.
 status: Ongoing
 outcome: The Kumo Crew remains a secure regional power in the Pegasi Sector, controlling starports and
-  maintaining forces for expansion and anti-xeno operations. Archon Delaine has lost The Code’s support.
-  The group has targeted princesses Aisling and Lavigny Duval, while Operation Davy Jones and illicit
+  maintaining forces for expansion and anti-xeno operations. Archon Delaine no longer has The Code’s support.
+  The group has targeted Princesses Aisling and Lavigny Duval, while Operation Davy Jones and illicit
   military trade continue to concern imperial authorities. Diplomatic efforts persist amid contested Federation,
   Imperial and pirate interests.
-outcome_de: Die Kumo Crew bleibt eine gesicherte regionale Macht im Pegasi-Sektor, kontrolliert Raumhäfen
-  und verfügt über Streitkräfte für Expansion und Operationen gegen Xenos. Archon Delaine hat die Unterstützung
-  von „The Code“ verloren. Die Gruppierung hat die Prinzessinnen Aisling und Lavigny Duval ins Visier
-  genommen, während Operation Davy Jones und unzulässiger Militärhandel die imperialen Behörden weiterhin
-  beunruhigen. Trotz umkämpfter Interessen von Föderation, Imperium und Piraten dauern die diplomatischen
-  Bemühungen an.
+outcome_de: Die Kumo Crew bleibt eine gesicherte regionale Macht im Pegasi-Sektor, kontrolliert Starports
+  und hält Streitkräfte für Expansion und Anti-Xeno-Operationen bereit. Archon Delaine verfügt nicht mehr
+  über die Unterstützung von The Code. Die Gruppe hat sich gegen die Prinzessinnen Aisling und Lavigny
+  Duval gerichtet, während Operation Davy Jones und der illegale Militärhandel die kaiserlichen Behörden
+  weiterhin besorgen. Diplomatische Bemühungen gehen angesichts umstrittener Föderations-, Imperial- und
+  Pirateninteressen weiter.
 significance: medium
 
 ---

@@ -4,15 +4,11 @@ title: Prism Senator Summoned to Achenar
 slug: prism_senator_summoned_to_achenar
 date: '3301-05-06'
 source: GitHub
-summary: Senator Kahina Tijani Loren's Imperial Courier 'Seven Veils' departed Avalon
-  shipyards and rendezvoused with the Imperial Interdictor Atticus under Admiral Brice's
-  command, reportedly en route to Achenar. The Imperial Herald hailed her as a 'true
-  daughter of the Empire'. Loren's political stance remains ambiguous—she reportedly
-  supports slavery as a safety net, ordered executions of Prism revolutionaries, yet
-  favours closer ties with the Federation and Alliance. Her Sol visit boosted her
-  Federal profile, possibly as a political gambit.
-player_impact: None directly; Loren's movements and political positioning may influence
-  future Imperial power dynamics.
+summary: Senator Kahina Tijani Loren's Imperial Courier departed Avalon shipyards and rendezvoused with
+  the Imperial Interdictor Atticus, believed to be en route to Achenar. The Imperial Herald described
+  her as a true daughter of the Empire, while her political leanings remained ambiguous, combining support
+  for slavery and political violence with advocacy of closer ties to the Federation and Alliance.
+player_impact: Not specifically mentioned
 persons:
 - Kahina Tijani Loren
 - Admiral Brice
@@ -24,14 +20,15 @@ locations:
 - Achenar
 - Prism
 - Sol
-- Avalon shipyards
 topics:
-- independence
+- politics
 - slavery
-- war
+- empire
+- federation
 arc_id: prism-senator
-modern_impact: The Prism Senator's activities highlight cross-superpower political
-  intrigue and her ambiguous position in Imperial politics.
+modern_impact: The report illustrates Loren's complex position within Imperial politics and her connections
+  with rival superpowers, which remain relevant to understanding her later career and the political dynamics
+  surrounding Prism.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -41,6 +38,83 @@ related_uuids:
 - 0d43ffc6-323d-52a2-b50a-99e8b1ad9395
 - 527cd62c-c144-5f7a-a149-a233d9aa7c78
 - f1eec212-43b2-5e3e-b2b2-c44e42af613a
+title_de: Prism-Senatorin nach Achenar vorgeladen
+summary_de: 'Der Imperial Courier von Senatorin Kahina Tijani Loren verließ die Werften von Avalon und
+  traf mit dem Imperial Interdictor Atticus zusammen, wobei das Schiffskonvoi vermutlich nach Achenar
+  unterwegs war. Der Imperial Herald bezeichnete sie als wahre Tochter des Imperiums, während ihre politische
+  Gesinnung unklar blieb: Sie unterstützt offenbar Sklaverei und politische Gewalt, spricht sich jedoch
+  für engere Beziehungen zur Föderation und zur Allianz aus.'
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Der Bericht veranschaulicht Loren komplexe Stellung innerhalb der imperialen Politik
+  und ihre Beziehungen zu rivalisierenden Supermächten, die zum Verständnis ihrer späteren Laufbahn und
+  der politischen Dynamik um Prism weiterhin relevant sind.
+body_de: 'Der Imperial Courier von Senatorin Kahina Tijani Loren wurde in den frühen Morgenstunden Ortszeit
+  dabei beobachtet, wie er die Werften von The Avalon verließ. Er traf mit dem Imperial Interdictor Atticus
+  zusammen, der zuletzt unter dem Kommando von Admiral Brice stand.
+
+
+  Es wird vermutet, dass das Konvoi unterwegs zum Sternensystem Achenar ist.
+
+
+  Laut dem Imperial Herald wird Senatorin Loren „als wahre Tochter des Imperiums geehrt und erhält die
+  Rechte und Pflichten, die ihrem Rang entsprechend angemessen sind“.
+
+
+  Was genau dies bedeutet, ist unklar, selbst für erfahrene Beobachter des Imperiums.
+
+
+  Die politischen Gesinnungen von Senatorin Loren sind noch unklarer. Berichten zufolge spricht sie sich
+  für die Sklaverei aus, nachdem sie mit den Worten zitiert wurde: „Sklaverei ist ein Sicherheitsnetz,
+  sie gewährleistet, dass niemand verhungern oder in Armut geraten kann.“
+
+
+  Sie ist zudem offensichtlich bereit, Gewalt einzusetzen, um ihre Ziele zu erreichen – die Revolutionäre
+  auf ihrer Heimatwelt Prism wurden kurzerhand hingerichtet, nachdem sie wieder an die Macht gelangt war.
+
+
+  Im Gegensatz dazu scheint sie für engere politische Beziehungen zur Föderation und zur Allianz zu sein.
+  Ihre jüngste Reise in das Sol-System war entweder eine sorgfältig inszenierte politische Taktik oder
+  lediglich glücklicher Zufall. So oder so ist ihr positives Ansehen innerhalb der Föderation sicherlich
+  ein Faktor.
+
+
+  Senatorin Loren war während der Rückeroberung von Prism an einer weitreichenden Weltraumschlacht beteiligt,
+  was möglicherweise ihre Ansichten über die Wirksamkeit und Erwünschtheit großer Flottenschlachten beeinflusst
+  haben könnte.'
+entities:
+- name: Kahina Tijani Loren
+  type: person
+  role: Imperial Senator and ruler of Prism
+- name: Imperial Courier
+  type: technology
+  role: Loren's ship
+- name: Avalon shipyards
+  type: station
+  role: Point of departure
+- name: Imperial Interdictor Atticus
+  type: technology
+  role: Warship joining Loren's convoy
+- name: Admiral Brice
+  type: person
+  role: Last known commander of the Atticus
+- name: Achenar
+  type: system
+  role: Believed destination of the convoy
+- name: Imperial Herald
+  type: faction
+  role: Imperial news publication
+- name: Prism
+  type: system
+  role: Loren's home system
+- name: Federation
+  type: faction
+  role: Superpower whose closer ties Loren supports
+- name: Alliance
+  type: faction
+  role: Power whose closer ties Loren supports
+- name: Sol
+  type: system
+  role: Destination of Loren's recent trip
 ---
 
 

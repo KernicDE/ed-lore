@@ -4,25 +4,21 @@ title: Securing the Old Worlds
 slug: securing_the_old_worlds
 date: '3301-05-02'
 source: GitHub
-summary: The Old Worlds have been terrorised by roaming gangs, with the Council of
-  Admirals refusing to intervene in internal security matters. Inspired by independent
-  Pilots Federation members, local business leaders are forming a new coalition to
-  improve conditions. Silver United Solutions is recruiting experienced security professionals
-  to protect Zaonce residents from sector gangs.
-player_impact: Pilots can apply for security work with Silver United Solutions at
-  Ridley Scott station in Zaonce to combat lawlessness in the Old Worlds.
+summary: Roaming criminal gangs have terrorised the Old Worlds while the Council of Admirals refuses to
+  intervene in internal security matters. Local business leaders are sponsoring a new coalition to improve
+  conditions, and Silver United Solutions is recruiting experienced security personnel to protect Zaonce.
+player_impact: Pilots can apply for security work with Silver United Solutions by reporting to Ridley
+  Scott station in Zaonce for assessment.
 persons: []
 groups:
 - Pilots Federation
 - Silver United Solutions
 - Council of Admirals
 locations:
-- Sol
 - Zaonce
-- Ridley Scott
-- Old Worlds
-modern_impact: Demonstrates the vacuum of central authority in the Old Worlds and
-  the rise of private security initiatives.
+modern_impact: The article illustrates the Old Worlds’ weak central authority and the growing role of
+  private security and business-led initiatives, themes that remain relevant to the region’s turbulent
+  history.
 legacy_weight: 2
 significance: medium
 related_uuids:
@@ -36,6 +32,50 @@ related_uuids:
 - 1f1419de-960a-5edc-a938-191c06741b7a
 - 5e09253c-56dc-5373-bf00-fc22ac44243d
 - b53ef110-e391-5d3e-9228-a6c6e28b50eb
+topics:
+- old worlds
+- private security
+- lawlessness
+- recruitment
+title_de: Die Sicherung der Alten Welten
+summary_de: Banden aus psychopathischen Verbrechern und Dieben terrorisieren seit Monaten die Alten Welten,
+  während der Rat der Admirale eine Intervention in inneren Sicherheitsangelegenheiten ablehnt. Örtliche
+  Unternehmensführer unterstützen die Bildung einer neuen Koalition zur Verbesserung der Verhältnisse,
+  und Silver United Solutions wirbt Sicherheitsfachleute an, um Zaonce zu schützen.
+player_impact_de: Piloten können sich für Sicherheitsaufgaben bei Silver United Solutions bewerben, indem
+  sie sich zur Beurteilung ihrer Eignung auf der Ridley Scott in Zaonce melden.
+modern_impact_de: Der Artikel verdeutlicht das Vakuum zentraler Autorität in den Alten Welten und den
+  Aufstieg privater Sicherheitsinitiativen, die für die spätere Entwicklung der Region wichtig sind.
+body_de: "Seit Monaten werden die Alten Welten von umherstreifenden Banden von Psychopathen und Dieben\
+  \ terrorisiert. Die Hilferufe der Bewohner wurden vom Rat der Admirale abgelehnt, der vertritt, dass\
+  \ Angelegenheiten der inneren Sicherheit allein in die Verantwortung der Mitgliedsstaaten fallen. Viele\
+  \ sehen in diesem Anstieg der Gesetzlosigkeit eine Gelegenheit. Piloten beider Seiten des Gesetzes strömen\
+  \ nun in den Sektor, in der Hoffnung, Ruhm und Vermögen zu erlangen. \n\nInspiriert von den jüngsten\
+  \ Veränderungen, die durch unabhängige Mitglieder der Pilotenföderation herbeigeführt wurden, haben\
+  \ sich lokale Unternehmensführer zusammengeschlossen, um die Verhältnisse in den Alten Welten zu verbessern.\
+  \ Sie finanzieren die Bildung einer neuen Koalition, und obwohl das Manifest der Gruppe noch nicht offiziell\
+  \ bekannt gegeben wurde, breitet sich die Unterstützung für die Bewegung bereits aus. \n\nSilver United\
+  \ Solutions, eines der Mitglieder der neuen Koalition, hat angekündigt, derzeit Sicherheitsfachleute\
+  \ mit Erfahrung anzuwerben, um den Bewohnern von Zaonce beim Schutz vor den verschiedenen im Sektor\
+  \ tätigen Banden zu helfen. Interessenten werden gebeten, sich zur Beurteilung ihrer Eignung auf der\
+  \ Ridley Scott in Zaonce zu melden."
+entities:
+- name: Council of Admirals
+  type: faction
+  role: Declines to intervene, regarding internal security as the responsibility of member states
+- name: Pilots Federation
+  type: faction
+  role: Its independent members serve as an inspiration for local business leaders
+- name: Silver United Solutions
+  type: faction
+  role: Member of the new coalition recruiting security professionals for Zaonce
+- name: Zaonce
+  type: system
+  role: System where Silver United Solutions seeks to protect residents from gangs
+- name: Ridley Scott
+  type: station
+  role: Recruitment and assessment location for potential security recruits
+arc_id: old-worlds-coalition
 ---
 
 

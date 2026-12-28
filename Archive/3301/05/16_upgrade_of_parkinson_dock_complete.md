@@ -4,14 +4,12 @@ title: Upgrade of Parkinson Dock Complete
 slug: upgrade_of_parkinson_dock_complete
 date: '3301-05-16'
 source: GitHub
-summary: Parkinson Dock in Eotienses completed a major upgrade after two weeks of
-  construction by 70,000 engineers. 2,267 commanders delivered over 8.2 million tonnes
-  of industrial materials. The station now houses advanced factories and serves as
-  a dedicated research and development hub for new military technologies. Top contributors
-  honoured include Viscount Plo Koon, Baron Coiling Dragon, Earl Prawnetto, Earl Morton
-  and Baron Kosmetas.
-player_impact: Pilots who contributed industrial materials to Parkinson Dock helped
-  complete the upgrade. The station now offers R&D for military technologies.
+summary: Parkinson Dock in Eotienses completed a major upgrade after two weeks of construction involving
+  nearly 70,000 engineers. 2,267 commanders delivered 8,274,504 tonnes of industrial materials, enabling
+  the station to become a research and development hub for new military technologies. The Eotienses Citizens’
+  Forum honoured five prominent contributors.
+player_impact: Pilots could transport industrial materials to Parkinson Dock to support the construction
+  effort and be recognised among the top contributors.
 persons:
 - Viscount Plo Koon
 - Baron Coiling Dragon
@@ -22,13 +20,12 @@ groups:
 - Eotienses Citizens' Forum
 locations:
 - Eotienses
-- Parkinson Dock
 topics:
 - construction
 - research
 - trade
-modern_impact: Major infrastructure upgrade demonstrating the scale of player-driven
-  construction projects in power-controlled systems.
+modern_impact: An early example of large-scale player-driven station development tied to Imperial power
+  politics and Senator Patreus’s economic agenda.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -37,6 +34,58 @@ related_uuids:
 - 73403814-e17a-5ab1-b81a-146d763d584c
 - 876e7bf2-06e6-5635-bd66-4a3deef5ca05
 - 28320f68-9109-532f-8151-4aa77b6df54f
+title_de: Modernisierung des Parkinson Dock abgeschlossen
+summary_de: Das Parkinson Dock in Eotienses wurde nach zweiwöchiger Bauzeit mit nahezu 70.000 Ingenieuren
+  umfassend modernisiert. 2.267 Kommandanten lieferten 8.274.504 Tonnen Industriematerial, wodurch die
+  Station zu einem Forschungs- und Entwicklungszentrum für neue Militärtechnologien werden konnte. Das
+  Bürgerforum von Eotienses würdigte fünf besonders herausragende Beteiligte.
+player_impact_de: Piloten konnten Industriematerial zum Parkinson Dock transportieren und so zur Fertigstellung
+  des Bauvorhabens beitragen; besonders verdiente Beteiligte wurden öffentlich geehrt.
+modern_impact_de: Ein frühes Beispiel für groß angelegte, von Spielern vorangetriebene Stationsentwicklung
+  im Zusammenhang mit imperialer Machtpolitik und Senator Patreus’ wirtschaftlicher Agenda.
+body_de: 'Nach zwei Wochen hektischer Bauarbeiten, bei denen nahezu 70.000 Ingenieure rund um die Uhr
+  arbeiteten, um das Projekt rechtzeitig fertigzustellen, beherbergt das Parkinson Dock nun einige der
+  fortschrittlichsten Fabriken im gesamten Imperium.
+
+
+  Die Modernisierung wurde im Rahmen von Senator Patreus’ Plan abgeschlossen, die wirtschaftlichen Möglichkeiten
+  für die Bewohner seines Heimatsystems zu vergrößern. 2.267 Kommandanten halfen beim Transport von insgesamt
+  8.274.504 Tonnen Industriematerialien zum Parkinson Dock, die sämtlich während der Bauarbeiten sinnvoll
+  eingesetzt wurden.
+
+
+  Das Bürgerforum von Eotienses möchte insbesondere Viscount Plo Koon, Baron Coiling Dragon, Earl Prawnetto,
+  Earl Morton und Baron Kosmetas für ihre Unterstützung bei der Umbau des Parkinson Dock in Vorbereitung
+  auf seine neue Rolle als Forschungs- und Entwicklungszentrum für neue Militärtechnologien ehren.'
+entities:
+- name: Parkinson Dock
+  type: station
+  role: Upgraded station and new military technology research hub
+- name: Eotienses
+  type: system
+  role: Home system of Senator Patreus where the upgrade took place
+- name: Patreus
+  type: person
+  role: Imperial senator behind the economic development initiative
+- name: Eotienses Citizens’ Forum
+  type: faction
+  role: Local body honouring leading contributors
+- name: Viscount Plo Koon
+  type: person
+  role: Honoured contributor
+- name: Baron Coiling Dragon
+  type: person
+  role: Honoured contributor
+- name: Earl Prawnetto
+  type: person
+  role: Honoured contributor
+- name: Earl Morton
+  type: person
+  role: Honoured contributor
+- name: Baron Kosmetas
+  type: person
+  role: Honoured contributor
+arc_id: null
 ---
 
 

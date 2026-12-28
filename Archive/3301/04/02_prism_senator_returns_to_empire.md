@@ -4,29 +4,26 @@ title: Prism Senator Returns to Empire
 slug: prism_senator_returns_to_empire
 date: '3301-04-02'
 source: GitHub
-summary: Senator Kahina Tijani Loren completed her tour of the Sol system and returned
-  to the Empire, accompanied by a large flotilla to the boundary of Federation influence
-  where she rendezvoused with the Imperial Interdictor Lucius. When asked about her
-  trip by the Sol Herald, she called it 'most enlightening' and joked about Federation
-  protocols. When asked if Mars High docking officials were friends or rivals, she
-  replied 'Neither'.
-player_impact: None directly; Loren's Federation tour concludes with her return to
-  Imperial space under naval escort.
+summary: Senator Kahina Tijani Loren returned to the Empire after completing her tour of the Sol system
+  and meeting senior Federation officials. A large flotilla escorted her to the boundary of Federation
+  influence, where she met the Imperial Interdictor Lucius. Asked about her visit and her relationship
+  with Mars High docking officials, she made characteristically sarcastic remarks.
+player_impact: Not specifically mentioned
 persons:
 - Kahina Tijani Loren
 groups:
 - Sol Herald
 locations:
 - Sol
-- Mars
-- Prism
 technologies:
 - Imperial Interdictor Lucius
 topics:
 - diplomacy
+- politics
+- imperial-politics
 arc_id: prism-senator
-modern_impact: The Prism Senator's activities highlight cross-superpower political
-  intrigue.
+modern_impact: The article documents Kahina Loren's early diplomatic prominence and the political tensions
+  surrounding her tours, which later became significant for Imperial succession and her conspiracy theories.
 legacy_weight: 2
 significance: medium
 related_uuids:
@@ -36,6 +33,55 @@ related_uuids:
 - ebe4961e-cee1-5175-8dfe-3a8fb966f6d3
 - a8bb509b-31ad-5327-8f8e-21b531565fb8
 - 4eb3bf1e-8e20-5f9b-bbf0-97375ff44cce
+title_de: Prism-Senatorin kehrt ins Imperium zurück
+summary_de: Senatorin Kahina Tijani Loren kehrte nach Abschluss ihrer Reise durch das Sol-System und nach
+  Treffen mit hochrangigen Föderationsvertretern ins Imperium zurück. Eine große Flotte begleitete sie
+  bis zur Grenze des föderativen Einflussgebiets, wo sie das imperiale Interdictor-Schiff Lucius traf.
+  Auf Fragen zu ihrer Reise und zu den Dockpersonalen von Mars High gab sie spöttische Antworten.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Artikel dokumentiert Kahina Lorens frühe diplomatische Bedeutung und die politischen
+  Spannungen im Umfeld ihrer Reisen, die später für die imperiale Nachfolge und ihre Verschwörungstheorien
+  von Bedeutung wurden.
+body_de: 'Nach Abschluss ihrer Reise durch das Sol-System und nach Treffen mit mehreren hochrangigen Vertretern
+  der Föderation ist Senatorin Kahina Tijani Loren ins Imperium zurückgekehrt.
+
+
+  Wie erwartet begleitete eine große Flotte von Schiffen Lady Kahina bis zur Grenze des föderativen Einflussgebiets,
+  wo sie mit dem imperialen Interdictor-Schiff Lucius zusammentraf.
+
+
+  Der Sol Herald fragte Lady Kahina, was sie von ihrer ersten Reise nach Sol gehalten habe. Sie soll geantwortet
+  haben, sie habe sie als „äußerst aufschlussreich“ empfunden, und wollte allen danken, die ihr geholfen
+  hatten, „die teuflisch komplizierten Protokolle der Föderation zu durchqueren“.
+
+
+  Daraufhin wurde Lady Kahina gefragt: „Betrachten Sie die Dockbeamten auf Mars High als Freunde oder
+  als Rivalen?“
+
+
+  Ihre Antwort wurde im Breitbandfunk mit Gelächter aufgenommen: „Oh, das ist einfach. Keins von beidem.“
+
+
+  Vertreter von Mars High waren für eine Stellungnahme nicht erreichbar.'
+entities:
+- name: Kahina Tijani Loren
+  type: person
+  role: Imperial senator returning from a tour of Sol
+- name: Empire
+  type: faction
+  role: Interstellar superpower to which Loren returns
+- name: Federation
+  type: faction
+  role: Superpower whose officials Loren met during her tour
+- name: Imperial Interdictor Lucius
+  type: technology
+  role: Imperial vessel at which Loren rendezvoused
+- name: Mars High
+  type: station
+  role: Station whose docking officials are referenced in an interview
+- name: Sol Herald
+  type: faction
+  role: News organisation conducting the interview
 ---
 
 

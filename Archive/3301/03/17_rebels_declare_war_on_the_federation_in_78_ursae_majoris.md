@@ -4,13 +4,12 @@ title: Rebels Declare War on the Federation in 78 Ursae Majoris
 slug: rebels_declare_war_on_the_federation_in_78_ursae_majoris
 date: '3301-03-17'
 source: GitHub
-summary: The system of 78 Ursae Majoris, home to over 10 billion people, erupted into
-  civil war hours after news broke that it planned to secede from the Federation.
-  Local farmer Gryph Jones criticised both the revolutionaries and the Federal government,
-  suggesting the Federation's focus on distant conflicts like Lugh and Onionhead had
-  left frontier systems like his neglected.
-player_impact: Pilots may encounter conflict in 78 Ursae Majoris as rebels and Federal
-  forces clash over secession.
+summary: The system of 78 Ursae Majoris, home to over ten billion people, erupted into civil war hours
+  after its planned secession from the Federation became known. Local farmer Gryph Jones condemned both
+  the rebels and the local Federal government, arguing that Federal preoccupation with conflicts such
+  as Lugh and Onionhead had left frontier systems neglected.
+player_impact: Independent pilots may encounter active conflict zones in 78 Ursae Majoris where rebel
+  and Federal forces are fighting.
 persons:
 - Gryph Jones
 groups: []
@@ -18,17 +17,52 @@ locations:
 - 78 Ursae Majoris
 - Lugh
 topics:
-- independence
-- war
-arc_id: lugh-independence
-modern_impact: The 78 Ursae Majoris rebellion demonstrated how Federal preoccupation
-  with distant wars like Lugh created instability closer to home.
+- civil war
+- secession
+- federation
+- local politics
+arc_id: null
+modern_impact: The rebellion illustrates how Federal engagement in distant conflicts such as Lugh could
+  contribute to political instability on neglected frontiers.
 legacy_weight: 3
 significance: medium
 related_uuids:
 - 911e0972-8e10-51d0-a255-27cb917cae8a
 - cbe7af14-8ee3-51ad-af51-8732af579af9
 - dd174227-c27d-5a6e-a0d6-55aa0614bc98
+title_de: Rebellen erklären der Föderation in 78 Ursae Majoris den Krieg
+summary_de: Das System 78 Ursae Majoris mit über zehn Milliarden Einwohnern ist nur Stunden nach Bekanntwerden
+  seines geplanten Austritts aus der Föderation in einen Bürgerkrieg gestürzt. Der einheimische Landwirt
+  Gryph Jones verurteilte sowohl die Rebellen als auch die lokale Föderationsregierung und warf der Föderation
+  vor, durch Konflikte wie Lugh und Onionhead Grenzsysteme wie das seine zu vernachlässigen.
+player_impact_de: Unabhängige Piloten könnten in 78 Ursae Majoris auf aktive Konfliktgebiete treffen,
+  in denen Rebellen und Streitkräfte der Föderation gegeneinander kämpfen.
+modern_impact_de: Die Rebellion von 78 Ursae Majoris veranschaulicht, wie die Beschäftigung der Föderation
+  mit entfernten Konflikten wie Lugh die politische Instabilität in vernachlässigten Grenzregionen begünstigen
+  konnte.
+body_de: "Das System 78 Ursae Majoris mit über zehn Milliarden Einwohnern ist heute in einen Bürgerkrieg\
+  \ ausgebrochen. Der Konflikt begann nur Stunden nach der Nachricht, dass das Grenzsystem beabsichtige,\
+  \ seinen Austritt aus der Föderation anzukündigen. \n\nWir sprachen mit dem einheimischen Bewohner und\
+  \ Landwirt Gryph Jones, der heute Morgen aufgewacht und festgestellt ist, dass er nun nahe einem der\
+  \ heftigsten Konfliktherde lebt. Dazu sagte er: \n\n„Pah! Die Föderation! Ich sage nicht, dass ich diesen\
+  \ Krieg unterstütze, die Revolutionäre sind Monster und Verbrecher, aber die Unfähigkeit der lokalen\
+  \ Föderationsregierung, die Dinge unter Kontrolle zu halten, ist genau der Grund, warum diese Leute\
+  \ hier so unbeliebt sind! Die Feds sind zu beschäftigt damit, mit den Lughnatics und Onionheads eine\
+  \ halbe Galaxie entfernt herumzuspielen, um sich auf Orte wie diesen zu konzentrieren – vielleicht bringen\
+  \ sich beide Seiten gegenseitig um, und ich kann nicht umhin zu denken, dass wir davon besser gingen.“"
+entities:
+- name: 78 Ursae Majoris
+  type: system
+  role: Frontier system affected by civil war over secession
+- name: Gryph Jones
+  type: person
+  role: Local farmer interviewed about the conflict
+- name: Federation
+  type: faction
+  role: Superpower from which the system intends to secede
+- name: Lugh
+  type: system
+  role: Site of a distant Federal conflict referenced by Gryph Jones
 ---
 
 

@@ -4,14 +4,12 @@ title: Torval Handles the Help in Synteini
 slug: torval_handles_the_help_in_synteini
 date: '3301-03-05'
 source: GitHub
-summary: Senator Zemina Torval's corporations continued importing unregulated slaves
-  into sanctioned training centres in Synteini despite questionable legal status.
-  The Senate has not addressed the issue at official quorum. Political commentators
-  suggest the lack of opposition signals Chancellor Blaine's waning power, though
-  sources close to Blaine claim he is simply too busy to deal with Torval's attempts
-  to exploit the Emperor's condition.
-player_impact: None directly; Torval's slave import operations continue unchecked,
-  reinforcing her position as a major pro-slavery power in the Empire.
+summary: Corporations controlled by Senator Zemina Torval continued importing unregulated slaves into
+  Imperially sanctioned training centres in Synteini, despite the questionable legality of the operations.
+  The Senate declined to address the matter in official quorum. Commentators interpreted this as evidence
+  of Chancellor Blaine’s waning influence, while sources close to him cited his other priorities and dismissed
+  Torval’s actions as attempts to exploit the Emperor’s condition.
+player_impact: Not specifically mentioned
 persons:
 - Zemina Torval
 - Chancellor Blaine
@@ -21,9 +19,10 @@ locations:
 topics:
 - slavery
 - succession
-- corporate expansion
-modern_impact: Torval's unchecked slave import operations demonstrated the power vacuum
-  in the Senate as the Emperor's health declined.
+- senate politics
+modern_impact: The article illustrates the political paralysis surrounding succession and Torval’s pro-slavery
+  interests during the Emperor’s illness, foreshadowing the conflicts over Imperial leadership and slavery
+  that followed.
 legacy_weight: 2
 significance: medium
 related_uuids:
@@ -34,6 +33,44 @@ related_uuids:
 - a5189f53-e5af-5297-aea2-94c08cbfceda
 - fae881d7-b41d-5b1b-a592-f87e4cf001a2
 - 90512af7-7a4e-59df-a5ec-1bd93e9fae34
+title_de: Torval und die Hilfskräfte in Synteini
+summary_de: Von Senatorin Zemina Torval kontrollierte Unternehmen importierten weiterhin unregulierte
+  Sklaven in kaiserlich sanktionierte Ausbildungsstätten in Synteini, obwohl die Rechtmäßigkeit dieser
+  Operationen fragwürdig war. Der Senat lehnte eine Behandlung der Angelegenheit im ordentlichen Quorum
+  ab. Kommentatoren sahen darin ein Zeichen für Kanzler Blaines schwindenden Einfluss, während seiner
+  Nähe stehende Quellen auf seine anderen Aufgaben verwiesen und Torvals Vorgehen als Ausnutzung des Zustands
+  der Kaiserin abtaten.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Artikel verdeutlicht die politische Blockade rund um die Nachfolgefrage und Torvals
+  Sklavenhalter-Interessen während der Krankheit der Kaiserin und weist auf die späteren Konflikte über
+  die imperiale Führung und die Sklaverei voraus.
+body_de: 'Unternehmen, die unter der Leitung von Senatorin Zemina Torval handeln, sorgten diese Woche
+  im gesamten Imperium für Aufsehen, da weiterhin Lieferungen unregulierter Sklaven in kaiserlich sanktionierte
+  Sklavenausbildungszentren in Synteini strömten.
+
+
+  Trotz der fragwürdigen rechtlichen Natur der Importoperationen der Senatorin hat der Senat bisher beschlossen,
+  die Angelegenheit in keinem ordentlich einberufenen Quorum zu behandeln.
+
+
+  Einige politische Kommentatoren meinten, das Ausbleiben von Widerspruch sei ein deutliches Zeichen für
+  die schwindende Macht des Kanzlers im Senat. Quellen, die dem Kanzler nahestehen, erklärten jedoch:
+  „Kanzler Blaine ist schlicht zu sehr beschäftigt, um sich mit Zeminas offen gesagt erbärmlichen Versuchen
+  zu befassen, den gegenwärtigen Zustand der Kaiserin auszunutzen.“'
+entities:
+- name: Zemina Torval
+  type: person
+  role: Imperial senator directing the slave-import corporations
+- name: Chancellor Blaine
+  type: person
+  role: Imperial chancellor facing criticism over his limited response
+- name: Synteini
+  type: system
+  role: Location of the Imperially sanctioned slave training centres
+- name: Imperial Senate
+  type: faction
+  role: Legislative body that declined to address the imports in quorum
+arc_id: imperial-succession
 ---
 
 

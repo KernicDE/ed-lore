@@ -4,13 +4,11 @@ title: Federal Congress Prepares for Vote
 slug: federal_congress_prepares_for_vote
 date: '3301-06-01'
 source: GitHub
-summary: Members of Congress gathered on Mars for Shadow President Zachary Hudson's
-  Vote of No Confidence against the Liberal Administration. Hudson cited the loss
-  of dozens of member states to the Alliance, rising crime rates, and a weakened Federal
-  Navy as failures of Halsey's presidency. With President Halsey disappeared, Congress
-  could elect Acting President Felicia Winters instead. Despite Winters' popularity,
-  pundits believed Hudson would carry the day.
-player_impact: None
+summary: Members of Congress gathered on Mars for Shadow President Zachary Hudson's Vote of No Confidence
+  against the Liberal administration, which he blames for losing member states to the Alliance, rising
+  crime and a weakened Federal Navy. With President Halsey missing, Congress could instead elect Acting
+  President Felicia Winters, although pundits expected Hudson to prevail.
+player_impact: Not specifically mentioned
 persons:
 - Zachary Hudson
 - Jasmina Halsey
@@ -22,12 +20,15 @@ groups:
 - Liberal Party
 locations:
 - Mars
-- Sol
 topics:
 - politics
+- federation
+- hudson
+- winters
 arc_id: federal-politics
-modern_impact: Vote of No Confidence sets the stage for a dramatic shift in Federal
-  leadership, with Hudson poised to seize the presidency.
+modern_impact: The vote helped set the stage for Felicia Winters to assume the Federal presidency after
+  Hudson's attempt to remove Halsey's administration failed, shaping Federal politics and Winters's subsequent
+  tenure.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -47,6 +48,56 @@ related_uuids:
 - 7999f4d6-46e6-5745-8282-155fa49b2ae4
 - f6889b8d-23e3-51bf-bd46-7c4a8414b829
 - 00be4816-785d-537c-9e05-ba4677220927
+title_de: Der Kongress der Föderation bereitet sich auf die Abstimmung vor
+summary_de: Mitglieder des Kongresses versammelten sich auf dem Mars für den Misstrauensantrag, den Schattenpräsident
+  Zachary Hudson gegen die liberale Regierung einbrachte. Hudson führte den Verlust dutzender Mitgliedsstaaten
+  an die Allianz, steigende Kriminalität und eine geschwächte Federal Navy als Misserfolge von Halseys
+  Präsidentschaft an. Da Präsidentin Halsey verschwunden ist, könnte der Kongress stattdessen die amtierende
+  Präsidentin Felicia Winters wählen. Trotz Winters' Beliebtheit gingen Publizisten davon aus, dass Hudson
+  obsiegen würde.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Die Abstimmung legte den Grundstein für Felicia Winters' spätere Präsidentschaft der
+  Föderation, nachdem Hudsons Versuch gescheitert war, Halseys Regierung zu stürzen.
+body_de: 'Mitglieder des Kongresses aus der gesamten Föderation haben sich heute auf dem Mars eingefunden,
+  um dem Aufruf von Schattenpräsident Hudson zu einem Misstrauensantrag gegen die derzeitige Regierung
+  Folge zu leisten.
+
+
+  Seit Monaten führt der Schattenpräsident eine intensive Lobbykampagne gegen Präsidentin Halsey und ihre
+  Regierung. Er führt den Verlust dutzender Mitgliedsstaaten an die Allianz, einen starken Anstieg der
+  Kriminalitätsraten und eine entkräftete Federal Navy als einige der verheerendsten Folgen von Jasmins
+  Amtszeit an.
+
+
+  Da Präsidentin Halsey nun jedoch keine Rolle mehr zu spielen scheint, könnte der Kongress entscheiden,
+  amtierende Präsidentin Winters anstelle von Jasmina das Präsidentenamt übernehmen zu lassen. Felicia
+  Winters war im Kongress schon immer sehr beliebt, sogar schon bevor sie das Amt der Außenministerin
+  übernahm. Nachdem sie nun amtierende Präsidentin geworden ist, besteht die Möglichkeit, dass ihre Kollegen
+  sich dafür entscheiden herauszufinden, welche Art von Anführerin Felicia sein wird.
+
+
+  Den Mitgliedern des Kongresses wird es erlaubt sein, ihre Stimme innerhalb der nächsten 12 Stunden zu
+  jeder Zeit abzugeben. Intensive Last-Minute-Lobbyaktionen beider Seiten sind zu erwarten, obwohl Publizisten
+  davon ausgehen, dass Schattenpräsident Zachary Hudson den Tag nahezu sicher für sich entscheiden wird.'
+entities:
+- name: Zachary Hudson
+  type: person
+  role: Shadow President leading the Vote of No Confidence
+- name: Jasmina Halsey
+  type: person
+  role: Missing President whose administration faces the no-confidence vote
+- name: Felicia Winters
+  type: person
+  role: Acting President and potential successor to Halsey
+- name: Federation
+  type: faction
+  role: Superpower whose Congress votes on the administration
+- name: Alliance
+  type: faction
+  role: Alleged beneficiary of lost Federal member states
+- name: Federal Navy
+  type: faction
+  role: Federal military force described as weakened
 ---
 
 

@@ -4,15 +4,14 @@ title: Silver Allied Network Implicated in Attack on Emperor!
 slug: silver_allied_network_implicated_in_attack_on_emperor
 date: '3301-04-20'
 source: GitHub
-summary: Princess Arissa's fleet disrupted criminal operations in Nehet and Mictlan,
-  uncovering evidence that led to LTT 9810. There, investigators found a rogue division
-  of the LTT 9810 Silver Allied Network had been providing financial consultancy to
-  Imperial crime families. Senator Torval and SAN's board denied knowledge and opened
-  their records to Arissa's investigators, who are tracing payments believed to lead
-  back to the attack's organisers. Arissa requested her fleet remain near Achenar
-  for the next phase.
-player_impact: Pilots in Arissa's fleet should remain near Achenar for the next stage
-  of the investigation into the Emperor's assassination attempt.
+summary: Princess Arissa's fleet disrupted criminal operations in Nehet and Mictlan, uncovering evidence
+  that led to LTT 9810. There, investigators found a rogue division of the LTT 9810 Silver Allied Network
+  had been providing financial consultancy to Imperial crime families. Senator Torval and SAN's board
+  denied knowledge and opened their records to Arissa's investigators, who are tracing payments believed
+  to lead back to the attack's organisers. Arissa requested her fleet remain near Achenar for the next
+  phase.
+player_impact: Pilots in Arissa's fleet should remain near Achenar for the next stage of the investigation
+  into the Emperor's assassination attempt.
 persons:
 - Arissa Lavigny-Duval
 - Zemina Torval
@@ -20,16 +19,17 @@ persons:
 groups:
 - Silver Allied Network
 locations:
-- Achenar
 - Nehet
 - Mictlan
 - LTT 9810
+- Achenar
 topics:
 - crime
 - investigation
 - succession
-modern_impact: The Silver Allied Network's implication revealed the financial infrastructure
-  behind the assassination plot, linking corporate crime to political violence.
+- imperial-politics
+modern_impact: The Silver Allied Network's implication revealed the financial infrastructure behind the
+  assassination plot, linking corporate crime to political violence.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -41,6 +41,71 @@ related_uuids:
 - d5e1a76d-3d6c-59ee-a04a-a341848d81bd
 - 7cd9f984-fa18-5712-9bc4-cd7321937486
 - 5ed57cf0-8965-579c-9d6c-4a90cbf23630
+title_de: Silver Allied Network im Verdacht eines Anschlags auf die Kaiserin!
+summary_de: Prinzessin Arissas Flotte zerschlug kriminelle Operationen in Nehet und Mictlan und deckte
+  Beweise auf, die nach LTT 9810 führten. Dort fanden die Ermittler heraus, dass eine abtrünnige Abteilung
+  der LTT 9810 Silver Allied Network kaiserlichen Verbrecherfamilien Finanzberatung erbracht hatte. Senatorin
+  Torval und der Vorstand der SAN bestritten jegliches Wissen und öffneten ihre Unterlagen für Arissas
+  Ermittler, die Zahlungen verfolgen, die vermutlich zu den Organisatoren des Anschlags führen. Arissa
+  bat ihre Flotte, sich in der Nähe von Achenar aufzuhalten, um die nächste Phase vorzubereiten.
+player_impact_de: Piloten in Arissas Flotte sollten sich in der Nähe von Achenar aufhalten, um an der
+  nächsten Phase der Untersuchung des Anschlags auf den Kaiser teilzunehmen.
+modern_impact_de: Die Verstrickung des Silver Allied Network legte die finanziellen Strukturen hinter
+  dem Attentatskomplott offen und verband gewerbliche Kriminalität mit politischer Gewalt.
+body_de: 'Tausende kaiserliche Kopfgeldjäger folgten im Verlauf der vergangenen Woche dem Aufruf von Prinzessin
+  Arissa und schlossen sich ihr auf der Jagd nach der Identität der Verschwörung an, die hinter dem feigen
+  Anschlag auf den dahinsiechenden Kaiser steht.
+
+
+  Auf den Rat mehrerer vertrauenswürdiger Mitglieder des kaiserlichen Hofes begann die Prinzessin damit,
+  mehrere groß angelegte kriminelle Operationen in Nehet und Mictlan zu zerschlagen. Hunderte der Prinzessin
+  treue imperiale Kommandanten fielen mit überwältigender Macht in die Systeme ein. Die Wut dieser provisorischen
+  Flotte zertrümmerte die lokalen Banden, und innerhalb von 24 Stunden war der Kampf vorbei.
+
+
+  Informationen, die während des Schlags gegen Mictlan aufgedeckt wurden, führten die Ermittler nach LTT
+  9810, einem System unter dem Schutz von Senator Zemina Torval. Dort wurde deutlich, dass eine abtrünnige
+  Abteilung der LTT 9810 Silver Allied Network als Finanzberatungsdienst für einige der erfolgreichsten
+  kaiserlichen Verbrecherfamilien tätig gewesen war.
+
+
+  Senatorin Torval hat zusammen mit dem Vorstand der SAN jedes Wissen über die Tätigkeit der abtrünnigen
+  Abteilung bestritten. Inzwischen haben sie ihre Unterlagen für die Ermittler von Prinzessin Arissa geöffnet,
+  die derzeit mit Hochdruck daran arbeiten, eine Reihe von Zahlungen zurückzuverfolgen, die ihrer Überzeugung
+  nach zu der Verschwörung zurückführen könnten, die für den Anschlag verantwortlich ist.
+
+
+  Die Prinzessin hat die Mitglieder ihrer Flotte gebeten, sich in der Nähe von Achenar aufzuhalten. Sobald
+  neue Informationen vorliegen, wird die nächste Phase der Untersuchung beginnen.'
+entities:
+- name: Prinzessin Arissa
+  type: person
+  role: Prinzessin und Leiterin der Jagd auf das Komplott hinter dem Anschlag auf den Kaiser
+- name: Senatorin Zemina Torval
+  type: person
+  role: Senatorin, unter deren Schutz LTT 9810 steht
+- name: Silver Allied Network
+  type: faction
+  role: Unternehmen, dessen abtrünnige Abteilung Finanzberatungsdienste für kriminelle Familien erbracht
+    haben soll
+- name: LTT 9810 Silver Allied Network
+  type: faction
+  role: Örtliche Einheit des Silver Allied Network in LTT 9810, in deren Umfeld die untersuchte Abteilung
+    tätig war
+- name: Nehet
+  type: system
+  role: System, in dem Arissas Flotte kriminelle Operationen zerschlug
+- name: Mictlan
+  type: system
+  role: System, dessen Angriff die Ermittler nach LTT 9810 führte
+- name: LTT 9810
+  type: system
+  role: System unter dem Schutz von Senator Torval und Schauplatz der Ermittlungen gegen die Silver Allied
+    Network
+- name: Achenar
+  type: system
+  role: System, in dessen Nähe Arissa ihre Flotte für die nächste Untersuchungsphase halten soll
+arc_id: imperial-succession
 ---
 
 

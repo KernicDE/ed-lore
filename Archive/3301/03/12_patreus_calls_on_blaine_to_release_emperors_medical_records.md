@@ -4,13 +4,10 @@ title: Patreus Calls on Blaine to Release Emperor's Medical Records
 slug: patreus_calls_on_blaine_to_release_emperors_medical_records
 date: '3301-03-12'
 source: GitHub
-summary: Senator Denton Patreus called on Chancellor Blaine to provide the Senate
-  with full access to Emperor Hengist Duval's medical records. Patreus argued the
-  situation was untenable after months without signs of recovery, stating that if
-  the Emperor truly is improving, the records should be released to prove it. Otherwise,
-  the Senate needs to establish what must be done to secure the Empire's future.
-player_impact: None directly; Patreus's demand for medical transparency intensified
-  pressure around the Imperial succession question.
+summary: Senator Denton Patreus called on Chancellor Blaine to grant the Senate full access to Emperor
+  Hengist Duval’s medical records, arguing that months without signs of recovery made the situation untenable.
+  He demanded either proof of the Emperor’s improvement or action to secure the Empire’s future.
+player_impact: Not specifically mentioned
 persons:
 - Denton Patreus
 - Chancellor Blaine
@@ -20,8 +17,10 @@ groups:
 locations: []
 topics:
 - succession
-modern_impact: Patreus's public challenge to Blaine over the Emperor's health accelerated
-  the succession crisis and exposed divisions within the Imperial establishment.
+- imperial-politics
+- emperor-health
+modern_impact: The demand illustrates how Patreus and other senators pressed the Imperial establishment
+  over Hengist Duval’s incapacity, intensifying the succession crisis that shaped later Imperial conflicts.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -32,6 +31,41 @@ related_uuids:
 - fae881d7-b41d-5b1b-a592-f87e4cf001a2
 - f3ba192b-6f75-5d04-a593-389508cccb8e
 - 8471c705-e4f5-592e-9b9e-61db275731ea
+title_de: Patreus fordert von Blaine die Herausgabe der Krankenakten des Kaisers
+summary_de: Senator Denton Patreus forderte Kanzler Blaine auf, dem Senat vollständigen Zugang zu den
+  Krankenakten von Kaiser Hengist Duval zu gewähren. Da der Kaiser seit Monaten keine Anzeichen einer
+  Besserung zeige, bezeichnete Patreus die Lage als unhaltbar und verlangte entweder einen Beweis für
+  dessen Genesung oder Schritte zur Sicherung der Zukunft des Imperiums.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Die Forderung verdeutlicht, wie Patreus und andere Senatoren das kaiserliche Machtgefüge
+  wegen der Handlungsunfähigkeit Hengist Duvals unter Druck setzten. Sie verschärfte die Thronfolgekrise,
+  die spätere kaiserliche Konflikte maßgeblich prägte.
+body_de: 'In einer heute zuvor an den kaiserlichen Senat gerichteten Ansprache hat Senator Denton Patreus
+  Kanzler Blaine aufgefordert, dem Senat vollständigen Zugang zu den Krankenakten des kranken Kaisers
+  zu gewähren.
+
+
+  „Die derzeitige Situation ist unhaltbar“, sagte der Senator. „Wie lange sollen wir einfach akzeptieren,
+  dass Kaiser Hengist auf dem Weg der Besserung ist? Es ist nun seit Monaten so, und es gibt keinerlei
+  Anzeichen dafür, dass der Kaiser sich irgendwie erholt. Im Interesse des gesamten Imperiums müssen wir
+  wissen, ob Kaiser Hengist jemals in der Lage sein wird, den Thron wieder zu besteigen. Wenn es Kaiser
+  Hengist wirklich besser geht, sollte Kanzler Blaine die Krankenakten des Kaisers veröffentlichen, um
+  dem Senat zu zeigen, dass es keinen Grund zur Sorge gibt. Falls nicht, müssen wir festlegen, was getan
+  werden muss, um die Zukunft unserer Bürger zu sichern.“'
+entities:
+- name: Denton Patreus
+  type: person
+  role: Senator demanding access to the Emperor’s medical records
+- name: Chancellor Blaine
+  type: person
+  role: Chancellor urged to release the medical records
+- name: Hengist Duval
+  type: person
+  role: Ailing Emperor whose recovery is in question
+- name: Imperial Senate
+  type: faction
+  role: Body addressed by Patreus and requested to receive the records
+arc_id: imperial-succession
 ---
 
 

@@ -18,11 +18,11 @@ description: The mystery of Unknown Artefacts—later identified as Thargoid sen
 summary: The mystery of Unknown Artefacts—later identified as Thargoid probes—that caused equipment malfunctions
   and hinted at alien presence before open contact.
 status: Identified
-outcome: Unknown Artefacts are recognised as Thargoid probes and regarded as harbingers of the Thargoids’
-  return; meta-alloys remedy the station malfunctions they cause. Ishmael Palin has retired from active
-  research, ending his research appeal, and the Firefly Fandango theory has been disproven. Canonn continues
-  related investigations. Ancient ruins and the Martian relic expanded archaeological research but are
-  unrelated to the probes’ Thargoid origin. A research breakthrough was reported on 10 July 3301.
+outcome: Unknown Artefacts are recognised as Thargoid probes and harbingers of the Thargoids’ return.
+  Meta-alloys remedy the station malfunctions they cause. Ishmael Palin’s research appeal ended with his
+  retirement from active research, and the Firefly Fandango theory was disproven. Canonn continues related
+  investigations. Ancient ruins and the Martian relic expanded archaeological research but are unrelated
+  to the probes’ Thargoid origin. A research breakthrough was reported on 10 July 3301.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
@@ -96,13 +96,20 @@ phases:
 - Federal Research Programme Terminated (3301-09-20)
 - Research into Strange Objects Begins (3301-09-13)
 - Breakthrough in Artefact Research (3301-07-10)
-article_count: 72
-outcome_de: Unknown Artefacts gelten als Thargoid-Sonden und als Vorboten der Rückkehr der Thargoiden;
-  Meta-Legierungen beheben die von ihnen verursachten Stationsstörungen. Ishmael Palin hat seine Forschungsarbeit
-  eingestellt und sich vom aktiven Forschungsbetrieb zurückgezogen; die Firefly-Fandango-Theorie wurde
-  widerlegt. Canonn setzt die entsprechenden Untersuchungen fort. Die alten Ruinen und die Marsreliquie
-  erweiterten die archäologische Forschung, stehen jedoch in keinem Zusammenhang mit dem thargoidischen
-  Ursprung der Sonden. Am 10. Juli 3301 wurde ein Forschungsdurchbruch gemeldet.
+- The Truth is Out There (3301-05-28)
+- Extraordinary Transmission Contesting Dr Arcanonn (3301-05-23)
+- Anti Federation Terrorists Linked to Artefact Research (3301-05-20)
+- Soontill Relics Test Results Queried (3301-05-18)
+- Federation Accused of Cover up (3301-05-17)
+- Arcanonn Challenges Halsey (3301-05-07)
+- Scientists Baffled by Mysterious Artefacts (3301-05-04)
+article_count: 76
+outcome_de: Die als „Unknown Artefacts“ bekannten Objekte gelten als Thargoiden-Sonden und Vorboten der
+  Rückkehr der Thargoiden. Meta-Legierungen beseitigen die von ihnen verursachten Stationsstörungen. Ishmael
+  Palins Forschungsaufruf endete mit seinem Rückzug aus der aktiven Forschung, und die Firefly-Fandango-Theorie
+  wurde widerlegt. Canonn führt die damit verbundenen Untersuchungen fort. Die antiken Ruinen und das
+  Mars-Relikt erweiterten die archäologische Forschung, stehen jedoch nicht im Zusammenhang mit der Thargoiden-Herkunft
+  der Sonden. Am 10. Juli 3301 wurde ein Forschungsdurchbruch gemeldet.
 
 ---
 

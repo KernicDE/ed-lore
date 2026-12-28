@@ -4,15 +4,12 @@ title: NVIDIA GeForce GTX Titan Black Prototypes Revealed
 slug: nvidia_geforce_gtx_titan_black_prototypes_revealed
 date: '3301-03-27'
 source: GitHub
-summary: NVIDIA labs, in association with Reynhardt IntelliSys, announced that prototypes
-  of the GeForce GTX Titan Black graphics card are available from one exclusive outlet.
-  The cutting-edge display module offers uncompromising performance and processing
-  power. To celebrate the pre-release, NVIDIA is offering a competition where the
-  first five pilots to sell a canister of prototypes back to NVIDIA HQ aboard Godel
-  Ring will win a commercial grade model. Prototypes must be transported under Pilots
-  Federation 'open play' rules to be eligible.
-player_impact: Pilots can hunt for NVIDIA GeForce GTX Titan Black prototype canisters
-  and return them to Godel Ring for a chance to win a commercial grade model.
+summary: NVIDIA labs, in association with Reynhardt IntelliSys, announced that prototypes of the GeForce
+  GTX Titan Black graphics card are available for purchase from one exclusive, undisclosed outlet. Five
+  pilots who are first to sell a canister of prototypes back to NVIDIA HQ aboard Godel Ring will receive
+  a commercial model, provided the prototypes were transported under Pilots Federation open-play rules.
+player_impact: Pilots could locate and purchase canisters of the prototypes, transport them under open-play
+  rules and sell them to NVIDIA HQ aboard Godel Ring to compete for a commercial-grade graphics card.
 persons: []
 groups:
 - Pilots Federation
@@ -22,8 +19,12 @@ locations:
 - Godel Ring
 topics:
 - technology
-modern_impact: The NVIDIA promotion was a meta-event blending in-universe technology
-  with real-world gaming hardware marketing.
+- promotion
+- meta-event
+- pilots-federation
+modern_impact: This promotion is a historical example of Elite Dangerous blending real-world hardware
+  marketing with its fictional setting and player activities. It also preserves an early instance of meta-event
+  cross-promotion outside the game’s usual narrative framework.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -34,6 +35,58 @@ related_uuids:
 - a090b1be-2432-5675-83d6-72ecca86a6b7
 - 78eb83d8-04a4-58dc-a195-75c98f660eb3
 - b53ef110-e391-5d3e-9228-a6c6e28b50eb
+title_de: Prototypen der NVIDIA GeForce GTX Titan Black vorgestellt
+summary_de: Die NVIDIA-Labore haben in Zusammenarbeit mit Reynhardt IntelliSys angekündigt, dass Prototypen
+  der Grafikkarte GeForce GTX Titan Black zum Kauf bei einem exklusiven, nicht genannten Anbieter erhältlich
+  sind. Die ersten fünf Piloten, die einen Behälter mit Prototypen an die NVIDIA-Zentrale an Bord von
+  Godel Ring zurückverkaufen, erhalten ein kommerzielles Modell, sofern sie die Prototypen nach den Regeln
+  für offenes Spiel der Pilotenföderation transportiert haben.
+player_impact_de: Piloten konnten Behälter mit den Prototypen aufspüren und kaufen, sie nach den Regeln
+  für offenes Spiel transportieren und an die NVIDIA-Zentrale an Bord von Godel Ring zurückverkaufen,
+  um an einem Wettbewerb um eine kommerzielle Grafikkarte teilzunehmen.
+modern_impact_de: Diese Aktion ist ein historisches Beispiel dafür, wie Elite Dangerous realweltliches
+  Hardware-Marketing mit seinem fiktiven Hintergrund und den Aktivitäten der Spieler verband. Sie bewahrt
+  zudem ein frühes Beispiel für werbende Meta-Veranstaltungen außerhalb des üblichen narrativen Rahmens
+  des Spiels.
+body_de: 'Die NVIDIA-Labore geben in Zusammenarbeit mit Reynhardt IntelliSys erfreut bekannt, dass Prototypen
+  der Grafikkarte GeForce GTX Titan Black jetzt zum Kauf bei einem exklusiven Anbieter erhältlich sind.
+
+
+  Die NVIDIA GeForce GTX Titan Black ist ein Meisterwerk der Ingenieurskunst und steht an der Spitze der
+  Anzeigetechnologie. Sie verbindet ein schlankes Design mit kompromissloser Leistung und unvergleichlicher
+  Rechenkraft, wodurch die Titan Black zu einem der begehrtesten Anzeigemodule in der gesamten Galaxis
+  wird. Zur Feier der Vorbestellphase des neuen Moduls bietet NVIDIA fünf glücklichen Piloten die Möglichkeit,
+  ein kommerzielles Modell der GTX Titan Black zu gewinnen. An der Auslosung teilzunehmen könnte nicht
+  einfacher sein*.
+
+
+  Die ersten fünf Piloten, die einen Behälter mit NVIDIA GeForce GTX Titan Black-Prototypen an die NVIDIA-Zentrale
+  an Bord von Godel Ring zurückverkaufen, erhalten ein kommerzielles Modell, sobald es verfügbar ist.
+  Das einzige Problem besteht darin, dass NVIDIA nicht verrät, wo die Prototypen verkauft werden.
+
+
+  Viel Glück bei der Jagd, Commanders.
+
+
+  *Teilnehmer müssen die Prototypen nach den Regeln der Pilotenföderation für „offenes Spiel“ transportiert
+  haben, um für einen Gewinn in Frage zu kommen.'
+entities:
+- name: NVIDIA
+  type: faction
+  role: Manufacturer promoting the graphics card and organising the competition
+- name: Reynhardt IntelliSys
+  type: faction
+  role: Associated company in the prototype announcement
+- name: GeForce GTX Titan Black
+  type: technology
+  role: High-performance graphics card offered through a promotional competition
+- name: Godel Ring
+  type: station
+  role: Station housing NVIDIA HQ and the competition’s return point
+- name: Pilots Federation
+  type: faction
+  role: Authority whose open-play rules govern eligibility
+arc_id: null
 ---
 
 

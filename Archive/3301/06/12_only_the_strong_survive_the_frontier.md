@@ -4,15 +4,12 @@ title: Only The Strong Survive The Frontier
 slug: only_the_strong_survive_the_frontier
 date: '3301-06-12'
 source: GitHub
-summary: The Hand Gang of Gandii and Camorra of Krisha's call for Kumo Crew allies
-  yielded disappointing recruitment. Both crews failed to attract more than a few
-  hundred freebooters. The Camorra found themselves severely outgunned by the Krisha
-  Systems Corporation and their assault on Fincke Depot ended in total failure, with
-  survivors fleeing or being hunted by former allies. The Hand Gang fared better,
-  establishing themselves as a credible threat at Babbage Station in Gandii, causing
-  the New Gandii Democrats to reconsider opposing Archon Delaine.
-player_impact: Kumo Crew-aligned pilots can support the Hand Gang in Gandii. The Camorra's
-  defeat in Krisha demonstrates the risks of failed pirate uprisings.
+summary: The Hand Gang of Gandii and the Camorra of Krisha attracted only a few hundred freebooters after
+  appealing to Kumo Crew allies. The Hand Gang survived a battle for Babbage Station and emerged as a
+  credible threat, while the Camorra's assault on Fincke Depot failed and its remnants were scattered
+  or hunted.
+player_impact: Kumo Crew-aligned pilots can support the Hand Gang in Gandii. The Camorra's defeat in Krisha
+  demonstrates the risks of failed pirate uprisings.
 persons:
 - Archon Delaine
 groups:
@@ -29,8 +26,9 @@ locations:
 topics:
 - crime
 - war
-modern_impact: Mixed results for Kumo Crew expansion attempts show that pirate takeovers
-  succeed or fail based on recruitment and local resistance.
+- faction-politics
+modern_impact: Mixed results for Kumo Crew expansion attempts show that pirate takeovers succeed or fail
+  based on recruitment and local resistance.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -41,6 +39,69 @@ related_uuids:
 - 81248c77-50c2-52b5-a962-0c4da605e8bf
 - 0916a47c-1392-55af-b950-655bbacc3402
 - a138767e-4e8d-516c-87b0-b5d24467fd97
+title_de: Nur die Stärksten überleben an der Grenze
+summary_de: Die Hand Gang of Gandii und die Camorra of Krisha konnten nach ihrem Aufruf an Verbündete
+  der Kumo Crew nur einige hundert Freibeuter gewinnen. Die Hand Gang überlebte die Schlacht um die Babbage
+  Station und etablierte sich als ernsthafte Bedrohung, während der Angriff der Camorra auf Fincke Depot
+  scheiterte und ihre Reste zerschlagen oder verfolgt wurden.
+player_impact_de: Piloten, die mit der Kumo Crew verbündet sind, können die Hand Gang in Gandii unterstützen.
+  Die Niederlage der Camorra in Krisha zeigt die Risiken gescheiterter Piratenaufstände.
+modern_impact_de: Die gemischten Ergebnisse der Expansionsversuche der Kumo Crew zeigen, dass der Erfolg
+  oder Misserfolg von Übernahmen durch Piraten von der Rekrutierung und dem lokalen Widerstand abhängt.
+body_de: 'Vor einer Woche richteten die Hand Gang of Gandii und die Camorra of Krisha einen Aufruf an
+  die Verbündeten der Kumo Crew, ihnen bei der Stürzung der Behörden in ihren Heimatwelten zu helfen.
+  Das Ergebnis war für die beiden Verbrecherfamilien … enttäuschend.
+
+
+  Die Rekrutierung verlief schleppend, und beide Gruppen konnten für ihre Sache jeweils nicht mehr als
+  einige hundert Freibeuter gewinnen. Ihr Versagen bei der Anwerbung neuen Nachwuchses erwies sich für
+  die Camorra of Krisha als besonders problematisch, die sich bald der deutlich mächtigeren Krisha Systems
+  Corporation gegenüber massiv unterlegen sah.
+
+
+  Am Ende der Woche kämpften beide Gruppen bereits um ihr nacktes Überleben. Schließlich gelang es der
+  Hand Gang nach einem heftigen Kampf um die Kontrolle über Babbage Station, sich als ernsthafte Bedrohung
+  für die Bewohner Gandii zu etablieren – eine Tatsache, die die New Gandii Democrats zwangsläufig veranlasste,
+  die Weisheit ihres Widerstands gegen Archon Delaine zu überdenken.
+
+
+  Was die Camorra of Krisha betrifft, so endete ihr Angriff auf Fincke Depot in einem Totalversagen. Krisha
+  Systems zwang die Camorra am späten Donnerstagabend zu einem vollständigen Rückzug, sodass am Freitagmorgen
+  nur noch sehr wenige Mitglieder der Camorra in Krisha zu finden waren. Die Verbliebenen werden von ihren
+  ehemaligen Verbündeten gejagt, während die Klügeren sich bereits davongemacht haben, um sich fähigeren
+  Gruppen anzuschließen.'
+entities:
+- name: Hand Gang of Gandii
+  type: faction
+  role: Pirate crew seeking to overthrow Gandii's authorities
+- name: Camorra of Krisha
+  type: faction
+  role: Pirate crew whose uprising in Krisha failed
+- name: Kumo Crew
+  type: faction
+  role: Pirate faction whose allies were asked to assist the uprisings
+- name: Krisha Systems Corporation
+  type: faction
+  role: Local corporation that defeated the Camorra
+- name: New Gandii Democrats
+  type: faction
+  role: Local political group reconsidering opposition to Archon Delaine
+- name: Archon Delaine
+  type: person
+  role: Kumo Crew leader whose authority the Hand Gang's survival strengthened
+- name: Gandii
+  type: system
+  role: Homeland of the Hand Gang and site of its successful resistance
+- name: Krisha
+  type: system
+  role: System where the Camorra's uprising was crushed
+- name: Babbage Station
+  type: station
+  role: Station contested by the Hand Gang and its opponents
+- name: Fincke Depot
+  type: station
+  role: Target of the Camorra's failed assault
+arc_id: kumo-crew-rise
 ---
 
 

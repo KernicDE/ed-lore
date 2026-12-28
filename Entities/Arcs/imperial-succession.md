@@ -4,7 +4,7 @@ name: Imperial Succession Crisis
 type: arc
 start_date: '3301-03-12'
 end_date: null
-article_count: 83
+article_count: 105
 key_entities:
 - Chancellor Anders Blaine
 - Senator Denton Patreus
@@ -98,22 +98,42 @@ phases:
 - Date Set for Imperial Wedding (3301-07-22)
 - The Emperor Speaks out for Unity (3301-07-18)
 - Long Live the Emperor! (3301-07-14)
+- Orden de Comandantes Imperiales Capture Kamocan for Princess (3301-06-08)
+- Prism Senator Denies Power Play (3301-05-12)
+- Patreus Responds to 'Unfounded' Accusations (3301-05-01)
+- Arissa Prepares to Present Evidence to Imperial Senate (3301-04-28)
+- Emperor's Grace Indicted in Attack on Emperor (3301-04-27)
+- Justice Isn't Always Blind (3301-04-24)
+- Torval Apologises for Synteini Slave Snafu (3301-04-21)
+- Silver Allied Network Implicated in Attack on Emperor! (3301-04-20)
+- Synteini Slave Sale Honours Emperor (3301-04-17)
+- Imperial Law and Order  Investigation into Attack on Emperor Continues (3301-04-16)
+- Patreus and the Princess Share Food for Thought (3301-04-13)
+- Imperial Citizens are Meant to Fly (3301-04-11)
+- In the Emperor's Name (3301-04-08)
+- A Light in the Dark (3301-04-03)
+- Princess Arissa Addresses the Nation (3301-04-02)
+- Investigation into Assassination Attempt Ongoing (3301-04-02)
+- Imperial Assassination Attempt Foiled (3301-04-01)
+- Patreus and the Princess (3301-03-20)
+- Blaine Refuses Patreus's Request (3301-03-14)
+- Senator Steps Out with Socialite (3301-03-12)
+- Patreus Calls on Blaine to Release Emperor's Medical Records (3301-03-12)
+- Torval Handles the Help in Synteini (3301-03-05)
 summary: The crisis surrounding Emperor Hengist Duval's failing health and the power vacuum it created
   among Imperial senators and Chancellor Blaine.
 status: Resolved
-outcome: Emperor Hengist Duval was assassinated during his wedding, plunging the Empire into official
-  mourning and an acute succession crisis. Arissa Lavigny-Duval is considered a leading candidate, but
-  her accession is not established. Denton Patreus reacted angrily to crowd taunts, exposing court tensions;
-  leaked assassination footage and Chancellor Blaine’s statements have deepened scrutiny, while Aisling
-  Duval’s earlier questions about Hengist’s recovery add suspicion. Gutamaya shipyard restrictions reflect
-  heightened security.
+outcome: The succession remains unresolved, with Arissa Lavigny-Duval presenting evidence to the Senate
+  and receiving popular support; loyalist forces captured Kamocan for her. Patreus rejects accusations
+  against him, while scrutiny of his court continues. Investigations implicate the Silver Allied Network,
+  and Emperor’s Grace members face indictment. A Prism senator denies power ambitions. Imperial security
+  and political tensions remain high.
 significance: medium
-outcome_de: Kaiser Hengist Duval wurde während seiner Hochzeit ermordet, was das Imperium in offizielle
-  Trauer und eine akute Nachfolgekrise stürzte. Arissa Lavigny-Duval gilt als aussichtsreiche Kandidatin,
-  doch ihre Thronbesteigung ist nicht gesichert. Denton Patreus reagierte wütend auf Sprechchöre der Menge
-  und offenbarte damit Spannungen am Hof; geleakte Aufnahmen des Attentats und Erklärungen von Kanzler
-  Blaine verstärkten die Aufmerksamkeit, während Aisling Duvals frühere Zweifel an Hengists Genesung zusätzlichen
-  Verdacht nährten. Beschränkungen bei Gutamaya spiegeln verschärfte Sicherheitsmaßnahmen wider.
+outcome_de: Die Nachfolgefrage ist weiterhin ungelöst. Arissa Lavigny-Duval legt dem Senat Beweise vor,
+  genießt große Unterstützung, und loyale Kräfte nahmen Kamocan für sie ein. Patreus weist Vorwürfe gegen
+  sich zurück, während sein Hof weiter kritisch beobachtet wird. Die Ermittlungen belasten das Silver
+  Allied Network, und Mitglieder von Emperor’s Grace werden angeklagt. Ein Senator aus Prism dementiert
+  Machtambitionen. Sicherheitsvorkehrungen und politische Spannungen bleiben hoch.
 
 ---
 

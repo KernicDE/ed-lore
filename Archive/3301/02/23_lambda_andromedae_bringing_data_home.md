@@ -4,15 +4,13 @@ title: Lambda Andromedae  Bringing Data Home
 slug: lambda_andromedae_bringing_data_home
 date: '3301-02-23'
 source: GitHub
-summary: The Sirius Corporation announced plans to launch new colonial outposts at
-  the edges of occupied space, inspired by Universal Cartographics' expansion push.
-  Junior Vice President Ana Quin of Interstellar Logistics stated the board had finally
-  approved the project and they have the technology and volunteers. Sirius is offering
-  substantial rewards for explorers who bring usable exploration data containing potential
-  colony sites to Nourse Orbital in Lambda Andromedae.
-player_impact: Explorers can deliver exploration data to Nourse Orbital in Lambda
-  Andromedae for substantial monetary rewards to support Sirius Corporation's colonial
-  expansion.
+summary: The Sirius Corporation announced plans to establish new colonial outposts at the edges of occupied
+  space, following Universal Cartographics' expansion push. Junior Vice President Ana Quin said the board
+  had approved the project, leaving the location of potential colony sites as the main missing element.
+  Sirius offered substantial rewards for exploration data containing suitable candidate sites, to be delivered
+  to Nourse Orbital in Lambda Andromedae.
+player_impact: Explorers could deliver usable exploration data containing potential colony sites to Sirius
+  Corporation offices aboard Nourse Orbital in Lambda Andromedae in return for substantial monetary rewards.
 persons:
 - Ana Quin
 groups:
@@ -20,12 +18,13 @@ groups:
 - Universal Cartographics
 locations:
 - Lambda Andromedae
-- Sirius
-- Nourse Orbital
 topics:
 - exploration
-modern_impact: Sirius Corporation's colonial outpost initiative represented a major
-  corporate push to expand human settlement to the fringes of occupied space.
+- colonisation
+- corporate-expansion
+modern_impact: This initiative illustrates Sirius Corporation's early contribution to humanity's colonial
+  expansion into the fringes of occupied space and its reliance on independent explorers to locate viable
+  settlement sites.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -38,6 +37,52 @@ related_uuids:
 - 9964a785-b685-5db1-9d24-daaf889ec3e9
 - d1123f46-0a01-52ba-bfd8-f94aa6a749f6
 - fabdb08e-7274-56db-9dd0-05b5b51bf393
+title_de: 'Lambda Andromedae: Daten bringen'
+summary_de: Die Sirius Corporation kündigte Pläne für neue Kolonialaußenposten an den Rändern des besiedelten
+  Raums an, inspiriert von Universal Cartographics' Expansionsvorstoß. Junior-Vizepräsidentin Ana Quin
+  erklärte, der Vorstand habe das Projekt genehmigt; es fehlten lediglich geeignete Standorte. Sirius
+  bot erhebliche Belohnungen für Explorationsdaten mit geeigneten Kandidatengebieten, die auf der Nourse
+  Orbital in Lambda Andromedae abgegeben werden sollten.
+player_impact_de: Explorer konnten verwertbare Explorationsdaten mit potenziellen Kolonisationsgebieten
+  in den Sirius-Corporation-Büros auf der Nourse Orbital in Lambda Andromedae abgeben und dafür erhebliche
+  Geldpreise erhalten.
+modern_impact_de: Die Initiative verdeutlicht den frühen Beitrag der Sirius Corporation zur menschlichen
+  Kolonialausdehnung an den Rändern des besiedelten Raums und die Bedeutung unabhängiger Explorer bei
+  der Suche nach geeigneten Siedlungsplätzen.
+body_de: 'Angeregt durch den jüngsten Expansionsvorstoß von Universal Cartographics, die Grenzen der Menschheit
+  zu erweitern, kündigte die Sirius Corporation heute ihre Pläne an, eine Reihe neuer Kolonialaußenposten
+  bis an die äußersten Ränder des besiedelten Raums zu errichten.
+
+
+  Ana Quin, Junior-Vizepräsidentin für Interstellare Logistik bei Sirius, äußerte sich wie folgt zu der
+  Ankündigung:
+
+
+  „Wir freuen uns sehr darauf, mit diesem Projekt voranzukommen. Die Vorbereitungen haben lange gedauert,
+  aber jetzt hat der Vorstand endlich zugestimmt, dass es Zeit ist, ins Handeln zu kommen. Wir haben die
+  Technik und die Freiwilligen, wir müssen nur noch wissen, wohin wir sie schicken sollen.“
+
+
+  Sirius bietet derzeit erhebliche Geldpreise für Explorer an, die verwertbare Explorationsdaten mit potenziellen
+  Kandidatengebieten in ihre Büros an Bord der Nourse Orbital in Lambda Andromedae bringen.'
+entities:
+- name: Sirius Corporation
+  type: faction
+  role: Announced and financed the colonial outpost initiative and rewarded exploration data deliveries
+- name: Universal Cartographics
+  type: faction
+  role: Its expansion initiative inspired Sirius Corporation's project
+- name: Ana Quin
+  type: person
+  role: Sirius Corporation's Junior Vice President of Interstellar Logistics and spokesperson for the
+    project
+- name: Lambda Andromedae
+  type: system
+  role: Location where exploration data could be delivered
+- name: Nourse Orbital
+  type: station
+  role: Hosted the Sirius Corporation offices receiving exploration data
+arc_id: null
 ---
 
 

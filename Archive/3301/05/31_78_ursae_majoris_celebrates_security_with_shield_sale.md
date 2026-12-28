@@ -4,14 +4,13 @@ title: 78 Ursae Majoris Celebrates Security with Shield Sale
 slug: 78_ursae_majoris_celebrates_security_with_shield_sale
 date: '3301-05-31'
 source: GitHub
-summary: 78 Ursae Majoris was secured after independent pilots participated in a security
-  campaign led by Mayor Andrew Bailey of the Alioth Independents. Pilots fought criminal
-  elements in Alliance territory and engaged in a military campaign against the Sobek
-  Boys criminal syndicate based in the Sobek system. Mercenary pilot Ivan Shevchenko
-  noted the Sobek Boys were well-organised with heavily reinforced ships, making them
-  a formidable opponent.
-player_impact: Pilots who participated in the security campaign against pirates and
-  the Sobek Boys helped secure 78 Ursae Majoris and Alliance territory.
+summary: 78 Ursae Majoris wurde nach Sicherheits- und Militäreinsätzen unabhängiger Piloten gegen Piraten
+  und die Sobek Boys gesichert, kurz vor dem ungeplanten Ausfall des Besuchs von Präsidentin Jasmina Halsey
+  wegen der mutmaßlichen Katastrophe von Starship One. Bürgermeister Andrew Bailey hatte die Kampagne
+  organisiert. Söldner Ivan Shevchenko erklärte, die stark bewaffneten und verstärkten Schiffe der Sobek
+  Boys hätten zahlreiche Gegner abgeschreckt.
+player_impact: Unabhängige Piloten konnten sich an der Vernichtung krimineller Elemente in und um Allianzgebiet
+  sowie an der militärischen Kampagne gegen die Sobek Boys beteiligen.
 persons:
 - Andrew Bailey
 - Jasmina Halsey
@@ -21,15 +20,13 @@ groups:
 - Sobek Boys
 locations:
 - 78 Ursae Majoris
-- Alioth
 - Sobek
-- Townshend Hub
 topics:
 - crime
 - piracy
 - war
-modern_impact: Successful anti-piracy coalition in 78 Ursae Majoris demonstrated the
-  effectiveness of independent pilot militias against organised criminal syndicates.
+modern_impact: Die Kampagne zeigt die Fähigkeit unabhängiger Pilotenmilitien, organisierte Verbrechersyndikate
+  zurückzudrängen und Allianzsysteme zu sichern.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -40,6 +37,81 @@ related_uuids:
 - a8bb509b-31ad-5327-8f8e-21b531565fb8
 - 86105191-2e27-5dbd-9176-5893e40ef5cd
 - 88762111-9b1e-5467-90ce-7c1efe5c7315
+title_de: 78 Ursae Majoris feiert die Sicherheit mit einem Schildverkauf
+summary_de: 78 Ursae Majoris wurde nach Sicherheits- und Militäreinsätzen unabhängiger Piloten gegen Piraten
+  und die Sobek Boys gesichert, kurz vor dem ungeplanten Ausfall des Besuchs von Präsidentin Jasmina Halsey
+  wegen der mutmaßlichen Katastrophe von Starship One. Bürgermeister Andrew Bailey hatte die Kampagne
+  organisiert. Söldner Ivan Shevchenko erklärte, die stark bewaffneten und verstärkten Schiffe der Sobek
+  Boys hätten zahlreiche Gegner abgeschreckt.
+player_impact_de: Unabhängige Piloten konnten sich an der Vernichtung krimineller Elemente in und um Allianzgebiet
+  sowie an der militärischen Kampagne gegen die Sobek Boys beteiligen.
+modern_impact_de: Die Kampagne zeigt die Fähigkeit unabhängiger Pilotenmilitien, organisierte Verbrechersyndikate
+  zurückzudrängen und Allianzsysteme zu sichern.
+body_de: 'Nach einer Reihe von Scharmützeln zwischen unabhängigen Piloten und Piraten sowie nach der langwierigen
+  Schlacht gegen die Sobek Boys sah sich 78 Ursae Majoris in der Vorlaufzeit für den geplanten Besuch
+  der Föderationspräsidentin Jasmina Halsey mit einer Sicherheitsbedrohung konfrontiert. Die Nachricht
+  von dem katastrophalen Unfall, dem nach Ansicht vieler Starship One zum Opfer fiel und der der Präsidentin
+  das Leben kostete, hat sich inzwischen durch die Galaxis verbreitet, doch 78 Ursae Majoris ist nun gesichert.
+
+
+  Das System verzeichnete einen enormen Zustrom unabhängiger Piloten, nachdem Andrew Bailey, Bürgermeister
+  von Townshend Hub und örtlicher Führer der Alioth Independents, die Sicherheits- und Militärkampagne
+  ausgerufen hatte. Die Aufgabe der unabhängigen Piloten bestand darin, kriminelle Elemente in und um
+  das Gebiet der Allianz zu beseitigen; zugleich wurden sie für eine militärische Kampagne gegen die Sobek
+  Boys verpflichtet, ein Verbrechersyndikat, das vom System Sobek aus operiert. Es kam jedoch zu einer
+  Kampfpause gegen die Sobek Boys, da das entsprechende Ziel einige Tage lang keinen Fortschritt zum Abschluss
+  hin zu verzeichnen schien. Manche mögen sich fragen, ob nicht mehr dahintersteckte, weshalb dieses Ziel
+  in den ersten Tagen nicht angegangen wurde. Ivan Shevchenko, ein bekannter Söldner und Kampfpilot, gab
+  uns seine Einschätzung zu dieser Frage:
+
+
+  „Es gibt einen großen Unterschied zwischen dem Kampf gegen gewöhnliche Piraten im Asteroidengürtel und
+  gegen eine gut organisierte Miliztruppe. Und das sage ich nicht leichtfertig, da ich mich in den Konfliktgebieten
+  befunden habe. Die Schiffe der Sobek Boys waren gut bewaffnet und stark verstärkt. Eine ganze Bande
+  von Piraten, die mit solcher Ausrüstung unterwegs ist, ist für jedes System und jede Region des Alls
+  schlecht. Aber das könnte auch der Grund dafür gewesen sein, weshalb niemand wirklich gegen sie kämpfen
+  wollte. Niemand möchte es mit einer solchen Feuerkraft zu tun bekommen, ich selbst nicht einmal, und
+  ich besitze eines der besten Kopfgeldjägerschiffe, das man bekommen kann. Andererseits könnten die unabhängigen
+  Piloten auch durch die andere Weisung von Bürgermeister Bailey abgelenkt worden sein, mit der die Piratenaktivitäten
+  eingedämmt werden sollten. Gleichzeitig muss ich aber sagen: Wer weiß. Ich nehme an, am Ende ist es
+  so, dass wir alle, die geholfen haben, den Sobek Boys und den Piratenaktivitäten in und um 78 Ursae
+  Majoris ein Ende zu setzen, etwas sehr Gutes für die Allianz und ihre Mitglieder getan haben.“
+
+
+  – CMDR Shevchenko'
+entities:
+- name: 78 Ursae Majoris
+  type: system
+  role: System, dessen Sicherheit durch die Kampagne wiederhergestellt wurde
+- name: Jasmina Halsey
+  type: person
+  role: Föderale Präsidentin, deren geplanter Besuch und mutmaßlicher Tod durch die Starship-One-Katastrophe
+    erwähnt werden
+- name: Starship One
+  type: technology
+  role: Schiff der Präsidentin, das offenbar bei der Katastrophe verloren ging
+- name: Andrew Bailey
+  type: person
+  role: Bürgermeister von Townshend Hub und Ortsführer der Alioth Independents, Ausrufer der Kampagne
+- name: Townshend Hub
+  type: station
+  role: Station, deren Bürgermeister Andrew Bailey ist
+- name: Alioth Independents
+  type: faction
+  role: Lokale politische Gruppierung unter Andrew Bailey
+- name: Sobek Boys
+  type: faction
+  role: Verbrechersyndikat, das Ziel der militärischen Kampagne war
+- name: Sobek
+  type: system
+  role: Stützpunkt der Sobek Boys
+- name: Ivan Shevchenko
+  type: person
+  role: Söldner und Kampfpilot, der den Gegnerwiderstand bewertet
+- name: Alliance
+  type: faction
+  role: Politische Gemeinschaft, deren Gebiet und Mitglieder die Kampagne schützen sollte
+arc_id: null
 ---
 
 

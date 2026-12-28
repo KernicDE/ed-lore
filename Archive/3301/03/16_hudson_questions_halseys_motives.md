@@ -4,13 +4,11 @@ title: Hudson Questions Halsey's Motives
 slug: hudson_questions_halseys_motives
 date: '3301-03-16'
 source: GitHub
-summary: Shadow President Hudson attacked President Halsey's offensive against the
-  Crimson State Group, calling it 'nothing more than a petty attempt to show strength
-  at the cost of hundreds of thousands of innocent lives'. He credited Federal Navy
-  training and loyal Federal pilots for successes in Lugh, claiming Halsey sent troops
-  without adequate support or supplies.
-player_impact: None directly; Hudson's criticism of Halsey's Lugh campaign further
-  eroded public confidence in her leadership.
+summary: Shadow President Hudson launched a scathing attack on President Halsey's offensive against the
+  Crimson State Group, calling it a petty display of strength costing innocent lives. He credited Federal
+  Navy training and loyal Federal pilots for successes in Lugh, claiming Halsey had sent troops without
+  adequate support or supplies.
+player_impact: Not specifically mentioned
 persons:
 - Zachary Hudson
 - Jasmina Halsey
@@ -22,8 +20,8 @@ topics:
 - war
 - politics
 arc_id: lugh-independence
-modern_impact: Hudson's attacks on Halsey's military competence became a recurring
-  theme that would eventually contribute to her removal from office.
+modern_impact: Hudson's attacks on Halsey's military competence became a recurring theme that eventually
+  contributed to her removal from office.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -36,6 +34,47 @@ related_uuids:
 - 87f07cae-db7b-524b-97d1-722b513e627e
 - e81c56ec-2a4d-5cb7-a681-e1665d53578a
 - 006f9c9b-a066-52c5-b468-9dcfda6f4d43
+title_de: Hudson hinterfragt Halseys Motive
+summary_de: Shadow President Hudson griff Präsidentin Halseys Offensive gegen die Crimson State Group
+  scharf an und bezeichnete sie als kleinlichen Versuch, Stärke zu demonstrieren, zum Preis unschuldiger
+  Menschenleben. Er führte die Erfolge in Lugh auf die Ausbildung der Federal Navy und loyale föderale
+  Piloten zurück und behauptete, Halsey habe Truppen ohne ausreichende Unterstützung oder Nachschub entsandt.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Hudsons Angriffe auf Halseys militärische Kompetenz wurden zu einem wiederkehrenden
+  Thema, das letztlich zu ihrer Absetzung beitrug.
+body_de: 'Shadow President Hudson hat einen vernichtenden Angriff auf die Offensive der Präsidentin gegen
+  die Crimson State Group gestartet und sie als „nichts weiter als einen kleinlichen Versuch, Stärke zu
+  demonstrieren, zum Preis Hunderttausender unschuldiger Menschenleben“ bezeichnet.
+
+
+  Er sagte weiter:
+
+
+  „Die Tatsache, dass unsere Truppen in Lugh gut vorankommen, ist ein Beleg für die hervorragenden Ausbildungsprogramme
+  der Federal Navy. Es ist gewiss nicht das Verdienst der Handlungen unserer angeblich so verehrten Präsidentin,
+  die unsere Truppen ohne ausreichende Unterstützung oder Nachschub in den Krieg geschickt hat. In der
+  Tat sollte, wenn überhaupt jemand, den loyalen föderalen Piloten der Verdienst für den derzeitigen Erfolg
+  der Einsatzteams der Föderation zufallen, die aus allen Teilen der Galaxie anreisten, um dem voreiligen
+  Aufruf der Präsidentin zu folgen, Krieg gegen unser eigenes Volk zu führen.“'
+entities:
+- name: Hudson
+  type: person
+  role: Shadow President criticising President Halsey's military leadership
+- name: Halsey
+  type: person
+  role: President whose offensive against the Crimson State Group is criticised
+- name: Crimson State Group
+  type: faction
+  role: Target of the Federal offensive
+- name: Federal Navy
+  type: faction
+  role: Military organisation credited with training Federal troops
+- name: Federation
+  type: faction
+  role: Superpower whose strike teams are fighting in Lugh
+- name: Lugh
+  type: system
+  role: Theatre of the Federal military campaign
 ---
 
 

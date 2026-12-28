@@ -4,16 +4,12 @@ title: Federal President Hudson Looks to the Future
 slug: federal_president_hudson_looks_to_the_future
 date: '3301-06-13'
 source: GitHub
-summary: President Hudson addressed business leaders at the Banqueting Hall in Quenisset,
-  Mars, announcing new programmes to motivate Federal youth. He criticised sim addiction
-  and promised exciting training programmes to engage young people in the real world,
-  with the first announcement to Congress on Tuesday 16th. He called for a stronger
-  military to counter Imperial expansion and regain respect from frontier worlds.
-  Congress agreed to substantial military spending increases, with naval shipyards
-  at maximum capacity. Commentators speculated about conscription but Hudson denied
-  it, saying 'I believe in carrot, not stick.' Core Dynamics share price hit an all-time
-  high, noted by cynics as payback for long-time Hudson backing.
-player_impact: None
+summary: President Hudson addressed business leaders at the Banqueting Hall in Quenisset on Mars, outlining
+  fully funded programmes to engage and train young people and criticising their addiction to simulations.
+  He called for a stronger military to counter Imperial expansion and restore the Federation’s standing,
+  rejecting speculation about conscription. Congress approved substantial increases in military spending,
+  while Core Dynamics’ share price reached an all-time high.
+player_impact: Not specifically mentioned
 persons:
 - Zachary Hudson
 groups:
@@ -23,13 +19,14 @@ groups:
 locations:
 - Mars
 - Quenisset
-- Sol
 topics:
 - military
 - politics
-modern_impact: Hudson's speech signals major Federal military expansion and youth
-  engagement programmes, benefiting Core Dynamics and shifting focus toward combating
-  Imperial growth.
+- federation
+- imperial-expansion
+modern_impact: Hudson’s speech signals a major expansion of Federal military power and new state-backed
+  youth programmes, with Core Dynamics positioned to benefit. It provides context for later Federal militarisation,
+  rising tensions with the Empire and Hudson’s broader political agenda.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -39,6 +36,64 @@ related_uuids:
 - cd6b06fb-bcc9-5e09-9d74-2728b8bfc2d2
 - d97415fc-1060-58ea-b5f1-6691bce40028
 - fada10ab-0ee9-59bc-a16d-aa4b916dc65c
+title_de: Der föderale Präsident Hudson blickt in die Zukunft
+summary_de: Präsident Hudson sprach zu Geschäftsführern in der Festhalle in Quenisset auf dem Mars und
+  stellte voll finanzierte Programme zur Beteiligung und Ausbildung junger Menschen vor, wobei er ihre
+  Sucht nach Simulationen kritisierte. Er forderte ein stärkeres Militär zur Eindämmung der imperialen
+  Expansion und zur Wiederherstellung des Ansehens der Föderation und bestritt Spekulationen über eine
+  Wehrpflicht. Der Kongress genehmigte erhebliche Erhöhungen der Militärausgaben, während die Aktie von
+  Core Dynamics einen Höchststand erreichte.
+player_impact_de: Nicht konkret erwähnt.
+modern_impact_de: Hudsons Rede kündigt eine erhebliche Stärkung der föderalen Militärmacht und neue staatlich
+  finanzierte Jugendprogramme an, von denen Core Dynamics profitiert. Sie liefert den Kontext für spätere
+  föderale Militarisierung, steigende Spannungen mit dem Imperium und Hudsons umfassendere politische
+  Agenda.
+body_de: 'In einer Rede vor Geschäftsführern heute in der Festhalle in Quenisset auf dem Mars deutete
+  Präsident Hudson eine ganze Reihe neuer Maßnahmen zur Motivation der Jugend der Föderation an.
+
+
+  „Wie ich bereits sagte, als ich Schattenpräsident war, befinden wir uns auf dem Weg in gefährliche Zeiten.
+  Das Imperium hat sich in jüngster Zeit stärker ausgedehnt als seit Jahrhunderten. Wir haben unsere eigenen
+  Grenzwelten seit Jahrzehnten im Stich gelassen, und es ist kaum verwunderlich, dass sie die Föderation
+  verlassen, wie sie es jetzt tun. Wir brauchen ein stärkeres Militär, ein Militär, das unsere Jugend
+  respektiert. Wir brauchen bessere Soldaten, bessere Kämpfer, bessere Piloten. Wir müssen nach außen
+  offener werden.“
+
+
+  „Unsere Jugend ist schlaff geworden. Sie liegt reglos herum, stundenlang, tagelang an ihre Simulationen
+  angeschlossen und lebt in Traumwelten, die nie existiert haben und nie existieren werden. Sie müssen
+  an der wirklichen Welt teilnehmen, und deshalb werden wir Programme schaffen, die ihnen genau das ermöglichen.
+  Programme, die sie begeistern, einbinden und ausbilden. Wir werden diese Programme vollständig finanzieren;
+  die ersten davon werden dem Kongress am Dienstag, dem 16., vorgestellt.“
+
+
+  „Das Imperium muss wissen, dass die Föderation stark ist. Wir waren stark, und nun werden wir es wieder
+  sein!“
+
+
+  Kommentatoren spekulieren bereits über die Einführung einer Wehrpflicht, doch dies wurde von Hudson
+  selbst bestritten: „Ich glaube an den Zuckerbrot, nicht an die Peitsche.“ Der Kongress hat bereits eine
+  erhebliche Erhöhung der Militärausgaben beschlossen, und die Marine-Werften in der gesamten Föderation
+  arbeiten mit voller Kapazität. Zyniker weisen außerdem darauf hin, dass der Aktienkurs von Core Dynamics
+  einen Allzeithoch erreicht hat. Core Dynamics ist schon lange ein Unterstützer Hudsons, und viele sagen,
+  dies sei seine Gegenleistung.'
+entities:
+- name: President Hudson
+  type: person
+  role: Federal President outlining military expansion and youth programmes
+- name: Federation
+  type: faction
+  role: Superpower seeking military expansion and greater internal cohesion
+- name: Empire
+  type: faction
+  role: Expansionist rival cited by Hudson as a strategic threat
+- name: Congress
+  type: faction
+  role: Federal legislative body approving increased military spending
+- name: Core Dynamics
+  type: faction
+  role: Long-time backer of Hudson whose shares reached an all-time high
+arc_id: federal-politics
 ---
 
 

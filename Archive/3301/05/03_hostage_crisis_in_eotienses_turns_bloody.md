@@ -4,14 +4,13 @@ title: Hostage Crisis in Eotienses Turns Bloody
 slug: hostage_crisis_in_eotienses_turns_bloody
 date: '3301-05-03'
 source: GitHub
-summary: A hostage negotiation in Eotienses between East India Company and The Code
-  pirate group ended in bloodshed when an Imperial trader attempted to escape and
-  was destroyed. Commander Trillen attempted to coordinate with Commander Egg90, but
-  miscommunication led to the trader boosting into Code fire. Subsequent skirmishes
-  lasted several hours with hundreds of millions in damages. The Code claimed a 3-to-1
-  kill ratio against EIC vessels.
-player_impact: Pilots operating in Eotienses face heightened piracy risks from The
-  Code. The incident demonstrates the dangers of freelance hostage negotiations.
+summary: Hostage negotiations in Eotienses between East India Company members and The Code ended in bloodshed
+  when the unaffiliated Imperial trader attempted to escape and was destroyed. Poor communication contributed
+  to the incident, and subsequent fighting between EIC and Code forces caused heavy losses and damages
+  estimated at hundreds of millions of credits. The Code later claimed a kill ratio of three EIC ships
+  to one of its own.
+player_impact: Independent pilots operating in Eotienses should expect heightened piracy risks and avoid
+  becoming involved in freelance hostage negotiations without reliable coordination.
 persons:
 - Commander Trillen
 - Commander Egg90
@@ -22,11 +21,11 @@ locations:
 - Eotienses
 topics:
 - piracy
-- ship
+- hostage-crisis
+- player-conflict
 - trade
-- war
-modern_impact: Illustrates the brutal reality of piracy in populated systems and the
-  risks traders face in lawless space.
+modern_impact: The incident illustrates the lethal risks of piracy and poorly coordinated player-led negotiations
+  in populated space, as well as the difficulty of distinguishing rescue efforts from provocations.
 legacy_weight: 2
 significance: medium
 related_uuids:
@@ -36,6 +35,66 @@ related_uuids:
 - cd44ff20-bbeb-5d6e-8b37-ca49aa0dd119
 - c079c37f-e398-5bbf-9e37-1f8e91cc2fcb
 - 27d242a2-36df-5bca-b701-6caaceb378f5
+title_de: Geiselnahme in Eotienses endet blutig
+summary_de: Geiselverhandlungen in Eotienses zwischen Mitgliedern der East India Company und The Code
+  endeten mit einem Blutbad, als der unbeteiligte kaiserliche Händler zu fliehen versuchte und zerstört
+  wurde. Eine schlechte Kommunikation trug zum Unglück bei, und die anschließenden Kämpfe zwischen EIC
+  und Code verursachten schwere Verluste sowie Schäden in Höhe von geschätzt mehreren Hundert Millionen
+  Credits. The Code beanspruchte später ein Verhältnis von drei zerstörten EIC-Schiffen zu einem eigenen
+  Verlust für sich.
+player_impact_de: Unabhängige Piloten in Eotienses sollten mit einem erhöhten Piraterierisiko rechnen
+  und sich ohne zuverlässige Koordination nicht an eigenmächtigen Geiselverhandlungen beteiligen.
+modern_impact_de: Der Vorfall verdeutlicht die tödlichen Risiken von Piraterie und schlecht koordinierten,
+  von Spielern organisierten Verhandlungen im bewohnten Raum sowie die Schwierigkeit, Rettungsversuche
+  von Provokationen zu unterscheiden.
+body_de: 'Eine angespannte Geiselnahme in Eotienses am Dienstagmorgen endete blutig, nachdem Mitglieder
+  der East India Company es versäumt hatten, die Freilassung eines kaiserlichen Händlers durch The Code,
+  eine bekannte Piratengruppe, auszuhandeln. Der weder der einen noch der anderen Gruppe angehörende kaiserliche
+  Händler wurde nach einem Fluchtversuch zerstört, was zu einem Sachschaden in Höhe von Zehnmillionen
+  Credits sowie zu kleineren Scharmützeln zwischen den beiden Organisationen im Laufe der Nacht führte.
+  Mitglieder der EIC gaben später zu, dass eine schlechte Kommunikation und die Angst des Opfers zu diesem
+  tragischen Ausgang geführt hätten.
+
+
+  Obwohl unklar ist, was genau der Geisel geglaubt hat, wird Commander Trillen mit den folgenden Worten
+  zitiert: „Die Leute von Code schienen etwas nervös zu werden, und ich begann mir Sorgen zu machen, dass
+  die Sache nicht gut ausgehen würde. Ich kontaktierte Commander Egg90 und fragte ihn, ob er bereit sei,
+  abzuhauen, falls die Hölle losbricht, aber ich glaube, er hat das missverstanden, denn in genau diesem
+  Moment zog er ab und wurde von den Leuten von Code zerstört.“
+
+
+  Nach der Zerstörung des Händlers brach Chaos aus, als beide Seiten das Feuer aufeinander eröffneten.
+  Die Kämpfe sollen mehrere Stunden gedauert haben, bei denen beide Seiten schwere Verluste erlitten.
+  Die Schäden werden derzeit auf mehrere Hundert Millionen Credits geschätzt.
+
+
+  Galnet News wandte sich an The Code, die Folgendes zu sagen hatten: „Die geschätzte Anzahl zerstörter
+  Schiffe liegt derzeit bei drei EIC-Toten für jeden Code-Toten. The Code entschuldigt sich für die Zerstörung
+  all dieser EIC-Schiffe, aber wir werden jeden vernichten, der sich uns auf unserem Weg zu Reichtum und
+  Beute entgegenstellt.“
+
+
+  Dick McKinley – Galnet News'
+entities:
+- name: Eotienses
+  type: system
+  role: Setting of the hostage crisis and subsequent fighting
+- name: East India Company
+  type: faction
+  role: Attempted to negotiate the trader's release and later fought The Code
+- name: The Code
+  type: faction
+  role: Pirate group holding the trader hostage and claiming battlefield success
+- name: Commander Trillen
+  type: person
+  role: EIC participant who described the failed communication with the trader
+- name: Commander Egg90
+  type: person
+  role: Imperial trader who attempted to escape and was destroyed
+- name: Dick McKinley
+  type: person
+  role: GalNet News reporter
+arc_id: null
 ---
 
 

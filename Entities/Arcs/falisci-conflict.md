@@ -9,19 +9,29 @@ key_entities:
 - Federation
 - Falisci Democracy
 - Falisci
-description: The Federation's military intervention in the Falisci system to suppress
-  a democratic uprising, demonstrating the limits of Federal tolerance for independence
-  movements.
+description: The Federation's military intervention in the Falisci system to suppress a democratic uprising,
+  demonstrating the limits of Federal tolerance for independence movements.
 phases:
 - 'Phase 1: The Uprising (3301-02-27)'
 - 'Phase 2: Federal Invasion (3301-03-04)'
 - 'Phase 3: Democracy Denied (3301-03-27)'
-summary: The Federation's military suppression of a democratic uprising in the Falisci
-  system, ending hopes for Falisci independence.
+- Falisci  Democracy Denied (3301-03-27)
+- The War for Falisci (3301-03-07)
+- Falisci in Flames (3301-03-04)
+- GalNet Galactic War Report (3301-02-28)
+- The Fight Against Falisci (3301-02-27)
+- A Question of Security (3301-02-17)
+summary: The Federation's military suppression of a democratic uprising in the Falisci system, ending
+  hopes for Falisci independence.
 status: Resolved
-outcome: Federal forces crushed the independence movement. Falisci remained under Federal
-  control. The Falisci Democracy faction was defeated.
+outcome: Federal forces decisively defeated the independence movement and the Falisci Democracy faction.
+  Falisci remains under Federal control, with its autonomy aspirations suppressed and the conflict resolved
+  in favour of the Federation.
 significance: medium
+outcome_de: Die föderalen Streitkräfte besiegten die Unabhängigkeitsbewegung und die Fraktion Falisci
+  Democracy entscheidend. Falisci bleibt unter föderaler Kontrolle; die Bestrebungen nach mehr Autonomie
+  sind unterdrückt, und der Konflikt wurde zugunsten der Föderation entschieden.
+
 ---
 
 

@@ -4,13 +4,12 @@ title: Synteini Slave Sale Honours Emperor
 slug: synteini_slave_sale_honours_emperor
 date: '3301-04-17'
 source: GitHub
-summary: The 'Great Slaver Showdown' between Zemina Torval and Aisling Duval concluded
-  with Torval's victory. The Imperial Slavers Association provided for 2,387,567 non-citizens
-  compared to Aisling's Angels freeing 1,149,756 slaves. In honour of Emperor Hengist
-  Duval, Torval authorised the sale of 5 million Imperial Slaves at 20% off regular
-  retail price at Lagerkvist Gateway in Synteini.
-player_impact: Pilots can purchase Imperial Slaves at a 20% discount at Lagerkvist
-  Gateway in Synteini, though stock levels are initially low.
+summary: Zemina Torval won the Great Slaver Showdown against Aisling Duval, with Imperial Slavers Association
+  supporters providing for 2,387,567 non-citizens compared with 1,149,756 slaves freed by Aisling’s Angels.
+  Torval authorised the sale of five million Imperial Slaves at a 20% discount at Lagerkvist Gateway in
+  Synteini in honour of the Emperor.
+player_impact: Pilots can purchase Imperial Slaves at Lagerkvist Gateway at a 20% discount, subject to
+  limited stock.
 persons:
 - Zemina Torval
 - Aisling Duval
@@ -20,12 +19,12 @@ groups:
 - Aisling's Angels
 locations:
 - Synteini
-- Lagerkvist Gateway
 topics:
 - slavery
 - succession
-modern_impact: Torval's victory and subsequent slave sale reinforced traditional Imperial
-  slavery practices and her dominant position in the succession struggle.
+- imperial-politics
+modern_impact: The event affirmed Torval’s political position and promoted traditional Imperial slavery
+  during the succession contest following Emperor Hengist Duval’s coma.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -35,6 +34,65 @@ related_uuids:
 - afa2946a-2753-52cb-82a8-fe9a11cda814
 - 9ba11c0d-c74e-5974-a2ea-20618aabbf17
 - 4e62012c-875d-547f-a342-9e770cc04ce5
+title_de: Sklavenverkauf in Synteini ehrt den Kaiser
+summary_de: 'Zemina Torval gewann die „Great Slaver Showdown“ gegen Aisling Duval: Die Anhänger der Imperial
+  Slavers Association versorgten 2.387.567 Nichtbürger, während Aislings Engel 1.149.756 Sklaven befreiten.
+  Zur Ehre des Kaisers genehmigte Torval den Verkauf von fünf Millionen Imperial Slaves mit 20 % Rabatt
+  in Lagerkvist Gateway in Synteini.'
+player_impact_de: Piloten können Imperial Slaves in Lagerkvist Gateway mit einem Rabatt von 20 % kaufen,
+  solange der Vorrat reicht.
+modern_impact_de: Das Ereignis stärkte Torvals politische Position und förderte die traditionelle imperiale
+  Sklaverei während des Nachfolgestreits nach dem Koma von Kaiser Hengist Duval.
+body_de: 'Letzte Woche lieferten sich Zemina Torval und Aisling Duval ein Kopf-an-Kopf-Rennen in einem
+  Wettbewerb, den imperiale Bürger die ‚Great Slaver Showdown‘ getauft haben. Beide Seiten nutzten den
+  Wettbewerb als Vorwand, um ihre jeweils radikalen Philosophien über die Gesetze zur imperialen Sklaverei
+  zu fördern. Offenbar wissen wir nun endlich, welche Position die imperiale Öffentlichkeit stärker unterstützt.
+
+
+  Im Verlauf des Wettbewerbs befreiten Aislings Engel beachtliche 1.149.756 Sklaven, doch dieser Einsatz
+  wurde von den Unterstützern der Imperial Slavers Association in den Schatten gestellt, die 2.387.567
+  Nichtbürgern ein besseres Leben ermöglichten.
+
+
+  In Anerkennung der Bemühungen aller Wettbewerbsteilnehmer veröffentlichte das Büro von Senatorin Torval
+  die folgende Erklärung für GalNet:
+
+
+  „Die ISA möchte sich bei allen Teilnehmern für die überwältigende Unterstützung bedanken, die der Imperial
+  Slavers Association und der imperialen Lebensweise, die wir vertreten, entgegengebracht wurde.“
+
+
+  „Leider konnten selbst unsere hochmodernen Einrichtungen die fast zweieinhalb Millionen neuen Rekruten
+  nicht in so kurzer Zeit für den Verkauf vorbereiten. Dennoch soll nie behauptet werden, Zemina Torval
+  halte ihre Versprechen nicht.“
+
+
+  „Zu Ehren des Kaisers, zum Ruhm des Hauses Duval und in Anerkennung all dessen, was sie getan haben,
+  um unser Volk und unsere Kultur zu fördern, hat Senatorin Torval heute den Verkauf von fünf Millionen
+  Imperial Slaves genehmigt, die auf den Märkten von Lagerkvist Gateway verfügbar sein werden.“
+
+
+  „Fünf Millionen Imperial Slaves. 20 % unter dem regulären Verkaufspreis. Nur solange der Vorrat reicht.“'
+entities:
+- name: Zemina Torval
+  type: person
+  role: Imperial senator and winner of the slave-sale contest
+- name: Aisling Duval
+  type: person
+  role: Imperial princess and Torval’s opponent in the contest
+- name: Imperial Slavers Association
+  type: faction
+  role: Organisation representing Imperial slavers and Torval’s side in the competition
+- name: House of Duval
+  type: faction
+  role: Imperial ruling dynasty honoured by the discounted slave sale
+- name: Lagerkvist Gateway
+  type: station
+  role: Station hosting the discounted sale
+- name: Synteini
+  type: system
+  role: Star system where the sale took place
+arc_id: imperial-succession
 ---
 
 

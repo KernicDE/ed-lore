@@ -4,14 +4,12 @@ title: The Sinner, the Saint and the Saviour
 slug: the_sinner_the_saint_and_the_saviour
 date: '3301-05-13'
 source: GitHub
-summary: Senator Denton Patreus declared war on Quivira, sending thousands of Imperial
-  vessels to attack non-Imperial ships. Most residents were evacuated thanks to independent
-  and Federal commanders. In response to the humanitarian crisis, Aisling Duval and
-  Arissa Lavigny-Duval both set up campaigns to help displaced refugees. Aisling's
-  agents operate from Henry O'Hare's Hanger in Summerland, while Arissa's agents work
-  aboard Lambardelli's Legacy in Persephone.
-player_impact: Pilots can sign up to help refugee efforts at Henry O'Hare's Hanger
-  in Summerland (Aisling) or Lambardelli's Legacy in Persephone (Arissa).
+summary: Senator Denton Patreus declared war on Quivira and sent thousands of loyalist vessels to attack
+  non-Imperial ships, although most residents had already been evacuated. Aisling Duval and Arissa Lavigny-Duval
+  subsequently launched separate relief campaigns for the millions of displaced refugees, each recruiting
+  support through her own agents.
+player_impact: Pilots could sign up to assist Aisling's refugee-relief agents at Henry O'Hare's Hanger
+  in Summerland or Arissa's agents aboard Lambardelli's Legacy in Persephone.
 persons:
 - Denton Patreus
 - Aisling Duval
@@ -26,8 +24,10 @@ locations:
 topics:
 - humanitarian
 - war
-modern_impact: Highlights how Imperial senators leveraged humanitarian crises for
-  political advantage, with Aisling and Arissa competing for refugee support.
+- imperial-politics
+modern_impact: The episode illustrates how Imperial senators could turn military aggression and its humanitarian
+  aftermath into competing political causes. It also shows Aisling and Arissa acting within an established
+  pattern of public charity and political positioning.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -39,6 +39,59 @@ related_uuids:
 - 19cc9d6c-0c5e-5cf1-b735-d2829204507c
 - 43edb23b-b768-59b5-aded-e60cdbd79f10
 - 2dfaeb91-6521-5cf9-825a-b65f19b373fb
+title_de: Der Sünder, die Heilige und die Retterin
+summary_de: Senator Denton Patreus erklärte dem System Quivira den Krieg und schickte Tausende loyale
+  Schiffe, die nichtimperiale Raumschiffe angriffen, wobei die meisten Bewohner jedoch bereits evakuiert
+  worden waren. Aisling Duval und Arissa Lavigny-Duval starteten daraufhin getrennte Hilfskampagnen für
+  die Millionen vertriebener Flüchtlinge und rekrutierten jeweils über ihre eigenen Agenten Unterstützung.
+player_impact_de: Piloten konnten sich zur Unterstützung von Aislings Hilfsagenten bei Henry O'Hare's
+  Hanger in Summerland oder von Arissas Agenten an Bord von Lambardelli's Legacy in Persephone melden.
+modern_impact_de: Der Vorfall zeigt, wie imperiale Senatoren militärische Aggression und ihre humanitären
+  Folgen in konkurrierende politische Anliegen umwandeln konnten. Er verdeutlicht zudem, dass Aisling
+  und Arissa innerhalb eines bereits bestehenden Musters aus öffentlicher Wohltätigkeit und politischer
+  Positionierung handelten.
+body_de: "Vor zwei Tagen erklärte Senator Denton Patreus dem verarmten System Quivira offiziell den Krieg.\
+  \ Seitdem strömen Tausende von Schiffen, die Patreus treu ergeben sind, nach Quivira und bringen Tod\
+  \ und Zerstörung über alle nichtimperialen Raumschiffe, die ihnen begegnen. \n\nGlücklicherweise waren\
+  \ die meisten Bewohner von Quivira bereits erfolgreich in benachbarte Systeme evakuiert worden. Das\
+  \ ist nicht zuletzt den Bemühungen unabhängiger und föderaler Commander zu verdanken, die versuchten,\
+  \ die Pläne von Senator Patreus für Quivira zu durchkreuzen. \n\nWährend der Senator damit beginnt,\
+  \ das System unter seinen Anhängern aufzuteilen, scheinen andere Mitglieder des imperialen Hofes zutiefst\
+  \ besorgt über die Millionen vertriebener Zivilisten zu sein, die nun in imperialen Raum verloren, verärgert,\
+  \ aber noch nicht gänzlich allein sind. Um die Lage zu beruhigen, haben sowohl Aisling Duval als auch\
+  \ Arissa Lavigny-Duval Kampagnen ins Leben gerufen, die darauf abzielen, den Flüchtlingen zu helfen,\
+  \ wieder auf die Beine zu kommen. \n\nBürger, die bereit sind, die Prinzessinnen in ihrem Vorhaben zu\
+  \ unterstützen, können sich bei Henry O’Hare’s Hanger in Summerland für die Hilfe an Aislings Agenten\
+  \ anmelden. Arissas Agenten sind ebenso an Bord von Lambardelli’s Legacy in Persephone anzutreffen."
+entities:
+- name: Denton Patreus
+  type: person
+  role: Imperial senator who declared war on Quivira
+- name: Quivira
+  type: system
+  role: Impoverished system attacked by Patreus loyalists
+- name: Aisling Duval
+  type: person
+  role: Imperial princess organizing a refugee-relief campaign
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperial princess organizing a separate refugee-relief campaign
+- name: Summerland
+  type: system
+  role: System hosting Aisling's relief effort
+- name: Persephone
+  type: system
+  role: System hosting Arissa's relief effort
+- name: Henry O'Hare's Hanger
+  type: station
+  role: Base of operations for Aisling's agents
+- name: Lambardelli's Legacy
+  type: station
+  role: Base of operations for Arissa's agents
+- name: Imperium
+  type: faction
+  role: State whose Imperial court and loyalist forces figure in the crisis
+arc_id: null
 ---
 
 

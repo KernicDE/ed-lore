@@ -4,16 +4,13 @@ title: Angels Flock to Follow the People's Princess
 slug: angels_flock_to_follow_the_peoples_princess
 date: '3301-06-19'
 source: GitHub
-summary: Aisling Duval's anti-slavery campaign has gained massive momentum. Despite
-  losing a bet to Zemina Torval in April, thousands of Imperial citizens rallied to
-  Aisling's cause after being touched by her efforts to free, retrain, and rehome
-  millions of slaves. She has become one of the Empire's most influential celebrities.
-  Now Aisling and Torval clash again near the Empire's core systems. After Caspatsuria
-  citizens proved motivated by financial incentives, Aisling's Angels shifted focus
-  to Grovichun's social media networks. Both powers are negotiating with local authorities
-  to establish new command centres.
-player_impact: Pilots can support either Aisling Duval or Zemina Torval in Caspatsuria
-  and Grovichun as the two senators compete for influence near the Imperial core.
+summary: Aisling Duval's anti-slavery campaign has gained massive momentum. Despite losing a bet to Zemina
+  Torval in April, thousands of Imperial citizens rallied to Aisling's cause after being touched by her
+  efforts to free, retrain, and rehome millions of slaves. She has become one of the Empire's most influential
+  celebrities, and now she and Torval clash again near the Empire's core systems as they compete for influence
+  in Caspatsuria and Grovichun.
+player_impact: Pilots can support either Aisling Duval or Zemina Torval in Caspatsuria and Grovichun as
+  the two senators compete for influence near the Imperial core.
 persons:
 - Aisling Duval
 - Zemina Torval
@@ -22,14 +19,12 @@ groups:
 locations:
 - Caspatsuria
 - Grovichun
-- Achenar
-- Capitol
 topics:
 - slavery
 - politics
-modern_impact: Aisling Duval's surge in popularity transforms her from a fringe reformer
-  into a major Imperial political force capable of challenging established senators
-  like Torval.
+- imperial-politics
+modern_impact: Aisling Duval's surge in popularity transforms her from a fringe reformer into a major
+  Imperial political force capable of challenging established senators like Torval.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -42,6 +37,48 @@ related_uuids:
 - 3a16fb01-6bfc-56cd-ac6d-f8d6aca44977
 - 527cd62c-c144-5f7a-a149-a233d9aa7c78
 - f3b96ffc-d73d-5225-b720-e60ad7d17698
+title_de: Engel strömen herbei, um der Volksprinzessin zu folgen
+summary_de: Aisling Duvals Anti-Sklaverei-Kampagne hat massiv an Schwung gewonnen. Obwohl sie im April
+  eine Wette gegen Zemina Torval verloren hat, schlossen sich Tausende imperiale Bürger ihrem Anliegen
+  an, berührt von ihren Bemühungen, Millionen von Sklaven zu befreien, umzuschulen und neue Heimstätten
+  zu verschaffen. Sie zählt nun zu den einflussreichsten Berühmtheiten des Imperiums, und nun liefern
+  sich sie und Torval in Caspatsuria und Grovichun erneut einen Machtkampf in der Nähe der Kernsysteme
+  des Imperiums.
+player_impact_de: Piloten können entweder Aisling Duval oder Zemina Torval in Caspatsuria und Grovichun
+  unterstützen, während die beiden Senatoren um Einfluss in der Nähe der imperialen Kernsysteme konkurrieren.
+modern_impact_de: Aisling Duvals steigende Popularität verwandelt sie von einer Reformkraft am politischen
+  Rand in eine wichtige imperiale politische Größe, die es mit etablierten Senatoren wie Torval aufnehmen
+  kann.
+body_de: 'Seit Monaten arbeiten Aislings Engel unermüdlich daran, ihre Herrin auf ihrem Weg zu unterstützen,
+  im Imperium eine bedeutsame soziale Veränderung herbeizuführen. In ihren Bemühungen wurden Millionen
+  von Sklaven freigelassen, umgeschult und gemäß Aislings Wünschen neu untergebracht. Als sie im April
+  ihre Wette gegen Zemina Torval verlor, dachten viele innerhalb der imperialen Gesellschaft, dass Aislings
+  Anhänger endlich erkennen und aufgeben würden, dass sie eine aussichtslose Sache verfolgt. Stattdessen
+  geschah das Gegenteil: Tausende imperiale Bürger, deren Herzen von den Bemühungen der Volksprinzessin
+  berührt wurden, schlossen sich ihrem Anliegen an. Dadurch wurde Aisling zu einer der einflussreichsten
+  Berühmtheiten im heutigen Imperium – zur Freude ihrer einflussreichen Geldgeber. Mit dieser neugewonnenen
+  Unterstützung sieht sich die Volksprinzessin nun erneut Senatorin Zemina Torval gegenüber, denn die
+  beiden mächtigen Senatoren liefern sich einen Kampf, um in der Nähe der Kernsysteme des Imperiums Einfluss
+  zu gewinnen. Anfang letzter Woche arbeiteten beide Lager daran, die Unterstützung höherer Patrone in
+  Caspatsuria zu gewinnen. Als deutlich wurde, dass sich die Bürger Caspatsurias nur durch finanzielle
+  Anreize bewegen ließen, sorgte ein kluger Richtungswechsel des PR-Teams der Engel für eine kurzfristige,
+  intensive Aktivitätswelle in den sozialen Netzwerken von Grovichun. Anhänger beider imperialen Mächte
+  befinden sich derzeit in Gesprächen mit den jeweiligen örtlichen Behörden, um neue Kommandozentralen
+  einzurichten, von denen aus sie ihre jeweils eigene Form des imperialen Lebens verbreiten können.'
+entities:
+- name: Aisling Duval
+  type: person
+  role: Imperial princess and senator whose anti-slavery campaign and movement are described
+- name: Aisling's Angels
+  type: faction
+  role: Movement supporting Aisling Duval's social reforms and political campaigns
+- name: Zemina Torval
+  type: person
+  role: Imperial senator and Aisling Duval's rival
+- name: Empire
+  type: faction
+  role: Imperial superpower whose political landscape and citizens are affected
+arc_id: prism-senator
 ---
 
 

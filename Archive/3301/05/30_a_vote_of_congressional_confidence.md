@@ -4,13 +4,12 @@ title: A Vote of Congressional Confidence
 slug: a_vote_of_congressional_confidence
 date: '3301-05-30'
 source: GitHub
-summary: Shadow President Hudson's motion for a vote of no confidence against Halsey's
-  administration was accepted and scheduled for Monday. If successful, the Shadow
-  President would form a new administration for congressional approval; if that fails,
-  a full election is triggered. The last such mid-term transition occurred in 3264
-  when Antonia Madison ousted Eugene Cooper.
-player_impact: None directly; the outcome of Monday's vote will determine whether
-  Hudson becomes President or a full congressional election is called.
+summary: Shadow President Hudson's motion for a vote of no confidence in President Halsey's administration
+  was accepted, with the vote scheduled for Monday afternoon. If it succeeds, Hudson will be able to form
+  an administration, which must then win congressional approval; otherwise a full congressional election
+  will follow. Such mid-term success is rare, last occurring in 3264 when Antonia Madison ousted Eugene
+  Cooper.
+player_impact: Not specifically mentioned
 persons:
 - Zachary Hudson
 - Eugene Cooper
@@ -19,8 +18,10 @@ groups: []
 locations: []
 topics:
 - politics
-modern_impact: The procedural mechanics of the vote of no confidence set the stage
-  for Hudson's rapid ascension to the presidency.
+- federation
+- election
+modern_impact: This procedural battle marked a decisive step in Zachary Hudson's ascent to the presidency,
+  providing early context for the Federal political order players encounter later.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -29,6 +30,49 @@ related_uuids:
 - 9814b160-c142-5d74-9710-9c895bd4212e
 - e0dda51d-b10d-51a0-b45f-d3b564c37647
 - c97b8c8b-443c-55ad-a3e0-fad0b356f20d
+title_de: Ein Vertrauensvotum des Kongresses
+summary_de: Schattenpräsident Hudsons Antrag auf ein Misstrauensvotum gegen Präsidentin Halseys Regierung
+  wurde angenommen, die Abstimmung ist für Montagnachmittag geplant. Bei Erfolg kann Hudson eine neue
+  Regierung bilden, die anschließend vom Kongress gebilligt werden muss; andernfalls folgt eine vollständige
+  Kongresswahl. Ein solcher Erfolg mitten in der Amtszeit ist selten und geschah zuletzt 3264, als Antonia
+  Madison Eugene Cooper absetzte.
+player_impact_de: Nicht spezifisch erwähnt
+modern_impact_de: Dieser verfahrenstechnische Schlagabtausch markierte einen entscheidenden Schritt auf
+  Zachary Hudsons Weg ins Präsidentenamt und liefert frühen Kontext für die föderale politische Ordnung,
+  die Spieler später vorfinden.
+body_de: 'Es liegt Blut im Wasser, und die Politiker haben begonnen, ihre Beute zu jagen.
+
+
+  Gestern legte Schattenpräsident Hudson vor dem Kongress einen Antrag ein, mit dem er eine Abstimmung
+  über ein Misstrauensvotum gegen Präsidentin Halseys Regierung forderte. Der Antrag wurde angenommen,
+  und die Abstimmung ist für Montagnachmittag geplant.
+
+
+  Nach historisch überlieferter Verfahrensweise erhält der Schattenpräsident nach einem erfolgreichen
+  Misstrauensvotum gegen den amtierenden Präsidenten die Möglichkeit, eine Regierung zu bilden, die anschließend
+  zur Abstimmung gestellt wird. Scheitert diese, wird eine vollständige Kongresswahl ausgelöst.
+
+
+  Dass der Schattenpräsident unter diesen Umständen den Sieg davonträgt, ist nicht unbekannt, aber recht
+  selten. Das letzte Mal geschah dies 3264, als der zunehmend unbeliebte Eugene Cooper nach einem Misstrauensvotum
+  mitten in der Amtszeit von der charismatischen Antonia Madison abgesetzt wurde.'
+entities:
+- name: Zachary Hudson
+  type: person
+  role: Shadow President and mover of the vote of no confidence
+- name: Jasmina Halsey
+  type: person
+  role: President whose administration faces the vote
+- name: Congress
+  type: faction
+  role: Federal Congress voting on the motion
+- name: Eugene Cooper
+  type: person
+  role: President ousted in a 3264 mid-term vote
+- name: Antonia Madison
+  type: person
+  role: Shadow President who succeeded Cooper in 3264
+arc_id: rise-to-power
 ---
 
 

@@ -4,28 +4,24 @@ title: Chaos in the Kumo Crew
 slug: chaos_in_the_kumo_crew
 date: '3301-06-18'
 source: GitHub
-summary: Archon Delaine's acceptance of new members into the Kumo Crew has caused
-  infighting and infiltration, stalling their takeover of the Pegasi sector. The Pirate
-  King is reportedly furious at chaotic and treacherous actions being carried out
-  in his name. Kumo Crew enforcers have been dispatched to deal with the matter personally.
-  Those blocking Kumo Crew expansion throughout Pegasi are warned they will pay the
-  price for defiance.
-player_impact: Kumo Crew-aligned pilots should expect internal purges and enforcer
-  crackdowns as Delaine consolidates control over his organisation.
+summary: Archon Delaine's expansion of the Kumo Crew has triggered infighting and infiltration, slowing
+  the group's bid to dominate the Pegasi sector. Furious at chaotic and treacherous acts committed in
+  his name, Delaine has sent Kumo Crew enforcers to intervene personally and threatens harsh reprisals
+  against opponents.
+player_impact: Not specifically mentioned
 persons:
 - Archon Delaine
 groups:
 - Kumo Crew
 locations:
 - Harma
-- Pegasi Sector
 topics:
 - crime
 - piracy
-- war
+- internal conflict
 arc_id: kumo-crew-rise
-modern_impact: Growing pains within the Kumo Crew reveal the difficulty of maintaining
-  discipline while rapidly expanding a criminal empire.
+modern_impact: The article illustrates the internal strains behind the Kumo Crew's rapid expansion under
+  Archon Delaine and its reliance on intimidation and enforcers to maintain control of its criminal empire.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -34,6 +30,40 @@ related_uuids:
 - 59656dfe-af8d-554b-80eb-4370717da32b
 - 0711174c-3029-589f-8c24-2be413623997
 - 2a375cf0-f161-531e-bafa-c3c2dbfd08a6
+title_de: Chaos bei der Kumo Crew
+summary_de: Die Aufnahme neuer Mitglieder durch Archon Delaine hat bei der Kumo Crew zu internen Kämpfen
+  und Infiltration geführt und ihre Übernahme des Pegasi-Sektors verlangsamt. Wegen der in seinem Namen
+  begangenen chaotischen und verräterischen Handlungen hat der Piratenkönig persönlich Kumo-Crew-Vollstrecker
+  entsandt und Gegnern mit Vergeltung gedroht.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der Artikel verdeutlicht die inneren Spannungen, die mit der schnellen Expansion der
+  Kumo Crew unter Archon Delaine einhergehen, sowie die Abhängigkeit der Organisation von Einschüchterung
+  und Vollstreckern zur Aufrechterhaltung ihrer Herrschaft über das kriminelle Imperium.
+body_de: 'Eine piratische Gruppe zu führen, ist schwer. Die Kumo Crew wächst, allerdings nicht ohne Mühe.
+  Archon Delaine war stets ein starker Anführer und hält die schlimmsten Ausschreitungen seiner Leutnants
+  im Zaum. Tatsächlich führt er eine heterogene Gruppe krimineller Organisationen, und seit Delaine neue
+  Mitglieder aufnimmt, kommt es innerhalb der Kumo Crew häufig zu internen Kämpfen und Infiltrationen,
+  wodurch die Kumo in ihrem Bestreben verlangsamt werden, den Pegasi-Sektor zu übernehmen.
+
+
+  Gerüchte aus Harma deuten darauf hin, dass der Piratenkönig über die chaotischen, inkompetenten und
+  geradezu verräterischen Handlungen, die in seinem Namen verübt werden, außer sich ist. So sehr, dass
+  Delaine die Vollstrecker der Kumo Crew entsandt hat, um sich persönlich mit der Angelegenheit zu befassen.
+  Wer sich dem Vormarsch der Kumo Crew durch den Pegasi-Sektor entgegenstellt, wird für seinen Widerstand
+  den Preis zahlen.'
+entities:
+- name: Kumo Crew
+  type: faction
+  role: Piratical organisation experiencing infighting and expanding into Pegasi
+- name: Archon Delaine
+  type: person
+  role: Leader of the Kumo Crew, known as the Pirate King
+- name: Harma
+  type: system
+  role: Source of rumours about Delaine's anger
+- name: Kumo Crew enforcers
+  type: faction
+  role: Forces dispatched by Delaine to suppress disorder and treachery
 ---
 
 

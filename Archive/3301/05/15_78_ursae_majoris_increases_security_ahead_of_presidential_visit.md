@@ -4,13 +4,12 @@ title: 78 Ursae Majoris Increases Security Ahead of Presidential Visit
 slug: 78_ursae_majoris_increases_security_ahead_of_presidential_visit
 date: '3301-05-15'
 source: GitHub
-summary: Residents of 78 Ursae Majoris prepared Seddon Gateway for President Halsey's
-  visit with festivities and cultural displays. The Alioth Independents launched a
-  security initiative offering bonuses to bounty hunters and a military campaign against
-  the Sobek Boys cartel. Mayor Andrew Bailey of Townsend Hub announced both operations
-  would run from Townsend Hub.
-player_impact: Pilots can earn bounty hunting bonuses in the local cluster or sign
-  up for the military campaign against the Sobek Boys at Townsend Hub.
+summary: Residents of 78 Ursae Majoris prepared Seddon Gateway for President Halsey's visit with festivities
+  and cultural displays. The Alioth Independents launched a security initiative offering bonuses to bounty
+  hunters and a military campaign against the Sobek Boys cartel. Mayor Andrew Bailey of Townsend Hub announced
+  both operations would run from Townsend Hub.
+player_impact: Pilots can earn bounty hunting bonuses in the local cluster or sign up for the military
+  campaign against the Sobek Boys at Townsend Hub.
 persons:
 - Andrew Bailey
 - Jasmina Halsey
@@ -19,14 +18,15 @@ groups:
 - Sobek Boys
 locations:
 - 78 Ursae Majoris
-- Alioth
 - Seddon Gateway
 - Townsend Hub
 topics:
 - crime
 - war
-modern_impact: Demonstrates the security preparations and anti-cartel operations undertaken
-  by Alliance-aligned factions during high-profile diplomatic visits.
+- politics
+- security
+modern_impact: Demonstrates the security preparations and anti-cartel operations undertaken by Alliance-aligned
+  factions during high-profile diplomatic visits.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -37,6 +37,72 @@ related_uuids:
 - ad95a9f7-e1ac-53ac-8803-fec2e9305a16
 - 86105191-2e27-5dbd-9176-5893e40ef5cd
 - 88762111-9b1e-5467-90ce-7c1efe5c7315
+title_de: 78 Ursae Majoris erhöht Sicherheit vor Präsidentenbesuch
+summary_de: Die Bewohner von 78 Ursae Majoris bereiteten Seddon Gateway mit Festlichkeiten und kulturellen
+  Darbietungen auf den Besuch von Präsidentin Halsey vor. Die Alioth Independents starteten eine Sicherheitsinitiative
+  mit Boni für Kopfgeldjäger sowie eine Militärkampagne gegen das Kartell der Sobek Boys. Bürgermeister
+  Andrew Bailey von Townsend Hub kündigte an, dass beide Operationen von Townsend Hub aus durchgeführt
+  werden.
+player_impact_de: Piloten können Boni für Kopfgeldjagd im lokalen Sternhaufen verdienen oder sich bei
+  Townsend Hub für die Militärkampagne gegen die Sobek Boys anmelden.
+modern_impact_de: Verdeutlicht die Sicherheitsvorkehrungen und Operationen gegen Kartelle, die Allianz-nahe
+  Fraktionen während hochrangiger diplomatischer Besuche durchführen.
+body_de: 'In 78 Ursae Majoris herrscht große Aufregung, da Millionen von Bewohnern damit begonnen haben,
+  Seddon Gateway auf die Ankunft der föderalen Präsidentin Jasmina Halsey vorzubereiten. Das genaue Datum
+  der Ankunft der Präsidentin wurde noch nicht bekannt gegeben, doch die Bewohner lassen sich davon nicht
+  davon abhalten, eine Woche mit Festlichkeiten und kulturellen Darbietungen an Bord der Station zu organisieren.
+
+
+  Eine weitere Gruppe, die sich auf den Besuch der Präsidentin vorbereitet, sind die Alioth Independents,
+  die heute bekannt gegeben haben, dass sie eine Initiative zur Erhöhung der Sicherheit im lokalen Sternhaufen
+  vor Präsidentin Halseys Besuch starten werden.
+
+
+  Andrew Bailey, der Bürgermeister von Townsend Hub und örtliche Anführer der Alioth Independents, äußerte
+  sich folgendermaßen zur neuen Initiative:
+
+
+  „Wir sind uns sehr bewusst, dass, sobald Präsidentin Halsey eintrifft, die ganze Galaxis ihre Augen
+  auf unser kleines System richten wird. 78 Ursae Majoris war seit seinem Beitritt zur Allianz nichts
+  als friedlich und produktiv, und die Alioth Independents werden alles in unserer Macht stehende tun,
+  um sicherzustellen, dass es auch während des Besuchs der Präsidentin so bleibt.“
+
+
+  „Erstens werden wir eine sicherheitsbezogene Kampagne im gesamten Sternhaufen von Townsend Hub aus durchführen.
+  Im Rahmen dieser werden Agenten der Alioth Independents eine Reihe von Boni für Kopfgeldjäger anbieten,
+  die dazu beitragen, unruhige kriminelle Elemente in dem Sektor auszumerzen.“
+
+
+  „Zweitens werden Mitglieder der Alioth Independents und unsere Verbündeten eine Militärkampagne starten,
+  um das Sternhaufen endgültig von dem als Sobek Boys bekannten Verbrecherkartell zu befreien. Militärisch
+  taugliche Commander, die an der Unterstützung dieser Kampagne interessiert sind, können sich ebenfalls
+  an Bord von Townsend Hub zum aktiven Dienst anmelden.“'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Federal President visiting 78 Ursae Majoris
+- name: Andrew Bailey
+  type: person
+  role: Mayor of Townsend Hub and local leader of the Alioth Independents
+- name: Alioth Independents
+  type: faction
+  role: Launched the security and military initiatives
+- name: Sobek Boys
+  type: faction
+  role: Criminal cartel targeted by the military campaign
+- name: 78 Ursae Majoris
+  type: system
+  role: System preparing for the presidential visit
+- name: Seddon Gateway
+  type: station
+  role: Station being decorated for festivities and cultural displays
+- name: Townsend Hub
+  type: station
+  role: Base of operations for the security and military campaigns
+- name: Allianz
+  type: faction
+  role: Alliance mentioned in connection with the system joining the Alliance
+arc_id: halsey-presidency
 ---
 
 
