@@ -13,11 +13,10 @@ related_entities:
 - federal-ceti-sector-security-services
 - panem
 - kappa-fornacis
-bio: Artyukhin Ring is a star system in the Elite Dangerous universe, significant
-  from 3301-05-24 to 3301-05-24. Associated with Federal Ceti Sector Security Services,
-  Independent Autahenetsi Labour Party. The return of Onionhead to Panem has brought
-  prosperity to Kappa Fornacis farmers but crime and piracy to neighbouring systems
-  like BD-18 394.
+bio: Artyukhin Ring is a star system in the Elite Dangerous universe, significant from 3301-05-24 to 3301-05-24.
+  Associated with Federal Ceti Sector Security Services, Independent Autahenetsi Labour Party. The return
+  of Onionhead to Panem has brought prosperity to Kappa Fornacis farmers but crime and piracy to neighbouring
+  systems like BD-18 394.
 distance_to_arrival: 839
 allegiance: Empire
 government: Corporate
@@ -26,6 +25,11 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Artyukhin Ring ist ein Sternensystem im Universum von Elite Dangerous, das vom 24.05.3301 bis
+  zum 24.05.3301 von Bedeutung war. Es wird mit Federal Ceti Sector Security Services und Independent
+  Autahenetsi Labour Party in Verbindung gebracht. Die Rückkehr von Onionhead nach Panem hat den Farmern
+  von Kappa Fornacis Wohlstand gebracht, benachbarten Systemen wie BD-18 394 jedoch Kriminalität und Piraterie.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,9 +24,11 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/3722/name/Mazahuanses
 inara_url: https://inara.cz/elite/starsystem/?search=Mazahuanses
-bio: 'Mazahuanses is a star system in the Elite Dangerous universe, significant from
-  3306-10-16 to 3306-10-16. '
+bio: 'Mazahuanses is a star system in the Elite Dangerous universe, significant from 3306-10-16 to 3306-10-16. '
 reserve: Common
+bio_de: Mazahuanses ist ein Sternsystem im Universum von Elite Dangerous, das am 16.10.3306 von Bedeutung
+  war.
+
 ---
 
 <!-- AUTO-GENERATED -->

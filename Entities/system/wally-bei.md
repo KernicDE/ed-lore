@@ -24,10 +24,15 @@ economy: Terraforming
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/1216/name/Wally%20Bei
 inara_url: https://inara.cz/elite/starsystem/?search=Wally%20Bei
-bio: Wally Bei is an independent star system with a corporate government and a population
-  of over five billion, located in the core worlds. In December 3304 it became the flashpoint
-  for a brief but intense conflict between Wally Bei Technical and the Traditional Wally
-  Bei Constitution Party over accusations of stolen food shipments.
+bio: Wally Bei is an independent star system with a corporate government and a population of over five
+  billion, located in the core worlds. In December 3304 it became the flashpoint for a brief but intense
+  conflict between Wally Bei Technical and the Traditional Wally Bei Constitution Party over accusations
+  of stolen food shipments.
+bio_de: Wally Bei ist ein unabhängiges Sternensystem mit einer Unternehmensregierung und einer Bevölkerung
+  von über fünf Milliarden, das sich in den Kernwelten befindet. Im Dezember 3304 wurde es zum Auslöser
+  eines kurzen, aber intensiven Konflikts zwischen Wally Bei Technical und der Traditional Wally Bei Constitution
+  Party wegen des Vorwurfs gestohlener Nahrungsmittellieferungen.
+
 ---
 
 

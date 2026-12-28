@@ -12,11 +12,10 @@ related_entities:
 - sacra-oculus
 - pilots-federation
 - gilya-system
-bio: Bell Orbital is a starport in the Elite Dangerous universe, significant from
-  3302-04-22 to 3302-04-22. Associated with Pilots Federation, Sacra Oculus, Gilya
-  Law Party. Gilya Signature Weapons return to production at Bell Orbital in the Gilya
-  system following intervention from commercial interests, priests from Sacra Oculus,
-  and Pilots Federation Commanders.
+bio: Bell Orbital is a starport in the Elite Dangerous universe, significant from 3302-04-22 to 3302-04-22.
+  Associated with Pilots Federation, Sacra Oculus, Gilya Law Party. Gilya Signature Weapons return to
+  production at Bell Orbital in the Gilya system following intervention from commercial interests, priests
+  from Sacra Oculus, and Pilots Federation Commanders.
 distance_to_arrival: 459
 allegiance: Independent
 government: Cooperative
@@ -25,6 +24,11 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Bell Orbital ist ein Sternenhafen im Universum von Elite Dangerous und war am 22.04.3302 von Bedeutung.
+  Er ist mit der Pilotenföderation, Sacra Oculus und der Gilya Law Party verbunden. Nach dem Eingreifen
+  kommerzieller Interessen, von Priestern von Sacra Oculus und von Kommandanten der Pilotenföderation
+  nimmt Gilya Signature Weapons in Bell Orbital im Gilya-System die Produktion wieder auf.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -23,13 +23,20 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/7181/name/Polahukuna
 inara_url: https://inara.cz/elite/starsystem/?search=Polahukuna
-bio: Polahukuna is a star system in the Elite Dangerous universe, significant from
-  3301-02-20 to 3301-02-20. Associated with Polahukuna Raiders, Federal Navy. Following
-  Federal success in routing rebels from Banki and BD+03 2338, Admiral Vincent declared
-  his intention to pursue the invaders back to their homes in Polahukuna. Vincent
-  stated that the Federation will not allow terrorists to break its laws or brainwash
+bio: Polahukuna is a star system in the Elite Dangerous universe, significant from 3301-02-20 to 3301-02-20.
+  Associated with Polahukuna Raiders, Federal Navy. Following Federal success in routing rebels from Banki
+  and BD+03 2338, Admiral Vincent declared his intention to pursue the invaders back to their homes in
+  Polahukuna. Vincent stated that the Federation will not allow terrorists to break its laws or brainwash
   its people, and that the Polahukuna Raiders must learn their actions have consequences.
 reserve: Pristine
+bio_de: Polahukuna ist ein Sternensystem im Universum von Elite Dangerous, das im Zeitraum vom 3301-02-20
+  bis zum 3301-02-20 von Bedeutung war. Verbunden mit den Polahukuna Raiders und der Federal Navy. Nachdem
+  die Föderation die Rebellen in Banki und BD+03 2338 erfolgreich vertrieben hatte, erklärte Admiral Vincent
+  seine Absicht, die Eindringlinge bis zu ihren Heimatorten in Polahukuna zu verfolgen. Vincent erklärte,
+  die Föderation werde es Terroristen nicht erlauben, ihre Gesetze zu brechen oder ihre Bevölkerung einer
+  Gehirnwäsche zu unterziehen, und die Polahukuna Raiders müssten lernen, dass ihre Handlungen Konsequenzen
+  haben.
+
 ---
 
 <!-- AUTO-GENERATED -->

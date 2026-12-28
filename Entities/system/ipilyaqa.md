@@ -24,8 +24,11 @@ economy: High Tech
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/3477/name/Ipilyaqa
 inara_url: https://inara.cz/elite/starsystem/?search=Ipilyaqa
-bio: 'An Imperial high-tech system where Emperor''s Dawn insurgents maintained a
-  secret "shadow cell" after their main base was destroyed.'
+bio: An Imperial high-tech system where Emperor's Dawn insurgents maintained a secret "shadow cell" after
+  their main base was destroyed.
+bio_de: Ein imperiales Hochtechnologiesystem, in dem Aufständische von Emperor’s Dawn nach der Zerstörung
+  ihrer Hauptbasis eine geheime „Schattenzelle“ unterhielten.
+
 ---
 
 

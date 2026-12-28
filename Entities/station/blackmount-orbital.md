@@ -11,8 +11,8 @@ related_entities:
 - merope-expeditionary-fleet
 - the-pleiades-resource-enterprise
 - merope
-bio: A Federal outpost constructed in the HIP 17692 system near the Pleiades Nebula,
-  Blackmount Orbital was built specifically to monitor Thargoid activity in the region.
+bio: A Federal outpost constructed in the HIP 17692 system near the Pleiades Nebula, Blackmount Orbital
+  was built specifically to monitor Thargoid activity in the region.
 system: HIP 17692
 station_type: Orbital Station
 distance_to_arrival: 1986
@@ -22,6 +22,9 @@ economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Blackmount Orbital ist ein föderaler Außenposten im System HIP 17692 nahe dem Plejaden-Nebel und
+  wurde speziell zur Überwachung der Thargoid-Aktivität in der Region gebaut.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -23,10 +23,14 @@ economy: Extraction
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/3733/name/Ishtar
 inara_url: https://inara.cz/elite/starsystem/?search=Ishtar
-bio: Ishtar is a star system in the Elite Dangerous universe, significant from 3303-06-04
-  to 3303-06-04. Associated with Colonia Citizens Network. The Mercury Seven expedition
-  returns to Colonia after 96 days of deep-space exploration, with discoveries in
-  the Orio-Persean Conflux, Wagar's Reach, and Ishtar.
+bio: Ishtar is a star system in the Elite Dangerous universe, significant from 3303-06-04 to 3303-06-04.
+  Associated with Colonia Citizens Network. The Mercury Seven expedition returns to Colonia after 96 days
+  of deep-space exploration, with discoveries in the Orio-Persean Conflux, Wagar's Reach, and Ishtar.
+bio_de: Ishtar ist ein Sternensystem im Universum von Elite Dangerous, das am 04.06.3303 von Bedeutung
+  war. Es steht in Verbindung mit dem Colonia Citizens Network. Die Expedition Mercury Seven kehrt nach
+  96 Tagen Erkundung des tiefen Weltraums mit Entdeckungen in der Orio-Persean Conflux, in Wagar’s Reach
+  und in Ishtar nach Colonia zurück.
+
 ---
 
 

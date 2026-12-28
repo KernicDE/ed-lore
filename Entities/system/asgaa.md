@@ -24,11 +24,15 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/7799/name/Asgaa
 inara_url: https://inara.cz/elite/starsystem/?search=Asgaa
-bio: Asgaa is a star system in the Elite Dangerous universe, significant from 3301-08-06
-  to 3301-08-06. Associated with Union of Bast Liberals. Newly affected systems include
-  Altair, 39 Tauri, Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali,
-  Cauani, LTT 6705, Watha, Asgaa, and Svent.
+bio: Asgaa is a star system in the Elite Dangerous universe, significant from 3301-08-06 to 3301-08-06.
+  Associated with Union of Bast Liberals. Newly affected systems include Altair, 39 Tauri, Kamorin, Delta
+  Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani, LTT 6705, Watha, Asgaa, and Svent.
 reserve: Major
+bio_de: 'Asgaa ist ein Sternensystem im Universum von Elite Dangerous und war am 3301-08-06 von Bedeutung.
+  Verbundene Organisationen: Union of Bast Liberals. Zu den neu betroffenen Systemen gehören Altair, 39
+  Tauri, Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani, LTT 6705, Watha, Asgaa
+  und Svent.'
+
 ---
 
 <!-- AUTO-GENERATED -->

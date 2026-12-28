@@ -11,10 +11,9 @@ related_entities:
 - aegis
 - alliance
 - privateers-alliance
-bio: Redi Market is a star system in the Elite Dangerous universe, significant from
-  3304-04-06 to 3304-04-15. Associated with Atlas Corporation, Aegis, Pegasi Sector
-  security forces. Hundreds of pilots delivered commodities to Redi Market and eliminated
-  agitators in Lambda Arae to protect traders.
+bio: Redi Market is a star system in the Elite Dangerous universe, significant from 3304-04-06 to 3304-04-15.
+  Associated with Atlas Corporation, Aegis, Pegasi Sector security forces. Hundreds of pilots delivered
+  commodities to Redi Market and eliminated agitators in Lambda Arae to protect traders.
 system: Lambda Arae
 station_type: Orbital Station
 distance_to_arrival: 967.938048
@@ -24,6 +23,11 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Redi Market ist ein Sternsystem im Universum von Elite Dangerous, das vom 3304-04-06 bis zum 3304-04-15
+  Bedeutung erlangte. Assoziiert mit Atlas Corporation, Aegis, Sicherheitskräften des Pegasi Sector. Hunderte
+  von Piloten lieferten Waren an Redi Market und beseitigten Aufwiegler in Lambda Arae, um die Händler
+  zu schützen.
+
 ---
 
 <!-- AUTO-GENERATED -->

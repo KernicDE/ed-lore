@@ -24,13 +24,19 @@ economy: Extraction
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/15277/name/Munshin
 inara_url: https://inara.cz/elite/starsystem/?search=Munshin
-bio: 'Munshin is a system in Elite Dangerous, significant from 3301-08-13 to 3304-09-22.
-  Associated with Libertas Cooperative, Kumo Crew. Notable events include: Weekly
-  summary covering Maddox Hurd''s criminal connections causing investor flight from
-  Herculean Machines, the announcement of Alliance presidenti...; Weekly summary covering
-  Vanya Driscoll''s analysis of Alliance presidential candidates, Lloyd Hardacre''s
+bio: 'Munshin is a system in Elite Dangerous, significant from 3301-08-13 to 3304-09-22. Associated with
+  Libertas Cooperative, Kumo Crew. Notable events include: Weekly summary covering Maddox Hurd''s criminal
+  connections causing investor flight from Herculean Machines, the announcement of Alliance presidenti...;
+  Weekly summary covering Vanya Driscoll''s analysis of Alliance presidential candidates, Lloyd Hardacre''s
   arrest after his robot exposed corporate fr...'
 reserve: Depleted
+bio_de: 'Munshin ist ein System in Elite Dangerous, das von 3301-08-13 bis 3304-09-22 von Bedeutung war.
+  Es steht in Verbindung mit Libertas Cooperative und Kumo Crew. Zu den bemerkenswerten Ereignissen gehören:
+  eine Wochenzusammenfassung zu Maddox Hurd''s kriminellen Verbindungen, die Anleger zum Ausstieg aus
+  Herculean Machines veranlassten, die Ankündigung des Präsidenten...; eine Wochenzusammenfassung zu Vanya
+  Driscolls Analyse der Präsidentschaftskandidaten der Allianz, Lloyd Hardacres Verhaftung nachdem sein
+  Roboter die Unternehmensfr... aufdeckte'
+
 ---
 
 <!-- AUTO-GENERATED -->

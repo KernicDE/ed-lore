@@ -22,8 +22,10 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/10/name/Styx
 inara_url: https://inara.cz/elite/starsystem/?search=Styx
-bio: 'Styx is a star system in the Elite Dangerous universe, significant from 3302-10-21
-  to 3302-10-21. '
+bio: 'Styx is a star system in the Elite Dangerous universe, significant from 3302-10-21 to 3302-10-21. '
+bio_de: Styx ist ein Sternensystem im Universum von Elite Dangerous, das vom 3302-10-21 bis zum 3302-10-21
+  von Bedeutung war.
+
 ---
 
 

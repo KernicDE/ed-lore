@@ -24,12 +24,18 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/5813861/name/Pleiades%20Sector%20CW-U%20B3-2
 inara_url: https://inara.cz/elite/starsystem/?search=Pleiades%20Sector%20CW-U%20B3-2
-bio: 'Pleiades Sector CW-U B3-2 is a system in Elite Dangerous, significant from 3308-06-30
-  to 3308-08-11. Associated with Azimuth Biotech, Alliance Defence Force. Notable
-  events include: Salvation announces the Proteus Wave construction in HIP 22460,
-  declaring it will be the final battlefield to eradicate Thargoids from the galaxy,
-  ...; Vox Galactica reporter Jade Sanderlyn broadcasts from HIP 22460 describing
+bio: 'Pleiades Sector CW-U B3-2 is a system in Elite Dangerous, significant from 3308-06-30 to 3308-08-11.
+  Associated with Azimuth Biotech, Alliance Defence Force. Notable events include: Salvation announces
+  the Proteus Wave construction in HIP 22460, declaring it will be the final battlefield to eradicate
+  Thargoids from the galaxy, ...; Vox Galactica reporter Jade Sanderlyn broadcasts from HIP 22460 describing
   intense fighting, seven capital ships with experimental weaponry, and Si...'
+bio_de: 'Pleiades Sector CW-U B3-2 ist ein System in Elite Dangerous, das vom 3308-06-30 bis zum 3308-08-11
+  von Bedeutung ist. Verbunden mit Azimuth Biotech, Alliance Defence Force. Bemerkenswerte Ereignisse
+  sind unter anderem: Salvation kündigt den Bau der Proteus Wave in HIP 22460 an und erklärt, dass es
+  das letzte Schlachtfeld zur Auslöschung der Thargoids in der Galaxie sein werde, ...; Die Vox-Galactica-Reporterin
+  Jade Sanderlyn sendet aus HIP 22460 und beschreibt heftige Kämpfe, sieben Großkampfschiffe mit experimentellen
+  Waffen und Si...'
+
 ---
 
 

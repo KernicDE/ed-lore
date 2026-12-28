@@ -24,9 +24,13 @@ economy: Agriculture
 second_economy: Refinery
 reserve: Common
 edsm_url: https://www.edsm.net/en/system?search=Morrina
-bio: 'An Alliance system with nearly a billion inhabitants, Morrina experienced severe
-  civil unrest in early 3302 due to rampant criminal activity that prompted the Pro-Alliance
-  Party to issue system-wide kill orders.'
+bio: An Alliance system with nearly a billion inhabitants, Morrina experienced severe civil unrest in
+  early 3302 due to rampant criminal activity that prompted the Pro-Alliance Party to issue system-wide
+  kill orders.
+bio_de: Morrina, ein System der Allianz mit fast einer Milliarde Einwohnern, erlebte Anfang 3302 schwere
+  soziale Unruhen infolge grassierender Kriminalität, die die Pro-Allianz-Partei zur Verhängung systemweiter
+  Tötungsaufträge veranlasste.
+
 ---
 
 <!-- AUTO-GENERATED -->

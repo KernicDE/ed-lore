@@ -23,8 +23,10 @@ economy: Colony
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/18062/name/Fomalhaut
 inara_url: https://inara.cz/elite/starsystem/?search=Fomalhaut
-bio: 'Fomalhaut is a star system in the Elite Dangerous universe, significant from
-  3301-11-04 to 3301-11-04. '
+bio: 'Fomalhaut is a star system in the Elite Dangerous universe, significant from 3301-11-04 to 3301-11-04. '
+bio_de: Fomalhaut ist ein Sternensystem im Universum von Elite Dangerous, das vom 3301-11-04 bis zum 3301-11-04
+  von Bedeutung war.
+
 ---
 
 

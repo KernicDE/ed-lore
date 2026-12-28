@@ -11,8 +11,8 @@ related_entities:
 - vodel
 - core-dynamics
 - bhattra
-bio: 'Levinson Orbital is a starport in the Elite Dangerous universe, significant
-  from 3307-12-09 to 3307-12-09. Associated with Core Dynamics, Vodel. '
+bio: 'Levinson Orbital is a starport in the Elite Dangerous universe, significant from 3307-12-09 to 3307-12-09.
+  Associated with Core Dynamics, Vodel. '
 distance_to_arrival: 232
 allegiance: Independent
 government: Confederacy
@@ -20,6 +20,9 @@ economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Levinson Orbital ist ein Sternenhafen im Universum von Elite Dangerous, der vom 09.12.3307 bis
+  zum 09.12.3307 von Bedeutung war. Er wird mit Core Dynamics und Vodel in Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

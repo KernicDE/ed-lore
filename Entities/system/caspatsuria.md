@@ -23,9 +23,13 @@ economy: High Tech
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/16817/name/Caspatsuria
 inara_url: https://inara.cz/elite/starsystem/?search=Caspatsuria
-bio: Caspatsuria is a star system in the Elite Dangerous universe, significant from
-  3301-06-19 to 3301-06-19. After Caspatsuria citizens proved motivated by financial
-  incentives, Aisling's Angels shifted focus to Grovichun's social media networks.
+bio: Caspatsuria is a star system in the Elite Dangerous universe, significant from 3301-06-19 to 3301-06-19.
+  After Caspatsuria citizens proved motivated by financial incentives, Aisling's Angels shifted focus
+  to Grovichun's social media networks.
+bio_de: Caspatsuria ist ein Sternsystem im Universum von Elite Dangerous, das am 19.06.3301 von Bedeutung
+  war. Nachdem sich die Bürger von Caspatsuria durch finanzielle Anreize motivieren ließen, verlagerte
+  Aisling's Angels seinen Schwerpunkt auf die sozialen Mediennetzwerke von Grovichun.
+
 ---
 
 

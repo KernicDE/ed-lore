@@ -24,8 +24,11 @@ economy: Terraforming
 second_economy: Service
 edsm_url: https://www.edsm.net/en/system/id/17817/name/Bletii
 inara_url: https://inara.cz/elite/starsystem/?search=Bletii
-bio: 'Bletii is a star system in the Elite Dangerous universe, significant from 3311-03-19
-  to 3311-03-19. Associated with Brewer Corporation. '
+bio: 'Bletii is a star system in the Elite Dangerous universe, significant from 3311-03-19 to 3311-03-19.
+  Associated with Brewer Corporation. '
+bio_de: Bletii ist ein Sternensystem im Elite-Dangerous-Universum, das vom 3311-03-19 bis zum 3311-03-19
+  von Bedeutung war. Es steht in Verbindung mit Brewer Corporation.
+
 ---
 
 

@@ -24,9 +24,13 @@ economy: Extraction
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/1293/name/Tau%20Ceti
 inara_url: https://inara.cz/elite/starsystem/?search=Tau%20Ceti
-bio: Tau Ceti is a star system in the Elite Dangerous universe, significant from 3301-07-05
-  to 3307-04-13. In 2242, the Federation Accord united many colonies, with Taylor
-  Colony in Tau Ceti becoming the first signatory outside Sol.
+bio: Tau Ceti is a star system in the Elite Dangerous universe, significant from 3301-07-05 to 3307-04-13.
+  In 2242, the Federation Accord united many colonies, with Taylor Colony in Tau Ceti becoming the first
+  signatory outside Sol.
+bio_de: Tau Ceti ist ein Sternensystem im Universum von Elite Dangerous, das vom 05.07.3301 bis zum 13.04.3307
+  von Bedeutung war. Im Jahr 2242 vereinte das Federation Accord zahlreiche Kolonien, wobei Taylor Colony
+  in Tau Ceti zur ersten Unterzeichnerin außerhalb von Sol wurde.
+
 ---
 
 

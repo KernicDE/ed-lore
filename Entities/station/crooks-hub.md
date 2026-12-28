@@ -10,9 +10,12 @@ station_type: Starport
 related_entities:
 - lawd-26
 - toolfa
-bio: Crook's Hub is a star system in the Elite Dangerous universe, significant from
-  3301-02-25 to 3301-02-25. Raw gold from Stone's discovery was found aboard his abandoned
-  Sidewinder at Crook's Hub in Toolfa.
+bio: Crook's Hub is a star system in the Elite Dangerous universe, significant from 3301-02-25 to 3301-02-25.
+  Raw gold from Stone's discovery was found aboard his abandoned Sidewinder at Crook's Hub in Toolfa.
+bio_de: Crook's Hub ist ein Sternensystem im Universum von Elite Dangerous, das am 25.02.3301 von Bedeutung
+  war. Rohgold aus Stones Entdeckung wurde an Bord seines verlassenen Sidewinder im System Crook's Hub
+  in Toolfa gefunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

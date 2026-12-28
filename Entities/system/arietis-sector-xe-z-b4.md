@@ -24,8 +24,11 @@ economy: Military
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/782252/name/Arietis%20Sector%20XE-Z%20b4
 inara_url: https://inara.cz/elite/starsystem/?search=Arietis%20Sector%20XE-Z%20b4
-bio: A sparsely populated independent military system, Arietis Sector XE-Z b4 was
-  the site of a rare joint Federal-Imperial anti-Thargoid operation in early 3304.
+bio: A sparsely populated independent military system, Arietis Sector XE-Z b4 was the site of a rare joint
+  Federal-Imperial anti-Thargoid operation in early 3304.
+bio_de: Arietis Sector XE-Z b4 war ein dünn besiedeltes unabhängiges Militärsystem und war Anfang 3304
+  Schauplatz einer seltenen gemeinsamen Operation von Föderation und Imperium gegen die Thargoiden.
+
 ---
 
 

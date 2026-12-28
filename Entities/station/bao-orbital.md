@@ -13,8 +13,7 @@ related_entities:
 - 20-ophiuchi
 - thiel-port
 - crown-terminal
-bio: 'Bao Orbital is a starport in the Elite Dangerous universe, significant from
-  3301-07-22 to 3301-07-22. '
+bio: 'Bao Orbital is a starport in the Elite Dangerous universe, significant from 3301-07-22 to 3301-07-22. '
 distance_to_arrival: 333
 allegiance: Independent
 government: Cooperative
@@ -22,6 +21,9 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Bao Orbital ist ein Sternenhafen im Universum von Elite Dangerous, der am 3301-07-22 von Bedeutung
+  war.
+
 ---
 
 <!-- AUTO-GENERATED -->

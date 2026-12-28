@@ -24,9 +24,12 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/10528/name/Antal
 inara_url: https://inara.cz/elite/starsystem/?search=Antal
-bio: 'An independent high-tech communist system governed by the Guardians of Harmony,
-  Antal is the historical home of Utopia and the legacy of Rishi Antal''s transcendental
-  technology research.'
+bio: An independent high-tech communist system governed by the Guardians of Harmony, Antal is the historical
+  home of Utopia and the legacy of Rishi Antal's transcendental technology research.
+bio_de: Antal ist ein unabhängiges, hochtechnologisch ausgerichtetes kommunistisches System unter der
+  Herrschaft der Guardians of Harmony. Es ist die historische Heimat von Utopia und das Erbe von Rishi
+  Antals Forschungen zu transzendentaler Technologie.
+
 ---
 
 

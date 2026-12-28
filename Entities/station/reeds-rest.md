@@ -11,8 +11,8 @@ related_entities:
 - obsidian-orbital
 - aegis
 - bhal
-bio: An orbital station in the Merope system, Reed's Rest was among the starports
-  targeted by Thargoid attacks during the escalation of the alien conflict in 3304.
+bio: An orbital station in the Merope system, Reed's Rest was among the starports targeted by Thargoid
+  attacks during the escalation of the alien conflict in 3304.
 system: Merope
 station_type: Orbital Station
 distance_to_arrival: 2101
@@ -23,6 +23,9 @@ second_economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Reed’s Rest ist eine Orbitstation im Merope-System, die zu den Sternenhäfen gehörte, die während
+  der Eskalation des außerirdischen Konflikts im Jahr 3304 Ziel von Angriffen der Thargoiden wurden.
+
 ---
 
 <!-- AUTO-GENERATED -->

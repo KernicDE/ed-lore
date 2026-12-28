@@ -11,11 +11,10 @@ related_entities:
 - gurragchaa-gateway
 - warkushanui
 - hinz-hub
-bio: Tsunenaga Dock is a starport in the Iapodes system that experienced mysterious
-  technical malfunctions during the early spread of the technological plague in late
-  3301 and early 3302. The station was listed among facilities suffering from service
-  disruptions later attributed to Unknown Artefact interference, though it initially
-  avoided the full suspension of services seen at other ports.
+bio: Tsunenaga Dock is a starport in the Iapodes system that experienced mysterious technical malfunctions
+  during the early spread of the technological plague in late 3301 and early 3302. The station was listed
+  among facilities suffering from service disruptions later attributed to Unknown Artefact interference,
+  though it initially avoided the full suspension of services seen at other ports.
 system: Iapodes
 station_type: Orbital Station
 distance_to_arrival: 226
@@ -25,6 +24,12 @@ economy: Terraforming
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Tsunenaga Dock ist ein Sternenhafen im System Iapodes, der während der anfänglichen Ausbreitung
+  der technologischen Plage Ende 3301 und Anfang 3302 rätselhafte technische Störungen erlebte. Die Station
+  wurde unter den Einrichtungen aufgeführt, die unter Dienstunterbrechungen litten, die später auf Störungen
+  durch Unknown Artefacts zurückgeführt wurden, obwohl sie zunächst die vollständige Diensteinstellung
+  vermied, wie sie an anderen Häfen zu beobachten war.
+
 ---
 
 <!-- AUTO-GENERATED -->

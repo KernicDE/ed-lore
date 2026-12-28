@@ -11,10 +11,12 @@ related_entities:
 - alioth
 - federation
 - empire
-bio: 'Nerah City is a star system in the Elite Dangerous universe, significant from
-  3303-05-21 to 3303-10-28. '
+bio: 'Nerah City is a star system in the Elite Dangerous universe, significant from 3303-05-21 to 3303-10-28. '
 system: Alioth
 station_type: Orbital Station
+bio_de: Nerah City ist ein Sternensystem im Elite-Dangerous-Universum, das vom 21.05.3303 bis zum 28.10.3303
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -17,12 +17,17 @@ coords:
   z: -1167.65625
 edsm_url: https://www.edsm.net/en/system/id/1475056/name/Trapezium%20Sector%20YU-X%20c1-2
 inara_url: https://inara.cz/elite/starsystem/?search=Trapezium%20Sector%20YU-X%20c1-2
-bio: 'Trapezium Sector YU-X c1-2 is a system in Elite Dangerous, significant from
-  3307-06-18 to 3309-08-17. Associated with Taurus Mining Ventures, Azimuth Biochemicals,
-  Aegis. Notable events include: Pilots discover the Proteus, an Anaconda from the
-  Hesperus, at a historical battlefield on Trapezium Sector YU-X c1-2 1a.; Aegis and
-  Taurus Mining Ventures launch rival Guardian artefact collection campaigns in PMD2009
-  48.'
+bio: 'Trapezium Sector YU-X c1-2 is a system in Elite Dangerous, significant from 3307-06-18 to 3309-08-17.
+  Associated with Taurus Mining Ventures, Azimuth Biochemicals, Aegis. Notable events include: Pilots
+  discover the Proteus, an Anaconda from the Hesperus, at a historical battlefield on Trapezium Sector
+  YU-X c1-2 1a.; Aegis and Taurus Mining Ventures launch rival Guardian artefact collection campaigns
+  in PMD2009 48.'
+bio_de: 'Trapezium Sector YU-X c1-2 ist ein System in Elite Dangerous, das vom 18.06.3307 bis zum 17.08.3309
+  von Bedeutung war. In Verbindung gebracht wird es mit Taurus Mining Ventures, Azimuth Biochemicals und
+  Aegis. Zu den bemerkenswerten Ereignissen gehören: Piloten entdecken die Proteus, eine Anaconda aus
+  der Hesperus, auf einem historischen Schlachtfeld in Trapezium Sector YU-X c1-2 1a. Aegis und Taurus
+  Mining Ventures starten rivalisierende Kampagnen zur Sammlung von Guardian-Artefakten in PMD2009 48.'
+
 ---
 
 

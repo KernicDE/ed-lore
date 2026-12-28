@@ -24,12 +24,18 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/9516/name/Cuchua
 inara_url: https://inara.cz/elite/starsystem/?search=Cuchua
-bio: Cuchua is a star system in the Elite Dangerous universe, significant from 3301-07-08
-  to 3301-07-24. Associated with Kumo Crew, Lavigny's Legion. Senators Patreus and
-  Lavigny-Duval launched a united Imperial offensive against the Kumo Crew after Cuchua
-  came under attack. Lavigny's Legion deployed to assist Patreus's forces, with the
-  Velites Squadron spearheading operations code-named 'Charybdis' and 'Davy Jones'
-  in Cuchua and Harma.
+bio: Cuchua is a star system in the Elite Dangerous universe, significant from 3301-07-08 to 3301-07-24.
+  Associated with Kumo Crew, Lavigny's Legion. Senators Patreus and Lavigny-Duval launched a united Imperial
+  offensive against the Kumo Crew after Cuchua came under attack. Lavigny's Legion deployed to assist
+  Patreus's forces, with the Velites Squadron spearheading operations code-named 'Charybdis' and 'Davy
+  Jones' in Cuchua and Harma.
+bio_de: Cuchua ist ein Sternsystem im Universum von Elite Dangerous, das vom 08.07.3301 bis zum 24.07.3301
+  von Bedeutung war. Es steht in Verbindung mit der Kumo Crew und Lavignys Legion. Nachdem Cuchua angegriffen
+  worden war, starteten die Senatoren Patreus und Lavigny-Duval eine gemeinsame imperiale Offensive gegen
+  die Kumo Crew. Lavignys Legion wurde zur Unterstützung der Streitkräfte Patreus eingesetzt; das Velites
+  Squadron bildete die Spitze der unter den Decknamen „Charybdis“ und „Davy Jones“ durchgeführten Operationen
+  in Cuchua und Harma.
+
 ---
 
 

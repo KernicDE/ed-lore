@@ -24,10 +24,13 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/10607/name/Gyhldekala
 inara_url: https://inara.cz/elite/starsystem/?search=Gyhldekala
-bio: Gyhldekala is a star system in the Elite Dangerous universe, significant from
-  3302-09-08 to 3302-10-27. Associated with United Research Council. The United Research
-  Council lifted preparatory restrictions near the Clayakarma, Nauo, Gyhldekala, Boga,
-  and Kpaniya systems.
+bio: Gyhldekala is a star system in the Elite Dangerous universe, significant from 3302-09-08 to 3302-10-27.
+  Associated with United Research Council. The United Research Council lifted preparatory restrictions
+  near the Clayakarma, Nauo, Gyhldekala, Boga, and Kpaniya systems.
+bio_de: Gyhldekala ist ein Sternensystem im Universum von Elite Dangerous, das von 3302-09-08 bis 3302-10-27
+  bedeutsam war. Es steht in Verbindung mit United Research Council. United Research Council hob die vorbereitenden
+  Beschränkungen in der Nähe der Systeme Clayakarma, Nauo, Gyhldekala, Boga und Kpaniya auf.
+
 ---
 
 

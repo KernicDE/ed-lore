@@ -24,10 +24,14 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/4225/name/Delta%20Pavonis
 inara_url: https://inara.cz/elite/starsystem/?search=Delta%20Pavonis
-bio: Delta Pavonis is a star system in the Elite Dangerous universe, significant from
-  3302-02-25 to 3307-12-31. Associated with Canonn Interstellar Research Group. Two
-  Pilots' Federation members were also killed in the Rhea and Delta Pavonis systems,
-  their ships laser-branded 'FOR JAMESON'.
+bio: Delta Pavonis is a star system in the Elite Dangerous universe, significant from 3302-02-25 to 3307-12-31.
+  Associated with Canonn Interstellar Research Group. Two Pilots' Federation members were also killed
+  in the Rhea and Delta Pavonis systems, their ships laser-branded 'FOR JAMESON'.
+bio_de: Delta Pavonis ist ein Sternsystem im Universum von Elite Dangerous und von Bedeutung vom 3302-02-25
+  bis 3307-12-31. Es ist mit der Canonn Interstellar Research Group assoziiert. Auch zwei Mitglieder der
+  Pilotenföderation kamen in den Systemen Rhea und Delta Pavonis ums Leben; ihre Schiffe waren mit dem
+  Laserzeichen „FOR JAMESON“ versehen.
+
 ---
 
 

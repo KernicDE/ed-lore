@@ -22,10 +22,14 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/12390/name/Pancienses
 inara_url: https://inara.cz/elite/starsystem/?search=Pancienses
-bio: Pancienses is a star system in the Elite Dangerous universe, significant from
-  3301-07-15 to 3301-07-15. Associated with Lavigny's Legion, Velites Squadron. During
-  the Pancienses war, he discovered his manoeuvres prevented weapons lock from Fer-de-Lance
-  interdictors.
+bio: Pancienses is a star system in the Elite Dangerous universe, significant from 3301-07-15 to 3301-07-15.
+  Associated with Lavigny's Legion, Velites Squadron. During the Pancienses war, he discovered his manoeuvres
+  prevented weapons lock from Fer-de-Lance interdictors.
+bio_de: Pancienses ist ein Sternensystem im Universum von Elite Dangerous, das vom 15.07.3301 bis zum
+  15.07.3301 von Bedeutung war. Es steht in Verbindung mit Lavigny's Legion und Velites Squadron. Während
+  des Krieges von Pancienses entdeckte er, dass seine Manöver Zielerfassungen durch Fer-de-Lance-Abfangjäger
+  verhinderten.
+
 ---
 
 

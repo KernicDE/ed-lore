@@ -24,11 +24,15 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/2072/name/Aapelinja
 inara_url: https://inara.cz/elite/starsystem/?search=Aapelinja
-bio: Aapelinja is a star system in the Elite Dangerous universe, significant from
-  3301-04-02 to 3301-04-02. Associated with Tanmark Defence Force, Kappa Fornacis
-  Farmers Union. Despite the Federal ban, Onionhead sales continue to grow from Panem's
-  Harvestport, with supply reaching as far as Berrivi and Aapelinja.
+bio: Aapelinja is a star system in the Elite Dangerous universe, significant from 3301-04-02 to 3301-04-02.
+  Associated with Tanmark Defence Force, Kappa Fornacis Farmers Union. Despite the Federal ban, Onionhead
+  sales continue to grow from Panem's Harvestport, with supply reaching as far as Berrivi and Aapelinja.
 reserve: Pristine
+bio_de: Aapelinja ist ein Sternsystem im Universum von Elite Dangerous, das vom 02.04.3301 bis zum 02.04.3301
+  von Bedeutung ist. Es steht in Verbindung mit Tanmark Defence Force und Kappa Fornacis Farmers Union.
+  Trotz des föderalen Verbots steigen die Verkaufszahlen von Onionhead aus Panems Harvestport weiter an,
+  wobei die Versorgung bis nach Berrivi und Aapelinja reicht.
+
 ---
 
 <!-- AUTO-GENERATED -->

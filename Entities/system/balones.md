@@ -22,13 +22,19 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/10329/name/Balones
 inara_url: https://inara.cz/elite/starsystem/?search=Balones
-bio: Balones is a star system in the Elite Dangerous universe, significant from 3303-01-05
-  to 3303-01-12. Associated with Balones Gold Touch Systems. Balones Gold Touch Systems
-  appeals for mined osmium, praseodymium, and methanol monohydrate crystals to develop
-  advanced deep-space probes, citing alien shipwrecks and Synuefe ruins as motivation.
-  Balones Gold Touch Systems' appeal for materials to build deep-space probes concludes
-  successfully.
+bio: Balones is a star system in the Elite Dangerous universe, significant from 3303-01-05 to 3303-01-12.
+  Associated with Balones Gold Touch Systems. Balones Gold Touch Systems appeals for mined osmium, praseodymium,
+  and methanol monohydrate crystals to develop advanced deep-space probes, citing alien shipwrecks and
+  Synuefe ruins as motivation. Balones Gold Touch Systems' appeal for materials to build deep-space probes
+  concludes successfully.
 reserve: Major
+bio_de: Balones ist ein Sternsystem im Universum von Elite Dangerous, das von 3303-01-05 bis 3303-01-12
+  von Bedeutung war. In Verbindung mit Balones Gold Touch Systems. Balones Gold Touch Systems ruft zur
+  Spende von abgebautem Osmium, Praseodym und Methanolmonohydrat-Kristallen zur Entwicklung fortschrittlicher
+  Tiefenraumsonden auf und führt außerirdische Wracks sowie die Ruinen von Synuefe als Motivation an.
+  Die Aufrufe von Balones Gold Touch Systems zur Bereitstellung von Materialien für den Bau von Tiefenraumsonden
+  enden erfolgreich.
+
 ---
 
 <!-- AUTO-GENERATED -->

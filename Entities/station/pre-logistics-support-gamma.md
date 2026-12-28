@@ -11,9 +11,8 @@ related_entities:
 - merope-expeditionary-fleet
 - merope
 - monis-hub
-bio: A starport serving the Pleiades Resource Enterprise and Merope Expeditionary
-  Fleet, PRE Logistics Support Gamma operated as a critical logistics node in the
-  Pleiades region between late 3302 and mid-3303.
+bio: A starport serving the Pleiades Resource Enterprise and Merope Expeditionary Fleet, PRE Logistics
+  Support Gamma operated as a critical logistics node in the Pleiades region between late 3302 and mid-3303.
 system: Pleiades Sector IH-V c2-5
 station_type: Outpost
 distance_to_arrival: 852
@@ -23,6 +22,10 @@ economy: Military
 have_market: true
 have_shipyard: false
 have_outfitting: false
+bio_de: Als Sternenhafen, der die Pleiades Resource Enterprise und die Merope Expeditionary Fleet versorgte,
+  fungierte PRE Logistics Support Gamma zwischen Ende 3302 und Mitte 3303 als kritischer Logistikknotenpunkt
+  in der Region der Plejaden.
+
 ---
 
 <!-- AUTO-GENERATED -->

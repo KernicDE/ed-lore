@@ -5,11 +5,16 @@ type: person
 first_seen_date: '3302-09-23'
 last_seen_date: '3303-05-04'
 mention_count: 6
-bio: 'Raan Corsen is a Commander in Elite Dangerous lore, active from 3302-09-23 to
-  3303-05-04. Affiliated with MetaDrive Inc.. Notable activities include: A weak signal
-  from the Col 70 Sector has been detected, coinciding with thousands of covert messages.;
-  Commander Salomé (Kahina Tijani Loren) was killed in the Arumclaw system by a bounty
-  hunter known as ''Besieger'', while her co-conspirators remain a...'
+bio: 'Raan Corsen is a Commander in Elite Dangerous lore, active from 3302-09-23 to 3303-05-04. Affiliated
+  with MetaDrive Inc.. Notable activities include: A weak signal from the Col 70 Sector has been detected,
+  coinciding with thousands of covert messages.; Commander Salomé (Kahina Tijani Loren) was killed in
+  the Arumclaw system by a bounty hunter known as ''Besieger'', while her co-conspirators remain a...'
+bio_de: 'Raan Corsen ist ein Commander in der Lore von Elite Dangerous, aktiv vom 23.09.3302 bis zum 04.05.3303.
+  Assoziiert mit MetaDrive Inc. Zu den bemerkenswerten Ereignissen gehören: Aus dem Sektor Col 70 wurde
+  ein schwaches Signal festgestellt, das mit Tausenden geheimen Nachrichten zusammenfällt.; Commander
+  Salomé (Kahina Tijani Loren) wurde im System Arumclaw von einem Kopfgeldjäger namens „Besieger“ getötet,
+  während ihre Mitverschwörer weiterhin ein ...'
+
 ---
 
 

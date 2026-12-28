@@ -9,8 +9,8 @@ related_entities:
 - balones-gold-touch-systems
 - balones
 - synuefe
-bio: 'Tiedemann Dock is a starport in the Elite Dangerous universe, significant from
-  3303-01-05 to 3303-01-12. Associated with Balones Gold Touch Systems. '
+bio: 'Tiedemann Dock is a starport in the Elite Dangerous universe, significant from 3303-01-05 to 3303-01-12.
+  Associated with Balones Gold Touch Systems. '
 system: Balones
 station_type: Orbital Station
 distance_to_arrival: 1648
@@ -21,6 +21,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Tiedemann Dock ist ein Sternenhafen im Universum von Elite Dangerous, bedeutsam vom 05.01.3303
+  bis zum 12.01.3303. In Verbindung mit Balones Gold Touch Systems.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -21,9 +21,12 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/1057/name/Latugara
 inara_url: https://inara.cz/elite/starsystem/?search=Latugara
-bio: 'Latugara is a star system in the Elite Dangerous universe, significant from
-  3302-09-15 to 3302-10-13. Associated with Latugara PLC. '
+bio: 'Latugara is a star system in the Elite Dangerous universe, significant from 3302-09-15 to 3302-10-13.
+  Associated with Latugara PLC. '
 reserve: Pristine
+bio_de: Latugara ist ein Sternsystem im Elite-Dangerous-Universum, das vom 15.09.3302 bis zum 13.10.3302
+  von Bedeutung war. Assoziiert mit Latugara PLC.
+
 ---
 
 <!-- AUTO-GENERATED -->

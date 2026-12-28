@@ -20,9 +20,11 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/743/name/Alpha%20Caeli
 inara_url: https://inara.cz/elite/starsystem/?search=Alpha%20Caeli
-bio: 'Alpha Caeli is a star system in the Elite Dangerous universe, significant from
-  3309-04-25 to 3309-04-25. '
+bio: 'Alpha Caeli is a star system in the Elite Dangerous universe, significant from 3309-04-25 to 3309-04-25. '
 reserve: Common
+bio_de: Alpha Caeli ist ein Sternensystem im Elite-Dangerous-Universum, das am 3309-04-25 von Bedeutung
+  war.
+
 ---
 
 <!-- AUTO-GENERATED -->

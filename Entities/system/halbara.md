@@ -21,11 +21,16 @@ economy: Industrial
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/10513/name/Halbara
 inara_url: https://inara.cz/elite/starsystem/?search=Halbara
-bio: Halbara is a star system in the Elite Dangerous universe, significant from 3302-02-22
-  to 3302-05-06. Associated with Carmack Intergalactic Mining Association. Benjamin
-  Gorrister, founder of the Carmack Intergalactic Mining Association, honours the
-  winners of the CIMA prospectors competition at Wasden Colony in Halbara.
+bio: Halbara is a star system in the Elite Dangerous universe, significant from 3302-02-22 to 3302-05-06.
+  Associated with Carmack Intergalactic Mining Association. Benjamin Gorrister, founder of the Carmack
+  Intergalactic Mining Association, honours the winners of the CIMA prospectors competition at Wasden
+  Colony in Halbara.
 reserve: Major
+bio_de: Halbara ist ein Sternensystem im Universum von Elite Dangerous, das von 3302-02-22 bis 3302-05-06
+  bedeutsam war. Es steht in Verbindung mit Carmack Intergalactic Mining Association. Benjamin Gorrister,
+  der Gründer von Carmack Intergalactic Mining Association, ehrt die Gewinner des CIMA-Prospectors-Wettbewerbs
+  in Wasden Colony in Halbara.
+
 ---
 
 Halbara is an independent system governed by the Workers of Halbara People's Party under a communist administration, home to approximately 3.7 million inhabitants with an industrial economy supported by colony development. Located in a region with connections to multiple mining and extraction territories, the system has cultivated a distinct political identity that sets it apart from the corporate-dominated or aristocratic governance models prevalent in neighbouring space. Its medium security rating reflects both its relative stability and the ongoing challenges of maintaining order across a dispersed population.

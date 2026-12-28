@@ -11,8 +11,11 @@ related_entities:
 - gliese-972
 - cao-junga
 - wredguia-sx-l-d7-92
-bio: 'Col 285 Sector WA-L b9-3 is a star system in the Elite Dangerous universe, significant
-  from 3301-03-12 to 3301-03-12. Associated with Sirius Corporation. '
+bio: 'Col 285 Sector WA-L b9-3 is a star system in the Elite Dangerous universe, significant from 3301-03-12
+  to 3301-03-12. Associated with Sirius Corporation. '
+bio_de: Col 285 Sector WA-L b9-3 ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-03-12
+  bis 3301-03-12 von Bedeutung war. Verbindungen bestehen zu Sirius Corporation.
+
 ---
 
 

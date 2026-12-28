@@ -5,11 +5,16 @@ type: technology
 first_seen_date: '3307-04-27'
 last_seen_date: '3307-06-18'
 mention_count: 4
-bio: Adamastor megaship is a technology in the Elite Dangerous universe, mentioned
-  from 3307-04-27 to 3307-06-18. Developed or used by Azimuth Biochemicals. Pilots
-  report new contact from 'Salvation' near the Hesperus and Adamastor. Commander Tyler
-  Thorsen describes receiving a request to locate old signal beacons that could help
-  find survivors from the megaship.
+bio: Adamastor megaship is a technology in the Elite Dangerous universe, mentioned from 3307-04-27 to
+  3307-06-18. Developed or used by Azimuth Biochemicals. Pilots report new contact from 'Salvation' near
+  the Hesperus and Adamastor. Commander Tyler Thorsen describes receiving a request to locate old signal
+  beacons that could help find survivors from the megaship.
+bio_de: Adamastor megaship ist eine Technologie im Universum von Elite Dangerous, die vom 27.04.3307 bis
+  zum 18.06.3307 erwähnt wurde. Sie wurde von Azimuth Biochemicals entwickelt oder verwendet. Piloten
+  berichten von neuem Kontakt mit „Salvation“ in der Nähe der Hesperus und der Adamastor. Commander Tyler
+  Thorsen beschreibt, dass er die Bitte erhielt, alte Signalbaken ausfindig zu machen, die bei der Suche
+  nach Überlebenden vom Megaschiff helfen könnten.
+
 ---
 
 

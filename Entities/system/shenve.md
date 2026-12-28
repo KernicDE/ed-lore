@@ -24,10 +24,13 @@ economy: Agriculture
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/47637187/name/Shenve
 inara_url: https://inara.cz/elite/starsystem/?search=Shenve
-bio: Shenve is a star system in the Elite Dangerous universe, significant from 3306-10-15
-  to 3309-02-16. Associated with Alliance Expeditionary Pact, Pilots Federation. Thargoids
-  reappear in the Witch Head Nebula, swarming through Onoros, Lembass, Haki, Wellington
-  and Shenve.
+bio: Shenve is a star system in the Elite Dangerous universe, significant from 3306-10-15 to 3309-02-16.
+  Associated with Alliance Expeditionary Pact, Pilots Federation. Thargoids reappear in the Witch Head
+  Nebula, swarming through Onoros, Lembass, Haki, Wellington and Shenve.
+bio_de: Shenve ist ein Sternsystem im Universum von Elite Dangerous, das vom 15.10.3306 bis zum 16.02.3309
+  von Bedeutung war. Es ist mit dem Alliance Expeditionary Pact und der Pilotenföderation verbunden. Thargoiden
+  tauchen im Witch Head Nebula wieder auf und schwärmen durch Onoros, Lembass, Haki, Wellington und Shenve.
+
 ---
 
 

@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/15136/name/Xelabara
 inara_url: https://inara.cz/elite/starsystem/?search=Xelabara
-bio: Xelabara is a star system in the Elite Dangerous universe, significant from 3301-11-19
-  to 3301-11-25. Associated with Drug Empire of Xelabara, Farmer's Cooperative of
-  Kappa Fornacis.
+bio: Xelabara is a star system in the Elite Dangerous universe, significant from 3301-11-19 to 3301-11-25.
+  Associated with Drug Empire of Xelabara, Farmer's Cooperative of Kappa Fornacis.
+bio_de: Xelabara ist ein Sternsystem im Elite-Dangerous-Universum, das vom 19.11.3301 bis zum 25.11.3301
+  von Bedeutung war. In Verbindung mit dem Drug Empire of Xelabara und der Farmer's Cooperative of Kappa
+  Fornacis.
+
 ---
 
 

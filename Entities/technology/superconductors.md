@@ -5,10 +5,15 @@ type: technology
 first_seen_date: '3307-05-20'
 last_seen_date: '3307-06-25'
 mention_count: 4
-bio: Superconductors are advanced materials essential for the construction of large-scale
-  spacecraft and military vessels, particularly Farragut-class Battlecruisers. In August
-  3302 they were among the key resources requested by the Federation for a naval expansion
-  initiative intended to add three new capital ships to the Federal fleet.
+bio: Superconductors are advanced materials essential for the construction of large-scale spacecraft and
+  military vessels, particularly Farragut-class Battlecruisers. In August 3302 they were among the key
+  resources requested by the Federation for a naval expansion initiative intended to add three new capital
+  ships to the Federal fleet.
+bio_de: Supraleiter sind fortschrittliche Materialien, die für den Bau großer Raumschiffe und Militärschiffe,
+  insbesondere von Schlachtkreuzern der Farragut-Klasse, unerlässlich sind. Im August 3302 gehörten sie
+  zu den wichtigsten Ressourcen, die die Föderation für eine militärische Expansionsinitiative anforderte,
+  mit der die Federal Fleet um drei neue Großkampfschiffe ergänzt werden sollte.
+
 ---
 
 

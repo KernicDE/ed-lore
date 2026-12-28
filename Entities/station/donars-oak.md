@@ -11,10 +11,13 @@ related_entities:
 - pleiades-nebula
 - federal-intelligence-agency
 - federal-times
-bio: An orbital station in the Pleiades Sector IR-W d1-55, Donar's Oak became a critical
-  humanitarian hub during the Thargoid conflict.
+bio: An orbital station in the Pleiades Sector IR-W d1-55, Donar's Oak became a critical humanitarian
+  hub during the Thargoid conflict.
 system: Pleiades Sector IR-W d1-55
 station_type: Orbital Station
+bio_de: Eine Orbitalstation im Pleiades Sector IR-W d1-55. Donar's Oak wurde während des Thargoiden-Konflikts
+  zu einem bedeutenden humanitären Knotenpunkt.
+
 ---
 
 <!-- AUTO-GENERATED -->

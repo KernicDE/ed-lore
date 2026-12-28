@@ -13,9 +13,9 @@ related_entities:
 - 20-ophiuchi
 - thiel-port
 - crown-terminal
-bio: Chargaff Port is a starport in the Elite Dangerous universe, significant from
-  3301-07-22 to 3301-07-22. The Cerberus Plague has forced shutdown of key station
-  services across multiple starports in Dajoar, Eleu, and 20 Ophiuchi.
+bio: Chargaff Port is a starport in the Elite Dangerous universe, significant from 3301-07-22 to 3301-07-22.
+  The Cerberus Plague has forced shutdown of key station services across multiple starports in Dajoar,
+  Eleu, and 20 Ophiuchi.
 distance_to_arrival: 5565
 allegiance: Independent
 government: Cooperative
@@ -24,6 +24,10 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Chargaff Port ist ein Sternenhafen im Universum von Elite Dangerous und war am 22.07.3301 von
+  Bedeutung. Die Cerberus-Plage hat zur Abschaltung wichtiger Stationsdienste in mehreren Sternenhäfen
+  in Dajoar, Eleu und 20 Ophiuchi gezwungen.
+
 ---
 
 <!-- AUTO-GENERATED -->

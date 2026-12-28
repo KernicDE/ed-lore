@@ -21,12 +21,18 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/17770/name/Lidpar
 inara_url: https://inara.cz/elite/starsystem/?search=Lidpar
-bio: Lidpar is a star system in the Elite Dangerous universe, significant from 3303-03-23
-  to 3303-03-30. Associated with Union of Lidpar Green Party. Authorities in the Lidpar
-  system reported a sharp increase in criminals attacking pilots and disrupting trade.
-  The Union of Lidpar Green Party placed a kill order on wanted ships and requested
-  battle weapons, reactive armour and advanced medicines for local security forces.
+bio: Lidpar is a star system in the Elite Dangerous universe, significant from 3303-03-23 to 3303-03-30.
+  Associated with Union of Lidpar Green Party. Authorities in the Lidpar system reported a sharp increase
+  in criminals attacking pilots and disrupting trade. The Union of Lidpar Green Party placed a kill order
+  on wanted ships and requested battle weapons, reactive armour and advanced medicines for local security
+  forces.
 reserve: Common
+bio_de: Lidpar ist ein Sternensystem im Universum von Elite Dangerous, das vom 23.03.3303 bis zum 30.03.3303
+  von Bedeutung war. Es ist mit der Union of Lidpar Green Party verbunden. Die Behörden des Lidpar-Systems
+  meldeten einen starken Anstieg von Kriminellen, die Piloten angriffen und den Handel störten. Die Union
+  of Lidpar Green Party erließ eine Abschussorder für gesuchte Schiffe und bat um Kampfwaffen, reaktive
+  Panzerung und moderne Medikamente für die lokalen Sicherheitskräfte.
+
 ---
 
 <!-- AUTO-GENERATED -->

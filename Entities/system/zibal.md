@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/8321/name/Zibal
 inara_url: https://inara.cz/elite/starsystem/?search=Zibal
-bio: Zibal is a star system in the Elite Dangerous universe, significant from 3304-07-20
-  to 3304-07-27. Associated with League of Reparation. The tri-superpower taskforce
-  launches a campaign to eliminate League of Reparation strongholds in Zibal and Ienpalang.
-  The operation in Zibal is coordinated by Zibal Power Co, while Ienpalang Corporation
-  supports action in Ienpalang.
+bio: Zibal is a star system in the Elite Dangerous universe, significant from 3304-07-20 to 3304-07-27.
+  Associated with League of Reparation. The tri-superpower taskforce launches a campaign to eliminate
+  League of Reparation strongholds in Zibal and Ienpalang. The operation in Zibal is coordinated by Zibal
+  Power Co, while Ienpalang Corporation supports action in Ienpalang.
 reserve: Major
+bio_de: Zibal ist ein Sternensystem im Universum von Elite Dangerous, das vom 20.07.3304 bis zum 27.07.3304
+  von Bedeutung war. Es wird mit der League of Reparation in Verbindung gebracht. Die Truppe der drei
+  Supermächte startet eine Kampagne zur Beseitigung von Stützpunkten der League of Reparation in Zibal
+  und Ienpalang. Die Operation in Zibal wird von Zibal Power Co koordiniert, während Ienpalang Corporation
+  die Aktion in Ienpalang unterstützt.
+
 ---
 
 <!-- AUTO-GENERATED -->

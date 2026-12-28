@@ -24,9 +24,13 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/2848/name/Neris
 inara_url: https://inara.cz/elite/starsystem/?search=Neris
-bio: Neris is a star system in the Elite Dangerous universe, significant from 3301-06-06
-  to 3301-06-06. Associated with Utopia. Under Simguru Pranav Antal, the Utopian Commune
-  Programme expanded to Polevnic, Neris, HIP 117972, and HIP 1389.
+bio: Neris is a star system in the Elite Dangerous universe, significant from 3301-06-06 to 3301-06-06.
+  Associated with Utopia. Under Simguru Pranav Antal, the Utopian Commune Programme expanded to Polevnic,
+  Neris, HIP 117972, and HIP 1389.
+bio_de: Neris ist ein Sternsystem im Elite-Dangerous-Universum und war am 06.06.3301 von Bedeutung. Es
+  ist mit Utopia verbunden. Unter Simguru Pranav Antal wurde das Utopian Commune Programme nach Polevnic,
+  Neris, HIP 117972 und HIP 1389 ausgedehnt.
+
 ---
 
 

@@ -24,10 +24,14 @@ economy: Refinery
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/47638639/name/Wellington
 inara_url: https://inara.cz/elite/starsystem/?search=Wellington
-bio: Wellington is a star system in the Elite Dangerous universe, significant from
-  3306-10-15 to 3306-10-15. Associated with Pilots Federation, Alliance, Alliance
-  Expeditionary Pact. Thargoids reappear in the Witch Head Nebula, swarming through
-  Onoros, Lembass, Haki, Wellington and Shenve.
+bio: Wellington is a star system in the Elite Dangerous universe, significant from 3306-10-15 to 3306-10-15.
+  Associated with Pilots Federation, Alliance, Alliance Expeditionary Pact. Thargoids reappear in the
+  Witch Head Nebula, swarming through Onoros, Lembass, Haki, Wellington and Shenve.
+bio_de: Wellington ist ein Sternensystem im Universum von Elite Dangerous, das am 15.10.3306 von Bedeutung
+  war. Es ist mit der Pilotenföderation, der Allianz und dem Alliance Expeditionary Pact verbunden. Die
+  Thargoids tauchen erneut im Witch Head Nebula auf und schwärmen durch Onoros, Lembass, Haki, Wellington
+  und Shenve.
+
 ---
 
 

@@ -11,10 +11,9 @@ related_entities:
 - pilots-federation
 - marlinism-reformation-party
 - free-marlinist-movement
-bio: Tilman Point is a star system in the Elite Dangerous universe, significant from
-  3307-07-15 to 3307-07-29. Associated with Pilots Federation, Marlinist Colonies.
-  The NMLA bombs Stillman Hub in HIP 22550 and Tilman Point in Hyades Sector RO-P
-  b6-6, killing tens of thousands.
+bio: Tilman Point is a star system in the Elite Dangerous universe, significant from 3307-07-15 to 3307-07-29.
+  Associated with Pilots Federation, Marlinist Colonies. The NMLA bombs Stillman Hub in HIP 22550 and
+  Tilman Point in Hyades Sector RO-P b6-6, killing tens of thousands.
 system: Hyades Sector RO-P b6-6
 station_type: Orbital Station
 distance_to_arrival: 493
@@ -25,6 +24,11 @@ second_economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Tilman Point ist ein Sternsystem im Universum von Elite Dangerous, bedeutsam vom 15.07.3307 bis
+  zum 29.07.3307. In Verbindung mit der Pilotenföderation und den Marlinist Colonies. Die NMLA verübt
+  Bombenanschläge auf Stillman Hub in HIP 22550 und Tilman Point in Hyades Sector RO-P b6-6 und tötet
+  dabei Zehntausende.
+
 ---
 
 <!-- AUTO-GENERATED -->

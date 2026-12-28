@@ -21,9 +21,12 @@ economy: Extraction
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/3086/name/Modigi
 inara_url: https://inara.cz/elite/starsystem/?search=Modigi
-bio: 'Modigi is a star system in the Elite Dangerous universe, significant from 3308-11-30
-  to 3308-11-30. Associated with Imperial Navy. '
+bio: 'Modigi is a star system in the Elite Dangerous universe, significant from 3308-11-30 to 3308-11-30.
+  Associated with Imperial Navy. '
 reserve: Pristine
+bio_de: Modigi ist ein Sternsystem im Universum von Elite Dangerous und war am 3308-11-30 von Bedeutung.
+  Es wird der Imperial Navy zugeordnet.
+
 ---
 
 <!-- AUTO-GENERATED -->

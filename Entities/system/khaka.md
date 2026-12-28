@@ -24,11 +24,16 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/16445/name/Khaka
 inara_url: https://inara.cz/elite/starsystem/?search=Khaka
-bio: Khaka is a star system in the Elite Dangerous universe, significant from 3301-03-20
-  to 3301-03-26. Associated with Lugh for Equality, Federal Navy, Crimson State Group.
-  Congress temporarily withdrew the Federal Navy from Lugh, diverting vessels to Qureshi
-  Enterprise in Khaka pending a decision on how to end the conflict.
+bio: Khaka is a star system in the Elite Dangerous universe, significant from 3301-03-20 to 3301-03-26.
+  Associated with Lugh for Equality, Federal Navy, Crimson State Group. Congress temporarily withdrew
+  the Federal Navy from Lugh, diverting vessels to Qureshi Enterprise in Khaka pending a decision on how
+  to end the conflict.
 reserve: Common
+bio_de: Khaka ist ein Sternsystem im Universum von Elite Dangerous, das vom 20.03.3301 bis zum 26.03.3301
+  von Bedeutung war. Verbunden mit Lugh for Equality, Federal Navy und Crimson State Group. Der Kongress
+  zog die Federal Navy vorläufig aus Lugh ab und verlegte Schiffe nach Qureshi Enterprise in Khaka, bis
+  darüber entschieden wurde, wie der Konflikt beendet werden soll.
+
 ---
 
 <!-- AUTO-GENERATED -->

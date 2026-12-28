@@ -11,8 +11,8 @@ related_entities:
 - gutamaya-corporation
 - patrons-of-law
 - nehet-silver-ring
-bio: 'Syromyatnikov Horizons is a star system in the Elite Dangerous universe, significant
-  from 3301-04-11 to 3301-04-16. Associated with Citizens of Tradition. '
+bio: 'Syromyatnikov Horizons is a star system in the Elite Dangerous universe, significant from 3301-04-11
+  to 3301-04-16. Associated with Citizens of Tradition. '
 system: Nu
 station_type: Orbital Station
 distance_to_arrival: 1425
@@ -22,6 +22,9 @@ economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Syromyatnikov Horizons ist ein Sternsystem im Elite-Dangerous-Universum, das vom 11.04.3301 bis
+  zum 16.04.3301 von Bedeutung war. Es wird mit den Citizens of Tradition in Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

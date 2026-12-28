@@ -18,8 +18,11 @@ economy: None
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/9084912/name/Synuefe%20XO-P%20c22-17
 inara_url: https://inara.cz/elite/starsystem/?search=Synuefe%20XO-P%20c22-17
-bio: 'Synuefe XO-P c22-17 is a star system in the Elite Dangerous universe, significant
-  from 3303-01-24 to 3303-01-24. '
+bio: 'Synuefe XO-P c22-17 is a star system in the Elite Dangerous universe, significant from 3303-01-24
+  to 3303-01-24. '
+bio_de: Synuefe XO-P c22-17 ist ein Sternsystem im Universum von Elite Dangerous, das vom 24.01.3303 bis
+  zum 24.01.3303 von Bedeutung war.
+
 ---
 
 

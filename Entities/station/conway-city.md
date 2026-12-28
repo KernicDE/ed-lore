@@ -9,10 +9,9 @@ related_entities:
 - 'null'
 - ltt-4961
 - gregs-legacy
-bio: Conway City is a star system in the Elite Dangerous universe, significant from
-  3303-07-14 to 3303-07-21. Associated with NULL. The organisation received massive
-  material deliveries to Conway City and successfully eliminated agitators from the
-  system.
+bio: Conway City is a star system in the Elite Dangerous universe, significant from 3303-07-14 to 3303-07-21.
+  Associated with NULL. The organisation received massive material deliveries to Conway City and successfully
+  eliminated agitators from the system.
 system: LTT 4961
 station_type: Orbital Station
 distance_to_arrival: 22
@@ -23,6 +22,10 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Conway City ist ein Sternsystem im Elite-Dangerous-Universum, das vom 14.07.3303 bis zum 21.07.3303
+  von Bedeutung war. Es wird mit NULL in Verbindung gebracht. Die Organisation erhielt massive Materiallieferungen
+  nach Conway City und beseitigte erfolgreich Agitatoren aus dem System.
+
 ---
 
 <!-- AUTO-GENERATED -->

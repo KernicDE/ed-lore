@@ -24,12 +24,17 @@ economy: Agriculture
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/14145/name/Zearla
 inara_url: https://inara.cz/elite/starsystem/?search=Zearla
-bio: Zearla is a star system in the Elite Dangerous universe, significant from 3302-11-18
-  to 3305-01-10. Associated with Imperial Navy, Federal Navy, League of Zearla. The
-  League of Zearla and Sirsir Co run parallel military supply campaigns for the Federal
-  and Imperial navies respectively, delivering battle weapons, armour and supplies.
-  Wreaken Construction has assembled a large convoy of heavy construction ships and
-  support vessels in the Zearla system.
+bio: Zearla is a star system in the Elite Dangerous universe, significant from 3302-11-18 to 3305-01-10.
+  Associated with Imperial Navy, Federal Navy, League of Zearla. The League of Zearla and Sirsir Co run
+  parallel military supply campaigns for the Federal and Imperial navies respectively, delivering battle
+  weapons, armour and supplies. Wreaken Construction has assembled a large convoy of heavy construction
+  ships and support vessels in the Zearla system.
+bio_de: Zearla ist ein Sternsystem im Elite-Dangerous-Universum, das vom 18.11.3302 bis zum 10.01.3305
+  von Bedeutung war. In Verbindung stehend mit Imperial Navy, Federal Navy, League of Zearla. Die League
+  of Zearla und Sirsir Co führten parallel Militärversorgungskampagnen für die Föderale und die Imperiale
+  Marine durch und lieferten Kampfwaffen, Panzerungen und Versorgungsgüter. Wreaken Construction stellte
+  im Zearla-System einen großen Konvoi schwerer Bauschiffe und Unterstützungsschiffe zusammen.
+
 ---
 
 

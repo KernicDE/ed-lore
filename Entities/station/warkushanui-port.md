@@ -13,8 +13,11 @@ related_entities:
 - warkushanui
 - mars
 - sulus
-bio: 'Warkushanui Port is a starport in the Elite Dangerous universe, significant
-  from 3304-08-25 to 3304-08-26. Associated with Alliance, Lakon Spaceways. '
+bio: 'Warkushanui Port is a starport in the Elite Dangerous universe, significant from 3304-08-25 to 3304-08-26.
+  Associated with Alliance, Lakon Spaceways. '
+bio_de: Warkushanui Port ist ein Sternenhafen im Universum von Elite Dangerous, der vom 25.08.3304 bis
+  zum 26.08.3304 von Bedeutung war. Assoziiert mit Allianz und Lakon Spaceways.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,8 +11,8 @@ related_entities:
 - harma
 - pic-tok
 - rhea
-bio: An outpost in the Pic Tok system that was among the starports affected by the
-  technological plague of early 3302.
+bio: An outpost in the Pic Tok system that was among the starports affected by the technological plague
+  of early 3302.
 system: Pic Tok
 station_type: Outpost
 distance_to_arrival: 431.864087
@@ -22,6 +22,9 @@ economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Ein Außenposten im System Pic Tok, der zu den Sternenhäfen gehörte, die von der technologischen
+  Seuche Anfang 3302 betroffen waren.
+
 ---
 
 <!-- AUTO-GENERATED -->

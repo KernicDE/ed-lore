@@ -24,8 +24,11 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/24533/name/George%20Pantazis
 inara_url: https://inara.cz/elite/starsystem/?search=George%20Pantazis
-bio: 'George Pantazis is a star system in the Elite Dangerous universe, significant
-  from 3308-05-12 to 3308-05-12. Associated with Federal Times. '
+bio: 'George Pantazis is a star system in the Elite Dangerous universe, significant from 3308-05-12 to
+  3308-05-12. Associated with Federal Times. '
+bio_de: George Pantazis ist ein Sternsystem im Universum von Elite Dangerous, das am 12.05.3308 von Bedeutung
+  war. Es steht in Verbindung mit der Federal Times.
+
 ---
 
 

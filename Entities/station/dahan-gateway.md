@@ -13,10 +13,9 @@ related_entities:
 - liberal-party
 - dahan
 - whitson-hub
-bio: Dahan Gateway is a star system in the Elite Dangerous universe, significant from
-  3301-06-10 to 3301-06-10. Associated with Alliance. Following the failed Federal
-  invasion of Eranin in late 3300, Federal and Alliance campaigners clashed politically
-  in the Dahan sector.
+bio: Dahan Gateway is a star system in the Elite Dangerous universe, significant from 3301-06-10 to 3301-06-10.
+  Associated with Alliance. Following the failed Federal invasion of Eranin in late 3300, Federal and
+  Alliance campaigners clashed politically in the Dahan sector.
 distance_to_arrival: 464
 allegiance: Independent
 government: Corporate
@@ -25,6 +24,10 @@ second_economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Dahan Gateway ist ein Sternensystem im Universum von Elite Dangerous, das am 10.06.3301 von Bedeutung
+  war. In Verbindung mit der Allianz. Nach der fehlgeschlagenen föderalen Invasion von Eranin Ende 3300
+  lieferten sich föderale und Allianz-Aktivisten im Sektor Dahan politische Auseinandersetzungen.
+
 ---
 
 <!-- AUTO-GENERATED -->

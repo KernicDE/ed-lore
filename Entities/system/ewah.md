@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/5739/name/Ewah
 inara_url: https://inara.cz/elite/starsystem/?search=Ewah
-bio: Ewah is a star system in the Elite Dangerous universe, significant from 3301-07-09
-  to 3301-07-09. Associated with Utopia. Pranav Antal's expansion into Ewah was blocked.
+bio: Ewah is a star system in the Elite Dangerous universe, significant from 3301-07-09 to 3301-07-09.
+  Associated with Utopia. Pranav Antal's expansion into Ewah was blocked.
+bio_de: Ewah ist ein Sternensystem im Universum von Elite Dangerous, das am 09.07.3301 von Bedeutung war.
+  Es wird mit Utopia in Verbindung gebracht. Pranav Antals Expansion nach Ewah wurde blockiert.
+
 ---
 
 

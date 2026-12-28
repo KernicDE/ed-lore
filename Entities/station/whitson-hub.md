@@ -13,8 +13,11 @@ related_entities:
 - liberal-party
 - dahan
 - dahan-gateway
-bio: 'Whitson Hub is a star system in the Elite Dangerous universe, significant from
-  3301-06-10 to 3301-06-10. Associated with Alliance. '
+bio: 'Whitson Hub is a star system in the Elite Dangerous universe, significant from 3301-06-10 to 3301-06-10.
+  Associated with Alliance. '
+bio_de: Whitson Hub ist ein Sternsystem im Universum von Elite Dangerous und war vom 3301-06-10 bis 3301-06-10
+  bedeutsam. Es ist mit der Allianz verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

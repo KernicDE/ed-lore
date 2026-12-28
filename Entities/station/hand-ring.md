@@ -11,10 +11,9 @@ related_entities:
 - ho-hsi-jet-comms-limited
 - freedom-party-of-ho-hsi
 - ho-hsi
-bio: Hand Ring is a star system in the Elite Dangerous universe, significant from
-  3303-09-22 to 3303-09-22. Associated with Ho Hsi Jet Comms Limited, Freedom Party
-  of Ho Hsi. The Freedom Party of Ho Hsi has withdrawn its forces, and pilots who
-  supported the winning faction can collect rewards from Hand Ring.
+bio: Hand Ring is a star system in the Elite Dangerous universe, significant from 3303-09-22 to 3303-09-22.
+  Associated with Ho Hsi Jet Comms Limited, Freedom Party of Ho Hsi. The Freedom Party of Ho Hsi has withdrawn
+  its forces, and pilots who supported the winning faction can collect rewards from Hand Ring.
 distance_to_arrival: 6
 allegiance: Independent
 government: Democracy
@@ -23,6 +22,11 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Hand Ring ist ein Sternensystem im Universum von Elite Dangerous, das am 22.09.3303 von Bedeutung
+  war. Steht in Verbindung mit Ho Hsi Jet Comms Limited und der Freedom Party of Ho Hsi. Die Freedom Party
+  of Ho Hsi hat ihre Streitkräfte abgezogen, und Piloten, die die siegreiche Fraktion unterstützt haben,
+  können ihre Belohnungen in Hand Ring abholen.
+
 ---
 
 <!-- AUTO-GENERATED -->

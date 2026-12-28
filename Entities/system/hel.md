@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/11398/name/Hel
 inara_url: https://inara.cz/elite/starsystem/?search=Hel
-bio: Hel is a star system in the Elite Dangerous universe, significant from 3301-07-08
-  to 3301-12-17. Associated with Emperor's Grace, Cosmic State, Hammer Arms. They
-  agreed to a joint venture in technology and weapons research and development, plus
-  a joint military exercise in the Hel system. Leader Tyllerius Adle III condemned
-  the deal and laid siege to the League of Hel, putting the system in lockdown.
+bio: Hel is a star system in the Elite Dangerous universe, significant from 3301-07-08 to 3301-12-17.
+  Associated with Emperor's Grace, Cosmic State, Hammer Arms. They agreed to a joint venture in technology
+  and weapons research and development, plus a joint military exercise in the Hel system. Leader Tyllerius
+  Adle III condemned the deal and laid siege to the League of Hel, putting the system in lockdown.
 reserve: Common
+bio_de: Hel ist ein Sternensystem im Universum von Elite Dangerous und war vom 3301-07-08 bis zum 3301-12-17
+  von Bedeutung. Es wird in Verbindung mit Emperor's Grace, Cosmic State und Hammer Arms gebracht. Sie
+  vereinbarten ein Gemeinschaftsunternehmen im Bereich der Technologie- und Waffenforschung und -entwicklung
+  sowie eine gemeinsame Militärübung im System Hel. Anführer Tyllerius Adle III. verurteilte die Vereinbarung
+  und begann eine Belagerung der League of Hel, wodurch das System abgeriegelt wurde.
+
 ---
 
 <!-- AUTO-GENERATED -->

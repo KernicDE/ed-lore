@@ -11,13 +11,17 @@ related_entities:
 - alliance
 - empire
 - federation
-bio: Tionisla Orbital Graveyard is a starport in the Elite Dangerous universe, significant
-  from 3302-08-05 to 3302-12-02. Associated with Tionisla government, Federation.
-  A new vessel was interred at the Tionisla Orbital Graveyard for the first time in
-  over a hundred years, briefly transmitting the repeating message "OTSEAFOTSEAF"
-  before a power failure.
+bio: Tionisla Orbital Graveyard is a starport in the Elite Dangerous universe, significant from 3302-08-05
+  to 3302-12-02. Associated with Tionisla government, Federation. A new vessel was interred at the Tionisla
+  Orbital Graveyard for the first time in over a hundred years, briefly transmitting the repeating message
+  "OTSEAFOTSEAF" before a power failure.
 system: Tionisla
 station_type: Orbital Station
+bio_de: Tionisla Orbital Graveyard ist ein Sternenhafen im Universum von Elite Dangerous, bedeutsam vom
+  05.08.3302 bis zum 02.12.3302. In Verbindung mit der Regierung von Tionisla und der Föderation. Erstmals
+  seit über hundert Jahren wurde ein neues Schiff im Tionisla Orbital Graveyard bestattet; kurz zuvor
+  übermittelte es die sich wiederholende Nachricht „OTSEAFOTSEAF“, bevor es zu einem Stromausfall kam.
+
 ---
 
 <!-- AUTO-GENERATED -->

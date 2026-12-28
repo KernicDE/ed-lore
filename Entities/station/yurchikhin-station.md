@@ -10,9 +10,8 @@ related_entities:
 - andhrimi
 - empire
 - federation
-bio: 'Yurchikhin Station is a starport in the Elite Dangerous universe, significant
-  from 3303-03-16 to 3303-03-23. Associated with Alectrona Imperial Society, Empire,
-  Federation. '
+bio: 'Yurchikhin Station is a starport in the Elite Dangerous universe, significant from 3303-03-16 to
+  3303-03-23. Associated with Alectrona Imperial Society, Empire, Federation. '
 system: Andhrimi
 station_type: Orbital Station
 distance_to_arrival: 10
@@ -23,6 +22,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Yurchikhin Station ist ein Sternenhafen im Universum von Elite Dangerous und war vom 16.03.3303
+  bis zum 23.03.3303 von Bedeutung. Verknüpft mit Alectrona Imperial Society, dem Imperium und der Föderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

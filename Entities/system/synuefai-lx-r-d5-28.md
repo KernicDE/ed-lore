@@ -23,9 +23,11 @@ security: Medium
 economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/16393112/name/Synuefai%20LX-R%20d5-28
 inara_url: https://inara.cz/elite/starsystem/?search=Synuefai%20LX-R%20d5-28
-bio: 'Synuefai LX-R d5-28 is a star system in the Elite Dangerous universe, significant
-  from 3303-11-10 to 3303-11-17. Associated with Alliance, Spinward Marches Alliance
-  Concern. '
+bio: 'Synuefai LX-R d5-28 is a star system in the Elite Dangerous universe, significant from 3303-11-10
+  to 3303-11-17. Associated with Alliance, Spinward Marches Alliance Concern. '
+bio_de: Synuefai LX-R d5-28 ist ein Sternensystem im Universum von Elite Dangerous, das vom 3303-11-10
+  bis zum 3303-11-17 von Bedeutung war. Es ist der Allianz und dem Spinward Marches Alliance Concern zugeordnet.
+
 ---
 
 

@@ -24,10 +24,14 @@ economy: Extraction
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/16460/name/Quator
 inara_url: https://inara.cz/elite/starsystem/?search=Quator
-bio: Quator is a star system in the Elite Dangerous universe, significant from 3305-10-22
-  to 3305-10-28. Associated with Scythe of Panem, Federal Intelligence Agency, Bruthanvan
-  Co. Militant members respond with violence in the Quator system. Scythe of Panem
-  militants are defeated in the Quator system.
+bio: Quator is a star system in the Elite Dangerous universe, significant from 3305-10-22 to 3305-10-28.
+  Associated with Scythe of Panem, Federal Intelligence Agency, Bruthanvan Co. Militant members respond
+  with violence in the Quator system. Scythe of Panem militants are defeated in the Quator system.
+bio_de: Quator ist ein Sternensystem im Universum von Elite Dangerous, das im Zeitraum vom 3305-10-22
+  bis zum 3305-10-28 von Bedeutung war. Verbunden mit Scythe of Panem, der Federal Intelligence Agency
+  und Bruthanvan Co. Militante Mitglieder reagieren im System Quator mit Gewalt. Militante Angehörige
+  von Scythe of Panem werden im System Quator besiegt.
+
 ---
 
 

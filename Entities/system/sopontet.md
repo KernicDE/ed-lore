@@ -24,10 +24,13 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/15066/name/Sopontet
 inara_url: https://inara.cz/elite/starsystem/?search=Sopontet
-bio: Sopontet is a star system in the Elite Dangerous universe, significant from 3301-07-24
-  to 3301-07-24. Associated with Kumo Crew. Commander Corrigendum of Lavigny's Legion
-  reported Archon's forces have been routed from Imperial space, with heavy clashes
-  in Anedjete, Sopontet, and Huichi.
+bio: Sopontet is a star system in the Elite Dangerous universe, significant from 3301-07-24 to 3301-07-24.
+  Associated with Kumo Crew. Commander Corrigendum of Lavigny's Legion reported Archon's forces have been
+  routed from Imperial space, with heavy clashes in Anedjete, Sopontet, and Huichi.
+bio_de: Sopontet ist ein Sternensystem im Elite-Dangerous-Universum, das am 24.07.3301 von Bedeutung war.
+  Assoziiert mit der Kumo Crew. Commander Corrigendum von Lavigny's Legion meldete, dass Archons Kräfte
+  aus dem imperialen Raum vertrieben worden seien, mit schweren Gefechten in Anedjete, Sopontet und Huichi.
+
 ---
 
 

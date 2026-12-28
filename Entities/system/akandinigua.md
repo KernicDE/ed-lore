@@ -24,10 +24,16 @@ economy: Extraction
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/17036/name/Akandinigua
 inara_url: https://inara.cz/elite/starsystem/?search=Akandinigua
-bio: Akandinigua is a star system in the Elite Dangerous universe, significant from
-  3303-11-11 to 3303-11-11. Associated with Conservatives of Tiliala, Black Fleet.
-  Access rights are now shared between the Black Fleet and the Conservatives of Tiliala,
-  who have relocated to a Wells-class Carrier named Tiliala's Lament in nearby Akandinigua.
+bio: Akandinigua is a star system in the Elite Dangerous universe, significant from 3303-11-11 to 3303-11-11.
+  Associated with Conservatives of Tiliala, Black Fleet. Access rights are now shared between the Black
+  Fleet and the Conservatives of Tiliala, who have relocated to a Wells-class Carrier named Tiliala's
+  Lament in nearby Akandinigua.
+bio_de: Akandinigua ist ein Sternensystem im Universum von Elite Dangerous, das vom 11.11.3303 bis zum
+  11.11.3303 von Bedeutung ist. Assoziiert mit den Conservatives of Tiliala und der Black Fleet. Die Zugangsrechte
+  werden nun zwischen der Black Fleet und den Conservatives of Tiliala geteilt, die sich in einen Träger
+  der Wells-Klasse mit dem Namen Tiliala's Lament begeben haben, der sich im nahe gelegenen Akandinigua
+  befindet.
+
 ---
 
 

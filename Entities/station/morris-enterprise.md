@@ -11,8 +11,8 @@ related_entities:
 - alliance
 - church-of-eternal-void
 - far-god-cult
-bio: An orbital station in the Ebor system, Morris Enterprise became the focal point
-  of a rare attempt to pursue inter-species communication with the Thargoids.
+bio: An orbital station in the Ebor system, Morris Enterprise became the focal point of a rare attempt
+  to pursue inter-species communication with the Thargoids.
 system: Ebor
 station_type: Orbital Station
 distance_to_arrival: 30
@@ -23,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Morris Enterprise ist eine Orbitstation im System Ebor und wurde zum Mittelpunkt eines seltenen
+  Versuchs, mit den Thargoids eine kommunikative Verständigung zwischen den Spezies zu erreichen.
+
 ---
 
 <!-- AUTO-GENERATED -->

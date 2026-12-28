@@ -11,10 +11,9 @@ related_entities:
 - alliance
 - purple-power-interstellar
 - tsu
-bio: Ziemkiewicz Ring is a star system in the Elite Dangerous universe, significant
-  from 3301-03-27 to 3301-03-27. Associated with Alliance, Purple Power Interstellar.
-  Commanders are invited to deliver exploration data related to potential colony sites
-  to Purple Power Interstellar aboard Ziemkiewicz Ring in Tsu.
+bio: Ziemkiewicz Ring is a star system in the Elite Dangerous universe, significant from 3301-03-27 to
+  3301-03-27. Associated with Alliance, Purple Power Interstellar. Commanders are invited to deliver exploration
+  data related to potential colony sites to Purple Power Interstellar aboard Ziemkiewicz Ring in Tsu.
 distance_to_arrival: 1679
 allegiance: Alliance
 government: Cooperative
@@ -22,6 +21,10 @@ economy: Tourism
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Ziemkiewicz Ring ist ein Sternensystem im Universum von Elite Dangerous und war am 27.03.3301
+  von Bedeutung. Verknüpft mit der Allianz und Purple Power Interstellar. Commander sind eingeladen, Erkundungsdaten
+  über potenzielle Kolonieorte an Purple Power Interstellar auf Ziemkiewicz Ring in Tsu zu liefern.
+
 ---
 
 <!-- AUTO-GENERATED -->

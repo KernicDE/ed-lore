@@ -24,8 +24,11 @@ economy: Colony
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/2987/name/Wolf%20397
 inara_url: https://inara.cz/elite/starsystem/?search=Wolf%20397
-bio: Wolf 397 is a star system in the Elite Dangerous universe, significant from 3303-09-22
-  to 3303-10-06. Associated with Aegis, Wolf 397 Independents, Federal Times.
+bio: Wolf 397 is a star system in the Elite Dangerous universe, significant from 3303-09-22 to 3303-10-06.
+  Associated with Aegis, Wolf 397 Independents, Federal Times.
+bio_de: Wolf 397 ist ein Sternsystem im Universum von Elite Dangerous, das vom 3303-09-22 bis zum 3303-10-06
+  von Bedeutung war. Verbindung mit Aegis, Wolf 397 Independents und Federal Times.
+
 ---
 
 

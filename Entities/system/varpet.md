@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/14635/name/Varpet
 inara_url: https://inara.cz/elite/starsystem/?search=Varpet
-bio: Varpet is a star system in the Elite Dangerous universe, significant from 3303-11-11
-  to 3303-11-11. Associated with Conservatives of Tiliala, Black Fleet. The Black
-  Fleet, an independent organization formerly based in Varpet, has become the dominant
-  faction in the permit-locked Tiliala system.
+bio: Varpet is a star system in the Elite Dangerous universe, significant from 3303-11-11 to 3303-11-11.
+  Associated with Conservatives of Tiliala, Black Fleet. The Black Fleet, an independent organization
+  formerly based in Varpet, has become the dominant faction in the permit-locked Tiliala system.
+bio_de: Varpet ist ein Sternsystem im Elite-Dangerous-Universum, das am 11.11.3303 von Bedeutung war.
+  Es steht in Verbindung mit den Conservatives of Tiliala und der Black Fleet. Die Black Fleet, eine unabhängige
+  Organisation, die zuvor in Varpet ansässig war, ist zur dominierenden Fraktion im genehmigungspflichtigen
+  System Tiliala geworden.
+
 ---
 
 

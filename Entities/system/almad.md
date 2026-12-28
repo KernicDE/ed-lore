@@ -24,11 +24,15 @@ economy: High Tech
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/6692/name/Almad
 inara_url: https://inara.cz/elite/starsystem/?search=Almad
-bio: Almad is a star system in the Elite Dangerous universe, significant from 3301-04-16
-  to 3301-04-16. Associated with Mictlan Cartel. Evidence uncovered pointed to Almad
-  criminals facilitating the Emperor's attack. Commanders can sign up at Heinkel City
-  in Almad and Gutierrez Terminal in LTT 9810.
+bio: Almad is a star system in the Elite Dangerous universe, significant from 3301-04-16 to 3301-04-16.
+  Associated with Mictlan Cartel. Evidence uncovered pointed to Almad criminals facilitating the Emperor's
+  attack. Commanders can sign up at Heinkel City in Almad and Gutierrez Terminal in LTT 9810.
 reserve: Common
+bio_de: Almad ist ein Sternensystem im Elite-Dangerous-Universum, das am 3301-04-16 von Bedeutung war.
+  Es steht in Verbindung mit dem Mictlan Cartel. Die aufgedeckten Beweise deuteten darauf hin, dass Kriminelle
+  aus Almad den Angriff des Imperators unterstützt haben. Kommandanten können sich in Heinkel City in
+  Almad und im Gutierrez Terminal in LTT 9810 anmelden.
+
 ---
 
 <!-- AUTO-GENERATED -->

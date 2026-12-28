@@ -13,8 +13,8 @@ related_entities:
 - true-chapters
 - federal-navy
 - popontia
-bio: 'Ryman Market is a star system in the Elite Dangerous universe, significant from
-  3308-09-29 to 3308-09-29. Associated with Federal Navy, Popontia Incorporated. '
+bio: 'Ryman Market is a star system in the Elite Dangerous universe, significant from 3308-09-29 to 3308-09-29.
+  Associated with Federal Navy, Popontia Incorporated. '
 distance_to_arrival: 237
 allegiance: Empire
 government: Corporate
@@ -22,6 +22,9 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Ryman Market ist ein Sternensystem im Universum von Elite Dangerous, das vom 29.09.3308 bis zum
+  29.09.3308 von Bedeutung war. Es ist mit der Federal Navy und Popontia Incorporated verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

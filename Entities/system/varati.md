@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/16714/name/Varati
 inara_url: https://inara.cz/elite/starsystem/?search=Varati
-bio: 'Varati is a system in Elite Dangerous, significant from 3301-09-27 to 3303-05-25.
-  Associated with Canonn Interstellar Research Group. Notable events include: Dr Arcanonn
-  of the Canonn Interstellar Research Group urges pilots to stop selling Unknown Artefacts,
-  citing a strong correlation between UA sales ...; The technological plague continues
-  to affect starports across inhabited space.'
+bio: 'Varati is a system in Elite Dangerous, significant from 3301-09-27 to 3303-05-25. Associated with
+  Canonn Interstellar Research Group. Notable events include: Dr Arcanonn of the Canonn Interstellar Research
+  Group urges pilots to stop selling Unknown Artefacts, citing a strong correlation between UA sales ...;
+  The technological plague continues to affect starports across inhabited space.'
 reserve: Pristine
+bio_de: 'Varati ist ein System in Elite Dangerous, das vom 27.09.3301 bis zum 25.05.3303 von Bedeutung
+  war. Es steht in Verbindung mit der Canonn Interstellar Research Group. Zu den bemerkenswerten Ereignissen
+  gehören: Dr. Arcanonn von der Canonn Interstellar Research Group fordert Piloten auf, den Verkauf von
+  Unknown Artefacts einzustellen, und verweist dabei auf eine starke Korrelation zwischen dem Verkauf
+  von UA ...; die technologische Seuche betrifft weiterhin Sternenhäfen im gesamten bewohnten Raum.'
+
 ---
 
 <!-- AUTO-GENERATED -->

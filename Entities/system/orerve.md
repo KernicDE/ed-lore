@@ -24,11 +24,16 @@ economy: Agriculture
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/7421/name/Orerve
 inara_url: https://inara.cz/elite/starsystem/?search=Orerve
-bio: 'Orerve is a system in Elite Dangerous, significant from 3305-09-13 to 3305-10-31.
-  Associated with Interstellar Association for Agriculture, Rockforth Corporation.
-  Notable events include: The IAA confirms Rockforth''s EX7 fertiliser is linked to
-  the blight.; The IAA, Rockforth, Vandermeer and Neomedical develop an agronomic
-  treatment that reverses the blight''s effects.'
+bio: 'Orerve is a system in Elite Dangerous, significant from 3305-09-13 to 3305-10-31. Associated with
+  Interstellar Association for Agriculture, Rockforth Corporation. Notable events include: The IAA confirms
+  Rockforth''s EX7 fertiliser is linked to the blight.; The IAA, Rockforth, Vandermeer and Neomedical
+  develop an agronomic treatment that reverses the blight''s effects.'
+bio_de: 'Orerve ist ein System in Elite Dangerous, das vom 13.09.3305 bis zum 31.10.3305 von besonderer
+  Bedeutung war. Es wird mit der Interstellar Association for Agriculture und der Rockforth Corporation
+  in Verbindung gebracht. Zu den bemerkenswerten Ereignissen gehören: Die IAA bestätigt, dass Rockforths
+  Düngemittel EX7 mit der Pflanzenkrankheit in Verbindung steht. Die IAA, Rockforth, Vandermeer und Neomedical
+  entwickeln eine landwirtschaftliche Behandlung, die die Auswirkungen der Pflanzenkrankheit umkehrt.'
+
 ---
 
 

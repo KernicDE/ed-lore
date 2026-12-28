@@ -11,9 +11,12 @@ related_entities:
 - warkushanui
 - warkushanui-port
 - sulus
-bio: 'Kutshillu is a star system in the Elite Dangerous universe, significant from
-  3304-08-25 to 3304-08-25. Associated with Alliance. '
+bio: 'Kutshillu is a star system in the Elite Dangerous universe, significant from 3304-08-25 to 3304-08-25.
+  Associated with Alliance. '
 note: Mentioned in GalNet lore but not present in current EDSM/game data
+bio_de: Kutshillu ist ein Sternensystem im Universum von Elite Dangerous und war vom 25.08.3304 bis 25.08.3304
+  bedeutsam. Verbindung mit der Allianz.
+
 ---
 
 

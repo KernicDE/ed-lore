@@ -23,11 +23,15 @@ security: Medium
 economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/214029/name/Pleiades%20Sector%20KC-V%20c2-4
 inara_url: https://inara.cz/elite/starsystem/?search=Pleiades%20Sector%20KC-V%20c2-4
-bio: Pleiades Sector KC-V c2-4 is a star system in the Elite Dangerous universe, significant
-  from 3304-03-10 to 3304-03-10. Aegis has launched the Eagle Eye initiative to monitor
-  Thargoid activity in the Pleiades Nebula. The installations are in HIP 17225, HIP
-  17692, HIP 17892, HR 1185, Pleiades Sector IR-W d1-55, and Pleiades Sector KC-V
-  c2-4.
+bio: Pleiades Sector KC-V c2-4 is a star system in the Elite Dangerous universe, significant from 3304-03-10
+  to 3304-03-10. Aegis has launched the Eagle Eye initiative to monitor Thargoid activity in the Pleiades
+  Nebula. The installations are in HIP 17225, HIP 17692, HIP 17892, HR 1185, Pleiades Sector IR-W d1-55,
+  and Pleiades Sector KC-V c2-4.
+bio_de: Pleiades Sector KC-V c2-4 ist ein Sternensystem im Elite-Dangerous-Universum, das am 3304-03-10
+  von Bedeutung war. Aegis hat die Eagle-Eye-Initiative ins Leben gerufen, um die Thargoidenaktivität
+  im Pleiadennebel zu überwachen. Die Anlagen befinden sich in HIP 17225, HIP 17692, HIP 17892, HR 1185,
+  Pleiades Sector IR-W d1-55 und Pleiades Sector KC-V c2-4.
+
 ---
 
 

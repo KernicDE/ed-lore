@@ -24,10 +24,14 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/15341/name/Daramo
 inara_url: https://inara.cz/elite/starsystem/?search=Daramo
-bio: An independent agricultural cooperative system with over two billion inhabitants,
-  Daramo became a battlefield in June 3302 when Imperial and pirate forces simultaneously
-  attempted to seize it from Federation-aligned controllers.
+bio: An independent agricultural cooperative system with over two billion inhabitants, Daramo became a
+  battlefield in June 3302 when Imperial and pirate forces simultaneously attempted to seize it from Federation-aligned
+  controllers.
 reserve: Common
+bio_de: Daramo, ein unabhängiges landwirtschaftliches Genossenschaftssystem mit mehr als zwei Milliarden
+  Einwohnern, wurde im Juni 3302 zum Schlachtfeld, als imperiale Kräfte und Piraten gleichzeitig versuchten,
+  es den föderationsnahen Kontrolleuren zu entreißen.
+
 ---
 
 <!-- AUTO-GENERATED -->

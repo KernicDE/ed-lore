@@ -24,10 +24,14 @@ economy: Agriculture
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/16600/name/Baltah%27Sine
 inara_url: https://inara.cz/elite/starsystem/?search=Baltah%27Sine
-bio: Baltah'Sine is a star system in the Elite Dangerous universe, significant from
-  3306-10-16 to 3307-12-20. Associated with NMLA, Marlinist Colonies. The Exiled Marlinist
-  Assembly of Baltah'Sine takes control under Minister Octavia Volkov.
+bio: Baltah'Sine is a star system in the Elite Dangerous universe, significant from 3306-10-16 to 3307-12-20.
+  Associated with NMLA, Marlinist Colonies. The Exiled Marlinist Assembly of Baltah'Sine takes control
+  under Minister Octavia Volkov.
 reserve: Low
+bio_de: Baltah'Sine ist ein Sternsystem im Universum von Elite Dangerous, das von 3306-10-16 bis 3307-12-20
+  von Bedeutung war. In Verbindung mit der NMLA und den Marlinistischen Kolonien. Die Verbannte Versammlung
+  der Marlinisten von Baltah'Sine übernimmt unter Ministerin Octavia Volkov die Kontrolle.
+
 ---
 
 <!-- AUTO-GENERATED -->

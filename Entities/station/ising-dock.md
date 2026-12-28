@@ -13,9 +13,9 @@ related_entities:
 - gabriel-enterprise
 - harma
 - weyn-dock
-bio: Ising Dock is a starport in the Elite Dangerous universe, significant from 3302-05-20
-  to 3302-05-20. Ackerman Market, Gabriel Enterprise, Weyn Dock, and Onnes Gateway
-  are now fully operational, while other stations remain affected.
+bio: Ising Dock is a starport in the Elite Dangerous universe, significant from 3302-05-20 to 3302-05-20.
+  Ackerman Market, Gabriel Enterprise, Weyn Dock, and Onnes Gateway are now fully operational, while other
+  stations remain affected.
 distance_to_arrival: 1924
 allegiance: Independent
 government: Cooperative
@@ -24,6 +24,10 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Ising Dock ist ein Sternenhafen im Universum von Elite Dangerous und war am 20.05.3302 von Bedeutung.
+  Ackerman Market, Gabriel Enterprise, Weyn Dock und Onnes Gateway sind jetzt wieder voll funktionsfähig,
+  während andere Stationen weiterhin betroffen sind.
+
 ---
 
 <!-- AUTO-GENERATED -->

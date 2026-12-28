@@ -11,12 +11,11 @@ related_entities:
 - warkushanui
 - weyn-dock
 - canonn-interstellar-research-group
-bio: 'Bond Hub is a system in Elite Dangerous, significant from 3301-11-02 to 3302-04-22.
-  Associated with Canonn Interstellar Research Group. Notable events include: Professor
-  D Luffy at Bond Hub in the Varati system appeals for meta-alloys to reverse the
-  technological plague affecting stations.; Dr Arcanonn of the Canonn Interstellar
-  Research Group urges pilots to stop selling Unknown Artefacts, citing a strong correlation
-  between UA sales ...'
+bio: 'Bond Hub is a system in Elite Dangerous, significant from 3301-11-02 to 3302-04-22. Associated with
+  Canonn Interstellar Research Group. Notable events include: Professor D Luffy at Bond Hub in the Varati
+  system appeals for meta-alloys to reverse the technological plague affecting stations.; Dr Arcanonn
+  of the Canonn Interstellar Research Group urges pilots to stop selling Unknown Artefacts, citing a strong
+  correlation between UA sales ...'
 system: Varati
 station_type: Orbital Station
 distance_to_arrival: 223.586937
@@ -27,6 +26,13 @@ second_economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: 'Bond Hub ist ein System in Elite Dangerous und war vom 3301-11-02 bis 3302-04-22 bedeutsam. Assoziiert
+  mit Canonn Interstellar Research Group. Bemerkenswerte Ereignisse sind unter anderem: Professor D Luffy
+  an Bond Hub im System Varati bittet um Metalle (meta-alloys), um die technologische Plage einzudämmen,
+  von der Stationen betroffen sind. Dr. Arcanonn vom Canonn Interstellar Research Group dringt an die
+  Piloten, den Verkauf von Unknown Artefacts einzustellen, und verweist dabei auf eine starke Korrelation
+  zwischen dem Verkauf von UAs ...'
+
 ---
 
 <!-- AUTO-GENERATED -->

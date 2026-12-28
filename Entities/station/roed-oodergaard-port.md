@@ -11,9 +11,12 @@ related_entities:
 - imperial-inquisition
 - princess-margaret-cancer-foundation
 - brestla
-bio: 'Roed Oodergaard Port is a starport in the Elite Dangerous universe, significant
-  from 3301-11-06 to 3301-11-06. Associated with Imperial Inquisition, Princess Margaret
-  Cancer Foundation. '
+bio: 'Roed Oodergaard Port is a starport in the Elite Dangerous universe, significant from 3301-11-06
+  to 3301-11-06. Associated with Imperial Inquisition, Princess Margaret Cancer Foundation. '
+bio_de: Roed Oodergaard Port ist ein Sternenhafen im Universum von Elite Dangerous, der vom 06.11.3301
+  bis zum 06.11.3301 von Bedeutung war. Er ist mit der Imperial Inquisition und der Princess Margaret
+  Cancer Foundation verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

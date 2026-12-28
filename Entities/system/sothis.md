@@ -24,12 +24,18 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/29174/name/Sothis
 inara_url: https://inara.cz/elite/starsystem/?search=Sothis
-bio: 'Sothis is a system in Elite Dangerous, significant from 3301-09-25 to 3307-04-30.
-  Associated with Sirius Corporation. Notable events include: This week''s major stories
-  include Aegis publishing a Thargoid report based on Ram Tah''s decrypted Guardian
-  logs, revealing the two species'' ancient...; Sirius Corporation CEO Li Yong-Rui
-  announced ambitious revitalization plans for systems brought under corporate control
+bio: 'Sothis is a system in Elite Dangerous, significant from 3301-09-25 to 3307-04-30. Associated with
+  Sirius Corporation. Notable events include: This week''s major stories include Aegis publishing a Thargoid
+  report based on Ram Tah''s decrypted Guardian logs, revealing the two species'' ancient...; Sirius Corporation
+  CEO Li Yong-Rui announced ambitious revitalization plans for systems brought under corporate control
   earlier in the year, includ...'
+bio_de: 'Sothis ist ein System in Elite Dangerous, das vom 3301-09-25 bis zum 3307-04-30 von Bedeutung
+  war. Es steht in Verbindung mit der Sirius Corporation. Zu den bemerkenswerten Ereignissen gehören:
+  Die wichtigsten Nachrichten dieser Woche umfassen, dass Aegis einen auf Ram Tahs entschlüsselten Guardian-Protokollen
+  basierenden Thargoiden-Bericht veröffentlicht, in dem die Antike der beiden Spezies enthüllt wird ...;
+  Sirir,... Die CEO der Sirius Corporation, Li Yong-Rui, kündigte ehrgeizige Revitalisierungspläne für
+  Systeme an, die zuvor im Jahr unter die Kontrolle des Unternehmens gebracht worden waren, darunter ...'
+
 ---
 
 

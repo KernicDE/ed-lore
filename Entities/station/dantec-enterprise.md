@@ -11,12 +11,17 @@ related_entities:
 - socho-gold-raiders
 - league-of-reparation
 - pleiades-sector-ir-w-d1-55
-bio: 'Dantec Enterprise is a system in Elite Dangerous, significant from 3304-03-16
-  to 3304-08-31. Associated with Aegis. Notable events include: Following Thargoid
-  incursions into the core systems, Aegis Core has launched a counter-Thargoid operation
-  in Socho.; The operation to clear Socho of Thargoids has concluded successfully.'
+bio: 'Dantec Enterprise is a system in Elite Dangerous, significant from 3304-03-16 to 3304-08-31. Associated
+  with Aegis. Notable events include: Following Thargoid incursions into the core systems, Aegis Core
+  has launched a counter-Thargoid operation in Socho.; The operation to clear Socho of Thargoids has concluded
+  successfully.'
 system: Maia
 station_type: Planetary Port
+bio_de: 'Dantec Enterprise ist ein System in Elite Dangerous, das vom 16.03.3304 bis zum 31.08.3304 von
+  Bedeutung war. In Verbindung mit Aegis. Zu den bemerkenswerten Ereignissen gehören: Nach den Thargoid-Einfällen
+  in die Kernsysteme hat Aegis Core eine Operation gegen die Thargoids in Socho gestartet; Die Operation
+  zur Säuberung Sochos von Thargoids wurde erfolgreich abgeschlossen.'
+
 ---
 
 <!-- AUTO-GENERATED -->

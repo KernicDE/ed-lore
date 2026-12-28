@@ -24,11 +24,15 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/3857/name/Dinkas
 inara_url: https://inara.cz/elite/starsystem/?search=Dinkas
-bio: Dinkas is a star system in the Elite Dangerous universe, significant from 3301-08-20
-  to 3301-08-20. Associated with Emperor's Dawn. Battle Weapons go to Saarinen Station
-  in Kamcha, Ceremonial Heike Tea to Sikorsky Orbital in Jang Di, and Toxic Waste
-  to Blaauw Port in Dinkas.
+bio: Dinkas is a star system in the Elite Dangerous universe, significant from 3301-08-20 to 3301-08-20.
+  Associated with Emperor's Dawn. Battle Weapons go to Saarinen Station in Kamcha, Ceremonial Heike Tea
+  to Sikorsky Orbital in Jang Di, and Toxic Waste to Blaauw Port in Dinkas.
 reserve: Low
+bio_de: Dinkas ist ein Sternensystem im Universum von Elite Dangerous und war vom 20.08.3301 bis zum 20.08.3301
+  von Bedeutung. Es wird mit Emperor's Dawn in Verbindung gebracht. Kampfwaffen werden zu Saarinen Station
+  in Kamcha gebracht, zeremonieller Heike-Tee zu Sikorsky Orbital in Jang Di und giftiger Abfall zu Blaauw
+  Port in Dinkas.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -9,11 +9,10 @@ related_entities:
 - hel-purple-energy-industry
 - bento
 - hel
-bio: Snow Moon is a star system in the Elite Dangerous universe, significant from
-  3301-12-17 to 3301-12-23. Associated with Hel Purple Energy Industry. The Hel Purple
-  Energy Industry requests Crystalline Spheres from Snow Moon in the Bento system
-  to commemorate the winter solstice festival, offering pilots a week-long delivery
-  contract.
+bio: Snow Moon is a star system in the Elite Dangerous universe, significant from 3301-12-17 to 3301-12-23.
+  Associated with Hel Purple Energy Industry. The Hel Purple Energy Industry requests Crystalline Spheres
+  from Snow Moon in the Bento system to commemorate the winter solstice festival, offering pilots a week-long
+  delivery contract.
 system: Bento
 station_type: Orbital Station
 distance_to_arrival: 371
@@ -23,6 +22,11 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Snow Moon ist ein Sternensystem im Universum von Elite Dangerous und war vom 17.12.3301 bis zum
+  23.12.3301 von Bedeutung. Verbunden mit Hel Purple Energy Industry. Die Hel Purple Energy Industry fordert
+  Crystalline Spheres von Snow Moon im System Bento an, um das Wintersonnenwendefest zu feiern, und bietet
+  den Piloten einen einwöchigen Liefervertrag an.
+
 ---
 
 <!-- AUTO-GENERATED -->

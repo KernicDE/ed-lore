@@ -24,11 +24,16 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/9336/name/Tinia
 inara_url: https://inara.cz/elite/starsystem/?search=Tinia
-bio: Tinia is a star system in the Elite Dangerous universe, significant from 3301-04-28
-  to 3301-05-06. Announced destinations include Hip 53688, Tinia, 78 Ursae Majoris,
-  Su and Furuhjlem I-645. The announced systems include Hip 53688, Tinia, 78 Ursae
-  Majoris, Su, Furuhjlem I-645, Saga, Delphin, Nanoman, Coriccha and Ross 860, with
-  another dozen expected to be added.
+bio: Tinia is a star system in the Elite Dangerous universe, significant from 3301-04-28 to 3301-05-06.
+  Announced destinations include Hip 53688, Tinia, 78 Ursae Majoris, Su and Furuhjlem I-645. The announced
+  systems include Hip 53688, Tinia, 78 Ursae Majoris, Su, Furuhjlem I-645, Saga, Delphin, Nanoman, Coriccha
+  and Ross 860, with another dozen expected to be added.
+bio_de: Tinia ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-04-28 bis 3301-05-06
+  bedeutsam war. Zu den angekündigten Zielen gehören Hip 53688, Tinia, 78 Ursae Majoris, Su und Furuhjlem
+  I-645. Die angekündigten Systeme umfassen Hip 53688, Tinia, 78 Ursae Majoris, Su, Furuhjlem I-645, Saga,
+  Delphin, Nanoman, Coriccha und Ross 860, wobei voraussichtlich noch eine Dutzend weitere hinzukommen
+  werden.
+
 ---
 
 

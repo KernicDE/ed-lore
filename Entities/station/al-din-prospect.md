@@ -11,8 +11,8 @@ related_entities:
 - halbangaay
 - 49-arietis
 - 64-arietis
-bio: 'al-Din Prospect is a star system in the Elite Dangerous universe, significant
-  from 3302-01-20 to 3302-02-24. '
+bio: 'al-Din Prospect is a star system in the Elite Dangerous universe, significant from 3302-01-20 to
+  3302-02-24. '
 system: Alpha Centauri
 station_type: Planetary Port
 distance_to_arrival: 3994
@@ -22,6 +22,9 @@ economy: Extraction
 have_market: false
 have_shipyard: false
 have_outfitting: false
+bio_de: al-Din Prospect ist ein Sternensystem im Universum von Elite Dangerous und war vom 20.01.3302
+  bis zum 24.02.3302 von Bedeutung.
+
 ---
 
 <!-- AUTO-GENERATED -->

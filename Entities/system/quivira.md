@@ -24,13 +24,18 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/1892/name/Quivira
 inara_url: https://inara.cz/elite/starsystem/?search=Quivira
-bio: 'Quivira is a system in Elite Dangerous, significant from 3301-04-13 to 3301-08-13.
-  Associated with People''s Quivira for Equality Party, Quivira Electronics Plc. Notable
-  events include: Senator Denton Patreus officially declared war on Quivira, with
-  thousands of Imperial vessels attacking non-Imperial ships.; Senator Denton Patreus
-  declared war on Quivira, sending thousands of Imperial vessels to attack non-Imperial
-  ships.'
+bio: 'Quivira is a system in Elite Dangerous, significant from 3301-04-13 to 3301-08-13. Associated with
+  People''s Quivira for Equality Party, Quivira Electronics Plc. Notable events include: Senator Denton
+  Patreus officially declared war on Quivira, with thousands of Imperial vessels attacking non-Imperial
+  ships.; Senator Denton Patreus declared war on Quivira, sending thousands of Imperial vessels to attack
+  non-Imperial ships.'
 reserve: Low
+bio_de: 'Quivira ist ein System in Elite Dangerous, das vom 13.04.3301 bis zum 13.08.3301 von Bedeutung
+  war. Es ist mit der People''s Quivira for Equality Party und Quivira Electronics Plc. verbunden. Zu
+  den bemerkenswerten Ereignissen gehören: Senator Denton Patreus erklärte offiziell den Krieg gegen Quivira,
+  wobei Tausende imperialer Schiffe nicht-imperiale Schiffe angriffen.; Senator Denton Patreus erklärte
+  den Krieg gegen Quivira und entsandte Tausende imperialer Schiffe, um nicht-imperiale Schiffe anzugreifen.'
+
 ---
 
 <!-- AUTO-GENERATED -->

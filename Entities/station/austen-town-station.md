@@ -8,11 +8,10 @@ mention_count: 2
 related_entities:
 - arque-commodities
 - arque
-bio: Austen Town Station is a starport in the Elite Dangerous universe, significant
-  from 3302-08-18 to 3302-08-25. Associated with Arque Commodities. Arque Commodities
-  has issued a kill order on wanted ships and will reward pilots who deliver bounty
-  vouchers to Austen Town Station. Hundreds of pilots participated in the operation,
-  and rewards are now available for collection at Austen Town Station.
+bio: Austen Town Station is a starport in the Elite Dangerous universe, significant from 3302-08-18 to
+  3302-08-25. Associated with Arque Commodities. Arque Commodities has issued a kill order on wanted ships
+  and will reward pilots who deliver bounty vouchers to Austen Town Station. Hundreds of pilots participated
+  in the operation, and rewards are now available for collection at Austen Town Station.
 system: Arque
 station_type: Orbital Station
 distance_to_arrival: 589
@@ -22,6 +21,12 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Austen Town Station ist ein Sternenhafen im Universum von Elite Dangerous, der vom 18.08.3302
+  bis zum 25.08.3302 von Bedeutung war. Er wird mit Arque Commodities in Verbindung gebracht. Arque Commodities
+  hat eine Tötungsorder für gesuchte Schiffe erlassen und wird Piloten belohnen, die Kopfgeldgutscheine
+  nach Austen Town Station liefern. Hunderte Piloten beteiligten sich an der Operation, und die Belohnungen
+  können nun bei Austen Town Station abgeholt werden.
+
 ---
 
 <!-- AUTO-GENERATED -->

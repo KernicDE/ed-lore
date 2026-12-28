@@ -13,8 +13,8 @@ related_entities:
 - chaac
 - moon-prospect
 - turot
-bio: 'Lem Dock is a starport in the Elite Dangerous universe, significant from 3302-07-18
-  to 3302-07-18. Associated with Buckyball Racing Club, Ex Luna Scientia. '
+bio: 'Lem Dock is a starport in the Elite Dangerous universe, significant from 3302-07-18 to 3302-07-18.
+  Associated with Buckyball Racing Club, Ex Luna Scientia. '
 distance_to_arrival: 622
 allegiance: Alliance
 government: Corporate
@@ -23,6 +23,9 @@ second_economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Lem Dock ist ein Sternenhafen im Universum von Elite Dangerous und war am 18.07.3302 bedeutsam.
+  Assoziiert mit Buckyball Racing Club, Ex Luna Scientia.
+
 ---
 
 <!-- AUTO-GENERATED -->

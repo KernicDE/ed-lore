@@ -23,12 +23,18 @@ security: Medium
 economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/3237/name/Themiscrya
 inara_url: https://inara.cz/elite/starsystem/?search=Themiscrya
-bio: Themiscrya is a star system in the Elite Dangerous universe, significant from
-  3301-03-31 to 3301-04-08. Associated with Nationals of Themiscrya, Silver Universal
-  PLC. Senator Denton Patreus has demanded repayment of a heavy debt from the Nationals
-  of Themiscrya, who borrowed from him last year to initiate regime change. Senator
-  Patreus reached a new debt agreement with Themiscrya, while Silver Universal PLC
-  announced interest rate hikes on outstanding debts.
+bio: Themiscrya is a star system in the Elite Dangerous universe, significant from 3301-03-31 to 3301-04-08.
+  Associated with Nationals of Themiscrya, Silver Universal PLC. Senator Denton Patreus has demanded repayment
+  of a heavy debt from the Nationals of Themiscrya, who borrowed from him last year to initiate regime
+  change. Senator Patreus reached a new debt agreement with Themiscrya, while Silver Universal PLC announced
+  interest rate hikes on outstanding debts.
+bio_de: Themiscrya ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-03-31 bis 3301-04-08
+  bedeutsam war. Verknüpft mit den Nationals of Themiscrya und Silver Universal PLC. Senator Denton Patreus
+  hat die Rückzahlung einer hohen Schuld von den Nationals of Themiscrya gefordert, die im vergangenen
+  Jahr einen Kredit bei ihm aufgenommen hatten, um einen Regimewechsel einzuleiten. Senator Patreus erzielte
+  eine neue Schuldenvereinbarung mit Themiscrya, während Silver Universal PLC Zinserhöhungen für ausstehende
+  Schulden ankündigte.
+
 ---
 
 

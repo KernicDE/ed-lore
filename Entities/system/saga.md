@@ -24,11 +24,16 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/10122/name/Saga
 inara_url: https://inara.cz/elite/starsystem/?search=Saga
-bio: Saga is a star system in the Elite Dangerous universe, significant from 3301-05-06
-  to 3301-05-26. President Halsey missed her scheduled meeting with Saga delegates
-  aboard Zudov Terminal. Maisy Stevenson, leader of the Saga Republic Party, stated
-  that Starflight One failed to arrive 38 hours prior and that Mars claimed the President
-  took a last-minute detour.
+bio: Saga is a star system in the Elite Dangerous universe, significant from 3301-05-06 to 3301-05-26.
+  President Halsey missed her scheduled meeting with Saga delegates aboard Zudov Terminal. Maisy Stevenson,
+  leader of the Saga Republic Party, stated that Starflight One failed to arrive 38 hours prior and that
+  Mars claimed the President took a last-minute detour.
+bio_de: Saga ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-05-06 bis 3301-05-26 von
+  Bedeutung war. Präsidentin Halsey verpasste ihr geplantes Treffen mit Delegierten aus Saga an Bord von
+  Zudov Terminal. Maisy Stevenson, die Vorsitzende der Saga Republic Party, erklärte, dass Starflight
+  One 38 Stunden zuvor nicht eingetroffen sei, und Mars behauptete, die Präsidentin habe kurzfristig eine
+  Umleitung vorgenommen.
+
 ---
 
 

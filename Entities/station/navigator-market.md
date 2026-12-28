@@ -9,9 +9,8 @@ related_entities:
 - drug-empire-of-xelabara
 - xelabara
 - xelabara-republic-party
-bio: 'Navigator Market is a star system in the Elite Dangerous universe, significant
-  from 3301-11-19 to 3301-11-25. Associated with Drug Empire of Xelabara, Xelabara
-  Republic Party. '
+bio: 'Navigator Market is a star system in the Elite Dangerous universe, significant from 3301-11-19 to
+  3301-11-25. Associated with Drug Empire of Xelabara, Xelabara Republic Party. '
 system: Xelabara
 station_type: Orbital Station
 distance_to_arrival: 302.679571
@@ -21,6 +20,9 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Navigator Market ist ein Sternsystem im Elite-Dangerous-Universum, das vom 3301-11-19 bis zum
+  3301-11-25 von Bedeutung war. Es ist mit Drug Empire of Xelabara und Xelabara Republic Party verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

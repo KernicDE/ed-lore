@@ -24,12 +24,18 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/11400/name/Mictlan
 inara_url: https://inara.cz/elite/starsystem/?search=Mictlan
-bio: 'Mictlan is a system in Elite Dangerous, significant from 3301-04-15 to 3309-01-27.
-  Associated with Imperial Court. Notable events include: Archon Delaine mobilizes
-  the Kumo Crew to defend the California Nebula from Thargoid invasions, drawing skepticism
-  from the Turner Research Group.; Arissa Lavigny-Duval directed attacks on the Nehet
-  Silver Ring under Patrons of Law guidance, bringing crime to manageable levels.'
+bio: 'Mictlan is a system in Elite Dangerous, significant from 3301-04-15 to 3309-01-27. Associated with
+  Imperial Court. Notable events include: Archon Delaine mobilizes the Kumo Crew to defend the California
+  Nebula from Thargoid invasions, drawing skepticism from the Turner Research Group.; Arissa Lavigny-Duval
+  directed attacks on the Nehet Silver Ring under Patrons of Law guidance, bringing crime to manageable
+  levels.'
 reserve: Common
+bio_de: 'Mictlan ist ein System in Elite Dangerous und war vom 3301-04-15 bis zum 3309-01-27 von Bedeutung.
+  Es wird dem Imperial Court zugeordnet. Bemerkenswerte Ereignisse sind unter anderem: Archon Delaine
+  mobilisiert die Kumo Crew zur Verteidigung des California Nebula gegen Thargoid-Invasionen, was Skepsis
+  von der Turner Research Group hervorruft. Arissa Lavigny-Duval lenkte Angriffe auf den Nehet Silver
+  Ring unter der Anleitung der Patrons of Law, wodurch die Kriminalität auf ein beherrschbares Maß sank.'
+
 ---
 
 <!-- AUTO-GENERATED -->

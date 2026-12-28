@@ -11,10 +11,10 @@ related_entities:
 - gabriel-enterprise
 - eravate
 - almar
-bio: 'Saunders''s Dive is a system in Elite Dangerous, significant from 3301-12-14
-  to 3302-05-20. Notable events include: The technological plague continues to affect
-  starports across inhabited space.; Several starports previously closed due to Unknown
-  Artefact-related interference have been restored through the application of meta-alloys.'
+bio: 'Saunders''s Dive is a system in Elite Dangerous, significant from 3301-12-14 to 3302-05-20. Notable
+  events include: The technological plague continues to affect starports across inhabited space.; Several
+  starports previously closed due to Unknown Artefact-related interference have been restored through
+  the application of meta-alloys.'
 system: Wolf 1301
 station_type: Orbital Station
 distance_to_arrival: 852
@@ -24,6 +24,11 @@ economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Saunders''s Dive ist ein System in Elite Dangerous und war vom 14.12.3301 bis zum 20.05.3302
+  bedeutsam. Bemerkenswerte Ereignisse: Die technologische Seuche wirkt sich weiterhin auf Sternenhäfen
+  im gesamten besiedelten Raum aus. Mehrere Sternenhäfen, die zuvor aufgrund von Störungen im Zusammenhang
+  mit Unknown Artefacts geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wiederhergestellt.'
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -13,8 +13,8 @@ related_entities:
 - 20-ophiuchi
 - thiel-port
 - crown-terminal
-bio: 'Ejeta Enterprise is a star system in the Elite Dangerous universe, significant
-  from 3301-07-22 to 3301-07-22. '
+bio: 'Ejeta Enterprise is a star system in the Elite Dangerous universe, significant from 3301-07-22 to
+  3301-07-22. '
 distance_to_arrival: 1886.848857
 allegiance: Independent
 government: Cooperative
@@ -22,6 +22,9 @@ economy: Industrial
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Ejeta Enterprise ist ein Sternensystem im Universum von Elite Dangerous, das vom 22.07.3301 bis
+  zum 22.07.3301 von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

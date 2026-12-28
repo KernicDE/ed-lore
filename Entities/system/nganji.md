@@ -24,10 +24,14 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/5449/name/Nganji
 inara_url: https://inara.cz/elite/starsystem/?search=Nganji
-bio: An independent high-tech communist system controlled by the Nagii Union, Nganji
-  briefly hosted Professor Ishmael Palin's extraterrestrial research before the technological
-  plague disrupted operations across inhabited space.
+bio: An independent high-tech communist system controlled by the Nagii Union, Nganji briefly hosted Professor
+  Ishmael Palin's extraterrestrial research before the technological plague disrupted operations across
+  inhabited space.
 reserve: Major
+bio_de: Das unabhängige Hochtechnologie- und kommunistische System, das von der Nagii Union kontrolliert
+  wird, beherbergte Nganji kurzzeitig Professor Ishmael Palins außerirdische Forschung, bevor die technologische
+  Seuche den Betrieb im gesamten bewohnten Raum durcheinanderbrachte.
+
 ---
 
 <!-- AUTO-GENERATED -->

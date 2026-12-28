@@ -23,9 +23,12 @@ economy: Terraforming
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/7524/name/Khun
 inara_url: https://inara.cz/elite/starsystem/?search=Khun
-bio: 'Khun is a star system in the Elite Dangerous universe, significant from 3303-10-13
-  to 3303-10-20. Associated with Aegis, Khun Independent Governance. '
+bio: 'Khun is a star system in the Elite Dangerous universe, significant from 3303-10-13 to 3303-10-20.
+  Associated with Aegis, Khun Independent Governance. '
 reserve: Pristine
+bio_de: Khun ist ein Sternsystem im Universum von Elite Dangerous, das vom 3303-10-13 bis zum 3303-10-20
+  von Bedeutung war. Es ist mit Aegis und Khun Independent Governance verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

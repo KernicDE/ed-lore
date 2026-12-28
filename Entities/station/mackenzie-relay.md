@@ -11,11 +11,10 @@ related_entities:
 - achenar
 - stop-slavery-stupid
 - emperors-dawn
-bio: 'Mackenzie Relay is a system in Elite Dangerous, significant from 3301-03-06
-  to 3308-09-29. Associated with Imperial Internal Security Service, Stop Slavery
-  Stupid. Notable events include: An assassination attempt on Admiral Denton Patreus
-  at Mackenzie Relay in the Cemiess system was thwarted by the Imperial Internal Security
-  Service.; *Pilots Federation ALERT* Safeguard Interstellar requires deliveries of
+bio: 'Mackenzie Relay is a system in Elite Dangerous, significant from 3301-03-06 to 3308-09-29. Associated
+  with Imperial Internal Security Service, Stop Slavery Stupid. Notable events include: An assassination
+  attempt on Admiral Denton Patreus at Mackenzie Relay in the Cemiess system was thwarted by the Imperial
+  Internal Security Service.; *Pilots Federation ALERT* Safeguard Interstellar requires deliveries of
   medicines to treat casualties from The NMLA’s recent terrorist attack.'
 system: Cemiess
 station_type: Outpost
@@ -27,6 +26,13 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Mackenzie Relay ist ein System in Elite Dangerous, das vom 3301-03-06 bis zum 3308-09-29 von
+  Bedeutung war. Es wird dem Imperial Internal Security Service und Stop Slavery Stupid zugeordnet. Zu
+  den bemerkenswerten Ereignissen gehören: Ein Attentatsversuch auf Admiral Denton Patreus an Mackenzie
+  Relay im System Cemiess wurde durch den Imperial Internal Security Service vereitelt.; *Pilotenföderation
+  – ALARM* Safeguard Interstellar benötigt Lieferungen von Medikamenten zur Behandlung der Opfer des jüngsten
+  Terroranschlags der NMLA.'
+
 ---
 
 <!-- AUTO-GENERATED -->

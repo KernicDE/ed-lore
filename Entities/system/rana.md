@@ -22,10 +22,15 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/8075/name/Rana
 inara_url: https://inara.cz/elite/starsystem/?search=Rana
-bio: Rana is a star system in the Elite Dangerous universe, significant from 3304-08-18
-  to 3304-08-18. Associated with Far God cult, Federal Intelligence Agency. Dr Alfred
-  Ulyanov, a leading exotheologian and authority on the Far God cult, is arrested
-  as a suspected Thargoid sympathiser at his home in the Rana system.
+bio: Rana is a star system in the Elite Dangerous universe, significant from 3304-08-18 to 3304-08-18.
+  Associated with Far God cult, Federal Intelligence Agency. Dr Alfred Ulyanov, a leading exotheologian
+  and authority on the Far God cult, is arrested as a suspected Thargoid sympathiser at his home in the
+  Rana system.
+bio_de: Rana ist ein Sternensystem im Universum von Elite Dangerous, das am 18.08.3304 von Bedeutung war.
+  Es ist mit dem Far-God-Kult und der Federal Intelligence Agency verbunden. Dr. Alfred Ulyanov, ein führender
+  Exotheologe und Autorität in Bezug auf den Far-God-Kult, wird in seiner Wohnung im System Rana als verdächtiger
+  Thargoiden-Sympathisant verhaftet.
+
 ---
 
 

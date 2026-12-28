@@ -5,11 +5,16 @@ type: technology
 first_seen_date: '3302-01-08'
 last_seen_date: '3303-10-12'
 mention_count: 25
-bio: 'meta-alloys is a technology in Elite Dangerous, mentioned from 3302-01-08 to
-  3303-10-12. Key developments: Dr Arcanonn of the Canonn Interstellar Research Group
-  confirmed the discovery of alien ''barnacle'' structures on at least two planets
-  in the Pleiade...; Following the discovery of alien barnacles in the Pleiades Nebula,
-  technical personnel at Obsidian Orbital conducted an eleventh-hour experiment us...'
+bio: 'meta-alloys is a technology in Elite Dangerous, mentioned from 3302-01-08 to 3303-10-12. Key developments:
+  Dr Arcanonn of the Canonn Interstellar Research Group confirmed the discovery of alien ''barnacle''
+  structures on at least two planets in the Pleiade...; Following the discovery of alien barnacles in
+  the Pleiades Nebula, technical personnel at Obsidian Orbital conducted an eleventh-hour experiment us...'
+bio_de: 'Meta-Legierungen sind eine Technologie in Elite Dangerous, die vom 08.01.3302 bis zum 12.10.3303
+  erwähnt wird. Wichtige Entwicklungen: Dr Arcanonn von der Canonn Interstellar Research Group bestätigte
+  die Entdeckung fremdartiger „Barnacle“-Strukturen auf mindestens zwei Planeten in den Pleiade...; Nach
+  der Entdeckung fremdartiger Barnacles im Plejaden-Nebel führten Techniker in der Obsidian Orbital ein
+  Experiment in letzter Minute mit ... durch'
+
 ---
 
 

@@ -5,8 +5,11 @@ type: technology
 first_seen_date: '3307-07-08'
 last_seen_date: '3307-07-23'
 mention_count: 5
-bio: Onionhead gamma strain, commonly known as 'helix', is a genetically modified variant
-  of the onionhead narcotic mass-produced by the Kumo Crew in 3307.
+bio: Onionhead gamma strain, commonly known as 'helix', is a genetically modified variant of the onionhead
+  narcotic mass-produced by the Kumo Crew in 3307.
+bio_de: Der Onionhead-Gamma-Stamm, im Allgemeinen bekannt als „Helix“, ist eine gentechnisch veränderte
+  Variante des Rauschmittels Onionhead, die 3307 von der Kumo Crew in Massenproduktion hergestellt wurde.
+
 ---
 
 # Onionhead gamma strain

@@ -24,10 +24,13 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/8126/name/Noti
 inara_url: https://inara.cz/elite/starsystem/?search=Noti
-bio: A Federation corporate system controlled by Olympus Trading Corp, Noti became
-  notorious in late 3301 when reports emerged of clandestine genetic experiments at
-  Weber Gateway.
+bio: A Federation corporate system controlled by Olympus Trading Corp, Noti became notorious in late 3301
+  when reports emerged of clandestine genetic experiments at Weber Gateway.
 reserve: Major
+bio_de: Bei Noti handelt es sich um ein Unternehmenssystem der Föderation, das von Olympus Trading Corp
+  kontrolliert wird. Es wurde Ende 3301 berüchtigt, als Berichte über heimliche genetische Experimente
+  an der Weber Gateway auftauchten.
+
 ---
 
 <!-- AUTO-GENERATED -->

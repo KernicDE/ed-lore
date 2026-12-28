@@ -11,8 +11,11 @@ related_entities:
 - sirius-corporation
 - hyades-sector-su-c-a14-1
 - fairfax-legacy
-bio: 'Hyades Sector LX-T c3-30 is a star system in the Elite Dangerous universe, significant
-  from 3308-05-06 to 3308-05-06. Associated with Alliance, Marlinist, Sirius Corporation. '
+bio: 'Hyades Sector LX-T c3-30 is a star system in the Elite Dangerous universe, significant from 3308-05-06
+  to 3308-05-06. Associated with Alliance, Marlinist, Sirius Corporation. '
+bio_de: Hyades Sector LX-T c3-30 ist ein Sternsystem im Universum von Elite Dangerous, das am 06.05.3308
+  von Bedeutung war. Verbunden mit Alliance, Marlinist und Sirius Corporation.
+
 ---
 
 

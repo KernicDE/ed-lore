@@ -24,13 +24,18 @@ economy: High Tech
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/401258/name/California%20Sector%20HR-W%20d1-28
 inara_url: https://inara.cz/elite/starsystem/?search=California%20Sector%20HR-W%20d1-28
-bio: California Sector HR-W d1-28 is a star system in the Elite Dangerous universe,
-  significant from 3309-02-02 to 3309-02-09. Associated with Kumo Crew, Alliance,
-  Turner Research Group. The Kumo Crew organises a counter-attack against Thargoid
-  invaders in the California Nebula while attempting to expand its influence over
-  local ports. The Kumo Crew's defence of the California Nebula succeeds, but its
-  attempt to seize control of local ports is repelled by communities and the Turner
-  Research Group.
+bio: California Sector HR-W d1-28 is a star system in the Elite Dangerous universe, significant from 3309-02-02
+  to 3309-02-09. Associated with Kumo Crew, Alliance, Turner Research Group. The Kumo Crew organises a
+  counter-attack against Thargoid invaders in the California Nebula while attempting to expand its influence
+  over local ports. The Kumo Crew's defence of the California Nebula succeeds, but its attempt to seize
+  control of local ports is repelled by communities and the Turner Research Group.
+bio_de: California Sector HR-W d1-28 ist ein Sternensystem im Universum von Elite Dangerous, das vom 3309-02-02
+  bis zum 3309-02-09 von Bedeutung war. Es steht in Verbindung mit Kumo Crew, der Allianz und der Turner
+  Research Group. Die Kumo Crew organisiert einen Gegenangriff gegen Thargoid-Eindringlinge in der California
+  Nebula, während sie versucht, ihren Einfluss auf örtliche Häfen auszudehnen. Die Verteidigung der California
+  Nebula durch die Kumo Crew ist erfolgreich, doch ihr Versuch, die Kontrolle über örtliche Häfen zu übernehmen,
+  wird von Gemeinschaften und der Turner Research Group zurückgeschlagen.
+
 ---
 
 

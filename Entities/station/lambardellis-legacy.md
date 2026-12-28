@@ -12,9 +12,13 @@ related_entities:
 - summerland
 - persephone
 - henry-ohares-hanger
-bio: Lambardelli's Legacy is a star system in the Elite Dangerous universe, significant
-  from 3301-05-13 to 3301-05-13. Aisling's agents operate from Henry O'Hare's Hanger
-  in Summerland, while Arissa's agents work aboard Lambardelli's Legacy in Persephone.
+bio: Lambardelli's Legacy is a star system in the Elite Dangerous universe, significant from 3301-05-13
+  to 3301-05-13. Aisling's agents operate from Henry O'Hare's Hanger in Summerland, while Arissa's agents
+  work aboard Lambardelli's Legacy in Persephone.
+bio_de: Lambardelli's Legacy ist ein Sternensystem im Elite-Dangerous-Universum, von Bedeutung vom 13.05.3301
+  bis zum 13.05.3301. Aislings Agenten operieren von Henry O'Hare's Hanger in Summerland aus, während
+  Arissas Agenten an Bord von Lambardelli's Legacy in Persephone arbeiten.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,9 +24,13 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/3801/name/Ebor
 inara_url: https://inara.cz/elite/starsystem/?search=Ebor
-bio: An independent democratic system with an industrial economy, Ebor became the
-  site of an unusual scientific initiative focused on peaceful Thargoid communication.
+bio: An independent democratic system with an industrial economy, Ebor became the site of an unusual scientific
+  initiative focused on peaceful Thargoid communication.
 reserve: Common
+bio_de: Ebor ist ein unabhängiges demokratisches System mit einer Industriewirtschaft und wurde zum Schauplatz
+  einer ungewöhnlichen wissenschaftlichen Initiative, die sich auf die friedliche Kommunikation mit den
+  Thargoiden konzentrierte.
+
 ---
 
 <!-- AUTO-GENERATED -->

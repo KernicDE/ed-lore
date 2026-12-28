@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/10473/name/Aranbarahun
 inara_url: https://inara.cz/elite/starsystem/?search=Aranbarahun
-bio: 'A Federation corporate system with over two billion inhabitants, Aranbarahun
-  was repeatedly mentioned in GalNet summaries during the turbulent summer of 3304 as
-  multiple major stories unfolded simultaneously.'
+bio: A Federation corporate system with over two billion inhabitants, Aranbarahun was repeatedly mentioned
+  in GalNet summaries during the turbulent summer of 3304 as multiple major stories unfolded simultaneously.
+bio_de: Aranbarahun ist ein System mit über zwei Milliarden Einwohnern, das der Föderation untersteht
+  und corporate organisiert ist. Im turbulenten Sommer 3304 wurde es wiederholt in Zusammenfassungen von
+  GalNet erwähnt, während sich mehrere bedeutende Ereignisse gleichzeitig entfalteten.
+
 ---
 
 

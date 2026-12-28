@@ -13,10 +13,14 @@ related_entities:
 - lomas-racing-news
 - athena
 - darboux-orbital
-bio: Slough Orbital is a starport in the Elite Dangerous universe, significant from
-  3301-08-26 to 3301-08-26. Associated with XYZ Fight Club. Despite a criminal attack
-  on participant Commander Angel Rose forcing evacuation of Darboux Orbital, contingency
-  arenas allowed the event to continue.
+bio: Slough Orbital is a starport in the Elite Dangerous universe, significant from 3301-08-26 to 3301-08-26.
+  Associated with XYZ Fight Club. Despite a criminal attack on participant Commander Angel Rose forcing
+  evacuation of Darboux Orbital, contingency arenas allowed the event to continue.
+bio_de: Slough Orbital ist ein Sternenhafen im Universum von Elite Dangerous und war vom 26.08.3301 bis
+  zum 26.08.3301 von Bedeutung. Verbunden mit XYZ Fight Club. Trotz eines kriminellen Angriffs auf die
+  Teilnehmerin Commander Angel Rose, der zur Evakuierung von Darboux Orbital zwang, konnten die Veranstaltung
+  durch Notfallarenen fortgesetzt werden.
+
 ---
 
 <!-- AUTO-GENERATED -->

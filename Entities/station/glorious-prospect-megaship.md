@@ -11,10 +11,13 @@ related_entities:
 - taurus-mining-ventures
 - pmd2009-48
 - archimedes-megaship
-bio: Glorious Prospect megaship is a star system in the Elite Dangerous universe,
-  significant from 3307-06-18 to 3307-07-01. Associated with Aegis, Pilots Federation.
+bio: Glorious Prospect megaship is a star system in the Elite Dangerous universe, significant from 3307-06-18
+  to 3307-07-01. Associated with Aegis, Pilots Federation.
 system: LHS 1163
 station_type: Megaship
+bio_de: Das Megaschiff Glorious Prospect ist ein Sternensystem im Universum von Elite Dangerous, das vom
+  18.06.3307 bis zum 01.07.3307 von Bedeutung war. In Verbindung mit Aegis und der Pilotenföderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

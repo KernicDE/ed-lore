@@ -24,9 +24,12 @@ economy: High Tech
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/17408/name/Harm
 inara_url: https://inara.cz/elite/starsystem/?search=Harm
-bio: Harm is a star system in the Elite Dangerous universe, significant from 3301-04-15
-  to 3301-04-15. The route includes stations such as Gentil Hub in Harm, Hiya Orbital
-  in Arjung, and Kagawa Vision in Nidayiman.
+bio: Harm is a star system in the Elite Dangerous universe, significant from 3301-04-15 to 3301-04-15.
+  The route includes stations such as Gentil Hub in Harm, Hiya Orbital in Arjung, and Kagawa Vision in
+  Nidayiman.
+bio_de: Harm ist ein Sternensystem im Universum von Elite Dangerous, das am 3301-04-15 bedeutsam war.
+  Die Route umfasst Stationen wie Gentil Hub in Harm, Hiya Orbital in Arjung und Kagawa Vision in Nidayiman.
+
 ---
 
 

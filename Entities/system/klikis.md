@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Service
 edsm_url: https://www.edsm.net/en/system/id/17621/name/Klikis
 inara_url: https://inara.cz/elite/starsystem/?search=Klikis
-bio: 'Klikis is a star system in the Elite Dangerous universe, significant from 3311-03-19
-  to 3311-03-19. Associated with Brewer Corporation. '
+bio: 'Klikis is a star system in the Elite Dangerous universe, significant from 3311-03-19 to 3311-03-19.
+  Associated with Brewer Corporation. '
+bio_de: Klikis ist ein Sternsystem im Universum von Elite Dangerous, das vom 3311-03-19 bis zum 3311-03-19
+  von Bedeutung war. Es ist mit der Brewer Corporation verbunden.
+
 ---
 
 

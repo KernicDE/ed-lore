@@ -11,8 +11,11 @@ related_entities:
 - on-t-b3-2
 - on-t-b3-3
 - on-t-b3-4
-bio: Lyncis Sector is a star system in the Elite Dangerous universe, significant from
-  3302-02-18 to 3302-02-18. A search for survivors begins in the Lyncis Sector.
+bio: Lyncis Sector is a star system in the Elite Dangerous universe, significant from 3302-02-18 to 3302-02-18.
+  A search for survivors begins in the Lyncis Sector.
+bio_de: Lyncis Sector ist ein Sternsystem im Elite-Dangerous-Universum und war am 3302-02-18 bedeutsam.
+  Im Lyncis Sector beginnt die Suche nach Überlebenden.
+
 ---
 
 

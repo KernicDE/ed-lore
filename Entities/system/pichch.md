@@ -20,9 +20,13 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/19042/name/Pichch
 inara_url: https://inara.cz/elite/starsystem/?search=Pichch
-bio: Pichch is a star system in the Elite Dangerous universe, significant from 3309-04-27
-  to 3309-04-27. An accidental destruction of an anti-xeno supply convoy by Imperial
-  forces in Pichch forces both superpowers to order an immediate ceasefire.
+bio: Pichch is a star system in the Elite Dangerous universe, significant from 3309-04-27 to 3309-04-27.
+  An accidental destruction of an anti-xeno supply convoy by Imperial forces in Pichch forces both superpowers
+  to order an immediate ceasefire.
+bio_de: Pichch ist ein Sternsystem im Universum von Elite Dangerous, das vom 3309-04-27 bis zum 3309-04-27
+  von Bedeutung ist. Die versehentliche Zerstörung eines Versorgungskonvois gegen Xeno-Kräfte durch imperiale
+  Streitkräfte in Pichch zwingt beide Supermächte, eine sofortige Waffenruhe anzuordnen.
+
 ---
 
 

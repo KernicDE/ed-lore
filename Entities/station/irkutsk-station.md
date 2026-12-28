@@ -12,10 +12,13 @@ related_entities:
 - interstellar-press
 - radio-sidewinder
 - alioth
-bio: Irkutsk Station is a starport in the Elite Dangerous universe, significant from
-  3302-03-22 to 3302-03-22. Associated with Alliance, Interstellar Press, Radio Sidewinder.
-  A summit for the Alliance of Independent Systems is held at Irkutsk Station in Alioth,
-  attended by ambassadors from eleven fleets.
+bio: Irkutsk Station is a starport in the Elite Dangerous universe, significant from 3302-03-22 to 3302-03-22.
+  Associated with Alliance, Interstellar Press, Radio Sidewinder. A summit for the Alliance of Independent
+  Systems is held at Irkutsk Station in Alioth, attended by ambassadors from eleven fleets.
+bio_de: Irkutsk Station ist ein Sternenhafen im Universum von Elite Dangerous und war am 22.03.3302 von
+  Bedeutung. Verbindung mit Allianz, Interstellar Press und Radio Sidewinder. Ein Gipfel der Allianz unabhängiger
+  Systeme findet auf Irkutsk Station in Alioth statt, an dem Botschafter aus elf Flotten teilnehmen.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,9 +24,12 @@ economy: High Tech
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/19871/name/Euryale
 inara_url: https://inara.cz/elite/starsystem/?search=Euryale
-bio: 'Euryale is a star system in the Elite Dangerous universe, significant from 3302-10-27
-  to 3302-10-27. Associated with United Research Council, Federal Navy. '
+bio: 'Euryale is a star system in the Elite Dangerous universe, significant from 3302-10-27 to 3302-10-27.
+  Associated with United Research Council, Federal Navy. '
 reserve: Low
+bio_de: Euryale ist ein Sternensystem im Universum von Elite Dangerous, das am 27.10.3302 von Bedeutung
+  war. Es steht in Verbindung mit dem United Research Council und der Federal Navy.
+
 ---
 
 <!-- AUTO-GENERATED -->

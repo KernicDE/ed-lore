@@ -13,9 +13,13 @@ related_entities:
 - 20-ophiuchi
 - crown-terminal
 - patrick-terminal
-bio: Thiel Port is a starport in the Elite Dangerous universe, significant from 3301-07-22
-  to 3301-07-22. The Cerberus Plague has forced shutdown of key station services across
-  multiple starports in Dajoar, Eleu, and 20 Ophiuchi.
+bio: Thiel Port is a starport in the Elite Dangerous universe, significant from 3301-07-22 to 3301-07-22.
+  The Cerberus Plague has forced shutdown of key station services across multiple starports in Dajoar,
+  Eleu, and 20 Ophiuchi.
+bio_de: Thiel Port ist ein Sternhafen im Universum von Elite Dangerous, der am 22.07.3301 von Bedeutung
+  war. Die Cerberus-Seuche hat zur Einstellung wichtiger Stationsdienste in mehreren Sternhäfen in Dajoar,
+  Eleu und 20 Ophiuchi gezwungen.
+
 ---
 
 <!-- AUTO-GENERATED -->

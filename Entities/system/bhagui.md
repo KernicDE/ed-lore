@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/13870/name/Bhagui
 inara_url: https://inara.cz/elite/starsystem/?search=Bhagui
-bio: A Federal industrial corporate system with four and a half million inhabitants,
-  Bhagui briefly attracted galactic attention in late 3304 when its citizens attempted
-  to resurrect the ancient Earth tradition of Oktoberfest.
+bio: A Federal industrial corporate system with four and a half million inhabitants, Bhagui briefly attracted
+  galactic attention in late 3304 when its citizens attempted to resurrect the ancient Earth tradition
+  of Oktoberfest.
 reserve: Pristine
+bio_de: Bhagui ist ein föderales industrielles Unternehmenssystem mit viereinhalb Millionen Einwohnern,
+  das Ende 3304 kurzzeitig galaktisches Aufsehen erregte, als seine Bürger versuchten, die alte Erdtradition
+  des Oktoberfestes wiederzubeleben.
+
 ---
 
 <!-- AUTO-GENERATED -->

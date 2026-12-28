@@ -11,14 +11,20 @@ related_entities:
 - federal-times
 - rackham-capital-investments
 - alliance
-bio: 'Homeland is a system in Elite Dangerous, significant from 3304-08-11 to 3311-09-08.
-  Associated with MacArthur Mining Ltd. Notable events include: Weekly summary covering
-  the disappearance of Riri McAllister''s medical transport, Jarl Toredo''s resignation
-  from Unchain, further FIA arrests of Fa...; Zachary Rackham funded a galaxy-wide
-  exploration initiative for pilots to scan Rocky and High Metal Content worlds after
+bio: 'Homeland is a system in Elite Dangerous, significant from 3304-08-11 to 3311-09-08. Associated with
+  MacArthur Mining Ltd. Notable events include: Weekly summary covering the disappearance of Riri McAllister''s
+  medical transport, Jarl Toredo''s resignation from Unchain, further FIA arrests of Fa...; Zachary Rackham
+  funded a galaxy-wide exploration initiative for pilots to scan Rocky and High Metal Content worlds after
   long-range scans revealed ...'
 system: Beta Hydri
 station_type: Orbital Station
+bio_de: 'Homeland ist ein System in Elite Dangerous und war vom 11.08.3304 bis zum 08.09.3311 bedeutsam.
+  Es steht in Verbindung mit MacArthur Mining Ltd. Zu den bedeutenden Ereignissen gehören: Wöchentliche
+  Zusammenfassung über das Verschwinden von Riri McAllisters Sanitätstransporter, den Rücktritt von Jarl
+  Toredo aus Unchain und weitere Verhaftungen durch die FIA von Fa...; Zachary Rackham finanzierte eine
+  galaxisweite Erkundungsinitiative, bei der Piloten felsige und hochmetallhaltige Welten scannen sollten,
+  nachdem Langstreckenscans ...'
+
 ---
 
 <!-- AUTO-GENERATED -->

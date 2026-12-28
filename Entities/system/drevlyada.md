@@ -21,12 +21,16 @@ economy: Industrial
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/17187/name/Drevlyada
 inara_url: https://inara.cz/elite/starsystem/?search=Drevlyada
-bio: Drevlyada is a star system in the Elite Dangerous universe, significant from
-  3305-02-21 to 3305-02-28. Associated with Namab Purple Brothers, Drevlyada League.
-  A long-standing personal rivalry between General Kendrick of the Namab Purple Brothers
-  and Marshal Cooper of the Drevlyada League escalates into open conflict in the Drevlyada
-  system.
+bio: Drevlyada is a star system in the Elite Dangerous universe, significant from 3305-02-21 to 3305-02-28.
+  Associated with Namab Purple Brothers, Drevlyada League. A long-standing personal rivalry between General
+  Kendrick of the Namab Purple Brothers and Marshal Cooper of the Drevlyada League escalates into open
+  conflict in the Drevlyada system.
 reserve: Major
+bio_de: Drevlyada ist ein Sternensystem im Universum von Elite Dangerous und war vom 21.02.3305 bis zum
+  28.02.3305 von Bedeutung. Es wird mit Namab Purple Brothers und Drevlyada League in Verbindung gebracht.
+  Eine langjährige persönliche Rivalität zwischen General Kendrick von den Namab Purple Brothers und Marschall
+  Cooper von der Drevlyada League eskaliert zu offenen Konflikten im Sternensystem Drevlyada.
+
 ---
 
 <!-- AUTO-GENERATED -->

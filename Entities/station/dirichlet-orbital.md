@@ -9,8 +9,8 @@ related_entities:
 - yum-kamcabi
 - yum-kamcabi-purple-life-industry
 - revolutionary-patani-labour
-bio: An orbital station in the Yum Kamcabi system, Dirichlet Orbital became the logistical
-  hub for one of Jasmina Halsey's post-presidency humanitarian campaigns.
+bio: An orbital station in the Yum Kamcabi system, Dirichlet Orbital became the logistical hub for one
+  of Jasmina Halsey's post-presidency humanitarian campaigns.
 system: Yum Kamcabi
 station_type: Orbital Station
 distance_to_arrival: 57
@@ -20,6 +20,9 @@ economy: Terraforming
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Dirichlet Orbital, eine Orbitalstation im System Yum Kamcabi, wurde zum logistischen Zentrum für
+  eine der humanitären Kampagnen von Jasmina Halsey nach dem Ende ihrer Präsidentschaft.
+
 ---
 
 <!-- AUTO-GENERATED -->

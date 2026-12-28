@@ -11,9 +11,8 @@ related_entities:
 - 49-arietis
 - 64-arietis
 - arawere
-bio: A starport that served as an observation point during the technological plague
-  crisis, Coats Hub provided early warnings about deteriorating conditions at nearby
-  stations in late 3301.
+bio: A starport that served as an observation point during the technological plague crisis, Coats Hub
+  provided early warnings about deteriorating conditions at nearby stations in late 3301.
 system: Warkushanui
 station_type: Orbital Station
 distance_to_arrival: 86
@@ -23,6 +22,10 @@ economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Coats Hub, ein Sternhafen, der während der Krise der technologischen Plage als Beobachtungspunkt
+  diente, lieferte Ende 3301 frühzeitige Warnungen über sich verschlechternde Bedingungen an nahe gelegenen
+  Raumstationen.
+
 ---
 
 <!-- AUTO-GENERATED -->

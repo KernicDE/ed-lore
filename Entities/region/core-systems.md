@@ -13,11 +13,18 @@ related_entities:
 - federation
 - core-dynamics
 - kestrel
-bio: The core systems are the densely populated central stellar region of human civilisation
-  in Elite Dangerous, encompassing the Federation, Empire, and Alliance heartlands as well
-  as independent systems. Long the primary stage for superpower politics, corporate expansion,
-  and military operations, the region remained a focal point in 3312 when Core Dynamics began
-  distributing its new Kestrel fighter to shipyards throughout the core systems.
+bio: The core systems are the densely populated central stellar region of human civilisation in Elite
+  Dangerous, encompassing the Federation, Empire, and Alliance heartlands as well as independent systems.
+  Long the primary stage for superpower politics, corporate expansion, and military operations, the region
+  remained a focal point in 3312 when Core Dynamics began distributing its new Kestrel fighter to shipyards
+  throughout the core systems.
+bio_de: Die Kernsysteme sind die dicht besiedelte zentrale Sternenregion der menschlichen Zivilisation
+  in Elite Dangerous, die die Kerngebiete der Föderation, des Imperiums und der Allianz ebenso wie unabhängige
+  Systeme umfasst. Die Region war lange Zeit die wichtigste Bühne für die Politik der Supermächte, die
+  Expansion der Unternehmen und militärische Operationen. Auch im Jahr 3312 blieb sie ein Schwerpunkt,
+  als Core Dynamics begann, seinen neuen Abfangjäger Kestrel an Raumschiffswerften in allen Kernsystemen
+  auszuliefern.
+
 ---
 
 <!-- AUTO-GENERATED -->

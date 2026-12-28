@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Tourism
 edsm_url: https://www.edsm.net/en/system/id/13291/name/Gyvatices
 inara_url: https://inara.cz/elite/starsystem/?search=Gyvatices
-bio: Gyvatices is a star system in the Elite Dangerous universe, significant from
-  3302-10-20 to 3303-10-13. Associated with Gyvatices Crimson Advanced Holdings, Wonderful
-  Walter's Fish and Coffee Emporium.
+bio: Gyvatices is a star system in the Elite Dangerous universe, significant from 3302-10-20 to 3303-10-13.
+  Associated with Gyvatices Crimson Advanced Holdings, Wonderful Walter's Fish and Coffee Emporium.
+bio_de: Gyvatices ist ein Sternensystem im Universum von Elite Dangerous, das von 3302-10-20 bis 3303-10-13
+  bedeutsam war. Es steht in Verbindung mit Gyvatices Crimson Advanced Holdings und Wonderful Walter's
+  Fish and Coffee Emporium.
+
 ---
 
 

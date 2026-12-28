@@ -24,9 +24,12 @@ economy: Tourism
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/12198/name/Vamm
 inara_url: https://inara.cz/elite/starsystem/?search=Vamm
-bio: 'Vamm is a star system in the Elite Dangerous universe, significant from 3304-09-14
-  to 3304-09-15. Associated with Alliance. '
+bio: 'Vamm is a star system in the Elite Dangerous universe, significant from 3304-09-14 to 3304-09-15.
+  Associated with Alliance. '
 reserve: Major
+bio_de: Vamm ist ein Sternsystem im Elite-Dangerous-Universum, das vom 14.09.3304 bis zum 15.09.3304 von
+  Bedeutung war. Es steht in Verbindung mit der Allianz.
+
 ---
 
 <!-- AUTO-GENERATED -->

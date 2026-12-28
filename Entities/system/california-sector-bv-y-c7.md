@@ -23,9 +23,12 @@ economy: Agriculture
 second_economy: Service
 edsm_url: https://www.edsm.net/en/system/id/1314476/name/California%20Sector%20BV-Y%20c7
 inara_url: https://inara.cz/elite/starsystem/?search=California%20Sector%20BV-Y%20c7
-bio: A tiny Alliance theocracy deep within the California Nebula, California Sector
-  BV-Y c7 became the site of a new scientific outpost supported by the Turner Research
-  Group in 3303.
+bio: A tiny Alliance theocracy deep within the California Nebula, California Sector BV-Y c7 became the
+  site of a new scientific outpost supported by the Turner Research Group in 3303.
+bio_de: Als kleine theokratische Gemeinschaft der Allianz tief im Inneren der California Nebula wurde
+  California Sector BV-Y c7 im Jahr 3303 zum Standort eines neuen wissenschaftlichen Außenpostens, der
+  von der Turner Research Group unterstützt wurde.
+
 ---
 
 

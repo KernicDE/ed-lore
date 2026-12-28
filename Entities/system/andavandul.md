@@ -20,9 +20,10 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/11535/name/Andavandul
 inara_url: https://inara.cz/elite/starsystem/?search=Andavandul
-bio: 'Andavandul is a star system in the Elite Dangerous universe, significant from
-  3308-11-24 to 3308-11-24. '
+bio: 'Andavandul is a star system in the Elite Dangerous universe, significant from 3308-11-24 to 3308-11-24. '
 reserve: Pristine
+bio_de: Andavandul ist ein Sternsystem im Elite-Dangerous-Universum und war am 24.11.3308 von Bedeutung.
+
 ---
 
 <!-- AUTO-GENERATED -->

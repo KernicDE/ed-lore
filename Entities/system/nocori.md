@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/17975/name/Nocori
 inara_url: https://inara.cz/elite/starsystem/?search=Nocori
-bio: 'Nocori is a star system in the Elite Dangerous universe, significant from 3307-07-23
-  to 3307-07-23. Associated with Vox Galactica, Kumo Crew. '
+bio: 'Nocori is a star system in the Elite Dangerous universe, significant from 3307-07-23 to 3307-07-23.
+  Associated with Vox Galactica, Kumo Crew. '
+bio_de: Nocori ist ein Sternsystem im Universum von Elite Dangerous, das vom 23.07.3307 bis zum 23.07.3307
+  von Bedeutung war. Es steht in Verbindung mit Vox Galactica und Kumo Crew.
+
 ---
 
 

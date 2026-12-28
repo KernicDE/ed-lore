@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Tourism
 edsm_url: https://www.edsm.net/en/system/id/20003/name/Ross%20310
 inara_url: https://inara.cz/elite/starsystem/?search=Ross%20310
-bio: A populous independent system with an agricultural economy, Ross 310 became a
-  battleground between lawful and criminal factions in early 3304.
+bio: A populous independent system with an agricultural economy, Ross 310 became a battleground between
+  lawful and criminal factions in early 3304.
 reserve: Common
+bio_de: Ross 310, ein dicht besiedeltes unabhängiges System mit einer landwirtschaftlich geprägten Wirtschaft,
+  wurde Anfang 3304 zum Schauplatz von Kämpfen zwischen rechtmäßigen und kriminellen Fraktionen.
+
 ---
 
 <!-- AUTO-GENERATED -->

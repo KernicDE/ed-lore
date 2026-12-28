@@ -11,12 +11,11 @@ related_entities:
 - musashi
 - pleiades-sector-cw-u-b3-2
 - azimuth
-bio: 'Glorious Prospect is a system in Elite Dangerous, significant from 3308-06-30
-  to 3309-01-26. Associated with Azimuth Biotech. Notable events include: Salvation
-  announces the Proteus Wave construction in HIP 22460, declaring it will be the final
-  battlefield to eradicate Thargoids from the galaxy, ...; Azimuth Biotech launches
-  a mining campaign to deliver raw materials to the Glorious Prospect megaship in
-  LHS 157, seeking to rebuild corporate infr...'
+bio: 'Glorious Prospect is a system in Elite Dangerous, significant from 3308-06-30 to 3309-01-26. Associated
+  with Azimuth Biotech. Notable events include: Salvation announces the Proteus Wave construction in HIP
+  22460, declaring it will be the final battlefield to eradicate Thargoids from the galaxy, ...; Azimuth
+  Biotech launches a mining campaign to deliver raw materials to the Glorious Prospect megaship in LHS
+  157, seeking to rebuild corporate infr...'
 system: LHS 1163
 station_type: Megaship
 distance_to_arrival: 1020.494151
@@ -26,6 +25,13 @@ economy: High Tech
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: 'Glorious Prospect ist ein System in Elite Dangerous, das vom 30.06.3308 bis zum 26.01.3309 von
+  Bedeutung war. In Verbindung mit Azimuth Biotech. Zu den bemerkenswerten Ereignissen gehören: Salvation
+  kündigt die Errichtung der Proteus-Welle in HIP 22460 an und erklärt, dass dies das letzte Schlachtfeld
+  zur Auslöschung der Thargoiden aus der Galaxie sein werde, ...; Azimuth Biotech startet eine Bergbaukampagne,
+  um Rohstoffe zum Megaschiff Glorious Prospect in LHS 157 zu liefern, und strebt den Wiederaufbau der
+  unternehmerischen Infr... an'
+
 ---
 
 <!-- AUTO-GENERATED -->

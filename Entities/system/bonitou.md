@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/12345/name/Bonitou
 inara_url: https://inara.cz/elite/starsystem/?search=Bonitou
-bio: 'Bonitou is a star system in the Elite Dangerous universe, significant from 3301-07-09
-  to 3301-07-09. Associated with Utopia. '
+bio: 'Bonitou is a star system in the Elite Dangerous universe, significant from 3301-07-09 to 3301-07-09.
+  Associated with Utopia. '
 reserve: Common
+bio_de: Bonitou ist ein Sternensystem im Elite-Dangerous-Universum, das am 3301-07-09 von Bedeutung war.
+  Es steht in Verbindung mit Utopia.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,13 +24,19 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/25341/name/Maia
 inara_url: https://inara.cz/elite/starsystem/?search=Maia
-bio: Maia is a system in the Pleiades Nebula, roughly 380 light years from Sol. It
-  became the epicenter of human-Thargoid contact research following the Unknown Artefact
-  crisis of 3301. The system contains Obsidian Orbital — one of the first community-constructed
-  stations in deep space — and hosts Palin's research base on Maia A 3 a. Maia served
-  as a logistical hub for superpower expansion into the Pleiades and was the site
-  of the first confirmed Thargoid destruction of a Federal capital ship in 3303.
+bio: Maia is a system in the Pleiades Nebula, roughly 380 light years from Sol. It became the epicenter
+  of human-Thargoid contact research following the Unknown Artefact crisis of 3301. The system contains
+  Obsidian Orbital — one of the first community-constructed stations in deep space — and hosts Palin's
+  research base on Maia A 3 a. Maia served as a logistical hub for superpower expansion into the Pleiades
+  and was the site of the first confirmed Thargoid destruction of a Federal capital ship in 3303.
 reserve: Pristine
+bio_de: Maia ist ein System im Plejaden-Nebel, etwa 380 Lichtjahre von Sol entfernt. Nach der Krise um
+  die Unknown Artefacts im Jahr 3301 wurde es zum Epizentrum der Erforschung von Kontakten zwischen Menschen
+  und Thargoids. Das System enthält Obsidian Orbital – eine der ersten von der Gemeinschaft errichteten
+  Stationen im tiefen Weltraum – und beherbergt Palins Forschungsbasis auf Maia A 3 a. Maia diente als
+  logistischer Knotenpunkt für die Expansion der Supermächte in die Plejaden und war 3303 Schauplatz der
+  ersten bestätigten Zerstörung eines föderalen Großkampfschiffs durch Thargoids.
+
 ---
 
 <!-- AUTO-GENERATED -->

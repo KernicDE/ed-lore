@@ -24,13 +24,19 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/3139/name/Segovan
 inara_url: https://inara.cz/elite/starsystem/?search=Segovan
-bio: 'Segovan is a system in Elite Dangerous, significant from 3302-07-07 to 3302-07-13.
-  Associated with Federation, Future of Segovan, Empire. Notable events include: The
-  Federal expansion campaign has been halted after Ramsbottom Hub in the Segovan system
-  entered lockdown, leaving thousands of pilots unable to d...; A coalition of Empire-aligned
-  commanders known as Taskforce Athena has declared the Segovan system a no-fly zone
-  and placed Ramsbottom Hub in lockd...'
+bio: 'Segovan is a system in Elite Dangerous, significant from 3302-07-07 to 3302-07-13. Associated with
+  Federation, Future of Segovan, Empire. Notable events include: The Federal expansion campaign has been
+  halted after Ramsbottom Hub in the Segovan system entered lockdown, leaving thousands of pilots unable
+  to d...; A coalition of Empire-aligned commanders known as Taskforce Athena has declared the Segovan
+  system a no-fly zone and placed Ramsbottom Hub in lockd...'
 reserve: Pristine
+bio_de: 'Segovan ist ein System in Elite Dangerous, das vom 07.07.3302 bis zum 13.07.3302 von Bedeutung
+  war. Es ist mit der Föderation, Future of Segovan und dem Imperium verbunden. Zu den bemerkenswerten
+  Ereignissen gehören: Die föderale Expansionskampagne wurde gestoppt, nachdem der Ramsbottom Hub im System
+  Segovan in den Ausnahmezustand geriet, wodurch Tausende Piloten nicht mehr d... konnten; Eine Koalition
+  von imperialen Kommandanten, die als Taskforce Athena bekannt ist, erklärte das System Segovan zur Sperrzone
+  und versetzte den Ramsbottom Hub in den Ausnahmez...'
+
 ---
 
 <!-- AUTO-GENERATED -->

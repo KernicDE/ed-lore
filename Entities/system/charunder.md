@@ -24,8 +24,10 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/19917/name/Charunder
 inara_url: https://inara.cz/elite/starsystem/?search=Charunder
-bio: Charunder is a star system in the Elite Dangerous universe, significant from
-  3306-10-20 to 3306-10-29.
+bio: Charunder is a star system in the Elite Dangerous universe, significant from 3306-10-20 to 3306-10-29.
+bio_de: Charunder ist ein Sternsystem im Elite-Dangerous-Universum, das vom 20.10.3306 bis zum 29.10.3306
+  von Bedeutung ist.
+
 ---
 
 

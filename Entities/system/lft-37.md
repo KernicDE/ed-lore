@@ -24,8 +24,10 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/15084/name/LFT%2037
 inara_url: https://inara.cz/elite/starsystem/?search=LFT%2037
-bio: 'LFT 37 is a star system in the Elite Dangerous universe, significant from 3302-05-20
-  to 3305-10-16. '
+bio: 'LFT 37 is a star system in the Elite Dangerous universe, significant from 3302-05-20 to 3305-10-16. '
+bio_de: LFT 37 ist ein Sternensystem im Universum von Elite Dangerous, das vom 20.05.3302 bis zum 16.10.3305
+  von Bedeutung war.
+
 ---
 
 

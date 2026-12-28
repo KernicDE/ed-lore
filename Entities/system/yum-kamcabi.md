@@ -22,9 +22,12 @@ economy: Refinery
 second_economy: Terraforming
 edsm_url: https://www.edsm.net/en/system/id/9040/name/Yum%20Kamcabi
 inara_url: https://inara.cz/elite/starsystem/?search=Yum%20Kamcabi
-bio: Yum Kamcabi is a star system that has been involved in various trade and political
-  activities. It serves as a waypoint for commercial traffic in its region.
+bio: Yum Kamcabi is a star system that has been involved in various trade and political activities. It
+  serves as a waypoint for commercial traffic in its region.
 reserve: Major
+bio_de: Yum Kamcabi ist ein Sternsystem, das an verschiedenen Handels- und politischen Aktivitäten beteiligt
+  war. Es dient als Zwischenstation für den Handelsverkehr in seiner Region.
+
 ---
 
 # Yum Kamcabi

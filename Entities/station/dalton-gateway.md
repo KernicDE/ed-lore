@@ -13,8 +13,8 @@ related_entities:
 - eravate
 - asellus-primus
 - cleve-hub
-bio: 'Dalton Gateway is a star system in the Elite Dangerous universe, significant
-  from 3303-07-07 to 3303-07-07. Associated with Pilots Federation. '
+bio: 'Dalton Gateway is a star system in the Elite Dangerous universe, significant from 3303-07-07 to
+  3303-07-07. Associated with Pilots Federation. '
 distance_to_arrival: 5063
 allegiance: Pilots Federation
 government: Democracy
@@ -22,6 +22,9 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Dalton Gateway ist ein Sternensystem im Universum von Elite Dangerous, das am 07.07.3303 von Bedeutung
+  war. In Verbindung mit der Pilotenföderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

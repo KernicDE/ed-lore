@@ -24,8 +24,9 @@ economy: Service
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/13729129/name/Asura
 inara_url: https://inara.cz/elite/starsystem/?search=Asura
-bio: 'Asura is a star system in the Elite Dangerous universe, significant from 3304-08-29
-  to 3304-08-29. '
+bio: 'Asura is a star system in the Elite Dangerous universe, significant from 3304-08-29 to 3304-08-29. '
+bio_de: Asura ist ein Sternensystem im Universum von Elite Dangerous und war am 3304-08-29 von Bedeutung.
+
 ---
 
 

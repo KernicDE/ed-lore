@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/1010820/name/Hyades%20Sector%20RO-P%20b6-6
 inara_url: https://inara.cz/elite/starsystem/?search=Hyades%20Sector%20RO-P%20b6-6
-bio: Hyades Sector RO-P b6-6 is a star system in the Elite Dangerous universe, significant
-  from 3307-07-15 to 3307-07-29. Associated with Pilots Federation, Marlinist Colonies.
-  The NMLA bombs Stillman Hub in HIP 22550 and Tilman Point in Hyades Sector RO-P
-  b6-6, killing tens of thousands.
+bio: Hyades Sector RO-P b6-6 is a star system in the Elite Dangerous universe, significant from 3307-07-15
+  to 3307-07-29. Associated with Pilots Federation, Marlinist Colonies. The NMLA bombs Stillman Hub in
+  HIP 22550 and Tilman Point in Hyades Sector RO-P b6-6, killing tens of thousands.
+bio_de: Hyades Sector RO-P b6-6 ist ein Sternensystem im Universum von Elite Dangerous, das zwischen dem
+  15.07.3307 und dem 29.07.3307 von Bedeutung war. Es ist mit der Pilotenföderation und den Marlinist
+  Colonies verbunden. Die NMLA verübt Bombenanschläge auf Stillman Hub in HIP 22550 und Tilman Point in
+  Hyades Sector RO-P b6-6, wobei Zehntausende getötet werden.
+
 ---
 
 

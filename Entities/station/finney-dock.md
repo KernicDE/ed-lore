@@ -13,9 +13,9 @@ related_entities:
 - 20-ophiuchi
 - thiel-port
 - crown-terminal
-bio: Finney Dock is a starport in the Elite Dangerous universe, significant from 3301-07-22
-  to 3301-07-22. Unavailable services include re-arming, market, bulletin board, docking,
-  shipyard, outfitting, and black market.
+bio: Finney Dock is a starport in the Elite Dangerous universe, significant from 3301-07-22 to 3301-07-22.
+  Unavailable services include re-arming, market, bulletin board, docking, shipyard, outfitting, and black
+  market.
 distance_to_arrival: 114967
 allegiance: Independent
 government: Cooperative
@@ -23,6 +23,10 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Finney Dock ist ein Sternenhafen im Universum von Elite Dangerous, der am 3301-07-22 von Bedeutung
+  war. Nicht verfügbare Dienste sind Aufrüstung, Markt, Schwarzes Brett, Andocken, Werft, Ausrüstung und
+  Schwarzmarkt.
+
 ---
 
 <!-- AUTO-GENERATED -->

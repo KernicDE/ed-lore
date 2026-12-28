@@ -21,9 +21,13 @@ economy: Industrial
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/13466/name/XI-2%20Lupi
 inara_url: https://inara.cz/elite/starsystem/?search=XI-2%20Lupi
-bio: XI-2 Lupi is a star system in the Elite Dangerous universe, significant from
-  3303-03-09 to 3303-03-16. Associated with Military Militia. Work can now begin on
-  the Soldiers' Respite installation in the XI-2 Lupi system.
+bio: XI-2 Lupi is a star system in the Elite Dangerous universe, significant from 3303-03-09 to 3303-03-16.
+  Associated with Military Militia. Work can now begin on the Soldiers' Respite installation in the XI-2
+  Lupi system.
+bio_de: XI-2 Lupi ist ein Sternsystem im Elite-Dangerous-Universum, das vom 09.03.3303 bis zum 16.03.3303
+  von Bedeutung war. In Verbindung mit der Military Militia. Mit den Arbeiten an der Anlage Soldiers'
+  Respite im System XI-2 Lupi kann nun begonnen werden.
+
 ---
 
 

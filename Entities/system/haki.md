@@ -24,10 +24,14 @@ economy: Agriculture
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/47661996/name/Haki
 inara_url: https://inara.cz/elite/starsystem/?search=Haki
-bio: Haki is a star system in the Elite Dangerous universe, significant from 3306-10-15
-  to 3306-10-15. Associated with Pilots Federation, Alliance. Thargoids reappear in
-  the Witch Head Nebula, swarming through Onoros, Lembass, Haki, Wellington and Shenve.
+bio: Haki is a star system in the Elite Dangerous universe, significant from 3306-10-15 to 3306-10-15.
+  Associated with Pilots Federation, Alliance. Thargoids reappear in the Witch Head Nebula, swarming through
+  Onoros, Lembass, Haki, Wellington and Shenve.
 reserve: Pristine
+bio_de: Haki ist ein Sternensystem im Universum von Elite Dangerous, das am 3306-10-15 bedeutsam war.
+  Es steht in Verbindung mit Pilots Federation und Alliance. Thargoids tauchen erneut im Witch Head Nebula
+  auf und ziehen schwarmweise durch Onoros, Lembass, Haki, Wellington und Shenve.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -20,9 +20,11 @@ economy: None
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/78411/name/Hyades%20Sector%20FB-N%20b7-6
 inara_url: https://inara.cz/elite/starsystem/?search=Hyades%20Sector%20FB-N%20b7-6
-bio: An anarchy system in the Hyades region, Hyades Sector FB-N b7-6 became ground
-  zero for the Taranis anomaly in late 3308, triggering a ferocious wave of Thargoid
-  attacks.
+bio: An anarchy system in the Hyades region, Hyades Sector FB-N b7-6 became ground zero for the Taranis
+  anomaly in late 3308, triggering a ferocious wave of Thargoid attacks.
+bio_de: Als Anarchie-System in der Hyades-Region wurde Hyades Sector FB-N b7-6 Ende 3308 zum Ausgangspunkt
+  der Taranis-Anomalie, die eine heftige Welle von Thargoid-Angriffen auslöste.
+
 ---
 
 

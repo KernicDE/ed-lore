@@ -24,11 +24,15 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/10899/name/Maausk
 inara_url: https://inara.cz/elite/starsystem/?search=Maausk
-bio: Maausk is a star system in the Elite Dangerous universe, significant from 3301-09-11
-  to 3301-10-08. Associated with Emperor's Dawn, Imperial Navy. The Empire had already
-  eradicated a cell in Maausk. Journalist Katherine Ryder reported from the frontlines
-  of Senator Patreus's campaign against Emperor's Dawn in the Dakshmandi and Maausk
-  systems.
+bio: Maausk is a star system in the Elite Dangerous universe, significant from 3301-09-11 to 3301-10-08.
+  Associated with Emperor's Dawn, Imperial Navy. The Empire had already eradicated a cell in Maausk. Journalist
+  Katherine Ryder reported from the frontlines of Senator Patreus's campaign against Emperor's Dawn in
+  the Dakshmandi and Maausk systems.
+bio_de: Maausk ist ein Sternsystem im Elite-Dangerous-Universum und war vom 3301-09-11 bis zum 3301-10-08
+  bedeutsam. Es steht in Verbindung mit Emperor's Dawn und Imperial Navy. Das Imperium hatte bereits eine
+  Zelle in Maausk ausgelöscht. Die Journalistin Katherine Ryder berichtete von den Frontlinien des Feldzugs
+  von Senator Patreus gegen Emperor's Dawn in den Systemen Dakshmandi und Maausk.
+
 ---
 
 

@@ -5,11 +5,16 @@ type: technology
 first_seen_date: '3307-04-12'
 last_seen_date: '3307-07-15'
 mention_count: 7
-bio: 'Dredger-class bulk cruiser is a technology in Elite Dangerous, mentioned from
-  3307-04-12 to 3307-07-15. Used by Wallglass Investigations Agency, Francesca Wolfe,
-  Pilots Federation. Key developments: Francesca Wolfe details the discovery of the
-  Hesperus alongside the Scriveners Clan dredger in the Perseus Dark Region.; Pilots
-  report new contact from ''Salvation'' near the Hesperus and Adamastor.'
+bio: 'Dredger-class bulk cruiser is a technology in Elite Dangerous, mentioned from 3307-04-12 to 3307-07-15.
+  Used by Wallglass Investigations Agency, Francesca Wolfe, Pilots Federation. Key developments: Francesca
+  Wolfe details the discovery of the Hesperus alongside the Scriveners Clan dredger in the Perseus Dark
+  Region.; Pilots report new contact from ''Salvation'' near the Hesperus and Adamastor.'
+bio_de: 'Dredger-class bulk cruiser ist eine Technologie in Elite Dangerous, die vom 12.04.3307 bis zum
+  15.07.3307 erwähnt wird. Verwendet von Wallglass Investigations Agency, Francesca Wolfe, Pilotenföderation.
+  Wichtige Entwicklungen: Francesca Wolfe beschreibt die Entdeckung der Hesperus zusammen mit dem Dredger
+  des Scriveners Clan in der Perseus Dark Region.; Piloten melden neuen Kontakt mit „Salvation“ in der
+  Nähe der Hesperus und Adamastor.'
+
 ---
 
 

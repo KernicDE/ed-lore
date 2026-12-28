@@ -24,12 +24,18 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/6871/name/78%20Ursae%20Majoris
 inara_url: https://inara.cz/elite/starsystem/?search=78%20Ursae%20Majoris
-bio: '78 Ursae Majoris is a system in Elite Dangerous, significant from 3301-03-17
-  to 3301-05-31. Associated with Alioth Independents. Notable events include: The
-  system of 78 Ursae Majoris, home to over 10 billion people, erupted into civil war
-  hours after news broke that it planned to secede from the Fe...; President Jasmina
-  Halsey announced a tour of Federal frontier systems to build stronger links between
-  Sol and distant colonies.'
+bio: '78 Ursae Majoris is a system in Elite Dangerous, significant from 3301-03-17 to 3301-05-31. Associated
+  with Alioth Independents. Notable events include: The system of 78 Ursae Majoris, home to over 10 billion
+  people, erupted into civil war hours after news broke that it planned to secede from the Fe...; President
+  Jasmina Halsey announced a tour of Federal frontier systems to build stronger links between Sol and
+  distant colonies.'
+bio_de: '78 Ursae Majoris ist ein System in Elite Dangerous, das von 3301-03-17 bis 3301-05-31 von Bedeutung
+  war. Es steht in Verbindung mit den Alioth Independents. Bemerkenswerte Ereignisse sind: Das System
+  78 Ursae Majoris, Heimat von über 10 Milliarden Menschen, stürzte in einen Bürgerkrieg, nur Stunden
+  nachdem die Nachricht bekannt geworden war, dass es die Abspaltung von der Fe... plante; Präsidentin
+  Jasmina Halsey kündigte eine Tour durch Grenzsysteme der Föderation an, um die Verbindungen zwischen
+  Sol und fernen Kolonien zu stärken.'
+
 ---
 
 

@@ -24,9 +24,12 @@ economy: Industrial
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/10970/name/Turbo
 inara_url: https://inara.cz/elite/starsystem/?search=Turbo
-bio: 'Turbo is a star system in the Elite Dangerous universe, significant from 3302-01-22
-  to 3302-01-22. Associated with Buckyball Racing Club. '
+bio: 'Turbo is a star system in the Elite Dangerous universe, significant from 3302-01-22 to 3302-01-22.
+  Associated with Buckyball Racing Club. '
 reserve: Pristine
+bio_de: Turbo ist ein Sternensystem im Universum von Elite Dangerous, das vom 22.01.3302 bis zum 22.01.3302
+  von Bedeutung war. In Verbindung gebracht wird es mit Buckyball Racing Club.
+
 ---
 
 <!-- AUTO-GENERATED -->

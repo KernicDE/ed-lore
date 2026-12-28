@@ -20,11 +20,16 @@ economy: None
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/6379187/name/Synuefe%20XR-H%20d11-102
 inara_url: https://inara.cz/elite/starsystem/?search=Synuefe%20XR-H%20d11-102
-bio: 'Synuefe XR-H d11-102 is a system in Elite Dangerous, significant from 3302-10-31
-  to 3303-02-10. Notable events include: Independent pilot ''xdeath'' discovered mysterious
-  ruins in the Synuefe XR-H d11-102 system.; Engineer Ram Tah comments on newly discovered
-  Guardian sites, noting that while structures follow a pattern, codex-data pillar
-  configurations diffe...'
+bio: 'Synuefe XR-H d11-102 is a system in Elite Dangerous, significant from 3302-10-31 to 3303-02-10.
+  Notable events include: Independent pilot ''xdeath'' discovered mysterious ruins in the Synuefe XR-H
+  d11-102 system.; Engineer Ram Tah comments on newly discovered Guardian sites, noting that while structures
+  follow a pattern, codex-data pillar configurations diffe...'
+bio_de: 'Synuefe XR-H d11-102 ist ein System in Elite Dangerous, das vom 31.10.3302 bis zum 10.02.3303
+  von Bedeutung war. Zu den nennenswerten Ereignissen gehören: Ein unabhängiger Pilot namens ‚xdeath‘
+  entdeckte geheimnisvolle Ruinen im System Synuefe XR-H d11-102.; Der Ingenieur Ram Tah äußerte sich
+  zu neu entdeckten Guardian-Stätten und merkte an, dass die Strukturen zwar einem Muster folgen, die
+  Konfigurationen der Codex-Datenpfeiler jedoch untersc...'
+
 ---
 
 

@@ -13,8 +13,8 @@ related_entities:
 - pilots-federation
 - delphi
 - hip-18390
-bio: 'Fort Xeno is a star system in the Elite Dangerous universe, significant from
-  3307-05-13 to 3307-05-13. Associated with Kumo Crew, Pilots Federation. '
+bio: 'Fort Xeno is a star system in the Elite Dangerous universe, significant from 3307-05-13 to 3307-05-13.
+  Associated with Kumo Crew, Pilots Federation. '
 distance_to_arrival: 856
 allegiance: Alliance
 government: Corporate
@@ -23,6 +23,9 @@ second_economy: Tourism
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Fort Xeno ist ein Sternensystem im Universum von Elite Dangerous, das am 3307-05-13 von Bedeutung
+  war. Es ist mit Kumo Crew und der Pilotenföderation assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

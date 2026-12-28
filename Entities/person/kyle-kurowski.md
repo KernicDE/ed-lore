@@ -5,11 +5,16 @@ type: person
 first_seen_date: '3301-11-04'
 last_seen_date: '3301-11-11'
 mention_count: 3
-bio: Kyle Kurowski is a pilot in the Elite Dangerous universe, active from 3301-11-04
-  to 3301-11-11. Closely associated with Cayutorme Syndicate, Imperial Navy, Kumo
-  Crew. Imperial forces defeat the Cayutorme Syndicate mercenary fleet, restoring
-  order to the system; leader Kyle Kurowski is missing and captured vessels will be
-  sold at a discount from Adkins Port.
+bio: Kyle Kurowski is a pilot in the Elite Dangerous universe, active from 3301-11-04 to 3301-11-11. Closely
+  associated with Cayutorme Syndicate, Imperial Navy, Kumo Crew. Imperial forces defeat the Cayutorme
+  Syndicate mercenary fleet, restoring order to the system; leader Kyle Kurowski is missing and captured
+  vessels will be sold at a discount from Adkins Port.
+bio_de: Kyle Kurowski ist ein Pilot im Universum von Elite Dangerous, aktiv vom 04.11.3301 bis zum 11.11.3301.
+  Eng verbunden mit dem Cayutorme Syndicate, der Imperial Navy und der Kumo Crew. Imperiale Streitkräfte
+  besiegen die Söldnerflotte des Cayutorme Syndicate und stellen die Ordnung im System wieder her; der
+  Anführer Kyle Kurowski gilt als vermisst, und erbeutete Schiffe werden zu einem reduzierten Preis im
+  Adkins Port verkauft.
+
 ---
 
 

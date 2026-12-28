@@ -11,12 +11,18 @@ related_entities:
 - turner-research-group
 - coalsack-nebula
 - pilots-federation
-bio: 'California Nebula is a region in Elite Dangerous, significant from 3302-06-07
-  to 3309-03-09. Associated with Alliance, Kumo Crew, Turner Research Group. Notable
-  events include: Dr Arcanonn lauds Commander Wobblytickle''s discovery of barnacles
-  in the California Nebula while expressing concern over the loss of several barnac...;
-  Weekly summary covering the dismantling of the League of Reparation and Riri McAllister''s
+bio: 'California Nebula is a region in Elite Dangerous, significant from 3302-06-07 to 3309-03-09. Associated
+  with Alliance, Kumo Crew, Turner Research Group. Notable events include: Dr Arcanonn lauds Commander
+  Wobblytickle''s discovery of barnacles in the California Nebula while expressing concern over the loss
+  of several barnac...; Weekly summary covering the dismantling of the League of Reparation and Riri McAllister''s
   arrest, the Church of Eternal Void being declared illegal...'
+bio_de: 'Der California Nebula ist eine Region in Elite Dangerous, die vom 07.06.3302 bis zum 09.03.3309
+  von Bedeutung war. Er wird mit der Allianz, den Kumo Crew und der Turner Research Group in Verbindung
+  gebracht. Zu den bedeutenden Ereignissen gehören: Dr. Arcanonn lobt Commander Wobblytickles Entdeckung
+  von Seepocken im California Nebula, äußert jedoch gleichzeitig seine Besorgnis über den Verlust mehrerer
+  Seepocken ...; wöchentliche Zusammenfassung zur Auflösung der League of Reparation und zur Verhaftung
+  von Riri McAllister sowie zur Erklärung der Church of Eternal Void für illegal ...'
+
 ---
 
 <!-- AUTO-GENERATED -->

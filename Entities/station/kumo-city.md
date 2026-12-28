@@ -11,13 +11,18 @@ related_entities:
 - pilots-federation
 - blue-viper-club
 - harma
-bio: 'Kumo City is a system in Elite Dangerous, significant from 3307-07-02 to 3308-05-24.
-  Associated with Kumo Crew, Pilots Federation. Notable events include: A Blue Viper
-  Club dredger enters the Pegasi Sector PN-T c3-14 system and takes position near
-  Kumo City.; The Kumo Crew syndicate requests deliveries to mass-produce ''helix'',
-  a recreational drug believed to originate from the Blue Viper Club dredger.'
+bio: 'Kumo City is a system in Elite Dangerous, significant from 3307-07-02 to 3308-05-24. Associated
+  with Kumo Crew, Pilots Federation. Notable events include: A Blue Viper Club dredger enters the Pegasi
+  Sector PN-T c3-14 system and takes position near Kumo City.; The Kumo Crew syndicate requests deliveries
+  to mass-produce ''helix'', a recreational drug believed to originate from the Blue Viper Club dredger.'
 system: Harma
 station_type: Orbital Station
+bio_de: 'Kumo City ist ein System in Elite Dangerous, von Bedeutung vom 02.07.3307 bis zum 24.05.3308.
+  Assoziiert mit Kumo Crew, Pilotenföderation. Bemerkenswerte Ereignisse: Eine Baggeranlage des Blue Viper
+  Club betritt das System Pegasi Sector PN-T c3-14 und nimmt Position in der Nähe von Kumo City ein.;
+  Das Syndikat Kumo Crew fordert Lieferungen an, um „helix“ in großem Maßstab herzustellen, eine Genussdroge,
+  die mutmaßlich von der Baggeranlage des Blue Viper Club stammt.'
+
 ---
 
 <!-- AUTO-GENERATED -->

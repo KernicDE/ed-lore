@@ -11,9 +11,8 @@ related_entities:
 - inra
 - league-of-reparation
 - federal-intelligence-agency
-bio: A major starport in the Aeternitas system, Houtman City served as the administrative
-  and distribution hub for Aeternitas Industries and later became associated with
-  INRA and League of Reparation investigations.
+bio: A major starport in the Aeternitas system, Houtman City served as the administrative and distribution
+  hub for Aeternitas Industries and later became associated with INRA and League of Reparation investigations.
 system: Aeternitas
 station_type: Orbital Station
 distance_to_arrival: 9
@@ -23,6 +22,10 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Houtman City ist ein großer Sternenhafen im Aeternitas-System, diente als Verwaltungs- und Verteilungszentrum
+  von Aeternitas Industries und wurde später mit Ermittlungen von INRA und der Liga der Reparation in
+  Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

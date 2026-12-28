@@ -21,11 +21,16 @@ economy: Military
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/15192/name/Rahu
 inara_url: https://inara.cz/elite/starsystem/?search=Rahu
-bio: Rahu is a star system in the Elite Dangerous universe, significant from 3303-02-23
-  to 3303-03-02. Associated with Alliance. Criminals attack an Alliance naval convoy
-  in the Rahu system and attempt to abduct personnel for illegal slavery. The Alliance
-  operation to rescue convoy crew from slavers in the Rahu system concludes successfully.
+bio: Rahu is a star system in the Elite Dangerous universe, significant from 3303-02-23 to 3303-03-02.
+  Associated with Alliance. Criminals attack an Alliance naval convoy in the Rahu system and attempt to
+  abduct personnel for illegal slavery. The Alliance operation to rescue convoy crew from slavers in the
+  Rahu system concludes successfully.
 reserve: Low
+bio_de: Rahu ist ein Sternensystem im Universum von Elite Dangerous, das vom 23.02.3303 bis zum 02.03.3303
+  von Bedeutung war. Es ist mit der Allianz verbunden. Kriminelle greifen einen Marinenkonvoi der Allianz
+  im System Rahu an und versuchen, Personal für illegale Sklaverei zu entführen. Die Operation der Allianz
+  zur Rettung der Konvoibemannung vor Sklavenhändlern im System Rahu verläuft erfolgreich.
+
 ---
 
 <!-- AUTO-GENERATED -->

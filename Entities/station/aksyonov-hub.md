@@ -10,8 +10,8 @@ station_type: Starport
 related_entities:
 - xuangu-crimson-major-network
 - mu-koji
-bio: 'Aksyonov Hub is a star system in the Elite Dangerous universe, significant from
-  3302-09-15 to 3302-09-15. Associated with Xuangu Crimson Major Network. '
+bio: 'Aksyonov Hub is a star system in the Elite Dangerous universe, significant from 3302-09-15 to 3302-09-15.
+  Associated with Xuangu Crimson Major Network. '
 distance_to_arrival: 98.360375
 allegiance: Empire
 government: Patronage
@@ -19,6 +19,9 @@ economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Aksyonov Hub ist ein Sternensystem im Universum von Elite Dangerous und war vom 15.09.3302 bis
+  zum 15.09.3302 von Bedeutung. Assoziiert mit Xuangu Crimson Major Network.
+
 ---
 
 <!-- AUTO-GENERATED -->

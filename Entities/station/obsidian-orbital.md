@@ -11,8 +11,8 @@ related_entities:
 - canonn-interstellar-research-group
 - merope
 - pleiades-nebula
-bio: Obsidian Orbital is a starport in the Maia system, primary research hub for Thargoid
-  barnacles and meta-alloys in the Pleiades Nebula.
+bio: Obsidian Orbital is a starport in the Maia system, primary research hub for Thargoid barnacles and
+  meta-alloys in the Pleiades Nebula.
 system: Maia
 station_type: Ocellus Starport
 distance_to_arrival: 636
@@ -23,6 +23,9 @@ second_economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Obsidian Orbital ist ein Sternenhafen im System Maia und der wichtigste Forschungsstützpunkt für
+  Thargoiden-Barnacles und Meta-Legierungen im Plejadennebel.
+
 ---
 
 # Obsidian Orbital

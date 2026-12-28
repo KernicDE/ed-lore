@@ -11,9 +11,8 @@ related_entities:
 - oracle
 - arcs-faith
 - artemis-lodge
-bio: Titan's Daughter is an installation in the Taygeta system. It has served as a
-  hub for various activities including trade and research operations in the Pleiades
-  region.
+bio: Titan's Daughter is an installation in the Taygeta system. It has served as a hub for various activities
+  including trade and research operations in the Pleiades region.
 system: Taygeta
 station_type: Installation
 distance_to_arrival: 3082
@@ -24,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Titan's Daughter ist eine Anlage im System Taygeta. Sie diente als Zentrum für verschiedene Aktivitäten,
+  darunter Handels- und Forschungsoperationen in der Region der Plejaden.
+
 ---
 
 # Titan's Daughter

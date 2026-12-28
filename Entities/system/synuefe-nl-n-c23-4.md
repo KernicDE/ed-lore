@@ -18,8 +18,11 @@ economy: None
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/9626725/name/Synuefe%20NL-N%20c23-4
 inara_url: https://inara.cz/elite/starsystem/?search=Synuefe%20NL-N%20c23-4
-bio: 'Synuefe NL-N c23-4 is a star system in the Elite Dangerous universe, significant
-  from 3303-02-10 to 3303-02-10. '
+bio: 'Synuefe NL-N c23-4 is a star system in the Elite Dangerous universe, significant from 3303-02-10
+  to 3303-02-10. '
+bio_de: Synuefe NL-N c23-4 ist ein Sternensystem im Universum von Elite Dangerous, das am 3303-02-10 von
+  Bedeutung war.
+
 ---
 
 

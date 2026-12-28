@@ -24,9 +24,12 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/19896/name/Chi%20Orionis
 inara_url: https://inara.cz/elite/starsystem/?search=Chi%20Orionis
-bio: 'A Federation high-tech system near Sol, Chi Orionis became the focal point
-  of a major corporate scandal in 3302 when financial irregularities brought down
-  MetaDrive Inc.'
+bio: A Federation high-tech system near Sol, Chi Orionis became the focal point of a major corporate scandal
+  in 3302 when financial irregularities brought down MetaDrive Inc.
+bio_de: Chi Orionis, ein der Föderation angehörendes Hochtechnologiesystem nahe Sol, wurde 3302 zum Mittelpunkt
+  eines großen Unternehmensskandals, als Finanzunregelmäßigkeiten den Zusammenbruch von MetaDrive Inc.
+  verursachten.
+
 ---
 
 

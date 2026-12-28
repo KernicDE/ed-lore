@@ -24,10 +24,15 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/8062/name/Lwalama
 inara_url: https://inara.cz/elite/starsystem/?search=Lwalama
-bio: Lwalama is a star system in the Elite Dangerous universe, significant from 3304-06-01
-  to 3304-06-03. Associated with Aegis, Federal Times. Admiral Aden Tanner tells the
-  Federal Times that without this data, more starports would have been attacked, citing
-  successful resistance in Lwalama and Lalande 4141 due to early warnings.
+bio: Lwalama is a star system in the Elite Dangerous universe, significant from 3304-06-01 to 3304-06-03.
+  Associated with Aegis, Federal Times. Admiral Aden Tanner tells the Federal Times that without this
+  data, more starports would have been attacked, citing successful resistance in Lwalama and Lalande 4141
+  due to early warnings.
+bio_de: Lwalama ist ein Sternsystem im Elite-Dangerous-Universum und war vom 3304-06-01 bis zum 3304-06-03
+  bedeutsam. Es steht in Verbindung mit Aegis und Federal Times. Admiral Aden Tanner sagt der Federal
+  Times, dass ohne diese Daten weitere Sternenhäfen angegriffen worden wären, und verweist auf den erfolgreichen
+  Widerstand in Lwalama und Lalande 4141, der durch frühe Warnungen ermöglicht wurde.
+
 ---
 
 

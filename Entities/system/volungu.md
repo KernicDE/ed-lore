@@ -24,10 +24,13 @@ economy: Refinery
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/18767/name/Volungu
 inara_url: https://inara.cz/elite/starsystem/?search=Volungu
-bio: Volungu is a star system that has been involved in various political and military
-  conflicts. It has seen activity from multiple factions vying for control of its
-  resources and strategic position.
+bio: Volungu is a star system that has been involved in various political and military conflicts. It has
+  seen activity from multiple factions vying for control of its resources and strategic position.
 reserve: Depleted
+bio_de: Volungu ist ein Sternensystem, das in verschiedene politische und militärische Konflikte verwickelt
+  war. Mehrere Fraktionen, die um die Kontrolle über seine Ressourcen und seine strategische Position
+  wetteiferten, haben hier Aktivitäten entfaltet.
+
 ---
 
 # Volungu

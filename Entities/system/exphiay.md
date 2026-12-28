@@ -24,12 +24,16 @@ economy: Colony
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/26056/name/Exphiay
 inara_url: https://inara.cz/elite/starsystem/?search=Exphiay
-bio: Exphiay is a star system in the Elite Dangerous universe, significant from 3301-04-10
-  to 3301-04-10. Associated with Worster Insurance, Better Green Developments. Shadow
-  President Hudson attended the 153rd annual Exphiay Bankers' Ball alongside Frank
-  Hall of Gallant Investment, Paul Wiggins of Wiggins Development Trust, and Patricia
-  Spellman of Sirius Finance.
+bio: Exphiay is a star system in the Elite Dangerous universe, significant from 3301-04-10 to 3301-04-10.
+  Associated with Worster Insurance, Better Green Developments. Shadow President Hudson attended the 153rd
+  annual Exphiay Bankers' Ball alongside Frank Hall of Gallant Investment, Paul Wiggins of Wiggins Development
+  Trust, and Patricia Spellman of Sirius Finance.
 reserve: Low
+bio_de: Exphiay ist ein Sternensystem im Universum von Elite Dangerous, das am 10.04.3301 von Bedeutung
+  war. Es wird mit Worster Insurance und Better Green Developments in Verbindung gebracht. Der Schattenpräsident
+  Hudson nahm zusammen mit Frank Hall von Gallant Investment, Paul Wiggins von Wiggins Development Trust
+  und Patricia Spellman von Sirius Finance am 153. jährlichen Exphiay Bankers’ Ball teil.
+
 ---
 
 <!-- AUTO-GENERATED -->

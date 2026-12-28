@@ -11,10 +11,10 @@ related_entities:
 - almar
 - halbangaay
 - 64-arietis
-bio: 'Robigo Mines is a system in Elite Dangerous, significant from 3301-10-22 to
-  3302-05-20. Notable events include: The technological plague continues to affect
-  starports across inhabited space.; Several starports previously closed due to Unknown
-  Artefact-related interference have been restored through the application of meta-alloys.'
+bio: 'Robigo Mines is a system in Elite Dangerous, significant from 3301-10-22 to 3302-05-20. Notable
+  events include: The technological plague continues to affect starports across inhabited space.; Several
+  starports previously closed due to Unknown Artefact-related interference have been restored through
+  the application of meta-alloys.'
 system: Robigo
 station_type: Outpost
 distance_to_arrival: 1077
@@ -24,6 +24,11 @@ economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: false
+bio_de: 'Robigo Mines ist ein System in Elite Dangerous, das vom 22.10.3301 bis zum 20.05.3302 von Bedeutung
+  war. Bemerkenswerte Ereignisse sind: Die technologische Seuche breitet sich weiterhin in Sternenhäfen
+  im bewohnten Raum aus. Mehrere Sternenhäfen, die zuvor wegen Störungen im Zusammenhang mit Unbekannten
+  Artefakten geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wiederhergestellt.'
+
 ---
 
 <!-- AUTO-GENERATED -->

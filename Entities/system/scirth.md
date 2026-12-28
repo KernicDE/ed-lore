@@ -24,9 +24,10 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/11515/name/Scirth
 inara_url: https://inara.cz/elite/starsystem/?search=Scirth
-bio: 'Scirth is a star system in the Elite Dangerous universe, significant from 3301-04-15
-  to 3301-04-15. '
+bio: 'Scirth is a star system in the Elite Dangerous universe, significant from 3301-04-15 to 3301-04-15. '
 reserve: Major
+bio_de: Scirth ist ein Sternsystem im Universum von Elite Dangerous, das am 3301-04-15 von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

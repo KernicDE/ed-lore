@@ -24,9 +24,12 @@ economy: Industrial
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/11436/name/Uszaa
 inara_url: https://inara.cz/elite/starsystem/?search=Uszaa
-bio: 'Uszaa is a star system in the Elite Dangerous universe, significant from 3308-05-12
-  to 3308-05-12. Associated with Federal Times. '
+bio: 'Uszaa is a star system in the Elite Dangerous universe, significant from 3308-05-12 to 3308-05-12.
+  Associated with Federal Times. '
 reserve: Low
+bio_de: Uszaa ist ein Sternensystem im Universum von Elite Dangerous, das am 3308-05-12 Bedeutung erlangte.
+  Es steht in Verbindung mit den Federal Times.
+
 ---
 
 <!-- AUTO-GENERATED -->

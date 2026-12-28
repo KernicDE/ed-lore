@@ -24,11 +24,14 @@ economy: Industrial
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/5941/name/Huaich
 inara_url: https://inara.cz/elite/starsystem/?search=Huaich
-bio: Huaich is a star system in the Elite Dangerous universe, significant from 3301-06-24
-  to 3301-06-24. Associated with Kumo Crew, Federal Navy. Archon Delaine's Kumo Crew
-  continues their expansion across the Pegasi sector, establishing new strongholds
-  in Arawere, Huaich, LTT 16548 and San Muss.
+bio: Huaich is a star system in the Elite Dangerous universe, significant from 3301-06-24 to 3301-06-24.
+  Associated with Kumo Crew, Federal Navy. Archon Delaine's Kumo Crew continues their expansion across
+  the Pegasi sector, establishing new strongholds in Arawere, Huaich, LTT 16548 and San Muss.
 reserve: Pristine
+bio_de: Huaich ist ein Sternsystem im Universum von Elite Dangerous, das am 24.06.3301 von Bedeutung war.
+  Verbunden mit Kumo Crew und Federal Navy. Archon Delaines Kumo Crew setzt ihre Expansion im Sektor Pegasi
+  fort und errichtet neue Stützpunkte in Arawere, Huaich, LTT 16548 und San Muss.
+
 ---
 
 <!-- AUTO-GENERATED -->

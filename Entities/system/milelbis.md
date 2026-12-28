@@ -24,9 +24,13 @@ economy: Terraforming
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/5389/name/Milelbis
 inara_url: https://inara.cz/elite/starsystem/?search=Milelbis
-bio: Milelbis is a star system in the Elite Dangerous universe, significant from 3301-03-03
-  to 3301-03-03. Associated with Alliance, Big G Corporation. The first set includes
-  Djaujas A 1, Khona 3, Dohkwithi A 1, Hip 54692 3 and Milelbis 4.
+bio: Milelbis is a star system in the Elite Dangerous universe, significant from 3301-03-03 to 3301-03-03.
+  Associated with Alliance, Big G Corporation. The first set includes Djaujas A 1, Khona 3, Dohkwithi
+  A 1, Hip 54692 3 and Milelbis 4.
+bio_de: Milelbis ist ein Sternsystem im Universum von Elite Dangerous und war am 3301-03-03 von Bedeutung.
+  Es wird der Allianz und der Big G Corporation zugeordnet. Die erste Gruppe umfasst Djaujas A 1, Khona
+  3, Dohkwithi A 1, Hip 54692 3 und Milelbis 4.
+
 ---
 
 

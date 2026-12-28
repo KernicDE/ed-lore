@@ -8,9 +8,8 @@ mention_count: 4
 related_entities:
 - lorens-legion
 - prism
-bio: An orbital station in the Prism system, Hiram's Anchorage serves as the primary
-  facility for Loren's Legion, an Imperial organisation with extensive commercial
-  interests.
+bio: An orbital station in the Prism system, Hiram's Anchorage serves as the primary facility for Loren's
+  Legion, an Imperial organisation with extensive commercial interests.
 system: Prism
 station_type: Orbital Station
 distance_to_arrival: 279677
@@ -20,6 +19,9 @@ economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Hiram's Anchorage ist eine Orbitstation im Prism-System und dient als wichtigste Einrichtung von
+  Loren's Legion, einer imperialen Organisation mit umfangreichen wirtschaftlichen Interessen.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -23,11 +23,16 @@ economy: High Tech
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/13827/name/Brestla
 inara_url: https://inara.cz/elite/starsystem/?search=Brestla
-bio: Brestla is a star system in the Elite Dangerous universe, significant from 3301-11-06
-  to 3302-01-28. Associated with Imperial Inquisition, Princess Margaret Cancer Foundation.
-  The Imperial Inquisition launched a community campaign to develop the i Sola Prospect
-  outpost on Brestla A1, requesting industrial materials to upgrade the station.
+bio: Brestla is a star system in the Elite Dangerous universe, significant from 3301-11-06 to 3302-01-28.
+  Associated with Imperial Inquisition, Princess Margaret Cancer Foundation. The Imperial Inquisition
+  launched a community campaign to develop the i Sola Prospect outpost on Brestla A1, requesting industrial
+  materials to upgrade the station.
 reserve: Major
+bio_de: Brestla ist ein Sternensystem im Universum von Elite Dangerous, das vom 3301-11-06 bis zum 3302-01-28
+  von Bedeutung war. Es steht in Verbindung mit Imperial Inquisition und Princess Margaret Cancer Foundation.
+  Die Imperial Inquisition startete eine Community-Kampagne zur Entwicklung des Außenpostens i Sola Prospect
+  auf Brestla A1 und ersuchte Industriematerialien zur Aufrüstung der Station.
+
 ---
 
 <!-- AUTO-GENERATED -->

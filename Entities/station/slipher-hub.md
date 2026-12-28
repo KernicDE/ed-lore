@@ -12,8 +12,7 @@ related_entities:
 - faust-68
 - dickensport
 - fomalhaut
-bio: 'Slipher Hub is a star system in the Elite Dangerous universe, significant from
-  3301-11-04 to 3301-11-04. '
+bio: 'Slipher Hub is a star system in the Elite Dangerous universe, significant from 3301-11-04 to 3301-11-04. '
 distance_to_arrival: 1710
 allegiance: Empire
 government: Corporate
@@ -22,6 +21,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Slipher Hub ist ein Sternensystem im Universum von Elite Dangerous und war vom 04.11.3301 bis
+  zum 04.11.3301 von Bedeutung.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,11 +11,10 @@ related_entities:
 - nespeleve-system
 - joint-security-taskforce
 - defence-party-of-nespeleve
-bio: 'Wilkes Orbital is a starport in Elite Dangerous, significant from 3302-02-25
-  to 3302-05-19. Associated with Blue Hand Gang. Notable events include: Governor
-  Lawrence announces the successful conclusion of the Ceremonial Heike Tea appeal
-  at Wilkes Orbital.; Professor Ishmael Palin announces his retirement from the Palin
-  Institute and plans to relocate to a research centre on Maia A 3 a to study Unknown...'
+bio: 'Wilkes Orbital is a starport in Elite Dangerous, significant from 3302-02-25 to 3302-05-19. Associated
+  with Blue Hand Gang. Notable events include: Governor Lawrence announces the successful conclusion of
+  the Ceremonial Heike Tea appeal at Wilkes Orbital.; Professor Ishmael Palin announces his retirement
+  from the Palin Institute and plans to relocate to a research centre on Maia A 3 a to study Unknown...'
 system: Nespeleve
 station_type: Orbital Station
 distance_to_arrival: 49.248383
@@ -26,6 +25,12 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Wilkes Orbital ist ein Sternenhafen in Elite Dangerous und von 25.02.3302 bis 19.05.3302 bedeutsam.
+  Verbunden mit Blue Hand Gang. Bemerkenswerte Ereignisse sind: Gouverneur Lawrence verkündet den erfolgreichen
+  Abschluss des Appells für zeremoniellen Heike-Tee an Wilkes Orbital.; Professor Ishmael Palin verkündet
+  seinen Rückzug vom Palin Institute und seine Pläne, sich auf ein Forschungszentrum auf Maia A 3 a zurückzuziehen,
+  um Unknown... zu studieren.'
+
 ---
 
 <!-- AUTO-GENERATED -->

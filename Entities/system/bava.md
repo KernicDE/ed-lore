@@ -24,11 +24,16 @@ economy: Industrial
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/10699/name/Bava
 inara_url: https://inara.cz/elite/starsystem/?search=Bava
-bio: Bava is a star system in the Elite Dangerous universe, significant from 3302-07-14
-  to 3302-07-21. Associated with Empire, Bava Blue Travel Systems, Federation. The
-  Empire has launched a campaign to find additional barnacles by asking pilots to
-  deliver exploration data to Bauschinger City in the Bava system.
+bio: Bava is a star system in the Elite Dangerous universe, significant from 3302-07-14 to 3302-07-21.
+  Associated with Empire, Bava Blue Travel Systems, Federation. The Empire has launched a campaign to
+  find additional barnacles by asking pilots to deliver exploration data to Bauschinger City in the Bava
+  system.
 reserve: Major
+bio_de: Bava ist ein Sternsystem im Universum von Elite Dangerous, das vom 14.07.3302 bis zum 21.07.3302
+  von Bedeutung war. Verbunden mit dem Imperium, Bava Blue Travel Systems und der Föderation. Das Imperium
+  hat eine Kampagne gestartet, um weitere Barnacles zu finden, und bittet Piloten, Erkundungsdaten nach
+  Bauschinger City im Bava-System zu liefern.
+
 ---
 
 <!-- AUTO-GENERATED -->

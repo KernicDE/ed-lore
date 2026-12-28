@@ -8,8 +8,8 @@ mention_count: 2
 related_entities:
 - military-militia
 - xi-2-lupi
-bio: 'Pellegrino Hub is a star system in the Elite Dangerous universe, significant
-  from 3303-03-09 to 3303-03-16. Associated with Military Militia. '
+bio: 'Pellegrino Hub is a star system in the Elite Dangerous universe, significant from 3303-03-09 to
+  3303-03-16. Associated with Military Militia. '
 system: XI-2 Lupi
 station_type: Orbital Station
 distance_to_arrival: 2740.032525
@@ -19,6 +19,9 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Pellegrino Hub ist ein Sternsystem im Universum von Elite Dangerous, das vom 09.03.3303 bis zum
+  16.03.3303 von Bedeutung war. Verbindung mit Military Militia.
+
 ---
 
 <!-- AUTO-GENERATED -->

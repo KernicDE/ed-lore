@@ -23,12 +23,17 @@ economy: Extraction
 second_economy: Service
 edsm_url: https://www.edsm.net/en/system/id/7330/name/Jotunheim
 inara_url: https://inara.cz/elite/starsystem/?search=Jotunheim
-bio: Jotunheim is a star system in the Elite Dangerous universe, significant from
-  3303-06-02 to 3303-06-09. Associated with Revolutionary Jotunheim Resistance, Yum
-  Kamcabi Purple Life Industry, Autocracy of Jotunheim. The Revolutionary Jotunheim
-  Resistance successfully drove the Autocracy of Jotunheim from the system, with significant
-  material support from Jasmina Halsey.
+bio: Jotunheim is a star system in the Elite Dangerous universe, significant from 3303-06-02 to 3303-06-09.
+  Associated with Revolutionary Jotunheim Resistance, Yum Kamcabi Purple Life Industry, Autocracy of Jotunheim.
+  The Revolutionary Jotunheim Resistance successfully drove the Autocracy of Jotunheim from the system,
+  with significant material support from Jasmina Halsey.
 reserve: Depleted
+bio_de: Jotunheim ist ein Sternensystem im Universum von Elite Dangerous und war vom 3303-06-02 bis zum
+  3303-06-09 von Bedeutung. Es ist mit Revolutionary Jotunheim Resistance, Yum Kamcabi Purple Life Industry
+  und Autocracy of Jotunheim verbunden. Die Revolutionary Jotunheim Resistance vertrieb die Autocracy
+  of Jotunheim erfolgreich aus dem System, wobei sie erhebliche materielle Unterstützung von Jasmina Halsey
+  erhielt.
+
 ---
 
 <!-- AUTO-GENERATED -->

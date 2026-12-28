@@ -5,9 +5,13 @@ type: person
 first_seen_date: '3303-03-24'
 last_seen_date: '3303-05-04'
 mention_count: 3
-bio: Tsu Annabelle Singh is a commander in the Elite Dangerous universe, active from
-  3303-03-24 to 3303-05-04. Closely associated with Alliance. Bounties on Salomé,
-  Tsu Annabelle Singh, Raan Corsen, and Yuri Nakamura have been increased.
+bio: Tsu Annabelle Singh is a commander in the Elite Dangerous universe, active from 3303-03-24 to 3303-05-04.
+  Closely associated with Alliance. Bounties on Salomé, Tsu Annabelle Singh, Raan Corsen, and Yuri Nakamura
+  have been increased.
+bio_de: Tsu Annabelle Singh ist eine Commander im Universum von Elite Dangerous, aktiv vom 3303-03-24
+  bis zum 3303-05-04. Eng verbunden mit der Allianz. Die Kopfgelder auf Salomé, Tsu Annabelle Singh, Raan
+  Corsen und Yuri Nakamura wurden erhöht.
+
 ---
 
 

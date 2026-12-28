@@ -21,8 +21,11 @@ economy: High Tech
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/41947/name/Wisanye
 inara_url: https://inara.cz/elite/starsystem/?search=Wisanye
-bio: 'Wisanye is a star system in the Elite Dangerous universe, significant from 3306-01-14
-  to 3306-01-14. Associated with Universal Cartographics. '
+bio: 'Wisanye is a star system in the Elite Dangerous universe, significant from 3306-01-14 to 3306-01-14.
+  Associated with Universal Cartographics. '
+bio_de: Wisanye ist ein Sternsystem im Universum von Elite Dangerous, das vom 3306-01-14 bis zum 3306-01-14
+  von Bedeutung war. Verbindung mit Universal Cartographics.
+
 ---
 
 

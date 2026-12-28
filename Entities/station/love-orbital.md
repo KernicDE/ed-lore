@@ -8,8 +8,8 @@ mention_count: 2
 related_entities:
 - latugara-plc
 - latugara
-bio: 'Love Orbital is a starport in the Elite Dangerous universe, significant from
-  3302-09-15 to 3302-10-13. Associated with Latugara PLC. '
+bio: 'Love Orbital is a starport in the Elite Dangerous universe, significant from 3302-09-15 to 3302-10-13.
+  Associated with Latugara PLC. '
 system: Latugara
 station_type: Orbital Station
 distance_to_arrival: 443
@@ -19,6 +19,9 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Love Orbital ist ein Sternenhafen im Universum von Elite Dangerous, der vom 15.09.3302 bis zum
+  13.10.3302 von Bedeutung ist. Assoziiert mit Latugara PLC.
+
 ---
 
 <!-- AUTO-GENERATED -->

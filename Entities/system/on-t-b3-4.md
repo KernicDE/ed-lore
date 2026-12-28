@@ -15,12 +15,15 @@ related_entities:
 - on-t-b3-1
 - on-t-b3-2
 - on-t-b3-3
-bio: 'ON-T B3-4 is a star system in the Elite Dangerous universe, significant from
-  3302-02-18 to 3302-02-18. Associated with Federal research team. '
+bio: 'ON-T B3-4 is a star system in the Elite Dangerous universe, significant from 3302-02-18 to 3302-02-18.
+  Associated with Federal research team. '
 coords:
   x: -56.3125
   y: 55.125
   z: -128.75
+bio_de: ON-T B3-4 ist ein Sternensystem im Universum von Elite Dangerous, das am 18.02.3302 von Bedeutung
+  war. Es ist mit einem Forschungsteam der Föderation verbunden.
+
 ---
 
 

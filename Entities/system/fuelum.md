@@ -22,9 +22,12 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/1464/name/Fuelum
 inara_url: https://inara.cz/elite/starsystem/?search=Fuelum
-bio: 'Fuelum is a star system in the Elite Dangerous universe, significant from 3303-01-12
-  to 3303-01-12. Associated with Fuel Rats. '
+bio: 'Fuelum is a star system in the Elite Dangerous universe, significant from 3303-01-12 to 3303-01-12.
+  Associated with Fuel Rats. '
 reserve: Common
+bio_de: Fuelum ist ein Sternensystem im Universum von Elite Dangerous, das vom 3303-01-12 bis zum 3303-01-12
+  von Bedeutung war. Verbindung zu den Fuel Rats.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,10 +24,14 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/9/name/Delphin
 inara_url: https://inara.cz/elite/starsystem/?search=Delphin
-bio: Delphin is a star system in the Elite Dangerous universe, significant from 3301-05-06
-  to 3301-05-06. The announced systems include Hip 53688, Tinia, 78 Ursae Majoris,
-  Su, Furuhjlem I-645, Saga, Delphin, Nanoman, Coriccha and Ross 860, with another
-  dozen expected to be added.
+bio: Delphin is a star system in the Elite Dangerous universe, significant from 3301-05-06 to 3301-05-06.
+  The announced systems include Hip 53688, Tinia, 78 Ursae Majoris, Su, Furuhjlem I-645, Saga, Delphin,
+  Nanoman, Coriccha and Ross 860, with another dozen expected to be added.
+bio_de: Delphin ist ein Sternsystem im Universum von Elite Dangerous und von Bedeutung vom 3301-05-06
+  bis 3301-05-06. Zu den angekündigten Systemen gehören Hip 53688, Tinia, 78 Ursae Majoris, Su, Furuhjlem
+  I-645, Saga, Delphin, Nanoman, Coriccha und Ross 860, wobei voraussichtlich ein weiteres Dutzend hinzukommen
+  wird.
+
 ---
 
 

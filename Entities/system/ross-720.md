@@ -24,11 +24,16 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/14800/name/Ross%20720
 inara_url: https://inara.cz/elite/starsystem/?search=Ross%20720
-bio: Ross 720 is a star system in the Elite Dangerous universe, significant from 3302-03-14
-  to 3304-04-07. Associated with Buckyball Racing Club. Conflict erupted in Ross 310
-  between Ross 310 Natural Services and the Ross 310 Cartel. The EG Union successfully
-  concluded its campaign to build a shipyard in Ross 720.
+bio: Ross 720 is a star system in the Elite Dangerous universe, significant from 3302-03-14 to 3304-04-07.
+  Associated with Buckyball Racing Club. Conflict erupted in Ross 310 between Ross 310 Natural Services
+  and the Ross 310 Cartel. The EG Union successfully concluded its campaign to build a shipyard in Ross
+  720.
 reserve: Common
+bio_de: Ross 720 ist ein Sternensystem im Universum von Elite Dangerous, das vom 3302-03-14 bis zum 3304-04-07
+  von Bedeutung war. Es ist verbunden mit dem Buckyball Racing Club. In Ross 310 brach ein Konflikt zwischen
+  Ross 310 Natural Services und dem Ross 310 Cartel aus. Die EG Union hat ihre Kampagne zum Bau einer
+  Werft in Ross 720 erfolgreich abgeschlossen.
+
 ---
 
 <!-- AUTO-GENERATED -->

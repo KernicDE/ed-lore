@@ -11,11 +11,10 @@ related_entities:
 - imperial-internal-security-service
 - imperial-navy
 - sirius-corporation
-bio: Polyakov Orbital is a starport in the Elite Dangerous universe, significant from
-  3304-11-15 to 3304-11-22. Associated with Olelbis Holdings, Federal Times, Cordova
-  Group. Olelbis Holdings announces an elaborate social function at Polyakov Orbital
-  in the Olelbis system. Olelbis Holdings announces the successful conclusion of its
-  commodity appeal for a social function at Polyakov Orbital.
+bio: Polyakov Orbital is a starport in the Elite Dangerous universe, significant from 3304-11-15 to 3304-11-22.
+  Associated with Olelbis Holdings, Federal Times, Cordova Group. Olelbis Holdings announces an elaborate
+  social function at Polyakov Orbital in the Olelbis system. Olelbis Holdings announces the successful
+  conclusion of its commodity appeal for a social function at Polyakov Orbital.
 system: Olelbis
 station_type: Orbital Station
 distance_to_arrival: 451
@@ -26,6 +25,12 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Polyakov Orbital ist ein Sternenhafen im Universum von Elite Dangerous, der vom 15.11.3304 bis
+  zum 22.11.3304 von Bedeutung war. Assoziiert mit Olelbis Holdings, Federal Times und der Cordova Group.
+  Olelbis Holdings kündigt eine aufwendige gesellschaftliche Veranstaltung bei Polyakov Orbital im System
+  Olelbis an. Olelbis Holdings verkündet den erfolgreichen Abschluss ihrer Rohstoffkampagne für eine gesellschaftliche
+  Veranstaltung bei Polyakov Orbital.
+
 ---
 
 <!-- AUTO-GENERATED -->

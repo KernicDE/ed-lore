@@ -13,8 +13,11 @@ related_entities:
 - sirius-corporation
 - hyades-sector-su-c-a14-1
 - hyades-sector-lx-t-c3-30
-bio: 'Ackwada Monument is a star system in the Elite Dangerous universe, significant
-  from 3308-05-06 to 3308-05-06. Associated with Alliance, Marlinist, Sirius Corporation. '
+bio: 'Ackwada Monument is a star system in the Elite Dangerous universe, significant from 3308-05-06 to
+  3308-05-06. Associated with Alliance, Marlinist, Sirius Corporation. '
+bio_de: Ackwada Monument ist ein Sternensystem im Universum von Elite Dangerous, das am 3308-05-06 von
+  Bedeutung war. Es ist mit Allianz, Marlinist und Sirius Corporation assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

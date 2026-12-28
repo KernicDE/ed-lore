@@ -9,9 +9,8 @@ related_entities:
 - gyvatices-crimson-advanced-holdings
 - gyvatices
 - wonderful-walters-fish-and-coffee-emporium
-bio: 'Walter Dock is a starport in the Elite Dangerous universe, significant from
-  3302-10-20 to 3302-10-27. Associated with Gyvatices Crimson Advanced Holdings, Wonderful
-  Walter''s Fish and Coffee Emporium. '
+bio: 'Walter Dock is a starport in the Elite Dangerous universe, significant from 3302-10-20 to 3302-10-27.
+  Associated with Gyvatices Crimson Advanced Holdings, Wonderful Walter''s Fish and Coffee Emporium. '
 system: Gyvatices
 station_type: Orbital Station
 distance_to_arrival: 9457.52685
@@ -21,6 +20,10 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Walter Dock ist ein Sternenhafen im Universum von Elite Dangerous, der vom 20.10.3302 bis zum
+  27.10.3302 von Bedeutung war. Assoziiert mit Gyvatices Crimson Advanced Holdings und Wonderful Walter's
+  Fish and Coffee Emporium.
+
 ---
 
 <!-- AUTO-GENERATED -->

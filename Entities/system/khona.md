@@ -24,9 +24,13 @@ economy: Military
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/13948/name/Khona
 inara_url: https://inara.cz/elite/starsystem/?search=Khona
-bio: Khona is a star system in the Elite Dangerous universe, significant from 3301-03-03
-  to 3301-03-03. Associated with Alliance. The first set includes Djaujas A 1, Khona
-  3, Dohkwithi A 1, Hip 54692 3 and Milelbis 4.
+bio: Khona is a star system in the Elite Dangerous universe, significant from 3301-03-03 to 3301-03-03.
+  Associated with Alliance. The first set includes Djaujas A 1, Khona 3, Dohkwithi A 1, Hip 54692 3 and
+  Milelbis 4.
+bio_de: Khona ist ein Sternsystem im Universum von Elite Dangerous, das vom 3301-03-03 bis zum 3301-03-03
+  von Bedeutung war. Es ist mit der Allianz verbunden. Die erste Gruppe umfasst Djaujas A 1, Khona 3,
+  Dohkwithi A 1, Hip 54692 3 und Milelbis 4.
+
 ---
 
 

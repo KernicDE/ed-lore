@@ -24,11 +24,15 @@ economy: Terraforming
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/15723/name/Bard
 inara_url: https://inara.cz/elite/starsystem/?search=Bard
-bio: Bard is a star system in the Elite Dangerous universe, significant from 3302-03-29
-  to 3302-03-29. Associated with Jeffress treasure hunt organisers. Thousands of pilots
-  competed, solving riddles that led through Persephone in the Avalon system, Arrhenius
-  Terminal in Bard, and finally to the Algol system.
+bio: Bard is a star system in the Elite Dangerous universe, significant from 3302-03-29 to 3302-03-29.
+  Associated with Jeffress treasure hunt organisers. Thousands of pilots competed, solving riddles that
+  led through Persephone in the Avalon system, Arrhenius Terminal in Bard, and finally to the Algol system.
 reserve: Pristine
+bio_de: Bard ist ein Sternsystem im Universum von Elite Dangerous, das von 3302-03-29 bis 3302-03-29 von
+  Bedeutung war. In Verbindung mit den Organisatoren der Jeffress-Schatzsuche. Tausende Piloten nahmen
+  an dem Wettbewerb teil und lösten Rätsel, die durch Persephone im Avalon-System und das Arrhenius Terminal
+  in Bard schließlich zum Algol-System führten.
+
 ---
 
 <!-- AUTO-GENERATED -->

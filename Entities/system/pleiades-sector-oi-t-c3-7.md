@@ -24,9 +24,12 @@ economy: Extraction
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/1578411/name/Pleiades%20Sector%20OI-T%20c3-7
 inara_url: https://inara.cz/elite/starsystem/?search=Pleiades%20Sector%20OI-T%20c3-7
-bio: A sparsely populated Imperial extraction system near the Pleiades, Pleiades Sector
-  OI-T c3-7 became a major combat theatre in 3303 after large Thargoid concentrations
-  were detected.
+bio: A sparsely populated Imperial extraction system near the Pleiades, Pleiades Sector OI-T c3-7 became
+  a major combat theatre in 3303 after large Thargoid concentrations were detected.
+bio_de: Pleiades Sector OI-T c3-7 ist ein dünn besiedeltes imperiales Extraktionssystem nahe den Plejaden
+  und wurde 3303 zu einem wichtigen Kampfschauplatz, nachdem große Konzentrationen von Thargoiden festgestellt
+  worden waren.
+
 ---
 
 

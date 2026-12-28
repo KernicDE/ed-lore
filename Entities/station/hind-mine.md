@@ -11,14 +11,20 @@ related_entities:
 - federal-navy
 - taurus-mining-ventures
 - cornsar
-bio: 'Hind Mine is a system in Elite Dangerous, significant from 3307-12-17 to 3309-01-12.
-  Associated with Azimuth Biotech, Taurus Mining Ventures. Notable events include:
-  Commodore Morag Halloran reveals that hundreds of naval officers from all three
-  superpowers and Sirius have resigned to join Salvation''s anti-xeno ...; Part two
-  traces Aegis from its 3303 creation through the Alexandria disaster, Admiral Tanner''s
-  rogue assault on Hind Mine, and its dissolution foll...'
+bio: 'Hind Mine is a system in Elite Dangerous, significant from 3307-12-17 to 3309-01-12. Associated
+  with Azimuth Biotech, Taurus Mining Ventures. Notable events include: Commodore Morag Halloran reveals
+  that hundreds of naval officers from all three superpowers and Sirius have resigned to join Salvation''s
+  anti-xeno ...; Part two traces Aegis from its 3303 creation through the Alexandria disaster, Admiral
+  Tanner''s rogue assault on Hind Mine, and its dissolution foll...'
 system: Harma
 station_type: Asteroid Base
+bio_de: 'Hind Mine ist ein System in Elite Dangerous, das vom 17.12.3307 bis zum 12.01.3309 von Bedeutung
+  war. Es wird mit Azimuth Biotech und Taurus Mining Ventures in Verbindung gebracht. Zu den bemerkenswerten
+  Ereignissen gehören: Kommodore Morag Halloran enthüllt, dass Hunderte von Marineoffizieren aus allen
+  drei Supermächten und von Sirius zurückgetreten sind, um sich Salavations Anti-Xeno- ... anzuschließen.;
+  Teil zwei verfolgt die Geschichte von Aegis von seiner Gründung 3303 über die Alexandria-Katastrophe
+  und Admiral Tanners eigenmächtigen Angriff auf Hind Mine bis zu seiner Auflösung nach ...'
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,11 +24,16 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/7528/name/Nauni
 inara_url: https://inara.cz/elite/starsystem/?search=Nauni
-bio: Nauni is a star system in the Elite Dangerous universe, significant from 3304-06-22
-  to 3308-02-11. Associated with Aegis. Carter Armstrong of Aegis Core announces Armstrong
-  Enterprise in the Bhal system and Beaufoy Vision in the Nauni system are now open.
-  Thargoid forces launch heavy assaults on the Dan, HIP 12314, and Nauni systems.
+bio: Nauni is a star system in the Elite Dangerous universe, significant from 3304-06-22 to 3308-02-11.
+  Associated with Aegis. Carter Armstrong of Aegis Core announces Armstrong Enterprise in the Bhal system
+  and Beaufoy Vision in the Nauni system are now open. Thargoid forces launch heavy assaults on the Dan,
+  HIP 12314, and Nauni systems.
 reserve: Pristine
+bio_de: Nauni ist ein Sternsystem im Elite-Dangerous-Universum, das vom 22.06.3304 bis zum 11.02.3308
+  von Bedeutung war. Es ist Aegis zugeordnet. Carter Armstrong von Aegis Core gibt bekannt, dass Armstrong
+  Enterprise im System Bhal und Beaufoy Vision im System Nauni nun eröffnet sind. Thargoid-Streitkräfte
+  starten schwere Angriffe auf die Systeme Dan, HIP 12314 und Nauni.
+
 ---
 
 Nauni is an independent corporate system home to over eight million inhabitants, governed by the Pilot Syndicate 4 faction with an industrial economy supported by extraction operations. Located in a region with connections to both the Pleiades and core systems, the system features Beaufoy Vision among its installations and has served as a strategic point for Aegis operations during the Thargoid conflict. Its medium security rating and substantial population make it a significant hub within its local region.

@@ -11,14 +11,20 @@ related_entities:
 - future-of-segovan
 - empire
 - taskforce-athena
-bio: 'Ramsbottom Hub is a system in Elite Dangerous, significant from 3302-07-07 to
-  3302-07-14. Associated with Federation, Future of Segovan, Empire. Notable events
-  include: The Federal expansion campaign has been halted after Ramsbottom Hub in
-  the Segovan system entered lockdown, leaving thousands of pilots unable to d...;
-  A coalition of Empire-aligned commanders known as Taskforce Athena has declared
-  the Segovan system a no-fly zone and placed Ramsbottom Hub in lockd...'
+bio: 'Ramsbottom Hub is a system in Elite Dangerous, significant from 3302-07-07 to 3302-07-14. Associated
+  with Federation, Future of Segovan, Empire. Notable events include: The Federal expansion campaign has
+  been halted after Ramsbottom Hub in the Segovan system entered lockdown, leaving thousands of pilots
+  unable to d...; A coalition of Empire-aligned commanders known as Taskforce Athena has declared the
+  Segovan system a no-fly zone and placed Ramsbottom Hub in lockd...'
 system: Varati
 station_type: Orbital Station
+bio_de: 'Ramsbottom Hub ist ein System in Elite Dangerous, das vom 3302-07-07 bis zum 3302-07-14 Bedeutung
+  erlangte. Assoziiert mit Föderation, Future of Segovan, Imperium. Zu den bemerkenswerten Ereignissen
+  gehören: Die Ausweitungskampagne der Föderation wurde eingestellt, nachdem Ramsbottom Hub im Segovan-System
+  in den Ausnahmezustand versetzt wurde, wodurch Tausende Piloten nicht mehr d...; Eine Koalition aus
+  dem Imperium verbundener Kommandanten namens Taskforce Athena hat das Segovan-System zu einer Flugsperrzone
+  erklärt und Ramsbottom Hub in den Ausnahmezustand ver...'
+
 ---
 
 <!-- AUTO-GENERATED -->

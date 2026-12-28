@@ -11,13 +11,18 @@ related_entities:
 - tsao-tach
 - silver-legal-group
 - vox-galactica
-bio: Victory's Forge is a megaship commanded by Jupiter Division, the breakaway corporatist
-  faction founded by former Core Dynamics CEO Jupiter Rochester. In mid-3307 the vessel
-  served as the faction's mobile headquarters, repelling Federal troops and surviving
-  as a symbol of the corporatist movement until Jupiter Division's defeat in the Ts'ao
-  Tach system.
+bio: Victory's Forge is a megaship commanded by Jupiter Division, the breakaway corporatist faction founded
+  by former Core Dynamics CEO Jupiter Rochester. In mid-3307 the vessel served as the faction's mobile
+  headquarters, repelling Federal troops and surviving as a symbol of the corporatist movement until Jupiter
+  Division's defeat in the Ts'ao Tach system.
 system: HIP 54530
 station_type: Megaship
+bio_de: Victory's Forge ist ein Megaschiff unter dem Kommando von Jupiter Division, der sich abspaltenden
+  konzernistischen Fraktion, die von Jupiter Rochester, dem ehemaligen CEO von Core Dynamics, gegründet
+  wurde. Mitte 3307 diente das Schiff als mobiles Hauptquartier der Fraktion, schlug föderale Truppen
+  zurück und überlebte als Symbol der konzernistischen Bewegung, bis Jupiter Division im System Ts'ao
+  Tach besiegt wurde.
+
 ---
 
 <!-- AUTO-GENERATED -->

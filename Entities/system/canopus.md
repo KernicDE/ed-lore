@@ -24,8 +24,11 @@ economy: Extraction
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/20522/name/Canopus
 inara_url: https://inara.cz/elite/starsystem/?search=Canopus
-bio: 'Canopus is a star system in the Elite Dangerous universe, significant from 3302-04-12
-  to 3302-04-12. Associated with Interstellar Press. '
+bio: 'Canopus is a star system in the Elite Dangerous universe, significant from 3302-04-12 to 3302-04-12.
+  Associated with Interstellar Press. '
+bio_de: Canopus ist ein Sternensystem im Universum von Elite Dangerous, das am 3302-04-12 von Bedeutung
+  war. Es steht in Verbindung mit Interstellar Press.
+
 ---
 
 

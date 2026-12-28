@@ -17,13 +17,14 @@ coords:
   z: -21.25
 edsm_url: https://www.edsm.net/en/system/id/25371/name/Nefertem
 inara_url: https://inara.cz/elite/starsystem/?search=Nefertem
-bio: 'Nefertem is a star system in the Elite Dangerous universe, significant from
-  3307-04-02 to 3307-04-02. '
+bio: 'Nefertem is a star system in the Elite Dangerous universe, significant from 3307-04-02 to 3307-04-02. '
 allegiance: Independent
 government: None
 population: 0
 security: Anarchy
 economy: None
+bio_de: Nefertem ist ein Sternsystem im Elite-Dangerous-Universum, das am 02.04.3307 von Bedeutung war.
+
 ---
 
 

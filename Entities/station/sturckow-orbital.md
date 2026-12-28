@@ -13,8 +13,7 @@ related_entities:
 - novas
 - sosong
 - chanjie
-bio: 'Sturckow Orbital is a starport in the Elite Dangerous universe, significant
-  from 3308-04-28 to 3308-05-12. '
+bio: 'Sturckow Orbital is a starport in the Elite Dangerous universe, significant from 3308-04-28 to 3308-05-12. '
 distance_to_arrival: 341
 allegiance: Empire
 government: Patronage
@@ -23,6 +22,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Sturckow Orbital ist ein Sternenhafen im Elite-Dangerous-Universum, der vom 28.04.3308 bis zum
+  12.05.3308 von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

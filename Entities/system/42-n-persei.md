@@ -24,13 +24,19 @@ economy: Extraction
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/25933/name/42%20n%20Persei
 inara_url: https://inara.cz/elite/starsystem/?search=42%20n%20Persei
-bio: '42 n Persei is a system in Elite Dangerous, significant from 3304-01-05 to 3308-09-30.
-  Associated with Sirius Inc. Notable events include: Thargoid vessels invade the
-  inhabited systems 42 n Persei, Chun Pindit and Tekkeitjal in a coordinated attack,
-  the first such incursion since the P...; Xeno-peace activist Timothy Culver argues
-  that Thargoid incursions are defensive reprisals for the Proteus Wave and mycoid
-  bioweapon, calling for d...'
+bio: '42 n Persei is a system in Elite Dangerous, significant from 3304-01-05 to 3308-09-30. Associated
+  with Sirius Inc. Notable events include: Thargoid vessels invade the inhabited systems 42 n Persei,
+  Chun Pindit and Tekkeitjal in a coordinated attack, the first such incursion since the P...; Xeno-peace
+  activist Timothy Culver argues that Thargoid incursions are defensive reprisals for the Proteus Wave
+  and mycoid bioweapon, calling for d...'
 reserve: Pristine
+bio_de: '42 n Persei ist ein System in Elite Dangerous, das von 3304-01-05 bis 3308-09-30 von Bedeutung
+  war. Es steht in Verbindung mit Sirius Inc. Bemerkenswerte Ereignisse sind: Thargoid-Schiffe dringen
+  in einem koordinierten Angriff in die bewohnten Systeme 42 n Persei, Chun Pindit und Tekkeitjal ein,
+  der erste Vorstoß dieser Art seit dem P...; der Xeno-Friedensaktivist Timothy Culver vertritt die Ansicht,
+  dass Thargoid-Vorstöße Verteidigungsvergeltungen für die Proteus-Welle und die Mykoid-Biowaffe seien,
+  und fordert d...'
+
 ---
 
 <!-- AUTO-GENERATED -->

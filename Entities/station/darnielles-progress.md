@@ -11,11 +11,10 @@ related_entities:
 - empire
 - alliance
 - koontz-asylum
-bio: Darnielle's Progress is a star system in the Elite Dangerous universe, significant
-  from 3302-05-27 to 3303-03-24. Business leaders at Darnielle's Progress in the Maia
-  system announce a sale of meta-alloys from their stockpile. A carefully orchestrated
-  heist steals a large quantity of meta-alloys from Darnielle's Progress in the Maia
-  system.
+bio: Darnielle's Progress is a star system in the Elite Dangerous universe, significant from 3302-05-27
+  to 3303-03-24. Business leaders at Darnielle's Progress in the Maia system announce a sale of meta-alloys
+  from their stockpile. A carefully orchestrated heist steals a large quantity of meta-alloys from Darnielle's
+  Progress in the Maia system.
 system: Maia
 station_type: Planetary Port
 distance_to_arrival: 636
@@ -26,6 +25,11 @@ second_economy: Refinery
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Darnielle's Progress ist ein Sternensystem im Universum von Elite Dangerous, das vom 27.05.3302
+  bis zum 24.03.3303 von Bedeutung war. Die Geschäftsführer von Darnielle's Progress im System Maia kündigen
+  den Verkauf von Meta-Legierungen aus ihren Vorräten an. Ein sorgfältig geplanter Raubzug stiehlt eine
+  große Menge Meta-Legierungen aus Darnielle's Progress im System Maia.
+
 ---
 
 <!-- AUTO-GENERATED -->

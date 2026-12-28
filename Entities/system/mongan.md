@@ -22,9 +22,13 @@ economy: Terraforming
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/3602/name/Mongan
 inara_url: https://inara.cz/elite/starsystem/?search=Mongan
-bio: Mongan is a star system in the Elite Dangerous universe, significant from 3301-04-14
-  to 3301-04-14. Associated with Federal Navy, Reyan BPS. Shadow President Hudson
-  visited Reyan BPS headquarters aboard Moisuc Station in Mongan to meet CEO Sam Reyan.
+bio: Mongan is a star system in the Elite Dangerous universe, significant from 3301-04-14 to 3301-04-14.
+  Associated with Federal Navy, Reyan BPS. Shadow President Hudson visited Reyan BPS headquarters aboard
+  Moisuc Station in Mongan to meet CEO Sam Reyan.
+bio_de: Mongan ist ein Sternsystem im Elite-Dangerous-Universum und war am 14.04.3301 bedeutsam. Es ist
+  mit der Federal Navy und Reyan BPS verbunden. Schattenpräsident Hudson besuchte die Zentrale von Reyan
+  BPS an Bord von Moisuc Station in Mongan, um sich mit CEO Sam Reyan zu treffen.
+
 ---
 
 

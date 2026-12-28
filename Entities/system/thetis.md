@@ -24,9 +24,11 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/18237/name/Thetis
 inara_url: https://inara.cz/elite/starsystem/?search=Thetis
-bio: 'Thetis is a star system in the Elite Dangerous universe, significant from 3306-10-20
-  to 3306-10-22. '
+bio: 'Thetis is a star system in the Elite Dangerous universe, significant from 3306-10-20 to 3306-10-22. '
 reserve: Common
+bio_de: Thetis ist ein Sternsystem im Universum von Elite Dangerous, das von 3306-10-20 bis 3306-10-22
+  bedeutsam war.
+
 ---
 
 <!-- AUTO-GENERATED -->

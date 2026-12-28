@@ -11,8 +11,8 @@ related_entities:
 - gurragchaa-gateway
 - warkushanui
 - hinz-hub
-bio: An orbital station in the Sol system, Li Qing Jao was among the facilities affected
-  by the technological plague that swept across inhabited space in early 3302.
+bio: An orbital station in the Sol system, Li Qing Jao was among the facilities affected by the technological
+  plague that swept across inhabited space in early 3302.
 system: Sol
 station_type: Orbital Station
 distance_to_arrival: 494
@@ -23,6 +23,9 @@ second_economy: Service
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Li Qing Jao, eine Orbitstation im System Sol, gehörte zu den Einrichtungen, die von der technologischen
+  Seuche betroffen waren, die Anfang 3302 den bewohnten Weltraum durchzog.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,11 +24,15 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/2808/name/Kuwembaa
 inara_url: https://inara.cz/elite/starsystem/?search=Kuwembaa
-bio: Kuwembaa is a star system in the Elite Dangerous universe, significant from 3307-07-30
-  to 3307-07-30. Associated with Gluscap Labour, New Kuwembaa Labour. New Kuwembaa
-  Labour secedes from the Federation, affecting five systems. President Hudson orders
-  her to abide by constitutional law and redirects the Fortress Liberty megaship to
-  Kuwembaa.
+bio: Kuwembaa is a star system in the Elite Dangerous universe, significant from 3307-07-30 to 3307-07-30.
+  Associated with Gluscap Labour, New Kuwembaa Labour. New Kuwembaa Labour secedes from the Federation,
+  affecting five systems. President Hudson orders her to abide by constitutional law and redirects the
+  Fortress Liberty megaship to Kuwembaa.
+bio_de: Kuwembaa ist ein Sternensystem im Universum von Elite Dangerous und war vom 30.07.3307 bis 30.07.3307
+  bedeutsam. Verbindungen mit Gluscap Labour und New Kuwembaa Labour. New Kuwembaa Labour löst sich von
+  der Föderation, was fünf Systeme betrifft. Präsident Hudson ordnet ihr an, sich an das Verfassungsrecht
+  zu halten, und leitet das Megaschiff Fortress Liberty nach Kuwembaa um.
+
 ---
 
 

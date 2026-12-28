@@ -24,11 +24,14 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/1592/name/Aeternitas
 inara_url: https://inara.cz/elite/starsystem/?search=Aeternitas
-bio: One of the most populous independent systems in the galaxy with over eighteen
-  billion inhabitants, Aeternitas is a dictatorship controlled by the EG Union that
-  has faced criminal insurgencies and shadowy connections to both INRA and the League
-  of Reparation.
+bio: One of the most populous independent systems in the galaxy with over eighteen billion inhabitants,
+  Aeternitas is a dictatorship controlled by the EG Union that has faced criminal insurgencies and shadowy
+  connections to both INRA and the League of Reparation.
 reserve: Low
+bio_de: Aeternitas gehört mit über achtzehn Milliarden Einwohnern zu den bevölkerungsreichsten unabhängigen
+  Systemen der Galaxie. Es ist eine von der EG Union kontrollierte Diktatur, die mit kriminellen Aufständen
+  sowie dunklen Verbindungen sowohl zu INRA als auch zur League of Reparation zu kämpfen hatte.
+
 ---
 
 <!-- AUTO-GENERATED -->

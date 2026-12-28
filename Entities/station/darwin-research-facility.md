@@ -10,9 +10,8 @@ related_entities:
 - california-sector-bv-y-c7
 - california-nebula
 - turner-research-group
-bio: A research outpost in the California Nebula, Darwin Research Facility served
-  as the Alliance's foothold for scientific exploration in one of the galaxy's most
-  fascinating regions.
+bio: A research outpost in the California Nebula, Darwin Research Facility served as the Alliance's foothold
+  for scientific exploration in one of the galaxy's most fascinating regions.
 system: California Sector BV-Y c7
 station_type: Planetary Port
 distance_to_arrival: 23
@@ -22,6 +21,9 @@ economy: Service
 have_market: true
 have_shipyard: false
 have_outfitting: false
+bio_de: Darwin Research Facility, ein Forschungsaußenposten im California Nebula, diente der Allianz als
+  Basis für die wissenschaftliche Erforschung einer der faszinierendsten Regionen der Galaxie.
+
 ---
 
 <!-- AUTO-GENERATED -->

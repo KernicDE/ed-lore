@@ -11,13 +11,17 @@ related_entities:
 - 64-arietis
 - weyn-dock
 - arawere
-bio: 'Gaiman Dock is a starport in Elite Dangerous, significant from 3301-10-23 to
-  3303-12-02. Notable events include: The technological plague continues to affect
-  starports across inhabited space.; Aegis has announced plans to dramatically expand
-  its research division with over twenty new laboratories at starports across the
-  galaxy.'
+bio: 'Gaiman Dock is a starport in Elite Dangerous, significant from 3301-10-23 to 3303-12-02. Notable
+  events include: The technological plague continues to affect starports across inhabited space.; Aegis
+  has announced plans to dramatically expand its research division with over twenty new laboratories at
+  starports across the galaxy.'
 system: Harma
 station_type: Orbital Station
+bio_de: 'Gaiman Dock ist ein Sternenhafen in Elite Dangerous, der vom 23.10.3301 bis zum 02.12.3303 von
+  Bedeutung war. Bemerkenswerte Ereignisse waren: Die technologische Seuche beeinflusst weiterhin Sternenhäfen
+  im besiedelten Raum. Aegis hat Pläne angekündigt, seine Forschungsabteilung mit über zwanzig neuen Laboratorien
+  in Sternenhäfen in der gesamten Galaxie erheblich auszubauen.'
+
 ---
 
 <!-- AUTO-GENERATED -->

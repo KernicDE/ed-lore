@@ -13,8 +13,11 @@ related_entities:
 - federal-intelligence-agency
 - aeternitas
 - houtman-city
-bio: 'Taylor Keep is a star system in the Elite Dangerous universe, significant from
-  3304-06-08 to 3304-06-08. Associated with INRA. '
+bio: 'Taylor Keep is a star system in the Elite Dangerous universe, significant from 3304-06-08 to 3304-06-08.
+  Associated with INRA. '
+bio_de: Taylor Keep ist ein Sternsystem im Universum von Elite Dangerous, das am 08.06.3304 von Bedeutung
+  war. Es steht in Verbindung mit der INRA.
+
 ---
 
 <!-- AUTO-GENERATED -->

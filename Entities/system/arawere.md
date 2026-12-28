@@ -24,11 +24,17 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/704/name/Arawere
 inara_url: https://inara.cz/elite/starsystem/?search=Arawere
-bio: 'Arawere is a system in Elite Dangerous, significant from 3301-06-24 to 3302-05-20.
-  Notable events include: The technological plague continues to affect starports across
-  inhabited space.; Several starports previously closed due to Unknown Artefact-related
-  interference have been restored through the application of meta-alloys.'
+bio: 'Arawere is a system in Elite Dangerous, significant from 3301-06-24 to 3302-05-20. Notable events
+  include: The technological plague continues to affect starports across inhabited space.; Several starports
+  previously closed due to Unknown Artefact-related interference have been restored through the application
+  of meta-alloys.'
 reserve: Major
+bio_de: 'Arawere ist ein System in Elite Dangerous, das vom 24.06.3301 bis zum 20.05.3302 von Bedeutung
+  war. Zu den bedeutenden Ereignissen gehören: Die technologische Plage betrifft weiterhin Sternenhäfen
+  im gesamten bewohnten Raum. Mehrere Sternenhäfen, die zuvor aufgrund von Störungen im Zusammenhang mit
+  Unknown Artefacts geschlossen worden waren, konnten durch den Einsatz von Meta-Legierungen wieder in
+  Betrieb genommen werden.'
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,10 +11,13 @@ related_entities:
 - eravate
 - von-bellingshausen-port
 - almar
-bio: An orbital station in the Manite system, Iren's Dock was among the starports
-  most severely affected by the technological plague of early 3302.
+bio: An orbital station in the Manite system, Iren's Dock was among the starports most severely affected
+  by the technological plague of early 3302.
 system: Manite
 station_type: Orbital Station
+bio_de: Iren's Dock, eine Orbitalstation im System Manite, gehörte zu den Sternenhäfen, die von der technologischen
+  Seuche Anfang 3302 am schwersten betroffen waren.
+
 ---
 
 <!-- AUTO-GENERATED -->

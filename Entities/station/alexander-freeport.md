@@ -11,8 +11,8 @@ related_entities:
 - von-bellingshausen-port
 - almar
 - haack-gateway
-bio: A starport in the Eravate system, Alexander Freeport was among the stations affected
-  by the technological plague in early 3302.
+bio: A starport in the Eravate system, Alexander Freeport was among the stations affected by the technological
+  plague in early 3302.
 system: HIP 18843
 station_type: Outpost
 distance_to_arrival: 9764.807929
@@ -22,6 +22,9 @@ economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Ein Sternenhafen im Eravate-System: Alexander Freeport gehörte zu den Stationen, die Anfang 3302
+  von der technologischen Seuche betroffen waren.'
+
 ---
 
 <!-- AUTO-GENERATED -->

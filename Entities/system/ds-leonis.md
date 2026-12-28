@@ -21,8 +21,11 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/10828/name/DS%20Leonis
 inara_url: https://inara.cz/elite/starsystem/?search=DS%20Leonis
-bio: 'DS Leonis is a star system in the Elite Dangerous universe, significant from
-  3305-02-28 to 3305-03-07. Associated with Macrosphere, DS Leonis Industries. '
+bio: 'DS Leonis is a star system in the Elite Dangerous universe, significant from 3305-02-28 to 3305-03-07.
+  Associated with Macrosphere, DS Leonis Industries. '
+bio_de: DS Leonis ist ein Sternensystem im Universum von Elite Dangerous und war vom 28.02.3305 bis zum
+  07.03.3305 von Bedeutung. Es wird mit Macrosphere und DS Leonis Industries in Verbindung gebracht.
+
 ---
 
 

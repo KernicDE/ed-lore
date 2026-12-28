@@ -24,9 +24,11 @@ economy: Industrial
 second_economy: Service
 edsm_url: https://www.edsm.net/en/system/id/769/name/Orgen
 inara_url: https://inara.cz/elite/starsystem/?search=Orgen
-bio: 'Orgen is a star system in the Elite Dangerous universe, significant from 3311-03-19
-  to 3311-03-19. '
+bio: 'Orgen is a star system in the Elite Dangerous universe, significant from 3311-03-19 to 3311-03-19. '
 reserve: Pristine
+bio_de: Orgen ist ein Sternensystem im Universum von Elite Dangerous, das vom 3311-03-19 bis zum 3311-03-19
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,11 +24,15 @@ economy: Tourism
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/4437/name/Louguala
 inara_url: https://inara.cz/elite/starsystem/?search=Louguala
-bio: Louguala is a star system in the Elite Dangerous universe, significant from 3301-07-30
-  to 3301-08-06. Fresh Cerberus Plague outbreaks have appeared in Chongguls, Xamentii,
-  G 139-50, Cantjarisni, Rajukru, HIP 10175, Amahu, Leerham, BD-11 4280, and Louguala.
-  Affected systems include Cantjarisni, Rajukru, HIP 10175, Amahu, Leerham, BD-11
-  4280, and Louguala.
+bio: Louguala is a star system in the Elite Dangerous universe, significant from 3301-07-30 to 3301-08-06.
+  Fresh Cerberus Plague outbreaks have appeared in Chongguls, Xamentii, G 139-50, Cantjarisni, Rajukru,
+  HIP 10175, Amahu, Leerham, BD-11 4280, and Louguala. Affected systems include Cantjarisni, Rajukru,
+  HIP 10175, Amahu, Leerham, BD-11 4280, and Louguala.
+bio_de: Louguala ist ein Sternensystem im Universum von Elite Dangerous, das vom 30.07.3301 bis zum 06.08.3301
+  von Bedeutung war. Neue Ausbrüche der Cerberus-Seuche traten in Chongguls, Xamentii, G 139-50, Cantjarisni,
+  Rajukru, HIP 10175, Amahu, Leerham, BD-11 4280 und Louguala auf. Zu den betroffenen Systemen gehören
+  Cantjarisni, Rajukru, HIP 10175, Amahu, Leerham, BD-11 4280 und Louguala.
+
 ---
 
 

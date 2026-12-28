@@ -24,13 +24,19 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/4385/name/Santa%20Muerte
 inara_url: https://inara.cz/elite/starsystem/?search=Santa%20Muerte
-bio: 'Santa Muerte is a system in Elite Dangerous, significant from 3301-12-22 to
-  3303-01-05. Associated with Clauss Incorporated. Notable events include: Clauss
-  Incorporated CEO Nicolas St Clauss issues a public appeal for Special Gifts, asking
-  pilots to transport them from Frost Dock in Njambalba to...; Clauss Incorporated''s
-  appeal for Special Gifts concludes successfully, with hundreds of pilots transporting
+bio: 'Santa Muerte is a system in Elite Dangerous, significant from 3301-12-22 to 3303-01-05. Associated
+  with Clauss Incorporated. Notable events include: Clauss Incorporated CEO Nicolas St Clauss issues a
+  public appeal for Special Gifts, asking pilots to transport them from Frost Dock in Njambalba to...;
+  Clauss Incorporated''s appeal for Special Gifts concludes successfully, with hundreds of pilots transporting
   commodities from Frost Dock in Njambalb...'
 reserve: Major
+bio_de: 'Santa Muerte ist ein System in Elite Dangerous, das von 3303-12-22 bis 3303-01-05 von Bedeutung
+  war. Assoziiert mit Clauss Incorporated. Zu den bedeutenden Ereignissen gehören: Der CEO von Clauss
+  Incorporated, Nicolas St Clauss, richtet einen öffentlichen Aufruf für Special Gifts und bittet die
+  Piloten, sie von Frost Dock in Njambalba nach ... zu transportieren; der Aufruf von Clauss Incorporated
+  für Special Gifts endet erfolgreich, nachdem Hunderte Piloten Waren von Frost Dock in Njambalb ... transportiert
+  haben ...'
+
 ---
 
 <!-- AUTO-GENERATED -->

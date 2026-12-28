@@ -16,8 +16,11 @@ coords:
   z: -361.34375
 edsm_url: https://www.edsm.net/en/system/id/12098787/name/Synuefe%20SA-C%20b33-2
 inara_url: https://inara.cz/elite/starsystem/?search=Synuefe%20SA-C%20b33-2
-bio: 'Synuefe SA-C b33-2 is a star system in the Elite Dangerous universe, significant
-  from 3308-08-27 to 3308-08-27. Associated with Federal Navy. '
+bio: 'Synuefe SA-C b33-2 is a star system in the Elite Dangerous universe, significant from 3308-08-27
+  to 3308-08-27. Associated with Federal Navy. '
+bio_de: Synuefe SA-C b33-2 ist ein Sternensystem im Universum von Elite Dangerous, das am 3308-08-27 von
+  Bedeutung war. Es ist der Federal Navy zugeordnet.
+
 ---
 
 

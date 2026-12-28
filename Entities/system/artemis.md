@@ -24,10 +24,14 @@ economy: Tourism
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/5780/name/Artemis
 inara_url: https://inara.cz/elite/starsystem/?search=Artemis
-bio: Artemis is a star system in the Elite Dangerous universe, significant from 3301-08-11
-  to 3312-03-03. Associated with Federal Times. Two transport safety officials died
-  when their personal transport collided with a Lakon Type-9 Heavy vessel near Laphria
-  Shipyard in the Artemis system.
+bio: Artemis is a star system in the Elite Dangerous universe, significant from 3301-08-11 to 3312-03-03.
+  Associated with Federal Times. Two transport safety officials died when their personal transport collided
+  with a Lakon Type-9 Heavy vessel near Laphria Shipyard in the Artemis system.
+bio_de: Artemis ist ein Sternensystem im Universum von Elite Dangerous, das vom 3301-08-11 bis zum 3312-03-03
+  von Bedeutung war. Es ist mit Federal Times verbunden. Zwei Sicherheitsbeauftragte für den Transport
+  starben, als ihr persönliches Transportfahrzeug nahe Laphria Shipyard im Sternensystem Artemis mit einem
+  Schiff vom Typ Lakon Type-9 Heavy kollidierte.
+
 ---
 
 

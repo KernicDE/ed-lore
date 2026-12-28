@@ -24,10 +24,15 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/17860/name/Gabjaujis
 inara_url: https://inara.cz/elite/starsystem/?search=Gabjaujis
-bio: Gabjaujis is a star system in the Elite Dangerous universe, significant from
-  3306-09-10 to 3306-09-17. Associated with NMLA. The NMLA launches coordinated terrorist
-  attacks on four Imperial starports — Mackenzie Relay in Cemiess, Tsiolkovsky Terminal
-  in Gabjaujis, Garrido Market in LHS 4031, and Muller Terminal in Rabh.
+bio: Gabjaujis is a star system in the Elite Dangerous universe, significant from 3306-09-10 to 3306-09-17.
+  Associated with NMLA. The NMLA launches coordinated terrorist attacks on four Imperial starports — Mackenzie
+  Relay in Cemiess, Tsiolkovsky Terminal in Gabjaujis, Garrido Market in LHS 4031, and Muller Terminal
+  in Rabh.
+bio_de: Gabjaujis ist ein Sternsystem im Universum von Elite Dangerous, das vom 10.09.3306 bis zum 17.09.3306
+  von Bedeutung war. Es steht in Verbindung mit der NMLA. Die NMLA führt koordinierte Terroranschläge
+  auf vier imperiale Sternenhäfen durch – Mackenzie Relay in Cemiess, Tsiolkovsky Terminal in Gabjaujis,
+  Garrido Market in LHS 4031 und Muller Terminal in Rabh.
+
 ---
 
 

@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3301-03-19'
 last_seen_date: '3301-06-18'
 mention_count: 4
-bio: 'The flamboyant president of the Kappa Fornacis Farmers Union, whose defiant
-  stand against Federal prohibition made him the face of the Onionhead conflict.'
+bio: The flamboyant president of the Kappa Fornacis Farmers Union, whose defiant stand against Federal
+  prohibition made him the face of the Onionhead conflict.
+bio_de: Der ausgefallene Präsident der Kappa Fornacis Farmers Union, dessen trotzige Haltung gegen das
+  Verbot durch die Föderation ihn zum Gesicht des Onionhead-Konflikts machte.
+
 ---
 
 

@@ -5,9 +5,12 @@ type: technology
 first_seen_date: '3307-10-15'
 last_seen_date: '3309-05-18'
 mention_count: 4
-bio: The Wells-class Carrier is a mobile fleet carrier design used by the Federation. These
-  massive vessels can travel between star systems and serve as mobile bases for squadrons
-  of smaller ships.
+bio: The Wells-class Carrier is a mobile fleet carrier design used by the Federation. These massive vessels
+  can travel between star systems and serve as mobile bases for squadrons of smaller ships.
+bio_de: Der Flottenträger der Wells-Klasse ist ein bewegliches Flottenträgerdesign, das von der Föderation
+  genutzt wird. Diese riesigen Schiffe können zwischen Sternensystemen reisen und als bewegliche Basen
+  für Staffeln kleinerer Schiffe dienen.
+
 ---
 
 

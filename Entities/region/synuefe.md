@@ -16,11 +16,16 @@ coords:
   y: -133.28125
   z: -635.28125
 edsm_url: https://www.edsm.net/en/system?search=Synuefe
-bio: 'Synuefe is a system in Elite Dangerous, significant from 3303-01-05 to 3308-04-18.
-  Associated with Salvation, Balones Gold Touch Systems. Notable events include: Taurus
-  Mining Ventures begins research in Synuefe on a Guardian-related site for Salvation.;
-  Taurus Mining Ventures requests pilot assistance for mining operations linked to
-  Salvation''s research.'
+bio: 'Synuefe is a system in Elite Dangerous, significant from 3303-01-05 to 3308-04-18. Associated with
+  Salvation, Balones Gold Touch Systems. Notable events include: Taurus Mining Ventures begins research
+  in Synuefe on a Guardian-related site for Salvation.; Taurus Mining Ventures requests pilot assistance
+  for mining operations linked to Salvation''s research.'
+bio_de: 'Synuefe ist ein System in Elite Dangerous und war vom 05.01.3303 bis zum 18.04.3308 von Bedeutung.
+  Es steht in Verbindung mit Salvation und Balones Gold Touch Systems. Zu den bedeutenden Ereignissen
+  gehören: Taurus Mining Ventures beginnt im Auftrag von Salvation mit der Erforschung eines mit den Guardians
+  in Verbindung stehenden Fundorts in Synuefe; Taurus Mining Ventures bittet Piloten um Unterstützung
+  bei Bergbauoperationen im Zusammenhang mit den Forschungen von Salvation.'
+
 ---
 
 <!-- AUTO-GENERATED -->

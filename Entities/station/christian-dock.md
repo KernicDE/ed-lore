@@ -11,9 +11,9 @@ related_entities:
 - obsidian-orbital
 - canonn-interstellar-research-group
 - maia
-bio: A starport in the Nganji system, Christian Dock served as the base for an independent
-  scientific effort investigating unknown artefacts and became the site of an unexplained
-  close-range vessel encounter in late 3301.
+bio: A starport in the Nganji system, Christian Dock served as the base for an independent scientific
+  effort investigating unknown artefacts and became the site of an unexplained close-range vessel encounter
+  in late 3301.
 system: Nganji
 station_type: Orbital Station
 distance_to_arrival: 84
@@ -24,6 +24,10 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Christian Dock ist ein Sternenhafen im System Nganji. Er diente als Basis für eine unabhängige
+  wissenschaftliche Untersuchung unbekannter Artefakte und wurde Ende 3301 zum Schauplatz einer unerklärten
+  Begegnung auf geringe Distanz mit einem Schiff.
+
 ---
 
 <!-- AUTO-GENERATED -->

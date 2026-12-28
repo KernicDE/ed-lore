@@ -24,9 +24,12 @@ economy: Colony
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/16466/name/Ross%2047
 inara_url: https://inara.cz/elite/starsystem/?search=Ross%2047
-bio: 'Ross 47 is a star system in the Elite Dangerous universe, significant from 3302-08-05
-  to 3302-08-05. Associated with Canonn Interstellar Research Group. '
+bio: 'Ross 47 is a star system in the Elite Dangerous universe, significant from 3302-08-05 to 3302-08-05.
+  Associated with Canonn Interstellar Research Group. '
 reserve: Low
+bio_de: Ross 47 ist ein Sternensystem im Universum von Elite Dangerous, das am 3302-08-05 von Bedeutung
+  war. Es ist verbunden mit der Canonn Interstellar Research Group.
+
 ---
 
 <!-- AUTO-GENERATED -->

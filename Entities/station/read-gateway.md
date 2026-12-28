@@ -11,11 +11,10 @@ related_entities:
 - federal-marines
 - balandin-gateway
 - knight-dock
-bio: Read Gateway is a star system in the Elite Dangerous universe, significant from
-  3301-03-20 to 3301-03-26. Associated with Crimson State Group, Federal Marines.
-  The turning point in the Lugh war came during the Federation's attack on Read Gateway.
-  The CSG fleet has adopted defensive positions around Balandin Gateway and Knight
-  Dock.
+bio: Read Gateway is a star system in the Elite Dangerous universe, significant from 3301-03-20 to 3301-03-26.
+  Associated with Crimson State Group, Federal Marines. The turning point in the Lugh war came during
+  the Federation's attack on Read Gateway. The CSG fleet has adopted defensive positions around Balandin
+  Gateway and Knight Dock.
 system: Lugh
 station_type: Orbital Station
 distance_to_arrival: 309.510513
@@ -25,6 +24,11 @@ economy: Industrial
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Read Gateway ist ein Sternsystem im Universum von Elite Dangerous, das vom 3301-03-20 bis zum
+  3301-03-26 Bedeutung erlangte. Assoziiert mit Crimson State Group, Federal Marines. Der Wendepunkt im
+  Lugh-Krieg kam während des Angriffs der Föderation auf Read Gateway. Die Flotte der CSG hat defensive
+  Positionen um Balandin Gateway und Knight Dock eingenommen.
+
 ---
 
 <!-- AUTO-GENERATED -->

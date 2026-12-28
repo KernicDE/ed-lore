@@ -24,12 +24,17 @@ economy: Colony
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/17141/name/Falisci
 inara_url: https://inara.cz/elite/starsystem/?search=Falisci
-bio: 'Falisci is a system in Elite Dangerous, significant from 3301-02-17 to 3301-03-27.
-  Associated with Citizens of Tradition, Falisci Purple Gang. Notable events include:
-  Senator Denton Patreus received a standing ovation on Eotienses after a speech on
-  internal security.; Despite Senator Patreus''s warning, Falisci pirates continue
-  plundering traders en route to Dongzi and Ngaiawang.'
+bio: 'Falisci is a system in Elite Dangerous, significant from 3301-02-17 to 3301-03-27. Associated with
+  Citizens of Tradition, Falisci Purple Gang. Notable events include: Senator Denton Patreus received
+  a standing ovation on Eotienses after a speech on internal security.; Despite Senator Patreus''s warning,
+  Falisci pirates continue plundering traders en route to Dongzi and Ngaiawang.'
 reserve: Low
+bio_de: 'Falisci ist ein Sternensystem in Elite Dangerous, das vom 17.02.3301 bis zum 27.03.3301 von Bedeutung
+  war. Es wird mit Citizens of Tradition und der Falisci Purple Gang in Verbindung gebracht. Zu den bemerkenswerten
+  Ereignissen gehören: Senator Denton Patreus erhielt auf Eotienses nach einer Rede über die innere Sicherheit
+  stehende Ovationen. Trotz der Warnung von Senator Patreus plündern Piraten aus Falisci weiterhin Händler
+  auf dem Weg nach Dongzi und Ngaiawang.'
+
 ---
 
 <!-- AUTO-GENERATED -->

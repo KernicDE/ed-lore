@@ -21,13 +21,19 @@ economy: Extraction
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/9933/name/Zeus
 inara_url: https://inara.cz/elite/starsystem/?search=Zeus
-bio: Zeus is a star system in the Elite Dangerous universe, significant from 3303-05-19
-  to 3303-05-26. Associated with Zeus Bureau. The Zeus Bureau is hosting a gathering
-  of influential figures and has placed an open order for luxury goods including Giant
-  Irukama Snails, Kamitra Cigars, and Lavian Brandy. The Zeus Bureau's appeal for
-  luxury goods reached a successful conclusion, with the event boosting Zeus's economy
-  and attracting the Wells-class carrier The Midas.
+bio: Zeus is a star system in the Elite Dangerous universe, significant from 3303-05-19 to 3303-05-26.
+  Associated with Zeus Bureau. The Zeus Bureau is hosting a gathering of influential figures and has placed
+  an open order for luxury goods including Giant Irukama Snails, Kamitra Cigars, and Lavian Brandy. The
+  Zeus Bureau's appeal for luxury goods reached a successful conclusion, with the event boosting Zeus's
+  economy and attracting the Wells-class carrier The Midas.
 reserve: Depleted
+bio_de: Zeus ist ein Sternensystem im Universum von Elite Dangerous, das vom 19.05.3303 bis zum 26.05.3303
+  von Bedeutung war. Es wird mit Zeus Bureau in Verbindung gebracht. Zeus Bureau richtet eine Zusammenkunft
+  einflussreicher Persönlichkeiten aus und hat einen offenen Auftrag für Luxusgüter erteilt, darunter
+  Giant Irukama Snails, Kamitra Cigars und Lavian Brandy. Der Appell von Zeus Bureau für Luxusgüter fand
+  einen erfolgreichen Abschluss; die Veranstaltung stärkte die Wirtschaft von Zeus und zog den Flottenträger
+  der Wells-Klasse The Midas an.
+
 ---
 
 <!-- AUTO-GENERATED -->

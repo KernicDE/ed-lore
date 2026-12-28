@@ -22,11 +22,16 @@ economy: Industrial
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/10996/name/Gooheimar
 inara_url: https://inara.cz/elite/starsystem/?search=Gooheimar
-bio: Gooheimar is a star system in the Elite Dangerous universe, significant from
-  3302-08-04 to 3302-08-11. Associated with Federation, Workers of Gooheimar Alliance.
-  Pilots are requested to deliver autofabricators, tantalum, and superconductors to
-  Brady Horizons in the Gooheimar system. Hundreds of pilots delivered materials to
-  Brady Horizons in the Gooheimar system, allowing work on the first vessel to begin.
+bio: Gooheimar is a star system in the Elite Dangerous universe, significant from 3302-08-04 to 3302-08-11.
+  Associated with Federation, Workers of Gooheimar Alliance. Pilots are requested to deliver autofabricators,
+  tantalum, and superconductors to Brady Horizons in the Gooheimar system. Hundreds of pilots delivered
+  materials to Brady Horizons in the Gooheimar system, allowing work on the first vessel to begin.
+bio_de: Gooheimar ist ein Sternsystem im Universum von Elite Dangerous, das vom 3302-08-04 bis zum 3302-08-11
+  von Bedeutung ist. Assoziiert mit Föderation, Workers of Gooheimar Alliance. Piloten werden aufgefordert,
+  Autofabrizierer, Tantal und Supraleiter nach Brady Horizons im System Gooheimar zu liefern. Hunderte
+  Piloten lieferten Materialien nach Brady Horizons im System Gooheimar und ermöglichten so den Beginn
+  der Arbeiten am ersten Schiff.
+
 ---
 
 

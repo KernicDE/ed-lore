@@ -10,8 +10,8 @@ station_type: Starport
 related_entities:
 - guuguyni-empire-consulate
 - guuguyni
-bio: 'Shen Terminal is a star system in the Elite Dangerous universe, significant
-  from 3304-01-19 to 3304-01-26. Associated with Guuguyni Empire Consulate. '
+bio: 'Shen Terminal is a star system in the Elite Dangerous universe, significant from 3304-01-19 to 3304-01-26.
+  Associated with Guuguyni Empire Consulate. '
 distance_to_arrival: 6
 allegiance: Independent
 government: Cooperative
@@ -20,6 +20,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Shen Terminal ist ein Sternsystem im Universum von Elite Dangerous, das vom 19.01.3304 bis zum
+  26.01.3304 von Bedeutung war. In Verbindung mit Guuguyni Empire Consulate.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -5,9 +5,13 @@ type: technology
 first_seen_date: '3302-01-04'
 last_seen_date: '3302-11-25'
 mention_count: 3
-bio: Imperial Cutter is a technology in the Elite Dangerous universe, mentioned from
-  3302-01-04 to 3302-11-25. Developed or used by Diamond Frogs, Pilots Federation,
-  Doot. Commander Doot contributed 704 tonnes in an Imperial Cutter.
+bio: Imperial Cutter is a technology in the Elite Dangerous universe, mentioned from 3302-01-04 to 3302-11-25.
+  Developed or used by Diamond Frogs, Pilots Federation, Doot. Commander Doot contributed 704 tonnes in
+  an Imperial Cutter.
+bio_de: Imperial Cutter ist eine Technologie im Universum von Elite Dangerous, die vom 04.01.3302 bis
+  zum 25.11.3302 erwähnt wird. Entwickelt oder verwendet von Diamond Frogs, der Pilotenföderation und
+  Doot. Commander Doot lieferte mit einer Imperial Cutter 704 Tonnen.
+
 ---
 
 

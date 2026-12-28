@@ -24,8 +24,10 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/7479/name/Diaguandri
 inara_url: https://inara.cz/elite/starsystem/?search=Diaguandri
-bio: Diaguandri is a star system in the Elite Dangerous universe, significant from
-  3302-01-04 to 3302-02-24.
+bio: Diaguandri is a star system in the Elite Dangerous universe, significant from 3302-01-04 to 3302-02-24.
+bio_de: Diaguandri ist ein Sternensystem im Universum von Elite Dangerous, das vom 04.01.3302 bis zum
+  24.02.3302 von Bedeutung war.
+
 ---
 
 

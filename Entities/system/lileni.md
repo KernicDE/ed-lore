@@ -24,8 +24,10 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/3540/name/Lileni
 inara_url: https://inara.cz/elite/starsystem/?search=Lileni
-bio: 'Lileni is a star system in the Elite Dangerous universe, significant from 3301-04-15
-  to 3301-04-15. '
+bio: 'Lileni is a star system in the Elite Dangerous universe, significant from 3301-04-15 to 3301-04-15. '
+bio_de: Lileni ist ein Sternensystem im Universum von Elite Dangerous, das am 15.04.3301 von Bedeutung
+  war.
+
 ---
 
 

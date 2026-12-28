@@ -24,8 +24,11 @@ economy: Extraction
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/47677930/name/Siniang
 inara_url: https://inara.cz/elite/starsystem/?search=Siniang
-bio: 'Siniang is a star system in the Elite Dangerous universe, significant from 3308-04-13
-  to 3308-04-13. Associated with Alliance. '
+bio: 'Siniang is a star system in the Elite Dangerous universe, significant from 3308-04-13 to 3308-04-13.
+  Associated with Alliance. '
+bio_de: Siniang ist ein Sternsystem im Universum von Elite Dangerous, das am 13.04.3308 von Bedeutung
+  war. Es ist mit der Allianz verbunden.
+
 ---
 
 

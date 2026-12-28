@@ -5,8 +5,11 @@ type: technology
 first_seen_date: '3301-11-04'
 last_seen_date: '3303-07-15'
 mention_count: 4
-bio: The Ocellus starport is a spherical station design prioritising research facilities,
-  exemplified by The Oracle in the Pleiades.
+bio: The Ocellus starport is a spherical station design prioritising research facilities, exemplified
+  by The Oracle in the Pleiades.
+bio_de: Der Ocellus-Sternenhafen ist ein kugelförmiges Stationsdesign, das Forschungseinrichtungen in
+  den Vordergrund stellt, wie beispielsweise The Oracle in den Plejaden.
+
 ---
 
 # Ocellus starport

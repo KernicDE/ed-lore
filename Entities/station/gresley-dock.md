@@ -13,8 +13,8 @@ related_entities:
 - nanomam
 - rhea
 - ito-orbital
-bio: 'Gresley Dock is a starport in the Elite Dangerous universe, significant from
-  3307-04-29 to 3307-05-06. Associated with Pilots Federation. '
+bio: 'Gresley Dock is a starport in the Elite Dangerous universe, significant from 3307-04-29 to 3307-05-06.
+  Associated with Pilots Federation. '
 distance_to_arrival: 399
 allegiance: Federation
 government: Corporate
@@ -22,6 +22,9 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Gresley Dock ist ein Sternenhafen im Universum von Elite Dangerous, der vom 29.04.3307 bis zum
+  06.05.3307 von Bedeutung war. Steht in Verbindung mit der Pilotenföderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

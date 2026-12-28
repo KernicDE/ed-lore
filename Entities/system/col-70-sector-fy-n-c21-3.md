@@ -8,8 +8,11 @@ mention_count: 1
 related_entities:
 - canonn-interstellar-research-group
 - merope
-bio: 'Col 70 Sector FY-N C21-3 is a star system in the Elite Dangerous universe, significant
-  from 3302-09-02 to 3302-09-02. Associated with Canonn Interstellar Research Group. '
+bio: 'Col 70 Sector FY-N C21-3 is a star system in the Elite Dangerous universe, significant from 3302-09-02
+  to 3302-09-02. Associated with Canonn Interstellar Research Group. '
+bio_de: Col 70 Sector FY-N C21-3 ist ein Sternsystem im Universum von Elite Dangerous, das von 3302-09-02
+  bis 3302-09-02 von Bedeutung war. Verbindungen bestehen zu Canonn Interstellar Research Group.
+
 ---
 
 

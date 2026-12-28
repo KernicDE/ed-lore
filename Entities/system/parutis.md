@@ -24,12 +24,16 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/3994/name/Parutis
 inara_url: https://inara.cz/elite/starsystem/?search=Parutis
-bio: Parutis is a star system in the Elite Dangerous universe, significant from 3303-02-23
-  to 3306-11-26. Associated with Buckyball Racing Club. The Buckyball Racing Club
-  announces its first full-length race of 3303, Tunnel Vision, requiring competitors
-  to navigate tunnels at scientific and military installations between Malaikudi and
-  Parutis.
+bio: Parutis is a star system in the Elite Dangerous universe, significant from 3303-02-23 to 3306-11-26.
+  Associated with Buckyball Racing Club. The Buckyball Racing Club announces its first full-length race
+  of 3303, Tunnel Vision, requiring competitors to navigate tunnels at scientific and military installations
+  between Malaikudi and Parutis.
 reserve: Low
+bio_de: Parutis ist ein Sternensystem im Universum von Elite Dangerous und von Bedeutung vom 3303-02-23
+  bis 3306-11-26. Assoziiert mit dem Buckyball Racing Club. Der Buckyball Racing Club kündigt sein erstes
+  vollständiges Rennen des Jahres 3303 an, Tunnel Vision, bei dem die Teilnehmer Tunnel in wissenschaftlichen
+  und militärischen Anlagen zwischen Malaikudi und Parutis passieren müssen.
+
 ---
 
 <!-- AUTO-GENERATED -->

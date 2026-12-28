@@ -11,11 +11,10 @@ related_entities:
 - lugh-defence-force
 - federal-navy
 - lugh-for-equality-party
-bio: Balandin Gateway is a star system in the Elite Dangerous universe, significant
-  from 3301-03-13 to 3301-03-20. Associated with Crimson State Group, Federal Navy.
-  In response, Éamonn Uí Laoghaire offered generous payouts to independent pilots
-  supporting Lugh at Balandin Gateway. The CSG fleet has adopted defensive positions
-  around Balandin Gateway and Knight Dock.
+bio: Balandin Gateway is a star system in the Elite Dangerous universe, significant from 3301-03-13 to
+  3301-03-20. Associated with Crimson State Group, Federal Navy. In response, Éamonn Uí Laoghaire offered
+  generous payouts to independent pilots supporting Lugh at Balandin Gateway. The CSG fleet has adopted
+  defensive positions around Balandin Gateway and Knight Dock.
 system: Lugh
 station_type: Orbital Station
 distance_to_arrival: 52
@@ -25,6 +24,12 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Balandin Gateway ist ein Sternensystem im Universum von Elite Dangerous, das vom 3301-03-13 bis
+  3301-03-20 von Bedeutung war. Assoziiert mit Crimson State Group und Federal Navy. Als Reaktion darauf
+  bot Éamonn Uí Laoghaire unabhängigen Piloten großzügige Belohnungen an, wenn sie Lugh auf Balandin Gateway
+  unterstützten. Die Flotte der CSG hat defensive Stellungen rund um Balandin Gateway und Knight Dock
+  bezogen.
+
 ---
 
 <!-- AUTO-GENERATED -->

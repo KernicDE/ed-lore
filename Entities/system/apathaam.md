@@ -24,11 +24,15 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/1061/name/Apathaam
 inara_url: https://inara.cz/elite/starsystem/?search=Apathaam
-bio: Apathaam is a star system in the Elite Dangerous universe, significant from 3302-03-16
-  to 3302-03-16. Associated with Emperor's Dawn, Imperial Internal Security Service.
-  Damon Clarke, a prominent industrialist with ties to Emperor's Dawn and Princess
-  Aisling Duval's inner circle, was caught by the IISS in Apathaam and brought back
-  to Achenar.
+bio: Apathaam is a star system in the Elite Dangerous universe, significant from 3302-03-16 to 3302-03-16.
+  Associated with Emperor's Dawn, Imperial Internal Security Service. Damon Clarke, a prominent industrialist
+  with ties to Emperor's Dawn and Princess Aisling Duval's inner circle, was caught by the IISS in Apathaam
+  and brought back to Achenar.
+bio_de: Apathaam ist ein Sternsystem im Universum von Elite Dangerous, das vom 16.03.3302 bis zum 16.03.3302
+  von Bedeutung war. Es ist mit Emperor’s Dawn und dem Imperial Internal Security Service verbunden. Damon
+  Clarke, ein bedeutender Industrieller mit Verbindungen zu Emperor’s Dawn und zum inneren Kreis der Prinzessin
+  Aisling Duval, wurde vom IISS in Apathaam festgenommen und nach Achenar zurückgebracht.
+
 ---
 
 

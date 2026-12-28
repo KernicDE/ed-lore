@@ -24,10 +24,13 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/17262/name/Blatrimpe
 inara_url: https://inara.cz/elite/starsystem/?search=Blatrimpe
-bio: A heavily populated Federation corporate agricultural system with over twenty-seven
-  billion inhabitants, Blatrimpe became a logistics hub for Bonespire Publishing and
-  technology corporations in 3304.
+bio: A heavily populated Federation corporate agricultural system with over twenty-seven billion inhabitants,
+  Blatrimpe became a logistics hub for Bonespire Publishing and technology corporations in 3304.
 reserve: Low
+bio_de: Blatrimpe, ein stark besiedeltes landwirtschaftliches Unternehmenssystem der Föderation mit über
+  27 Milliarden Einwohnern, wurde im Jahr 3304 zu einem Logistikknotenpunkt für Bonespire Publishing und
+  Technologieunternehmen.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/12044/name/Bastes
 inara_url: https://inara.cz/elite/starsystem/?search=Bastes
-bio: Bastes is a star system in the Elite Dangerous universe, significant from 3301-07-23
-  to 3301-08-06. Fresh Cerberus Plague cases caused mass panic at Shepherd Hub in
-  Bastes, Yegorov Station in Maheou Ti, and Roddenberry Gateway in Ochoeng. Despite
-  a cure being found, the Cerberus Plague continues to affect starports in Bastes,
-  Maheou Ti, Ochoeng, Una, and Santjalan.
+bio: Bastes is a star system in the Elite Dangerous universe, significant from 3301-07-23 to 3301-08-06.
+  Fresh Cerberus Plague cases caused mass panic at Shepherd Hub in Bastes, Yegorov Station in Maheou Ti,
+  and Roddenberry Gateway in Ochoeng. Despite a cure being found, the Cerberus Plague continues to affect
+  starports in Bastes, Maheou Ti, Ochoeng, Una, and Santjalan.
 reserve: Pristine
+bio_de: Bastes ist ein Sternsystem im Universum von Elite Dangerous, das vom 23.07.3301 bis zum 06.08.3301
+  von Bedeutung war. Neue Fälle der Cerberus-Seuche lösten Massenpanik am Shepherd Hub in Bastes, an der
+  Yegorov Station in Maheou Ti und am Roddenberry Gateway in Ochoeng aus. Obwohl ein Heilmittel gefunden
+  wurde, wirkt sich die Cerberus-Seuche weiterhin auf Sternenhäfen in Bastes, Maheou Ti, Ochoeng, Una
+  und Santjalan aus.
+
 ---
 
 <!-- AUTO-GENERATED -->

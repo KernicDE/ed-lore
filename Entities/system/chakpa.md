@@ -24,8 +24,11 @@ economy: Refinery
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/19281/name/Chakpa
 inara_url: https://inara.cz/elite/starsystem/?search=Chakpa
-bio: 'Chakpa is a star system in the Elite Dangerous universe, significant from 3306-09-21
-  to 3306-10-01. Associated with Pilots Federation. '
+bio: 'Chakpa is a star system in the Elite Dangerous universe, significant from 3306-09-21 to 3306-10-01.
+  Associated with Pilots Federation. '
+bio_de: Chakpa ist ein Sternsystem im Elite-Dangerous-Universum, das vom 21.09.3306 bis zum 01.10.3306
+  von Bedeutung ist. Verknüpft mit der Pilotenföderation.
+
 ---
 
 

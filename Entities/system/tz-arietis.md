@@ -22,11 +22,15 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/12952/name/TZ%20Arietis
 inara_url: https://inara.cz/elite/starsystem/?search=TZ%20Arietis
-bio: TZ Arietis is a star system in the Elite Dangerous universe, significant from
-  3309-01-12 to 3309-01-12. Associated with Azimuth Biotech. Azimuth Biotech unveils
-  its experimental weapons stabiliser at the TZ Arietis Weapon Expo and condemns Admiral
-  Tanner's recent presidential pardon.
+bio: TZ Arietis is a star system in the Elite Dangerous universe, significant from 3309-01-12 to 3309-01-12.
+  Associated with Azimuth Biotech. Azimuth Biotech unveils its experimental weapons stabiliser at the
+  TZ Arietis Weapon Expo and condemns Admiral Tanner's recent presidential pardon.
 reserve: Low
+bio_de: TZ Arietis ist ein Sternensystem im Universum von Elite Dangerous, das vom 3309-01-12 bis zum
+  3309-01-12 Bedeutung erlangte. Es steht in Verbindung mit Azimuth Biotech. Azimuth Biotech stellt auf
+  der TZ Arietis Weapon Expo seinen experimentellen Waffenstabilisator vor und verurteilt die jüngste
+  Präsidentenbegnadigung von Admiral Tanner.
+
 ---
 
 <!-- AUTO-GENERATED -->

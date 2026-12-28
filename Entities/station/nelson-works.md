@@ -12,8 +12,8 @@ related_entities:
 - maia
 - merope
 - dahan
-bio: 'Nelson Works is a star system in the Elite Dangerous universe, significant from
-  3301-12-21 to 3301-12-21. Associated with Canonn Interstellar Research Group. '
+bio: 'Nelson Works is a star system in the Elite Dangerous universe, significant from 3301-12-21 to 3301-12-21.
+  Associated with Canonn Interstellar Research Group. '
 distance_to_arrival: 464
 allegiance: Independent
 government: Corporate
@@ -21,6 +21,9 @@ economy: Industrial
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Nelson Works ist ein Sternensystem im Elite-Dangerous-Universum, das vom 21.12.3301 bis zum 21.12.3301
+  von Bedeutung war. Es ist mit der Canonn Interstellar Research Group verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,8 +24,11 @@ economy: Military
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/25486/name/Pleiades%20Sector%20IH-V%20c2-5
 inara_url: https://inara.cz/elite/starsystem/?search=Pleiades%20Sector%20IH-V%20c2-5
-bio: Pleiades Sector IH-V c2-5 is a star system in the Elite Dangerous universe, significant
-  from 3302-09-22 to 3307-12-21. Associated with Pleiades Resource Enterprise.
+bio: Pleiades Sector IH-V c2-5 is a star system in the Elite Dangerous universe, significant from 3302-09-22
+  to 3307-12-21. Associated with Pleiades Resource Enterprise.
+bio_de: Pleiades Sector IH-V c2-5 ist ein Sternensystem im Elite-Dangerous-Universum, das von 3302-09-22
+  bis 3307-12-21 von Bedeutung war. Im Zusammenhang mit der Pleiades Resource Enterprise stehend.
+
 ---
 
 

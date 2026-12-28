@@ -23,12 +23,16 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/922/name/Andhrimi
 inara_url: https://inara.cz/elite/starsystem/?search=Andhrimi
-bio: Andhrimi is a star system in the Elite Dangerous universe, significant from 3303-03-16
-  to 3303-03-23. Associated with Alectrona Imperial Society, Empire, Federation. The
-  Empire announced plans to construct an outpost in the Andhrimi system. Hundreds
-  of independent pilots supported the operation to build an outpost in the Andhrimi
-  system.
+bio: Andhrimi is a star system in the Elite Dangerous universe, significant from 3303-03-16 to 3303-03-23.
+  Associated with Alectrona Imperial Society, Empire, Federation. The Empire announced plans to construct
+  an outpost in the Andhrimi system. Hundreds of independent pilots supported the operation to build an
+  outpost in the Andhrimi system.
 reserve: Low
+bio_de: Andhrimi ist ein Sternsystem im Elite-Dangerous-Universum und war vom 16.03.3303 bis zum 23.03.3303
+  von Bedeutung. Verbunden mit Alectrona Imperial Society, Imperium, Föderation. Das Imperium kündigte
+  Pläne zur Errichtung eines Außenpostens im Sternsystem Andhrimi an. Hunderte unabhängiger Piloten unterstützten
+  die Operation zum Bau eines Außenpostens im Sternsystem Andhrimi.
+
 ---
 
 <!-- AUTO-GENERATED -->

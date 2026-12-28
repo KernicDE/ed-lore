@@ -24,12 +24,17 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/13250/name/Heike
 inara_url: https://inara.cz/elite/starsystem/?search=Heike
-bio: 'Heike is a system in Elite Dangerous, significant from 3301-07-29 to 3305-09-05.
-  Notable events include: Medical personnel at Hart Station praised 765 independent
-  pilots who delivered medicines to the Bast system.; The Buckyball Racing Club is
-  hosting a tribute race at Hart Station in the Bast system to honour the independent
-  pilots who helped discover and dis...'
+bio: 'Heike is a system in Elite Dangerous, significant from 3301-07-29 to 3305-09-05. Notable events
+  include: Medical personnel at Hart Station praised 765 independent pilots who delivered medicines to
+  the Bast system.; The Buckyball Racing Club is hosting a tribute race at Hart Station in the Bast system
+  to honour the independent pilots who helped discover and dis...'
 reserve: Pristine
+bio_de: 'Heike ist ein System in Elite Dangerous und war vom 3301-07-29 bis zum 3305-09-05 von Bedeutung.
+  Zu den bemerkenswerten Ereignissen gehören: Medizinisches Personal an der Hart Station lobte 765 unabhängige
+  Piloten, die Medikamente in das System Bast geliefert hatten.; Der Buckyball Racing Club veranstaltet
+  an der Hart Station im System Bast ein Gedenkrennen, um die unabhängigen Piloten zu ehren, die zur Entdeckung
+  und zum Dis... beigetragen haben.'
+
 ---
 
 <!-- AUTO-GENERATED -->

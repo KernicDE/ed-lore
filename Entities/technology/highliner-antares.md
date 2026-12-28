@@ -5,11 +5,15 @@ type: technology
 first_seen_date: '3301-05-27'
 last_seen_date: '3302-07-01'
 mention_count: 3
-bio: Highliner Antares is a technology in the Elite Dangerous universe, mentioned
-  from 3301-05-27 to 3302-07-01. Developed or used by Jasmina Halsey, Felicia Winters.
-  She drew parallels to the Highliner Antares disaster of 3251. The Sirius Corporation
-  has unveiled a memorial to the victims of the Highliner Antares, which was destroyed
-  in 3251.
+bio: Highliner Antares is a technology in the Elite Dangerous universe, mentioned from 3301-05-27 to 3302-07-01.
+  Developed or used by Jasmina Halsey, Felicia Winters. She drew parallels to the Highliner Antares disaster
+  of 3251. The Sirius Corporation has unveiled a memorial to the victims of the Highliner Antares, which
+  was destroyed in 3251.
+bio_de: Highliner Antares ist eine Technologie im Elite-Dangerous-Universum, die vom 27.05.3301 bis zum
+  01.07.3302 erwähnt wird. Entwickelt oder verwendet von Jasmina Halsey, Felicia Winters. Sie zog Parallelen
+  zur Katastrophe der Highliner Antares von 3251. Die Sirius Corporation hat ein Denkmal für die Opfer
+  der Highliner Antares enthüllt, die im Jahr 3251 zerstört wurde.
+
 ---
 
 

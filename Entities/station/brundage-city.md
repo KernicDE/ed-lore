@@ -13,9 +13,8 @@ related_entities:
 - ienpalang-corporation
 - zibal
 - ienpalang
-bio: 'Brundage City is a star system in the Elite Dangerous universe, significant
-  from 3304-07-20 to 3304-07-27. Associated with Ienpalang Corporation, Zibal Power
-  Co. '
+bio: 'Brundage City is a star system in the Elite Dangerous universe, significant from 3304-07-20 to 3304-07-27.
+  Associated with Ienpalang Corporation, Zibal Power Co. '
 distance_to_arrival: 625
 allegiance: Independent
 government: Cooperative
@@ -23,6 +22,9 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Brundage City ist ein Sternensystem im Universum von Elite Dangerous und war vom 3304-07-20 bis
+  zum 3304-07-27 von Bedeutung. Verknüpft mit Ienpalang Corporation und Zibal Power Co.
+
 ---
 
 <!-- AUTO-GENERATED -->

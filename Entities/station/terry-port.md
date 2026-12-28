@@ -8,8 +8,8 @@ mention_count: 2
 related_entities:
 - utopia
 - garoku
-bio: 'Terry Port is a starport in the Elite Dangerous universe, significant from 3302-06-16
-  to 3302-06-23. Associated with Utopia. '
+bio: 'Terry Port is a starport in the Elite Dangerous universe, significant from 3302-06-16 to 3302-06-23.
+  Associated with Utopia. '
 system: Garoku
 station_type: Orbital Station
 distance_to_arrival: 99.622237
@@ -19,6 +19,9 @@ economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Terry Port ist ein Sternhafen im Universum von Elite Dangerous, der vom 16.06.3302 bis zum 23.06.3302
+  von Bedeutung war. Er steht in Verbindung mit Utopia.
+
 ---
 
 <!-- AUTO-GENERATED -->

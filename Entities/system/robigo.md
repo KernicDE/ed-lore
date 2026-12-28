@@ -24,11 +24,17 @@ economy: Extraction
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/27302/name/Robigo
 inara_url: https://inara.cz/elite/starsystem/?search=Robigo
-bio: 'Robigo is a system in Elite Dangerous, significant from 3301-10-15 to 3302-05-20.
-  Notable events include: The technological plague continues to affect starports across
-  inhabited space.; Several starports previously closed due to Unknown Artefact-related
-  interference have been restored through the application of meta-alloys.'
+bio: 'Robigo is a system in Elite Dangerous, significant from 3301-10-15 to 3302-05-20. Notable events
+  include: The technological plague continues to affect starports across inhabited space.; Several starports
+  previously closed due to Unknown Artefact-related interference have been restored through the application
+  of meta-alloys.'
 reserve: Pristine
+bio_de: 'Robigo ist ein System in Elite Dangerous, das vom 3301-10-15 bis zum 3302-05-20 von Bedeutung
+  war. Zu den bemerkenswerten Ereignissen gehören: Die technologische Seuche beeinträchtigt weiterhin
+  Sternenhäfen im besiedelten Raum. Mehrere Sternenhäfen, die zuvor wegen Störungen im Zusammenhang mit
+  Unbekannten Artefakten geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wieder
+  in Betrieb genommen.'
+
 ---
 
 <!-- AUTO-GENERATED -->

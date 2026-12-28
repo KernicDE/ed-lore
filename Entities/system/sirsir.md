@@ -24,11 +24,16 @@ economy: Military
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/2067/name/Sirsir
 inara_url: https://inara.cz/elite/starsystem/?search=Sirsir
-bio: Sirsir is a star system in the Elite Dangerous universe, significant from 3305-01-03
-  to 3305-01-10. Associated with Federal Navy, League of Zearla, Imperial Navy. The
-  League of Zearla and Sirsir Co run parallel military supply campaigns for the Federal
-  and Imperial navies respectively, delivering battle weapons, armour and supplies.
+bio: Sirsir is a star system in the Elite Dangerous universe, significant from 3305-01-03 to 3305-01-10.
+  Associated with Federal Navy, League of Zearla, Imperial Navy. The League of Zearla and Sirsir Co run
+  parallel military supply campaigns for the Federal and Imperial navies respectively, delivering battle
+  weapons, armour and supplies.
 reserve: Common
+bio_de: Sirsir ist ein Sternensystem im Elite-Dangerous-Universum, das vom 03.01.3305 bis zum 10.01.3305
+  von Bedeutung war. Assoziiert mit Federal Navy, League of Zearla und Imperial Navy. Die League of Zearla
+  und Sirsir Co führen parallel militärische Versorgungskampagnen für die Föderations- bzw. Imperiale
+  Marine durch und liefern Kampfwaffen, Panzerung und Vorräte.
+
 ---
 
 <!-- AUTO-GENERATED -->

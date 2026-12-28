@@ -24,11 +24,14 @@ economy: Military
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/13728917/name/Randgnid
 inara_url: https://inara.cz/elite/starsystem/?search=Randgnid
-bio: Randgnid is a star system in the Elite Dangerous universe, significant from 3304-08-17
-  to 3304-08-26. Associated with Colonia Council, Colonia Research Division. The Colonia
-  Research Division asks pilots to deliver mined resources to Templar Barracks in
-  the Randgnid system.
+bio: Randgnid is a star system in the Elite Dangerous universe, significant from 3304-08-17 to 3304-08-26.
+  Associated with Colonia Council, Colonia Research Division. The Colonia Research Division asks pilots
+  to deliver mined resources to Templar Barracks in the Randgnid system.
 reserve: Pristine
+bio_de: Randgnid ist ein Sternensystem im Universum von Elite Dangerous, das vom 17.08.3304 bis zum 26.08.3304
+  von Bedeutung war. Es ist mit dem Colonia Council und der Colonia Research Division verbunden. Die Colonia
+  Research Division bittet Piloten, abgebaute Ressourcen zu Templar Barracks im System Randgnid zu liefern.
+
 ---
 
 <!-- AUTO-GENERATED -->

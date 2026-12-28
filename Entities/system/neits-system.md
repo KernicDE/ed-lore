@@ -23,11 +23,16 @@ security: Medium
 economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system?search=Neits
-bio: Neits system is a star system in the Elite Dangerous universe, significant from
-  3302-05-19 to 3302-05-26. Associated with GR 316 Silver Universal Group, Neits Jet
-  Life Ltd. The Neits system erupts into conflict as Federation-aligned Neits Jet
-  Life Ltd clashes with Imperial GR 316 Silver Universal Group. The strategically
+bio: Neits system is a star system in the Elite Dangerous universe, significant from 3302-05-19 to 3302-05-26.
+  Associated with GR 316 Silver Universal Group, Neits Jet Life Ltd. The Neits system erupts into conflict
+  as Federation-aligned Neits Jet Life Ltd clashes with Imperial GR 316 Silver Universal Group. The strategically
   positioned system has long resisted both superpowers' influence.
+bio_de: Das Sternsystem Neits ist ein Sternsystem im Elite-Dangerous-Universum und war vom 19.05.3302
+  bis zum 26.05.3302 von Bedeutung. Es ist mit GR 316 Silver Universal Group und Neits Jet Life Ltd verbunden.
+  Im Sternsystem Neits bricht ein Konflikt aus, da das der Föderation verbundene Unternehmen Neits Jet
+  Life Ltd mit der imperialen GR 316 Silver Universal Group zusammenstößt. Das strategisch günstig gelegene
+  System hat dem Einfluss beider Supermächte lange Widerstand geleistet.
+
 ---
 
 The Neits system occupies a strategically significant position near the boundaries between Federal and Imperial territories, a location that has long made it resistant to exclusive control by either superpower. Home to approximately 460,000 inhabitants, the system features Watson Settlement among its installations and maintains connections to broader cooperative movements including the New Galactic Cooperative of Worlds. Its geopolitical positioning has consistently placed it at the centre of superpower competition for influence.

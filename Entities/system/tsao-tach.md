@@ -24,10 +24,15 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/6816/name/Ts%27ao%20Tach
 inara_url: https://inara.cz/elite/starsystem/?search=Ts%27ao%20Tach
-bio: Ts'ao Tach is a Federal corporate system with a refinery economy, controlled
-  by the Silver Legal Group. In June 3307 it became the decisive battleground where
-  Core Dynamics and its ally defeated Jupiter Division, ending the corporatist breakaway
-  faction's bid to replace Federal democracy with corporate rule.
+bio: Ts'ao Tach is a Federal corporate system with a refinery economy, controlled by the Silver Legal
+  Group. In June 3307 it became the decisive battleground where Core Dynamics and its ally defeated Jupiter
+  Division, ending the corporatist breakaway faction's bid to replace Federal democracy with corporate
+  rule.
+bio_de: Ts'ao Tach ist ein föderales Unternehmenssystem mit einer Raffineriewirtschaft, das von Silver
+  Legal Group kontrolliert wird. Im Juni 3307 wurde es zum entscheidenden Schlachtfeld, auf dem Core Dynamics
+  und sein Verbündeter Jupiter Division besiegten und damit den Versuch der separatistischen korporatistischen
+  Fraktion beendeten, die föderale Demokratie durch eine Unternehmensherrschaft zu ersetzen.
+
 ---
 
 

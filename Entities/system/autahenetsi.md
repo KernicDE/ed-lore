@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/6260/name/Autahenetsi
 inara_url: https://inara.cz/elite/starsystem/?search=Autahenetsi
-bio: Autahenetsi is a star system in the Elite Dangerous universe, significant from
-  3301-05-24 to 3301-06-11. Associated with Federal Ceti Sector Security Services.
-  President Hudson responded by sending Republican supporters to permanently establish
-  themselves in Autahenetsi as a deterrent.
+bio: Autahenetsi is a star system in the Elite Dangerous universe, significant from 3301-05-24 to 3301-06-11.
+  Associated with Federal Ceti Sector Security Services. President Hudson responded by sending Republican
+  supporters to permanently establish themselves in Autahenetsi as a deterrent.
+bio_de: 'Autahenetsi ist ein Sternensystem im Universum von Elite Dangerous und war vom 3301-05-24 bis
+  zum 3301-06-11 von Bedeutung. Verbundene Organisationen: Federal Ceti Sector Security Services. Präsident
+  Hudson reagierte, indem er republikanische Unterstützer nach Autahenetsi entsandte, damit sich diese
+  dort dauerhaft niederlassen und abschrecken.'
+
 ---
 
 

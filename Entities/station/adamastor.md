@@ -13,8 +13,11 @@ related_entities:
 - azimuth-biochemicals
 - imperial-navy
 - salvation
-bio: 'Adamastor is a star system in the Elite Dangerous universe, significant from
-  3308-02-07 to 3308-02-07. Associated with Alliance, Imperial Navy, Aegis. '
+bio: 'Adamastor is a star system in the Elite Dangerous universe, significant from 3308-02-07 to 3308-02-07.
+  Associated with Alliance, Imperial Navy, Aegis. '
+bio_de: Adamastor ist ein Sternensystem im Universum von Elite Dangerous, das am 3308-02-07 von Bedeutung
+  war. Es ist mit Allianz, Imperial Navy und Aegis assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

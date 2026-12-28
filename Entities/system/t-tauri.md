@@ -24,12 +24,17 @@ economy: Extraction
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/31528/name/T%20Tauri
 inara_url: https://inara.cz/elite/starsystem/?search=T%20Tauri
-bio: 'T Tauri is a system in Elite Dangerous, significant from 3307-05-07 to 3309-01-30.
-  Associated with Azimuth Biotech, Salvation, Taurus Mining Ventures. Notable events
-  include: The mysterious figure ''Salvation'' sends a message to pilots who discovered
-  the Hesperus, authorising Taurus Mining Ventures to pay for logs and pro...; Pilots
-  report new contact from ''Salvation'' near the Hesperus and Adamastor.'
+bio: 'T Tauri is a system in Elite Dangerous, significant from 3307-05-07 to 3309-01-30. Associated with
+  Azimuth Biotech, Salvation, Taurus Mining Ventures. Notable events include: The mysterious figure ''Salvation''
+  sends a message to pilots who discovered the Hesperus, authorising Taurus Mining Ventures to pay for
+  logs and pro...; Pilots report new contact from ''Salvation'' near the Hesperus and Adamastor.'
 reserve: Pristine
+bio_de: 'T Tauri ist ein System in Elite Dangerous, das vom 07.05.3307 bis zum 30.01.3309 von Bedeutung
+  war. Im Zusammenhang mit Azimuth Biotech, Salvation und Taurus Mining Ventures. Zu den nennenswerten
+  Ereignissen gehören: Die geheimnisvolle Gestalt ‚Salvation‘ schickt eine Nachricht an die Piloten, die
+  die Hesperus entdeckt haben, und ermächtigt Taurus Mining Ventures, für Protokolle und pro... zu zahlen;
+  Piloten melden neuen Kontakt mit ‚Salvation‘ in der Nähe der Hesperus und der Adamastor.'
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -5,9 +5,11 @@ type: person
 first_seen_date: '3301-08-21'
 last_seen_date: '3302-03-15'
 mention_count: 5
-bio: Susan Monroe is a Federal Security Service agent who served on Vice President
-  Nigel Smeaton's protection detail and cooperated with journalist Elaine Boyd's investigation
-  into his death.
+bio: Susan Monroe is a Federal Security Service agent who served on Vice President Nigel Smeaton's protection
+  detail and cooperated with journalist Elaine Boyd's investigation into his death.
+bio_de: Susan Monroe ist eine Agentin des Federal Security Service, die im Sicherheitsteam von Vizepräsident
+  Nigel Smeaton diente und bei den Ermittlungen der Journalistin Elaine Boyd zu seinem Tod mitarbeitete.
+
 ---
 
 # Susan Monroe

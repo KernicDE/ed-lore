@@ -24,11 +24,15 @@ economy: Extraction
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/13875/name/Kagutsuchi
 inara_url: https://inara.cz/elite/starsystem/?search=Kagutsuchi
-bio: Kagutsuchi is a star system in the Elite Dangerous universe, significant from
-  3304-10-11 to 3304-10-20. Associated with Close Encounters Corps, Rackham Capital
-  Investments. An open order for muon imagers is placed, with deliveries to Crown
-  Prospect in the Kagutsuchi system.
+bio: Kagutsuchi is a star system in the Elite Dangerous universe, significant from 3304-10-11 to 3304-10-20.
+  Associated with Close Encounters Corps, Rackham Capital Investments. An open order for muon imagers
+  is placed, with deliveries to Crown Prospect in the Kagutsuchi system.
 reserve: Major
+bio_de: Kagutsuchi ist ein Sternensystem im Universum von Elite Dangerous und war vom 3304-10-11 bis zum
+  3304-10-20 von Bedeutung. Es ist mit Close Encounters Corps und Rackham Capital Investments verbunden.
+  Es wird eine offene Bestellung über Myon-Abbildungsgeräte aufgegeben, die an Crown Prospect im System
+  Kagutsuchi geliefert werden sollen.
+
 ---
 
 <!-- AUTO-GENERATED -->

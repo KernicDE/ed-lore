@@ -5,10 +5,14 @@ type: technology
 first_seen_date: '3301-07-24'
 last_seen_date: '3309-05-18'
 mention_count: 5
-bio: The Imperial Clipper is a prestigious vessel manufactured by Gutamaya for the Empire.
-  It is available only to pilots who have achieved the rank of Baron or higher in the Imperial
-  Navy. Known for its elegant design and impressive speed, the Clipper is a symbol of Imperial
-  luxury and status.
+bio: The Imperial Clipper is a prestigious vessel manufactured by Gutamaya for the Empire. It is available
+  only to pilots who have achieved the rank of Baron or higher in the Imperial Navy. Known for its elegant
+  design and impressive speed, the Clipper is a symbol of Imperial luxury and status.
+bio_de: Die Imperial Clipper ist ein prestigeträchtiges Schiff, das von Gutamaya für das Imperium gebaut
+  wird. Sie steht nur Piloten zur Verfügung, die den Rang eines Barons oder höher in der Imperial Navy
+  erreicht haben. Bekannt für ihr elegantes Design und ihre beeindruckende Geschwindigkeit, gilt die Clipper
+  als Symbol imperialen Luxus und Status.
+
 ---
 
 

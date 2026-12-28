@@ -5,11 +5,16 @@ type: technology
 first_seen_date: '3307-04-08'
 last_seen_date: '3307-04-20'
 mention_count: 3
-bio: Steel Majesty megaship is a technology in the Elite Dangerous universe, mentioned
-  from 3307-04-08 to 3307-04-20. Developed or used by Neo-Marlinist Order of Mudhrid,
-  Arastin Delacroix, NMLA. Landgrave Delacroix evades capture and flees aboard the
-  Steel Majesty. Survivors of the defeated Neo-Marlinist Order of Mudhrid arrive in
-  the Marlinist Colonies aboard the Steel Majesty, requesting asylum.
+bio: Steel Majesty megaship is a technology in the Elite Dangerous universe, mentioned from 3307-04-08
+  to 3307-04-20. Developed or used by Neo-Marlinist Order of Mudhrid, Arastin Delacroix, NMLA. Landgrave
+  Delacroix evades capture and flees aboard the Steel Majesty. Survivors of the defeated Neo-Marlinist
+  Order of Mudhrid arrive in the Marlinist Colonies aboard the Steel Majesty, requesting asylum.
+bio_de: Die Megaschiff Steel Majesty ist eine Technologie im Universum von Elite Dangerous, die vom 3307-04-08
+  bis zum 3307-04-20 erwähnt wurde. Entwickelt oder verwendet von Neo-Marlinist Order of Mudhrid, Arastin
+  Delacroix und NMLA. Landgraf Delacroix entgeht seiner Festnahme und flieht an Bord der Steel Majesty.
+  Überlebende des besiegten Neo-Marlinist Order of Mudhrid treffen mit der Steel Majesty in den Marlinist
+  Colonies ein und bitten um Asyl.
+
 ---
 
 

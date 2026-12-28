@@ -11,12 +11,11 @@ related_entities:
 - leoniceno-orbital-medical-staff
 - daurtu-jet-comms-plc
 - federal-government
-bio: 'Leoniceno Orbital is a starport in Elite Dangerous, significant from 3301-05-27
-  to 3302-05-21. Associated with Azaleach Partnership, Leoniceno Orbital medical staff.
-  Notable events include: Three ships from Starship One''s Guardian Wing made contact
-  with Navy HQ but could not explain the disappearance.; President Zachary Hudson
-  announces that the search for Starship One survivors received an overwhelmingly
-  positive response.'
+bio: 'Leoniceno Orbital is a starport in Elite Dangerous, significant from 3301-05-27 to 3302-05-21. Associated
+  with Azaleach Partnership, Leoniceno Orbital medical staff. Notable events include: Three ships from
+  Starship One''s Guardian Wing made contact with Navy HQ but could not explain the disappearance.; President
+  Zachary Hudson announces that the search for Starship One survivors received an overwhelmingly positive
+  response.'
 system: Azaleach
 station_type: Orbital Station
 distance_to_arrival: 19069.451407
@@ -26,6 +25,12 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Leoniceno Orbital ist ein Sternenhafen in Elite Dangerous und war vom 27.05.3301 bis zum 21.05.3302
+  bedeutsam. Assoziiert mit Azaleach Partnership, Leoniceno Orbital medical staff. Zu den bemerkenswerten
+  Ereignissen gehören: Drei Schiffe aus der Guardian Wing von Starship One hatten Kontakt mit dem Marinehauptquartier,
+  konnten jedoch das Verschwinden nicht erklären. Präsident Zachary Hudson gibt bekannt, dass die Suche
+  nach Überlebenden von Starship One überwältigend positive Resonanz erhalten habe.'
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/9463/name/Herthe
 inara_url: https://inara.cz/elite/starsystem/?search=Herthe
-bio: 'Herthe is a star system in the Elite Dangerous universe, significant from 3302-06-09
-  to 3302-06-16. Associated with Crom Silver Boys. '
+bio: 'Herthe is a star system in the Elite Dangerous universe, significant from 3302-06-09 to 3302-06-16.
+  Associated with Crom Silver Boys. '
+bio_de: Herthe ist ein Sternensystem im Universum von Elite Dangerous und war vom 3302-06-09 bis zum 3302-06-16
+  von Bedeutung. Es wird in Verbindung mit Crom Silver Boys gebracht.
+
 ---
 
 

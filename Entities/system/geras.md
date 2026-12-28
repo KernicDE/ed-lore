@@ -18,10 +18,13 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/18263/name/Geras
 inara_url: https://inara.cz/elite/starsystem/?search=Geras
-bio: Geras is a Federal agricultural system known for Gerasian Gueuze Beer, a popular
-  beverage exported throughout the Federation. The system has been involved in various
-  trade initiatives and corporate activities.
+bio: Geras is a Federal agricultural system known for Gerasian Gueuze Beer, a popular beverage exported
+  throughout the Federation. The system has been involved in various trade initiatives and corporate activities.
 reserve: Common
+bio_de: Geras ist ein föderales Agrarsystem, das für Gerasian Gueuze Beer bekannt ist, ein beliebtes Getränk,
+  das in die gesamte Föderation exportiert wird. Das System war in verschiedene Handelsinitiativen und
+  Unternehmensaktivitäten eingebunden.
+
 ---
 
 # Geras

@@ -9,8 +9,11 @@ related_entities:
 - sol
 - scutum-centaurus-arm
 - styx
-bio: 'Centaurus Reach is a star system in the Elite Dangerous universe, significant
-  from 3302-10-21 to 3302-10-21. '
+bio: 'Centaurus Reach is a star system in the Elite Dangerous universe, significant from 3302-10-21 to
+  3302-10-21. '
+bio_de: Centaurus Reach ist ein Sternsystem im Elite-Dangerous-Universum, das vom 21.10.3302 bis zum 21.10.3302
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

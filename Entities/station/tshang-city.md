@@ -11,11 +11,10 @@ related_entities:
 - 160-soar
 - california-nebula
 - california-sector-ba-a-e6
-bio: Tshang City is a starport in the Furuhjelm III-674 system that served as the
-  logistics hub for Alliance efforts to establish a scientific outpost in the California
-  Nebula. In late 3302 the port received construction materials delivered by independent
-  pilots supporting 160 SOAR's campaign to build a research station on California
-  Sector BA-A E6 4.
+bio: Tshang City is a starport in the Furuhjelm III-674 system that served as the logistics hub for Alliance
+  efforts to establish a scientific outpost in the California Nebula. In late 3302 the port received construction
+  materials delivered by independent pilots supporting 160 SOAR's campaign to build a research station
+  on California Sector BA-A E6 4.
 system: Furuhjelm III-674
 station_type: Planetary Port
 distance_to_arrival: 49
@@ -26,6 +25,11 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Tshang City ist ein Sternenhafen im System Furuhjelm III-674, der als Logistikzentrum für die
+  Bemühungen der Allianz diente, einen wissenschaftlichen Außenposten im California-Nebel zu errichten.
+  Ende 3302 erhielt der Hafen Baumaterialien, die von unabhängigen Piloten geliefert wurden, die die Kampagne
+  von 160 SOAR zum Bau einer Forschungsstation auf California Sector BA-A E6 4 unterstützten.
+
 ---
 
 <!-- AUTO-GENERATED -->

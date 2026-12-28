@@ -9,10 +9,9 @@ related_entities:
 - morai-nobles
 - morai
 - empire
-bio: van de Hulst Vision is a star system in the Elite Dangerous universe, significant
-  from 3302-08-25 to 3302-09-01. Associated with Morai Nobles, Empire. Pilots are
-  asked to deliver autofabricators, tantalum, and superconductors to van de Hulst
-  Vision in the Morai system.
+bio: van de Hulst Vision is a star system in the Elite Dangerous universe, significant from 3302-08-25
+  to 3302-09-01. Associated with Morai Nobles, Empire. Pilots are asked to deliver autofabricators, tantalum,
+  and superconductors to van de Hulst Vision in the Morai system.
 system: Morai
 station_type: Orbital Station
 distance_to_arrival: 1909.803754
@@ -22,6 +21,10 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: van de Hulst Vision ist ein Sternsystem im Universum von Elite Dangerous und war vom 25.08.3302
+  bis zum 01.09.3302 von Bedeutung. In Verbindung mit den Morai Nobles und dem Imperium. Piloten werden
+  gebeten, Autofabrizierer, Tantal und Supraleiter nach van de Hulst Vision im System Morai zu liefern.
+
 ---
 
 <!-- AUTO-GENERATED -->

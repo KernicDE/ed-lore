@@ -13,9 +13,9 @@ related_entities:
 - 20-ophiuchi
 - thiel-port
 - crown-terminal
-bio: Macquorn Rankine Port is a starport in the Elite Dangerous universe, significant
-  from 3301-07-22 to 3301-07-22. The Cerberus Plague has forced shutdown of key station
-  services across multiple starports in Dajoar, Eleu, and 20 Ophiuchi.
+bio: Macquorn Rankine Port is a starport in the Elite Dangerous universe, significant from 3301-07-22
+  to 3301-07-22. The Cerberus Plague has forced shutdown of key station services across multiple starports
+  in Dajoar, Eleu, and 20 Ophiuchi.
 distance_to_arrival: 1308
 allegiance: Independent
 government: Cooperative
@@ -23,6 +23,10 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Macquorn Rankine Port ist ein Sternenhafen im Universum von Elite Dangerous, der vom 3301-07-22
+  bis zum 3301-07-22 von Bedeutung war. Die Cerberus-Seuche hat zur Stilllegung wichtiger Stationsdienste
+  an mehreren Sternenhäfen in Dajoar, Eleu und 20 Ophiuchi gezwungen.
+
 ---
 
 <!-- AUTO-GENERATED -->

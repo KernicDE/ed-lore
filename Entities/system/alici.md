@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/19728/name/Alici
 inara_url: https://inara.cz/elite/starsystem/?search=Alici
-bio: 'Alici is a star system in the Elite Dangerous universe, significant from 3307-07-23
-  to 3307-07-23. Associated with Vox Galactica, Kumo Crew. '
+bio: 'Alici is a star system in the Elite Dangerous universe, significant from 3307-07-23 to 3307-07-23.
+  Associated with Vox Galactica, Kumo Crew. '
+bio_de: Alici ist ein Sternensystem im Universum von Elite Dangerous, das vom 23.07.3307 bis zum 23.07.3307
+  von Bedeutung ist. Assoziiert mit Vox Galactica und der Kumo Crew.
+
 ---
 
 

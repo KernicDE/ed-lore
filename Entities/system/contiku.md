@@ -21,10 +21,13 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/13803/name/Contiku
 inara_url: https://inara.cz/elite/starsystem/?search=Contiku
-bio: Contiku is a star system in the Elite Dangerous universe, significant from 3301-08-22
-  to 3301-08-22. Associated with Kumo Crew, Interstellar Press. The campaign successfully
-  pushed Contiku into turmoil.
+bio: Contiku is a star system in the Elite Dangerous universe, significant from 3301-08-22 to 3301-08-22.
+  Associated with Kumo Crew, Interstellar Press. The campaign successfully pushed Contiku into turmoil.
 reserve: Major
+bio_de: Contiku ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-08-22 bis 3301-08-22
+  von Bedeutung war. Verbindungen bestehen zu Kumo Crew und Interstellar Press. Die Kampagne trieb Contiku
+  erfolgreich ins Chaos.
+
 ---
 
 <!-- AUTO-GENERATED -->

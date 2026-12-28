@@ -21,11 +21,16 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/6850/name/Secoya
 inara_url: https://inara.cz/elite/starsystem/?search=Secoya
-bio: Secoya is a star system in the Elite Dangerous universe, significant from 3303-08-18
-  to 3303-08-25. Associated with Secoya Emperor's Grace. Secoya Emperor's Grace announces
-  it will host the Sigma Summit, a three-day conference for powerful Imperial figures
-  in the Secoya system. Secoya Emperor's Grace announces the successful conclusion
-  of its luxury goods appeal for the Sigma Summit in the Secoya system.
+bio: Secoya is a star system in the Elite Dangerous universe, significant from 3303-08-18 to 3303-08-25.
+  Associated with Secoya Emperor's Grace. Secoya Emperor's Grace announces it will host the Sigma Summit,
+  a three-day conference for powerful Imperial figures in the Secoya system. Secoya Emperor's Grace announces
+  the successful conclusion of its luxury goods appeal for the Sigma Summit in the Secoya system.
+bio_de: Secoya ist ein Sternsystem im Universum von Elite Dangerous, das vom 3303-08-18 bis 3303-08-25
+  von Bedeutung war. Assoziiert mit Secoya Emperor's Grace. Secoya Emperor's Grace kündigt an, den Sigma-Gipfel
+  auszurichten, eine dreitägige Konferenz für einflussreiche Personen des Imperiums im System Secoya.
+  Secoya Emperor's Grace kündigt den erfolgreichen Abschluss seiner Aufforderung zur Bereitstellung von
+  Luxusgütern für den Sigma-Gipfel im System Secoya an.
+
 ---
 
 

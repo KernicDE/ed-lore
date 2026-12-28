@@ -21,12 +21,17 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/15601/name/Kamici
 inara_url: https://inara.cz/elite/starsystem/?search=Kamici
-bio: Kamici is a star system in the Elite Dangerous universe, significant from 3304-08-17
-  to 3304-08-24. Associated with Kamici Incorporated. Authorities in the Kamici system
-  report a rise in criminals attacking pilots and disrupting trade. Kamici Incorporated
-  places a kill order on wanted ships and promises rewards for bounty vouchers delivered
-  to Gaiman Port.
+bio: Kamici is a star system in the Elite Dangerous universe, significant from 3304-08-17 to 3304-08-24.
+  Associated with Kamici Incorporated. Authorities in the Kamici system report a rise in criminals attacking
+  pilots and disrupting trade. Kamici Incorporated places a kill order on wanted ships and promises rewards
+  for bounty vouchers delivered to Gaiman Port.
 reserve: Common
+bio_de: Kamici ist ein Sternensystem im Universum von Elite Dangerous und war vom 3304-08-17 bis zum 3304-08-24
+  von Bedeutung. Es ist mit Kamici Incorporated verbunden. Die Behörden im System Kamici melden einen
+  Anstieg von Verbrechen, bei denen Piloten angegriffen und der Handel gestört wird. Kamici Incorporated
+  verhängt einen Tötungsbefehl gegen gesuchte Schiffe und verspricht Belohnungen für Kopfgeldscheine,
+  die an den Gaiman Port geliefert werden.
+
 ---
 
 <!-- AUTO-GENERATED -->

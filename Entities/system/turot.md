@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/2132/name/Turot
 inara_url: https://inara.cz/elite/starsystem/?search=Turot
-bio: 'Turot is a star system in the Elite Dangerous universe, significant from 3302-07-18
-  to 3302-07-18. Associated with Buckyball Racing Club, Ex Luna Scientia. '
+bio: 'Turot is a star system in the Elite Dangerous universe, significant from 3302-07-18 to 3302-07-18.
+  Associated with Buckyball Racing Club, Ex Luna Scientia. '
+bio_de: Turot ist ein Sternensystem im Universum von Elite Dangerous, das vom 18.07.3302 bis zum 18.07.3302
+  von Bedeutung war. In Verbindung gebracht wird es mit Buckyball Racing Club und Ex Luna Scientia.
+
 ---
 
 

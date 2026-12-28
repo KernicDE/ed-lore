@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/5113/name/Blido%20Piru
 inara_url: https://inara.cz/elite/starsystem/?search=Blido%20Piru
-bio: 'Blido Piru is a star system in the Elite Dangerous universe, significant from
-  3304-04-20 to 3304-04-29. Associated with Angeli Imperial Enterprises. '
+bio: 'Blido Piru is a star system in the Elite Dangerous universe, significant from 3304-04-20 to 3304-04-29.
+  Associated with Angeli Imperial Enterprises. '
+bio_de: Blido Piru ist ein Sternensystem im Elite-Dangerous-Universum, das vom 3304-04-20 bis zum 3304-04-29
+  von Bedeutung war. Es steht in Verbindung mit Angeli Imperial Enterprises.
+
 ---
 
 

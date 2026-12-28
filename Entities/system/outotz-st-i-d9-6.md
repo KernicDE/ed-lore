@@ -17,15 +17,19 @@ coords:
   z: -1514.9375
 edsm_url: https://www.edsm.net/en/system/id/4351697/name/Outotz%20ST-I%20d9-6
 inara_url: https://inara.cz/elite/starsystem/?search=Outotz%20ST-I%20d9-6
-bio: Outotz ST-I d9-6 is a star system in the Elite Dangerous universe, significant
-  from 3304-09-07 to 3304-09-09. Associated with Canonn Interstellar Research Group.
-  The Gnosis is adrift near the eighth planet of the Outotz ST-I d9-6 system, beginning
-  repairs under threat of return.
+bio: Outotz ST-I d9-6 is a star system in the Elite Dangerous universe, significant from 3304-09-07 to
+  3304-09-09. Associated with Canonn Interstellar Research Group. The Gnosis is adrift near the eighth
+  planet of the Outotz ST-I d9-6 system, beginning repairs under threat of return.
 allegiance: Independent
 government: None
 population: 0
 security: Anarchy
 economy: None
+bio_de: Outotz ST-I d9-6 ist ein Sternensystem im Universum von Elite Dangerous, das vom 3304-09-07 bis
+  zum 3304-09-09 Bedeutung erlangte. Es wird mit der Canonn Interstellar Research Group in Verbindung
+  gebracht. Die Gnosis treibt in der Nähe des achten Planeten des Sternensystems Outotz ST-I d9-6 herum
+  und beginnt mit Reparaturen unter der Androhung einer Rückkehr.
+
 ---
 
 

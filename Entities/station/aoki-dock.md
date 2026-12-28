@@ -13,10 +13,9 @@ related_entities:
 - conservatives-of-bv-phoenicis
 - eotienses-silver-universal-plc
 - eotienses
-bio: Aoki Dock is a starport in the Elite Dangerous universe, significant from 3301-04-20
-  to 3301-04-20. Associated with Friends of Kui Hsien, Conservatives of BV Phoenicis,
-  Future of LTT 911 Party. Imperial mercenaries can sign up for reclamation duty aboard
-  Aoki Dock in BV Phoenicis.
+bio: Aoki Dock is a starport in the Elite Dangerous universe, significant from 3301-04-20 to 3301-04-20.
+  Associated with Friends of Kui Hsien, Conservatives of BV Phoenicis, Future of LTT 911 Party. Imperial
+  mercenaries can sign up for reclamation duty aboard Aoki Dock in BV Phoenicis.
 distance_to_arrival: 1132
 allegiance: Independent
 government: Corporate
@@ -25,6 +24,11 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Aoki Dock ist ein Sternenhafen im Universum von Elite Dangerous und war vom 20.04.3301 bis zum
+  20.04.3301 von Bedeutung. Assoziiert mit Friends of Kui Hsien, Conservatives of BV Phoenicis und Future
+  of LTT 911 Party. Imperiale Söldner können sich an Bord von Aoki Dock in BV Phoenicis für den Rückeroberungsdienst
+  anmelden.
+
 ---
 
 <!-- AUTO-GENERATED -->

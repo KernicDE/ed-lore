@@ -11,8 +11,8 @@ related_entities:
 - emperors-grace
 - alliance
 - inra
-bio: An orbital station in the Didiomanja system, Leydenfrost Dock served as the logistics
-  hub for a grand Imperial celebration in July 3304.
+bio: An orbital station in the Didiomanja system, Leydenfrost Dock served as the logistics hub for a grand
+  Imperial celebration in July 3304.
 system: Didiomanja
 station_type: Orbital Station
 distance_to_arrival: 442.976148
@@ -22,6 +22,9 @@ economy: Terraforming
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Leydenfrost Dock, eine Orbitstation im System Didiomanja, diente im Juli 3304 als Logistikknotenpunkt
+  für eine große imperiale Feierlichkeit.
+
 ---
 
 <!-- AUTO-GENERATED -->

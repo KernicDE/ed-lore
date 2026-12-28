@@ -10,8 +10,8 @@ station_type: Starport
 related_entities:
 - dijkstra
 - sol
-bio: 'Allen Platform is a star system in the Elite Dangerous universe, significant
-  from 3302-06-18 to 3302-06-18. '
+bio: 'Allen Platform is a star system in the Elite Dangerous universe, significant from 3302-06-18 to
+  3302-06-18. '
 distance_to_arrival: 271.657658
 allegiance: Independent
 government: Cooperative
@@ -20,6 +20,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Allen Platform ist ein Sternensystem im Universum von Elite Dangerous und war vom 18.06.3302 bis
+  zum 18.06.3302 von Bedeutung.
+
 ---
 
 <!-- AUTO-GENERATED -->

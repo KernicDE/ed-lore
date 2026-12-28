@@ -22,9 +22,11 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/11684/name/Chun%20Tstar
 inara_url: https://inara.cz/elite/starsystem/?search=Chun%20Tstar
-bio: 'Chun Tstar is a star system in the Elite Dangerous universe, significant from
-  3305-03-14 to 3305-03-22. Associated with Children of Tothos, Federal Intelligence
-  Agency. '
+bio: 'Chun Tstar is a star system in the Elite Dangerous universe, significant from 3305-03-14 to 3305-03-22.
+  Associated with Children of Tothos, Federal Intelligence Agency. '
+bio_de: Chun Tstar ist ein Sternensystem im Universum von Elite Dangerous, das vom 14.03.3305 bis 22.03.3305
+  von Bedeutung war. Verbunden mit Children of Tothos und Federal Intelligence Agency.
+
 ---
 
 

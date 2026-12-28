@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/7540/name/Riedquat
 inara_url: https://inara.cz/elite/starsystem/?search=Riedquat
-bio: Riedquat is a star system in the Elite Dangerous universe, significant from 3305-09-18
-  to 3305-10-22. Associated with Rockforth Corporation, Interstellar Association for
-  Agriculture, Lakon Spaceways.
+bio: Riedquat is a star system in the Elite Dangerous universe, significant from 3305-09-18 to 3305-10-22.
+  Associated with Rockforth Corporation, Interstellar Association for Agriculture, Lakon Spaceways.
+bio_de: Riedquat ist ein Sternensystem im Universum von Elite Dangerous, das vom 3305-09-18 bis zum 3305-10-22
+  von Bedeutung war. Es ist verbunden mit Rockforth Corporation, Interstellar Association for Agriculture
+  und Lakon Spaceways.
+
 ---
 
 

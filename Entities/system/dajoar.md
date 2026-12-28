@@ -24,8 +24,11 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/15548/name/Dajoar
 inara_url: https://inara.cz/elite/starsystem/?search=Dajoar
-bio: 'A populous independent agricultural system, Dajoar was among the first systems
-  outside the initial outbreak zone to be struck by the Cerberus Plague in mid-3301.'
+bio: A populous independent agricultural system, Dajoar was among the first systems outside the initial
+  outbreak zone to be struck by the Cerberus Plague in mid-3301.
+bio_de: Dajoar, ein dicht besiedeltes unabhängiges Agrarsystem, gehörte Mitte 3301 zu den ersten Systemen
+  außerhalb der anfänglichen Ausbruchszone, die von der Cerberus-Seuche heimgesucht wurden.
+
 ---
 
 

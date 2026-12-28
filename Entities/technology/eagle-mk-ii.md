@@ -5,12 +5,18 @@ type: technology
 first_seen_date: '3301-09-10'
 last_seen_date: '3301-10-13'
 mention_count: 3
-bio: Eagle Mk II is a technology in the Elite Dangerous universe, mentioned from 3301-09-10
-  to 3301-10-13. Developed or used by Imperial Navy, Gutamaya Shipyards, Core Dynamics.
-  Gutamaya Shipyards unveiled the Imperial Eagle, a successor to the Eagle Mk II.
-  Commander Kommodore returned from a ten-month journey to Sagittarius A* in an Eagle-class
-  starship, cataloguing nearly 3,900 star systems and earning 123 million credits
-  from Universal Cartographics.
+bio: Eagle Mk II is a technology in the Elite Dangerous universe, mentioned from 3301-09-10 to 3301-10-13.
+  Developed or used by Imperial Navy, Gutamaya Shipyards, Core Dynamics. Gutamaya Shipyards unveiled the
+  Imperial Eagle, a successor to the Eagle Mk II. Commander Kommodore returned from a ten-month journey
+  to Sagittarius A* in an Eagle-class starship, cataloguing nearly 3,900 star systems and earning 123
+  million credits from Universal Cartographics.
+bio_de: Die Eagle Mk II ist eine Technologie im Universum von Elite Dangerous, die vom 10.09.3301 bis
+  zum 13.10.3301 erwähnt wird. Entwickelt oder verwendet wurde sie von der Imperial Navy, den Gutamaya
+  Shipyards und Core Dynamics. Gutamaya Shipyards stellten die Imperial Eagle vor, eine Nachfolgerin der
+  Eagle Mk II. Commander Kommodore kehrte von einer zehnmonatigen Reise nach Sagittarius A* in einem Raumschiff
+  der Eagle-Klasse zurück, katalogisierte nahezu 3.900 Sternsysteme und verdiente 123 Millionen Credits
+  von Universal Cartographics.
+
 ---
 
 

@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/19909/name/Kamorin
 inara_url: https://inara.cz/elite/starsystem/?search=Kamorin
-bio: Kamorin is a star system in the Elite Dangerous universe, significant from 3301-08-06
-  to 3301-08-06. Associated with Union of Bast Liberals. Newly affected systems include
-  Altair, 39 Tauri, Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali,
-  Cauani, LTT 6705, Watha, Asgaa, and Svent.
+bio: Kamorin is a star system in the Elite Dangerous universe, significant from 3301-08-06 to 3301-08-06.
+  Associated with Union of Bast Liberals. Newly affected systems include Altair, 39 Tauri, Kamorin, Delta
+  Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani, LTT 6705, Watha, Asgaa, and Svent.
+bio_de: Kamorin ist ein Sternsystem im Universum von Elite Dangerous, das vom 06.08.3301 bis zum 06.08.3301
+  von Bedeutung war. Verbunden mit Union of Bast Liberals. Zu den neu betroffenen Systemen gehören Altair,
+  39 Tauri, Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani, LTT 6705, Watha,
+  Asgaa und Svent.
+
 ---
 
 

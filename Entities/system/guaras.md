@@ -22,12 +22,16 @@ economy: Industrial
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/4905/name/Guaras
 inara_url: https://inara.cz/elite/starsystem/?search=Guaras
-bio: Guaras is a star system in the Elite Dangerous universe, significant from 3303-12-22
-  to 3303-12-29. Associated with Core Dynamics, Guaras Blue Creative Partners. Guaras
-  Blue Creative Partners is overseeing the initiative, asking pilots to deliver titanium,
-  power converters, and superconductors. Hundreds of pilots delivered materials to
-  Klimuk Ring and eliminated agitators in the Guaras system.
+bio: Guaras is a star system in the Elite Dangerous universe, significant from 3303-12-22 to 3303-12-29.
+  Associated with Core Dynamics, Guaras Blue Creative Partners. Guaras Blue Creative Partners is overseeing
+  the initiative, asking pilots to deliver titanium, power converters, and superconductors. Hundreds of
+  pilots delivered materials to Klimuk Ring and eliminated agitators in the Guaras system.
 reserve: Major
+bio_de: Guaras ist ein Sternsystem im Universum von Elite Dangerous, das vom 3303-12-22 bis zum 3303-12-29
+  von Bedeutung ist. Assoziiert mit Core Dynamics, Guaras Blue Creative Partners. Guaras Blue Creative
+  Partners überwacht die Initiative und bittet Piloten, Titan, Stromumwandler und Supraleiter zu liefern.
+  Hunderte Piloten lieferten Materialien nach Klimuk Ring und beseitigten Agitatoren im System Guaras.
+
 ---
 
 <!-- AUTO-GENERATED -->

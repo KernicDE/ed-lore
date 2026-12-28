@@ -11,14 +11,20 @@ related_entities:
 - munshin-manatee-meat
 - pilots-federation
 - imperial-navy
-bio: 'Ocrinox''s Orbiter is a system in Elite Dangerous, significant from 3301-09-16
-  to 3304-09-22. Associated with Libertas Cooperative, Munshin Manatee Meat. Notable
-  events include: Weekly summary covering Vanya Driscoll''s analysis of Alliance presidential
-  candidates, Lloyd Hardacre''s arrest after his robot exposed corporate fr...; Officials
-  at Ocrinox''s Orbiter announced plans to build a state-of-the-art resettlement facility
-  for Pegasi Pirate War refugees.'
+bio: 'Ocrinox''s Orbiter is a system in Elite Dangerous, significant from 3301-09-16 to 3304-09-22. Associated
+  with Libertas Cooperative, Munshin Manatee Meat. Notable events include: Weekly summary covering Vanya
+  Driscoll''s analysis of Alliance presidential candidates, Lloyd Hardacre''s arrest after his robot exposed
+  corporate fr...; Officials at Ocrinox''s Orbiter announced plans to build a state-of-the-art resettlement
+  facility for Pegasi Pirate War refugees.'
 system: Maia
 station_type: Planetary Port
+bio_de: 'Ocrinox''s Orbiter ist ein System in Elite Dangerous, das vom 16.09.3301 bis zum 22.09.3304 von
+  Bedeutung war. Es steht in Verbindung mit Libertas Cooperative und Munshin Manatee Meat. Zu den bemerkenswerten
+  Ereignissen gehören: eine wöchentliche Zusammenfassung mit Vanya Driscolls Analyse der Präsidentschaftskandidaten
+  der Allianz sowie Lloyd Hardacres Verhaftung nach dem Sturm auf das Unternehmen durch seinen Roboter…;
+  Die Verantwortlichen von Ocrinox''s Orbiter kündigten Pläne zum Bau einer modernsten Umsiedlungsanlage
+  für Flüchtlinge aus dem Pegasi-Piratenkrieg an.'
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,10 +24,12 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/14088/name/Kuma
 inara_url: https://inara.cz/elite/starsystem/?search=Kuma
-bio: Kuma is a star system in the Elite Dangerous universe, significant from 3305-01-24
-  to 3306-06-09. Associated with Vitadyne Labs, Vandermeer Corporation, Neomedical
-  Industries.
+bio: Kuma is a star system in the Elite Dangerous universe, significant from 3305-01-24 to 3306-06-09.
+  Associated with Vitadyne Labs, Vandermeer Corporation, Neomedical Industries.
 reserve: Major
+bio_de: Kuma ist ein Sternensystem im Universum von Elite Dangerous und war vom 24.01.3305 bis 09.06.3306
+  bedeutsam. Verbindungen mit Vitadyne Labs, Vandermeer Corporation und Neomedical Industries.
+
 ---
 
 <!-- AUTO-GENERATED -->

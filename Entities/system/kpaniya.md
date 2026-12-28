@@ -24,11 +24,15 @@ economy: Refinery
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/1783/name/Kpaniya
 inara_url: https://inara.cz/elite/starsystem/?search=Kpaniya
-bio: Kpaniya is a star system in the Elite Dangerous universe, significant from 3302-09-08
-  to 3302-10-27. Associated with United Research Council. The United Research Council
-  lifted preparatory restrictions near the Clayakarma, Nauo, Gyhldekala, Boga, and
-  Kpaniya systems.
+bio: Kpaniya is a star system in the Elite Dangerous universe, significant from 3302-09-08 to 3302-10-27.
+  Associated with United Research Council. The United Research Council lifted preparatory restrictions
+  near the Clayakarma, Nauo, Gyhldekala, Boga, and Kpaniya systems.
 reserve: Major
+bio_de: Kpaniya ist ein Sternsystem im Universum von Elite Dangerous, das vom 3302-09-08 bis zum 3302-10-27
+  von Bedeutung war. Es ist mit dem United Research Council verbunden. Der United Research Council hob
+  die vorbereitenden Beschränkungen in der Nähe der Systeme Clayakarma, Nauo, Gyhldekala, Boga und Kpaniya
+  auf.
+
 ---
 
 <!-- AUTO-GENERATED -->

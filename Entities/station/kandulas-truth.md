@@ -13,14 +13,17 @@ related_entities:
 - coalsack-nebula
 - siniang
 - li-chyou-winds
-bio: 'Kandula''s Truth is a star system in the Elite Dangerous universe, significant
-  from 3308-04-13 to 3308-04-13. Associated with Alliance, Sirius Corporation. '
+bio: 'Kandula''s Truth is a star system in the Elite Dangerous universe, significant from 3308-04-13 to
+  3308-04-13. Associated with Alliance, Sirius Corporation. '
 distance_to_arrival: 451
 allegiance: Independent
 government: Corporate
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Kandula's Truth ist ein Sternensystem im Universum von Elite Dangerous, das am 13.04.3308 von
+  Bedeutung war. Assoziiert mit der Allianz und der Sirius Corporation.
+
 ---
 
 <!-- AUTO-GENERATED -->

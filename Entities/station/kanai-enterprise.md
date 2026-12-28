@@ -13,11 +13,10 @@ related_entities:
 - plaa-ain-sector
 - inra
 - imperial-internal-security-service
-bio: Kanai Enterprise is a star system in the Elite Dangerous universe, significant
-  from 3304-04-20 to 3304-04-29. Associated with Angeli Imperial Enterprises. Angeli
-  Imperial Enterprises successfully completed its campaign to build a Bowman-class
-  science vessel. Angeli Imperial Enterprises has announced the Rekohu Project to
-  build a Bowman-class science vessel.
+bio: Kanai Enterprise is a star system in the Elite Dangerous universe, significant from 3304-04-20 to
+  3304-04-29. Associated with Angeli Imperial Enterprises. Angeli Imperial Enterprises successfully completed
+  its campaign to build a Bowman-class science vessel. Angeli Imperial Enterprises has announced the Rekohu
+  Project to build a Bowman-class science vessel.
 distance_to_arrival: 274.331972
 allegiance: Empire
 government: Feudal
@@ -25,6 +24,11 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Kanai Enterprise ist ein Sternensystem im Universum von Elite Dangerous, das vom 20.04.3304 bis
+  zum 29.04.3304 von Bedeutung war. Assoziiert mit Angeli Imperial Enterprises. Angeli Imperial Enterprises
+  hat ihre Kampagne zum Bau eines Wissenschaftsschiffs der Bowman-Klasse erfolgreich abgeschlossen. Angeli
+  Imperial Enterprises hat das Rekohu-Projekt zum Bau eines Wissenschaftsschiffs der Bowman-Klasse angekündigt.
+
 ---
 
 <!-- AUTO-GENERATED -->

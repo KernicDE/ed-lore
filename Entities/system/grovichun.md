@@ -23,9 +23,13 @@ economy: Industrial
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/10960/name/Grovichun
 inara_url: https://inara.cz/elite/starsystem/?search=Grovichun
-bio: Grovichun is a star system in the Elite Dangerous universe, significant from
-  3301-06-19 to 3301-06-19. After Caspatsuria citizens proved motivated by financial
-  incentives, Aisling's Angels shifted focus to Grovichun's social media networks.
+bio: Grovichun is a star system in the Elite Dangerous universe, significant from 3301-06-19 to 3301-06-19.
+  After Caspatsuria citizens proved motivated by financial incentives, Aisling's Angels shifted focus
+  to Grovichun's social media networks.
+bio_de: Grovichun ist ein Sternsystem im Universum von Elite Dangerous, das vom 3301-06-19 bis zum 3301-06-19
+  von Bedeutung ist. Nachdem sich die Bürger von Caspatsuria durch finanzielle Anreize motivieren ließen,
+  verlagerten Aisling's Angels ihren Schwerpunkt auf die sozialen Netzwerke von Grovichun.
+
 ---
 
 

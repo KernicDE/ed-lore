@@ -13,8 +13,8 @@ related_entities:
 - 20-ophiuchi
 - thiel-port
 - crown-terminal
-bio: 'Patrick Terminal is a star system in the Elite Dangerous universe, significant
-  from 3301-07-22 to 3301-07-22. '
+bio: 'Patrick Terminal is a star system in the Elite Dangerous universe, significant from 3301-07-22 to
+  3301-07-22. '
 distance_to_arrival: 392
 allegiance: Independent
 government: Cooperative
@@ -22,6 +22,9 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Patrick Terminal ist ein Sternsystem im Universum von Elite Dangerous, das am 22.07.3301 von Bedeutung
+  war.
+
 ---
 
 <!-- AUTO-GENERATED -->

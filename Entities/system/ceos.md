@@ -24,10 +24,13 @@ economy: High Tech
 second_economy: Terraforming
 edsm_url: https://www.edsm.net/en/system/id/29543/name/Ceos
 inara_url: https://inara.cz/elite/starsystem/?search=Ceos
-bio: A Federation high-tech and terraforming colony on the fringes of inhabited space,
-  Ceos became a focal point for Sirius Corporation expansion and meta-alloy research
-  in the early 3300s.
+bio: A Federation high-tech and terraforming colony on the fringes of inhabited space, Ceos became a focal
+  point for Sirius Corporation expansion and meta-alloy research in the early 3300s.
 reserve: Pristine
+bio_de: Als Hochtechnologie- und Terraforming-Kolonie der Föderation am Rand des besiedelten Raums wurde
+  Ceos in den frühen 3300er-Jahren zu einem Schwerpunkt der Expansion der Sirius Corporation und der Erforschung
+  von Meta-Legierungen.
+
 ---
 
 <!-- AUTO-GENERATED -->

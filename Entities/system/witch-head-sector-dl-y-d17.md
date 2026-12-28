@@ -11,12 +11,17 @@ related_entities:
 - aegis
 - alliance
 - federation
-bio: Witch Head Sector DL-Y d17 is a star system in the Elite Dangerous universe,
-  significant from 3305-08-06 to 3305-08-08. Associated with Pilots Federation. Seven
-  planetary ports are established in the Witch Head Nebula, with Alliance, Federation
-  and Empire each contributing two ports. Engineer Chloe Sedesi, former apprentice
-  of Professor Ishmael Palin, migrates to the Witch Head Nebula to establish an engineering
+bio: Witch Head Sector DL-Y d17 is a star system in the Elite Dangerous universe, significant from 3305-08-06
+  to 3305-08-08. Associated with Pilots Federation. Seven planetary ports are established in the Witch
+  Head Nebula, with Alliance, Federation and Empire each contributing two ports. Engineer Chloe Sedesi,
+  former apprentice of Professor Ishmael Palin, migrates to the Witch Head Nebula to establish an engineering
   facility at Cinder Dock.
+bio_de: Witch Head Sector DL-Y d17 ist ein Sternsystem im Universum von Elite Dangerous, das vom 3305-08-06
+  bis zum 3305-08-08 von Bedeutung war. Verbindung mit der Pilotenföderation. Im Witch-Head-Nebel werden
+  sieben planetare Außenposten errichtet, wobei Allianz, Föderation und Imperium jeweils zwei Außenposten
+  beisteuern. Die Ingenieurin Chloe Sedesi, ehemalige Schülerin von Professor Ishmael Palin, zieht in
+  den Witch-Head-Nebel, um bei Cinder Dock eine Ingenieureinrichtung einzurichten.
+
 ---
 
 

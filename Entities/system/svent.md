@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/4023/name/Svent
 inara_url: https://inara.cz/elite/starsystem/?search=Svent
-bio: Svent is a star system in the Elite Dangerous universe, significant from 3301-08-06
-  to 3301-08-06. Associated with Union of Bast Liberals. Newly affected systems include
-  Altair, 39 Tauri, Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali,
-  Cauani, LTT 6705, Watha, Asgaa, and Svent.
+bio: Svent is a star system in the Elite Dangerous universe, significant from 3301-08-06 to 3301-08-06.
+  Associated with Union of Bast Liberals. Newly affected systems include Altair, 39 Tauri, Kamorin, Delta
+  Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani, LTT 6705, Watha, Asgaa, and Svent.
+bio_de: Svent ist ein Sternensystem im Universum von Elite Dangerous, das vom 3301-08-06 bis zum 3301-08-06
+  von Bedeutung war. Es steht in Verbindung mit der Union of Bast Liberals. Zu den neu betroffenen Systemen
+  gehören Altair, 39 Tauri, Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani,
+  LTT 6705, Watha, Asgaa und Svent.
+
 ---
 
 

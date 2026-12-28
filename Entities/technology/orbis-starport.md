@@ -5,11 +5,15 @@ type: technology
 first_seen_date: '3307-04-15'
 last_seen_date: '3307-04-30'
 mention_count: 3
-bio: Orbis starport is a technology in the Elite Dangerous universe, mentioned from
-  3307-04-15 to 3307-04-30. Developed or used by Kumo Crew, Pilots Federation. The
-  Kumo Crew syndicate launches a campaign to construct up to five new Orbis starports
-  in uninhabited systems near key trading regions. The Kumo Crew's starport construction
-  campaign concludes successfully.
+bio: Orbis starport is a technology in the Elite Dangerous universe, mentioned from 3307-04-15 to 3307-04-30.
+  Developed or used by Kumo Crew, Pilots Federation. The Kumo Crew syndicate launches a campaign to construct
+  up to five new Orbis starports in uninhabited systems near key trading regions. The Kumo Crew's starport
+  construction campaign concludes successfully.
+bio_de: Der Orbis-Sternenhafen ist eine Technologie im Universum von Elite Dangerous, die vom 15.04.3307
+  bis zum 30.04.3307 erwähnt wird. Sie wurde von Kumo Crew und der Pilotenföderation entwickelt oder genutzt.
+  Das Syndikat Kumo Crew startet eine Kampagne zum Bau von bis zu fünf neuen Orbis-Sternenhäfen in unbewohnten
+  Systemen nahe wichtiger Handelsregionen. Die Kampagne von Kumo Crew zum Bau von Sternenhäfen endet erfolgreich.
+
 ---
 
 

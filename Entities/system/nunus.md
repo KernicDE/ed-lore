@@ -24,10 +24,14 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/8981/name/Nunus
 inara_url: https://inara.cz/elite/starsystem/?search=Nunus
-bio: Nunus is a star system in the Elite Dangerous universe, significant from 3301-07-09
-  to 3301-07-09. Associated with Utopia. Arissa Lavigny-Duval continued rapid expansion
-  but lost Nunus and Varka due to overextension.
+bio: Nunus is a star system in the Elite Dangerous universe, significant from 3301-07-09 to 3301-07-09.
+  Associated with Utopia. Arissa Lavigny-Duval continued rapid expansion but lost Nunus and Varka due
+  to overextension.
 reserve: Common
+bio_de: Nunus ist ein Sternensystem im Universum von Elite Dangerous, das vom 09.07.3301 bis zum 09.07.3301
+  von Bedeutung war. In Verbindung mit Utopia. Arissa Lavigny-Duval setzte ihre rasante Expansion fort,
+  verlor jedoch Nunus und Varka aufgrund von Überdehnung.
+
 ---
 
 <!-- AUTO-GENERATED -->

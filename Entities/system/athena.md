@@ -24,11 +24,17 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/18934/name/Athena
 inara_url: https://inara.cz/elite/starsystem/?search=Athena
-bio: Athena is a star system in the Elite Dangerous universe, significant from 3301-08-26
-  to 3301-10-26. Associated with XYZ Fight Club. The XYZ Fight Club gladiatorial tournament
-  took place in the Athena system. The XYZ Fight Club held its 'Cobra Crunch' event
-  at Powell Terminal in the Athena system, featuring an all-on-all Cobra Mk III battle.
+bio: Athena is a star system in the Elite Dangerous universe, significant from 3301-08-26 to 3301-10-26.
+  Associated with XYZ Fight Club. The XYZ Fight Club gladiatorial tournament took place in the Athena
+  system. The XYZ Fight Club held its 'Cobra Crunch' event at Powell Terminal in the Athena system, featuring
+  an all-on-all Cobra Mk III battle.
 reserve: Common
+bio_de: 'Athena ist ein Sternensystem im Universum von Elite Dangerous und war vom 3301-08-26 bis zum
+  3301-10-26 von Bedeutung. Verbundene Organisationen: XYZ Fight Club. Das Gladiatoren­turnier des XYZ
+  Fight Club fand im Athena-System statt. Der XYZ Fight Club veranstaltete seine Veranstaltung „Cobra
+  Crunch“ am Powell Terminal im Athena-System, bei der es eine Schlacht aller gegen alle mit Cobra Mk
+  III ausgetragen wurde.'
+
 ---
 
 <!-- AUTO-GENERATED -->

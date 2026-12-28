@@ -11,11 +11,10 @@ related_entities:
 - pleiades-nebula
 - league-of-reparation
 - socho
-bio: 'The Oracle is a system in Elite Dangerous, significant from 3304-06-01 to 3307-12-14.
-  Associated with Aegis, League of Reparation. Notable events include: Weekly summary
-  covering the Socho system being overtaken by the Socho Gold Raiders, Aegis''s Eagle
-  Eye success in repelling Thargoids, five ships de...; The campaign to repair starports
-  in the Pleiades Nebula receives huge quantities of construction materials.'
+bio: 'The Oracle is a system in Elite Dangerous, significant from 3304-06-01 to 3307-12-14. Associated
+  with Aegis, League of Reparation. Notable events include: Weekly summary covering the Socho system being
+  overtaken by the Socho Gold Raiders, Aegis''s Eagle Eye success in repelling Thargoids, five ships de...;
+  The campaign to repair starports in the Pleiades Nebula receives huge quantities of construction materials.'
 system: Delphi
 station_type: Ocellus Starport
 distance_to_arrival: 3084
@@ -26,6 +25,12 @@ second_economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'The Oracle ist ein System in Elite Dangerous, das vom 01.06.3304 bis zum 14.12.3307 von Bedeutung
+  war. Es steht in Verbindung mit Aegis und der League of Reparation. Bemerkenswerte Ereignisse sind unter
+  anderem: die wöchentliche Zusammenfassung, die die Übernahme des Systems Socho durch die Socho Gold
+  Raiders, Aegis’ Erfolg mit Eagle Eye bei der Zurückdrängung der Thargoiden und fünf Schiffe ... betrifft;
+  die Kampagne zur Reparatur von Sternhäfen im Plejadennebels erhält enorme Mengen an Baumaterial.'
+
 ---
 
 <!-- AUTO-GENERATED -->

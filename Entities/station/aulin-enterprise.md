@@ -13,10 +13,10 @@ related_entities:
 - liberal-party
 - dahan
 - dahan-gateway
-bio: Aulin Enterprise is a star system in the Elite Dangerous universe, significant
-  from 3301-06-10 to 3301-06-10. Associated with Alliance. The real winner appears
-  to be Shadow President Winters, whose Liberals took the lead in historically Republican
-  Aulin and are establishing a new command centre aboard Aulin Enterprise.
+bio: Aulin Enterprise is a star system in the Elite Dangerous universe, significant from 3301-06-10 to
+  3301-06-10. Associated with Alliance. The real winner appears to be Shadow President Winters, whose
+  Liberals took the lead in historically Republican Aulin and are establishing a new command centre aboard
+  Aulin Enterprise.
 distance_to_arrival: 333
 allegiance: Independent
 government: Corporate
@@ -25,6 +25,11 @@ second_economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Aulin Enterprise ist ein Sternensystem im Universum von Elite Dangerous, das vom 10.06.3301 bis
+  zum 10.06.3301 von Bedeutung war. Es wird mit der Allianz in Verbindung gebracht. Der wahre Gewinner
+  scheint Shadow President Winters zu sein, deren Liberale in dem historisch republikanischen Aulin die
+  Führung übernommen haben und an Bord von Aulin Enterprise ein neues Kommandozentrum errichten.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,8 +24,11 @@ economy: Agriculture
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/10954/name/Nanomam
 inara_url: https://inara.cz/elite/starsystem/?search=Nanomam
-bio: 'Nanomam is a star system in the Elite Dangerous universe, significant from 3307-04-29
-  to 3307-05-06. Associated with Pilots Federation. '
+bio: 'Nanomam is a star system in the Elite Dangerous universe, significant from 3307-04-29 to 3307-05-06.
+  Associated with Pilots Federation. '
+bio_de: Nanomam ist ein Sternsystem im Elite-Dangerous-Universum, das vom 29.04.3307 bis zum 06.05.3307
+  von Bedeutung war. Es ist der Pilotenföderation zugeordnet.
+
 ---
 
 

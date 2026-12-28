@@ -13,9 +13,12 @@ related_entities:
 - betel
 - betel-security
 - alliance
-bio: 'Carrier Enterprise is a star system in the Elite Dangerous universe, significant
-  from 3304-08-24 to 3304-08-26. Associated with Betel Free, Silver Creative Network,
-  Betel security. '
+bio: 'Carrier Enterprise is a star system in the Elite Dangerous universe, significant from 3304-08-24
+  to 3304-08-26. Associated with Betel Free, Silver Creative Network, Betel security. '
+bio_de: Carrier Enterprise ist ein Sternsystem im Universum von Elite Dangerous, das von 3304-08-24 bis
+  3304-08-26 von Bedeutung war. Es steht in Verbindung mit Betel Free, Silver Creative Network und Betel
+  security.
+
 ---
 
 <!-- AUTO-GENERATED -->

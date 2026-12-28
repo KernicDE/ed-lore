@@ -9,8 +9,11 @@ system: Njokujinun
 station_type: Starport
 related_entities:
 - njokujinun
-bio: 'Nyberg Vision Station is a starport in the Elite Dangerous universe, significant
-  from 3302-01-10 to 3302-01-10. '
+bio: 'Nyberg Vision Station is a starport in the Elite Dangerous universe, significant from 3302-01-10
+  to 3302-01-10. '
+bio_de: Nyberg Vision Station ist ein Sternenhafen im Universum von Elite Dangerous, der am 10.01.3302
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

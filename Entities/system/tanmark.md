@@ -24,13 +24,18 @@ economy: Extraction
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/3404/name/Tanmark
 inara_url: https://inara.cz/elite/starsystem/?search=Tanmark
-bio: 'Tanmark is a system in Elite Dangerous, significant from 3301-02-24 to 3307-07-12.
-  Associated with Defence Force of Tanmark. Notable events include: The Canonn Interstellar
-  Research Group decoded part of the transmissions from Unknown Artefacts (AEOs),
-  discovering they contain schematic diagrams...; The Defence Force of Tanmark and
-  the Farmers Union of Kappa Fornacis announced success in increasing local Lucan
-  Onionhead production.'
+bio: 'Tanmark is a system in Elite Dangerous, significant from 3301-02-24 to 3307-07-12. Associated with
+  Defence Force of Tanmark. Notable events include: The Canonn Interstellar Research Group decoded part
+  of the transmissions from Unknown Artefacts (AEOs), discovering they contain schematic diagrams...;
+  The Defence Force of Tanmark and the Farmers Union of Kappa Fornacis announced success in increasing
+  local Lucan Onionhead production.'
 reserve: Depleted
+bio_de: 'Tanmark ist ein System in Elite Dangerous, das vom 24.02.3301 bis zum 12.07.3307 von Bedeutung
+  war. Im Zusammenhang mit Defence Force of Tanmark. Zu den nennenswerten Ereignissen gehören: Die Canonn
+  Interstellar Research Group entschlüsselte einen Teil der Übertragungen von Unbekannten Artefakten (AEOs)
+  und entdeckte, dass diese schematische Diagramme enthalten...; Die Defence Force of Tanmark und die
+  Farmers Union of Kappa Fornacis verkündeten den Erfolg bei der Steigerung der örtlichen Lucan-Onionhead-Produktion.'
+
 ---
 
 <!-- AUTO-GENERATED -->

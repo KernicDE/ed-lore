@@ -24,8 +24,11 @@ economy: Agriculture
 second_economy: Tourism
 edsm_url: https://www.edsm.net/en/system/id/26772/name/Quince
 inara_url: https://inara.cz/elite/starsystem/?search=Quince
-bio: 'Quince is a star system in the Elite Dangerous universe, significant from 3302-04-12
-  to 3302-04-12. Associated with Interstellar Press. '
+bio: 'Quince is a star system in the Elite Dangerous universe, significant from 3302-04-12 to 3302-04-12.
+  Associated with Interstellar Press. '
+bio_de: Quince ist ein Sternensystem im Universum von Elite Dangerous, das im Zeitraum vom 3302-04-12
+  bis zum 3302-04-12 von Bedeutung war. Verbunden mit Interstellar Press.
+
 ---
 
 

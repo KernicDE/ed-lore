@@ -22,10 +22,14 @@ security: Medium
 economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/494615/name/California%20Sector%20JH-V%20c2-12
 inara_url: https://inara.cz/elite/starsystem/?search=California%20Sector%20JH-V%20c2-12
-bio: California Sector JH-V c2-12 is a star system in the Elite Dangerous universe,
-  significant from 3303-04-22 to 3303-04-22. Associated with Alliance. The Alliance
-  is expanding its presence in the California Nebula by establishing a scientific
-  outpost and an extraction facility in California Sector JH-V c2-12.
+bio: California Sector JH-V c2-12 is a star system in the Elite Dangerous universe, significant from 3303-04-22
+  to 3303-04-22. Associated with Alliance. The Alliance is expanding its presence in the California Nebula
+  by establishing a scientific outpost and an extraction facility in California Sector JH-V c2-12.
+bio_de: California Sector JH-V c2-12 ist ein Sternensystem im Universum von Elite Dangerous, das am 3303-04-22
+  von Bedeutung war. Es steht in Verbindung mit der Allianz. Die Allianz vergrößert ihre Präsenz in der
+  California Nebula, indem sie in California Sector JH-V c2-12 einen wissenschaftlichen Außenposten und
+  eine Förderanlage errichtet.
+
 ---
 
 

@@ -24,11 +24,15 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/9964/name/Kausalya
 inara_url: https://inara.cz/elite/starsystem/?search=Kausalya
-bio: Kausalya is a star system in the Elite Dangerous universe, significant from 3301-12-16
-  to 3302-04-29. Associated with Emperor's Dawn, Federal Navy. Senator Denton Patreus
-  revealed that Emperor's Dawn has survived the Federal Navy's destruction of its
-  Kausalya base through secret 'shadow' cells in the Dakshmandi, Ipilyaqa, and Ch'i
-  Lin systems.
+bio: Kausalya is a star system in the Elite Dangerous universe, significant from 3301-12-16 to 3302-04-29.
+  Associated with Emperor's Dawn, Federal Navy. Senator Denton Patreus revealed that Emperor's Dawn has
+  survived the Federal Navy's destruction of its Kausalya base through secret 'shadow' cells in the Dakshmandi,
+  Ipilyaqa, and Ch'i Lin systems.
+bio_de: Kausalya ist ein Sternsystem im Universum von Elite Dangerous, das vom 16.12.3301 bis zum 29.04.3302
+  von Bedeutung war. Verbunden mit Emperor's Dawn und Federal Navy. Senator Denton Patreus enthüllte,
+  dass Emperor's Dawn die Zerstörung seiner Basis in Kausalya durch die Federal Navy dank geheimer „Schattenzellen“
+  in den Systemen Dakshmandi, Ipilyaqa und Ch'i Lin überlebt habe.
+
 ---
 
 

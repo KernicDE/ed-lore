@@ -20,10 +20,14 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/9277/name/Nervi
 inara_url: https://inara.cz/elite/starsystem/?search=Nervi
-bio: Nervi is a star system in the Elite Dangerous universe, significant from 3302-07-14
-  to 3302-07-14. Associated with EG Pilots. The second heat of the Rise to Power competition
-  tasked pilots with stealing technical blueprints in the Nervi system.
+bio: Nervi is a star system in the Elite Dangerous universe, significant from 3302-07-14 to 3302-07-14.
+  Associated with EG Pilots. The second heat of the Rise to Power competition tasked pilots with stealing
+  technical blueprints in the Nervi system.
 reserve: Major
+bio_de: Nervi ist ein Sternsystem im Elite-Dangerous-Universum und war am 14.07.3302 von Bedeutung. Es
+  ist mit EG Pilots verbunden. In der zweiten Runde des Wettbewerbs Rise to Power wurden die Piloten beauftragt,
+  technische Blaupausen im Sternsystem Nervi zu stehlen.
+
 ---
 
 <!-- AUTO-GENERATED -->

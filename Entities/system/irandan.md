@@ -24,9 +24,13 @@ economy: Colony
 second_economy: Tourism
 edsm_url: https://www.edsm.net/en/system/id/7562/name/Irandan
 inara_url: https://inara.cz/elite/starsystem/?search=Irandan
-bio: Irandan is a star system in the Elite Dangerous universe, significant from 3304-03-30
-  to 3304-03-31. Associated with Aegis. The Vanguard and Acropolis will remain on
-  standby in HIP 21559 and Irandan until needed.
+bio: Irandan is a star system in the Elite Dangerous universe, significant from 3304-03-30 to 3304-03-31.
+  Associated with Aegis. The Vanguard and Acropolis will remain on standby in HIP 21559 and Irandan until
+  needed.
+bio_de: Irandan ist ein Sternensystem im Universum von Elite Dangerous, das vom 30.03.3304 bis zum 31.03.3304
+  von Bedeutung war. Es steht in Verbindung mit Aegis. Die Vanguard und die Acropolis bleiben in HIP 21559
+  und Irandan in Bereitschaft, bis sie benötigt werden.
+
 ---
 
 

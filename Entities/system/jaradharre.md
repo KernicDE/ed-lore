@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/8692/name/Jaradharre
 inara_url: https://inara.cz/elite/starsystem/?search=Jaradharre
-bio: Jaradharre is a star system in the Elite Dangerous universe, significant from
-  3302-06-30 to 3302-07-07. Associated with EG Pilots, Interstellar Communist Union.
-  The first heat of the Rise to Power competition required pilots to deliver Gilya
-  signature weapons to Gohar Station in the Jaradharre system.
+bio: Jaradharre is a star system in the Elite Dangerous universe, significant from 3302-06-30 to 3302-07-07.
+  Associated with EG Pilots, Interstellar Communist Union. The first heat of the Rise to Power competition
+  required pilots to deliver Gilya signature weapons to Gohar Station in the Jaradharre system.
+bio_de: Jaradharre ist ein Sternensystem im Universum von Elite Dangerous und war vom 3302-06-30 bis zum
+  3302-07-07 von Bedeutung. Es ist mit EG Pilots und Interstellar Communist Union verbunden. Die erste
+  Runde des Wettbewerbs Rise to Power erforderte von den Piloten die Lieferung von Gilya-Signaturwaffen
+  an die Gohar Station im System Jaradharre.
+
 ---
 
 

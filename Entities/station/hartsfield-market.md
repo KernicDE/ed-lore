@@ -11,11 +11,10 @@ related_entities:
 - federal-navy
 - lugh-for-equality
 - khaka
-bio: 'Hartsfield Market is a system in Elite Dangerous, significant from 3301-03-13
-  to 3301-03-26. Associated with Crimson State Group, Federal Navy, Lugh for Equality.
-  Notable events include: President Halsey officially declared war on the Crimson
-  State Group in Lugh.; The Crimson State Group and Sons of Conn captured Hartsfield
-  Market from the Lugh for Equality Party in a devastating blow for the Federation.'
+bio: 'Hartsfield Market is a system in Elite Dangerous, significant from 3301-03-13 to 3301-03-26. Associated
+  with Crimson State Group, Federal Navy, Lugh for Equality. Notable events include: President Halsey
+  officially declared war on the Crimson State Group in Lugh.; The Crimson State Group and Sons of Conn
+  captured Hartsfield Market from the Lugh for Equality Party in a devastating blow for the Federation.'
 system: Lugh
 station_type: Orbital Station
 distance_to_arrival: 216.633944
@@ -25,6 +24,12 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Hartsfield Market ist ein System in Elite Dangerous, das vom 13.03.3301 bis zum 26.03.3301 von
+  Bedeutung war. Es wird mit Crimson State Group, Federal Navy und Lugh for Equality in Verbindung gebracht.
+  Zu den bemerkenswerten Ereignissen gehören: Präsident Halsey erklärte der Crimson State Group in Lugh
+  offiziell den Krieg.; Die Crimson State Group und die Sons of Conn eroberten Hartsfield Market von der
+  Partei Lugh for Equality, ein verheerender Schlag für die Föderation.'
+
 ---
 
 <!-- AUTO-GENERATED -->

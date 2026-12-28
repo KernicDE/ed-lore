@@ -13,8 +13,8 @@ related_entities:
 - achenar
 - alioth
 - cemiess
-bio: 'Davis Terminal in the Duamta is a star system in the Elite Dangerous universe,
-  significant from 3307-03-18 to 3307-03-18. '
+bio: 'Davis Terminal in the Duamta is a star system in the Elite Dangerous universe, significant from
+  3307-03-18 to 3307-03-18. '
 distance_to_arrival: 546
 allegiance: Federation
 government: Corporate
@@ -23,6 +23,9 @@ second_economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Davis Terminal im Duamta ist ein Sternensystem im Universum von Elite Dangerous, das am 18.03.3307
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

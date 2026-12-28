@@ -20,10 +20,13 @@ economy: Tourism
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/10657/name/Huveang%20De
 inara_url: https://inara.cz/elite/starsystem/?search=Huveang%20De
-bio: Huveang De is a star system in the Elite Dangerous universe, significant from
-  3304-03-17 to 3304-03-17. Associated with Huveang De security forces. Local security
-  services in the Huveang De system report no new Thargoid sightings over the last
-  24 hours.
+bio: Huveang De is a star system in the Elite Dangerous universe, significant from 3304-03-17 to 3304-03-17.
+  Associated with Huveang De security forces. Local security services in the Huveang De system report
+  no new Thargoid sightings over the last 24 hours.
+bio_de: Huveang De ist ein Sternsystem im Universum von Elite Dangerous, das am 17.03.3304 von Bedeutung
+  war. Verbunden mit den Sicherheitskräften von Huveang De. Die lokalen Sicherheitsdienste im System Huveang
+  De melden keine neuen Thargoid-Sichtungen innerhalb der letzten 24 Stunden.
+
 ---
 
 

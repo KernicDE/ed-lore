@@ -9,8 +9,11 @@ related_entities:
 - independent-explorers-association
 - universal-cartographics
 - shaulai-dl-p-d5-274
-bio: 'Perseus Crags is a star system in the Elite Dangerous universe, significant
-  from 3308-09-02 to 3308-09-02. Associated with Universal Cartographics. '
+bio: 'Perseus Crags is a star system in the Elite Dangerous universe, significant from 3308-09-02 to 3308-09-02.
+  Associated with Universal Cartographics. '
+bio_de: Perseus Crags ist ein Sternensystem im Universum von Elite Dangerous und war am 02.09.3308 von
+  Bedeutung. Es steht in Verbindung mit Universal Cartographics.
+
 ---
 
 <!-- AUTO-GENERATED -->

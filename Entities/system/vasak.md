@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/4742/name/Vasak
 inara_url: https://inara.cz/elite/starsystem/?search=Vasak
-bio: 'Vasak is a star system in the Elite Dangerous universe, significant from 3302-01-22
-  to 3302-01-22. Associated with Buckyball Racing Club. '
+bio: 'Vasak is a star system in the Elite Dangerous universe, significant from 3302-01-22 to 3302-01-22.
+  Associated with Buckyball Racing Club. '
 reserve: Major
+bio_de: Vasak ist ein Sternsystem im Elite-Dangerous-Universum, das am 22.01.3302 von Bedeutung war. Es
+  steht in Verbindung mit dem Buckyball Racing Club.
+
 ---
 
 <!-- AUTO-GENERATED -->

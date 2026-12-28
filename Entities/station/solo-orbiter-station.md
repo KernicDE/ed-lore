@@ -13,10 +13,15 @@ related_entities:
 - luytens-star
 - ashby-city
 - altair
-bio: Solo Orbiter Station is a starport in the Elite Dangerous universe, significant
-  from 3301-02-14 to 3301-02-14. Associated with Core Dynamics. Traders at Ashby City
-  in Luyten's Star reported pilots performing dangerous manoeuvres through docking
-  slots and around stations. Similar reports came from Altair's Solo Orbiter Station.
+bio: Solo Orbiter Station is a starport in the Elite Dangerous universe, significant from 3301-02-14 to
+  3301-02-14. Associated with Core Dynamics. Traders at Ashby City in Luyten's Star reported pilots performing
+  dangerous manoeuvres through docking slots and around stations. Similar reports came from Altair's Solo
+  Orbiter Station.
+bio_de: Solo Orbiter Station ist ein Sternenhafen im Universum von Elite Dangerous und war vom 14.02.3301
+  bis zum 14.02.3301 von Bedeutung. Verbunden mit Core Dynamics. Händler in Ashby City im System Luyten's
+  Star berichteten von Piloten, die gefährliche Manöver durch die Andocköffnungen und um die Stationen
+  herum durchführten. Ähnliche Berichte kamen von der Solo Orbiter Station in Altair.
+
 ---
 
 <!-- AUTO-GENERATED -->

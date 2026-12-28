@@ -18,9 +18,13 @@ economy: None
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/10009118/name/Synuefe%20EN-H%20d11-96
 inara_url: https://inara.cz/elite/starsystem/?search=Synuefe%20EN-H%20d11-96
-bio: Synuefe EN-H d11-96 is a system in Guardian space that became a corporate battleground
-  in 3305 when Zende Partners and Segnen Exchange clashed over control of Guardian
-  commodity trade. Zende Partners ultimately secured control of the system.
+bio: Synuefe EN-H d11-96 is a system in Guardian space that became a corporate battleground in 3305 when
+  Zende Partners and Segnen Exchange clashed over control of Guardian commodity trade. Zende Partners
+  ultimately secured control of the system.
+bio_de: Synuefe EN-H d11-96 ist ein System im Guardian-Raum, das im Jahr 3305 zum Schauplatz eines Wirtschaftskonflikts
+  wurde, als Zende Partners und Segnen Exchange um die Kontrolle über den Handel mit Guardian-Gütern zusammenstießen.
+  Letztendlich sicherte sich Zende Partners die Kontrolle über das System.
+
 ---
 
 

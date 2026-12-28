@@ -11,10 +11,9 @@ related_entities:
 - mundjiga-patrons-of-law
 - praetorians
 - lorens-legion
-bio: Sagan Port is a starport in the Mundjiga system that served as the construction
-  hub for a new Majestic-Class Interdictor in 3302. Coordinated by Lieutenant Severin
-  and supported by the Mundjiga Patrons of Law, the port became a focal point for
-  Imperial logistics and community-driven military expansion.
+bio: Sagan Port is a starport in the Mundjiga system that served as the construction hub for a new Majestic-Class
+  Interdictor in 3302. Coordinated by Lieutenant Severin and supported by the Mundjiga Patrons of Law,
+  the port became a focal point for Imperial logistics and community-driven military expansion.
 system: Mundjiga
 station_type: Orbital Station
 distance_to_arrival: 584.345827
@@ -25,6 +24,11 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Sagan Port ist ein Sternenhafen im System Mundjiga, der 3302 als Bauzentrum für einen neuen Interdictor
+  der Majestic-Klasse diente. Unter der Koordination von Leutnant Severin und mit Unterstützung der Mundjiga
+  Patrons of Law wurde der Hafen zu einem Schwerpunkt imperialer Logistik und von der Gemeinschaft getriebener
+  militärischer Expansion.
+
 ---
 
 <!-- AUTO-GENERATED -->

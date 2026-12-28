@@ -11,8 +11,11 @@ related_entities:
 - epsilon-indi
 - sol
 - crab-nebula
-bio: 'Mitterand Hollow is a star system in the Elite Dangerous universe, significant
-  from 3302-06-17 to 3302-06-17. '
+bio: 'Mitterand Hollow is a star system in the Elite Dangerous universe, significant from 3302-06-17 to
+  3302-06-17. '
+bio_de: Mitterand Hollow ist ein Sternsystem im Universum von Elite Dangerous, das vom 3302-06-17 bis
+  zum 3302-06-17 von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

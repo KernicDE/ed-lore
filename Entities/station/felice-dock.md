@@ -11,11 +11,10 @@ related_entities:
 - synuefe-xr-h-d11-102
 - phoenix-base
 - meene-defence-force
-bio: 'Felice Dock is a starport in Elite Dangerous, significant from 3302-11-03 to
-  3304-11-15. Associated with United Meene Labour. Notable events include: Engineer
-  Ram Tah''s appeal for data from the Synuefe ruins concludes successfully.; Ram Tah,
-  the galaxy''s foremost expert on the Guardians, has revealed that his research funding
-  will soon end.'
+bio: 'Felice Dock is a starport in Elite Dangerous, significant from 3302-11-03 to 3304-11-15. Associated
+  with United Meene Labour. Notable events include: Engineer Ram Tah''s appeal for data from the Synuefe
+  ruins concludes successfully.; Ram Tah, the galaxy''s foremost expert on the Guardians, has revealed
+  that his research funding will soon end.'
 system: Meene
 station_type: Orbital Station
 distance_to_arrival: 76
@@ -26,6 +25,12 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Felice Dock ist ein Sternenhafen in Elite Dangerous, der vom 3302-11-03 bis zum 3304-11-15 von
+  Bedeutung war. Er ist mit United Meene Labour assoziiert. Zu den bedeutenden Ereignissen gehören: Der
+  Appell von Engineer Ram Tah um Daten aus den Synuefe-Ruinen endet erfolgreich; Ram Tah, der führende
+  Experte für die Guardians in der Galaxie, hat bekanntgegeben, dass seine Forschungsfinanzierung bald
+  enden wird.'
+
 ---
 
 <!-- AUTO-GENERATED -->

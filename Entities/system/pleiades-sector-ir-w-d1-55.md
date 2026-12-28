@@ -11,12 +11,18 @@ related_entities:
 - the-oracle
 - oracle
 - socho
-bio: 'Pleiades Sector IR-W d1-55 is a system in Elite Dangerous, significant from
-  3303-07-15 to 3304-08-19. Associated with Aegis. Notable events include: Aegis recruits
-  engineers Liz Ryder and Ishmael Palin to develop new defensive and offensive technologies
-  against the Thargoids.; Aegis confirms it will widen its remit to include defence
-  as well as research, following the recent Thargoid attack in the Pleiades Sector
-  IR-W d1-...'
+bio: 'Pleiades Sector IR-W d1-55 is a system in Elite Dangerous, significant from 3303-07-15 to 3304-08-19.
+  Associated with Aegis. Notable events include: Aegis recruits engineers Liz Ryder and Ishmael Palin
+  to develop new defensive and offensive technologies against the Thargoids.; Aegis confirms it will widen
+  its remit to include defence as well as research, following the recent Thargoid attack in the Pleiades
+  Sector IR-W d1-...'
+bio_de: 'Pleiades Sector IR-W d1-55 ist ein System in Elite Dangerous, das von 3303-07-15 bis 3304-08-19
+  von Bedeutung war. Im Zusammenhang mit Aegis stehend. Bemerkenswerte Ereignisse sind unter anderem:
+  Aegis wirbt die Ingenieure Liz Ryder und Ishmael Palin an, um neue defensive und offensive Technologien
+  gegen die Thargoiden zu entwickeln.; Aegis bestätigt, dass es nach dem jüngsten Thargoidenangriff im
+  Pleiades Sector IR-W d1-... seinen Aufgabenbereich auf die Verteidigung sowie die Forschung ausweiten
+  wird.'
+
 ---
 
 

@@ -11,12 +11,17 @@ related_entities:
 - pilots-federation
 - onoros
 - alliance-expeditionary-pact
-bio: 'Witch Head Nebula is a region in Elite Dangerous, significant from 3302-06-27
-  to 3309-02-23. Associated with Alliance, Aegis, Pilots Federation. Notable events
-  include: Dr Arcanonn responds to Admiral Maxton Price''s statement on Federal battle
-  cruisers in Merope, confirms barnacle sites in the Witch Head Nebula, an...; Aegis
-  confirms the Witch Head Nebula contains sufficient barnacle sites to replace depleted
-  Pleiades sources.'
+bio: 'Witch Head Nebula is a region in Elite Dangerous, significant from 3302-06-27 to 3309-02-23. Associated
+  with Alliance, Aegis, Pilots Federation. Notable events include: Dr Arcanonn responds to Admiral Maxton
+  Price''s statement on Federal battle cruisers in Merope, confirms barnacle sites in the Witch Head Nebula,
+  an...; Aegis confirms the Witch Head Nebula contains sufficient barnacle sites to replace depleted Pleiades
+  sources.'
+bio_de: 'Witch Head Nebula ist eine Region in Elite Dangerous, die vom 3302-06-27 bis 3309-02-23 von Bedeutung
+  war. Sie ist mit Allianz, Aegis und Pilotenföderation assoziiert. Zu den bedeutenden Ereignissen gehören:
+  Dr. Arcanonn reagiert auf die Erklärung von Admiral Maxton Price zu föderalen Schlachtkreuzern in Merope,
+  bestätigt Rückstandsorte in der Witch Head Nebula, an...; Aegis bestätigt, dass die Witch Head Nebula
+  ausreichend Rückstandsorte enthält, um die erschöpften Quellen in den Plejaden zu ersetzen.'
+
 ---
 
 <!-- AUTO-GENERATED -->

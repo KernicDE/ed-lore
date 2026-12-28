@@ -24,8 +24,11 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/17394/name/Eleu
 inara_url: https://inara.cz/elite/starsystem/?search=Eleu
-bio: 'A populous independent agricultural system, Eleu was among the first systems
-  outside the initial outbreak zone to report Cerberus Plague infections in mid-3301.'
+bio: A populous independent agricultural system, Eleu was among the first systems outside the initial
+  outbreak zone to report Cerberus Plague infections in mid-3301.
+bio_de: Eleu ist ein dicht besiedeltes unabhängiges Agrarsystem und gehörte Mitte 3301 zu den ersten Systemen
+  außerhalb der ursprünglichen Ausbruchszone, die Infektionen mit der Cerberus-Seuche meldeten.
+
 ---
 
 

@@ -13,12 +13,18 @@ related_entities:
 - theta-group
 - mudhrid
 - vox-galactica
-bio: Sacrosanct is a star system in the Elite Dangerous universe, significant from
-  3307-12-07 to 3307-12-13. Associated with Far God cult, NMLA. ACT faces a tense
-  standoff with Theta Seven, who holds thousands of Far God cultists hostage aboard
-  the Sacrosanct megaship in the Mudhrid system. Theta Seven and his followers sacrifice
-  themselves by destroying the Sacrosanct megaship in Mudhrid, killing thousands of
+bio: Sacrosanct is a star system in the Elite Dangerous universe, significant from 3307-12-07 to 3307-12-13.
+  Associated with Far God cult, NMLA. ACT faces a tense standoff with Theta Seven, who holds thousands
+  of Far God cultists hostage aboard the Sacrosanct megaship in the Mudhrid system. Theta Seven and his
+  followers sacrifice themselves by destroying the Sacrosanct megaship in Mudhrid, killing thousands of
   Far God cultists, as ACT confirms the NMLA leader is dead.
+bio_de: Sacrosanct ist ein Sternsystem im Universum von Elite Dangerous und war vom 07.12.3307 bis zum
+  13.12.3307 bedeutsam. In Verbindung mit dem Far-God-Kult und der NMLA. Die ACT steht in einer angespannten
+  Pattsituation Theta Seven gegenüber, der Tausende Anhänger des Far-God-Kults an Bord des Megaschiffs
+  Sacrosanct im System Mudhrid als Geiseln festhält. Theta Seven und seine Anhänger opfern sich selbst,
+  indem sie das Megaschiff Sacrosanct in Mudhrid zerstören und dabei Tausende Anhänger des Far-God-Kults
+  töten; die ACT bestätigt anschließend, dass der Anführer der NMLA tot ist.
+
 ---
 
 <!-- AUTO-GENERATED -->

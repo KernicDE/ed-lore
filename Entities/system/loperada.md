@@ -24,9 +24,11 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/12416/name/Loperada
 inara_url: https://inara.cz/elite/starsystem/?search=Loperada
-bio: Loperada is a star system in the Elite Dangerous universe, significant from 3302-02-24
-  to 3302-05-20.
+bio: Loperada is a star system in the Elite Dangerous universe, significant from 3302-02-24 to 3302-05-20.
 reserve: Major
+bio_de: Loperada ist ein Sternensystem im Universum von Elite Dangerous, das vom 24.02.3302 bis zum 20.05.3302
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

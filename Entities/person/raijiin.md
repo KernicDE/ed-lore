@@ -5,11 +5,15 @@ type: person
 first_seen_date: '3302-12-06'
 last_seen_date: '3303-09-29'
 mention_count: 3
-bio: Raijiin is a commander in the Elite Dangerous universe, active from 3302-12-06
-  to 3303-09-29. Closely associated with Candy Crew Guild, Buckyball Racing Club.
-  The Candy Crew Guild is dominating the midpoint of the Kick The Alien Buckyball
-  race, with Commander Nookie Mr.Smith leading followed by Commanders Raijiin and
-  Rewision.
+bio: Raijiin is a commander in the Elite Dangerous universe, active from 3302-12-06 to 3303-09-29. Closely
+  associated with Candy Crew Guild, Buckyball Racing Club. The Candy Crew Guild is dominating the midpoint
+  of the Kick The Alien Buckyball race, with Commander Nookie Mr.Smith leading followed by Commanders
+  Raijiin and Rewision.
+bio_de: Raijiin ist ein Commander im Universum von Elite Dangerous, aktiv vom 06.12.3302 bis zum 29.09.3303.
+  Steht in enger Verbindung mit der Candy Crew Guild und dem Buckyball Racing Club. Die Candy Crew Guild
+  dominiert die Mitte des Rennens Kick The Alien Buckyball, wobei Commander Nookie Mr.Smith in Führung
+  liegt und die Commander Raijiin und Rewision folgen.
+
 ---
 
 

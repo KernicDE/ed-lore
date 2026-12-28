@@ -24,8 +24,11 @@ economy: Refinery
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/16237/name/Anduliga
 inara_url: https://inara.cz/elite/starsystem/?search=Anduliga
-bio: 'Anduliga is a star system in the Elite Dangerous universe, significant from
-  3301-12-30 to 3308-05-12. Associated with Independent Cherets Labour. '
+bio: 'Anduliga is a star system in the Elite Dangerous universe, significant from 3301-12-30 to 3308-05-12.
+  Associated with Independent Cherets Labour. '
+bio_de: Anduliga ist ein Sternsystem im Elite-Dangerous-Universum und war vom 30.12.3301 bis zum 12.05.3308
+  von Bedeutung. Verbunden mit Independent Cherets Labour.
+
 ---
 
 

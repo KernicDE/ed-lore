@@ -22,8 +22,11 @@ economy: Refinery
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/28/name/Pi-Fang
 inara_url: https://inara.cz/elite/starsystem/?search=Pi-Fang
-bio: 'Pi-Fang is a star system in the Elite Dangerous universe, significant from 3302-04-01
-  to 3302-04-01. Associated with Universal Cartographics. '
+bio: 'Pi-Fang is a star system in the Elite Dangerous universe, significant from 3302-04-01 to 3302-04-01.
+  Associated with Universal Cartographics. '
+bio_de: Pi-Fang ist ein Sternsystem im Universum von Elite Dangerous, das vom 3302-04-01 bis zum 3302-04-01
+  von Bedeutung ist. Verbunden mit Universal Cartographics.
+
 ---
 
 

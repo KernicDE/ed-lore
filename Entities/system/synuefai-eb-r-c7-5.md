@@ -23,13 +23,19 @@ security: Medium
 economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/1266186/name/Synuefai%20EB-R%20c7-5
 inara_url: https://inara.cz/elite/starsystem/?search=Synuefai%20EB-R%20c7-5
-bio: 'Synuefai EB-R c7-5 is a system in Elite Dangerous, significant from 3304-02-02
-  to 3304-08-05. Associated with Alliance. Notable events include: Weekly summary
-  covering the foiled assassination attempt on Aisling Duval, Riri McAllister being
-  shot during her trial, the FIA investigation into ...; The Alliance has announced
-  plans to build an Orbis starport in the Synuefai EB-R c7-5 system, between the core
-  systems and the Alliance''s Californi...'
+bio: 'Synuefai EB-R c7-5 is a system in Elite Dangerous, significant from 3304-02-02 to 3304-08-05. Associated
+  with Alliance. Notable events include: Weekly summary covering the foiled assassination attempt on Aisling
+  Duval, Riri McAllister being shot during her trial, the FIA investigation into ...; The Alliance has
+  announced plans to build an Orbis starport in the Synuefai EB-R c7-5 system, between the core systems
+  and the Alliance''s Californi...'
 reserve: Pristine
+bio_de: 'Synuefai EB-R c7-5 ist ein System in Elite Dangerous, das vom 3304-02-02 bis zum 3304-08-05 von
+  Bedeutung war. Es ist der Allianz zugeordnet. Zu den bemerkenswerten Ereignissen gehören: eine wöchentliche
+  Zusammenfassung über den vereitelten Mordanschlag auf Aisling Duval, die Schießerei auf Riri McAllister
+  während ihres Prozesses sowie die Untersuchung des FIA …; Die Allianz hat Pläne zum Bau eines Orbis-Sternenhafens
+  im System Synuefai EB-R c7-5 bekannt gegeben, zwischen den Kernsystemen und dem kalifornischen … der
+  Allianz'
+
 ---
 
 <!-- AUTO-GENERATED -->

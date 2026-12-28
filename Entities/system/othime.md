@@ -24,11 +24,16 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/13909/name/Othime
 inara_url: https://inara.cz/elite/starsystem/?search=Othime
-bio: Othime is a star system in the Elite Dangerous universe, significant from 3304-03-09
-  to 3304-03-16. Associated with Coalition of Othime, Aegis. The Coalition of Othime
-  announced plans to build a new asteroid base for refinery expansion. The Coalition
-  of Othime has announced plans to develop refinery facilities in the Othime system
-  by constructing a new asteroid base.
+bio: Othime is a star system in the Elite Dangerous universe, significant from 3304-03-09 to 3304-03-16.
+  Associated with Coalition of Othime, Aegis. The Coalition of Othime announced plans to build a new asteroid
+  base for refinery expansion. The Coalition of Othime has announced plans to develop refinery facilities
+  in the Othime system by constructing a new asteroid base.
+bio_de: Othime ist ein Sternensystem im Universum von Elite Dangerous, das vom 09.03.3304 bis zum 16.03.3304
+  von Bedeutung war. Es steht in Verbindung mit Coalition of Othime und Aegis. Die Coalition of Othime
+  kündigte Pläne an, eine neue Asteroidenbasis zum Ausbau der Raffineriekapazitäten zu errichten. Die
+  Coalition of Othime gab Pläne bekannt, die Raffinerieeinrichtungen im Othime-System durch den Bau einer
+  neuen Asteroidenbasis auszubauen.
+
 ---
 
 

@@ -24,10 +24,12 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/17089/name/Tenche
 inara_url: https://inara.cz/elite/starsystem/?search=Tenche
-bio: 'Tenche is a star system in the Elite Dangerous universe, significant from 3306-09-17
-  to 3306-09-21. Associated with Kavanagh Spaceframes Ltd, Steel Castle Inc, Pilots
-  Federation. '
+bio: 'Tenche is a star system in the Elite Dangerous universe, significant from 3306-09-17 to 3306-09-21.
+  Associated with Kavanagh Spaceframes Ltd, Steel Castle Inc, Pilots Federation. '
 reserve: Major
+bio_de: Tenche ist ein Sternensystem im Universum von Elite Dangerous, das vom 17.09.3306 bis zum 21.09.3306
+  von Bedeutung war. Es steht in Verbindung mit Kavanagh Spaceframes Ltd, Steel Castle Inc und der Pilotenföderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

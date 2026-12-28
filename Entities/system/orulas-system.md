@@ -24,12 +24,17 @@ economy: Agriculture
 second_economy: Extraction
 reserve: Pristine
 edsm_url: https://www.edsm.net/en/system?search=Orulas
-bio: 'Orulas system is a system in Elite Dangerous, significant from 3302-02-25 to
-  3302-05-12. Associated with Blue Hand Gang. Notable events include: Professor Ishmael
-  Palin announces his retirement from the Palin Institute and plans to relocate to
-  a research centre on Maia A 3 a to study Unknown...; Authorities at Wilkes Orbital
-  announce that Professor Ishmael Palin and his research team were among those rescued
+bio: 'Orulas system is a system in Elite Dangerous, significant from 3302-02-25 to 3302-05-12. Associated
+  with Blue Hand Gang. Notable events include: Professor Ishmael Palin announces his retirement from the
+  Palin Institute and plans to relocate to a research centre on Maia A 3 a to study Unknown...; Authorities
+  at Wilkes Orbital announce that Professor Ishmael Palin and his research team were among those rescued
   from the Blue Hand Gang in the O...'
+bio_de: 'Das System Orulas ist ein System in Elite Dangerous, das vom 25.02.3302 bis zum 12.05.3302 von
+  Bedeutung war. Es steht in Verbindung mit der Blue Hand Gang. Zu den bemerkenswerten Ereignissen gehören:
+  Professor Ishmael Palin kündigt seinen Rücktritt vom Palin-Institut an und plant den Umzug in ein Forschungszentrum
+  auf Maia A 3 a, um Unknown… zu untersuchen; Die Behörden von Wilkes Orbital geben bekannt, dass Professor
+  Ishmael Palin und sein Forschungsteam zu denen gehörten, die von der Blue Hand Gang in O… gerettet wurden.'
+
 ---
 
 <!-- AUTO-GENERATED -->

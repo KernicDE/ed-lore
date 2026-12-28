@@ -24,12 +24,16 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/5205/name/Lambda%20Arae
 inara_url: https://inara.cz/elite/starsystem/?search=Lambda%20Arae
-bio: Lambda Arae is a star system in the Elite Dangerous universe, significant from
-  3304-04-06 to 3304-04-15. Associated with Atlas Corporation, Aegis, Pegasi Sector
-  security forces. The Atlas Corporation has launched a campaign to build the ACS
-  Overwatch megaship in the Lambda Arae system. The Atlas Corporation has announced
-  the successful conclusion of its campaign to build a megaship in the Lambda Arae
-  system.
+bio: Lambda Arae is a star system in the Elite Dangerous universe, significant from 3304-04-06 to 3304-04-15.
+  Associated with Atlas Corporation, Aegis, Pegasi Sector security forces. The Atlas Corporation has launched
+  a campaign to build the ACS Overwatch megaship in the Lambda Arae system. The Atlas Corporation has
+  announced the successful conclusion of its campaign to build a megaship in the Lambda Arae system.
+bio_de: Lambda Arae ist ein Sternsystem im Elite-Dangerous-Universum, das vom 06.04.3304 bis zum 15.04.3304
+  von Bedeutung war. Assoziiert mit Atlas Corporation, Aegis und den Sicherheitskräften des Pegasi Sector.
+  Die Atlas Corporation hat eine Kampagne zum Bau des Megaschiffs ACS Overwatch im Sternsystem Lambda
+  Arae gestartet. Die Atlas Corporation hat den erfolgreichen Abschluss ihrer Kampagne zum Bau eines Megaschiffs
+  im Sternsystem Lambda Arae bekanntgegeben.
+
 ---
 
 

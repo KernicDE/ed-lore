@@ -21,11 +21,15 @@ economy: Industrial
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/16704/name/Tutumu
 inara_url: https://inara.cz/elite/starsystem/?search=Tutumu
-bio: Tutumu is a star system in the Elite Dangerous universe, significant from 3302-12-22
-  to 3302-12-22. Associated with People's Tutumu Confederacy. The People's Tutumu
-  Confederacy has successfully concluded its seasonal appeal, with hundreds of pilots
-  delivering goods to North Ring in the Tutumu system.
+bio: Tutumu is a star system in the Elite Dangerous universe, significant from 3302-12-22 to 3302-12-22.
+  Associated with People's Tutumu Confederacy. The People's Tutumu Confederacy has successfully concluded
+  its seasonal appeal, with hundreds of pilots delivering goods to North Ring in the Tutumu system.
 reserve: Pristine
+bio_de: Tutumu ist ein Sternensystem im Universum von Elite Dangerous, das vom 3302-12-22 bis zum 3302-12-22
+  Bedeutung erlangte. Es steht in Verbindung mit der People's Tutumu Confederacy. Die People's Tutumu
+  Confederacy hat ihre saisonale Hilfskampagne erfolgreich abgeschlossen, an der Hunderte von Piloten
+  Güter zum North Ring im System Tutumu lieferten.
+
 ---
 
 <!-- AUTO-GENERATED -->

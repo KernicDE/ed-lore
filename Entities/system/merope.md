@@ -24,13 +24,19 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/25355/name/Merope
 inara_url: https://inara.cz/elite/starsystem/?search=Merope
-bio: 'Merope is a system in Elite Dangerous, significant from 3301-07-10 to 3308-09-01.
-  Associated with Canonn Interstellar Research Group, Federation, Aegis. Notable events
-  include: Dr Arcanonn''s Canonn research team discovered that Unknown Artefacts emit
-  a distorted morse code signal broadcasting the identity of the nearest ce...; Dr
-  Arcanonn of the Canonn Interstellar Research Group confirmed the discovery of alien
-  ''barnacle'' structures on at least two planets in the Pleiade...'
+bio: 'Merope is a system in Elite Dangerous, significant from 3301-07-10 to 3308-09-01. Associated with
+  Canonn Interstellar Research Group, Federation, Aegis. Notable events include: Dr Arcanonn''s Canonn
+  research team discovered that Unknown Artefacts emit a distorted morse code signal broadcasting the
+  identity of the nearest ce...; Dr Arcanonn of the Canonn Interstellar Research Group confirmed the discovery
+  of alien ''barnacle'' structures on at least two planets in the Pleiade...'
 reserve: Pristine
+bio_de: 'Merope ist ein System in Elite Dangerous und war vom 3301-07-10 bis zum 3308-09-01 von Bedeutung.
+  Es wird der Canonn Interstellar Research Group, der Föderation und Aegis zugeordnet. Bemerkenswerte
+  Ereignisse sind unter anderem: Dr Arcanonns Canonn-Forschungsteam entdeckte, dass unbekannte Artefakte
+  ein verzerrtes Morsecode-Signal aussenden, das die Identität des nächsten ce... überträgt; Dr Arcanonn
+  von der Canonn Interstellar Research Group bestätigte die Entdeckung außerirdischer „Barnacle“-Strukturen
+  auf mindestens zwei Planeten in den Pleiade...'
+
 ---
 
 <!-- AUTO-GENERATED -->

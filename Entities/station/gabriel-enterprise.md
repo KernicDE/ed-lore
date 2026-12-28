@@ -11,12 +11,17 @@ related_entities:
 - saunderss-dive
 - 64-arietis
 - arawere
-bio: 'Gabriel Enterprise is a system in Elite Dangerous, significant from 3301-12-14
-  to 3303-08-04. Notable events include: The technological plague continues to affect
-  starports across inhabited space.; Several starports previously closed due to Unknown
-  Artefact-related interference have been restored through the application of meta-alloys.'
+bio: 'Gabriel Enterprise is a system in Elite Dangerous, significant from 3301-12-14 to 3303-08-04. Notable
+  events include: The technological plague continues to affect starports across inhabited space.; Several
+  starports previously closed due to Unknown Artefact-related interference have been restored through
+  the application of meta-alloys.'
 system: Wolf 1301
 station_type: Orbital Station
+bio_de: 'Gabriel Enterprise ist ein System in Elite Dangerous, das vom 14.12.3301 bis zum 04.08.3303 von
+  Bedeutung war. Bemerkenswerte Ereignisse waren: Die technologische Seuche beeinflusst weiterhin Sternenhäfen
+  im besiedelten Raum. Mehrere Sternenhäfen, die zuvor wegen Störungen im Zusammenhang mit unbekannten
+  Artefakten geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wiederhergestellt.'
+
 ---
 
 <!-- AUTO-GENERATED -->

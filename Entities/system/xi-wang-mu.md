@@ -24,8 +24,10 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/15782/name/Xi%20Wang%20Mu
 inara_url: https://inara.cz/elite/starsystem/?search=Xi%20Wang%20Mu
-bio: 'Xi Wang Mu is a star system in the Elite Dangerous universe, significant from
-  3301-04-15 to 3301-04-15. '
+bio: 'Xi Wang Mu is a star system in the Elite Dangerous universe, significant from 3301-04-15 to 3301-04-15. '
+bio_de: Xi Wang Mu ist ein Sternsystem im Elite-Dangerous-Universum, das vom 15.04.3301 bis zum 15.04.3301
+  von Bedeutung war.
+
 ---
 
 

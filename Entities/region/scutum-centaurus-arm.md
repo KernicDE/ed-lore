@@ -10,8 +10,11 @@ related_entities:
 - sol
 - centaurus-reach
 - styx
-bio: 'Scutum-Centaurus Arm is a star system in the Elite Dangerous universe, significant
-  from 3301-03-01 to 3302-10-21. '
+bio: 'Scutum-Centaurus Arm is a star system in the Elite Dangerous universe, significant from 3301-03-01
+  to 3302-10-21. '
+bio_de: Scutum-Centaurus Arm ist ein Sternensystem im Universum von Elite Dangerous und war vom 01.03.3301
+  bis zum 21.10.3302 von Bedeutung.
+
 ---
 
 <!-- AUTO-GENERATED -->

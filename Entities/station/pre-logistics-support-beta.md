@@ -13,10 +13,9 @@ related_entities:
 - pleiades-sector-oi-t-c3-7
 - arietis-sector-xe-z-b4
 - orcus-crag
-bio: PRE Logistics Support Beta is a starport in the Elite Dangerous universe, significant
-  from 3304-03-02 to 3304-03-04. Associated with Empire. Scores of independent pilots
-  supported the campaign by eliminating Thargoids and recovering black boxes and personal
-  effects from Thargoid attack sites.
+bio: PRE Logistics Support Beta is a starport in the Elite Dangerous universe, significant from 3304-03-02
+  to 3304-03-04. Associated with Empire. Scores of independent pilots supported the campaign by eliminating
+  Thargoids and recovering black boxes and personal effects from Thargoid attack sites.
 distance_to_arrival: 1845.750774
 allegiance: Independent
 government: Patronage
@@ -24,6 +23,11 @@ economy: Military
 have_market: true
 have_shipyard: false
 have_outfitting: false
+bio_de: PRE Logistics Support Beta ist ein Sternenhafen im Universum von Elite Dangerous, der vom 02.03.3304
+  bis zum 04.03.3304 von Bedeutung war. Assoziiert mit dem Imperium. Zahlreiche unabhängige Piloten unterstützten
+  die Kampagne, indem sie Thargoiden vernichteten und Blackboxen sowie persönliche Habseligkeiten von
+  Angriffsstellen der Thargoiden bergen.
+
 ---
 
 <!-- AUTO-GENERATED -->

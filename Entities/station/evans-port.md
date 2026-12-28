@@ -12,8 +12,8 @@ related_entities:
 - malaikudi
 - leopold-heckmann-ring
 - parutis
-bio: 'Evans Port is a starport in the Elite Dangerous universe, significant from 3303-02-23
-  to 3303-02-23. Associated with Buckyball Racing Club. '
+bio: 'Evans Port is a starport in the Elite Dangerous universe, significant from 3303-02-23 to 3303-02-23.
+  Associated with Buckyball Racing Club. '
 distance_to_arrival: 302
 allegiance: Independent
 government: Cooperative
@@ -21,6 +21,9 @@ economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Evans Port ist ein Sternenhafen im Universum von Elite Dangerous, der vom 23.02.3303 bis zum 23.02.3303
+  von Bedeutung war. Im Zusammenhang mit dem Buckyball Racing Club.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,12 +11,18 @@ related_entities:
 - alliance
 - kumo-crew
 - california-nebula
-bio: 'Coalsack Nebula is a region in Elite Dangerous, significant from 3306-11-26
-  to 3308-11-15. Associated with Pilots Federation, Sirius Corporation, Alliance.
-  Notable events include: Thargoid forces invade the Delphi system and multiple systems
-  in the California, Coalsack and Pleiades Nebulas.; Commodore Morag Halloran reveals
-  that hundreds of naval officers from all three superpowers and Sirius have resigned
+bio: 'Coalsack Nebula is a region in Elite Dangerous, significant from 3306-11-26 to 3308-11-15. Associated
+  with Pilots Federation, Sirius Corporation, Alliance. Notable events include: Thargoid forces invade
+  the Delphi system and multiple systems in the California, Coalsack and Pleiades Nebulas.; Commodore
+  Morag Halloran reveals that hundreds of naval officers from all three superpowers and Sirius have resigned
   to join Salvation''s anti-xeno ...'
+bio_de: 'Der Coalsack Nebula ist eine Region in Elite Dangerous, die vom 26.11.3306 bis zum 15.11.3308
+  von Bedeutung war. Sie wird mit der Pilotenföderation, der Sirius Corporation und der Allianz in Verbindung
+  gebracht. Zu den bedeutenden Ereignissen gehören: Thargoid-Streitkräfte dringen in das System Delphi
+  und in mehrere Systeme in den Nebeln California, Coalsack und Plejaden ein.; Commodore Morag Halloran
+  enthüllt, dass Hunderte Marineoffiziere aller drei Supermächte und von Sirius ausgetreten sind, um sich
+  Salvations Anti-Xeno-... anzuschließen ...'
+
 ---
 
 <!-- AUTO-GENERATED -->

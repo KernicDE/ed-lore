@@ -13,8 +13,7 @@ related_entities:
 - novas
 - sosong
 - chanjie
-bio: 'Plymouth Howl is a star system in the Elite Dangerous universe, significant
-  from 3308-04-28 to 3308-05-12. '
+bio: 'Plymouth Howl is a star system in the Elite Dangerous universe, significant from 3308-04-28 to 3308-05-12. '
 distance_to_arrival: 271
 allegiance: Alliance
 government: Patronage
@@ -22,6 +21,9 @@ economy: Refinery
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Plymouth Howl ist ein Sternsystem im Universum von Elite Dangerous, das vom 28.04.3308 bis zum
+  12.05.3308 von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -5,9 +5,13 @@ type: technology
 first_seen_date: '3307-04-29'
 last_seen_date: '3307-07-22'
 mention_count: 4
-bio: 'A data format that became the focal point of a 3307 Federal surveillance debate,
-  with President Hudson seeking to exploit it for expanded monitoring while Shadow President
-  Winters championed privacy-protection countermeasures.'
+bio: A data format that became the focal point of a 3307 Federal surveillance debate, with President Hudson
+  seeking to exploit it for expanded monitoring while Shadow President Winters championed privacy-protection
+  countermeasures.
+bio_de: 'Ein Datenformat, das zum Schwerpunkt einer föderalen Überwachungsdebatte im Jahr 3307 wurde:
+  Präsident Hudson versuchte, es für eine ausgedehnte Überwachung zu nutzen, während Shadow President
+  Winters Gegenmaßnahmen zum Schutz der Privatsphäre vertrat.'
+
 ---
 
 

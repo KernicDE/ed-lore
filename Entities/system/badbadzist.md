@@ -24,9 +24,11 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/7083/name/Badbadzist
 inara_url: https://inara.cz/elite/starsystem/?search=Badbadzist
-bio: 'Badbadzist is a star system in the Elite Dangerous universe, significant from
-  3301-04-15 to 3301-04-15. '
+bio: 'Badbadzist is a star system in the Elite Dangerous universe, significant from 3301-04-15 to 3301-04-15. '
 reserve: Pristine
+bio_de: Badbadzist ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-04-15 bis 3301-04-15
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

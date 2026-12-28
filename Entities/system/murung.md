@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/4094/name/Murung
 inara_url: https://inara.cz/elite/starsystem/?search=Murung
-bio: Murung is a star system in the Elite Dangerous universe, significant from 3301-08-06
-  to 3301-08-06. Associated with Union of Bast Liberals. Newly affected systems include
-  Altair, 39 Tauri, Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali,
-  Cauani, LTT 6705, Watha, Asgaa, and Svent.
+bio: Murung is a star system in the Elite Dangerous universe, significant from 3301-08-06 to 3301-08-06.
+  Associated with Union of Bast Liberals. Newly affected systems include Altair, 39 Tauri, Kamorin, Delta
+  Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani, LTT 6705, Watha, Asgaa, and Svent.
+bio_de: Murung ist ein Sternensystem im Universum von Elite Dangerous, das am 3301-08-06 von Bedeutung
+  war. Es steht in Verbindung mit Union of Bast Liberals. Neu betroffene Systeme sind Altair, 39 Tauri,
+  Kamorin, Delta Phoenicis, Kappa Ophiuchi, Murung, LTT 14850, Gali, Cauani, LTT 6705, Watha, Asgaa und
+  Svent.
+
 ---
 
 

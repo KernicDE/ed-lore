@@ -24,8 +24,10 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/19362/name/Ennead
 inara_url: https://inara.cz/elite/starsystem/?search=Ennead
-bio: Ennead is a star system in the Elite Dangerous universe, significant from 3306-10-20
-  to 3306-10-29.
+bio: Ennead is a star system in the Elite Dangerous universe, significant from 3306-10-20 to 3306-10-29.
+bio_de: Ennead ist ein Sternensystem im Universum von Elite Dangerous, das vom 20.10.3306 bis zum 29.10.3306
+  von Bedeutung war.
+
 ---
 
 

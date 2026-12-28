@@ -11,9 +11,8 @@ related_entities:
 - earth
 - federation
 - children-of-raxxla
-bio: A major orbital station in the Mars system, Mars High is one of the Federation's
-  most prominent starports and the site of a memorable diplomatic incident involving
-  Senator Kahina Tijani Loren.
+bio: A major orbital station in the Mars system, Mars High is one of the Federation's most prominent starports
+  and the site of a memorable diplomatic incident involving Senator Kahina Tijani Loren.
 system: Sol
 station_type: Orbital Station
 distance_to_arrival: 494
@@ -24,6 +23,10 @@ second_economy: Service
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Mars High ist eine große Orbitalstation im Mars-System und eine der bedeutendsten Raumhäfen der
+  Föderation; zugleich war sie Schauplatz eines denkwürdigen diplomatischen Vorfalls unter Beteiligung
+  von Senatorin Kahina Tijani Loren.
+
 ---
 
 <!-- AUTO-GENERATED -->

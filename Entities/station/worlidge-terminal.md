@@ -11,8 +11,8 @@ related_entities:
 - lhs-3447-system
 - lhs-3447-b-1-a
 - bluford-orbital
-bio: 'Worlidge Terminal is a star system in the Elite Dangerous universe, significant
-  from 3302-02-25 to 3302-03-03. Associated with LHS 3447 Dynamic and Co, Pilots Federation. '
+bio: 'Worlidge Terminal is a star system in the Elite Dangerous universe, significant from 3302-02-25
+  to 3302-03-03. Associated with LHS 3447 Dynamic and Co, Pilots Federation. '
 system: LHS 3447
 station_type: Orbital Station
 distance_to_arrival: 92238
@@ -22,6 +22,9 @@ economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Worlidge Terminal ist ein Sternsystem im Universum von Elite Dangerous und von 25.02.3302 bis
+  03.03.3302 bedeutsam. Verbunden mit LHS 3447 Dynamic and Co und der Pilotenföderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

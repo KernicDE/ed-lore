@@ -12,10 +12,13 @@ related_entities:
 - sol
 - sagittarius-a
 - earth
-bio: Galileo station is a starport in the Elite Dangerous universe, significant from
-  3301-04-23 to 3301-04-23. Associated with Buckyball Run. The Buckyball Run A*, a
-  permanent endurance rally race to Sagittarius A*, began with pilots gathering at
-  Galileo station near Earth in Sol.
+bio: Galileo station is a starport in the Elite Dangerous universe, significant from 3301-04-23 to 3301-04-23.
+  Associated with Buckyball Run. The Buckyball Run A*, a permanent endurance rally race to Sagittarius
+  A*, began with pilots gathering at Galileo station near Earth in Sol.
+bio_de: Galileo Station ist ein Sternenhafen im Universum von Elite Dangerous, der am 23.04.3301 von Bedeutung
+  war. Verknüpft mit Buckyball Run. Die Buckyball Run A*, ein dauerhaftes Ausdauerrennen bis Sagittarius
+  A*, begann mit Piloten, die sich an der Galileo Station nahe der Erde im Sol-System versammelten.
+
 ---
 
 <!-- AUTO-GENERATED -->

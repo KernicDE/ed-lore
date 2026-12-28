@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/4648/name/BV%20Phoenicis
 inara_url: https://inara.cz/elite/starsystem/?search=BV%20Phoenicis
-bio: BV Phoenicis is a star system in the Elite Dangerous universe, significant from
-  3301-04-20 to 3301-04-20. Associated with Friends of Kui Hsien, Conservatives of
-  BV Phoenicis, Future of LTT 911 Party. Despite local traders' efforts to stimulate
-  the economy, Patreus authorised the Conservatives of BV Phoenicis to begin forfeiture.
-  Imperial mercenaries can sign up for reclamation duty aboard Aoki Dock in BV Phoenicis.
+bio: BV Phoenicis is a star system in the Elite Dangerous universe, significant from 3301-04-20 to 3301-04-20.
+  Associated with Friends of Kui Hsien, Conservatives of BV Phoenicis, Future of LTT 911 Party. Despite
+  local traders' efforts to stimulate the economy, Patreus authorised the Conservatives of BV Phoenicis
+  to begin forfeiture. Imperial mercenaries can sign up for reclamation duty aboard Aoki Dock in BV Phoenicis.
 reserve: Low
+bio_de: BV Phoenicis ist ein Sternensystem im Universum von Elite Dangerous, das am 3301-04-20 von Bedeutung
+  war. Es steht in Verbindung mit Friends of Kui Hsien, Conservatives of BV Phoenicis und Future of LTT
+  911 Party. Trotz der Bemühungen örtlicher Händler, die Wirtschaft anzukurbeln, ermächtigte Patreus die
+  Conservatives of BV Phoenicis, mit Verstaatlichungen zu beginnen. Imperiale Söldner können sich an Bord
+  von Aoki Dock in BV Phoenicis für Rückeroberungseinsätze anmelden.
+
 ---
 
 <!-- AUTO-GENERATED -->

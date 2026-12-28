@@ -24,11 +24,15 @@ economy: Industrial
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/14206/name/Socho
 inara_url: https://inara.cz/elite/starsystem/?search=Socho
-bio: 'Socho is a system in Elite Dangerous, significant from 3304-03-16 to 3304-09-02.
-  Associated with Aegis. Notable events include: Following Thargoid incursions into
-  the core systems, Aegis Core has launched a counter-Thargoid operation in Socho.;
-  The operation to clear Socho of Thargoids has concluded successfully.'
+bio: 'Socho is a system in Elite Dangerous, significant from 3304-03-16 to 3304-09-02. Associated with
+  Aegis. Notable events include: Following Thargoid incursions into the core systems, Aegis Core has launched
+  a counter-Thargoid operation in Socho.; The operation to clear Socho of Thargoids has concluded successfully.'
 reserve: Pristine
+bio_de: 'Socho ist ein System in Elite Dangerous, das vom 16.03.3304 bis zum 02.09.3304 von Bedeutung
+  war. Assoziiert mit Aegis. Bemerkenswerte Ereignisse umfassen: Nach den Einfällen der Thargoiden in
+  die Kernsysteme startete Aegis Core eine Operation gegen die Thargoiden in Socho.; Die Operation zur
+  Säuberung Sochos von Thargoiden wurde erfolgreich abgeschlossen.'
+
 ---
 
 <!-- AUTO-GENERATED -->

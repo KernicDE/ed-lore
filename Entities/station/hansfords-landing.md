@@ -13,9 +13,8 @@ related_entities:
 - synuefai-lx-r-d5-28
 - bd22-4939
 - turner-research-group
-bio: 'Hansford''s Landing is a star system in the Elite Dangerous universe, significant
-  from 3303-11-10 to 3303-11-17. Associated with Alliance, Spinward Marches Alliance
-  Concern. '
+bio: 'Hansford''s Landing is a star system in the Elite Dangerous universe, significant from 3303-11-10
+  to 3303-11-17. Associated with Alliance, Spinward Marches Alliance Concern. '
 distance_to_arrival: 986.928036
 allegiance: Independent
 government: Corporate
@@ -23,6 +22,10 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Hansford's Landing ist ein Sternensystem im Universum von Elite Dangerous, das vom 10.11.3303
+  bis zum 17.11.3303 von Bedeutung war. Steht in Verbindung mit der Allianz und Spinward Marches Alliance
+  Concern.
+
 ---
 
 <!-- AUTO-GENERATED -->

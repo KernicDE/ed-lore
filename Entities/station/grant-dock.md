@@ -11,10 +11,9 @@ related_entities:
 - wolves-of-jonai
 - hr-7047
 - jonai-merchants-guild
-bio: Grant Dock is a starport in the Elite Dangerous universe, significant from 3303-11-10
-  to 3303-11-17. Associated with Wolves of Jonai, Jonai Merchant's Guild. Hundreds
-  of pilots delivered construction materials to Grant Dock and eliminated agitators
-  in the HR 7047 system.
+bio: Grant Dock is a starport in the Elite Dangerous universe, significant from 3303-11-10 to 3303-11-17.
+  Associated with Wolves of Jonai, Jonai Merchant's Guild. Hundreds of pilots delivered construction materials
+  to Grant Dock and eliminated agitators in the HR 7047 system.
 distance_to_arrival: 2593.283593
 allegiance: Independent
 government: Dictatorship
@@ -23,6 +22,10 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Grant Dock ist ein Sternenhafen im Universum von Elite Dangerous, der vom 10.11.3303 bis zum 17.11.3303
+  Bedeutung erlangte. Er steht in Verbindung mit den Wolves of Jonai und der Jonai Merchant's Guild. Hunderte
+  Piloten lieferten Baumaterialien an den Grant Dock und beseitigten Aufrührer im System HR 7047.
+
 ---
 
 <!-- AUTO-GENERATED -->

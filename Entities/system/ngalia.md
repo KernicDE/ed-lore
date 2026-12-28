@@ -24,11 +24,14 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/1829/name/Ngalia
 inara_url: https://inara.cz/elite/starsystem/?search=Ngalia
-bio: Ngalia is a star system in the Elite Dangerous universe, significant from 3302-02-24
-  to 3304-01-12. Associated with Sirius Inc. Hundreds of pilots delivered commodities
-  to Green Enterprise in the Ngalia system and eliminated agitators to ensure trader
-  safety.
+bio: Ngalia is a star system in the Elite Dangerous universe, significant from 3302-02-24 to 3304-01-12.
+  Associated with Sirius Inc. Hundreds of pilots delivered commodities to Green Enterprise in the Ngalia
+  system and eliminated agitators to ensure trader safety.
 reserve: Pristine
+bio_de: Ngalia ist ein Sternsystem im Elite-Dangerous-Universum und war vom 24.02.3302 bis zum 12.01.3304
+  von Bedeutung. Es ist mit Sirius Inc verbunden. Hunderte Piloten lieferten Güter an Green Enterprise
+  im Sternsystem Ngalia und schalteten Aufrührer aus, um die Sicherheit der Händler zu gewährleisten.
+
 ---
 
 <!-- AUTO-GENERATED -->

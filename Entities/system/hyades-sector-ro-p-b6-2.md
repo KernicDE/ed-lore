@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/21737/name/Hyades%20Sector%20RO-P%20b6-2
 inara_url: https://inara.cz/elite/starsystem/?search=Hyades%20Sector%20RO-P%20b6-2
-bio: 'Hyades Sector RO-P b6-2 is a system in Elite Dangerous, significant from 3307-04-09
-  to 3307-07-22. Associated with Marlinist Colonies, NMLA, Marlinism Reformation Party.
-  Notable events include: Survivors of the defeated Neo-Marlinist Order of Mudhrid
-  arrive in the Marlinist Colonies aboard the Steel Majesty, requesting asylum.; Senator
-  Lorcan Scordato negotiates a conditional amnesty for the Neo-Marlinist Order of
-  Mudhrid.'
+bio: 'Hyades Sector RO-P b6-2 is a system in Elite Dangerous, significant from 3307-04-09 to 3307-07-22.
+  Associated with Marlinist Colonies, NMLA, Marlinism Reformation Party. Notable events include: Survivors
+  of the defeated Neo-Marlinist Order of Mudhrid arrive in the Marlinist Colonies aboard the Steel Majesty,
+  requesting asylum.; Senator Lorcan Scordato negotiates a conditional amnesty for the Neo-Marlinist Order
+  of Mudhrid.'
+bio_de: 'Hyades Sector RO-P b6-2 ist ein System in Elite Dangerous, das zwischen dem 09.04.3307 und dem
+  22.07.3307 von Bedeutung war. Es ist mit den Marlinist Colonies, der NMLA und der Marlinism Reformation
+  Party verbunden. Zu den bemerkenswerten Ereignissen gehören: Überlebende des besiegten Neo-Marlinist
+  Order of Mudhrid erreichen die Marlinist Colonies an Bord der Steel Majesty und bitten um Asyl. Senator
+  Lorcan Scordato verhandelt eine bedingte Amnestie für den Neo-Marlinist Order of Mudhrid.'
+
 ---
 
 

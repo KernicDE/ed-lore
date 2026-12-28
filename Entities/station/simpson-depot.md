@@ -10,8 +10,8 @@ station_type: Starport
 related_entities:
 - facece
 - imperial-palace
-bio: 'Simpson Depot is a star system in the Elite Dangerous universe, significant
-  from 3301-04-03 to 3301-04-03. Associated with Imperial Palace. '
+bio: 'Simpson Depot is a star system in the Elite Dangerous universe, significant from 3301-04-03 to 3301-04-03.
+  Associated with Imperial Palace. '
 distance_to_arrival: 348
 allegiance: Empire
 government: Patronage
@@ -20,6 +20,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Simpson Depot ist ein Sternensystem im Universum von Elite Dangerous und war vom 03.04.3301 bis
+  zum 03.04.3301 von Bedeutung. Verbunden mit Imperial Palace.
+
 ---
 
 <!-- AUTO-GENERATED -->

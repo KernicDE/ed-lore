@@ -12,8 +12,7 @@ related_entities:
 - slipher-hub
 - faust-68
 - fomalhaut
-bio: 'Dickensport is a starport in the Elite Dangerous universe, significant from
-  3301-11-04 to 3301-11-04. '
+bio: 'Dickensport is a starport in the Elite Dangerous universe, significant from 3301-11-04 to 3301-11-04. '
 distance_to_arrival: 4797
 allegiance: Federation
 government: Corporate
@@ -22,6 +21,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Dickensport ist ein Sternenhafen im Universum von Elite Dangerous, der am 04.11.3301 von Bedeutung
+  war.
+
 ---
 
 <!-- AUTO-GENERATED -->

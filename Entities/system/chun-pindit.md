@@ -5,9 +5,8 @@ type: system
 first_seen_date: '3308-09-12'
 last_seen_date: '3308-09-12'
 mention_count: 5
-bio: Chun Pindit is a system that was invaded by Thargoid forces in 3308 during the
-  broader Thargoid escalation. The system required military intervention and humanitarian
-  support to recover from the attack.
+bio: Chun Pindit is a system that was invaded by Thargoid forces in 3308 during the broader Thargoid escalation.
+  The system required military intervention and humanitarian support to recover from the attack.
 coords:
   x: -11.5625
   y: -15.40625
@@ -22,6 +21,10 @@ second_economy: Extraction
 reserve: Pristine
 edsm_url: https://www.edsm.net/en/system/id/25505/name/Chun+Pindit
 inara_url: https://inara.cz/elite/starsystem/?search=Chun+Pindit
+bio_de: Chun Pindit ist ein System, das 3308 im Rahmen der umfassenderen Thargoid-Eskalation von Thargoid-Streitkräften
+  überfallen wurde. Das System benötigte militärisches Eingreifen und humanitäre Unterstützung, um sich
+  von dem Angriff zu erholen.
+
 ---
 
 

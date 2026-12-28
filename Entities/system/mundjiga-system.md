@@ -23,12 +23,18 @@ security: High
 economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system?search=Mundjiga
-bio: Mundjiga system is a star system in the Elite Dangerous universe, significant
-  from 3302-04-21 to 3302-04-28. Associated with Imperial Navy, Mundjiga Patrons of
-  Law. Lieutenant Severin calls for loyal Imperial pilots to deliver supplies to Sagan
-  Port in the Mundjiga system. The Praetorians, a collective of former security contractors,
-  commit their forces to defending the Mundjiga system and traders delivering materials
-  for a new Majestic-class Interdictor.
+bio: Mundjiga system is a star system in the Elite Dangerous universe, significant from 3302-04-21 to
+  3302-04-28. Associated with Imperial Navy, Mundjiga Patrons of Law. Lieutenant Severin calls for loyal
+  Imperial pilots to deliver supplies to Sagan Port in the Mundjiga system. The Praetorians, a collective
+  of former security contractors, commit their forces to defending the Mundjiga system and traders delivering
+  materials for a new Majestic-class Interdictor.
+bio_de: Mundjiga ist ein Sternsystem im Elite-Dangerous-Universum und war vom 21.04.3302 bis zum 28.04.3302
+  bedeutsam. Es ist mit der Imperial Navy und den Mundjiga Patrons of Law verbunden. Leutnant Severin
+  ruft loyale imperiale Piloten dazu auf, Versorgungsgüter nach Sagan Port im Mundjiga-System zu liefern.
+  Die Praetorians, ein Kollektiv ehemaliger Sicherheitsunternehmer, stellen ihre Kräfte für die Verteidigung
+  des Mundjiga-Systems und der Händler bereit, die Materialien für einen neuen Interdictor der Majestic-Klasse
+  liefern.
+
 ---
 
 <!-- AUTO-GENERATED -->

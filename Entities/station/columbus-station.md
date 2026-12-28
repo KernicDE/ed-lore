@@ -13,9 +13,12 @@ related_entities:
 - kuiper-mining-inc
 - olympus-village
 - san-francisco
-bio: 'Columbus Station is a starport in the Elite Dangerous universe, significant
-  from 3304-10-05 to 3304-10-05. Associated with Kuiper Mining Inc., Achilles Corporation,
-  Federal Security Service. '
+bio: 'Columbus Station is a starport in the Elite Dangerous universe, significant from 3304-10-05 to 3304-10-05.
+  Associated with Kuiper Mining Inc., Achilles Corporation, Federal Security Service. '
+bio_de: Columbus Station ist ein Sternhafen im Elite-Dangerous-Universum, der am 05.10.3304 von Bedeutung
+  war. Er wird mit Kuiper Mining Inc., Achilles Corporation und dem Federal Security Service in Verbindung
+  gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

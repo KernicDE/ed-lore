@@ -24,9 +24,12 @@ economy: Extraction
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/5464/name/Ackwada
 inara_url: https://inara.cz/elite/starsystem/?search=Ackwada
-bio: 'An Imperial extraction system with ninety million inhabitants, Ackwada was placed
-  under martial law in September 3306 after the Empire suspected the Duduseklis Empire
-  League of NMLA recruitment activities.'
+bio: An Imperial extraction system with ninety million inhabitants, Ackwada was placed under martial law
+  in September 3306 after the Empire suspected the Duduseklis Empire League of NMLA recruitment activities.
+bio_de: Ackwada, ein imperiales Abbausystem mit neunzig Millionen Einwohnern, wurde im September 3306
+  unter Kriegsrecht gestellt, nachdem das Imperium die Duduseklis Empire League des Rekrutierens von Mitgliedern
+  für die NMLA verdächtigte.
+
 ---
 
 

@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/24482/name/Electra
 inara_url: https://inara.cz/elite/starsystem/?search=Electra
-bio: 'An independent cooperative system near the Pleiades, Electra was the site of
-  the first confirmed Basilisk Interceptor encounters in late 3303.'
+bio: An independent cooperative system near the Pleiades, Electra was the site of the first confirmed
+  Basilisk Interceptor encounters in late 3303.
+bio_de: Electra ist ein unabhängiges Kooperationssystem in der Nähe der Plejaden und war Ende 3303 der
+  Ort der ersten bestätigten Begegnungen mit Basilisk-Abfangjägern.
+
 ---
 
 

@@ -11,8 +11,7 @@ related_entities:
 - arawere
 - diaguandri
 - harma
-bio: Ray Gateway is a star system in the Elite Dangerous universe, significant from
-  3302-01-04 to 3302-02-24.
+bio: Ray Gateway is a star system in the Elite Dangerous universe, significant from 3302-01-04 to 3302-02-24.
 system: Diaguandri
 station_type: Orbital Station
 distance_to_arrival: 1614
@@ -23,6 +22,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Ray Gateway ist ein Sternsystem im Universum von Elite Dangerous, das vom 3302-01-04 bis zum 3302-02-24
+  Bedeutung erlangte.
+
 ---
 
 <!-- AUTO-GENERATED -->

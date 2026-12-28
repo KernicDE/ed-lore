@@ -24,9 +24,12 @@ economy: Refinery
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/85287/name/Col%20285%20Sector%20IX-T%20d3-43
 inara_url: https://inara.cz/elite/starsystem/?search=Col%20285%20Sector%20IX-T%20d3-43
-bio: A remote independent cooperative system controlled by the Canonn faction, Col
-  285 Sector IX-T d3-43 became the site of a dedicated research outpost for studying
-  Unknown Artefacts in 3302.
+bio: A remote independent cooperative system controlled by the Canonn faction, Col 285 Sector IX-T d3-43
+  became the site of a dedicated research outpost for studying Unknown Artefacts in 3302.
+bio_de: Col 285 Sector IX-T d3-43, ein abgelegenes unabhängiges Kooperativsystem, das von der Fraktion
+  Canonn kontrolliert wird, wurde im Jahr 3302 zum Standort eines eigenen Forschungsaußenpostens für die
+  Untersuchung Unbekannter Artefakte.
+
 ---
 
 

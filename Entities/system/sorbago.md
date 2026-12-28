@@ -24,8 +24,11 @@ economy: Extraction
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/9940/name/Sorbago
 inara_url: https://inara.cz/elite/starsystem/?search=Sorbago
-bio: 'Sorbago is a star system in the Elite Dangerous universe, significant from 3303-08-05
-  to 3303-08-05. Associated with Achenar Research Council, Alliance, Empire. '
+bio: 'Sorbago is a star system in the Elite Dangerous universe, significant from 3303-08-05 to 3303-08-05.
+  Associated with Achenar Research Council, Alliance, Empire. '
+bio_de: Sorbago ist ein Sternensystem im Elite-Dangerous-Universum, das am 05.08.3303 von Bedeutung war.
+  Assoziiert mit Achenar Research Council, Allianz und Imperium.
+
 ---
 
 

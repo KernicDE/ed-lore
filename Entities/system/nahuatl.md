@@ -24,10 +24,13 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/9469/name/Nahuatl
 inara_url: https://inara.cz/elite/starsystem/?search=Nahuatl
-bio: Nahuatl is a star system in the Elite Dangerous universe, significant from 3306-09-30
-  to 3306-10-16. Associated with Imperial Senate, NMLA. Martial law is declared in
-  Ackwada, Beatis, Chana and Nahuatl.
+bio: Nahuatl is a star system in the Elite Dangerous universe, significant from 3306-09-30 to 3306-10-16.
+  Associated with Imperial Senate, NMLA. Martial law is declared in Ackwada, Beatis, Chana and Nahuatl.
 reserve: Common
+bio_de: Nahuatl ist ein Sternensystem im Universum von Elite Dangerous, das von 3306-09-30 bis 3306-10-16
+  von Bedeutung war. Es steht in Verbindung mit Imperial Senate und NMLA. In Ackwada, Beatis, Chana und
+  Nahuatl wird das Kriegsrecht verhängt.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,10 +11,9 @@ related_entities:
 - aegis
 - wyrd
 - wyrd-jet-power-industries
-bio: Vonarburg Co-operative is a star system in the Elite Dangerous universe, significant
-  from 3303-10-06 to 3303-10-13. Associated with Aegis, Wyrd Jet Power Industries.
-  Aegis's third campaign concluded successfully with huge quantities of materials
-  delivered to Vonarburg Co-operative.
+bio: Vonarburg Co-operative is a star system in the Elite Dangerous universe, significant from 3303-10-06
+  to 3303-10-13. Associated with Aegis, Wyrd Jet Power Industries. Aegis's third campaign concluded successfully
+  with huge quantities of materials delivered to Vonarburg Co-operative.
 distance_to_arrival: 818
 allegiance: Independent
 government: Corporate
@@ -22,6 +21,11 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Vonarburg Co-operative ist ein Sternensystem im Universum von Elite Dangerous, das vom 06.10.3303
+  bis zum 13.10.3303 von Bedeutung war. Assoziiert mit Aegis und Wyrd Jet Power Industries. Die dritte
+  Kampagne von Aegis wurde erfolgreich abgeschlossen, nachdem enorme Mengen an Materialien nach Vonarburg
+  Co-operative geliefert worden waren.
+
 ---
 
 <!-- AUTO-GENERATED -->

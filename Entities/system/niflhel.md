@@ -24,13 +24,19 @@ economy: Refinery
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/647/name/Niflhel
 inara_url: https://inara.cz/elite/starsystem/?search=Niflhel
-bio: 'Niflhel is a system in Elite Dangerous, significant from 3304-06-15 to 3304-11-03.
-  Associated with Niflhel Corp. Notable events include: Senator Caspian Leopold launches
-  an initiative to construct a rehabilitation centre for civilians affected by heightened
-  military action in the cor...; Weekly summary covering Aisling Duval''s anti-slavery
-  campaign merging with Universal Liberty to form Unchain, Lori Jameson''s denunciation
-  of the Le...'
+bio: 'Niflhel is a system in Elite Dangerous, significant from 3304-06-15 to 3304-11-03. Associated with
+  Niflhel Corp. Notable events include: Senator Caspian Leopold launches an initiative to construct a
+  rehabilitation centre for civilians affected by heightened military action in the cor...; Weekly summary
+  covering Aisling Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori
+  Jameson''s denunciation of the Le...'
 reserve: Low
+bio_de: 'Niflhel ist ein System in Elite Dangerous, das vom 15.06.3304 bis zum 03.11.3304 von Bedeutung
+  war. Es wird mit Niflhel Corp in Verbindung gebracht. Bemerkenswerte Ereignisse sind: Senator Caspian
+  Leopold startet eine Initiative zum Bau eines Rehabilitationszentrums für Zivilisten, die von verstärkten
+  militärischen Aktionen im Kor... betroffen sind; Wöchentliche Zusammenfassung über die Zusammenlegung
+  von Aisling Duvals Antisklaverei-Kampagne mit Universal Liberty zu Unchain, Lori Jamesons Verurteilung
+  des Le...'
+
 ---
 
 <!-- AUTO-GENERATED -->

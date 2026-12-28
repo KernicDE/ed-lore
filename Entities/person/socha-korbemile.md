@@ -5,11 +5,16 @@ type: person
 first_seen_date: '3302-01-08'
 last_seen_date: '3302-04-19'
 mention_count: 3
-bio: Socha Korbemile is a pilot in the Elite Dangerous universe, active from 3302-01-08
-  to 3302-04-19. Closely associated with Canonn Interstellar Research Group. The investigation
-  identifies Socha Korbemile as a leak and explores links to Varati-based groups and
-  Dr Huros, a militant alien-life advocate. Her pilot log reveals her ship was sabotaged
-  by former Canonn member Socha Korbemile.
+bio: Socha Korbemile is a pilot in the Elite Dangerous universe, active from 3302-01-08 to 3302-04-19.
+  Closely associated with Canonn Interstellar Research Group. The investigation identifies Socha Korbemile
+  as a leak and explores links to Varati-based groups and Dr Huros, a militant alien-life advocate. Her
+  pilot log reveals her ship was sabotaged by former Canonn member Socha Korbemile.
+bio_de: Socha Korbemile ist eine Pilotin im Elite-Dangerous-Universum und war vom 08.01.3302 bis zum 19.04.3302
+  aktiv. Sie ist eng mit der Canonn Interstellar Research Group verbunden. Die Untersuchung identifiziert
+  Socha Korbemile als Informationsquelle und untersucht Verbindungen zu auf Varati ansässigen Gruppen
+  sowie zu Dr. Huros, einem militanten Verfechter außerirdischen Lebens. Ihr Pilotenlogbuch offenbart,
+  dass ihr Schiff vom ehemaligen Canonn-Mitglied Socha Korbemile sabotiert wurde.
+
 ---
 
 

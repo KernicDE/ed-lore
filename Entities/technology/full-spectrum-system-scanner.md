@@ -5,11 +5,16 @@ type: technology
 first_seen_date: '3308-09-05'
 last_seen_date: '3308-09-30'
 mention_count: 3
-bio: Full Spectrum System Scanner is a technology in the Elite Dangerous universe,
-  mentioned from 3308-09-05 to 3308-09-30. Developed or used by Pilots Federation,
-  Universal Cartographics, Eva Llewellyn. Independent explorers report an unexplained
-  reddish-orange flare near Barnard's Loop that produces strange FSS scanner feedback,
-  with no official scientific explanation yet.
+bio: Full Spectrum System Scanner is a technology in the Elite Dangerous universe, mentioned from 3308-09-05
+  to 3308-09-30. Developed or used by Pilots Federation, Universal Cartographics, Eva Llewellyn. Independent
+  explorers report an unexplained reddish-orange flare near Barnard's Loop that produces strange FSS scanner
+  feedback, with no official scientific explanation yet.
+bio_de: Der Full Spectrum System Scanner ist eine Technologie im Universum von Elite Dangerous, die vom
+  05.09.3308 bis zum 30.09.3308 erwähnt wird. Entwickelt oder genutzt von der Pilotenföderation, Universal
+  Cartographics und Eva Llewellyn. Unabhängige Entdecker berichten von einer unerklärten rötlich-orangefarbenen
+  Flare in der Nähe von Barnards Loop, die seltsames Feedback des FSS-Scanners erzeugt; eine offizielle
+  wissenschaftliche Erklärung liegt bislang nicht vor.
+
 ---
 
 

@@ -13,8 +13,7 @@ related_entities:
 - atlas
 - celaeno
 - electra
-bio: 'Arc''s Faith is a star system in the Elite Dangerous universe, significant from
-  3303-12-02 to 3303-12-02. '
+bio: 'Arc''s Faith is a star system in the Elite Dangerous universe, significant from 3303-12-02 to 3303-12-02. '
 distance_to_arrival: 12916
 allegiance: Independent
 government: Cooperative
@@ -23,6 +22,9 @@ second_economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Arc's Faith ist ein Sternsystem im Universum von Elite Dangerous, das vom 02.12.3303 bis zum 02.12.3303
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

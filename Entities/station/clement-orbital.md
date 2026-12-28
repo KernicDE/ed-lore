@@ -13,8 +13,8 @@ related_entities:
 - professor-palin
 - ram-tah
 - federal-navy
-bio: 'Clement Orbital is a starport in the Elite Dangerous universe, significant from
-  3309-05-02 to 3309-05-09. Associated with Aegis. '
+bio: 'Clement Orbital is a starport in the Elite Dangerous universe, significant from 3309-05-02 to 3309-05-09.
+  Associated with Aegis. '
 distance_to_arrival: 1231
 allegiance: Independent
 government: Feudal
@@ -23,6 +23,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Clement Orbital ist ein Sternenhafen im Universum von Elite Dangerous und war vom 02.05.3309 bis
+  zum 09.05.3309 von Bedeutung. In Verbindung mit Aegis.
+
 ---
 
 <!-- AUTO-GENERATED -->

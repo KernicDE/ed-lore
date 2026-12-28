@@ -11,11 +11,13 @@ related_entities:
 - pilots-federation
 - alliance
 - empire
-bio: An Aegis mobile research megaship, the Alexandria triggered a Thargoid attack
-  when it jumped from Delphi to HIP 16538 in mid-3307 and was subsequently barred
-  from Federal space.
+bio: An Aegis mobile research megaship, the Alexandria triggered a Thargoid attack when it jumped from
+  Delphi to HIP 16538 in mid-3307 and was subsequently barred from Federal space.
 system: Wregoe TC-X B29-0
 station_type: Megaship
+bio_de: Die Alexandria, ein mobiles Forschungs-Megaschiff von Aegis, löste durch ihren Sprung von Delphi
+  nach HIP 16538 Mitte 3307 einen Thargoid-Angriff aus und wurde daraufhin aus dem Föderationsraum verbannt.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -13,9 +13,9 @@ related_entities:
 - alliance-elite-diplomatic-corps
 - wolf-406-transport-co
 - bd-22-3573
-bio: Planck Orbital is a starport in the Elite Dangerous universe, significant from
-  3301-07-23 to 3301-07-23. Associated with Alliance Defence Force, Wolf 406 Transport
-  Co, Alliance. Bounty bonuses are being paid at Planck Orbital.
+bio: Planck Orbital is a starport in the Elite Dangerous universe, significant from 3301-07-23 to 3301-07-23.
+  Associated with Alliance Defence Force, Wolf 406 Transport Co, Alliance. Bounty bonuses are being paid
+  at Planck Orbital.
 distance_to_arrival: 146
 allegiance: Independent
 government: Corporate
@@ -23,6 +23,10 @@ economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Planck Orbital ist ein Sternenhafen im Universum von Elite Dangerous, der vom 23.07.3301 bis zum
+  23.07.3301 von Bedeutung war. Assoziiert mit Alliance Defence Force, Wolf 406 Transport Co und der Allianz.
+  Bei Planck Orbital werden Kopfgeldprämien ausgezahlt.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,9 +24,13 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/8265/name/Kwatee
 inara_url: https://inara.cz/elite/starsystem/?search=Kwatee
-bio: Kwatee is a star system in the Elite Dangerous universe, significant from 3301-06-08
-  to 3301-06-08. Associated with Law Party of HR 7327, Dukes of Mikunn. Over 1 million
-  tonnes of metal were collected in Kwatee for construction.
+bio: Kwatee is a star system in the Elite Dangerous universe, significant from 3301-06-08 to 3301-06-08.
+  Associated with Law Party of HR 7327, Dukes of Mikunn. Over 1 million tonnes of metal were collected
+  in Kwatee for construction.
+bio_de: Kwatee ist ein Sternensystem im Universum von Elite Dangerous und war vom 08.06.3301 bis 08.06.3301
+  bedeutsam. Verbindungen mit Law Party of HR 7327 und Dukes of Mikunn. In Kwatee wurden für den Bau über
+  eine Million Tonnen Metall gesammelt.
+
 ---
 
 

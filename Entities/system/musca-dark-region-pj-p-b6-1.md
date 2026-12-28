@@ -24,8 +24,11 @@ economy: Extraction
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/1470869/name/Musca%20Dark%20Region%20PJ-P%20b6-1
 inara_url: https://inara.cz/elite/starsystem/?search=Musca%20Dark%20Region%20PJ-P%20b6-1
-bio: 'Musca Dark Region PJ-P b6-1 is a star system in the Elite Dangerous universe,
-  significant from 3306-11-26 to 3308-06-23. Associated with Pilots Federation, Alliance. '
+bio: 'Musca Dark Region PJ-P b6-1 is a star system in the Elite Dangerous universe, significant from 3306-11-26
+  to 3308-06-23. Associated with Pilots Federation, Alliance. '
+bio_de: Musca Dark Region PJ-P b6-1 ist ein Sternensystem im Universum von Elite Dangerous, das von 3306-11-26
+  bis 3308-06-23 von Bedeutung war. Es steht in Verbindung mit der Pilotenföderation und der Allianz.
+
 ---
 
 

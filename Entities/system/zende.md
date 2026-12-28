@@ -22,10 +22,15 @@ economy: Extraction
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/6672/name/Zende
 inara_url: https://inara.cz/elite/starsystem/?search=Zende
-bio: Zende is a star system in the Elite Dangerous universe, significant from 3305-05-09
-  to 3305-05-16. Associated with Zende Partners, Segnen Exchange. Zende Partners launches
-  a weekly megaship transport service from Zende to Synuefe EN-H d11-96, establishing
-  The Prospect outpost in Guardian space to support research and technology development.
+bio: Zende is a star system in the Elite Dangerous universe, significant from 3305-05-09 to 3305-05-16.
+  Associated with Zende Partners, Segnen Exchange. Zende Partners launches a weekly megaship transport
+  service from Zende to Synuefe EN-H d11-96, establishing The Prospect outpost in Guardian space to support
+  research and technology development.
+bio_de: Zende ist ein Sternsystem im Elite-Dangerous-Universum, das vom 09.05.3305 bis zum 16.05.3305
+  von Bedeutung war. In Verbindung stehend mit Zende Partners, Segnen Exchange. Zende Partners startet
+  einen wöchentlichen Megaschiff-Transportservice von Zende nach Synuefe EN-H d11-96 und richtet den Außenposten
+  The Prospect im Guardian-Gebiet ein, um Forschung und Technologieentwicklung zu unterstützen.
+
 ---
 
 

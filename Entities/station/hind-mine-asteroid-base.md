@@ -13,8 +13,11 @@ related_entities:
 - perseus-dark-region-kc-v-c2-2
 - chukchan
 - t-tauri
-bio: 'Hind Mine asteroid base is a outpost in the Elite Dangerous universe, significant
-  from 3307-05-07 to 3307-06-11. Associated with Pilots Federation. '
+bio: 'Hind Mine asteroid base is a outpost in the Elite Dangerous universe, significant from 3307-05-07
+  to 3307-06-11. Associated with Pilots Federation. '
+bio_de: Die Asteroidenbasis Hind Mine ist ein Außenposten im Universum von Elite Dangerous, der vom 07.05.3307
+  bis zum 11.06.3307 von Bedeutung war. Sie wird mit der Pilotenföderation in Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

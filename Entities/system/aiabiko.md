@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/10543/name/Aiabiko
 inara_url: https://inara.cz/elite/starsystem/?search=Aiabiko
-bio: 'Aiabiko is a star system in the Elite Dangerous universe, significant from 3308-09-30
-  to 3308-09-30. Associated with Alliance Defence Force, Federal Navy. '
+bio: 'Aiabiko is a star system in the Elite Dangerous universe, significant from 3308-09-30 to 3308-09-30.
+  Associated with Alliance Defence Force, Federal Navy. '
 reserve: Major
+bio_de: Aiabiko ist ein Sternensystem im Universum von Elite Dangerous, das vom 30.09.3308 bis zum 30.09.3308
+  von Bedeutung ist. Assoziiert mit der Alliance Defence Force und der Federal Navy.
+
 ---
 
 <!-- AUTO-GENERATED -->

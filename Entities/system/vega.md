@@ -22,12 +22,18 @@ economy: Agriculture
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/11009/name/Vega
 inara_url: https://inara.cz/elite/starsystem/?search=Vega
-bio: 'Vega is a system in Elite Dangerous, significant from 3305-04-25 to 3305-05-31.
-  Associated with Fort Dixon Security, Vox Galactica. Notable events include: Commander
-  Bjorn Lennox''s Diamondback Explorer is stolen from Fort Dixon in the Vega system
-  by an unknown thief who bypassed all security protocols,...; Fort Dixon Security
-  identifies starship technician Gan Romero as the individual who stole a docked Diamondback
+bio: 'Vega is a system in Elite Dangerous, significant from 3305-04-25 to 3305-05-31. Associated with
+  Fort Dixon Security, Vox Galactica. Notable events include: Commander Bjorn Lennox''s Diamondback Explorer
+  is stolen from Fort Dixon in the Vega system by an unknown thief who bypassed all security protocols,...;
+  Fort Dixon Security identifies starship technician Gan Romero as the individual who stole a docked Diamondback
   Explorer in the Vega system, though ...'
+bio_de: 'Vega ist ein System in Elite Dangerous, das vom 25.04.3305 bis zum 31.05.3305 von Bedeutung war.
+  Es steht in Verbindung mit Fort Dixon Security und Vox Galactica. Zu den bemerkenswerten Ereignissen
+  gehören: Der Diamondback Explorer von Commander Bjorn Lennox wird von Fort Dixon im System Vega von
+  einem unbekannten Dieb gestohlen, der sämtliche Sicherheitsprotokolle umging ...; Fort Dixon Security
+  identifiziert den Raumschifftechniker Gan Romero als denjenigen, der im System Vega einen angedockten
+  Diamondback Explorer gestohlen hat, wobei allerdings ...'
+
 ---
 
 

@@ -24,10 +24,15 @@ economy: Colony
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/5110/name/Akkadia
 inara_url: https://inara.cz/elite/starsystem/?search=Akkadia
-bio: Akkadia is a star system in the Elite Dangerous universe, significant from 3301-06-10
-  to 3301-07-09. Associated with Sirius Corporation, Federal Liberal Party. Meanwhile,
-  Sirius Corporation representatives have been negotiating potential mergers with
-  Akkadia Inc and Akkadia Crimson Allied Organisation in neighbouring Akkadia.
+bio: Akkadia is a star system in the Elite Dangerous universe, significant from 3301-06-10 to 3301-07-09.
+  Associated with Sirius Corporation, Federal Liberal Party. Meanwhile, Sirius Corporation representatives
+  have been negotiating potential mergers with Akkadia Inc and Akkadia Crimson Allied Organisation in
+  neighbouring Akkadia.
+bio_de: Akkadia ist ein Sternensystem im Universum von Elite Dangerous, das vom 10.06.3301 bis zum 09.07.3301
+  von Bedeutung ist. Assoziiert mit der Sirius Corporation und der Federal Liberal Party. Unterdessen
+  haben Vertreter der Sirius Corporation über mögliche Fusionen mit Akkadia Inc und Akkadia Crimson Allied
+  Organisation im benachbarten Akkadia verhandelt.
+
 ---
 
 

@@ -11,14 +11,20 @@ related_entities:
 - bd03-2338
 - sirius-corporation
 - universal-cartographics
-bio: 'Hudson Dock is a starport in Elite Dangerous, significant from 3301-02-27 to
-  3301-03-19. Associated with Core Dynamics, Federal Navy, Universal Cartographics.
-  Notable events include: Core Dynamics announced a new partnership stage with the
-  Federal Navy to construct several new capital ships, with the first already under
-  construc...; Two war updates: (1) The Federal Navy-Polahukuna Raiders conflict shifted
+bio: 'Hudson Dock is a starport in Elite Dangerous, significant from 3301-02-27 to 3301-03-19. Associated
+  with Core Dynamics, Federal Navy, Universal Cartographics. Notable events include: Core Dynamics announced
+  a new partnership stage with the Federal Navy to construct several new capital ships, with the first
+  already under construc...; Two war updates: (1) The Federal Navy-Polahukuna Raiders conflict shifted
   as the Federation began construction of a new Farragut-class battlecruise...'
 system: Rhea
 station_type: Orbital Station
+bio_de: 'Hudson Dock ist ein Sternenhafen in Elite Dangerous und war vom 27.02.3301 bis zum 19.03.3301
+  bedeutsam. Er steht in Verbindung mit Core Dynamics, der Federal Navy und Universal Cartographics. Zu
+  den bedeutenden Ereignissen gehören: Core Dynamics kündigte eine neue Phase der Partnerschaft mit der
+  Federal Navy an, um mehrere neue Großkampfschiffe zu bauen, von denen das erste bereits im Bau war...;
+  Zwei Kriegsmeldungen: (1) Der Konflikt zwischen der Federal Navy und den Polahukuna Raiders verschob
+  sich, als die Föderation mit dem Bau eines neuen Schlachtkreuzers der Farragut-Klasse begann...'
+
 ---
 
 <!-- AUTO-GENERATED -->

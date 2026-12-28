@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/16264/name/Fedmich
 inara_url: https://inara.cz/elite/starsystem/?search=Fedmich
-bio: 'Fedmich is a system in Elite Dangerous, significant from 3303-01-26 to 3304-09-29.
-  Associated with Herculean Machines, Supratech. Notable events include: Weekly summary
-  covering Vanya Driscoll''s analysis of Alliance presidential candidates, Lloyd Hardacre''s
-  arrest after his robot exposed corporate fr...; An Alliance convoy transporting
-  personnel and military equipment is attacked in the Fedmich system.'
+bio: 'Fedmich is a system in Elite Dangerous, significant from 3303-01-26 to 3304-09-29. Associated with
+  Herculean Machines, Supratech. Notable events include: Weekly summary covering Vanya Driscoll''s analysis
+  of Alliance presidential candidates, Lloyd Hardacre''s arrest after his robot exposed corporate fr...;
+  An Alliance convoy transporting personnel and military equipment is attacked in the Fedmich system.'
 reserve: Major
+bio_de: 'Fedmich ist ein Sternensystem in Elite Dangerous, das vom 26.01.3303 bis zum 29.09.3304 von Bedeutung
+  war. Es wird mit Herculean Machines und Supratech in Verbindung gebracht. Zu den bemerkenswerten Ereignissen
+  gehören: Eine wöchentliche Zusammenfassung über Vanya Driscolls Analyse der Präsidentschaftskandidaten
+  der Allianz sowie Lloyd Hardacres Festnahme, nachdem sein Roboter Unternehmensfr...; Ein Konvoi der
+  Allianz, der Personal und militärische Ausrüstung transportiert, wird im System Fedmich angegriffen.'
+
 ---
 
 <!-- AUTO-GENERATED -->

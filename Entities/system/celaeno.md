@@ -24,10 +24,13 @@ economy: Industrial
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/23684/name/Celaeno
 inara_url: https://inara.cz/elite/starsystem/?search=Celaeno
-bio: Celaeno is a star system in the Elite Dangerous universe, significant from 3303-11-14
-  to 3303-12-02. An intriguing message has been discovered in the Celaeno system,
-  recovered from a listening post.
+bio: Celaeno is a star system in the Elite Dangerous universe, significant from 3303-11-14 to 3303-12-02.
+  An intriguing message has been discovered in the Celaeno system, recovered from a listening post.
 reserve: Pristine
+bio_de: Celaeno ist ein Sternsystem im Universum von Elite Dangerous, das vom 14.11.3303 bis zum 02.12.3303
+  von Bedeutung war. Im System Celaeno wurde eine faszinierende Nachricht entdeckt, die von einer Überwachungsstation
+  stammt.
+
 ---
 
 <!-- AUTO-GENERATED -->

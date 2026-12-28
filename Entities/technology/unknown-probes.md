@@ -5,10 +5,14 @@ type: technology
 first_seen_date: '3302-06-27'
 last_seen_date: '3302-07-28'
 mention_count: 5
-bio: Unknown Probes are alien objects related to Unknown Artefacts. When scanned with
-  an advanced discovery scanner, they emit an electro-magnetic pulse that temporarily
-  incapacitates the scanning ship, followed by a burst of sound containing an encrypted
-  image of interstellar bodies.
+bio: Unknown Probes are alien objects related to Unknown Artefacts. When scanned with an advanced discovery
+  scanner, they emit an electro-magnetic pulse that temporarily incapacitates the scanning ship, followed
+  by a burst of sound containing an encrypted image of interstellar bodies.
+bio_de: Unknown Probes sind außerirdische Objekte, die mit Unknown Artefacts in Zusammenhang stehen. Werden
+  sie mit einem Advanced Discovery Scanner gescannt, geben sie einen elektromagnetischen Impuls ab, der
+  das scannende Schiff vorübergehend außer Gefecht setzt, gefolgt von einem Schallstoß, der ein verschlüsseltes
+  Abbild interstellarer Himmelskörper enthält.
+
 ---
 
 

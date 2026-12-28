@@ -8,8 +8,8 @@ mention_count: 2
 related_entities:
 - alliance
 - rahu
-bio: 'Acharya Station is a starport in the Elite Dangerous universe, significant from
-  3303-02-23 to 3303-03-02. Associated with Alliance. '
+bio: 'Acharya Station is a starport in the Elite Dangerous universe, significant from 3303-02-23 to 3303-03-02.
+  Associated with Alliance. '
 system: Rahu
 station_type: Orbital Station
 distance_to_arrival: 1843
@@ -20,6 +20,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Acharya Station ist ein Sternenhafen im Universum von Elite Dangerous, der vom 3303-02-23 bis
+  3303-03-02 von Bedeutung war. Er ist mit der Allianz assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

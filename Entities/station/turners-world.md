@@ -11,15 +11,21 @@ related_entities:
 - imperial-internal-security-service
 - alliance
 - federal-intelligence-agency
-bio: 'Turner''s World is a system in Elite Dangerous, significant from 3304-06-09
-  to 3304-08-05. Associated with League of Reparation, Imperial Internal Security
-  Service, Alliance. Notable events include: Weekly summary covering Chief Inspector
-  Kay Kilbride''s murder by the League of Reparation, reactions to Aisling Duval and
-  Jordan Rochester''s engage...; Weekly summary covering the foiled assassination
-  attempt on Aisling Duval, Riri McAllister being shot during her trial, the FIA investigation
-  into ...'
+bio: 'Turner''s World is a system in Elite Dangerous, significant from 3304-06-09 to 3304-08-05. Associated
+  with League of Reparation, Imperial Internal Security Service, Alliance. Notable events include: Weekly
+  summary covering Chief Inspector Kay Kilbride''s murder by the League of Reparation, reactions to Aisling
+  Duval and Jordan Rochester''s engage...; Weekly summary covering the foiled assassination attempt on
+  Aisling Duval, Riri McAllister being shot during her trial, the FIA investigation into ...'
 system: Alioth
 station_type: Orbital Station
+bio_de: 'Turner''s World ist ein System in Elite Dangerous und war vom 09.06.3304 bis zum 05.08.3304 von
+  Bedeutung. In Verbindung mit der League of Reparation, dem Imperial Internal Security Service und der
+  Allianz. Zu den bemerkenswerten Ereignissen gehören: wöchentliche Zusammenfassung über den Mord an Chief
+  Inspector Kay Kilbride durch die League of Reparation, Reaktionen auf die Verlobung von Aisling Duval
+  und Jordan Rochester …; wöchentliche Zusammenfassung über den vereitelten Attentatsversuch auf Aisling
+  Duval, über Riri McAllister, die während ihres Prozesses angeschossen wurde, sowie über die Untersuchung
+  der FIA zu …'
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/11033/name/Dongzi
 inara_url: https://inara.cz/elite/starsystem/?search=Dongzi
-bio: Dongzi is a star system in the Elite Dangerous universe, significant from 3301-02-27
-  to 3301-02-28. Associated with Citizens of Tradition. Despite Senator Patreus's
-  warning, Falisci pirates continue plundering traders en route to Dongzi and Ngaiawang.
+bio: Dongzi is a star system in the Elite Dangerous universe, significant from 3301-02-27 to 3301-02-28.
+  Associated with Citizens of Tradition. Despite Senator Patreus's warning, Falisci pirates continue plundering
+  traders en route to Dongzi and Ngaiawang.
 reserve: Low
+bio_de: Dongzi ist ein Sternensystem im Universum von Elite Dangerous und war vom 27.02.3301 bis zum 28.02.3301
+  von Bedeutung. Es wird mit Citizens of Tradition in Verbindung gebracht. Trotz der Warnung von Senator
+  Patreus plündern Piraten aus Falisci weiterhin Händler auf dem Weg nach Dongzi und Ngaiawang.
+
 ---
 
 <!-- AUTO-GENERATED -->

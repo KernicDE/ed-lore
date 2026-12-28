@@ -23,11 +23,15 @@ security: Medium
 economy: Service
 edsm_url: https://www.edsm.net/en/system/id/17890/name/Persephone
 inara_url: https://inara.cz/elite/starsystem/?search=Persephone
-bio: 'Persephone is a system in Elite Dangerous, significant from 3301-05-11 to 3302-03-29.
-  Notable events include: Senator Denton Patreus officially declared war on Quivira,
-  with thousands of Imperial vessels attacking non-Imperial ships.; Senator Denton
-  Patreus declared war on Quivira, sending thousands of Imperial vessels to attack
-  non-Imperial ships.'
+bio: 'Persephone is a system in Elite Dangerous, significant from 3301-05-11 to 3302-03-29. Notable events
+  include: Senator Denton Patreus officially declared war on Quivira, with thousands of Imperial vessels
+  attacking non-Imperial ships.; Senator Denton Patreus declared war on Quivira, sending thousands of
+  Imperial vessels to attack non-Imperial ships.'
+bio_de: 'Persephone ist ein System in Elite Dangerous und von Bedeutung vom 3301-05-11 bis 3302-03-29.
+  Bemerkenswerte Ereignisse sind unter anderem: Senator Denton Patreus erklärt offiziell den Krieg an
+  Quivira, und Tausende imperiale Schiffe greifen nichtimperiale Schiffe an. Senator Denton Patreus erklärt
+  Quivira den Krieg und entsendet Tausende imperiale Schiffe, um nichtimperiale Schiffe anzugreifen.'
+
 ---
 
 

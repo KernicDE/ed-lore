@@ -11,11 +11,13 @@ related_entities:
 - taurus-mining-ventures
 - pmd2009-48
 - glorious-prospect-megaship
-bio: An Aegis mobile research megaship, the Archimedes operated in coordination with
-  the Pilots Federation and Taurus Mining Ventures during a brief but active deployment
-  in mid-3307.
+bio: An Aegis mobile research megaship, the Archimedes operated in coordination with the Pilots Federation
+  and Taurus Mining Ventures during a brief but active deployment in mid-3307.
 system: PMD2009 48
 station_type: Megaship
+bio_de: Die Archimedes ist ein mobiles Forschungs-Megaschiff von Aegis, das während eines kurzen, aber
+  aktiven Einsatzes Mitte 3307 in Abstimmung mit der Pilotenföderation und Taurus Mining Ventures operierte.
+
 ---
 
 <!-- AUTO-GENERATED -->

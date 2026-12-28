@@ -13,9 +13,9 @@ related_entities:
 - mictlan-cartel
 - facece
 - nehet
-bio: Gutierrez Terminal is a star system in the Elite Dangerous universe, significant
-  from 3301-04-16 to 3301-04-16. Associated with Mictlan Cartel. Commanders can sign
-  up at Heinkel City in Almad and Gutierrez Terminal in LTT 9810.
+bio: Gutierrez Terminal is a star system in the Elite Dangerous universe, significant from 3301-04-16
+  to 3301-04-16. Associated with Mictlan Cartel. Commanders can sign up at Heinkel City in Almad and Gutierrez
+  Terminal in LTT 9810.
 distance_to_arrival: 60
 allegiance: Independent
 government: Cooperative
@@ -23,6 +23,10 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Gutierrez Terminal ist ein Sternensystem im Universum von Elite Dangerous, das am 16.04.3301 von
+  Bedeutung war. Steht in Verbindung mit Mictlan Cartel. Commander können sich in Heinkel City in Almad
+  und in Gutierrez Terminal in LTT 9810 anmelden.
+
 ---
 
 <!-- AUTO-GENERATED -->

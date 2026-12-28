@@ -5,8 +5,11 @@ type: technology
 first_seen_date: '3307-07-12'
 last_seen_date: '3307-07-23'
 mention_count: 3
-bio: 'Engineered seeds is a technology in the Elite Dangerous universe, mentioned
-  from 3307-07-12 to 3307-07-23. Developed or used by Kumo Crew, Vox Galactica. '
+bio: 'Engineered seeds is a technology in the Elite Dangerous universe, mentioned from 3307-07-12 to 3307-07-23.
+  Developed or used by Kumo Crew, Vox Galactica. '
+bio_de: Gezüchtete Samen sind eine Technologie im Universum von Elite Dangerous, die vom 12.07.3307 bis
+  zum 23.07.3307 erwähnt wird. Entwickelt oder verwendet wurden sie von der Kumo Crew und Vox Galactica.
+
 ---
 
 

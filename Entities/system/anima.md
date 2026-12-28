@@ -24,10 +24,12 @@ economy: Industrial
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/8038/name/Anima
 inara_url: https://inara.cz/elite/starsystem/?search=Anima
-bio: An Imperial industrial patronage system with nearly three million inhabitants,
-  Anima served as a logistical hub for Herculean Machines during a major supply drive
-  in late 3304.
+bio: An Imperial industrial patronage system with nearly three million inhabitants, Anima served as a
+  logistical hub for Herculean Machines during a major supply drive in late 3304.
 reserve: Major
+bio_de: Anima, ein industrielles Patronatsystem des Imperiums mit fast drei Millionen Einwohnern, diente
+  Herculean Machines während einer großen Versorgungskampagne Ende 3304 als logistischer Knotenpunkt.
+
 ---
 
 <!-- AUTO-GENERATED -->

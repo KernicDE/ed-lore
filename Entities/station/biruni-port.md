@@ -11,9 +11,8 @@ related_entities:
 - league-of-reparation
 - universal-liberty
 - unchain
-bio: A starport in the Niflhel system, Biruni Port hosted Senator Caspian Leopold's
-  initiative to build a civilian rehabilitation centre for those affected by intensified
-  military operations in 3304.
+bio: A starport in the Niflhel system, Biruni Port hosted Senator Caspian Leopold's initiative to build
+  a civilian rehabilitation centre for those affected by intensified military operations in 3304.
 system: Niflhel
 station_type: Orbital Station
 distance_to_arrival: 1296
@@ -24,6 +23,9 @@ second_economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Biruni Port, ein Sternenhafen im Niflhel-System, beherbergte 3304 Senator Caspian Leopolds Initiative
+  zum Bau eines zivilen Rehabilitationszentrums für die von den intensivierten Militäroperationen Betroffenen.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/11780/name/Azaladshu
 inara_url: https://inara.cz/elite/starsystem/?search=Azaladshu
-bio: A Federation industrial corporate system with over fifty million inhabitants,
-  Azaladshu became the flashpoint for a dramatic secession crisis in mid-3307 when
-  the Azaladshu Free faction declared independence from the Federation.
+bio: A Federation industrial corporate system with over fifty million inhabitants, Azaladshu became the
+  flashpoint for a dramatic secession crisis in mid-3307 when the Azaladshu Free faction declared independence
+  from the Federation.
 reserve: Major
+bio_de: Azaladshu ist ein föderatives Industrieunternehmenssystem mit über fünfzig Millionen Einwohnern.
+  Im Mai 3307 wurde es zum Auslöser einer dramatischen Abspaltungskrise, als die Fraktion Azaladshu Free
+  die Unabhängigkeit von der Föderation erklärte.
+
 ---
 
 <!-- AUTO-GENERATED -->

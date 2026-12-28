@@ -12,10 +12,9 @@ related_entities:
 - 42-n-persei
 - ngalia
 - maia
-bio: Green Enterprise is a star system in the Elite Dangerous universe, significant
-  from 3304-01-05 to 3304-01-12. Associated with Sirius Inc. Hundreds of pilots delivered
-  commodities to Green Enterprise in the Ngalia system and eliminated agitators to
-  ensure trader safety.
+bio: Green Enterprise is a star system in the Elite Dangerous universe, significant from 3304-01-05 to
+  3304-01-12. Associated with Sirius Inc. Hundreds of pilots delivered commodities to Green Enterprise
+  in the Ngalia system and eliminated agitators to ensure trader safety.
 distance_to_arrival: 24
 allegiance: Independent
 government: Patronage
@@ -24,6 +23,11 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Green Enterprise ist ein Sternsystem im Universum von Elite Dangerous, das vom 05.01.3304 bis
+  zum 12.01.3304 Bedeutung erlangte. Es steht in Verbindung mit Sirius Inc. Hunderte Piloten lieferten
+  Waren nach Green Enterprise im System Ngalia und beseitigten Aufrührer, um die Sicherheit der Händler
+  zu gewährleisten.
+
 ---
 
 <!-- AUTO-GENERATED -->

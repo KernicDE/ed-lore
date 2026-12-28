@@ -24,12 +24,17 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/13039/name/Sosong
 inara_url: https://inara.cz/elite/starsystem/?search=Sosong
-bio: 'Sosong is a system in Elite Dangerous, significant from 3308-04-21 to 3308-06-29.
-  Associated with Salvation, Alliance. Notable events include: Thargoid fleets invade
-  the Didio, Novas, and Sosong systems, placing over ten billion lives at risk.; Sirius
-  Corporation claims the Thargoid incursions prove the necessity of its strategic
-  defence pact with the Alliance.'
+bio: 'Sosong is a system in Elite Dangerous, significant from 3308-04-21 to 3308-06-29. Associated with
+  Salvation, Alliance. Notable events include: Thargoid fleets invade the Didio, Novas, and Sosong systems,
+  placing over ten billion lives at risk.; Sirius Corporation claims the Thargoid incursions prove the
+  necessity of its strategic defence pact with the Alliance.'
 reserve: Major
+bio_de: 'Sosong ist ein System in Elite Dangerous, das vom 21.04.3308 bis zum 29.06.3308 von Bedeutung
+  war. Assoziiert mit Salvation und der Allianz. Bemerkenswerte Ereignisse umfassen: Thargoidenflotten
+  fallen in die Systeme Didio, Novas und Sosong ein und gefährden dabei über zehn Milliarden Menschenleben.;
+  Die Sirius Corporation behauptet, die Thargoiden-Einfälle belegten die Notwendigkeit ihres strategischen
+  Verteidigungspakts mit der Allianz.'
+
 ---
 
 <!-- AUTO-GENERATED -->

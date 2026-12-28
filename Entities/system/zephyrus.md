@@ -24,11 +24,16 @@ economy: Military
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/19003/name/Zephyrus
 inara_url: https://inara.cz/elite/starsystem/?search=Zephyrus
-bio: Zephyrus is a star system in the Elite Dangerous universe, significant from 3303-03-03
-  to 3303-03-03. Associated with Colonia Citizens Network. The Mercury Seven expedition
-  departs from Jaques Station in Colonia, inviting pilots to join a multi-stage journey
-  through the Orio-Persean Conflux, Osprey Stellar Remnant, Wagar's Reach and Zephyrus.
+bio: Zephyrus is a star system in the Elite Dangerous universe, significant from 3303-03-03 to 3303-03-03.
+  Associated with Colonia Citizens Network. The Mercury Seven expedition departs from Jaques Station in
+  Colonia, inviting pilots to join a multi-stage journey through the Orio-Persean Conflux, Osprey Stellar
+  Remnant, Wagar's Reach and Zephyrus.
 reserve: Depleted
+bio_de: Zephyrus ist ein Sternsystem im Elite-Dangerous-Universum, das vom 03.03.3303 bis zum 03.03.3303
+  von Bedeutung war. In Verbindung stehend mit Colonia Citizens Network. Die Expedition Mercury Seven
+  bricht von Jaques Station in Colonia auf und lädt Piloten ein, an einer mehrstufigen Reise durch den
+  Orio-Persean Conflux, das Osprey Stellar Remnant, Wagar's Reach und Zephyrus teilzunehmen.
+
 ---
 
 <!-- AUTO-GENERATED -->

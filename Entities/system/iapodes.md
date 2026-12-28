@@ -24,8 +24,12 @@ economy: Refinery
 second_economy: Terraforming
 edsm_url: https://www.edsm.net/en/system/id/19959/name/Iapodes
 inara_url: https://inara.cz/elite/starsystem/?search=Iapodes
-bio: 'A small independent democracy with a refinery economy, Iapodes was controlled
-  by Sirius Inc during a brief period of mention in late 3301 and early 3302.'
+bio: A small independent democracy with a refinery economy, Iapodes was controlled by Sirius Inc during
+  a brief period of mention in late 3301 and early 3302.
+bio_de: Iapodes ist eine kleine unabhängige Demokratie mit einer auf Raffinerien ausgerichteten Wirtschaft.
+  In dem kurzen Zeitraum, in dem das System Ende 3301 und Anfang 3302 erwähnt wurde, stand Iapodes unter
+  der Kontrolle von Sirius Inc.
+
 ---
 
 

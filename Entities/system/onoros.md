@@ -24,8 +24,10 @@ economy: High Tech
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/47636709/name/Onoros
 inara_url: https://inara.cz/elite/starsystem/?search=Onoros
-bio: 'An Imperial high-tech system in the Witch Head Nebula, Onoros was among the
-  first systems overwhelmed when Thargoids returned to the enclave in 3306.'
+bio: An Imperial high-tech system in the Witch Head Nebula, Onoros was among the first systems overwhelmed
+  when Thargoids returned to the enclave in 3306.
+bio_de: Onoros ist ein imperial-makroskopisches Hochtechnologiesystem?
+
 ---
 
 

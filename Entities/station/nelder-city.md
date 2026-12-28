@@ -8,8 +8,8 @@ mention_count: 4
 related_entities:
 - angeli-imperial-enterprises
 - wangal
-bio: An orbital station in the Wangal system, Nelder City became the unlikely construction
-  site for one of the galaxy's more whimsical community projects.
+bio: An orbital station in the Wangal system, Nelder City became the unlikely construction site for one
+  of the galaxy's more whimsical community projects.
 system: Wangal
 station_type: Orbital Station
 distance_to_arrival: 267
@@ -19,6 +19,9 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Nelder City ist eine Orbitstation im System Wangal und wurde unerwartet zum Bauplatz für eines
+  der skurrileren Gemeinschaftsprojekte der Galaxie.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,11 +11,10 @@ related_entities:
 - col-285-sector-ix-t-d3-43
 - bond-hub
 - varati
-bio: 'Thompson Dock is a starport in Elite Dangerous, significant from 3301-11-26
-  to 3302-04-19. Associated with Canonn Interstellar Research Group. Notable events
-  include: Over fifty Canonn Interstellar Research Group scientists arrive at Bond
-  Hub in Varati with equipment to investigate the correlation between Unknown...;
-  The Canonn Interstellar Research Group launches a campaign to construct a state-of-the-art
+bio: 'Thompson Dock is a starport in Elite Dangerous, significant from 3301-11-26 to 3302-04-19. Associated
+  with Canonn Interstellar Research Group. Notable events include: Over fifty Canonn Interstellar Research
+  Group scientists arrive at Bond Hub in Varati with equipment to investigate the correlation between
+  Unknown...; The Canonn Interstellar Research Group launches a campaign to construct a state-of-the-art
   research outpost in the Col 285 Sector IX-T d3-43 system...'
 system: Varati
 station_type: Orbital Station
@@ -26,6 +25,13 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Thompson Dock ist ein Sternenhafen in Elite Dangerous, bedeutsam vom 26.11.3301 bis zum 19.04.3302.
+  In Verbindung mit der Canonn Interstellar Research Group. Zu den bedeutenden Ereignissen gehören: Über
+  fünfzig Wissenschaftler der Canonn Interstellar Research Group treffen mit Ausrüstung am Bond Hub in
+  Varati ein, um den Zusammenhang zwischen Unbekannt... zu untersuchen; die Canonn Interstellar Research
+  Group startet eine Kampagne zum Bau eines hochmodernen Forschungsaußenpostens im System Col 285 Sector
+  IX-T d3-43...'
+
 ---
 
 <!-- AUTO-GENERATED -->

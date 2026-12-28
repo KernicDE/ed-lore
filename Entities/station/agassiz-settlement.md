@@ -11,11 +11,14 @@ related_entities:
 - the-panjabell
 - pilots-federation
 - moore-hub
-bio: An outpost in the Pleiades region, Agassiz Settlement became associated with
-  the Order of the Far God and the Pleiades Concordat during the heightened tensions
-  of mid-3307.
+bio: An outpost in the Pleiades region, Agassiz Settlement became associated with the Order of the Far
+  God and the Pleiades Concordat during the heightened tensions of mid-3307.
 system: Etain
 station_type: Planetary Settlement
+bio_de: Agassiz Settlement ist ein Außenposten in der Region der Plejaden, der in der Zeit der zunehmenden
+  Spannungen Mitte 3307 in Verbindung mit dem Order of the Far God und dem Pleiades Concordat gebracht
+  wurde.
+
 ---
 
 <!-- AUTO-GENERATED -->

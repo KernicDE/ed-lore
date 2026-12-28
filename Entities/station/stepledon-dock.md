@@ -13,10 +13,13 @@ related_entities:
 - bank-of-zaonce
 - silver-universal-plc
 - quivira
-bio: Stepledon Dock is a starport in the Elite Dangerous universe, significant from
-  3301-05-01 to 3301-05-01. Associated with Bank of Zaonce, Silver Universal PLC.
-  Quivira Electronics Plc, acting on Patreus's behalf, seizes Stepledon Dock and hires
-  freelance reclamation agents.
+bio: Stepledon Dock is a starport in the Elite Dangerous universe, significant from 3301-05-01 to 3301-05-01.
+  Associated with Bank of Zaonce, Silver Universal PLC. Quivira Electronics Plc, acting on Patreus's behalf,
+  seizes Stepledon Dock and hires freelance reclamation agents.
+bio_de: Stepledon Dock ist ein Sternenhafen im Universum von Elite Dangerous, der am 01.05.3301 von Bedeutung
+  war. Assoziiert mit Bank of Zaonce und Silver Universal PLC. Quivira Electronics Plc, im Auftrag von
+  Patreus handelnd, beschlagnahmt Stepledon Dock und stellt freie Rückeroberungsagenten an.
+
 ---
 
 <!-- AUTO-GENERATED -->

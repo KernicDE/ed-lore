@@ -22,9 +22,12 @@ economy: Industrial
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/36/name/Rakapila
 inara_url: https://inara.cz/elite/starsystem/?search=Rakapila
-bio: An independent corporate system with an industrial and high-tech economy, Rakapila
-  has been the focus of local economic development initiatives and corporate investment.
+bio: An independent corporate system with an industrial and high-tech economy, Rakapila has been the focus
+  of local economic development initiatives and corporate investment.
 reserve: Common
+bio_de: Rakapila ist ein unabhängiges Wirtschaftssystem mit einer Industrie- und Hochtechnologiewirtschaft
+  und war Schwerpunkt lokaler Initiativen zur wirtschaftlichen Entwicklung sowie von Unternehmensinvestitionen.
+
 ---
 
 <!-- AUTO-GENERATED -->

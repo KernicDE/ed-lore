@@ -11,9 +11,8 @@ related_entities:
 - bd-22-3573-flag
 - bd-22-3573
 - rhea
-bio: 'Forrester Station is a starport in the Elite Dangerous universe, significant
-  from 3301-07-19 to 3301-07-31. Associated with Federal Intelligence Agency, Justice
-  Party. '
+bio: 'Forrester Station is a starport in the Elite Dangerous universe, significant from 3301-07-19 to
+  3301-07-31. Associated with Federal Intelligence Agency, Justice Party. '
 system: BD-22 3573
 station_type: Orbital Station
 distance_to_arrival: 212
@@ -23,6 +22,9 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Forrester Station ist ein Sternenhafen im Universum von Elite Dangerous, der vom 3301-07-19 bis
+  zum 3301-07-31 von Bedeutung war. Er ist mit Federal Intelligence Agency und Justice Party assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

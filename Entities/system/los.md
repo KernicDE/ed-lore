@@ -24,9 +24,10 @@ economy: Service
 second_economy: Tourism
 edsm_url: https://www.edsm.net/en/system/id/13728538/name/Los
 inara_url: https://inara.cz/elite/starsystem/?search=Los
-bio: 'Los is a star system in the Elite Dangerous universe, significant from 3304-08-29
-  to 3304-08-29. '
+bio: 'Los is a star system in the Elite Dangerous universe, significant from 3304-08-29 to 3304-08-29. '
 reserve: Pristine
+bio_de: Los ist ein Sternensystem im Universum von Elite Dangerous, das am 29.08.3304 von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

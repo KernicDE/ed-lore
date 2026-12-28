@@ -11,8 +11,11 @@ related_entities:
 - norma-expanse
 - sol
 - rho-cassiopeiae
-bio: 'A vast and treacherous region of space, the Formidine Rift has tested the
-  limits of exploration technology and human endurance.'
+bio: A vast and treacherous region of space, the Formidine Rift has tested the limits of exploration technology
+  and human endurance.
+bio_de: Der Formidine Rift ist eine weite und tückische Region des Weltraums, die die Grenzen der Erforschungstechnologie
+  und der menschlichen Ausdauer auf die Probe gestellt hat.
+
 ---
 
 <!-- AUTO-GENERATED -->

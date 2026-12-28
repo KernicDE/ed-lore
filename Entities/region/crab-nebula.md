@@ -9,8 +9,10 @@ related_entities:
 - epsilon-indi
 - mitterand-hollow
 - sol
-bio: 'Crab Nebula is a region in the Elite Dangerous universe, significant from 3302-06-17
-  to 3302-06-17. '
+bio: 'Crab Nebula is a region in the Elite Dangerous universe, significant from 3302-06-17 to 3302-06-17. '
+bio_de: Der Crab Nebula ist eine Region im Elite-Dangerous-Universum, die vom 17.06.3302 bis zum 17.06.3302
+  von Bedeutung war.
+
 ---
 
 <!-- AUTO-GENERATED -->

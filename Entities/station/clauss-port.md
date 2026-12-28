@@ -11,9 +11,8 @@ related_entities:
 - santa-muerte
 - clauss-incorporated
 - santa-muerte-co-operative
-bio: A starport in the Santa Muerte system, Clauss Port was the destination for an
-  annual festive gift-transport campaign organised by Clauss Incorporated between
-  3301 and 3303.
+bio: A starport in the Santa Muerte system, Clauss Port was the destination for an annual festive gift-transport
+  campaign organised by Clauss Incorporated between 3301 and 3303.
 system: Santa Muerte
 station_type: Orbital Station
 distance_to_arrival: 15
@@ -24,6 +23,10 @@ second_economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: false
+bio_de: Clauss Port ist ein Sternenhafen im System Santa Muerte und war zwischen 3301 und 3303 das Ziel
+  einer jährlichen festlichen Kampagne zum Transport von Geschenken, die von Clauss Incorporated organisiert
+  wurde.
+
 ---
 
 <!-- AUTO-GENERATED -->

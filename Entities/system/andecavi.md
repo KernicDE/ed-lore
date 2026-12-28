@@ -23,9 +23,12 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/4646/name/Andecavi
 inara_url: https://inara.cz/elite/starsystem/?search=Andecavi
-bio: 'Andecavi is a star system in the Elite Dangerous universe, significant from
-  3308-10-11 to 3308-10-11. Associated with Alliance, Azimuth. '
+bio: 'Andecavi is a star system in the Elite Dangerous universe, significant from 3308-10-11 to 3308-10-11.
+  Associated with Alliance, Azimuth. '
 reserve: Major
+bio_de: Andecavi ist ein Sternsystem im Elite-Dangerous-Universum und war am 11.10.3308 von Bedeutung.
+  Verbunden mit Allianz, Azimuth.
+
 ---
 
 <!-- AUTO-GENERATED -->

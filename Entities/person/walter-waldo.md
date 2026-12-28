@@ -5,9 +5,12 @@ type: person
 first_seen_date: '3302-10-20'
 last_seen_date: '3303-10-13'
 mention_count: 3
-bio: 'Walter Waldo is a prominent figure in the Elite Dangerous universe, active from
-  3302-10-20 to 3303-10-13. Closely associated with Gyvatices Crimson Advanced Holdings,
-  Wonderful Walter''s Fish and Coffee Emporium. '
+bio: 'Walter Waldo is a prominent figure in the Elite Dangerous universe, active from 3302-10-20 to 3303-10-13.
+  Closely associated with Gyvatices Crimson Advanced Holdings, Wonderful Walter''s Fish and Coffee Emporium. '
+bio_de: Walter Waldo ist eine prominente Figur im Universum von Elite Dangerous und war vom 20.10.3302
+  bis zum 13.10.3303 aktiv. Er steht in enger Verbindung mit Gyvatices Crimson Advanced Holdings und Wonderful
+  Walter's Fish and Coffee Emporium.
+
 ---
 
 

@@ -24,8 +24,11 @@ economy: Industrial
 second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/13038/name/Wolf%20504
 inara_url: https://inara.cz/elite/starsystem/?search=Wolf%20504
-bio: 'Wolf 504 is a star system in the Elite Dangerous universe, significant from
-  3302-08-05 to 3302-08-05. Associated with Canonn Interstellar Research Group. '
+bio: 'Wolf 504 is a star system in the Elite Dangerous universe, significant from 3302-08-05 to 3302-08-05.
+  Associated with Canonn Interstellar Research Group. '
+bio_de: Wolf 504 ist ein Sternsystem im Universum von Elite Dangerous, das vom 3302-08-05 bis zum 3302-08-05
+  von Bedeutung war. Verbindung mit der Canonn Interstellar Research Group.
+
 ---
 
 

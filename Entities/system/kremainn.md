@@ -23,11 +23,14 @@ economy: Refinery
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/6302/name/Kremainn
 inara_url: https://inara.cz/elite/starsystem/?search=Kremainn
-bio: Kremainn is a star system in the Elite Dangerous universe, significant from 3301-06-22
-  to 3301-06-22. Associated with Adle's Armada, Federation. They will now operate
-  as their own power primarily in Ngaliba, Mbukuravi, and Kremainn, creating their
-  own governance system.
+bio: Kremainn is a star system in the Elite Dangerous universe, significant from 3301-06-22 to 3301-06-22.
+  Associated with Adle's Armada, Federation. They will now operate as their own power primarily in Ngaliba,
+  Mbukuravi, and Kremainn, creating their own governance system.
 reserve: Common
+bio_de: Kremainn ist ein Sternsystem im Universum von Elite Dangerous, das vom 3301-06-22 bis zum 3301-06-22
+  von Bedeutung war. Es ist mit Adle's Armada und der Föderation verbunden. Sie werden nun als eigenständige
+  Macht vor allem in Ngaliba, Mbukuravi und Kremainn tätig sein und ihr eigenes Herrschaftssystem schaffen.
+
 ---
 
 <!-- AUTO-GENERATED -->

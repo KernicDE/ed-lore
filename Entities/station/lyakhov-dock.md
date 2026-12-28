@@ -11,8 +11,8 @@ related_entities:
 - aegis
 - pilots-federation
 - ross-310-natural-services
-bio: An orbital station in the CPC 20 6743 system, Lyakhov Dock served as the logistics
-  hub for Yuri Grom's ambitious capital ship shipyard project in 3304.
+bio: An orbital station in the CPC 20 6743 system, Lyakhov Dock served as the logistics hub for Yuri Grom's
+  ambitious capital ship shipyard project in 3304.
 system: CPC 20 6743
 station_type: Orbital Station
 distance_to_arrival: 3220
@@ -23,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Eine Orbitalstation im System CPC 20 6743: Lyakhov Dock diente 3304 als logistische Drehscheibe
+  für Yuri Groms ambitioniertes Projekt einer Werft für Großkampfschiffe.'
+
 ---
 
 <!-- AUTO-GENERATED -->

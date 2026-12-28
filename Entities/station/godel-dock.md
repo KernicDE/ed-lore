@@ -11,8 +11,8 @@ related_entities:
 - quivira
 - stapledon-dock
 - summerland
-bio: An orbital station in the Quivira system, Godel Dock became the unlikely headquarters
-  of a popular resistance movement against Imperial debt reclamation.
+bio: An orbital station in the Quivira system, Godel Dock became the unlikely headquarters of a popular
+  resistance movement against Imperial debt reclamation.
 system: Quivira
 station_type: Orbital Station
 distance_to_arrival: 2620
@@ -23,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Godel Dock ist eine Orbitstation im System Quivira und wurde unerwartet zum Hauptsitz einer populären
+  Widerstandsbewegung gegen die imperiale Schuldenrückführung.
+
 ---
 
 <!-- AUTO-GENERATED -->

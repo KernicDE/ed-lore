@@ -24,11 +24,15 @@ economy: Extraction
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/5/name/Dahan
 inara_url: https://inara.cz/elite/starsystem/?search=Dahan
-bio: Dahan is a star system in the Elite Dangerous universe, significant from 3301-06-10
-  to 3301-12-21. Associated with Alliance. Following the failed Federal invasion of
-  Eranin in late 3300, Federal and Alliance campaigners clashed politically in the
-  Dahan sector.
+bio: Dahan is a star system in the Elite Dangerous universe, significant from 3301-06-10 to 3301-12-21.
+  Associated with Alliance. Following the failed Federal invasion of Eranin in late 3300, Federal and
+  Alliance campaigners clashed politically in the Dahan sector.
 reserve: Depleted
+bio_de: Dahan ist ein Sternsystem im Universum von Elite Dangerous, das vom 10.06.3301 bis zum 21.12.3301
+  von Bedeutung war. Es steht in Verbindung mit der Allianz. Nach der gescheiterten föderalen Invasion
+  von Eranin Ende 3300 lieferten sich föderale und der Allianz nahestehende Agitatoren im Sektor Dahan
+  einen politischen Konflikt.
+
 ---
 
 <!-- AUTO-GENERATED -->

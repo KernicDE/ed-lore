@@ -11,13 +11,17 @@ related_entities:
 - alioth
 - mars
 - prism
-bio: Cambridge is a star system in the Elite Dangerous universe, significant from
-  3301-03-27 to 3303-01-20. Associated with Alliance. Loren is currently on Earth,
-  having been greeted by cheering crowds at Cambridge spaceport before meeting Ambassador
-  Waite in London. Federal Times reporter Jason Nygaard notes unusual ship movements
-  around Cambridge on Earth.
+bio: Cambridge is a star system in the Elite Dangerous universe, significant from 3301-03-27 to 3303-01-20.
+  Associated with Alliance. Loren is currently on Earth, having been greeted by cheering crowds at Cambridge
+  spaceport before meeting Ambassador Waite in London. Federal Times reporter Jason Nygaard notes unusual
+  ship movements around Cambridge on Earth.
 system: Sol
 station_type: Planetary Port
+bio_de: Cambridge ist ein Sternsystem im Universum von Elite Dangerous, das vom 27.03.3301 bis zum 20.01.3303
+  von Bedeutung ist. Assoziiert mit der Allianz. Loren befindet sich derzeit auf der Erde; er wurde vom
+  Jubel der Menge am Raumhafen Cambridge begrüßt, bevor er Botschafter Waite in London traf. Der Federal-Times-Reporter
+  Jason Nygaard weist auf ungewöhnliche Schiffsbewegungen rund um das irdische Cambridge hin.
+
 ---
 
 <!-- AUTO-GENERATED -->

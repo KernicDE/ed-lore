@@ -8,8 +8,8 @@ mention_count: 2
 related_entities:
 - union-of-lidpar-green-party
 - lidpar
-bio: 'Carlisle Station is a starport in the Elite Dangerous universe, significant
-  from 3303-03-23 to 3303-03-30. Associated with Union of Lidpar Green Party. '
+bio: 'Carlisle Station is a starport in the Elite Dangerous universe, significant from 3303-03-23 to 3303-03-30.
+  Associated with Union of Lidpar Green Party. '
 system: Lidpar
 station_type: Orbital Station
 distance_to_arrival: 985
@@ -20,6 +20,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Carlisle Station ist ein Sternenhafen im Universum von Elite Dangerous, der von 3303-03-23 bis
+  3303-03-30 von Bedeutung war. Er steht in Verbindung mit Union of Lidpar Green Party.
+
 ---
 
 <!-- AUTO-GENERATED -->

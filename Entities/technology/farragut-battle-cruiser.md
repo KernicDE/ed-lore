@@ -5,10 +5,14 @@ type: technology
 first_seen_date: '3301-04-02'
 last_seen_date: '3309-05-18'
 mention_count: 4
-bio: The Farragut-class Battle Cruiser is the primary capital ship of the Federal Navy.
-  Massive and heavily armed, these vessels serve as flagships for Federal fleets and are
-  capable of deploying fighter squadrons. They represent the pinnacle of Federal military
-  engineering.
+bio: The Farragut-class Battle Cruiser is the primary capital ship of the Federal Navy. Massive and heavily
+  armed, these vessels serve as flagships for Federal fleets and are capable of deploying fighter squadrons.
+  They represent the pinnacle of Federal military engineering.
+bio_de: Der Schlachtkreuzer der Farragut-Klasse ist das wichtigste Großkampfschiff der Federal Navy. Die
+  massiven und schwer bewaffneten Schiffe dienen als Flaggschiffe der Flotten der Föderation und können
+  Jagdgeschwader einsetzen. Sie stellen den Höhepunkt der militärischen Ingenieurkunst der Föderation
+  dar.
+
 ---
 
 

@@ -24,11 +24,15 @@ economy: Extraction
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/17589/name/Lunguni
 inara_url: https://inara.cz/elite/starsystem/?search=Lunguni
-bio: Lunguni is a star system in the Elite Dangerous universe, significant from 3304-03-31
-  to 3304-03-31. Associated with Aegis. Admiral Aden Tanner announced the Acropolis
-  has been dispatched to Lunguni while the Vanguard operates in Mentor, but both will
-  periodically relocate for strategic effectiveness.
+bio: Lunguni is a star system in the Elite Dangerous universe, significant from 3304-03-31 to 3304-03-31.
+  Associated with Aegis. Admiral Aden Tanner announced the Acropolis has been dispatched to Lunguni while
+  the Vanguard operates in Mentor, but both will periodically relocate for strategic effectiveness.
 reserve: Major
+bio_de: Lunguni ist ein Sternsystem im Universum von Elite Dangerous und war vom 3304-03-31 bis zum 3304-03-31
+  bedeutsam. Es ist assoziiert mit Aegis. Admiral Aden Tanner kündigte an, dass die Acropolis nach Lunguni
+  entsandt wurde, während die Vanguard in Mentor eingesetzt ist, doch beide werden sich zur strategischen
+  Effektivität regelmäßig verlegen.
+
 ---
 
 <!-- AUTO-GENERATED -->

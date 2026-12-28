@@ -22,9 +22,13 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/6125/name/Airman%20Di
 inara_url: https://inara.cz/elite/starsystem/?search=Airman%20Di
-bio: Airman Di is a star system in the Elite Dangerous universe, significant from
-  3304-02-09 to 3304-02-16. Associated with Utopia, The Official Airman Di Front.
-  The Official Airman Di Front will oversee the initiative.
+bio: Airman Di is a star system in the Elite Dangerous universe, significant from 3304-02-09 to 3304-02-16.
+  Associated with Utopia, The Official Airman Di Front. The Official Airman Di Front will oversee the
+  initiative.
+bio_de: Airman Di ist ein Sternensystem im Universum von Elite Dangerous, das vom 09.02.3304 bis zum 16.02.3304
+  von Bedeutung ist. Assoziiert mit Utopia und The Official Airman Di Front. The Official Airman Di Front
+  wird die Initiative überwachen.
+
 ---
 
 

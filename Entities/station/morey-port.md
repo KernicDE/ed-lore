@@ -11,10 +11,9 @@ related_entities:
 - ross-310-natural-services
 - ross-310-cartel
 - ross-310
-bio: Morey Port is a starport in the Elite Dangerous universe, significant from 3304-04-06
-  to 3304-04-06. Associated with Ross 310 Natural Services, Ross 310 Cartel. Both
-  factions received support from independent combat pilots, but ultimately only one
-  victor emerged.
+bio: Morey Port is a starport in the Elite Dangerous universe, significant from 3304-04-06 to 3304-04-06.
+  Associated with Ross 310 Natural Services, Ross 310 Cartel. Both factions received support from independent
+  combat pilots, but ultimately only one victor emerged.
 distance_to_arrival: 198
 allegiance: Independent
 government: Corporate
@@ -22,6 +21,10 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Morey Port ist ein Sternenhafen im Elite-Dangerous-Universum, der am 3304-04-06 von Bedeutung
+  war. Er ist mit Ross 310 Natural Services und Ross 310 Cartel verbunden. Beide Fraktionen erhielten
+  Unterstützung von unabhängigen Kampfpiloten, doch letztlich setzte sich nur eine als Siegerin durch.
+
 ---
 
 <!-- AUTO-GENERATED -->

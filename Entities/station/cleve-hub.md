@@ -11,10 +11,13 @@ related_entities:
 - eravate
 - asellus-primus
 - adles-armada
-bio: 'Cleve Hub is a star system in the Elite Dangerous universe, significant from
-  3303-06-30 to 3303-07-07. Associated with Pilots Federation, Adle''s Armada. '
+bio: 'Cleve Hub is a star system in the Elite Dangerous universe, significant from 3303-06-30 to 3303-07-07.
+  Associated with Pilots Federation, Adle''s Armada. '
 system: Asellus Primus
 station_type: Orbital Station
+bio_de: Cleve Hub ist ein Sternsystem im Elite-Dangerous-Universum, das vom 30.06.3303 bis zum 07.07.3303
+  von Bedeutung war. Es wird mit der Pilotenföderation und Adle's Armada in Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

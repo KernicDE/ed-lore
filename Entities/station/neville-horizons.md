@@ -11,8 +11,8 @@ related_entities:
 - explorers-association
 - universal-cartographics
 - pleiades-nebula
-bio: A starport in the Kaushpoos system, Neville Horizons has served as a logistical
-  centre for both exploratory expansion and anti-xeno research efforts.
+bio: A starport in the Kaushpoos system, Neville Horizons has served as a logistical centre for both exploratory
+  expansion and anti-xeno research efforts.
 system: Kaushpoos
 station_type: Orbital Station
 distance_to_arrival: 8
@@ -23,6 +23,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Neville Horizons ist ein Sternenhafen im System Kaushpoos und diente sowohl der logistischen Unterstützung
+  explorativer Expansionen als auch der Forschung gegen die Xenos.
+
 ---
 
 <!-- AUTO-GENERATED -->

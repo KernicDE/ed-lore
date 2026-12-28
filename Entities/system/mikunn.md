@@ -24,11 +24,16 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/2005/name/Mikunn
 inara_url: https://inara.cz/elite/starsystem/?search=Mikunn
-bio: Mikunn is a star system in the Elite Dangerous universe, significant from 3301-07-27
-  to 3302-07-07. Associated with Dukes of Mikunn. The Dukes of Mikunn mobilised their
-  mercenaries to assist Cerberus Plague-affected systems. Drawing on experience from
-  a similar plague in HR 7327, Mikunn, Sukua, and Sefry, they are moving stockpiled
-  medicine and medical scientists to find the source.
+bio: Mikunn is a star system in the Elite Dangerous universe, significant from 3301-07-27 to 3302-07-07.
+  Associated with Dukes of Mikunn. The Dukes of Mikunn mobilised their mercenaries to assist Cerberus
+  Plague-affected systems. Drawing on experience from a similar plague in HR 7327, Mikunn, Sukua, and
+  Sefry, they are moving stockpiled medicine and medical scientists to find the source.
+bio_de: Mikunn ist ein Sternsystem im Universum von Elite Dangerous und war vom 3301-07-27 bis zum 3302-07-07
+  von Bedeutung. Es wird den Dukes of Mikunn zugeordnet. Die Dukes of Mikunn mobilisierten ihre Söldner,
+  um von der Cerberus Plague betroffene Systeme zu unterstützen. Gestützt auf ihre Erfahrungen mit einer
+  ähnlichen Seuche in HR 7327, Mikunn, Sukua und Sefry verlegen sie eingelagerte Medikamente und medizinische
+  Wissenschaftler, um die Quelle ausfindig zu machen.
+
 ---
 
 

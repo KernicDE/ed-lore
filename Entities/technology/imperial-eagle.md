@@ -5,11 +5,15 @@ type: technology
 first_seen_date: '3301-09-10'
 last_seen_date: '3302-11-19'
 mention_count: 3
-bio: Imperial Eagle is a technology in the Elite Dangerous universe, mentioned from
-  3301-09-10 to 3302-11-19. Developed or used by Imperial Navy, Gutamaya Shipyards,
-  Core Dynamics. Gutamaya Shipyards unveiled the Imperial Eagle, a successor to the
-  Eagle Mk II. Manufactured for the Imperial Navy, it requires Outsider rank or above
-  and retails at 110,825 CR.
+bio: Imperial Eagle is a technology in the Elite Dangerous universe, mentioned from 3301-09-10 to 3302-11-19.
+  Developed or used by Imperial Navy, Gutamaya Shipyards, Core Dynamics. Gutamaya Shipyards unveiled the
+  Imperial Eagle, a successor to the Eagle Mk II. Manufactured for the Imperial Navy, it requires Outsider
+  rank or above and retails at 110,825 CR.
+bio_de: Imperial Eagle ist eine Technologie im Universum von Elite Dangerous, die vom 10.09.3301 bis zum
+  19.11.3302 erwähnt wird. Entwickelt oder verwendet von der Imperial Navy, Gutamaya Shipyards und Core
+  Dynamics. Gutamaya Shipyards stellte die Imperial Eagle vor, eine Nachfolgerin der Eagle Mk II. Sie
+  wurde für die Imperial Navy gefertigt, erfordert den Rang Outsider oder höher und kostet 110.825 CR.
+
 ---
 
 

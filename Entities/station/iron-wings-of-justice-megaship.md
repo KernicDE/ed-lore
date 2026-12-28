@@ -13,9 +13,11 @@ related_entities:
 - pilots-federation
 - silver-legal-group
 - tsao-tach
-bio: 'Iron Wings of Justice megaship is a star system in the Elite Dangerous universe,
-  significant from 3307-06-03 to 3307-06-10. Associated with Core Dynamics, Pilots
-  Federation, Jupiter Division. '
+bio: 'Iron Wings of Justice megaship is a star system in the Elite Dangerous universe, significant from
+  3307-06-03 to 3307-06-10. Associated with Core Dynamics, Pilots Federation, Jupiter Division. '
+bio_de: Iron Wings of Justice ist ein Sternsystem im Universum von Elite Dangerous und war vom 03.06.3307
+  bis zum 10.06.3307 von Bedeutung. Verbindung mit Core Dynamics, Pilotenföderation und Jupiter Division.
+
 ---
 
 <!-- AUTO-GENERATED -->

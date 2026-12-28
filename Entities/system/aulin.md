@@ -24,10 +24,14 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/26/name/Aulin
 inara_url: https://inara.cz/elite/starsystem/?search=Aulin
-bio: Aulin is a star system in the Elite Dangerous universe, significant from 3301-06-10
-  to 3301-06-10. Associated with Alliance. The real winner appears to be Shadow President
-  Winters, whose Liberals took the lead in historically Republican Aulin and are establishing
-  a new command centre aboard Aulin Enterprise.
+bio: Aulin is a star system in the Elite Dangerous universe, significant from 3301-06-10 to 3301-06-10.
+  Associated with Alliance. The real winner appears to be Shadow President Winters, whose Liberals took
+  the lead in historically Republican Aulin and are establishing a new command centre aboard Aulin Enterprise.
+bio_de: 'Aulin ist ein Sternensystem im Universum von Elite Dangerous und war am 3301-06-10 von Bedeutung.
+  Verbundene Organisationen: Allianz. Der eigentliche Gewinner scheint Shadow President Winters zu sein,
+  deren Liberale in dem historisch republikanisch geprägten Aulin die Führung übernahmen und ein neues
+  Kommandozentrum an Bord der Aulin Enterprise einrichteten.'
+
 ---
 
 

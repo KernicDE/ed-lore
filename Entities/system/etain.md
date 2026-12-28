@@ -18,12 +18,17 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/12920/name/Etain
 inara_url: https://inara.cz/elite/starsystem/?search=Etain
-bio: Etain is a Federal system that became notable for abandoned Far God cult outposts
-  discovered on Etain 4a and 4c. Exotheologian Dr Alfred Ulyanov studied the sites
-  and suggested sect members had fled to secret outposts and entered suspended animation
-  to await the Far God's arrival. Evidence indicated both settlements were attacked,
-  but no trace of inhabitants remained.
+bio: Etain is a Federal system that became notable for abandoned Far God cult outposts discovered on Etain
+  4a and 4c. Exotheologian Dr Alfred Ulyanov studied the sites and suggested sect members had fled to
+  secret outposts and entered suspended animation to await the Far God's arrival. Evidence indicated both
+  settlements were attacked, but no trace of inhabitants remained.
 reserve: Low
+bio_de: Etain ist ein föderales System, das durch verlassene Außenposten des Far-Gott-Kults bekannt wurde,
+  die auf Etain 4a und 4c entdeckt wurden. Der Exotheologe Dr. Alfred Ulyanov untersuchte die Stätten
+  und vermutete, dass Sektmitglieder in geheime Außenposten geflohen und in den Schlafmodus versetzt worden
+  seien, um auf die Ankunft des Far-Gottes zu warten. Indizien deuteten darauf hin, dass beide Siedlungen
+  angegriffen worden waren, doch es blieb keine Spur der Bewohner zurück.
+
 ---
 
 # Etain

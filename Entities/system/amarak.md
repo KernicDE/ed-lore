@@ -24,11 +24,14 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/9782/name/Amarak
 inara_url: https://inara.cz/elite/starsystem/?search=Amarak
-bio: Amarak is a star system in the Elite Dangerous universe, significant from 3302-03-16
-  to 3302-03-16. Associated with Adle's Armada, Blood Brothers, Contrail. Competitors
-  included Blood Brothers from Alrai, Ronin of Amarak, Triadius, Contrail, and the
-  Balkan Intergalactic Guerrillas.
+bio: Amarak is a star system in the Elite Dangerous universe, significant from 3302-03-16 to 3302-03-16.
+  Associated with Adle's Armada, Blood Brothers, Contrail. Competitors included Blood Brothers from Alrai,
+  Ronin of Amarak, Triadius, Contrail, and the Balkan Intergalactic Guerrillas.
 reserve: Common
+bio_de: Amarak ist ein Sternensystem im Elite-Dangerous-Universum, das am 3302-03-16 von Bedeutung war.
+  Es steht in Verbindung mit Adle's Armada, den Blood Brothers und Contrail. Zu den Teilnehmern gehörten
+  die Blood Brothers aus Alrai, Ronin of Amarak, Triadius, Contrail und die Balkan Intergalactic Guerrillas.
+
 ---
 
 <!-- AUTO-GENERATED -->

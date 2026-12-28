@@ -13,13 +13,16 @@ coords:
   z: -0.84375
 edsm_url: https://www.edsm.net/en/system/id/5483173/name/Wregoe%20TV-L%20C24-0
 inara_url: https://inara.cz/elite/starsystem/?search=Wregoe%20TV-L%20C24-0
-bio: 'Wregoe TV-L C24-0 is a star system in the Elite Dangerous universe, significant
-  from 3301-03-18 to 3301-03-18. '
+bio: 'Wregoe TV-L C24-0 is a star system in the Elite Dangerous universe, significant from 3301-03-18
+  to 3301-03-18. '
 allegiance: Independent
 government: None
 population: 0
 security: Anarchy
 economy: None
+bio_de: Wregoe TV-L C24-0 ist ein Sternsystem im Elite-Dangerous-Universum, das am 18.03.3301 von Bedeutung
+  war.
+
 ---
 
 

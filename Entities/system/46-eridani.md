@@ -15,13 +15,15 @@ coords:
   z: -640.71875
 edsm_url: https://www.edsm.net/en/system/id/1866069/name/46%20Eridani
 inara_url: https://inara.cz/elite/starsystem/?search=46%20Eridani
-bio: '46 Eridani is a star system in the Elite Dangerous universe, significant from
-  3303-05-04 to 3303-05-04. '
+bio: '46 Eridani is a star system in the Elite Dangerous universe, significant from 3303-05-04 to 3303-05-04. '
 allegiance: Independent
 government: None
 population: 0
 security: Anarchy
 economy: None
+bio_de: 46 Eridani ist ein Sternensystem im Universum von Elite Dangerous, das von 3303-05-04 bis 3303-05-04
+  von Bedeutung war.
+
 ---
 
 

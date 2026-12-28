@@ -24,11 +24,14 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/18040/name/Coriccha
 inara_url: https://inara.cz/elite/starsystem/?search=Coriccha
-bio: Coriccha is a star system in the Elite Dangerous universe, significant from 3301-05-06
-  to 3301-05-06. The announced systems include Hip 53688, Tinia, 78 Ursae Majoris,
-  Su, Furuhjlem I-645, Saga, Delphin, Nanoman, Coriccha and Ross 860, with another
-  dozen expected to be added.
+bio: Coriccha is a star system in the Elite Dangerous universe, significant from 3301-05-06 to 3301-05-06.
+  The announced systems include Hip 53688, Tinia, 78 Ursae Majoris, Su, Furuhjlem I-645, Saga, Delphin,
+  Nanoman, Coriccha and Ross 860, with another dozen expected to be added.
 reserve: Depleted
+bio_de: Coriccha ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-05-06 bis 3301-05-06
+  von Bedeutung war. Zu den angekündigten Systemen gehören Hip 53688, Tinia, 78 Ursae Majoris, Su, Furuhjlem
+  I-645, Saga, Delphin, Nanoman, Coriccha und Ross 860; es wird erwartet, dass weitere zwölf hinzukommen.
+
 ---
 
 <!-- AUTO-GENERATED -->

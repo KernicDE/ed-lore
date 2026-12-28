@@ -24,8 +24,11 @@ economy: Refinery
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/2593/name/Ninabin
 inara_url: https://inara.cz/elite/starsystem/?search=Ninabin
-bio: 'Ninabin is a star system in the Elite Dangerous universe, significant from 3306-09-21
-  to 3306-10-01. Associated with Pilots Federation. '
+bio: 'Ninabin is a star system in the Elite Dangerous universe, significant from 3306-09-21 to 3306-10-01.
+  Associated with Pilots Federation. '
+bio_de: Ninabin ist ein Sternsystem im Universum von Elite Dangerous, das vom 21.09.3306 bis zum 01.10.3306
+  von Bedeutung war. Es steht in Verbindung mit der Pilotenföderation.
+
 ---
 
 

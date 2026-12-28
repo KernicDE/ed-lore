@@ -24,8 +24,11 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/11768/name/Cornsar
 inara_url: https://inara.cz/elite/starsystem/?search=Cornsar
-bio: Cornsar is an agricultural system where Salvation tested his anti-xeno superweapon
-  against a Thargoid fleet in 3307.
+bio: Cornsar is an agricultural system where Salvation tested his anti-xeno superweapon against a Thargoid
+  fleet in 3307.
+bio_de: Cornsar ist ein Agrarsystem, in dem Salvation 3307 seine Anti-Xeno-Superwaffe gegen eine Thargoid-Flotte
+  erprobte.
+
 ---
 
 # Cornsar

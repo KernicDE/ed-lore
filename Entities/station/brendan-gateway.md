@@ -13,11 +13,10 @@ related_entities:
 - quivira-electronics-plc
 - quivira
 - godel-dock
-bio: Brendan Gateway is a star system in the Elite Dangerous universe, significant
-  from 3301-05-05 to 3301-05-05. Associated with Nationalists of Quivira. After Imperial
-  ground troops seized Godel Dock, the People's Quivira for Equality Party retreated
-  to Brendan Gateway before launching a counterattack with independent and Federal
-  pilots.
+bio: Brendan Gateway is a star system in the Elite Dangerous universe, significant from 3301-05-05 to
+  3301-05-05. Associated with Nationalists of Quivira. After Imperial ground troops seized Godel Dock,
+  the People's Quivira for Equality Party retreated to Brendan Gateway before launching a counterattack
+  with independent and Federal pilots.
 distance_to_arrival: 40.977537
 allegiance: Empire
 government: Corporate
@@ -26,6 +25,11 @@ second_economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: false
+bio_de: Brendan Gateway ist ein Sternensystem im Universum von Elite Dangerous und war vom 3301-05-05
+  bis zum 3301-05-05 von Bedeutung. Verknüpft mit Nationalists of Quivira. Nachdem kaiserliche Bodentruppen
+  Godel Dock eingenommen hatten, zog sich die People's Quivira for Equality Party nach Brendan Gateway
+  zurück, bevor sie mit unabhängigen und Föderationspiloten einen Gegenangriff startete.
+
 ---
 
 <!-- AUTO-GENERATED -->

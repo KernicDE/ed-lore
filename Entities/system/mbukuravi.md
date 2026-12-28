@@ -23,11 +23,14 @@ economy: Agriculture
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/435/name/Mbukuravi
 inara_url: https://inara.cz/elite/starsystem/?search=Mbukuravi
-bio: Mbukuravi is a star system in the Elite Dangerous universe, significant from
-  3301-06-22 to 3301-06-22. Associated with Adle's Armada, Federation. They will now
-  operate as their own power primarily in Ngaliba, Mbukuravi, and Kremainn, creating
-  their own governance system.
+bio: Mbukuravi is a star system in the Elite Dangerous universe, significant from 3301-06-22 to 3301-06-22.
+  Associated with Adle's Armada, Federation. They will now operate as their own power primarily in Ngaliba,
+  Mbukuravi, and Kremainn, creating their own governance system.
 reserve: Depleted
+bio_de: Mbukuravi ist ein Sternsystem im Universum von Elite Dangerous, das am 22.06.3301 von Bedeutung
+  war. Es steht in Verbindung mit Adle's Armada und der Föderation. Sie werden nun vor allem in Ngaliba,
+  Mbukuravi und Kremainn als eigenständige Macht agieren und ihre eigene Regierungsform schaffen.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -13,8 +13,8 @@ related_entities:
 - chun-pindit
 - tekkeitjal
 - hip-22460
-bio: 'Samuda Terminal is a star system in the Elite Dangerous universe, significant
-  from 3308-09-12 to 3308-09-29. Associated with Pilots Federation. '
+bio: 'Samuda Terminal is a star system in the Elite Dangerous universe, significant from 3308-09-12 to
+  3308-09-29. Associated with Pilots Federation. '
 distance_to_arrival: 62480
 allegiance: Independent
 government: Corporate
@@ -23,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Samuda Terminal ist ein Sternsystem im Universum von Elite Dangerous und war vom 12.09.3308 bis
+  zum 29.09.3308 bedeutsam. In Verbindung mit der Pilotenföderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

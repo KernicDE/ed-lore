@@ -11,11 +11,14 @@ related_entities:
 - imperial-herald
 - alliance
 - federation
-bio: A high-profile shipyard facility, Avalon became briefly famous in mid-3301 when
-  leaked images revealed Senator Kahina Tijani Loren's Imperial Courier Seven Veils
-  undergoing significant performance upgrades.
+bio: A high-profile shipyard facility, Avalon became briefly famous in mid-3301 when leaked images revealed
+  Senator Kahina Tijani Loren's Imperial Courier Seven Veils undergoing significant performance upgrades.
 system: Avalon
 station_type: Orbital Station
+bio_de: Avalon, eine hochkarätige Werftanlage, wurde Mitte des Jahres 3301 kurzzeitig berühmt, als durchgesickerte
+  Bilder den Imperial Courier Seven Veils von Senator Kahina Tijani Loren zeigten, der umfangreiche Leistungsverbesserungen
+  durchlief.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -13,8 +13,11 @@ related_entities:
 - eravate
 - von-bellingshausen-port
 - almar
-bio: 'Tall Enterprise is a star system in the Elite Dangerous universe, significant
-  from 3302-02-24 to 3302-02-24. '
+bio: 'Tall Enterprise is a star system in the Elite Dangerous universe, significant from 3302-02-24 to
+  3302-02-24. '
+bio_de: Tall Enterprise ist ein Sternsystem im Elite-Dangerous-Universum, das am 24.02.3302 von Bedeutung
+  war.
+
 ---
 
 <!-- AUTO-GENERATED -->

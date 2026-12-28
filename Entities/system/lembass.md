@@ -24,11 +24,14 @@ economy: Agriculture
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/189033/name/Lembass
 inara_url: https://inara.cz/elite/starsystem/?search=Lembass
-bio: Lembass is a star system in the Elite Dangerous universe, significant from 3306-10-15
-  to 3306-10-15. Associated with Pilots Federation, Alliance, Alliance Expeditionary
-  Pact. Thargoids reappear in the Witch Head Nebula, swarming through Onoros, Lembass,
-  Haki, Wellington and Shenve.
+bio: Lembass is a star system in the Elite Dangerous universe, significant from 3306-10-15 to 3306-10-15.
+  Associated with Pilots Federation, Alliance, Alliance Expeditionary Pact. Thargoids reappear in the
+  Witch Head Nebula, swarming through Onoros, Lembass, Haki, Wellington and Shenve.
 reserve: Pristine
+bio_de: Lembass ist ein Sternsystem im Elite-Dangerous-Universum, das am 15.10.3306 von Bedeutung war.
+  Assoziiert mit der Pilotenföderation, der Allianz und dem Alliance Expeditionary Pact. Thargoiden tauchen
+  im Witch Head Nebula erneut auf und schwärmen durch Onoros, Lembass, Haki, Wellington und Shenve.
+
 ---
 
 <!-- AUTO-GENERATED -->

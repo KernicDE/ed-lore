@@ -16,9 +16,12 @@ coords:
   y: 15.28125
   z: -1244.1875
 edsm_url: https://www.edsm.net/en/system?search=Col%2070%20Sector
-bio: A distant sector more than twelve hundred light-years from Sol, Col 70 became
-  the source of mysterious signals and a fatal radiation incident at a Wreaken Construction
-  site between 3303 and 3308.
+bio: A distant sector more than twelve hundred light-years from Sol, Col 70 became the source of mysterious
+  signals and a fatal radiation incident at a Wreaken Construction site between 3303 and 3308.
+bio_de: Col 70 ist ein abgelegener Sektor, der mehr als zwölfhundert Lichtjahre von Sol entfernt ist.
+  Zwischen 3303 und 3308 wurde er zur Quelle rätselhafter Signale sowie eines tödlichen Strahlenunfalls
+  an einem Standort von Wreaken Construction.
+
 ---
 
 

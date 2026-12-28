@@ -10,8 +10,11 @@ related_entities:
 - maia
 - tanmark
 - hip-102128
-bio: 'Aries Dark is a star system in the Elite Dangerous universe, significant from
-  3301-10-13 to 3301-10-13. Associated with Canonn Interstellar Research Group. '
+bio: 'Aries Dark is a star system in the Elite Dangerous universe, significant from 3301-10-13 to 3301-10-13.
+  Associated with Canonn Interstellar Research Group. '
+bio_de: Aries Dark ist ein Sternsystem im Elite-Dangerous-Universum, das vom 13.10.3301 bis zum 13.10.3301
+  von Bedeutung war. Es wird mit der Canonn Interstellar Research Group in Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

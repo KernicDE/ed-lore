@@ -13,10 +13,9 @@ related_entities:
 - hart-station
 - una
 - hoard-orbital
-bio: Cantor Terminal is a star system in the Elite Dangerous universe, significant
-  from 3301-07-23 to 3301-07-23. Associated with Newton Dock Medical. The Cerberus
-  Plague has reached Hart Station in Bast, Hoard Orbital in Una, and Cantor Terminal
-  in Santjalan.
+bio: Cantor Terminal is a star system in the Elite Dangerous universe, significant from 3301-07-23 to
+  3301-07-23. Associated with Newton Dock Medical. The Cerberus Plague has reached Hart Station in Bast,
+  Hoard Orbital in Una, and Cantor Terminal in Santjalan.
 distance_to_arrival: 452
 allegiance: Independent
 government: Cooperative
@@ -25,6 +24,10 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Cantor Terminal ist ein Sternsystem im Universum von Elite Dangerous, das von 3301-07-23 bis 3301-07-23
+  von Bedeutung war. Es steht in Verbindung mit Newton Dock Medical. Die Cerberus-Seuche hat Hart Station
+  in Bast, Hoard Orbital in Una und Cantor Terminal in Santjalan erreicht.
+
 ---
 
 <!-- AUTO-GENERATED -->

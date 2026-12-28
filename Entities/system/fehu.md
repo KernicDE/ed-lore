@@ -24,9 +24,12 @@ economy: Agriculture
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/31416/name/Fehu
 inara_url: https://inara.cz/elite/starsystem/?search=Fehu
-bio: 'Fehu is a star system in the Elite Dangerous universe, significant from 3302-04-12
-  to 3302-04-12. Associated with Interstellar Press. '
+bio: 'Fehu is a star system in the Elite Dangerous universe, significant from 3302-04-12 to 3302-04-12.
+  Associated with Interstellar Press. '
 reserve: Low
+bio_de: Fehu ist ein Sternensystem im Universum von Elite Dangerous, das am 12.04.3302 von Bedeutung war.
+  Es wird mit Interstellar Press in Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -14,13 +14,16 @@ coords:
   y: 118.5
   z: 58.78125
 edsm_url: https://www.edsm.net/en/system?search=HIP%2072043
-bio: 'HIP 72043 system is a star system in the Elite Dangerous universe, significant
-  from 3302-04-24 to 3302-04-24. Associated with First Great Expedition. '
+bio: 'HIP 72043 system is a star system in the Elite Dangerous universe, significant from 3302-04-24 to
+  3302-04-24. Associated with First Great Expedition. '
 allegiance: Independent
 government: Cooperative
 population: 2166350654
 security: High
 economy: Agriculture
+bio_de: Das Sternensystem HIP 72043 ist ein Sternensystem im Universum von Elite Dangerous, das vom 24.04.3302
+  bis zum 24.04.3302 von Bedeutung war. In Verbindung mit der First Great Expedition.
+
 ---
 
 <!-- AUTO-GENERATED -->

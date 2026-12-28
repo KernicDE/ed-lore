@@ -13,8 +13,8 @@ related_entities:
 - chun-pindit
 - tekkeitjal
 - hip-22460
-bio: 'Bennington''s Rest is a star system in the Elite Dangerous universe, significant
-  from 3308-09-12 to 3308-09-29. Associated with Pilots Federation. '
+bio: 'Bennington''s Rest is a star system in the Elite Dangerous universe, significant from 3308-09-12
+  to 3308-09-29. Associated with Pilots Federation. '
 distance_to_arrival: 332
 allegiance: Independent
 government: Patronage
@@ -23,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: true
+bio_de: Bennington's Rest ist ein Sternensystem im Universum von Elite Dangerous und war vom 12.09.3308
+  bis zum 29.09.3308 von Bedeutung. Es ist mit der Pilotenföderation verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

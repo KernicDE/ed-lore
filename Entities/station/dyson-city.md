@@ -11,9 +11,8 @@ related_entities:
 - league-of-mandu
 - pilots-federation
 - imperial-herald
-bio: An orbital station in the Paresa system, Dyson City became the reward hub for
-  one of the most significant military confrontations between the Empire and Nova
-  Imperium.
+bio: An orbital station in the Paresa system, Dyson City became the reward hub for one of the most significant
+  military confrontations between the Empire and Nova Imperium.
 system: Paresa
 station_type: Orbital Station
 distance_to_arrival: 261
@@ -24,6 +23,9 @@ second_economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Eine Orbitalstation im System Paresa. Dyson City wurde zum Belohnungszentrum für eine der bedeutendsten
+  militärischen Auseinandersetzungen zwischen dem Imperium und Nova Imperium.
+
 ---
 
 <!-- AUTO-GENERATED -->

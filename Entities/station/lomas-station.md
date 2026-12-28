@@ -10,8 +10,11 @@ station_type: Starport
 related_entities:
 - buckyball-racing-club
 - wolf-359
-bio: 'Lomas Station is a starport in the Elite Dangerous universe, significant from
-  3302-07-22 to 3302-07-22. Associated with Wolf 359, Buckyball Racing Club. '
+bio: 'Lomas Station is a starport in the Elite Dangerous universe, significant from 3302-07-22 to 3302-07-22.
+  Associated with Wolf 359, Buckyball Racing Club. '
+bio_de: Lomas Station ist ein Sternenhafen im Universum von Elite Dangerous, der am 22.07.3302 von Bedeutung
+  ist. Assoziiert mit Wolf 359, Buckyball Racing Club.
+
 ---
 
 <!-- AUTO-GENERATED -->

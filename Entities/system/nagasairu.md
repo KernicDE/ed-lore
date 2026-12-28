@@ -24,9 +24,11 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/2854/name/Nagasairu
 inara_url: https://inara.cz/elite/starsystem/?search=Nagasairu
-bio: 'Nagasairu is a star system in the Elite Dangerous universe, significant from
-  3306-09-17 to 3306-09-21. Associated with Kavanagh Spaceframes Ltd, Steel Castle
-  Inc, Pilots Federation. '
+bio: 'Nagasairu is a star system in the Elite Dangerous universe, significant from 3306-09-17 to 3306-09-21.
+  Associated with Kavanagh Spaceframes Ltd, Steel Castle Inc, Pilots Federation. '
+bio_de: Nagasairu ist ein Sternensystem im Universum von Elite Dangerous, das von 3306-09-17 bis 3306-09-21
+  von Bedeutung war. Es steht in Verbindung mit Kavanagh Spaceframes Ltd, Steel Castle Inc und der Pilotenföderation.
+
 ---
 
 

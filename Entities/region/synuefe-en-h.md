@@ -11,10 +11,13 @@ related_entities:
 - aegis
 - alliance
 - colonia-council
-bio: Synuefe EN-H is a star system in the Elite Dangerous universe, significant from
-  3304-08-29 to 3304-09-02. Engineer Ram Tah identifies three unusual energy signatures
-  originating from the NGC 2451A sector, the IC 2391 sector, and the Synuefe EN-H
-  region.
+bio: Synuefe EN-H is a star system in the Elite Dangerous universe, significant from 3304-08-29 to 3304-09-02.
+  Engineer Ram Tah identifies three unusual energy signatures originating from the NGC 2451A sector, the
+  IC 2391 sector, and the Synuefe EN-H region.
+bio_de: Synuefe EN-H ist ein Sternensystem im Universum von Elite Dangerous und war vom 29.08.3304 bis
+  zum 02.09.3304 von Bedeutung. Der Ingenieur Ram Tah identifiziert drei ungewöhnliche Energiesignaturen
+  aus dem Sektor NGC 2451A, dem Sektor IC 2391 und der Region Synuefe EN-H.
+
 ---
 
 <!-- AUTO-GENERATED -->

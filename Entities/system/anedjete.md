@@ -24,10 +24,14 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/15312/name/Anedjete
 inara_url: https://inara.cz/elite/starsystem/?search=Anedjete
-bio: Anedjete is a star system in the Elite Dangerous universe, significant from 3301-07-24
-  to 3301-07-24. Associated with Kumo Crew. Commander Corrigendum of Lavigny's Legion
-  reported Archon's forces have been routed from Imperial space, with heavy clashes
-  in Anedjete, Sopontet, and Huichi.
+bio: Anedjete is a star system in the Elite Dangerous universe, significant from 3301-07-24 to 3301-07-24.
+  Associated with Kumo Crew. Commander Corrigendum of Lavigny's Legion reported Archon's forces have been
+  routed from Imperial space, with heavy clashes in Anedjete, Sopontet, and Huichi.
+bio_de: Anedjete ist ein Sternsystem im Universum von Elite Dangerous, das vom 24.07.3301 bis zum 24.07.3301
+  von Bedeutung war. Es ist mit Kumo Crew verbunden. Commander Corrigendum von Lavigny’s Legion berichtete,
+  dass Archons Streitkräfte aus imperialen Raum vertrieben wurden, wobei es zu schweren Zusammenstößen
+  in Anedjete, Sopontet und Huichi kam.
+
 ---
 
 

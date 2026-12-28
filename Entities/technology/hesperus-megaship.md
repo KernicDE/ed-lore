@@ -5,10 +5,14 @@ type: technology
 first_seen_date: '3307-04-01'
 last_seen_date: '3309-05-18'
 mention_count: 5
-bio: The Hesperus is a 200-year-old ghost ship once owned by Azimuth Biochemicals. Launched
-  in 3113, it was overtaken by saboteurs from rival Pharmasapien. The Scriveners Clan later
-  salvaged it in the Perseus Dark Region, stripping its innards before departing and leaving
-  a mostly intact hull.
+bio: The Hesperus is a 200-year-old ghost ship once owned by Azimuth Biochemicals. Launched in 3113, it
+  was overtaken by saboteurs from rival Pharmasapien. The Scriveners Clan later salvaged it in the Perseus
+  Dark Region, stripping its innards before departing and leaving a mostly intact hull.
+bio_de: Die Hesperus ist ein 200 Jahre altes Geisterschiff, das einst Azimuth Biochemicals gehörte. Sie
+  startete im Jahr 3113 und wurde von Saboteuren der Konkurrentin Pharmasapien übernommen. Später barg
+  der Scriveners Clan sie in der Perseus Dark Region, entleerte ihren Innenraum, bevor er weiterzog, und
+  hinterließ eine größtenteils intakte Hülle.
+
 ---
 
 

@@ -5,9 +5,13 @@ type: technology
 first_seen_date: '3302-06-18'
 last_seen_date: '3312-09-02'
 mention_count: 10
-bio: The Surface Recon Vehicle (SRV) is a planetary rover used for exploration, combat
-  and mining. Long represented by Vodel's ubiquitous Scarab, the class gained a combat
-  variant with the Scorpion in 3307 and a heavy mining platform with the Rhino in 3312.
+bio: The Surface Recon Vehicle (SRV) is a planetary rover used for exploration, combat and mining. Long
+  represented by Vodel's ubiquitous Scarab, the class gained a combat variant with the Scorpion in 3307
+  and a heavy mining platform with the Rhino in 3312.
+bio_de: Das Surface Recon Vehicle (SRV) ist ein Planetenfahrzeug, das für Erkundung, Kampf und Abbau eingesetzt
+  wird. Lange Zeit wurde die Klasse von Vodels allgegenwärtigem Scarab repräsentiert. Im Jahr 3307 erhielt
+  sie mit dem Scorpion eine Kampfvariante und im Jahr 3312 mit dem Rhino eine schwere Abbaueinheit.
+
 ---
 
 

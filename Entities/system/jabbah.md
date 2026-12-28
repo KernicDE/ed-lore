@@ -23,10 +23,14 @@ economy: Industrial
 second_economy: None
 edsm_url: https://www.edsm.net/en/system/id/57095/name/Jabbah
 inara_url: https://inara.cz/elite/starsystem/?search=Jabbah
-bio: Jabbah is a star system in the Elite Dangerous universe, significant from 3301-10-26
-  to 3301-10-26. Associated with Buckyball Racing Club. Starting at George Lucas station
-  in Leesti and ending in the Jabbah system, participants must dock at every station
-  named 'Kessel' in any order.
+bio: Jabbah is a star system in the Elite Dangerous universe, significant from 3301-10-26 to 3301-10-26.
+  Associated with Buckyball Racing Club. Starting at George Lucas station in Leesti and ending in the
+  Jabbah system, participants must dock at every station named 'Kessel' in any order.
+bio_de: Jabbah ist ein Sternensystem im Universum von Elite Dangerous, das am 26.10.3301 von Bedeutung
+  war. Es steht in Verbindung mit dem Buckyball Racing Club. Die Teilnehmer starten an der Station George
+  Lucas in Leesti und enden im System Jabbah; sie müssen in beliebiger Reihenfolge an jeder Station namens
+  „Kessel“ andocken.
+
 ---
 
 

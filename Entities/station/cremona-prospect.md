@@ -12,8 +12,8 @@ related_entities:
 - khun
 - federal-times
 - khun-independent-governance
-bio: 'Cremona Prospect is a star system in the Elite Dangerous universe, significant
-  from 3303-10-13 to 3303-10-20. Associated with Aegis, Khun Independent Governance. '
+bio: 'Cremona Prospect is a star system in the Elite Dangerous universe, significant from 3303-10-13 to
+  3303-10-20. Associated with Aegis, Khun Independent Governance. '
 distance_to_arrival: 61
 allegiance: Independent
 government: Cooperative
@@ -21,6 +21,9 @@ economy: Terraforming
 have_market: true
 have_shipyard: false
 have_outfitting: false
+bio_de: Cremona Prospect ist ein Sternensystem im Universum von Elite Dangerous, das vom 13.10.3303 bis
+  zum 20.10.3303 von Bedeutung war. In Verbindung mit Aegis und Khun Independent Governance.
+
 ---
 
 <!-- AUTO-GENERATED -->

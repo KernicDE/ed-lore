@@ -13,9 +13,8 @@ related_entities:
 - lp-128-32
 - lp-128-32-corporation
 - california-nebula
-bio: Bulychev Hub is a star system in the Elite Dangerous universe, significant from
-  3304-02-02 to 3304-02-09. Associated with Alliance. Huge quantities of raw materials
-  were delivered to Bulychev Hub.
+bio: Bulychev Hub is a star system in the Elite Dangerous universe, significant from 3304-02-02 to 3304-02-09.
+  Associated with Alliance. Huge quantities of raw materials were delivered to Bulychev Hub.
 distance_to_arrival: 1560
 allegiance: Alliance
 government: Corporate
@@ -24,6 +23,10 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Bulychev Hub ist ein Sternsystem im Universum von Elite Dangerous, das vom 02.02.3304 bis zum
+  09.02.3304 von Bedeutung ist. Assoziiert mit der Allianz. Riesige Mengen an Rohmaterialien wurden zum
+  Bulychev Hub geliefert.
+
 ---
 
 <!-- AUTO-GENERATED -->

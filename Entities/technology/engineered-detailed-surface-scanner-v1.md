@@ -5,12 +5,18 @@ type: technology
 first_seen_date: '3307-06-15'
 last_seen_date: '3307-06-24'
 mention_count: 3
-bio: Engineered Detailed Surface Scanner V1 is a technology in the Elite Dangerous
-  universe, mentioned from 3307-06-15 to 3307-06-24. Developed or used by Sirius Corporation,
-  Sirius Atmospherics, Pilots Federation. Sirius Corporation requests commodities
-  to mass-produce the Engineered Detailed Surface Scanner V1, previously a limited
-  reward from Sirius Atmospherics' terraforming programme. Marketing director Sinclair
-  Faraldo announces the module will have twice the probe coverage of standard scanners.
+bio: Engineered Detailed Surface Scanner V1 is a technology in the Elite Dangerous universe, mentioned
+  from 3307-06-15 to 3307-06-24. Developed or used by Sirius Corporation, Sirius Atmospherics, Pilots
+  Federation. Sirius Corporation requests commodities to mass-produce the Engineered Detailed Surface
+  Scanner V1, previously a limited reward from Sirius Atmospherics' terraforming programme. Marketing
+  director Sinclair Faraldo announces the module will have twice the probe coverage of standard scanners.
+bio_de: Der Engineered Detailed Surface Scanner V1 ist eine Technologie im Universum von Elite Dangerous,
+  die vom 15.06.3307 bis zum 24.06.3307 erwähnt wird. Entwickelt oder verwendet wurde er von der Sirius
+  Corporation, Sirius Atmospherics und der Pilotenföderation. Die Sirius Corporation bittet um Güter zur
+  Massenproduktion des Engineered Detailed Surface Scanner V1, der zuvor eine begrenzt verfügbare Belohnung
+  aus dem Terraforming-Programm von Sirius Atmospherics war. Marketingdirektor Sinclair Faraldo kündigt
+  an, dass das Modul eine doppelt so große Sondenabdeckung wie Standardscanner bieten wird.
+
 ---
 
 

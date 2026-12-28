@@ -11,10 +11,10 @@ related_entities:
 - 49-arietis
 - gaiman-dock
 - arawere
-bio: 'Weyn Dock is a starport in Elite Dangerous, significant from 3301-10-29 to 3303-12-02.
-  Notable events include: The technological plague continues to affect starports across
-  inhabited space.; Several starports previously closed due to Unknown Artefact-related
-  interference have been restored through the application of meta-alloys.'
+bio: 'Weyn Dock is a starport in Elite Dangerous, significant from 3301-10-29 to 3303-12-02. Notable events
+  include: The technological plague continues to affect starports across inhabited space.; Several starports
+  previously closed due to Unknown Artefact-related interference have been restored through the application
+  of meta-alloys.'
 system: 64 Arietis
 station_type: Orbital Station
 distance_to_arrival: 161
@@ -25,6 +25,11 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Weyn Dock ist ein Sternenhafen in Elite Dangerous und war vom 3301-10-29 bis 3303-12-02 bedeutsam.
+  Bemerkenswerte Ereignisse sind: Die technologische Seuche betrifft weiterhin Sternenhäfen im bewohnten
+  Raum.; Mehrere Sternenhäfen, die zuvor aufgrund von Störungen im Zusammenhang mit Unknown Artefacts
+  geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wiederhergestellt.'
+
 ---
 
 <!-- AUTO-GENERATED -->

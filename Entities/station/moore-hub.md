@@ -13,8 +13,8 @@ related_entities:
 - order-of-the-far-god
 - the-panjabell
 - agassiz-settlement
-bio: 'Moore Hub is a star system in the Elite Dangerous universe, significant from
-  3307-07-22 to 3307-07-29. Associated with Pleiades Concordat, Pilots Federation. '
+bio: 'Moore Hub is a star system in the Elite Dangerous universe, significant from 3307-07-22 to 3307-07-29.
+  Associated with Pleiades Concordat, Pilots Federation. '
 distance_to_arrival: 125
 allegiance: Federation
 government: Corporate
@@ -23,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Moore Hub ist ein Sternsystem im Elite-Dangerous-Universum, das vom 3307-07-22 bis zum 3307-07-29
+  von Bedeutung war. Es ist mit Pleiades Concordat und der Pilotenföderation verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

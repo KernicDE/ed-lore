@@ -11,9 +11,9 @@ related_entities:
 - alioth
 - 78-ursae-majoris-for-equality-party
 - seddon-gateway
-bio: Townshend Hub is a star system in the Elite Dangerous universe, significant from
-  3301-05-09 to 3301-05-31. Associated with Alioth Independents. Mayor Andrew Bailey
-  of Townshend Hub welcomed the attention but regretted she would not visit Alioth.
+bio: Townshend Hub is a star system in the Elite Dangerous universe, significant from 3301-05-09 to 3301-05-31.
+  Associated with Alioth Independents. Mayor Andrew Bailey of Townshend Hub welcomed the attention but
+  regretted she would not visit Alioth.
 system: 78 Ursae Majoris
 station_type: Orbital Station
 distance_to_arrival: 254
@@ -23,6 +23,10 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Townshend Hub ist ein Sternsystem im Universum von Elite Dangerous und war vom 09.05.3301 bis
+  zum 31.05.3301 von Bedeutung. In Verbindung mit den Alioth Independents. Bürgermeisterin Andrew Bailey
+  von Townshend Hub begrüßte die Aufmerksamkeit, bedauerte jedoch, dass sie Alioth nicht besuchen würde.
+
 ---
 
 <!-- AUTO-GENERATED -->

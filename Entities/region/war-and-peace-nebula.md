@@ -9,9 +9,11 @@ related_entities:
 - canonn-interstellar-research-group
 - universal-cartographics
 - ngc-6357
-bio: 'War and Peace Nebula is a region in the Elite Dangerous universe, significant
-  from 3302-05-13 to 3302-05-13. Associated with Canonn Interstellar Research Group,
-  Universal Cartographics. '
+bio: 'War and Peace Nebula is a region in the Elite Dangerous universe, significant from 3302-05-13 to
+  3302-05-13. Associated with Canonn Interstellar Research Group, Universal Cartographics. '
+bio_de: War and Peace Nebula ist eine Region im Universum von Elite Dangerous, die am 3302-05-13 von Bedeutung
+  war. Sie ist mit Canonn Interstellar Research Group und Universal Cartographics assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

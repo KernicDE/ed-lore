@@ -24,10 +24,14 @@ economy: High Tech
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/7521/name/Vaka
 inara_url: https://inara.cz/elite/starsystem/?search=Vaka
-bio: Vaka is a star system in the Elite Dangerous universe, significant from 3302-02-06
-  to 3302-06-23. Associated with Kumo Crew. Commander Doumaz_B reports a mysterious
-  Diamondback Explorer sighting near Zenbei Orbital in Vaka.
+bio: Vaka is a star system in the Elite Dangerous universe, significant from 3302-02-06 to 3302-06-23.
+  Associated with Kumo Crew. Commander Doumaz_B reports a mysterious Diamondback Explorer sighting near
+  Zenbei Orbital in Vaka.
 reserve: Major
+bio_de: Vaka ist ein Sternsystem im Elite-Dangerous-Universum, das vom 06.02.3302 bis zum 23.06.3302 von
+  Bedeutung war. Es steht in Verbindung mit Kumo Crew. Commander Doumaz_B berichtet von einer geheimnisvollen
+  Sichtung eines Diamondback Explorer in der Nähe von Zenbei Orbital in Vaka.
+
 ---
 
 <!-- AUTO-GENERATED -->

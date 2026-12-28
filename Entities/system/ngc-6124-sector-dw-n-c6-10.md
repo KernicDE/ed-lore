@@ -11,9 +11,13 @@ coords:
   z: 1650.40625
 edsm_url: https://www.edsm.net/en/system/id/30672704/name/NGC%206124%20SECTOR%20DW-N%20C6-10
 inara_url: https://inara.cz/elite/starsystem/?search=NGC%206124%20SECTOR%20DW-N%20C6-10
-bio: NGC 6124 SECTOR DW-N C6-10 is a star system in the Elite Dangerous universe,
-  significant from 3301-04-25 to 3301-04-25. survived warping into the corona of the
-  'B' Star in NGC 6124 SECTOR DW-N C6-10, which is abnormally close to the 'A' Star.
+bio: NGC 6124 SECTOR DW-N C6-10 is a star system in the Elite Dangerous universe, significant from 3301-04-25
+  to 3301-04-25. survived warping into the corona of the 'B' Star in NGC 6124 SECTOR DW-N C6-10, which
+  is abnormally close to the 'A' Star.
+bio_de: NGC 6124 SECTOR DW-N C6-10 ist ein Sternsystem im Universum von Elite Dangerous, das vom 25.04.3301
+  bis zum 25.04.3301 von Bedeutung war. Überlebte den Sprung in die Korona des „B“-Sterns in NGC 6124
+  SECTOR DW-N C6-10, der sich in anormaler Nähe zum „A“-Stern befindet.
+
 ---
 
 

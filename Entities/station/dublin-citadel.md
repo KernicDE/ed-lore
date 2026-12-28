@@ -11,8 +11,8 @@ related_entities:
 - gateway
 - tionisla
 - brett-high
-bio: An orbital station in the Gateway system, Dublin Citadel became a focal point
-  for Alliance political campaigning in 3307.
+bio: An orbital station in the Gateway system, Dublin Citadel became a focal point for Alliance political
+  campaigning in 3307.
 system: Gateway
 station_type: Orbital Station
 distance_to_arrival: 299
@@ -23,6 +23,9 @@ second_economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Eine Orbitalstation im System Gateway. Dublin Citadel wurde im Jahr 3307 zu einem zentralen Ort
+  der politischen Wahlkampfarbeit der Allianz.
+
 ---
 
 <!-- AUTO-GENERATED -->

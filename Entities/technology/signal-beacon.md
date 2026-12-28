@@ -5,10 +5,14 @@ type: technology
 first_seen_date: '3307-04-01'
 last_seen_date: '3307-10-18'
 mention_count: 4
-bio: Signal beacons are devices that emit electromagnetic signals for detection and location.
-  In the Hesperus mystery, Salvation directed pilots to track ancient signal beacons deployed
-  by the megaship, which ultimately led to the discovery of the Proteus at a Guardian-Thargoid
-  battlefield.
+bio: Signal beacons are devices that emit electromagnetic signals for detection and location. In the Hesperus
+  mystery, Salvation directed pilots to track ancient signal beacons deployed by the megaship, which ultimately
+  led to the discovery of the Proteus at a Guardian-Thargoid battlefield.
+bio_de: Signalbaken sind Vorrichtungen, die elektromagnetische Signale zu Detektions- und Ortungszwecken
+  aussenden. Im Hesperus-Rätsel wies Salvation Piloten an, uralte Signalbaken aufzuspüren, die vom Megaschiff
+  ausgelegt worden waren. Dies führte schließlich zur Entdeckung der Proteus an einem Schauplatz von Kämpfen
+  zwischen Guardians und Thargoids.
+
 ---
 
 

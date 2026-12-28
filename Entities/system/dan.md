@@ -24,10 +24,14 @@ economy: Terraforming
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/17883/name/Dan
 inara_url: https://inara.cz/elite/starsystem/?search=Dan
-bio: Dan is a star system in the Elite Dangerous universe, significant from 3308-02-11
-  to 3308-02-11. Associated with Aegis, Salvation. Thargoid forces launch heavy assaults
-  on the Dan, HIP 12314, and Nauni systems.
+bio: Dan is a star system in the Elite Dangerous universe, significant from 3308-02-11 to 3308-02-11.
+  Associated with Aegis, Salvation. Thargoid forces launch heavy assaults on the Dan, HIP 12314, and Nauni
+  systems.
 reserve: Pristine
+bio_de: Dan ist ein Sternsystem im Universum von Elite Dangerous und von Bedeutung vom 3308-02-11 bis
+  3308-02-11. Es ist mit Aegis und Salvation assoziiert. Thargoid-Kräfte starten schwere Angriffe auf
+  die Systeme Dan, HIP 12314 und Nauni.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,12 +11,10 @@ related_entities:
 - dajoar
 - eleu
 - 20-ophiuchi
-bio: 'Newton Dock is a starport in Elite Dangerous, significant from 3301-06-30 to
-  3302-08-11. Associated with Newton Dock Medical. Notable events include: Medical
-  personnel at Hart Station praised 765 independent pilots who delivered medicines
-  to the Bast system.; Chief Medical Officer Carl Simmons confirmed isolated Cerberus
-  Plague incidents in Dajoar, Eleu, and 20 Ophiuchi, believed to be travellers from
-  BD...'
+bio: 'Newton Dock is a starport in Elite Dangerous, significant from 3301-06-30 to 3302-08-11. Associated
+  with Newton Dock Medical. Notable events include: Medical personnel at Hart Station praised 765 independent
+  pilots who delivered medicines to the Bast system.; Chief Medical Officer Carl Simmons confirmed isolated
+  Cerberus Plague incidents in Dajoar, Eleu, and 20 Ophiuchi, believed to be travellers from BD...'
 system: BD-02 4304
 station_type: Orbital Station
 distance_to_arrival: 5810.477816
@@ -26,6 +24,12 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Newton Dock ist ein Sternenhafen in Elite Dangerous, der vom 30.06.3301 bis zum 11.08.3302 von
+  Bedeutung war. Er ist mit Newton Dock Medical verbunden. Zu den bemerkenswerten Ereignissen gehören:
+  Das medizinische Personal der Hart Station lobte 765 unabhängige Piloten, die Medikamente ins Bast-System
+  geliefert hatten.; Der Chefärztliche Leiter Carl Simmons bestätigte vereinzelte Vorfälle der Cerberus-Plage
+  in Dajoar, Eleu und 20 Ophiuchi, die vermutlich durch Reisende aus BD… verursacht wurden.'
+
 ---
 
 <!-- AUTO-GENERATED -->

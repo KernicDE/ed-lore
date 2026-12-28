@@ -24,9 +24,12 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/10120/name/Unkulcay
 inara_url: https://inara.cz/elite/starsystem/?search=Unkulcay
-bio: 'Unkulcay is a star system in the Elite Dangerous universe, significant from
-  3302-01-22 to 3302-01-22. Associated with Buckyball Racing Club. '
+bio: 'Unkulcay is a star system in the Elite Dangerous universe, significant from 3302-01-22 to 3302-01-22.
+  Associated with Buckyball Racing Club. '
 reserve: Pristine
+bio_de: Unkulcay ist ein Sternensystem im Universum von Elite Dangerous, das am 3302-01-22 Bedeutung erlangte.
+  Es steht in Verbindung mit dem Buckyball Racing Club.
+
 ---
 
 <!-- AUTO-GENERATED -->

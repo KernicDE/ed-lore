@@ -5,11 +5,17 @@ type: person
 first_seen_date: '3302-03-06'
 last_seen_date: '3302-03-14'
 mention_count: 3
-bio: Oliver Gordon is a scientist in the Elite Dangerous universe, active from 3302-03-06
-  to 3302-03-14. Closely associated with Pan Galactic Mining Corp. Chef Oliver Gordon
-  is served with a writ by the Pan Galactic Mining Corp demanding he change the name
-  of his restaurant 'PanGalactic'. Chef Oliver Gordon loses his battle over the 'PanGalactic'
-  trademark and is forced to close his restaurant due to spiralling legal costs.
+bio: Oliver Gordon is a scientist in the Elite Dangerous universe, active from 3302-03-06 to 3302-03-14.
+  Closely associated with Pan Galactic Mining Corp. Chef Oliver Gordon is served with a writ by the Pan
+  Galactic Mining Corp demanding he change the name of his restaurant 'PanGalactic'. Chef Oliver Gordon
+  loses his battle over the 'PanGalactic' trademark and is forced to close his restaurant due to spiralling
+  legal costs.
+bio_de: Oliver Gordon ist ein Wissenschaftler im Universum von Elite Dangerous, der vom 3302-03-06 bis
+  zum 3302-03-14 aktiv war. Er war eng mit Pan Galactic Mining Corp verbunden. Chef Oliver Gordon erhält
+  von der Pan Galactic Mining Corp eine Klageschrift, mit der er aufgefordert wird, den Namen seines Restaurants
+  „PanGalactic“ zu ändern. Chef Oliver Gordon verliert seinen Rechtsstreit über die Marke „PanGalactic“
+  und ist aufgrund der ständig steigenden Prozesskosten gezwungen, sein Restaurant zu schließen.
+
 ---
 
 

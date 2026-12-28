@@ -22,12 +22,18 @@ economy: None
 population: 0
 edsm_url: https://www.edsm.net/en/system/id/24467/name/DG%20Canum%20Venaticorum
 inara_url: https://inara.cz/elite/starsystem/?search=DG%20Canum%20Venaticorum
-bio: 'DG Canum Venaticorum is a system in Elite Dangerous, significant from 3308-05-30
-  to 3308-06-29. Associated with INRA, Aegis, Azimuth Biochemicals. Notable events
-  include: Professor Alba Tesreau reveals logs linking Azimuth Biochemicals to INRA''s
-  mycoid virus development, potentially exposing Salvation''s true identity.; Professor
-  Alba Tesreau presents evidence that Salvation is Dr Caleb Wycherley, former Azimuth
-  Biochemicals researcher and INRA collaborator who hel...'
+bio: 'DG Canum Venaticorum is a system in Elite Dangerous, significant from 3308-05-30 to 3308-06-29.
+  Associated with INRA, Aegis, Azimuth Biochemicals. Notable events include: Professor Alba Tesreau reveals
+  logs linking Azimuth Biochemicals to INRA''s mycoid virus development, potentially exposing Salvation''s
+  true identity.; Professor Alba Tesreau presents evidence that Salvation is Dr Caleb Wycherley, former
+  Azimuth Biochemicals researcher and INRA collaborator who hel...'
+bio_de: 'DG Canum Venaticorum ist ein System in Elite Dangerous, das vom 30.05.3308 bis zum 29.06.3308
+  von Bedeutung war. Es ist mit INRA, Aegis und Azimuth Biochemicals verbunden. Zu den bemerkenswerten
+  Ereignissen gehören: Professor Alba Tesreau enthüllt Aufzeichnungen, die Azimuth Biochemicals mit der
+  Entwicklung von INRA mycoid-Virus in Verbindung bringen und möglicherweise Salvations wahre Identität
+  offenbaren.; Professor Alba Tesreau legt Beweise vor, dass Salvation Dr. Caleb Wycherley ist, ein ehemaliger
+  Forscher von Azimuth Biochemicals und Mitarbeiter von INRA, der ...'
+
 ---
 
 

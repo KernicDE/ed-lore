@@ -11,10 +11,13 @@ related_entities:
 - imperial-herald
 - imperial-citizen
 - federation
-bio: A high-security prison facility in the Daibo system, Koontz Asylum was intended
-  to be the final destination of one of the Empire's most notorious prisoners.
+bio: A high-security prison facility in the Daibo system, Koontz Asylum was intended to be the final destination
+  of one of the Empire's most notorious prisoners.
 system: Daibo
 station_type: Orbital Station
+bio_de: Koontz Asylum ist eine Hochsicherheits-Haftanstalt im System Daibo und sollte die letzte Zielstation
+  eines der berüchtigtsten Gefangenen des Imperiums werden.
+
 ---
 
 <!-- AUTO-GENERATED -->

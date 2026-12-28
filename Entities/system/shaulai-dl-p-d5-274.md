@@ -15,14 +15,16 @@ coords:
   z: 28866.625
 edsm_url: https://www.edsm.net/en/system/id/75914710/name/Shaulai%20DL-P%20d5-274
 inara_url: https://inara.cz/elite/starsystem/?search=Shaulai%20DL-P%20d5-274
-bio: 'Shaulai DL-P d5-274 is a star system in the Elite Dangerous universe, significant
-  from 3308-09-02 to 3308-09-02. Associated with Universal Cartographics, Independent
-  Explorers Association. '
+bio: 'Shaulai DL-P d5-274 is a star system in the Elite Dangerous universe, significant from 3308-09-02
+  to 3308-09-02. Associated with Universal Cartographics, Independent Explorers Association. '
 allegiance: Independent
 government: None
 population: 0
 security: Anarchy
 economy: None
+bio_de: Shaulai DL-P d5-274 ist ein Sternsystem im Universum von Elite Dangerous, das am 02.09.3308 von
+  Bedeutung war. Es ist mit Universal Cartographics und der Independent Explorers Association verbunden.
+
 ---
 
 

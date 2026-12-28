@@ -11,9 +11,9 @@ related_entities:
 - kumo-crew
 - camorra-of-krisha
 - krisha
-bio: Lu Hub is a star system in the Elite Dangerous universe, significant from 3301-06-05
-  to 3303-04-14. Associated with Hand Gang of Gandii, Kumo Crew. Pirates and mercenaries
-  are invited to aid these crews via Lu Hub and Fincke Depot.
+bio: Lu Hub is a star system in the Elite Dangerous universe, significant from 3301-06-05 to 3303-04-14.
+  Associated with Hand Gang of Gandii, Kumo Crew. Pirates and mercenaries are invited to aid these crews
+  via Lu Hub and Fincke Depot.
 system: Gandii
 station_type: Orbital Station
 distance_to_arrival: 3591
@@ -23,6 +23,10 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Lu Hub ist ein Sternensystem im Universum von Elite Dangerous, das vom 05.06.3301 bis zum 14.04.3303
+  von Bedeutung ist. Assoziiert mit Hand Gang of Gandii, Kumo Crew. Piraten und Söldner werden eingeladen,
+  diesen Banden über Lu Hub und Fincke Depot zur Hilfe zu kommen.
+
 ---
 
 <!-- AUTO-GENERATED -->

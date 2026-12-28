@@ -24,13 +24,19 @@ economy: Extraction
 second_economy: Agriculture
 edsm_url: https://www.edsm.net/en/system/id/8920/name/Kappa%20Fornacis
 inara_url: https://inara.cz/elite/starsystem/?search=Kappa%20Fornacis
-bio: 'Kappa Fornacis is a system in Elite Dangerous, significant from 3301-02-24 to
-  3307-07-20. Associated with Kappa Fornacis Farmers Union. Notable events include:
-  Federal Congress shows rare unity as members rally around President Zachary Hudson
-  following reports of Thargoid attacks in the Pleiades.; Six months after Onionhead
-  was made illegal in Federal space, the Federation launched a violent campaign against
+bio: 'Kappa Fornacis is a system in Elite Dangerous, significant from 3301-02-24 to 3307-07-20. Associated
+  with Kappa Fornacis Farmers Union. Notable events include: Federal Congress shows rare unity as members
+  rally around President Zachary Hudson following reports of Thargoid attacks in the Pleiades.; Six months
+  after Onionhead was made illegal in Federal space, the Federation launched a violent campaign against
   Kappa Fornacis farmers led by Geor...'
 reserve: Depleted
+bio_de: 'Kappa Fornacis ist ein System in Elite Dangerous, das vom 24.02.3301 bis zum 20.07.3307 von Bedeutung
+  war. Verbunden mit Kappa Fornacis Farmers Union. Bemerkenswerte Ereignisse sind unter anderem: Der Kongress
+  der Föderation zeigt eine seltene Einigkeit, als sich die Abgeordneten nach Berichten über Thargoid-Angriffe
+  in den Plejaden hinter Präsident Zachary Hudson scharen; sechs Monate, nachdem Onionhead im Raum der
+  Föderation illegal gemacht wurde, startete die Föderation eine brutale Kampagne gegen die Landwirte
+  von Kappa Fornacis, die von Geor... angeführt wurde.'
+
 ---
 
 <!-- AUTO-GENERATED -->

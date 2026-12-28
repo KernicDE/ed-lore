@@ -13,8 +13,8 @@ related_entities:
 - chun-pindit
 - tekkeitjal
 - hip-22460
-bio: 'Riemann Colony is a star system in the Elite Dangerous universe, significant
-  from 3308-09-12 to 3308-09-29. Associated with Pilots Federation. '
+bio: 'Riemann Colony is a star system in the Elite Dangerous universe, significant from 3308-09-12 to
+  3308-09-29. Associated with Pilots Federation. '
 distance_to_arrival: 1360
 allegiance: Independent
 government: Corporate
@@ -22,6 +22,9 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Riemann Colony ist ein Sternsystem im Universum von Elite Dangerous, das vom 3308-09-12 bis zum
+  3308-09-29 Bedeutung erlangte. Assoziiert mit Pilotenföderation.
+
 ---
 
 <!-- AUTO-GENERATED -->

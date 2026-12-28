@@ -24,11 +24,16 @@ economy: Agriculture
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/3207/name/Zhao
 inara_url: https://inara.cz/elite/starsystem/?search=Zhao
-bio: Zhao is a star system in the Elite Dangerous universe, significant from 3304-08-03
-  to 3304-08-05. Associated with Imperial Internal Security Service, Unchain. The
-  Imperial Internal Security Service prevents an assassination attempt on Princess
-  Aisling Duval during a fundraising event for Unchain in the Zhao system.
+bio: Zhao is a star system in the Elite Dangerous universe, significant from 3304-08-03 to 3304-08-05.
+  Associated with Imperial Internal Security Service, Unchain. The Imperial Internal Security Service
+  prevents an assassination attempt on Princess Aisling Duval during a fundraising event for Unchain in
+  the Zhao system.
 reserve: Low
+bio_de: Zhao ist ein Sternensystem im Universum von Elite Dangerous, das vom 03.08.3304 bis zum 05.08.3304
+  von Bedeutung war. Es wird mit dem Imperial Internal Security Service und Unchain in Verbindung gebracht.
+  Der Imperial Internal Security Service verhindert ein Attentat auf Prinzessin Aisling Duval während
+  einer Spendensammelveranstaltung für Unchain im System Zhao.
+
 ---
 
 <!-- AUTO-GENERATED -->

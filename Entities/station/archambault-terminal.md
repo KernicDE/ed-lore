@@ -5,9 +5,8 @@ type: station
 first_seen_date: '3304-10-18'
 last_seen_date: '3304-10-18'
 mention_count: 5
-bio: Archambault Terminal is a starport in the Gottena system. In October 3304, it
-  was seized by the Children of Tothos doomsday cult, who threatened to detonate a
-  nuclear device unless their demands were met.
+bio: Archambault Terminal is a starport in the Gottena system. In October 3304, it was seized by the Children
+  of Tothos doomsday cult, who threatened to detonate a nuclear device unless their demands were met.
 system: Chun Tstar
 station_type: Orbital Station
 distance_to_arrival: 13
@@ -17,6 +16,10 @@ economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Archambault Terminal ist ein Sternenhafen im System Gottena. Im Oktober 3304 wurde er von dem
+  Untergangskult Children of Tothos beschlagnahmt, der mit der Zündung einer nuklearen Vorrichtung drohte,
+  falls seine Forderungen nicht erfüllt würden.
+
 ---
 
 # Archambault Terminal

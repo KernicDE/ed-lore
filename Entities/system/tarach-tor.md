@@ -24,11 +24,16 @@ economy: High Tech
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/8350/name/Tarach%20Tor
 inara_url: https://inara.cz/elite/starsystem/?search=Tarach%20Tor
-bio: Tarach Tor is a star system in the Elite Dangerous universe, significant from
-  3303-11-17 to 3303-11-24. Associated with Independent Leesti for Equality, Guardians
-  of Tranquillity. Spokesperson General Hunter O'Brien stated the festival will showcase
-  regional cuisine and libations from Tarach Tor's vineyards and breweries.
+bio: Tarach Tor is a star system in the Elite Dangerous universe, significant from 3303-11-17 to 3303-11-24.
+  Associated with Independent Leesti for Equality, Guardians of Tranquillity. Spokesperson General Hunter
+  O'Brien stated the festival will showcase regional cuisine and libations from Tarach Tor's vineyards
+  and breweries.
 reserve: Depleted
+bio_de: Tarach Tor ist ein Sternensystem im Universum von Elite Dangerous, das vom 17.11.3303 bis zum
+  24.11.3303 von Bedeutung war. Es steht in Verbindung mit Independent Leesti for Equality und Guardians
+  of Tranquillity. Der Sprecher General Hunter O’Brien erklärte, das Festival werde regionale Küche sowie
+  Getränke aus den Weinbergen und Brauereien von Tarach Tor präsentieren.
+
 ---
 
 <!-- AUTO-GENERATED -->

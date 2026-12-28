@@ -21,9 +21,13 @@ economy: Colony
 second_economy: Terraforming
 edsm_url: https://www.edsm.net/en/system/id/5876/name/Uibuth
 inara_url: https://inara.cz/elite/starsystem/?search=Uibuth
-bio: Uibuth is a star system in the Elite Dangerous universe, significant from 3302-11-17
-  to 3302-11-24. Associated with Uibuth Empire Party. The Uibuth Empire Party has
-  offered to coordinate the delivery of basic medicines.
+bio: Uibuth is a star system in the Elite Dangerous universe, significant from 3302-11-17 to 3302-11-24.
+  Associated with Uibuth Empire Party. The Uibuth Empire Party has offered to coordinate the delivery
+  of basic medicines.
+bio_de: Uibuth ist ein Sternensystem im Universum von Elite Dangerous, das vom 3302-11-17 bis zum 3302-11-24
+  Bedeutung erlangte. Es steht in Verbindung mit der Uibuth Empire Party. Die Uibuth Empire Party hat
+  angeboten, die Lieferung grundlegender Medikamente zu koordinieren.
+
 ---
 
 

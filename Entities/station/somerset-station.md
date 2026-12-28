@@ -10,8 +10,8 @@ station_type: Starport
 related_entities:
 - secret-billionaires
 - i-carinae
-bio: 'Somerset Station is a starport in the Elite Dangerous universe, significant
-  from 3303-10-06 to 3303-10-13. Associated with Secret Billionaires. '
+bio: 'Somerset Station is a starport in the Elite Dangerous universe, significant from 3303-10-06 to 3303-10-13.
+  Associated with Secret Billionaires. '
 distance_to_arrival: 1353.214907
 allegiance: Independent
 government: Corporate
@@ -20,6 +20,9 @@ second_economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Somerset Station ist ein Sternenhafen im Universum von Elite Dangerous, der vom 06.10.3303 bis
+  zum 13.10.3303 von Bedeutung war. Assoziiert mit Secret Billionaires.
+
 ---
 
 <!-- AUTO-GENERATED -->

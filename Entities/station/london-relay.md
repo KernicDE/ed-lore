@@ -11,11 +11,10 @@ related_entities:
 - alliance
 - emperors-dawn
 - federal-times
-bio: London Relay is a star system in the Elite Dangerous universe, significant from
-  3301-11-05 to 3301-11-11. Associated with Revolution Incorporated, Emperor's Dawn,
-  Alliance. Authorities at London Relay in Epsilon Indi report a dramatic spike in
-  smuggling linked to 'Revolution Incorporated' requesting explosives, coinciding
-  with the upcoming security summit.
+bio: London Relay is a star system in the Elite Dangerous universe, significant from 3301-11-05 to 3301-11-11.
+  Associated with Revolution Incorporated, Emperor's Dawn, Alliance. Authorities at London Relay in Epsilon
+  Indi report a dramatic spike in smuggling linked to 'Revolution Incorporated' requesting explosives,
+  coinciding with the upcoming security summit.
 system: Epsilon Indi
 station_type: Orbital Station
 distance_to_arrival: 684
@@ -25,6 +24,12 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: London Relay ist ein Sternensystem im Universum von Elite Dangerous, das vom 05.11.3301 bis zum
+  11.11.3301 von Bedeutung ist. Assoziiert mit Revolution Incorporated, Emperor's Dawn, Allianz. Die Behörden
+  in London Relay in Epsilon Indi melden einen dramatischen Anstieg der Schmuggelaktivitäten, der mit
+  dem Aufruf der „Revolution Incorporated“ nach Sprengstoff zusammenhängt und mit dem bevorstehenden Sicherheitsgipfel
+  zusammenfällt.
+
 ---
 
 <!-- AUTO-GENERATED -->

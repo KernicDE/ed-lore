@@ -13,8 +13,8 @@ related_entities:
 - george-pantazis
 - upaniklis
 - geras
-bio: 'Edmondson High is a star system in the Elite Dangerous universe, significant
-  from 3308-05-12 to 3308-05-19. Associated with Federal Times. '
+bio: 'Edmondson High is a star system in the Elite Dangerous universe, significant from 3308-05-12 to
+  3308-05-19. Associated with Federal Times. '
 distance_to_arrival: 245
 allegiance: Federation
 government: Corporate
@@ -22,6 +22,9 @@ economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Edmondson High ist ein Sternensystem im Universum von Elite Dangerous, das vom 12.05.3308 bis
+  zum 19.05.3308 von Bedeutung war. Es ist mit der Federal Times assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

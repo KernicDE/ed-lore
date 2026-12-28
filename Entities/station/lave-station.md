@@ -11,11 +11,10 @@ related_entities:
 - lave-jet-family
 - diso
 - lave-system
-bio: 'Lave Station is a starport in Elite Dangerous, significant from 3302-03-03 to
-  3304-06-15. Associated with Lave Radio Network, Lave Jet Family. Notable events
-  include: Several starports previously closed due to Unknown Artefact-related interference
-  have been restored through the application of meta-alloys.; Fleet Admiral Tulimaq
-  Buchanan of the Alliance Council of Admirals has been murdered by the League of
+bio: 'Lave Station is a starport in Elite Dangerous, significant from 3302-03-03 to 3304-06-15. Associated
+  with Lave Radio Network, Lave Jet Family. Notable events include: Several starports previously closed
+  due to Unknown Artefact-related interference have been restored through the application of meta-alloys.;
+  Fleet Admiral Tulimaq Buchanan of the Alliance Council of Admirals has been murdered by the League of
   Reparation.'
 system: Lave
 station_type: Coriolis Starport
@@ -27,6 +26,12 @@ second_economy: Repair
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Lave Station ist ein Sternenhafen in Elite Dangerous und war vom 03.03.3302 bis zum 15.06.3304
+  bedeutsam. Assoziiert mit Lave Radio Network, Lave Jet Family. Zu den bemerkenswerten Ereignissen gehören:
+  Mehrere zuvor aufgrund von Störungen durch Unknown Artefacts geschlossene Sternenhäfen wurden durch
+  den Einsatz von Meta-Legierungen wiederhergestellt. Flottenadmiral Tulimaq Buchanan vom Allianz-Admiralitätsrat
+  wurde von der League of Reparation ermordet.'
+
 ---
 
 <!-- AUTO-GENERATED -->

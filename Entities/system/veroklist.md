@@ -24,11 +24,15 @@ economy: Extraction
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/9810/name/Veroklist
 inara_url: https://inara.cz/elite/starsystem/?search=Veroklist
-bio: Veroklist is an independent star system located in the periphery of inhabited
-  space, governed as a democracy with a low population and an extraction-based economy.
-  In May 3304 it was selected by the Empire as the site for a new Riker-Class Prison
-  Ship, with the Moritasgus Imperial Corporation overseeing construction and commodity
-  appeals.
+bio: Veroklist is an independent star system located in the periphery of inhabited space, governed as
+  a democracy with a low population and an extraction-based economy. In May 3304 it was selected by the
+  Empire as the site for a new Riker-Class Prison Ship, with the Moritasgus Imperial Corporation overseeing
+  construction and commodity appeals.
+bio_de: Veroklist ist ein unabhängiges Sternsystem am Rand des bewohnten Raums, das als Demokratie mit
+  geringer Bevölkerung und einer auf Rohstoffabbau ausgerichteten Wirtschaft regiert wird. Im Mai 3304
+  wurde es vom Imperium als Standort für ein neues Gefängnisschiff der Riker-Klasse ausgewählt, wobei
+  die Moritasgus Imperial Corporation die Bauaufsicht und die Güterappelle übernahm.
+
 ---
 
 

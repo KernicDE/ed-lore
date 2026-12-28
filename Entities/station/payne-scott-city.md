@@ -13,9 +13,8 @@ related_entities:
 - nmla
 - mudhrid
 - pilots-federation
-bio: 'Payne-Scott City is a star system in the Elite Dangerous universe, significant
-  from 3307-04-08 to 3307-12-02. Associated with Neo-Marlinist Order of Mudhrid, NMLA,
-  Epsilon Fornacis Empire Group. '
+bio: 'Payne-Scott City is a star system in the Elite Dangerous universe, significant from 3307-04-08 to
+  3307-12-02. Associated with Neo-Marlinist Order of Mudhrid, NMLA, Epsilon Fornacis Empire Group. '
 distance_to_arrival: 860
 allegiance: Empire
 government: Corporate
@@ -24,6 +23,10 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Payne-Scott City ist ein Sternsystem im Universum von Elite Dangerous, das vom 08.04.3307 bis
+  zum 02.12.3307 von Bedeutung war. Verbindung mit Neo-Marlinist Order of Mudhrid, NMLA und Epsilon Fornacis
+  Empire Group.
+
 ---
 
 <!-- AUTO-GENERATED -->

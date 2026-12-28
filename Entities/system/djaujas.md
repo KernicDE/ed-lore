@@ -24,9 +24,13 @@ economy: Agriculture
 second_economy: Industrial
 edsm_url: https://www.edsm.net/en/system/id/7983/name/Djaujas
 inara_url: https://inara.cz/elite/starsystem/?search=Djaujas
-bio: Djaujas is a star system in the Elite Dangerous universe, significant from 3301-03-03
-  to 3301-03-03. Associated with Alliance, Big G Corporation. The first set includes
-  Djaujas A 1, Khona 3, Dohkwithi A 1, Hip 54692 3 and Milelbis 4.
+bio: Djaujas is a star system in the Elite Dangerous universe, significant from 3301-03-03 to 3301-03-03.
+  Associated with Alliance, Big G Corporation. The first set includes Djaujas A 1, Khona 3, Dohkwithi
+  A 1, Hip 54692 3 and Milelbis 4.
+bio_de: Djaujas ist ein Sternensystem im Universum von Elite Dangerous und war am 03.03.3301 von Bedeutung.
+  Es wird mit Allianz und Big G Corporation in Verbindung gebracht. Der erste Satz umfasst Djaujas A 1,
+  Khona 3, Dohkwithi A 1, Hip 54692 3 und Milelbis 4.
+
 ---
 
 

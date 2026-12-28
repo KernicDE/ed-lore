@@ -11,8 +11,7 @@ related_entities:
 - von-bellingshausen-port
 - almar
 - haack-gateway
-bio: Bloch Vision is a star system in the Elite Dangerous universe, significant from
-  3302-02-24 to 3302-05-20.
+bio: Bloch Vision is a star system in the Elite Dangerous universe, significant from 3302-02-24 to 3302-05-20.
 system: Loperada
 station_type: Orbital Station
 distance_to_arrival: 9
@@ -23,6 +22,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Bloch Vision ist ein Sternsystem im Universum von Elite Dangerous und war vom 3302-02-24 bis 3302-05-20
+  bedeutsam.
+
 ---
 
 <!-- AUTO-GENERATED -->

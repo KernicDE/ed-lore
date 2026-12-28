@@ -13,8 +13,8 @@ related_entities:
 - nltt-57216
 - cd-37-641
 - raleigh-orbital
-bio: 'Ball Dock is a starport in the Elite Dangerous universe, significant from 3302-03-14
-  to 3302-03-14. Associated with Buckyball Racing Club. '
+bio: 'Ball Dock is a starport in the Elite Dangerous universe, significant from 3302-03-14 to 3302-03-14.
+  Associated with Buckyball Racing Club. '
 distance_to_arrival: 75
 allegiance: Empire
 government: Corporate
@@ -22,6 +22,9 @@ economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Ball Dock ist ein Sternenhafen im Universum von Elite Dangerous, der am 3302-03-14 von Bedeutung
+  war. Assoziiert mit dem Buckyball Racing Club.
+
 ---
 
 <!-- AUTO-GENERATED -->

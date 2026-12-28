@@ -24,9 +24,12 @@ economy: Colony
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/14020/name/Qarato
 inara_url: https://inara.cz/elite/starsystem/?search=Qarato
-bio: An independent democratic colony system, Qarato served as a critical logistics
-  hub during Salvation's anti-Thargoid campaigns in late 3307.
+bio: An independent democratic colony system, Qarato served as a critical logistics hub during Salvation's
+  anti-Thargoid campaigns in late 3307.
 reserve: Common
+bio_de: Als unabhängiges demokratisches Koloniesystem diente Qarato Ende 3307 als entscheidender Logistikknotenpunkt
+  während Salvations Kampagnen gegen die Thargoiden.
+
 ---
 
 <!-- AUTO-GENERATED -->

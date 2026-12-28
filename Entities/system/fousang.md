@@ -22,11 +22,14 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/8190/name/Fousang
 inara_url: https://inara.cz/elite/starsystem/?search=Fousang
-bio: Fousang is a star system in the Elite Dangerous universe, significant from 3304-06-29
-  to 3304-06-29. Associated with Blue Creative Company, Fousang security. Criminal
-  organisations are exploiting the Thargoid threat to increase raids on civilian traffic
-  in the Fousang system.
+bio: Fousang is a star system in the Elite Dangerous universe, significant from 3304-06-29 to 3304-06-29.
+  Associated with Blue Creative Company, Fousang security. Criminal organisations are exploiting the Thargoid
+  threat to increase raids on civilian traffic in the Fousang system.
 reserve: Low
+bio_de: Fousang ist ein Sternensystem im Universum von Elite Dangerous, das vom 3304-06-29 bis zum 3304-06-29
+  von Bedeutung war. Verbindungen zu Blue Creative Company und Fousang security. Kriminelle Organisationen
+  nutzen die Thargoid-Bedrohung, um Überfälle auf den zivilen Verkehr im System Fousang zu verstärken.
+
 ---
 
 <!-- AUTO-GENERATED -->

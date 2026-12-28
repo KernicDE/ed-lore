@@ -24,12 +24,17 @@ economy: Industrial
 second_economy: High Tech
 edsm_url: https://www.edsm.net/en/system/id/684/name/Zlota
 inara_url: https://inara.cz/elite/starsystem/?search=Zlota
-bio: 'Zlota is a system in Elite Dangerous, significant from 3304-12-06 to 3308-05-12.
-  Associated with Children of Tothos, Zlota Federal Holdings, Federal Intelligence
-  Agency. Notable events include: The superpowers offer bounties on Thargoid vessels
-  while Salvation constructs anti-xeno superweapons.; Salvation''s anti-xeno superweapons
-  completely repel Thargoid forces from Didio, Novas, and Sosong.'
+bio: 'Zlota is a system in Elite Dangerous, significant from 3304-12-06 to 3308-05-12. Associated with
+  Children of Tothos, Zlota Federal Holdings, Federal Intelligence Agency. Notable events include: The
+  superpowers offer bounties on Thargoid vessels while Salvation constructs anti-xeno superweapons.; Salvation''s
+  anti-xeno superweapons completely repel Thargoid forces from Didio, Novas, and Sosong.'
 reserve: Pristine
+bio_de: 'Zlota ist ein System in Elite Dangerous, das vom 06.12.3304 bis zum 12.05.3308 von Bedeutung
+  war. Es wird mit den Children of Tothos, Zlota Federal Holdings und der Federal Intelligence Agency
+  in Verbindung gebracht. Zu den bedeutenden Ereignissen gehören: Die Supermächte setzen Kopfgelder auf
+  Thargoiden-Schiffe aus, während Salvation antixenonische Superwaffen baut. Salvations antixenonische
+  Superwaffen treiben Thargoiden-Streitkräfte vollständig aus Didio, Novas und Sosong.'
+
 ---
 
 <!-- AUTO-GENERATED -->

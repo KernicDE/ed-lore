@@ -5,11 +5,16 @@ type: technology
 first_seen_date: '3307-04-29'
 last_seen_date: '3307-07-22'
 mention_count: 4
-bio: Unusual encrypted files are a category of digital data used in high-level security
-  and surveillance research across the galaxy. In early 3307 they were among the data
-  types requested by both President Zachary Hudson and Shadow President Felicia Winters
-  for rival Federal initiatives concerning the Proactive Detection Bureau and privacy-protection
-  technology.
+bio: Unusual encrypted files are a category of digital data used in high-level security and surveillance
+  research across the galaxy. In early 3307 they were among the data types requested by both President
+  Zachary Hudson and Shadow President Felicia Winters for rival Federal initiatives concerning the Proactive
+  Detection Bureau and privacy-protection technology.
+bio_de: Unusual encrypted files sind eine Kategorie digitaler Daten, die in der hochrangigen Sicherheits-
+  und Überwachungsforschung in der gesamten Galaxie verwendet wird. Anfang 3307 gehörten sie zu den Datentypen,
+  die sowohl Präsident Zachary Hudson als auch Schattenpräsidentin Felicia Winters für rivalisierende
+  föderale Initiativen im Zusammenhang mit dem Proactive Detection Bureau und Technologien zum Schutz
+  der Privatsphäre anforderten.
+
 ---
 
 

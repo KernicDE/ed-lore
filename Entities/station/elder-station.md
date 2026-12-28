@@ -13,9 +13,9 @@ related_entities:
 - 20-ophiuchi
 - thiel-port
 - crown-terminal
-bio: Elder Station is a starport in the Elite Dangerous universe, significant from
-  3301-07-22 to 3301-07-22. The Cerberus Plague has forced shutdown of key station
-  services across multiple starports in Dajoar, Eleu, and 20 Ophiuchi.
+bio: Elder Station is a starport in the Elite Dangerous universe, significant from 3301-07-22 to 3301-07-22.
+  The Cerberus Plague has forced shutdown of key station services across multiple starports in Dajoar,
+  Eleu, and 20 Ophiuchi.
 distance_to_arrival: 558.568277
 allegiance: Independent
 government: Cooperative
@@ -23,6 +23,10 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Elder Station ist ein Sternenhafen im Universum von Elite Dangerous, der vom 22.07.3301 bis zum
+  22.07.3301 von Bedeutung war. Die Cerberus-Seuche hat die Abschaltung wichtiger Stationsdienste in zahlreichen
+  Sternenhäfen in Dajoar, Eleu und 20 Ophiuchi erzwungen.
+
 ---
 
 <!-- AUTO-GENERATED -->

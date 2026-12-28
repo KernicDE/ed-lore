@@ -11,8 +11,11 @@ related_entities:
 - united-sutekh-future
 - adad-exchange
 - sutekh
-bio: 'Archemides Gateway is a star system in the Elite Dangerous universe, significant
-  from 3303-02-23 to 3303-02-23. Associated with Adad Exchange, United Sutekh Future. '
+bio: 'Archemides Gateway is a star system in the Elite Dangerous universe, significant from 3303-02-23
+  to 3303-02-23. Associated with Adad Exchange, United Sutekh Future. '
+bio_de: Archemides Gateway ist ein Sternsystem im Universum von Elite Dangerous, das vom 23.02.3303 bis
+  zum 23.02.3303 von Bedeutung war. Verknüpft mit Adad Exchange und United Sutekh Future.
+
 ---
 
 <!-- AUTO-GENERATED -->

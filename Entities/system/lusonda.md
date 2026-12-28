@@ -20,9 +20,13 @@ economy: Industrial
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/17927/name/Lusonda
 inara_url: https://inara.cz/elite/starsystem/?search=Lusonda
-bio: Lusonda is a star system in the Elite Dangerous universe, significant from 3302-07-02
-  to 3302-07-02. Associated with Interstellar Press. When Ferdinand Haim of the Lusonda
-  system arrived empty handed, Delaine ordered him to take his own life.
+bio: Lusonda is a star system in the Elite Dangerous universe, significant from 3302-07-02 to 3302-07-02.
+  Associated with Interstellar Press. When Ferdinand Haim of the Lusonda system arrived empty handed,
+  Delaine ordered him to take his own life.
+bio_de: Lusonda ist ein Sternsystem im Universum von Elite Dangerous und war vom 3302-07-02 bis zum 3302-07-02
+  bedeutsam. Es ist assoziiert mit Interstellar Press. Als Ferdinand Haim aus dem Lusonda-System mit leeren
+  Händen ankam, befahl Delaine ihm, sich selbst zu töten.
+
 ---
 
 

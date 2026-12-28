@@ -11,8 +11,8 @@ related_entities:
 - gateway
 - tionisla
 - dublin-citadel
-bio: An Alliance system with close ties to the Pilots Federation, Gateway and Tionisla,
-  Brett High featured briefly in Alliance strategic communications during mid-3307.
+bio: An Alliance system with close ties to the Pilots Federation, Gateway and Tionisla, Brett High featured
+  briefly in Alliance strategic communications during mid-3307.
 system: Tionisla
 station_type: Orbital Station
 distance_to_arrival: 1111
@@ -22,6 +22,9 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: 'Ein Allianzsystem mit engen Verbindungen zur Pilotenföderation, Gateway und Tionisla: Brett High
+  tauchte Mitte 3307 kurz in strategischen Mitteilungen der Allianz auf.'
+
 ---
 
 <!-- AUTO-GENERATED -->

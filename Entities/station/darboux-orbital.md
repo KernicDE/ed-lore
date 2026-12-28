@@ -13,10 +13,9 @@ related_entities:
 - lomas-racing-news
 - athena
 - slough-orbital
-bio: Darboux Orbital is a starport in the Elite Dangerous universe, significant from
-  3301-08-26 to 3301-08-26. Associated with XYZ Fight Club. Despite a criminal attack
-  on participant Commander Angel Rose forcing evacuation of Darboux Orbital, contingency
-  arenas allowed the event to continue.
+bio: Darboux Orbital is a starport in the Elite Dangerous universe, significant from 3301-08-26 to 3301-08-26.
+  Associated with XYZ Fight Club. Despite a criminal attack on participant Commander Angel Rose forcing
+  evacuation of Darboux Orbital, contingency arenas allowed the event to continue.
 distance_to_arrival: 7584.270221
 allegiance: Federation
 government: Corporate
@@ -25,6 +24,11 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Darboux Orbital ist ein Sternenhafen im Universum von Elite Dangerous, der am 26.08.3301 von Bedeutung
+  war. In Verbindung mit XYZ Fight Club. Obwohl ein krimineller Angriff auf die Teilnehmerin Commander
+  Angel Rose die Evakuierung von Darboux Orbital erzwang, ermöglichten Notfallarenen die Fortsetzung der
+  Veranstaltung.
+
 ---
 
 <!-- AUTO-GENERATED -->

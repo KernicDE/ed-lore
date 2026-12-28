@@ -24,8 +24,10 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/5059/name/Lesheima
 inara_url: https://inara.cz/elite/starsystem/?search=Lesheima
-bio: 'Lesheima is a star system in the Elite Dangerous universe, significant from
-  3308-04-28 to 3308-05-12. '
+bio: 'Lesheima is a star system in the Elite Dangerous universe, significant from 3308-04-28 to 3308-05-12. '
+bio_de: Lesheima ist ein Sternsystem im Elite-Dangerous-Universum, das vom 28.04.3308 bis zum 12.05.3308
+  von Bedeutung war.
+
 ---
 
 

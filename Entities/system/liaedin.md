@@ -24,8 +24,11 @@ economy: Extraction
 second_economy: Colony
 edsm_url: https://www.edsm.net/en/system/id/10533/name/Liaedin
 inara_url: https://inara.cz/elite/starsystem/?search=Liaedin
-bio: 'A Federation extraction system controlled by the Volungu Crimson Fortune Company,
-  Liaedin was among the systems worst hit by the Volungu Blight in early 3301.'
+bio: A Federation extraction system controlled by the Volungu Crimson Fortune Company, Liaedin was among
+  the systems worst hit by the Volungu Blight in early 3301.
+bio_de: Liaedin ist ein Förderungssystem der Föderation unter der Kontrolle der Volungu Crimson Fortune
+  Company und gehörte Anfang 3301 zu den vom Volungu-Seuchenzug am schwersten betroffenen Systemen.
+
 ---
 
 
