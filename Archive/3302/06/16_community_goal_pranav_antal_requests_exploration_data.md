@@ -4,26 +4,25 @@ title: Community Goal  Pranav Antal Requests Exploration Data
 slug: community_goal_pranav_antal_requests_exploration_data
 date: '3302-06-16'
 source: GitHub
-summary: Utopia leader Pranav Antal launches a campaign to gather exploration data
-  to investigate why thousands of people disappear into space each year, though he
-  stresses this is an intelligence-gathering operation rather than a rescue mission.
-player_impact: Deliver exploration data to Terry Port in the Garoku system to support
-  Utopia's investigation into space disappearances.
+summary: Utopia leader Pranav Antal has launched a one-week campaign to gather exploration data and investigate
+  why thousands of people disappear into space each year. He stresses that it is solely an intelligence-gathering
+  operation and that rescue is unlikely even if missing individuals are located.
+player_impact: Pilots can deliver exploration data to Terry Port in the Garoku system in return for rewards
+  promised by Utopian representatives.
 persons:
 - Pranav Antal
 groups:
 - Utopia
 locations:
 - Garoku
-- Terry Port
 topics:
 - exploration
-- humanitarian
-- piracy
+- community-goal
 - slavery
-- war
 technologies: []
-modern_impact: Humanitarian effort by the pilot community.
+modern_impact: The article illustrates Utopia's interest in the dangers of deep space and provides early
+  background on exploration, disappearances, piracy, and slavery in the galaxy. It is principally a historical
+  Community Goal rather than an ongoing objective.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -32,6 +31,51 @@ related_uuids:
 - b67fe4ff-6cb3-53a3-ad95-f4d910fc1c6d
 - 42370e8a-3a35-5de0-bad0-d3716423bdc7
 - 597f88bd-e1ae-5b50-8f2d-f12a66e8806f
+title_de: 'Community-Goal: Pranav Antal bittet um Explorationsdaten'
+summary_de: Utopia-Anführer Pranav Antal startet eine einwöchige Kampagne zur Sammlung von Explorationsdaten,
+  um die Gründe dafür zu untersuchen, warum jedes Jahr Tausende von Menschen im Weltraum verschwinden.
+  Er betont, dass es sich ausschließlich um eine Aufklärungsoperation handelt und eine Rettung selbst
+  bei Auffinden Vermisster unwahrscheinlich ist.
+player_impact_de: Piloten können Explorationsdaten zu Terry Port im Garoku-System liefern und dafür die
+  von utopischen Vertretern versprochenen Belohnungen erhalten.
+modern_impact_de: Der Artikel verdeutlicht Utopias Interesse an den Gefahren des tiefen Weltraums und
+  liefert frühe Hintergründe zu Exploration, Vermisstenfällen, Piraterie und Sklaverei in der Galaxis.
+  Es handelt sich vor allem um ein historisches Community-Goal und nicht um ein weiterhin laufendes Ziel.
+body_de: 'Jedes Jahr verschwinden Tausende von Menschen in der Weite des Weltraums. Manche wagen sich
+  einfach zu weit hinaus und verirren sich. Andere werden von Piraten verschleppt und in die Sklaverei
+  verkauft, wobei ihre Identitäten unwiederbringlich ausgelöscht werden. Wieder andere mögen noch rätselhafteren
+  Schicksalen zum Opfer fallen.
+
+
+  Für viele sind diese Vermisstenfälle eine unvermeidliche Tatsache des Lebens – eine unabwendbare Folge
+  des Lebens unter den Sternen. Doch Pranav Antal, der Anführer der technologisch fortschrittlichen Enklave
+  Utopia, ist nicht bereit, solche Verluste einfach hinzunehmen. Der SimGuru, wie er genannt wird, hat
+  eine Kampagne zur Sammlung von Explorationsdaten gestartet, um herauszufinden, warum so viele derjenigen,
+  die die Tiefen des Weltraums durchqueren, spurlos verschwinden.
+
+
+  „Der Zweck dieser Kampagne besteht darin, konkrete Informationen über diese Vermisstenfälle zu beschaffen,
+  damit wir mehr tun können, um sie zu verhindern. Doch ich muss betonen, dass es selbst dann, wenn wir
+  Vermisste ausfindig machen können, wahrscheinlich ist, dass sie sich zu weit von unserem Operationsstützpunkt
+  entfernt befinden, als dass eine Rettung möglich wäre. Dies ist ausschließlich eine Aufklärungsoperation.“
+
+
+  Utopische Vertreter haben Piloten belohnen wollen, die Explorationsdaten zu Terry Port im Garoku-System
+  liefern. Die Kampagne beginnt am 16. Juni 3302 und läuft eine Woche lang.'
+entities:
+- name: Pranav Antal
+  type: person
+  role: Leader of Utopia and initiator of the campaign
+- name: Utopia
+  type: faction
+  role: Technologically progressive enclave conducting the investigation
+- name: Garoku
+  type: system
+  role: Star system where exploration data is to be delivered
+- name: Terry Port
+  type: station
+  role: Station receiving exploration data and issuing rewards
+arc_id: null
 ---
 
 

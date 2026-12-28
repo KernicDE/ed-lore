@@ -4,11 +4,14 @@ title: Community Goal  Skvortsov Orbital Explorers' Gala
 slug: community_goal_skvortsov_orbital_explorers_gala
 date: '3302-05-12'
 source: GitHub
-summary: O'Malligan's Coffee Bar at Skvortsov Orbital plans a massive party to celebrate
-  the returning Distant Worlds explorers. The Diamond Frogs coordinate with the Pilots
-  Federation to gather alcohol and recreational substances for the gala.
-player_impact: Pilots delivered alcohol and recreational substances to Skvortsov Orbital
-  in the 63 G. Capricorni system for the explorers' gala.
+summary: O'Malligan's Coffee Bar at Skvortsov Orbital announced plans to hold a lavish celebration for
+  pilots returning from the Distant Worlds Expedition and other intrepid explorers. The Diamond Frogs,
+  the system's controlling faction, joined with the Pilots Federation to support the event, rewarding
+  deliveries of alcohol and other recreational substances.
+player_impact: Independent pilots could deliver alcohol and other recreational substances to Skvortsov
+  Orbital in the 63 G. Capricorni system to earn rewards from the Diamond Frogs. The campaign began on
+  12 May 3302, was scheduled to last one week, and would end immediately if the final target was reached
+  early.
 persons:
 - Paramemetic
 groups:
@@ -16,14 +19,14 @@ groups:
 - Pilots Federation
 - Universal Cartographics
 locations:
-- Skvortsov Orbital
-- 63 G. Capricorni system
+- 63 G. Capricorni
 topics:
 - exploration
 - festival
-- ship
-- war
-modern_impact: Community celebration bringing pilots together.
+- community-goal
+modern_impact: The article is a historical record of how GalNet and Community Goals marked the conclusion
+  of the original Distant Worlds Expedition, illustrating the social role of community-organised celebrations
+  around major exploration milestones.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -37,6 +40,69 @@ related_uuids:
 - 7cee99e6-a233-5a98-93c7-d56ff26319f4
 - c4f56a56-040b-5e13-ad76-4c8cbf376925
 - 9fd431ff-2259-53f3-9b2b-3cd96b42e556
+title_de: 'Community-Goal: Skvortsov-Orbital-Entdeckergala'
+summary_de: O'Malligan's Coffee Bar auf dem Skvortsov Orbital plant eine große Feier für die zurückkehrenden
+  Piloten der Distant-Worlds-Expedition und andere unternehmungslustige Entdecker. Die Diamond Frogs,
+  die kontrollierende Fraktion des Systems, unterstützen die Veranstaltung gemeinsam mit der Pilotenföderation
+  und belohnen Lieferungen von Alkohol und anderen Genussmitteln.
+player_impact_de: Unabhängige Piloten konnten Alkohol und andere Genussmittel zum Skvortsov Orbital im
+  System 63 G. Capricorni liefern, um Belohnungen der Diamond Frogs zu erhalten. Die Kampagne begann am
+  12. Mai 3302, sollte eine Woche dauern und endet sofort, wenn das Endziel vorzeitig erreicht wird.
+modern_impact_de: Der Artikel dokumentiert, wie GalNet und Community-Goals den Abschluss der ursprünglichen
+  Distant-Worlds-Expedition begleiteten, und zeigt die soziale Bedeutung von Feierlichkeiten für große
+  Erkundungsmeilensteine.
+body_de: 'Da der erfolgreiche Abschluss der Distant-Worlds-Expedition bevorsteht, greifen wagemutige Entdecker
+  sowohl innerhalb als auch außerhalb der Bubble bereits zum Sekt, und O''Malligan''s Coffee Bar auf dem
+  Skvortsov Orbital hat Pläne für eine Party für die zurückkehrenden Reisenden angekündigt. Eine Sprecherin
+  des Etablissements sagte:
+
+
+  „Was will ein Entdecker, nachdem er in die Bubble zurückgekehrt ist, aus seinem Schiff gestolpert und
+  bei Universal Cartographics kassiert hat? Einen Drink oder zwei! Also veranstalten wir die Party des
+  Jahrhunderts, um die Errungenschaften der Distant-Worlds-Piloten und anderer unternehmungslustiger Entdecker
+  zu feiern.“
+
+
+  O''Malligan''s Coffee Bar hat sich an die Diamond Frogs gewandt, die kontrollierende Fraktion des Systems,
+  um Hilfe bei der Umsetzung der Party zu erhalten. Doch der Cheflogistikoffizier der Diamond Frogs, Commander
+  Paramemetic, sagte: „O''Malligan''s kann ohne Unterstützung der Pilotenföderation auf keinen Fall eine
+  radikale Party schmeißen. Die Piloten der Diamond Frogs allein werden den gesamten Vorrat von O''Malligan''s
+  innerhalb weniger Stunden aufbrauchen.“
+
+
+  Damit die Feier den Leistungen des Distant-Worlds-Teams gerecht wird, haben die Diamond Frogs versprochen,
+  Piloten zu belohnen, die Alkohol und andere Genussmittel zum Skvortsov Orbital im System 63 G. Capricorni
+  bringen.
+
+
+  Die Kampagne beginnt am 12. Mai 3302 und wird eine Woche laufen. Wenn das Endziel früher als geplant
+  erreicht wird, endet die Kampagne sofort.'
+entities:
+- name: O'Malligan's Coffee Bar
+  type: station
+  role: Establishment at Skvortsov Orbital organising the explorers' gala
+- name: Skvortsov Orbital
+  type: station
+  role: Starport hosting the gala and receiving deliveries
+- name: Distant Worlds Expedition
+  type: faction
+  role: Exploration expedition whose returning pilots the gala celebrates
+- name: Diamond Frogs
+  type: faction
+  role: Controlling faction coordinating logistics and rewarding deliveries
+- name: Commander Paramemetic
+  type: person
+  role: Chief logistics officer of the Diamond Frogs
+- name: Pilots Federation
+  type: faction
+  role: Organisation whose support is needed for the event
+- name: Universal Cartographics
+  type: faction
+  role: Organisation mentioned where explorers cash in their data
+- name: 63 G. Capricorni
+  type: system
+  role: System containing Skvortsov Orbital
+arc_id: distant-worlds-2
 ---
 
 

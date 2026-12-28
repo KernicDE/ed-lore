@@ -4,64 +4,43 @@ title: Galactic News  Malfunctioning Starports Restored with Meta Alloys
 slug: galactic_news_malfunctioning_starports_restored_with_meta_alloys
 date: '3302-05-20'
 source: GitHub
-summary: Several starports previously closed due to Unknown Artefact-related interference
-  have been restored through the application of meta-alloys. Ackerman Market, Gabriel
-  Enterprise, Weyn Dock, and Onnes Gateway are now fully operational, while other
-  stations remain affected.
-player_impact: Pilots delivered meta-alloys to affected starports, restoring services
-  at multiple stations.
+summary: Several starports closed by Unknown Artefact-related interference have been restored to full
+  operation through the application of meta-alloys, including Ackerman Market, Gabriel Enterprise, Weyn
+  Dock and Onnes Gateway. Other stations remain either closed or affected by technical problems.
+player_impact: Independent pilots delivered meta-alloys to affected starports, directly contributing to
+  the restoration of their services.
 locations:
-- Ackerman Market
 - Eravate
-- Gabriel Enterprise
 - Harma
-- Weyn Dock
 - 64 Arietis
-- Onnes Gateway
 - LFT 37
-- Lave Station
 - Lave
-- Ising Dock
 - 109 Piscium
-- Fozard Dock
 - HIP 19934
-- Iren's Dock
 - Manite
-- von Bellingshausen Port
 - Almar
-- Haack Gateway
 - Halbangaay
-- Gurragchaa Gateway
 - Warkushanui
-- Korolyov Hub
 - Arawere
-- Lobachevsky Outpost
 - Pic Tok
-- Carter Port
 - Rhea
-- Alexander Freeport
 - HIP 18843
-- Bloch Vision
 - Loperada
-- Love Ring
 - Evejitaka
-- Robigo Mines
 - Robigo
-- Saunders's Dive
 - Wolf 1301
-- Skvortsov Orbital
 - 63 G. Capricorni
-- Kooi Gateway
 - HIP 93377
-- Jaques Station
 - Gliese 1269
 topics:
-- construction
-- medicine
-- war
-arc_id: barnacle-meta-alloy
-modern_impact: The barnacle/meta-alloy phenomenon drives expansion into the Pleiades
-  and fuels the emerging Thargoid contact narrative.
+- meta-alloys
+- starports
+- unknown-artefacts
+- barnacles
+arc_id: unknown-artefacts
+modern_impact: The successful use of meta-alloys established them as an effective countermeasure to Unknown
+  Artefact interference and strengthened their central role in barnacle research, Pleiades expansion and
+  the emerging Thargoid contact narrative.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -84,6 +63,119 @@ related_uuids:
 - ddcd30dd-50e9-5306-90f2-d01d799b9262
 - 9c1b7b5b-4003-5761-a8d8-5510a0b33343
 - 09bdebd7-b231-5430-9b4d-4cd6ec831e6b
+title_de: 'Galaktische Nachrichten: Funktionsgestörte Sternenhäfen durch Meta-Legierungen wiederhergestellt'
+summary_de: Mehrere aufgrund von Störungen durch Unbekannte Artefakte geschlossene Sternenhäfen konnten
+  durch den Einsatz von Meta-Legierungen wieder vollständig in Betrieb genommen werden. Ackerman Market,
+  Gabriel Enterprise, Weyn Dock und Onnes Gateway sind nun vollständig funktionsfähig, während andere
+  Stationen weiterhin geschlossen oder technisch beeinträchtigt sind.
+player_impact_de: Unabhängige Piloten lieferten Meta-Legierungen an die betroffenen Sternenhäfen und trugen
+  so unmittelbar zur Wiederherstellung ihrer Dienste bei mehreren Stationen bei.
+modern_impact_de: Der erfolgreiche Einsatz von Meta-Legierungen bewies ihre Wirksamkeit gegen Störungen
+  durch Unbekannte Artefakte. Dadurch wurden sie zu einem zentralen Bestandteil der Forschung an Barnacles,
+  der Expansion in die Plejaden und der sich entwickelnden Erzählung um den Kontakt mit den Thargoiden.
+body_de: 'Jüngste Berichte deuten darauf hin, dass eine Reihe von Sternenhäfen, die ihre Dienste aufgrund
+  von Störungen durch Unbekannte Artefakte einstellen mussten, durch den Einsatz von Meta-Legierungen
+  wieder zur Normalität zurückgekehrt sind. Ackerman Market in Eravate, Gabriel Enterprise in Harma, Weyn
+  Dock in 64 Arietis und Onnes Gateway in LFT 37 sollen allesamt wieder vollständig funktionsfähig sein.
+
+
+  Diese Entwicklung – ein Beleg für die harte Arbeit der Piloten, die Meta-Legierungen an die betroffenen
+  Stationen geliefert haben – dürfte jenen, die weiterhin von dieser technologischen Plage betroffen sind,
+  neue Hoffnung geben.
+
+
+  Die Sternenhäfen, die derzeit aufgrund von Störungen durch Unbekannte Artefakte geschlossen sind, lauten:
+
+
+  Lave Station, Lave
+
+
+  Ising Dock, 109 Piscium
+
+
+  Fozard Dock, HIP 19934
+
+
+  Iren''s Dock, Manite
+
+
+  von Bellingshausen Port, Almar
+
+
+  Haack Gateway, Halbangaay
+
+
+  Gurragchaa Gateway, Warkushanui
+
+
+  Korolyov Hub, Arawere
+
+
+  Lobachevsky Outpost, Pic Tok
+
+
+  Carter Port, Rhea
+
+
+  Unterdessen erleben die folgenden Sternenhäfen weiterhin technische Probleme:
+
+
+  Alexander Freeport, HIP 18843
+
+
+  Bloch Vision, Loperada
+
+
+  Love Ring, Evejitaka
+
+
+  Robigo Mines, Robigo
+
+
+  Saunders''s Dive, Wolf 1301
+
+
+  Skvortsov Orbital, 63 G. Capricorni
+
+
+  Kooi Gateway, HIP 93377
+
+
+  Jaques Station, Gliese 1269'
+entities:
+- name: Meta-alloys
+  type: technology
+  role: Substance used to restore starports affected by Unknown Artefact interference
+- name: Unknown Artefacts
+  type: technology
+  role: Source of interference that closed or disrupted starports
+- name: Ackerman Market
+  type: station
+  role: Restored starport in Eravate
+- name: Gabriel Enterprise
+  type: station
+  role: Restored starport in Harma
+- name: Weyn Dock
+  type: station
+  role: Restored starport in 64 Arietis
+- name: Onnes Gateway
+  type: station
+  role: Restored starport in LFT 37
+- name: Eravate
+  type: system
+  role: System containing Ackerman Market
+- name: Harma
+  type: system
+  role: System containing Gabriel Enterprise
+- name: 64 Arietis
+  type: system
+  role: System containing Weyn Dock
+- name: LFT 37
+  type: system
+  role: System containing Onnes Gateway
+- name: Jaques Station
+  type: station
+  role: Starport still experiencing technical issues
 ---
 
 

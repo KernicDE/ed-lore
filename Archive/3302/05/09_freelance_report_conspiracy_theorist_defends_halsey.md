@@ -4,10 +4,11 @@ title: Freelance Report  Conspiracy Theorist Defends Halsey
 slug: freelance_report_conspiracy_theorist_defends_halsey
 date: '3302-05-09'
 source: GitHub
-summary: Notorious conspiracy theorist Ricardo Bentonio defends former Federal President
-  Jasmina Halsey, claiming she may be a conduit for non-human intelligences he calls
-  the 'Architects of Creation'. He demands access to Halsey to uncover the truth.
-player_impact: None
+summary: Notorious conspiracy theorist Ricardo Bentonio defends former Federal President Jasmina Halsey,
+  comparing her to Joan of Arc and suggesting she may be a conduit for non-human entities he calls the
+  Architects of Creation. He demands an audience with Halsey and a group of scientists to establish the
+  truth.
+player_impact: Not specifically mentioned
 persons:
 - Ricardo Bentonio
 - Jasmina Halsey
@@ -15,9 +16,12 @@ persons:
 locations:
 - Groombridge 34
 topics:
-- piracy
-- research
-modern_impact: Anti-piracy operation protecting trade routes.
+- halsey
+- conspiracy
+- federal-politics
+modern_impact: The article illustrates the conspiracy theories and doubts about her mental state that
+  surrounded Jasmina Halsey after her disappearance and return, an important episode in the history of
+  her presidency and in Federal politics.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -26,6 +30,47 @@ related_uuids:
 - f9ac5b30-383e-5f0a-8fc4-c8e3fc9dcb14
 - bf338483-93dc-5f79-b6e6-cd1c62d2a55e
 - 8946e587-7a71-5444-990c-8aa579316e32
+title_de: 'Freelance-Bericht: Verschwörungstheoretiker verteidigt Halsey'
+summary_de: Der notorische Verschwörungstheoretiker Ricardo Bentonio verteidigt die ehemalige Föderale
+  Präsidentin Jasmina Halsey und vergleicht sie mit Jeanne d’Arc, wobei er andeutet, sie könne ein Medium
+  für nichtmenschliche Wesenheiten sein, die er die „Architekten der Schöpfung“ nennt. Er verlangt eine
+  Audienz bei Halsey zusammen mit einer Gruppe von Wissenschaftlern, um die Wahrheit herauszufinden.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Artikel zeigt die Verschwörungstheorien und Zweifel an ihrem Geisteszustand, die
+  Jasmina Halsey nach ihrem Verschwinden und ihrer Rückkehr umgaben – eine wichtige Episode in der Geschichte
+  ihrer Präsidentschaft und in der Föderalen Politik.
+body_de: 'Der notorische Verschwörungstheoretiker Ricardo Bentonio hat sich aus dem System Groombridge
+  34 heraus mit einer Erklärung zur Unterstützung der ehemaligen Föderalen Präsidentin Jasmina Halsey
+  zu Wort gemeldet:
+
+
+  „Sie nennen Halsey verrückt, aber sie könnte durchaus eine Jeanne d’Arc der Moderne sein – ein Medium,
+  auserwählt von den Architekten der Schöpfung, um mit der Menschheit zu sprechen. Die Mächtigen wollen
+  sie zum Schweigen bringen, indem sie sie wegsperren. Ich verlange, dass ich und eine kleine Gruppe von
+  Wissenschaftlern eine Audienz bei Präsidentin Halsey erhalten, damit wir die Wahrheit herausfinden können.“
+
+
+  Bentonio machte kürzlich Schlagzeilen, nachdem er um kartografische Daten gebeten hatte, um zu beweisen,
+  dass der 29. Februar ein ‚aberranter Tag‘ gewesen sei, der den bevorstehenden Zusammenbruch des Universums
+  ankündige. Was Herr Bentonio mit diesen Daten angestellt hat und ob sie dazu beitrugen, seine Theorien
+  zu beweisen oder zu widerlegen, wurde der Öffentlichkeit nicht mitgeteilt.
+
+
+  Commander Finn McMillan'
+entities:
+- name: Ricardo Bentonio
+  type: person
+  role: Conspiracy theorist defending Halsey
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President defended by Bentonio
+- name: Groombridge 34
+  type: system
+  role: System from which Bentonio issued his statement
+- name: Architects of Creation
+  type: faction
+  role: Supposed non-human intelligences named by Bentonio
+arc_id: halsey-presidency
 ---
 
 

@@ -4,10 +4,11 @@ title: Freelance Report  Escalation in Merope
 slug: freelance_report_escalation_in_merope
 date: '3302-06-18'
 source: GitHub
-summary: Dr Arcanonn of the Canonn condemns the deployment of at least eight Federal
-  Farragut Battle Cruisers in Merope, calling it militarised resource denial and demanding
-  a public inquiry into the Federation's actions near the barnacle sites.
-player_impact: None
+summary: Dr Arcanonn of the Canonn Interstellar Research Group condemns attacks by Federal Farragut Battle
+  Cruisers on Canonn vessels in Merope and the deployment of at least eight such ships. He characterises
+  the deployment as militarised resource denial and gunboat diplomacy and demands a public inquiry into
+  warships operating near the poorly understood barnacle phenomenon.
+player_impact: Not specifically mentioned
 persons:
 - Dr Arcanonn
 - Commander Nicholas Powell
@@ -17,13 +18,13 @@ locations:
 - Merope
 topics:
 - investigation
-- research
-- ship
-- war
+- federation
+- barnacles
+- military
 technologies:
 - Farragut Battle Cruiser
-modern_impact: Federal military presence at barnacle sites escalates tensions and
-  sets a precedent for superpower resource competition.
+modern_impact: The incident shows how federal military pressure at barnacle sites escalated the early
+  meta-alloy conflict, foreshadowing wider superpower competition over alien resources.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -33,6 +34,53 @@ related_uuids:
 - 5b38b42e-5f97-5321-9bc9-cc6426dfe688
 - c1dba91c-8540-5e59-b6f3-09cc6f26fb7c
 - 46e41ef2-f21e-5e74-b0ab-3c7b9fb3252c
+title_de: 'Freelance Report: Eskalation in Merope'
+summary_de: Dr Arcanonn von der Canonn Interstellar Research Group verurteilt Angriffe Federaler Farragut
+  Battle Cruiser auf Canonn-Schiffe in Merope und die Entsendung von mindestens acht solcher Schiffe.
+  Er bezeichnet den Einsatz als militariserte Ressourcenverweigerung und Kanonenbootpolitik und fordert
+  eine öffentliche Untersuchung von Kriegsschiffen in der Nähe des nur unzureichend verstandenen Phänomens
+  der Barnacles.
+player_impact_de: Nicht konkret genannt
+modern_impact_de: Der Vorfall zeigt, wie der militärische Druck der Föderation an den Barnacle-Fundorten
+  den frühen Meta-Alloy-Konflikt eskalierte und den späteren Wettstreit der Supermächte um außerirdische
+  Ressourcen vorwegnahm.
+body_de: 'Nach Berichten über unprovozierte Angriffe Federaler Farragut Battle Cruiser auf Canonn-Schiffe
+  im System Merope hat Dr Arcanonn von der Canonn Interstellar Research Group folgende Stellungnahme veröffentlicht:
+
+
+  „Dies ist ein bedauerlicher Fehltritt, und ich lade die Föderation dazu ein zu erklären, wie diese Schlachtkreuzer
+  irgendetwas anderes als militariserte Ressourcenverweigerung darstellen können. Das Vorhandensein von
+  Geschützstellungen unbekannter Parteien war bereits Anlass zur Sorge, und diese besorgniserregende Entwicklung
+  hat eindeutig den Beigeschmack von Kanonenbootpolitik.“
+
+
+  In Merope sollen mindestens acht Farragut Battle Cruiser gesichtet worden sein, die sämtlich als Schiffe
+  der Föderation identifiziert wurden.
+
+
+  Dr Arcanonn fuhr fort: „Ich fühle mich moralisch dazu verpflichtet, auf eine öffentliche Untersuchung
+  der Entsendung von Kriegsschiffen in ein System zu bestehen, das die Heimat eines nur unzureichend verstandenen
+  Phänomens ist.“
+
+
+  Commander Nicholas Powell'
+entities:
+- name: Arcanonn
+  type: person
+  role: Spokesperson for the Canonn Interstellar Research Group condemning the Federal deployment
+- name: Canonn Interstellar Research Group
+  type: faction
+  role: Research organisation whose vessels were attacked and whose representative criticised the Federation
+- name: Federation
+  type: faction
+  role: Superpower accused of deploying warships to Merope and pursuing militarised resource denial
+- name: Farragut Battle Cruiser
+  type: technology
+  role: Federal warships reported in Merope and implicated in attacks on Canonn vessels
+- name: Merope
+  type: system
+  role: Location of the reported attacks, the warship deployment and the barnacle phenomenon
+arc_id: barnacle-meta-alloy
 ---
 
 

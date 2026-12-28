@@ -4,12 +4,12 @@ title: Freelance Report  CIMA Honours Contest Winners
 slug: freelance_report_cima_honours_contest_winners
 date: '3302-05-06'
 source: GitHub
-summary: Benjamin Gorrister, founder of the Carmack Intergalactic Mining Association,
-  honours the winners of the CIMA prospectors competition at Wasden Colony in Halbara.
-  Commander Kjnpbr won first prize for discovering 200 new pristine metallic ring
-  systems.
-player_impact: Commanders competed to discover the most pristine metallic ring systems,
-  with Kjnpbr, Irisa Nyira, and Gonzoid placing top three.
+summary: Benjamin Gorrister, Gründer der Carmack Intergalactic Mining Association, ehrte die Gewinner
+  des CIMA-Prospektorenwettbewerbs in der Wasden Colony im System Halbara. Commander Kjnpbr gewann den
+  ersten Preis für die Entdeckung von 200 neuen Systemen mit unberührten metallischen Ringen und erhielt
+  50 Millionen Credits.
+player_impact: Unabhängige Piloten konnten am Wettbewerb teilnehmen, indem sie möglichst viele neue Systeme
+  mit unberührten metallischen Ringen entdeckten; die besten drei erhielten Geldpreise.
 persons:
 - Benjamin Gorrister
 - Maxim Kammerer
@@ -20,13 +20,78 @@ locations:
 - Wasden Colony
 - Halbara
 topics:
-- sport
-modern_impact: Competitive event for the pilot community.
+- exploration
+- mining
+- competition
+modern_impact: Die Veranstaltung dokumentiert die Bedeutung der Erkundung und Ressourcensuche für die
+  Pilotengemeinschaft sowie die Aktivitäten des bergbaugewerblichen Verbands CIMA und seiner Figuren im
+  Jahr 3302.
 legacy_weight: 1
 significance: low
 related_uuids:
 - fb842948-670f-5c4a-8a5a-8200704381af
 - 6b28da88-c47f-55a2-b702-7f6942dded8a
+title_de: 'Freelance-Bericht: CIMA ehrt Gewinner des Wettbewerbs'
+summary_de: Benjamin Gorrister, Gründer der Carmack Intergalactic Mining Association, ehrte die Gewinner
+  des CIMA-Prospektorenwettbewerbs in der Wasden Colony im System Halbara. Commander Kjnpbr gewann den
+  ersten Preis für die Entdeckung von 200 neuen Systemen mit unberührten metallischen Ringen und erhielt
+  50 Millionen Credits.
+player_impact_de: Unabhängige Piloten konnten am Wettbewerb teilnehmen, indem sie möglichst viele neue
+  Systeme mit unberührten metallischen Ringen entdeckten; die besten drei erhielten Geldpreise.
+modern_impact_de: Die Veranstaltung dokumentiert die Bedeutung der Erkundung und Ressourcensuche für die
+  Pilotengemeinschaft sowie die Aktivitäten des bergbaugewerblichen Verbands CIMA und seiner Figuren im
+  Jahr 3302.
+body_de: 'Benjamin Gorrister, Gründer der Carmack Intergalactic Mining Association, hat die Gewinner des
+  CIMA-Prospektorenwettbewerbs bei einer Preisverleihungszeremonie in der Wasden Colony in Halbara geehrt.
+
+
+  „Es ist mir eine große Freude, die Piloten zu würdigen, die die meisten unberührten metallischen Ringe
+  gefunden haben“, sagte Gorrister. „Der erste Preis in Höhe von 50 Millionen Credits geht an Commander
+  Kjnpbr, der 200 neue Systeme gefunden hat. Der zweite Preis in Höhe von 30 Millionen Credits geht an
+  Commander Irisa Nyira, die 100 neue Systeme gefunden hat. Und der dritte Preis in Höhe von 18,5 Millionen
+  Credits geht an Commander Gonzoid, der 85 neue Systeme gefunden hat.“
+
+
+  Vor der Zeremonie wurde Commander Kjnpbr dabei beobachtet, wie er CIMAs Chefingenieur Maxim Kammerer
+  eine Datenmatrix mit Informationen über noch mehr unberührte metallische Ringsysteme überreichte.
+
+
+  Karen Keish
+
+
+  Theta Wave News'
+entities:
+- name: Benjamin Gorrister
+  type: person
+  role: Gründer der Carmack Intergalactic Mining Association und Redner bei der Preisverleihung
+- name: Carmack Intergalactic Mining Association
+  type: faction
+  role: Veranstalter des Prospektorenwettbewerbs
+- name: Commander Kjnpbr
+  type: person
+  role: Erstplatzierter des Wettbewerbs mit 200 entdeckten neuen Systemen
+- name: Commander Irisa Nyira
+  type: person
+  role: Zweitplatzierte des Wettbewerbs mit 100 entdeckten neuen Systemen
+- name: Commander Gonzoid
+  type: person
+  role: Drittplatzierter des Wettbewerbs mit 85 entdeckten neuen Systemen
+- name: Maxim Kammerer
+  type: person
+  role: Chefingenieur der CIMA, dem Kjnpbr eine Datenmatrix überreichte
+- name: Wasden Colony
+  type: station
+  role: Ort der Preisverleihung
+- name: Halbara
+  type: system
+  role: Sternsystem, in dem sich die Wasden Colony befindet
+- name: Karen Keish
+  type: person
+  role: Autorin des Beitrags für Theta Wave News
+- name: Theta Wave News
+  type: faction
+  role: Nachrichtenmedium, das den Bericht veröffentlichte
+arc_id: null
 ---
 
 

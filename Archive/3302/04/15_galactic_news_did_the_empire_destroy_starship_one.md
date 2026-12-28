@@ -4,11 +4,10 @@ title: Galactic News  Did the Empire Destroy Starship One
 slug: galactic_news_did_the_empire_destroy_starship_one
 date: '3302-04-15'
 source: GitHub
-summary: Federal politician Jacob Harris claims the destruction of Starship One was
-  deliberate sabotage by Imperial agents, not mechanical failure. Imperial officials,
-  including Senator Zemina Torval, strongly deny the accusation. Shadow President
-  Felicia Winters urges caution without evidence.
-player_impact: None
+summary: Federal politician Jacob Harris claims that the destruction of Starship One was deliberate sabotage
+  by Imperial agents rather than mechanical failure. Imperial officials, including Senator Zemina Torval,
+  vehemently deny the accusation, while Shadow President Felicia Winters urges caution and demands evidence.
+player_impact: Not specifically mentioned
 persons:
 - Jacob Harris
 - Zemina Torval
@@ -16,21 +15,82 @@ persons:
 groups:
 - Federal Times
 - Imperial Senate
-locations:
-- Federation
-- Empire
+locations: []
 topics:
-- investigation
-- safety
-- ship
+- federal-politics
+- imperial-federal-tensions
+- starship-one
+- sabotage
 arc_id: federal-politics
-modern_impact: Federal political developments shape superpower relations.
+modern_impact: This article documents an early accusation in the unresolved Starship One affair, which
+  later became central to Federal politics and the Halsey presidency. It illustrates how Imperial–Federal
+  distrust and disputes over evidence shaped superpower relations.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 052ec723-2597-57d0-8c92-b36c4cb15e1e
 - 852c56a7-81c2-56dc-8430-7795549ad4d9
 - 928c224f-92b8-5bcc-bf9e-9bbfdc5861b9
+title_de: 'Galaktische Nachrichten: Hat das Imperium Starship One zerstört?'
+summary_de: Der Föderationspolitiker Jacob Harris behauptet, dass die Zerstörung von Starship One durch
+  bewusste Sabotage imperialer Agenten erfolgte und nicht durch einen mechanischen Fehler verursacht wurde.
+  Offizielle Vertreter des Imperiums, darunter Senatorin Zemina Torval, weisen den Vorwurf entschieden
+  zurück, während Schattenpräsidentin Felicia Winters zur Vorsicht mahnt und Beweise verlangt.
+player_impact_de: Nicht ausdrücklich genannt
+modern_impact_de: Der Artikel dokumentiert einen frühen Vorwurf in der ungeklärten Starship-One-Affäre,
+  die später für die Politik der Föderation und die Präsidentschaft Halseys zentral wurde. Er verdeutlicht,
+  wie Misstrauen und Streit über Beweise zwischen Imperium und Föderation die Beziehungen der Supermächte
+  prägten.
+body_de: 'Die Spannungen zwischen der Föderation und dem Imperium dürften sich nach einer Ankündigung
+  des Föderationspolitikers Jacob Harris verschärfen. In einer Erklärung an die Federal Times behauptete
+  Harris, die Zerstörung von Starship One sei nicht, wie allgemein berichtet, auf einen mechanischen Fehler
+  zurückzuführen gewesen, sondern das Ergebnis bewusster Sabotage durch imperiale Agenten.
+
+
+  „Ich kann meine Quellen nicht benennen, ohne ihre Sicherheit zu gefährden“, sagte Harris, „aber ich
+  kann Ihnen versichern, dass ihre Informationen korrekt sind. Starship One wurde vom Imperium zerstört,
+  um die Machtbasis der Föderation zu destabilisieren. Es sollte wie ein Unfall aussehen – die offizielle
+  Untersuchung der Föderation kam sogar zu dem Schluss, dass es ein Unfall war –, doch das war es mit
+  Sicherheit nicht.“
+
+
+  Offizielle Vertreter des Imperiums verurteilten Harris'' Behauptungen umgehend und verwiesen sowohl
+  auf seinen Mangel an Beweisen als auch auf seine Weigerung, seine Quellen offenzulegen. Zu denen, die
+  ihre Skepsis zum Ausdruck brachten, gehörte Senatorin Zemina Torval.
+
+
+  „Das ist nichts weiter als unbestätigtes Gerede“, sagte die Senatorin, „und es ist höchst unverantwortlich
+  von Jacob Harris, derartige Gerüchte zu verbreiten. Das Imperium würde sich niemals einer solchen Tat
+  schuldig machen, und angesichts von Harris'' bekannter Neigung zur Panikmache denke ich, dass nur ein
+  Narr ihm glauben würde.“
+
+
+  Die Föderation schien weniger bereit zu sein, Harris'' Behauptungen von sich aus abzutun, obwohl eine
+  Erklärung der Schattenpräsidentin Felicia Winters vermuten ließ, dass auch sie die Darstellung nicht
+  unbedingt bereit war zu übernehmen.
+
+
+  „Diese Gerüchte sind gewiss beunruhigend, aber es wäre äußerst unklug, ihnen ohne Beweise zu glauben.
+  Harris hat eine außergewöhnliche Behauptung aufgestellt, also liegt die Beweislast bei ihm.“'
+entities:
+- name: Jacob Harris
+  type: person
+  role: Federal politician making the sabotage accusation
+- name: Zemina Torval
+  type: person
+  role: Imperial senator rejecting Harris's claims
+- name: Felicia Winters
+  type: person
+  role: Federal Shadow President urging caution
+- name: Starship One
+  type: technology
+  role: Federal presidential vessel whose destruction is disputed
+- name: Federation
+  type: faction
+  role: Superpower whose president's vessel was destroyed
+- name: Empire
+  type: faction
+  role: Superpower accused by Harris of orchestrating the sabotage
 ---
 
 

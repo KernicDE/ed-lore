@@ -4,17 +4,22 @@ title: Galactic News  Jasmina Halsey to Undergo Psychiatric Review
 slug: galactic_news_jasmina_halsey_to_undergo_psychiatric_review
 date: '3302-05-07'
 source: GitHub
-summary: Former Federal President Jasmina Halsey's appeal for exploration data failed
-  to uncover evidence of the entities she claims to have encountered. She has been
-  admitted to a secure psychiatric facility on Mars for extended care and review.
-player_impact: None
+summary: Former Federal President Jasmina Halsey’s appeal for exploration data failed to uncover evidence
+  of the entities she claimed to have encountered. She was admitted to a secure psychiatric facility on
+  Mars for extended care and review, following weeks of speculation about her mental health.
+player_impact: Exploration data could previously be contributed in support of Halsey’s appeal; the resulting
+  article reports its outcome and specifies no new pilot activity.
 persons:
 - Jasmina Halsey
 locations:
 - Mars
 topics:
+- politics
 - exploration
-modern_impact: Notable exploration achievement.
+- federation
+- halsey
+modern_impact: The article illustrates the personal and political aftermath of Halsey’s claims about non-human
+  entities, which remained unverified by the submitted exploration data.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -26,6 +31,37 @@ related_uuids:
 - bc02fa94-b3e8-58dd-b735-d4261fbd0e1b
 - 8c3b3ebb-a297-5113-82a1-7bbf47cc653b
 - e9e91d22-2b03-5a0c-868a-6552121530ea
+title_de: Galaktische Nachrichten – Jasmina Halsey wird einer psychiatrischen Überprüfung unterzogen
+summary_de: Die Appellationskampagne der ehemaligen Föderationspräsidentin Jasmina Halsey um Erkundungsdaten
+  brachte keine Beweise für die Entitäten zutage, die sie angeblich angetroffen hat. Sie wurde zur längerfristigen
+  Betreuung und Überprüfung in eine geschlossene psychiatrische Einrichtung auf dem Mars eingewiesen,
+  nachdem wochenlang über ihre geistige Gesundheit spekuliert worden war.
+player_impact_de: Unabhängige Piloten konnten zuvor im Rahmen von Halseys Appell Erkundungsdaten beitragen.
+  Der vorliegende Artikel berichtet über das Ergebnis und nennt keine neuen Aktivitäten für Piloten.
+modern_impact_de: Der Artikel veranschaulicht die persönlichen und politischen Folgen von Halseys Behauptungen
+  über nichtmenschliche Entitäten, für die durch die eingereichten Erkundungsdaten keine Bestätigung gefunden
+  wurde.
+body_de: 'Ein Mitglied des persönlichen Stabs von Jasmina Halsey hat bekannt gegeben, dass die Appellationskampagne
+  der ehemaligen Präsidentin um Erkundungsdaten keine Beweise für die Entitäten zutage brachte, die sie
+  angeblich gesehen hat. Die Kampagne brachte eine enorme Menge an Erkundungsdaten ein, doch trotz ausführlicher
+  Untersuchungen ergaben die Informationen keinen Beleg für Halseys Behauptungen.
+
+
+  Die Sprecherin fuhr fort, dass die ehemalige Präsidentin der Föderation zur „längerfristigen Betreuung
+  und Überprüfung“ in eine geschlossene psychiatrische Einrichtung auf dem Mars eingewiesen wurde. Diese
+  Ankündigung folgt auf wochenlange Spekulationen über Halseys geistige Gesundheit, die von Kommentatoren
+  innerhalb und außerhalb der Föderation infrage gestellt worden war.
+
+
+  Halseys Sprecherin lehnte es ab, Fragen von Journalisten zu beantworten.'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President whose claims and psychiatric admission are reported
+- name: Federation
+  type: faction
+  role: Federal state within which commentators debated Halsey’s mental health
+arc_id: halsey-presidency
 ---
 
 

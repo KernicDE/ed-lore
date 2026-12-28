@@ -4,10 +4,11 @@ title: Galactic News  Federal Forces Triumphant
 slug: galactic_news_federal_forces_triumphant
 date: '3302-06-27'
 source: GitHub
-summary: The Federation successfully resists the Imperial offensive in the Daramo
-  system after three days of conflict; Admiral Yorke thanks supporting pilots and
-  issues a provocative statement about the Empire's origins on Achenar 6d.
-player_impact: None
+summary: The Federation successfully resisted the Imperial offensive in the Daramo system after three
+  days of conflict. Admiral Yorke thanked supporting pilots and provocatively reminded the Empire of its
+  origins as colonists on Achenar 6d, while explicitly calling Imperial forces enemies.
+player_impact: Pilots had been able to support the Federation during the three-day conflict in the Daramo
+  system; no further action is announced.
 persons:
 - Admiral Yorke
 groups:
@@ -16,13 +17,15 @@ groups:
 locations:
 - Daramo
 - Achenar
-- Achenar 6d
 topics:
-- ship
 - war
+- politics
+- federation
+- empire
 technologies: []
-modern_impact: Superpower territorial disputes continue to flare, with rhetoric escalating
-  to historical insults and open use of the term 'enemies'.
+modern_impact: The confrontation illustrates recurring Federation–Empire territorial disputes and the
+  escalation of political rhetoric, including Yorke’s unusually explicit use of the term enemies and historical
+  insults.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -32,6 +35,54 @@ related_uuids:
 - 2e56b2b2-2386-5f55-a93f-56225f0b899d
 - d1538fbe-546e-59a6-8694-02b41e864385
 - feefc384-57d7-5995-ad27-74d22927ade3
+title_de: 'Galaktische Nachrichten: Föderale Streitkräfte triumphierten'
+summary_de: Die Föderation hat den imperialen Angriff im Daramo-System nach drei Tagen erfolgreich abgewehrt.
+  Admiral Yorke dankte den unterstützenden Piloten und erinnerte das Imperium provokant an seinen Ursprung
+  als Kolonisten auf Achenar 6d, wobei er die imperialen Kräfte ausdrücklich als Feinde bezeichnete.
+player_impact_de: Piloten konnten die Föderation während des dreitägigen Konflikts im Daramo-System unterstützen;
+  weitere Maßnahmen werden nicht angekündigt.
+modern_impact_de: Die Auseinandersetzung verdeutlicht wiederkehrende territoriale Streitigkeiten zwischen
+  Föderation und Imperium sowie eine Eskalation der politischen Rhetorik, etwa durch Yorkes ungewöhnlich
+  deutlichen Gebrauch des Begriffs Feinde und durch historische Beleidigungen.
+body_de: 'Nach drei Tagen Konflikt bestätigten The Independents of Daramo, dass die Föderation den imperialen
+  Angriff im Daramo-System erfolgreich abgewehrt hat. Im Zuge des Sieges sprach Admiral Yorke von der
+  Federal Navy vielen Piloten, die die Föderation unterstützt hatten, seine Dankbarkeit aus und fügte
+  hinzu:
+
+
+  „Hoffentlich erinnert diese Episode unsere Feinde daran, dass sie nicht einfach nehmen können, was immer
+  sie wollen. Es ist nicht so lange her, da war das Imperium nicht mehr als eine Schar ahnungsloser Kolonisten
+  auf Achenar 6d, während die Föderation über tausend Systeme kontrollierte. Das Imperium sollte sich
+  daran erinnern, woher es kommt.“
+
+
+  Territoriale Streitigkeiten zwischen Föderation und Imperium sind nicht ungewöhnlich, doch die Schärfe
+  von Admiral Yorkes Worten und insbesondere die Verwendung des Begriffs „Feinde“ dürften unweigerlich
+  eine erhebliche Debatte über den gegenwärtigen Zustand der Beziehungen zwischen Föderation und Imperium
+  auslösen.'
+entities:
+- name: The Independents of Daramo
+  type: faction
+  role: Confirmed the Federation's victory
+- name: Federation
+  type: faction
+  role: Resisted the Imperial offensive
+- name: Empire
+  type: faction
+  role: Launched the offensive and was addressed by Yorke
+- name: Federal Navy
+  type: faction
+  role: Institution to which Admiral Yorke belongs
+- name: Admiral Yorke
+  type: person
+  role: Federal Navy admiral who thanked supporters and made the statement
+- name: Daramo
+  type: system
+  role: Site of the conflict
+- name: Achenar 6d
+  type: system
+  role: Referenced as the origin of Imperial colonists
+arc_id: null
 ---
 
 

@@ -11,9 +11,13 @@ related_entities:
 - imperial-navy
 - capitol
 - imperial-naval-auxiliary
-bio: 'A religious faction that achieved the remarkable feat of seizing control of
-  the strategically vital Facece system from the Empire in early 3302, the Allied Facece
-  Order sent shockwaves through Imperial political and military circles.'
+bio: A religious faction that achieved the remarkable feat of seizing control of the strategically vital
+  Facece system from the Empire in early 3302, the Allied Facece Order sent shockwaves through Imperial
+  political and military circles.
+bio_de: Die Allied Facece Order ist eine religiöse Fraktion, der es gelang, Anfang 3302 die strategisch
+  bedeutsame Kontrolle über das System Facece aus den Händen des Imperiums zu übernehmen, was in den politischen
+  und militärischen Kreisen des Imperiums großes Aufsehen erregte.
+
 ---
 
 

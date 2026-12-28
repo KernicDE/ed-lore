@@ -4,11 +4,11 @@ title: Galactic News  Congratulations to Distant Worlds Explorers
 slug: galactic_news_congratulations_to_distant_worlds_explorers
 date: '3302-04-08'
 source: GitHub
-summary: A transmission from Commander Salomé congratulates Dr Kaii and Commander
-  Erimus on the Distant Worlds Expedition's colossal achievement. Early analysis of
-  recovered data reveals new routes to Beagle Point, the Core, the Formidine Rift,
-  and other regions.
-player_impact: None
+summary: A transmission from Commander Salomé, received from more than 65,000 light years from Sol, congratulates
+  Dr Kaii and Commander Erimus on the Distant Worlds Expedition's achievement. Early analysis of the recovered
+  data reveals numerous new scouted routes, including pathways to Beagle Point, the Core, the Formidine
+  Rift and the Norma Expanse, although Karl Devene cautions that these regions remain largely uncharted.
+player_impact: Not specifically mentioned
 persons:
 - Commander Salomé
 - Dr Kaii
@@ -17,14 +17,17 @@ persons:
 groups:
 - Mars High Astrocartography
 locations:
+- Sol
 - Beagle Point
+- Core
 - Formidine Rift
 - Norma Expanse
-- Sol
 topics:
 - exploration
 - research
-modern_impact: Notable exploration achievement.
+- cartography
+modern_impact: The article documents the original Distant Worlds Expedition's contribution to Galactic
+  exploration and the early reconnaissance of remote regions later central to exploration history.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -36,6 +39,57 @@ related_uuids:
 - e79f3bf9-8198-5916-8659-119c80ba16e5
 - 2a4bea4d-a55f-5cdc-89a1-a1362c3306f4
 - b6b61518-10b4-5ed4-9fb5-e4cfa49a970e
+title_de: 'Galaktische Nachrichten: Glückwünsche an die Entdecker von Distant Worlds'
+summary_de: Eine Übertragung von Commander Salomé, die aus einer Entfernung von mehr als 65.000 Lichtjahren
+  zu Sol empfangen wurde, gratuliert Dr Kaii und Commander Erimus zur Leistung der Distant Worlds-Expedition.
+  Die vorläufige Analyse der gesammelten Daten zeigt zahlreiche neu erkundete Routen, darunter Wege zu
+  Beagle Point, dem Core, der Formidine Rift und der Norma Expanse, doch Karl Devene warnt davor, diese
+  Gebiete für weitgehend kartiert zu halten.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Der Artikel dokumentiert den Beitrag der ursprünglichen Distant Worlds-Expedition zur
+  galaktischen Erkundung sowie die frühe Aufklärung entlegener Regionen, die später für die Expansionsgeschichte
+  von großer Bedeutung wurden.
+body_de: 'Aus einem mehr als 65.000 Lichtjahre von Sol entfernten Beobachtungspunkt wurde eine Übertragung
+  zur Distant Worlds-Expedition empfangen. Der Absender, ein Commander Salomé, gratuliert Dr Kaii und
+  Commander Erimus zu ihrer gewaltigen Leistung und zollt den Hunderten weiterer Entdecker, die an der
+  Expedition teilnahmen, seinen Respekt.
+
+
+  „Die Reise hat eine Fülle von Explorationsdaten hervorgebracht und enthält womöglich bemerkenswerte
+  neue Erkenntnisse über die Galaxie, in der wir leben. Es war mir ein Vergnügen und eine Ehre, daran
+  beteiligt gewesen zu sein, und ich wünsche allen Entdeckern eine sichere Heimreise.“
+
+
+  Die vorläufige Analyse der geborgenen Daten deutet darauf hin, dass eine Reihe neuer Routen ausgekundschaftet
+  wurden, darunter Wege zu Beagle Point, dem Core, der Formidine Rift, der Norma Expanse und vielen anderen
+  Teilen der Galaxie. Diese Routen verbinden sich zu einem komplexen Netz, zu Pfaden durch die Leere.
+  Skeptiker bemühten sich jedoch schnell, diese Entdeckungen in einen angemessenen Zusammenhang zu stellen:
+
+
+  „Eine Route auszukundschaften ist gewiss löblich, und wir würdigen die Leistungen dieser Abenteurer“,
+  sagte Karl Devene, Leiter der Astrocartographie an der Mars High. „Aber diese Entdecker sollten nicht
+  dem Eindruck unterliegen, dass diese Gebiete auch nur teilweise kartiert werden könnten. Es bleibt noch
+  viel zu tun.“'
+entities:
+- name: Salomé
+  type: person
+  role: Commander who sent the congratulatory transmission
+- name: Dr Kaii
+  type: person
+  role: Expedition organiser congratulated by Salomé
+- name: Erimus
+  type: person
+  role: Commander congratulated by Salomé
+- name: Karl Devene
+  type: person
+  role: Head of Astrocartography at Mars High and critic of claims that the regions are charted
+- name: Mars High
+  type: station
+  role: Station where Karl Devene heads Astrocartography
+- name: Distant Worlds Expedition
+  type: faction
+  role: Exploration expedition whose achievements are reported
+arc_id: distant-worlds-expedition
 ---
 
 

@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3302-03-06'
 last_seen_date: '3302-07-02'
 mention_count: 3
-bio: 'Commander Gan is a pirate in the Elite Dangerous universe, active from 3302-03-06
-  to 3302-07-02. Closely associated with Interstellar Press, Pan Galactic Mining Corp. '
+bio: 'Commander Gan is a pirate in the Elite Dangerous universe, active from 3302-03-06 to 3302-07-02.
+  Closely associated with Interstellar Press, Pan Galactic Mining Corp. '
+bio_de: Commander Gan ist ein Pirat im Elite-Dangerous-Universum und war vom 3302-03-06 bis zum 3302-07-02
+  aktiv. Er stand in enger Verbindung mit Interstellar Press und der Pan Galactic Mining Corp.
+
 ---
 
 

@@ -9,19 +9,27 @@ key_entities:
 - Sirius Corporation
 - Sima Kalhana
 - Highliner Antares
-description: The disappearance of the Highliner Antares during its maiden voyage in 3251,
-  the most infamous spacegoing accident before Starship One, with no confirmed wreckage
-  ever found despite multiple claims of discovery.
+description: The disappearance of the Highliner Antares during its maiden voyage in 3251, the most infamous
+  spacegoing accident before Starship One, with no confirmed wreckage ever found despite multiple claims
+  of discovery.
 phases:
 - 'Phase 1: The Incident (3251-01-01)'
 - 'Phase 2: Investigations (3301-05-27)'
 - 'Phase 3: Wreckage Claims (3302-01-13)'
-summary: The disappearance of the Highliner Antares during its maiden voyage in 3251,
-  a mystery that spawned conspiracy theories and multiple false claims of wreckage discovery.
+- Galactic News  Memorial to the Highliner Antares Unveiled (3302-07-01)
+summary: The disappearance of the Highliner Antares during its maiden voyage in 3251, a mystery that spawned
+  conspiracy theories and multiple false claims of wreckage discovery.
 status: Unresolved
-outcome: No confirmed wreckage has ever been found. Sirius Corporation denies responsibility.
-  The incident led to enhanced hyperdrive safety features.
+outcome: 'A memorial to the Highliner Antares was unveiled in July 3302, honouring those lost in its disappearance.
+  The fate of the ship remains unresolved: no wreckage has ever been confirmed, and Sirius Corporation
+  continues to deny responsibility. The incident nevertheless prompted the introduction of enhanced hyperdrive
+  safety features.'
 significance: medium
+outcome_de: 'Im Juli 3302 wurde ein Denkmal für den Highliner Antares eingeweiht und damit der beim Verschwinden
+  des Schiffs Ums Leben Gekommenen gedacht. Das Schicksal des Antares bleibt ungeklärt: Es wurde nie Wrackteile
+  nachgewiesen, und die Sirius Corporation weist jede Verantwortung weiterhin zurück. Der Vorfall führte
+  jedoch zur Einführung verbesserter Sicherheitseinrichtungen für Hyperantriebe.'
+
 ---
 
 

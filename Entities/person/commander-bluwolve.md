@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3302-07-04'
 last_seen_date: '3302-07-20'
 mention_count: 4
-bio: 'An independent commander whose commentary captured the polarised debate over
-  Federal intervention in the Pleiades barnacle fields.'
+bio: An independent commander whose commentary captured the polarised debate over Federal intervention
+  in the Pleiades barnacle fields.
+bio_de: Ein unabhängiger Kommandant, dessen Kommentare die polarisierte Debatte über die Intervention
+  der Föderation in den Barnacle-Feldern der Plejaden festhielten.
+
 ---
 
 

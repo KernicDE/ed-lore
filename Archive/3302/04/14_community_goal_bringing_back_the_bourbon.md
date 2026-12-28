@@ -4,28 +4,28 @@ title: Community Goal  Bringing Back the Bourbon
 slug: community_goal_bringing_back_the_bourbon
 date: '3302-04-14'
 source: GitHub
-summary: The United Epsilon Indi Flag recruits pilots for 'Bribes 4 Bourbon', a campaign
-  to decriminalise Indi Bourbon by smuggling rare liquors into Mansfield Orbiter.
-  The Federation denounces the campaign as economic malfeasance.
-player_impact: Pilots smuggled rare liquors including Burnham Bile Distillate, Eranin
-  Pearl Whisky, Leestian Evil Juice, and Wuthielo Ku Froth into Mansfield Orbiter
-  in the Epsilon Indi system.
+summary: The United Epsilon Indi Flag is recruiting independent Commanders for ‘Bribes 4 Bourbon’, a campaign
+  to have Indi Bourbon legalised by smuggling rare liquors to Mansfield Orbiter as bribes for officials.
+  The Federation condemns the scheme as economic malfeasance and accuses the group of inciting civil disobedience.
+player_impact: Pilots could smuggle Burnham Bile Distillate, Eranin Pearl Whisky, Leestian Evil Juice
+  and Wuthielo Ku Froth into Mansfield Orbiter in the Epsilon Indi system and sell them through a temporary
+  black market. Delivery pilots were promised rewards; the one-week campaign began on 14 April 3302 and
+  would end early if its final target was reached.
 persons:
 - Yulia Kuriakova
 groups:
 - United Epsilon Indi Flag
 - Pilots Federation
 locations:
-- Epsilon Indi system
+- Epsilon Indi
 - Mansfield Orbiter
-- Leesti
 topics:
-- corporate expansion
 - crime
-- independence
 - trade
-- war
-modern_impact: Trade initiative affecting commodity markets.
+- smuggling
+- community goal
+modern_impact: This minor criminal trade initiative illustrates local dissent and prohibition enforcement
+  in Epsilon Indi, and has no major continuing effect on the wider lore.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -37,6 +37,66 @@ related_uuids:
 - 746266e1-96e1-5219-a4fe-cb446a3a1ba3
 - a47d7bf5-628d-5359-9d28-f17141898410
 - 879e14fe-0b42-563f-a81c-a4d91b042a76
+title_de: 'Community-Goal: Bourbon für alle – Bestechung für Bourbon'
+summary_de: Die United Epsilon Indi Flag wirbt unabhängige Kommandanten für die Kampagne ‚Bribes 4 Bourbon‘,
+  die durch den Schmuggel seltener Spirituosen nach Mansfield Orbiter die Legalisierung von Indi Bourbon
+  bewirken soll. Die Föderation verurteilt das Vorhaben als wirtschaftliches Fehlverhalten und wirft der
+  Organisation die Anstiftung zu bürgerlichem Ungehorsam vor.
+player_impact_de: Piloten konnten Burnham Bile Distillate, Eranin Pearl Whisky, Leestian Evil Juice und
+  Wuthielo Ku Froth nach Mansfield Orbiter im System Epsilon Indi schmuggeln und über einen vorübergehenden
+  Schwarzmarkt verkaufen. Die Lieferanten wurden mit Belohnungen versprochen. Das einwöchige Community-Goal
+  begann am 14. April 3302 und sollte vorzeitig enden, falls das endgültige Ziel früher erreicht wurde.
+modern_impact_de: Diese kleinere kriminelle Handelsinitiative veranschaulicht lokale Unzufriedenheit und
+  den Vollzug des Alkoholverbots in Epsilon Indi. Für die größeren Entwicklungen der Lore oder die gegenwärtigen
+  Spieler hat sie keine wesentliche bleibende Bedeutung.
+body_de: 'Gerüchten aus dem System Epsilon Indi zufolge wirbt die United Epsilon Indi Flag unabhängige
+  Kommandanten für eine Kampagne namens ‚Bribes 4 Bourbon‘. Bei einer Reihe illegaler Treffen mit Amtsträgern
+  des Systems soll die Organisation eine Vereinbarung zur Änderung des rechtlichen Status von Indi Bourbon
+  und zu seiner Legalisierung erlangt haben.
+
+
+  Yulia ‚The Needle‘ Kuriakova, eine Sprecherin der Organisation, erklärte:
+
+
+  „Seit fast einem Jahr verbieten die Behörden von Epsilon Indi die Herstellung von Indi Bourbon, das
+  als illegale Substanz eingestuft wird. Unser Plan ist es, riesige Mengen illegalen Alkohols nach Mansfield
+  Orbiter zu bringen, um die Amtsträger zu bestechen.“
+
+
+  Die United Epsilon Indi Flag hat darum gebeten, Burnham Bile Distillate, Eranin Pearl Whisky, Leestian
+  Evil Juice und Wuthielo Ku Froth nach Mansfield Orbiter zu schmuggeln. Ein vorübergehender Schwarzmarkt
+  wurde eingerichtet, um diese Güter anzunehmen.
+
+
+  Die Föderation wiederum erklärte, die Kampagne stelle ein wirtschaftliches Fehlverhalten dar, und beschuldigte
+  die United Epsilon Indi Flag, zu bürgerlichem Ungehorsam aufzustacheln. Doch Dissens ist in Epsilon
+  Indi nichts Neues: Im November des Vorjahres wurde eine von einer Gruppe namens Revolution Incorporated
+  organisierte Schmuggeloperation mit Sprengstoff aufgedeckt.
+
+
+  Die United Epsilon Indi Flag hat versprochen, Piloten zu belohnen, die seltene Spirituosen nach Mansfield
+  Orbiter im System Epsilon Indi liefern. Die Kampagne beginnt am 14. April 3302 und dauert eine Woche.
+  Wird das endgültige Ziel früher als geplant erreicht, endet die Kampagne sofort.'
+entities:
+- name: United Epsilon Indi Flag
+  type: faction
+  role: Organises the ‘Bribes 4 Bourbon’ campaign
+- name: Yulia ‘The Needle’ Kuriakova
+  type: person
+  role: Spokeswoman for the United Epsilon Indi Flag
+- name: Federation
+  type: faction
+  role: Condemns the campaign as economic malfeasance
+- name: Revolution Incorporated
+  type: faction
+  role: Group previously linked to explosive smuggling
+- name: Epsilon Indi
+  type: system
+  role: System where the campaign takes place
+- name: Mansfield Orbiter
+  type: station
+  role: Destination for smuggled liquors and bribes
+arc_id: null
 ---
 
 

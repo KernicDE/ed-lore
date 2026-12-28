@@ -4,29 +4,28 @@ title: Freelance Report  Project Endurance
 slug: freelance_report_project_endurance
 date: '3302-06-18'
 source: GitHub
-summary: Commanders Dr Simms and Sid Solo return to inhabited space after a 16-month
-  circumnavigation of the galactic core in Faulcon DeLacy Cobras launched from Allen
-  Platform in the Dijkstra system, having departed before many modern conveniences
-  existed.
-player_impact: None
+summary: Commanders Dr Simms and Sid Solo are returning to inhabited space after spending more than 16
+  months circumnavigating the galactic core in two Faulcon DeLacy Cobras launched from Allen Platform
+  in Dijkstra. They left before route-plotting, communication, wing-dynamics and planetary-landing advances,
+  and neither ship is equipped for SRV activity.
+player_impact: Not specifically mentioned
 persons:
 - Commander Dr Simms
 - Commander Sid Solo
 - Commander Sid Funkleton
 groups: []
 locations:
-- Allen Platform
 - Dijkstra
-- Sol
 topics:
 - exploration
 - ship
-- war
+- technology
 technologies:
 - Faulcon DeLacy Cobra
 - SRV
-modern_impact: Endurance exploration pushes the boundaries of long-duration deep-space
-  travel and highlights how rapidly pilot technology advances.
+modern_impact: The endurance expedition illustrates how dramatically exploration technology and practices
+  advanced between 3301 and 3302, while underscoring the isolation and psychological challenges of extremely
+  long journeys far from human space.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -36,6 +35,58 @@ related_uuids:
 - 1d5240cd-3591-56b7-a646-6af6b9a26a4d
 - 5dbaa650-006e-5f84-ab7a-9f4155fdafdf
 - 3c42ea38-6fce-5d52-a67a-475c55b87d22
+title_de: 'Freelance Report: Project Endurance'
+summary_de: Die Kommandanten Dr Simms und Sid Solo kehren in den bewohnten Raum zurück, nachdem sie mehr
+  als 16 Monate damit verbracht haben, den galaktischen Kern in zwei von der Allen Platform im System
+  Dijkstra gestarteten Faulcon-DeLacy-Cobras zu umrunden. Sie brachen auf, bevor Fortschritte bei Routenplanung,
+  Kommunikation, Wing-Dynamik und Planetenlandungen einsetzten, und keines der Schiffe ist für SRV-Einsätze
+  ausgerüstet.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die Langzeitexpedition verdeutlicht, wie dramatisch sich Explorations technologien und
+  -praktiken zwischen 3301 und 3302 weiterentwickelt haben, und zeigt zugleich die Isolation sowie die
+  psychischen Herausforderungen außergewöhnlich langer Reisen fernab des menschlichen Raums.
+body_de: 'Am 10. Februar 3301 starteten zwei Faulcon-DeLacy-Cobras von der Allen Platform im System Dijkstra.
+  Die Schiffe wurden von Commander Dr Simms und Commander Sid Solo gesteuert und für einen Ausdauerversuch
+  ausgerüstet, wie es ihn noch nie zuvor gab. Jetzt, mehr als 16 Monate später und nachdem sie den galaktischen
+  Kern umrundet haben, stehen sie kurz davor, in den bewohnten Raum zurückzukehren.
+
+
+  Seit ihrer Abreise hat es viele Veränderungen gegeben. Software-Updates ermöglichen inzwischen die Routenplanung
+  über bis zu 1.000 Lichtjahre auf einmal. Verbesserte Kommunikation und Wing-Dynamiken haben einen bisher
+  beispiellosen Austausch von Explorationsdaten ermöglicht, und Planetenlandungen sind nun gestattet.
+  Tatsächlich ist keines der beiden Schiffe für den Einsatz eines SRV ausgerüstet.
+
+
+  Wie empfinden sie die Annäherung an die menschliche Sphäre? „Ich bin mir nicht sicher“, sagte Dr Simms.
+  „Ich mache mir Sorgen davor, wieder an einer Raumstation anzudocken. Es ist so lange her, dass ich etwas
+  anderes als Sterne und ferne Welten gesehen habe, dass ich nicht sicher bin, ob ich mich noch an das
+  Landen erinnere.“
+
+
+  Commander Sid Funkleton'
+entities:
+- name: Dr Simms
+  type: person
+  role: Commander and pilot of one of the endurance ships
+- name: Sid Solo
+  type: person
+  role: Commander and pilot of one of the endurance ships
+- name: Faulcon DeLacy Cobra
+  type: technology
+  role: Ship model used for the circumnavigation of the galactic core
+- name: Allen Platform
+  type: station
+  role: Departure station for the two ships
+- name: Dijkstra
+  type: system
+  role: Star system containing the expedition's departure station
+- name: Sid Funkleton
+  type: person
+  role: Named at the end of the article
+- name: SRV
+  type: technology
+  role: Planetary vehicle for which neither expedition ship is fitted
+arc_id: null
 ---
 
 

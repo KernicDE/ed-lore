@@ -10,10 +10,15 @@ related_entities:
 - allied-facece-order
 - imperial-herald
 - facece
-bio: Imperial Naval Auxiliary is a naval in the Elite Dangerous universe, active from
-  3302-07-02 to 3302-07-02. Frequently linked with Facece Empire Party, Facece, Allied
-  Facece Order. After months of fighting, the Imperial Naval Auxiliary has reinstated
-  the Facece Empire Party as the controlling power of the Facece system.
+bio: Imperial Naval Auxiliary is a naval in the Elite Dangerous universe, active from 3302-07-02 to 3302-07-02.
+  Frequently linked with Facece Empire Party, Facece, Allied Facece Order. After months of fighting, the
+  Imperial Naval Auxiliary has reinstated the Facece Empire Party as the controlling power of the Facece
+  system.
+bio_de: Imperial Naval Auxiliary ist eine Marineeinheit im Universum von Elite Dangerous und war vom 02.07.3302
+  bis zum 02.07.3302 aktiv. Häufig in Verbindung gebracht wird sie mit Facece Empire Party, Facece und
+  Allied Facece Order. Nach monatelangen Kämpfen hat die Imperial Naval Auxiliary die Facece Empire Party
+  als herrschende Macht im System Facece wieder eingesetzt.
+
 ---
 
 

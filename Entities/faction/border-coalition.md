@@ -11,9 +11,13 @@ related_entities:
 - alliance-elite-diplomatic-corps
 - interstellar-communist-union
 - the-sovereign
-bio: 'A religious faction that played a surprising role in the 3302 Rise to Power
-  campaigns, the Border Coalition threw its support behind the Social Eleu Progressive
-  Party after an emergency summit at Iren''s Dock.'
+bio: A religious faction that played a surprising role in the 3302 Rise to Power campaigns, the Border
+  Coalition threw its support behind the Social Eleu Progressive Party after an emergency summit at Iren's
+  Dock.
+bio_de: 'Eine religiöse Fraktion, die in den Aufstieg-zur-Macht-Kampagnen des Jahres 3302 eine überraschende
+  Rolle spielte: Die Border Coalition stellte sich nach einem Krisengipfel an Iren''s Dock hinter die
+  Social Eleu Progressive Party.'
+
 ---
 
 

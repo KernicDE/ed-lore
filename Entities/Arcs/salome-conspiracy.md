@@ -4,7 +4,7 @@ name: Salomé Conspiracy
 type: arc
 start_date: '3301-05-06'
 end_date: null
-article_count: 13
+article_count: 14
 key_entities:
 - Kahina Tijani Loren
 - Salomé
@@ -32,19 +32,19 @@ phases:
 - Galactic News  Kahina Loren Found Guilty (3302-10-28)
 - Freelance Report  Commander Salomé Hijacked in Cemiess (3302-08-23)
 - Galactic News  Salomé   Traitor or Terrorist (3302-08-13)
+- Freelance Report  Following the Breadcrumbs (3302-04-23)
 summary: Senator Kahina Loren's transformation into Commander Salomé, her links to revolutionary organisations,
   and her arrest for attempting to assassinate Admiral Denton Patreus.
 status: Resolved
-outcome: Kahina Loren, known as Salomé and central to the Salomé Conspiracy, was killed on 4 May 3303
-  after her conviction, loss of rank and imprisonment, despite support from Imperial Commanders and Loren’s
-  Legion. Her death ended her direct involvement. Some of her claims about the Dynasty Project and the
-  Col 70 Sector were subsequently validated, partially corroborating her account posthumously.
+outcome: Kahina Loren, known as Salomé, was killed on 4 May 3303 following her conviction, loss of rank
+  and imprisonment, ending her direct involvement despite support from Imperial Commanders and Loren’s
+  Legion. Some of her claims concerning the Dynasty Project and the Col 70 Sector were subsequently validated,
+  partially corroborating her account posthumously.
 significance: high
-outcome_de: Kahina Loren, bekannt als Salomé und zentrale Figur der Salomé-Verschwörung, wurde am 4. Mai
-  3303 getötet, nachdem sie trotz Unterstützung imperialer Commanders und der Loren’s Legion verurteilt,
-  ihres Ranges verlustig erklärt und inhaftiert worden war. Ihr Tod beendete ihr direktes Engagement.
-  Einige ihrer Behauptungen über das Dynasty-Projekt und den Sektor Col 70 wurden später bestätigt und
-  bestätigten ihre Darstellung postum teilweise.
+outcome_de: Kahina Loren, bekannt als Salomé, wurde am 4. Mai 3303 nach ihrer Verurteilung, ihrem Rangverlust
+  und ihrer Inhaftierung getötet, was ihre direkte Beteiligung beendete – trotz Unterstützung durch imperiale
+  Kommandanten und Loren’s Legion. Einige ihrer Aussagen über das Dynasty Project und den Sektor Col 70
+  wurden später bestätigt, wodurch ihre Darstellung posthum teilweise bestätigt wurde.
 
 ---
 

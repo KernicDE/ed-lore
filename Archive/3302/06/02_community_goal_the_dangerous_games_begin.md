@@ -4,11 +4,13 @@ title: Community Goal  The Dangerous Games Begin
 slug: community_goal_the_dangerous_games_begin
 date: '3302-06-02'
 source: GitHub
-summary: Five major factions compete in the Dangerous Games to be recognised as an
-  official power, with smaller factions first competing in three-week Wildcard events;
-  the first Wildcard requires pilots to mine gold for their chosen faction.
-player_impact: Mine gold for your chosen faction in the first Dangerous Games Wildcard
-  event; disrupt rival factions' efforts if desired.
+summary: Five major minor factions compete in the Dangerous Games for recognition as official powers,
+  alongside smaller factions contesting three-week Wildcard events for entry. The first Wildcard, running
+  from 2 June 3302 for one week, requires pilots to mine and deliver gold, with interference against rivals
+  permitted.
+player_impact: Mine and deliver gold for a chosen faction in the first Wildcard event, or disrupt rival
+  factions' efforts; later campaigns offered further opportunities to support a faction seeking official
+  power status.
 persons:
 - Trinity Avon
 groups:
@@ -22,11 +24,14 @@ locations:
 - Pegasi Sector
 topics:
 - diplomacy
-- piracy
 - sport
+- politics
+- community-goal
 technologies: []
-arc_id: kumo-crew-rise
-modern_impact: Highlights the humanitarian crisis in the Pegasi Sector.
+arc_id: rise-to-power
+modern_impact: This campaign launched the Dangerous Games storyline, through which several player-backed
+  minor factions sought elevation to official Power status and a lasting place in Elite Dangerous's political
+  landscape.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -36,6 +41,64 @@ related_uuids:
 - 70b5fff1-6c68-5160-be4c-cd028eac2ac1
 - ddcd30dd-50e9-5306-90f2-d01d799b9262
 - 462ae808-a270-5d4a-b32e-39abf9c6723a
+title_de: 'Community-Goal: Die Dangerous Games beginnen'
+summary_de: Fünf bedeutende Fraktionen treten in den Dangerous Games gegeneinander an, um als offizielle
+  Mächte anerkannt zu werden, während kleinere Fraktionen in dreiwöchigen Wildcard-Veranstaltungen um
+  die Teilnahme kämpfen. Das erste Wildcard-Event dauert eine Woche ab dem 2. Juni 3302 und verlangt das
+  Schürfen und Abliefern von Gold.
+player_impact_de: Schürfen und liefern Sie Gold für Ihre gewählte Fraktion im ersten Wildcard-Event der
+  Dangerous Games, oder stören Sie die Bemühungen rivalisierender Fraktionen.
+modern_impact_de: Die Kampagne läutete die Dangerous-Games-Handlung ein, in der mehrere von Spielern unterstützte
+  Fraktionen den Aufstieg zu offiziellen Mächten und damit zu einem dauerhaften Platz in der politischen
+  Landschaft von Elite Dangerous anstrebten.
+body_de: "Die Galaxis beherbergt unzählige Fraktionen, von denen einige Tausende Mitglieder zählen und\
+  \ andere aus nur einer Handvoll Individuen bestehen. Manche dienen der galaktischen Gemeinschaft, während\
+  \ andere antagonistischeren Lehren folgen. Für nahezu jede Glaubensrichtung im menschlichen Raum gibt\
+  \ es eine entsprechende Fraktion. \n\nJüngste Berichte deuten darauf hin, dass die größten dieser Fraktionen\
+  \ ein derart bedeutendes Maß an Macht und Einfluss erlangt haben, dass sie kurz davor stehen, als eigenständige\
+  \ Mächte anerkannt zu werden. Diese Entwicklung geht einher mit wachsender Spekulation, dass das Imperium\
+  \ des Piratenfürsten Archon Delaine, einst die schlagkräftigste Macht im Pegasi-Sektor, kurz vor dem\
+  \ Zusammenbruch steht. \n\nVor dem Hintergrund eines drohenden Paradigmenwechsels haben die größten\
+  \ Fraktionen der Galaxis den beispiellosen Schritt unternommen, einen halboffiziellen Wettbewerb um\
+  \ das Recht auf Anerkennung als offizielle Macht auszurichten. Der Name dieses Wettbewerbs? Die Dangerous\
+  \ Games. \n\nTrinity Avon, Reporterin für The Sovereign, erläuterte die Beschaffenheit des Ereignisses:\
+  \ \n\n„An den Dangerous Games nehmen fünf Fraktionen teil: das Alliance Elite Diplomatic Corps, die\
+  \ Border Coalition, GalCop, die Interstellar Communist Union und die Social Eleu Progressive Party.\
+  \ Zwischen Juni und Juli 3302 werden diese Gruppen an einer Reihe von Community-Kampagnen teilnehmen,\
+  \ die unabhängigen Piloten der Galaxis die Möglichkeit geben, ihre gewählte Fraktion zu unterstützen.“\
+  \ \n\nDoch diese werden nicht die einzigen teilnehmenden Fraktionen sein. Da der Beginn des Ereignisses\
+  \ noch einige Wochen entfernt ist, haben bereits mehrere kleinere Fraktionen damit begonnen, um ihre\
+  \ Chance auf eine Teilnahme an den Dangerous Games zu kämpfen. In den kommenden Wochen werden diese\
+  \ Fraktionen versuchen, Commander durch eine Reihe von gemeinschaftsorientierten Veranstaltungen für\
+  \ ihre jeweiligen Anliegen zu gewinnen. Welche Fraktion auch immer ihre Rivalen in diesen ‚Wildcard‘-Veranstaltungen\
+  \ erfolgreich dominiert, wird in die Dangerous Games einziehen und dort um das Recht kämpfen, sich den\
+  \ Reihen der mächtigsten Kräfte der Galaxis anzuschließen. \n\nDie erste Wildcard-Veranstaltung verlangt\
+  \ von den Piloten, ihre Abbau-Laser zu aktivieren und Gold für ihre gewählte Fraktion zu sammeln. Die\
+  \ Fraktion mit dem meisten Gold am Ende der einwöchigen Kampagne wird zur Siegerin der ersten Wildcard-Runde\
+  \ erklärt. Selbstverständlich steht es den Piloten auch frei, die Bemühungen ihrer Rivalen zu stören.\
+  \ \n\nDas Ereignis beginnt am 2. Juni 3302 und dauert eine Woche."
+entities:
+- name: Archon Delaine
+  type: person
+  role: Pirate Lord whose empire in the Pegasi Sector was reportedly nearing collapse
+- name: Alliance Elite Diplomatic Corps
+  type: faction
+  role: Competitor in the Dangerous Games
+- name: Border Coalition
+  type: faction
+  role: Competitor in the Dangerous Games
+- name: GalCop
+  type: faction
+  role: Competitor in the Dangerous Games
+- name: Interstellar Communist Union
+  type: faction
+  role: Competitor in the Dangerous Games
+- name: Social Eleu Progressive Party
+  type: faction
+  role: Competitor in the Dangerous Games
+- name: Trinity Avon
+  type: person
+  role: Reporter for The Sovereign describing the Dangerous Games
 ---
 
 

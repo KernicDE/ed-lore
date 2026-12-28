@@ -4,7 +4,7 @@ name: Formidine Rift Mystery
 type: arc
 start_date: '3302-06-18'
 end_date: null
-article_count: 11
+article_count: 14
 key_entities:
 - Commander Finn McMillan
 - Earth Expeditionary Fleet
@@ -24,21 +24,25 @@ phases:
 - Freelance Report  Formidine Rift Discovery (3303-04-27)
 - 'Community Goal: Competing Appeals for Exploration Data (3302-11-17)'
 - Freelance Report  The Cassiopeia Expedition (3302-10-14)
+- Freelance Report  Formidine Rifters Seek Help (3302-06-18)
+- Freelance Report  Canonn to Make Deep Space Rendezvous (3302-04-19)
+- Freelance Report  First Expedition to Rho Cassiopeiae Confirmed (3302-04-18)
 summary: The search for the truth behind the Dynasty Project, a covert mission to install beacons in remote
   galactic regions whose ships never returned.
 summary_de: Die Suche nach der Wahrheit über das Dynasty-Projekt, eine geheime Mission, die Funkfeuer
   in abgelegenen galaktischen Regionen installieren sollte, aus denen keine der Schiffe zurückkehrte.
 status: Resolved
-outcome: The Formidine Rift Mystery confirmed the Dynasty Project through wrecks, beacons, and abandoned
-  settlements dating to the 3270s, as well as the megaship Zurara and its dead crew. The Canonn’s investigation
-  campaign concluded in May 3303 after an extension. The discoveries remain established and the mystery
-  is considered largely resolved, within a wider context of contemporary exploration-data appeals and
-  freelance expedition reporting.
-outcome_de: Das Formidine-Rift-Rätsel bestätigte das Dynasty-Projekt durch Wracks, Baken und verlassene
-  Siedlungen aus den 3270er-Jahren sowie die Megaschiff Zurara und ihre tote Besatzung. Die Untersuchungskampagne
-  des Canonn endete nach einer Verlängerung im Mai 3303. Die Entdeckungen gelten als gesichert und das
-  Rätsel als weitgehend gelöst; zeitgenössische Wettbewerbe um Erkundungsdaten und Berichte über freie
-  Expeditionen bildeten den breiteren Hintergrund.
+outcome: The Formidine Rift Mystery largely confirmed the Dynasty Project through 3270s wrecks, beacons,
+  abandoned settlements, and the megaship Zurara with its dead crew. Canonn’s investigation, supported
+  by freelance expedition reports and deep-space rendezvous efforts, concluded in May 3303 after an extension.
+  The discoveries remain established; the mystery is considered largely resolved amid broader exploration-data
+  appeals and reports on early Rho Cassiopeiae expeditions.
+outcome_de: Das Formidine-Rift-Rätsel bestätigte das Dynasty-Projekt weitgehend durch Wracks, Baken und
+  verlassene Siedlungen aus den 3270er-Jahren sowie das Megaschiff Zurara mit seiner toten Besatzung.
+  Die Untersuchung von Canonn, unterstützt durch freiberufliche Expeditionsberichte und Bemühungen um
+  ein Rendezvous im tiefen Weltraum, endete im Mai 3303 nach einer Verlängerung. Die Entdeckungen gelten
+  als gesichert; das Rätsel gilt im Kontext allgemeiner Aufrufe zu Explorationsdaten und Berichten über
+  frühe Expeditionen nach Rho Cassiopeiae als weitgehend gelöst.
 significance: medium
 
 ---

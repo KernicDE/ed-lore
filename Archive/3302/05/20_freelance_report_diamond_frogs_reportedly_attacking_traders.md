@@ -4,25 +4,26 @@ title: Freelance Report  Diamond Frogs Reportedly Attacking Traders
 slug: freelance_report_diamond_frogs_reportedly_attacking_traders
 date: '3302-05-20'
 source: GitHub
-summary: Reports indicate that some Diamond Frog ships are participating in piracy
-  against traders delivering liquor and legal narcotics to Skvortsov Orbital for the
-  Distant Worlds Expedition party, in addition to attacks by Eravate extremists.
-player_impact: Pilots delivering supplies to Skvortsov Orbital reported being interdicted
-  by hostile Diamond Frog vessels.
+summary: Reports indicate that some Diamond Frog vessels are joining piracy against traders bringing liquor
+  and legal narcotics to Skvortsov Orbital for the Distant Worlds Expedition’s homecoming celebration.
+  Although no evidence implicates the group’s leadership, multiple pilots describe interdictions by hostile
+  Diamond Frog ships.
+player_impact: Pilots delivering supplies to Skvortsov Orbital could expect hostile interdictions and
+  needed to defend themselves, evade pursuers, or continue deliveries despite the attacks.
 persons:
 - Virgil Kyle
 groups:
 - Diamond Frogs
 locations:
-- Skvortsov Orbital
 - Eravate
+- Skvortsov Orbital
 topics:
-- exploration
-- narcotics
-- piracy
-- ship
 - trade
-modern_impact: Ship review and release information for the pilot community.
+- piracy
+- exploration
+modern_impact: The report illustrates early mission logistics and player-group controversies surrounding
+  Distant Worlds 2, showing how celebratory supply runs could be disrupted by both extremists and nominally
+  friendly faction members.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -31,6 +32,62 @@ related_uuids:
 - 00b8269f-ac43-5871-b0af-e1e08174d21c
 - 157b98f9-9126-5564-b254-2cbba5d2f266
 - 8dca9a60-ba3f-54e2-909f-1e253b49f7f5
+title_de: 'Freelance-Meldung: Diamond Frogs greifen angeblich Händler an'
+summary_de: Berichten zufolge beteiligen sich einige Schiffe der Diamond Frogs an Piraterie gegen Händler,
+  die Alkohol und legale Betäubungsmittel zum Skvortsov Orbital für die Feier zur Rückkehr der Distant
+  Worlds Expedition bringen. Obwohl es keine Hinweise auf eine Beteiligung der Anführer der Gruppe gibt,
+  berichten zahlreiche Piloten von Abfangmanövern feindlicher Diamond-Frogs-Schiffe.
+player_impact_de: Piloten, die Vorräte zum Skvortsov Orbital lieferten, mussten mit feindlichen Abfangmanövern
+  rechnen und konnten sich verteidigen, Verfolgern ausweichen oder die Lieferungen trotz der Angriffe
+  fortsetzen.
+modern_impact_de: Der Bericht veranschaulicht die frühe Ereignislogistik und Kontroversen um Spielergruppen
+  im Zusammenhang mit Distant Worlds 2 und zeigt, wie Versorgungsflüge zu Feierlichkeiten sowohl durch
+  Extremisten als auch durch Angehörige einer eigentlich befreundeten Gruppierung gestört werden konnten.
+body_de: 'Ein Kommentator von Radio Skvortsov berichtete kürzlich, dass Extremisten aus dem System Eravate
+  Händler angreifen, die Alkohol und andere legale Betäubungsmittel zum Skvortsov Orbital bringen.
+
+
+  Die Händler, die aus allen Ecken der Galaxis stammen, waren von den Diamond Frogs in das System eingeladen
+  worden, um eine Party zur Feier der Rückkehr der Distant Worlds Expedition mit Vorräten zu versorgen.
+  Doch jüngste Berichte deuten darauf hin, dass die Eravate-Extremisten nicht die einzigen sind, die den
+  Händlern nachstellen.
+
+
+  Nach diesen neuen Berichten beteiligen sich auch einige Schiffe der Diamond Frogs an der Piraterie.
+  Obwohl es keine Beweise dafür gibt, dass die Anführer der Diamond Frogs oder prominente Commander diese
+  Angriffe organisieren oder selbst daran teilnehmen, haben zahlreiche Piloten berichtet, dass sie von
+  feindlichen Schiffen der Diamond Frogs abgefangen wurden.
+
+
+  Ein verärgertes Commander behauptete, mehrmals von verschiedenen Schiffen der Diamond Frogs abgefangen
+  worden zu sein. Der Pilot sagte: „Die Trottel ziehen mich ständig aus dem Supercruise, und das wird
+  langsam lästig! Versteht mich nicht falsch, die Diamond Frogs scheinen nette Leute zu sein, und ich
+  werde weiterhin Schnaps für diese tapferen Entdecker liefern, aber sie müssen wirklich ihre eigenen
+  Angelegenheiten in Ordnung bringen und diesen Unsinn einstellen. Das wirft einen Schatten auf das gesamte
+  Vorhaben.“
+
+
+  Commander Virgil Kyle'
+entities:
+- name: Diamond Frogs
+  type: faction
+  role: Invited traders to the celebration; some of its vessels were reportedly involved in piracy
+- name: Eravate extremists
+  type: faction
+  role: Extremists previously reported attacking supply traders
+- name: Distant Worlds Expedition
+  type: faction
+  role: Exploration expedition whose return was being celebrated
+- name: Skvortsov Orbital
+  type: station
+  role: Destination for liquor and legal narcotics deliveries
+- name: Eravate
+  type: system
+  role: System associated with the reported extremist attackers
+- name: Commander Virgil Kyle
+  type: person
+  role: Author of the freelance report
+arc_id: distant-worlds-2
 ---
 
 

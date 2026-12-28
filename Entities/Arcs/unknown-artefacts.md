@@ -18,11 +18,11 @@ description: The mystery of Unknown Artefacts—later identified as Thargoid sen
 summary: The mystery of Unknown Artefacts—later identified as Thargoid probes—that caused equipment malfunctions
   and hinted at alien presence before open contact.
 status: Identified
-outcome: Unknown Artefacts, now identified as Thargoid probes, are recognised as harbingers of the Thargoid
-  return. Sirius Corporation’s campaign has concluded, while specialists continue investigating the probes’
-  intelligence value and assessing new findings. Related discoveries, including ancient ruins and the
-  Martian relic, have broadened archaeological research but remain separate from the probes’ established
-  Thargoid origin.
+outcome: Unknown Artefacts, now identified as Thargoid probes, remain recognised as harbingers of the
+  Thargoid return. The probes caused starport malfunctions, later remedied with meta-alloys, while Ishmael
+  Palin’s appeal concluded and he retired from active research. Canonn remains active in related investigation.
+  Ancient ruins and the Martian relic have broadened archaeological research but remain separate from
+  the probes’ established Thargoid origin.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
@@ -44,12 +44,22 @@ phases:
 - Galactic News  Unknown Probe Breakthrough (3302-07-19)
 - Galactic News  Federal Campaign Derailed Again (3302-07-13)
 - Freelance Report  Strategic Resource Denial (3302-07-08)
-article_count: 47
-outcome_de: Die Unknown Artefacts, inzwischen als Thargoiden-Sonden identifiziert, gelten als Vorboten
-  der Rückkehr der Thargoiden. Die Kampagne der Sirius Corporation ist abgeschlossen; Fachleute untersuchen
-  jedoch weiterhin den Geheimdienstwert der Sonden und bewerten neue Erkenntnisse. Verwandte Entdeckungen,
-  darunter antike Ruinen und das marsianische Relikt, haben die archäologische Forschung erweitert, stehen
-  jedoch losgelöst von der bestätigten thargoidischen Herkunft der Sonden.
+- Freelance Report  Canonn at Full Tilt (3302-06-27)
+- Freelance Report  Canonn Institute Opens its Doors (3302-06-03)
+- Galactic News  Malfunctioning Starports Restored with Meta Alloys (3302-05-20)
+- Galactic News  Palin's Appeal Concludes (3302-05-19)
+- Community Goal  Ishmael Palin Launches Appeal (3302-05-12)
+- Freelance Report  Happy Canonn Day! (3302-04-27)
+- Freelance Report  Dr Arcanonn Comments on Palin's Retirement (3302-04-22)
+- Galactic News  Services Suspended at Fozard Dock (3302-04-18)
+- Galactic News  Ishmael Palin to Retire from Active Research (3302-04-15)
+article_count: 53
+outcome_de: Unbekannte Artefakte, die inzwischen als Thargoiden-Sonden identifiziert sind, gelten weiterhin
+  als Vorboten der Rückkehr der Thargoiden. Die Sonden verursachten Störungen in Starports, die später
+  mit Meta-Legierungen behoben wurden; Ishmael Palins Aufruf wurde abgeschlossen, und er zog sich aus
+  der aktiven Forschung zurück. Canonn forscht weiterhin zu verwandten Fragen. Antike Ruinen und das Relikt
+  vom Mars haben die archäologische Forschung erweitert, stehen aber getrennt von der nachgewiesenen thargoidischen
+  Herkunft der Sonden.
 
 ---
 

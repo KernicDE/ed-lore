@@ -4,10 +4,11 @@ title: Galactic News  Federation Issues Rebuttal
 slug: galactic_news_federation_issues_rebuttal
 date: '3302-06-25'
 source: GitHub
-summary: Admiral Maxton Price of the Federal Navy rejects claims that Farragut Battle
-  Cruisers in Merope made unprovoked attacks on independent pilots, asserting the
-  Federation has no military agenda and will only respond if fired upon.
-player_impact: None
+summary: Admiral Maxton Price of the Federal Navy rejects claims that Farragut Battle Cruisers in Merope
+  attacked independent pilots without provocation. He states that federal vessels only respond when fired
+  upon and that the Federation has no military agenda in the system, dismissing calls for a public inquiry
+  into its presence.
+player_impact: Not specifically mentioned
 persons:
 - Admiral Maxton Price
 - Dr Arcanonn
@@ -17,14 +18,15 @@ groups:
 locations:
 - Merope
 topics:
-- investigation
-- research
-- ship
-- war
+- federation
+- merope
+- military
+- barnacles
 technologies:
 - Farragut Battle Cruiser
-modern_impact: Federal military presence at barnacle sites escalates tensions and
-  sets a precedent for superpower resource competition.
+modern_impact: The statement illustrates the Federation's early military build-up around the barnacle
+  sites in the Pleiades and foreshadows intensifying superpower competition over meta-alloys and encounters
+  with non-human technology.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -37,6 +39,59 @@ related_uuids:
 - d402437c-53dc-5b0d-83ef-01f10c77651e
 - 46e41ef2-f21e-5e74-b0ab-3c7b9fb3252c
 - feefc384-57d7-5995-ad27-74d22927ade3
+title_de: 'Galaktische Nachrichten: Föderation gibt Erwiderung ab'
+summary_de: Admiral Maxton Price von der Federal Navy weist Behauptungen zurück, wonach Farragut Battle
+  Cruisers in Merope unabhängige Piloten ohne Provokation angegriffen hätten. Er erklärt, dass föderale
+  Schiffe nur auf Beschuss reagierten und die Föderation kein militärisches Ziel in dem System verfolge,
+  und lässt damit Rufe nach einer öffentlichen Untersuchung ihrer Präsenz nicht gelten.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die Erklärung veranschaulicht den frühen militärischen Aufmarsch der Föderation rund
+  um die Barnacle-Fundstätten in den Plejaden und kündigt den sich verschärfenden Wettbewerb der Supermächte
+  um Meta-Legierungen und den Umgang mit nichtmenschlicher Technologie an.
+body_de: 'Admiral Maxton Price von der Federal Navy hat Behauptungen zurückgewiesen, wonach Farragut Battle
+  Cruisers, die in Merope stationiert sind, unabhängige Piloten, die in dem Gebiet tätig sind, ohne Provokation
+  angegriffen hätten.
+
+
+  In einer Erklärung erklärte Admiral Price, die Vorwürfe seien haltlos, und die Föderation habe keinen
+  Konflikt begonnen:
+
+
+  „Es stimmt, dass es zwischen föderalen Schiffen und unabhängigen Piloten zu Feuergefechten gekommen
+  ist, doch diese Gefechte wurden nicht von der Föderation provoziert, und jede gegenteilige Behauptung
+  ist falsch.“
+
+
+  Admiral Price wurde aufgefordert, sich zu den Forderungen von Dr. Arcanonn von der Canonn Interstellar
+  Research Group nach einer öffentlichen Untersuchung der föderalen Präsenz in Merope zu äußern. Er antwortete:
+
+
+  „Die Präsenz föderaler Schiffe in Merope ist völlig legitim. Wenn auf unsere Schiffe geschossen wird,
+  werden sie entsprechend reagieren, doch ich kann Ihnen versichern, dass die Föderation kein militärisches
+  Ziel in Merope verfolgt.“'
+entities:
+- name: Maxton Price
+  type: person
+  role: Admiral of the Federal Navy who issued the rebuttal
+- name: Federal Navy
+  type: faction
+  role: Federal military force whose conduct in Merope is defended
+- name: Federation
+  type: faction
+  role: Superpower denying a military agenda in Merope
+- name: Farragut Battle Cruiser
+  type: technology
+  role: Federal capital ship class accused of unprovoked attacks
+- name: Arcanonn
+  type: person
+  role: Scientist calling for a public inquiry into the Federal presence
+- name: Canonn Interstellar Research Group
+  type: faction
+  role: Independent research group seeking an inquiry
+- name: Merope
+  type: system
+  role: System where Federal vessels are stationed
+arc_id: barnacle-meta-alloy
 ---
 
 

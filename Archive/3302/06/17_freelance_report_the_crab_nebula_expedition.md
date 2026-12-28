@@ -4,12 +4,11 @@ title: Freelance Report  The Crab Nebula Expedition
 slug: freelance_report_the_crab_nebula_expedition
 date: '3302-06-17'
 source: GitHub
-summary: Over 400 survey vessels depart from Mitterand Hollow in Epsilon Indi for
-  the Crab Nebula Expedition, the largest coordinated exploration fleet since Distant
-  Worlds, with Felicity Farseer and Elvira Martuuk competing to provide the best vessel
-  refits.
-player_impact: Join the Crab Nebula Expedition for a detailed planetary and mineral
-  survey of tens of thousands of systems; expected arrival at Crab Nebula on 5 July
+summary: Over 400 survey and support vessels depart from Mitterand Hollow in Epsilon Indi for the Crab
+  Nebula Expedition, the largest coordinated exploration fleet since Distant Worlds. Felicity Farseer
+  and Elvira Martuuk compete to demonstrate which of their refits offers superior performance.
+player_impact: Independent pilots can join the Crab Nebula Expedition, take part in a detailed planetary
+  and mineral survey of tens of thousands of systems, and contribute to its completion by early August
   3302.
 persons:
 - Commander Ian Doncaster
@@ -17,17 +16,18 @@ persons:
 - Elvira Martuuk
 groups: []
 locations:
-- Epsilon Indi
 - Mitterand Hollow
+- Epsilon Indi
 - Sol
 - Crab Nebula
 topics:
 - exploration
-- ship
-- war
+- engineering
+- community
 technologies: []
-modern_impact: Major coordinated exploration effort expanding human knowledge of deep
-  space nebulae regions.
+modern_impact: The expedition is an early example of large-scale, community-driven deep-space exploration
+  and surveying, connecting familiar engineers and travel landmarks to later ambitions such as Distant
+  Worlds.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -36,6 +36,66 @@ related_uuids:
 - 27019b70-9df7-54ff-ae4e-c5d07dbc4823
 - 1d5240cd-3591-56b7-a646-6af6b9a26a4d
 - 5dbaa650-006e-5f84-ab7a-9f4155fdafdf
+title_de: 'Freelance Report: Die Krebsnebel-Expedition'
+summary_de: Über 400 Vermessungs- und Unterstützungsschiffe starten von Mitterand Hollow im System Epsilon
+  Indi zur Krebsnebel-Expedition, der größten koordinierten Erkundungsflotte seit Distant Worlds. Felicity
+  Farseer und Elvira Martuuk wetteifern darum, welche ihrer Schiffsumbauten die bessere Leistung bietet.
+player_impact_de: Unabhängige Piloten können sich der Krebsnebel-Expedition anschließen und an einer detaillierten
+  planetaren und mineralogischen Vermessung Zehntausender Systeme teilnehmen, deren Abschluss für Anfang
+  August 3302 geplant ist.
+modern_impact_de: Die Expedition ist ein frühes Beispiel für groß angelegte, von der Gemeinschaft getragene
+  Tiefenraumerkundung und Sternenvermessung. Sie verbindet bekannte Ingenieurinnen und Reiseziele mit
+  späteren Unternehmungen wie Distant Worlds.
+body_de: 'Eine Flotte aus über 400 Vermessungs- und Unterstützungsschiffen ist von Mitterand Hollow in
+  Epsilon Indi aufgebrochen. Die Krebsnebel-Expedition ist der größte koordinierte Erkundungsflug seit
+  der Distant-Worlds-Expedition. Sie hat Piloten unterschiedlichster Herkunft angelockt, von erfahrenen
+  Veteranen bis hin zu Neulingen, die ihren ersten Ausflug außerhalb der Blase unternehmen.
+
+
+  Das Ziel der Expedition ist eine detaillierte planetare und mineralogische Vermessung Zehntausender
+  Systeme in Richtung jenseits von Sol, wobei die Regionen um viele bekannte Nebel im Mittelpunkt stehen.
+  Die Expedition soll den Krebsnebel voraussichtlich am 5. Juli 3302 erreichen. Die Vermessung soll vollständig
+  sein und die Daten Anfang August zurückgebracht werden.
+
+
+  Felicity Farseer und Elvira Martuuk haben viele der Erkundungsschiffe persönlich umgebaut. Da beide
+  Ingenieurinnen behaupten, dass ihre Entwürfe die beste Leistung bieten, wird dies für beide eine große
+  Bewährungsprobe.
+
+
+  Commander Ian Doncaster
+
+
+  New Africa Gazette'
+entities:
+- name: Mitterand Hollow
+  type: station
+  role: departure point of the expedition fleet
+- name: Epsilon Indi
+  type: system
+  role: star system containing Mitterand Hollow
+- name: Crab Nebula Expedition
+  type: faction
+  role: organiser of the coordinated exploration voyage
+- name: Sol
+  type: system
+  role: reference point for outward survey routes
+- name: Crab Nebula
+  type: system
+  role: destination region of the expedition
+- name: Felicity Farseer
+  type: person
+  role: engineer refitting exploration vessels
+- name: Elvira Martuuk
+  type: person
+  role: engineer refitting exploration vessels
+- name: Commander Ian Doncaster
+  type: person
+  role: author of the report
+- name: New Africa Gazette
+  type: faction
+  role: publication carrying the report
+arc_id: null
 ---
 
 

@@ -11,8 +11,11 @@ related_entities:
 - segovan
 - obsidian-orbital
 - hip-17225-a-1
-bio: 'A Federal organisation based in the Segovan system that spearheaded military
-  infrastructure expansion toward the Pleiades sector in 3302.'
+bio: A Federal organisation based in the Segovan system that spearheaded military infrastructure expansion
+  toward the Pleiades sector in 3302.
+bio_de: Eine Organisation der Föderation mit Sitz im Segovan-System, die 3302 die Expansion militärischer
+  Infrastruktur in Richtung Plejaden-Sektor vorantrieb.
+
 ---
 
 

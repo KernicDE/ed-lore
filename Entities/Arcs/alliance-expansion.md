@@ -4,7 +4,7 @@ name: Alliance Expansion
 type: arc
 start_date: '3301-02-22'
 end_date: null
-article_count: 33
+article_count: 32
 key_entities:
 - Edmund Mahon
 - Alliance
@@ -31,19 +31,23 @@ phases:
 - Galactic News  Alliance Continues California Nebula Expansion (3303-04-22)
 - Galactic News  Alliance Campaign Concludes (3303-01-05)
 - Community Goals  Alliance to Build New Outpost (3302-12-22)
+- Galactic News  Alliance Outpost Established in HIP 19072 (3302-05-26)
+- Galactic News  Alliance Initiative Successful (3302-04-21)
+- Community Goal  Alliance to Establish New Outpost (3302-04-14)
 summary: The Alliance's transformation from a trade confederation into a major superpower through diplomatic
   expansion, scientific outposts, and economic campaigns.
 summary_de: Die Transformation der Allianz von einem Handelsbund zu einer bedeutenden Supermacht durch
   diplomatische Expansion, wissenschaftliche Außenposten und wirtschaftliche Kampagnen.
 status: Ongoing
-outcome: The Alliance Expansion concluded with numerous independent systems incorporated into the Alliance
-  and a foothold in the California Nebula. Community campaigns to construct outposts and promote expansion
-  strengthened its territorial and political reach, consolidating its status as a recognised third superpower
-  alongside the Federation and the Empire.
-outcome_de: Die Allianzexpansion endete mit der Aufnahme zahlreicher unabhängiger Systeme in die Allianz
-  und einer Basis im California-Nebel. Gemeinschaftskampagnen zum Bau von Außenposten und zur Förderung
-  der Expansion stärkten ihre territoriale und politische Reichweite und festigten ihren Status als anerkannte
-  dritte Supermacht neben der Föderation und dem Imperium.
+outcome: The Alliance has expanded substantially, incorporating numerous independent systems and securing
+  a foothold in the California Nebula. Newly established outposts, including in HIP 19072, alongside successful
+  community initiatives have broadened its territorial and political reach, consolidating its standing
+  as a recognised third superpower alongside the Federation and the Empire.
+outcome_de: Die Allianz hat sich erheblich ausgedehnt, zahlreiche unabhängige Systeme eingegliedert und
+  einen Standpunkt in der kalifornischen Nebelstruktur gesichert. Neu errichtete Außenposten, darunter
+  in HIP 19072, sowie erfolgreiche Gemeinschaftsinitiativen haben ihre territoriale und politische Reichweite
+  vergrößert und ihre Stellung als anerkannte dritte Supermacht neben der Föderation und dem Imperium
+  gefestigt.
 significance: high
 
 ---

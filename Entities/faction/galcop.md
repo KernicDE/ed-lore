@@ -11,11 +11,15 @@ related_entities:
 - alliance-elite-diplomatic-corps
 - interstellar-communist-union
 - the-sovereign
-bio: GalCop (New Galactic Cooperative of Worlds) is a faction that competed in the
-  Dangerous Games of 3302. It denounces violence between superpowers and advocates for
-  cooperation and unity. In the Dangerous Games, GalCop was one of five major factions
-  competing for recognition as an official power.
-  Party, Interstellar Communist Union.
+bio: GalCop (New Galactic Cooperative of Worlds) is a faction that competed in the Dangerous Games of
+  3302. It denounces violence between superpowers and advocates for cooperation and unity. In the Dangerous
+  Games, GalCop was one of five major factions competing for recognition as an official power. Party,
+  Interstellar Communist Union.
+bio_de: GalCop (New Galactic Cooperative of Worlds) ist eine Fraktion, die an den Dangerous Games 3302
+  teilnahm. Sie verurteilt Gewalt zwischen den Supermächten und setzt sich für Zusammenarbeit und Einheit
+  ein. Bei den Dangerous Games gehörte GalCop zu den fünf wichtigsten Fraktionen, die um die Anerkennung
+  als offizielle Supermacht warben. Partei, Interstellar Communist Union.
+
 ---
 
 

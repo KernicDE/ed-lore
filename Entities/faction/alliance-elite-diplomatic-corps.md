@@ -11,13 +11,20 @@ related_entities:
 - interstellar-communist-union
 - social-eleu-progressive-party
 - the-sovereign
-bio: 'Alliance Elite Diplomatic Corps is a corporation active in Elite Dangerous lore
-  from 3301-04-26 to 3302-06-30. Frequently associated with Social Eleu Progressive
-  Party, Interstellar Communist Union, The Sovereign. Key activities include: After
-  three weeks of operations, the Alliance Elite Diplomatic Corps returned control
-  of Reorte to an Alliance-aligned faction.; Silver United Solutions deputised 5,535
-  pilots over a weekend to crush the Zaonce Jet Gang and other pirate crews terrorising
-  the Old Worlds.'
+bio: 'Alliance Elite Diplomatic Corps is a corporation active in Elite Dangerous lore from 3301-04-26
+  to 3302-06-30. Frequently associated with Social Eleu Progressive Party, Interstellar Communist Union,
+  The Sovereign. Key activities include: After three weeks of operations, the Alliance Elite Diplomatic
+  Corps returned control of Reorte to an Alliance-aligned faction.; Silver United Solutions deputised
+  5,535 pilots over a weekend to crush the Zaonce Jet Gang and other pirate crews terrorising the Old
+  Worlds.'
+bio_de: 'Alliance Elite Diplomatic Corps ist eine Korporation, die in der Hintergrundgeschichte von Elite
+  Dangerous vom 26.04.3301 bis zum 30.06.3302 aktiv ist. Sie wird häufig mit Social Eleu Progressive Party,
+  Interstellar Communist Union und The Sovereign in Verbindung gebracht. Zu den wichtigsten Aktivitäten
+  gehören: Nach drei Wochen Einsatz übertrug die Alliance Elite Diplomatic Corps die Kontrolle über Reorte
+  an eine an die Allianz gebundene Fraktion zurück. Silver United Solutions beauftragte an einem Wochenende
+  5.535 Piloten, um die Zaonce Jet Gang und andere Piratenbanden zu zerschlagen, die die Alten Welten
+  terrorisierten.'
+
 ---
 
 

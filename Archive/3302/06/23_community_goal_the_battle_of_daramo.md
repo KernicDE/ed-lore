@@ -4,12 +4,11 @@ title: Community Goal  The Battle of Daramo
 slug: community_goal_the_battle_of_daramo
 date: '3302-06-23'
 source: GitHub
-summary: Imperial and Independent forces under Pirate King Archon Delaine attempt
-  to wrest control of the strategically valuable Daramo system from the Federation,
-  prompting both superpowers to issue emergency calls to their aligned pilots.
-player_impact: Support the Federation through the Independents of Daramo or support
-  the Empire through the Vaka Citizens of Tradition to take control of the Daramo
-  system.
+summary: Imperial and Independent forces, the latter under Pirate King Archon Delaine, attempt to seize
+  the strategically valuable Daramo system from the Federation. Both superpowers issue emergency calls
+  to their aligned pilots, with week-long operations beginning on 23 June 3302.
+player_impact: Support the Federation through the Independents of Daramo or support the Empire through
+  the Vaka Citizens of Tradition to help determine control of the Daramo system.
 persons:
 - Admiral Yorke
 - Captain Danvers
@@ -21,12 +20,14 @@ groups:
 - Kumo Crew
 locations:
 - Daramo
-- Vaka
 topics:
-- piracy
+- community-goal
 - war
+- federation
+- empire
 technologies: []
-modern_impact: Anti-piracy operation protecting trade routes.
+modern_impact: A historical example of early superpower and independent-faction Community Goals demonstrating
+  how Archon Delaine's independent forces participated directly in struggles over Federal territory.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -36,6 +37,74 @@ related_uuids:
 - 2e56b2b2-2386-5f55-a93f-56225f0b899d
 - d1538fbe-546e-59a6-8694-02b41e864385
 - 94621316-3885-5f27-92e7-3e6974ddd43c
+title_de: 'Community-Goal: Die Schlacht von Daramo'
+summary_de: Imperiale und unabhängige Kräfte, letztere unter der Führung des Piratenkönigs Archon Delaine,
+  versuchen, das strategisch wertvolle System Daramo von der Föderation zu übernehmen. Beide Supermächte
+  rufen ihre jeweils verbundenen Piloten in einem Notaufruf zur Unterstützung, wobei die wöchentlichen
+  Operationen am 23. Juni 3302 beginnen.
+player_impact_de: Die Spieler konnten die Föderation über die Independents of Daramo oder das Imperium
+  über die Vaka Citizens of Tradition unterstützen, um an der Kontrolle über das System Daramo teilzunehmen.
+modern_impact_de: Das Ereignis ist ein historisches Beispiel früher Community-Goals um Supermacht- und
+  fraktionsbezogene Konflikte und zeigt, wie die unabhängigen Kräfte von Archon Delaine direkt in Kämpfe
+  um föderales Territorium eingriffen.
+body_de: 'Das System Daramo steht derzeit unter der Kontrolle der Föderation, doch jüngste Berichte deuten
+  darauf hin, dass sowohl imperiale als auch unabhängige Kräfte – letztere unter der Herrschaft des Piratenkönigs
+  Archon Delaine – versuchen, der Föderation die Macht zu entreißen.
+
+
+  Die Föderation ist offensichtlich nicht bereit zu kapitulieren. In einer Erklärung erklärte Admiral
+  Yorke der Federal Navy:
+
+
+  „Das System Daramo ist von erheblichem strategischen Wert für die Föderation, und wir werden es nicht
+  ohne einen Kampf hergeben. Wir haben einen Notaufruf an alle der Föderation verbundenen Piloten erlassen
+  – Sie werden in Daramo benötigt!“
+
+
+  Das Imperium reagiert erwartungsgemäß in gleicher Weise. Captain Danvers der Imperial Navy sagte:
+
+
+  „Im Interesse des Wohlergehens der Bürger von Daramo ist es unerlässlich, dass imperialisches Recht
+  so schnell wie möglich eingeführt wird. Sollte die Föderation die Kontrolle über das System behalten,
+  wird das Volk von Daramo sicherlich leiden.“
+
+
+  Die Independents of Daramo haben sich eingeschaltet, um die Operationen im Auftrag der Föderation zu
+  koordinieren, während die Vaka Citizens of Tradition bevollmächtigt wurden, die imperiale Kampagne zu
+  überwachen. Beide Fraktionen haben jeweils wochenlange Operationen zur Übernahme der Kontrolle über
+  das System festgelegt, die am 23. Juni 3302 beginnen.'
+entities:
+- name: Daramo
+  type: system
+  role: Strategically valuable system contested by Federal, Imperial and Independent forces
+- name: Federation
+  type: faction
+  role: Current controlling superpower defending Daramo
+- name: Empire
+  type: faction
+  role: Imperial superpower seeking to establish control and Imperial law in Daramo
+- name: Archon Delaine
+  type: person
+  role: Pirate King leading the Independent forces involved in the campaign
+- name: Admiral Yorke
+  type: person
+  role: Federal Navy officer calling on Federation-aligned pilots to defend Daramo
+- name: Federal Navy
+  type: faction
+  role: Federal naval force issuing the emergency call to aligned pilots
+- name: Captain Danvers
+  type: person
+  role: Imperial Navy officer advocating Imperial control of Daramo
+- name: Imperial Navy
+  type: faction
+  role: Imperial naval force responding to the Federation's mobilisation
+- name: Independents of Daramo
+  type: faction
+  role: Faction coordinating Federal operations in the campaign
+- name: Vaka Citizens of Tradition
+  type: faction
+  role: Faction authorised to oversee the Imperial campaign
+arc_id: null
 ---
 
 

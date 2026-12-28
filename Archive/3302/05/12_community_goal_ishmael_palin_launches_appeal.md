@@ -4,36 +4,88 @@ title: Community Goal  Ishmael Palin Launches Appeal
 slug: community_goal_ishmael_palin_launches_appeal
 date: '3302-05-12'
 source: GitHub
-summary: Professor Ishmael Palin announces his retirement from the Palin Institute
-  and plans to relocate to a research centre on Maia A 3 a to study Unknown Artefacts
-  and meta-alloys. He launches an appeal for building fabricators to construct the
-  new outpost.
-player_impact: Pilots delivered building fabricators to Wilkes Orbital in the Nespeleve
-  system and eliminated hostiles to protect supply runs.
+summary: Professor Ishmael Palin kündigt seine Pensionierung vom Palin Institute an und will nach Maia
+  A 3 a ziehen, um dort Unknown Artefacts und Meta-Legierungen zu erforschen. Zur Errichtung des neuen
+  Außenpostens ruft er zur Lieferung von Baufabrikatoren auf.
+player_impact: Piloten konnten Baufabrikatoren zur Wilkes Orbital im System Nespeleve liefern und feindliche
+  Schiffe im System vernichten, um die Versorgungsflüge zu schützen.
 persons:
 - Ishmael Palin
 groups:
 - Palin Institute
 - Defence Party of Nespeleve
 locations:
-- Maia A 3 a
-- Nespeleve system
-- Wilkes Orbital
-- Orulas system
+- Maia
+- Orulas
+- Nespeleve
 topics:
 - construction
-- humanitarian
-- piracy
 - research
-- war
-arc_id: barnacle-meta-alloy
-modern_impact: The barnacle/meta-alloy phenomenon drives expansion into the Pleiades
-  and fuels the emerging Thargoid contact narrative.
+- piracy
+arc_id: unknown-artefacts
+modern_impact: Der Meta-Legierungen- und Barnacle-Phänotyp treibt die Expansion in die Plejaden und befeuert
+  das aufkommende Narrativ über den Thargoid-Kontakt.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 6d7c0e73-f33f-50b0-9ccf-ff97b2ef4c58
 - c1dba91c-8540-5e59-b6f3-09cc6f26fb7c
+title_de: Community Goal – Ishmael Palin startet Appell
+summary_de: Professor Ishmael Palin kündigt seinen Rückzug vom Palin Institute an und plant den Umzug
+  in ein Forschungszentrum auf Maia A 3 a, um Unknown Artefacts und Meta-Legierungen zu erforschen. Für
+  den Bau des neuen Außenpostens bittet er um Baufabrikatoren.
+player_impact_de: Piloten lieferten Baufabrikatoren zur Wilkes Orbital im System Nespeleve und eliminierten
+  feindliche Einheiten, um die Versorgungsflüge zu schützen.
+modern_impact_de: Das Barnacle- und Meta-Legierungs-Phänomen treibt die Expansion in die Plejaden und
+  nährt das aufkommende Narrativ über den Thargoid-Kontakt.
+body_de: 'Im vergangenen Monat kündigte Professor Ishmael Palin seine Absicht an, sich vom Palin Institute
+  zurückzuziehen, der Forschungsorganisation, die er 3301 gegründet hatte. In einer Erklärung teilte der
+  Professor mit, dass er in ein kleines Forschungszentrum auf Maia A 3 a umziehen werde, wo er seine Untersuchungen
+  zu den Unknown Artefacts und Meta-Legierungen fortsetzen möchte. Nun hat der Professor eine weitere
+  Erklärung veröffentlicht und bekannt gegeben, dass er eine offene Bestellung über Baufabrikatoren für
+  den Bau des neuen Außenpostens aufgegeben hat.
+
+
+  „Die galaktische Gemeinschaft hat mir in den vergangenen Monaten erhebliche Unterstützung geboten –
+  bis hin dazu, mich und mein Team vor Piraten im System Orulas zu retten – und ich möchte, dass sie an
+  dieser Initiative beteiligt ist. Das neue Forschungszentrum wird verhältnismäßig bescheiden ausfallen,
+  dennoch besteht weiterhin Bedarf an Materialien. Ich kann versprechen, dass Piloten, die die erforderlichen
+  Vorräte liefern, großzügig entlohnt werden!“
+
+
+  Die Defence Party of Nespeleve, die die Aktion im Auftrag von Professor Palin koordiniert, hat versprochen,
+  Piloten zu belohnen, die Baufabrikatoren zur Wilkes Orbital im System Nespeleve liefern. Die Organisation
+  hat außerdem versprochen, Commander zu belohnen, die im System agierende feindliche Einheiten vernichten,
+  damit die Lieferungen der Baufabrikatoren sicher erfolgen können.
+
+
+  Die Kampagne beginnt am 12. Mai 3302 und dauert eine Woche. Sollte das endgültige Ziel vorzeitig erreicht
+  werden, endet die Kampagne sofort.'
+entities:
+- name: Ishmael Palin
+  type: person
+  role: Forscher, Gründer des Palin Institute und Initiator der Forschungsstation
+- name: The Palin Institute
+  type: faction
+  role: Forschungsorganisation, aus der Palin ausscheidet
+- name: Defence Party of Nespeleve
+  type: faction
+  role: Koordiniert die Kampagne und setzt die Belohnungen fest
+- name: Baufabrikatoren
+  type: technology
+  role: Benötigte Baumaterialien für den neuen Außenposten
+- name: Nespeleve
+  type: system
+  role: System, in dem die Lieferkampagne abgewickelt wird
+- name: Wilkes Orbital
+  type: station
+  role: Abgabeort für die gelieferten Baufabrikatoren
+- name: Maia
+  type: system
+  role: System, in dem sich der geplante Forschungsstandort befindet
+- name: Orulas
+  type: system
+  role: System, in dem Palin und sein Team zuvor von Piraten gerettet wurden
 ---
 
 

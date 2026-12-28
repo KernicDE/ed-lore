@@ -25,18 +25,15 @@ summary_de: Die epische Reise der Jaques Station, einer mobilen Orbis-Sternensta
   in den Tiefraum katapultiert wurde und später geborgen wurde – und zum Symbol menschlicher Widerstandskraft
   wurde.
 status: Resolved
-outcome: After repairs in 3302 and its 3304 rescue, Jaques Station in Colonia is an established megamarket
-  with full outfitting, services and a booming population. The rescue catalysed the Colonia Connection
-  and regional settlement. Anniversary celebrations concluded on 20 August 3312 with partial success and
-  stronger regional markets. Six tourist beacons commemorate sites in Colonia, Carcosa, Einheriar, Tir,
-  Luchtaine and Blua Eaec WW-E c14-1293. Colonia’s outpost locations were officially announced in October
-  3302.
-outcome_de: Nach den Reparaturen im Jahr 3302 und der Rettung im Jahr 3304 ist die Jaques Station in Colonia
-  ein etablierter Megamarkt mit vollständigem Ausrüstungsangebot, Dienstleistungen und einer boomen­den
-  Bevölkerung. Die Rettung begründete die Colonia Connection und die regionale Besiedlung. Die Jubiläumsfeiern
-  endeten am 20. August 3312 mit teilweise positivem Ergebnis und gestärkten regionalen Märkten. Sechs
-  Touristenbaken erinnern an Orte in Colonia, Carcosa, Einheriar, Tir, Luchtaine und Blua Eaec WW-E c14-1293.
-  Die Standorte der Außenposten wurden offiziell im Oktober 3302 bekanntgegeben.
+outcome: Jaques Station in Colonia is an established megamarket with full outfitting, services and a booming
+  population. Its rescue catalysed the Colonia Connection and regional settlement. Anniversary celebrations
+  concluded on 20 August 3312 with partial success and stronger regional markets. Six tourist beacons
+  commemorate sites in Colonia, Carcosa, Einheriar, Tir, Luchtaine and Blua Eaec WW-E c14-1293.
+outcome_de: Jaques Station in Colonia ist ein etablierter Megamarkt mit vollständiger Ausstattung, Dienstleistungen
+  und einer boomenden Bevölkerung. Ihre Rettung beflügelte die Colonia Connection und die regionale Besiedlung.
+  Die Jubiläumsfeierlichkeiten endeten am 20. August 3312 mit teilweisem Erfolg und stärkeren regionalen
+  Märkten. Sechs Touristenbaken erinnern an Orte in Colonia, Carcosa, Einheriar, Tir, Luchtaine und Blua
+  Eaec WW-E c14-1293.
 phases:
 - 'Phase 1: The Disappearance (3302-05-05)'
 - 'Phase 2: Rediscovery (3302-06-28)'
@@ -53,7 +50,11 @@ phases:
 - Freelance Report  GalCop Mobilizes to Aid Jaques Station (3302-07-23)
 - Community Goal  Repair Jaques Station (3302-07-21)
 - Galactic News  Jaques Station on the Mend (3302-07-07)
-article_count: 72
+- Freelance Report  The Jaques Rescue Mission (3302-07-01)
+- Galactic News  Jaques Speaks (3302-06-30)
+- Galactic News  No Sign of Jaques Station (3302-05-26)
+- Freelance Report  Attempt to Sabotage Jaques Station Thwarted (3302-05-20)
+article_count: 76
 
 ---
 

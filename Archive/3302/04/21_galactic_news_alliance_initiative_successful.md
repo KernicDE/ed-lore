@@ -4,22 +4,25 @@ title: Galactic News  Alliance Initiative Successful
 slug: galactic_news_alliance_initiative_successful
 date: '3302-04-21'
 source: GitHub
-summary: The Alliance announces that its campaign to establish a new outpost received
-  wholehearted support, with significant quantities of robotics, semi conductors,
-  and auto fabricators delivered to Noti Dock. Imperial and Federal commentators question
-  whether the outpost is a listening post or the first phase of expansion.
-player_impact: Pilots delivered robotics, semi conductors, and auto fabricators to
-  Noti Dock to support the new Alliance outpost construction.
+summary: The Alliance announced the successful completion of its community-supported campaign to supply
+  a new outpost, with significant quantities of robotics, semiconductors and auto fabricators delivered
+  to Noti Dock. Construction is due to begin immediately, although Imperial and Federal commentators suspect
+  the installation could serve as a listening post or mark the first stage of Alliance expansion.
+player_impact: Independent pilots could deliver robotics, semiconductors and auto fabricators to Noti
+  Dock to support construction of the new Alliance outpost.
 persons:
 - Harlyn Tavistok
 groups:
 - Alliance
-locations:
-- Noti Dock
+locations: []
 topics:
 - construction
-- war
-modern_impact: Infrastructure project with long-term benefits.
+- alliance
+- expansion
+- community-goal
+modern_impact: The project forms part of the Alliance's expansion activity in 3302 and illustrates the
+  strategic tensions surrounding its outpost-building initiatives and their possible surveillance or territorial
+  purposes.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -28,6 +31,51 @@ related_uuids:
 - 9a0770e5-660a-59b1-abc3-2f4bb38fc9a6
 - 59b87460-f182-5c51-a612-4c37dfb49701
 - 296215ef-8c6d-5d94-aa4b-c2d979ead86b
+title_de: 'Galaktische Nachrichten: Inititative der Allianz erfolgreich'
+summary_de: Die Allianz gab den erfolgreichen Abschluss ihrer von der Gemeinschaft unterstützten Kampagne
+  zur Versorgung eines neuen Außenpostens bekannt. Große Mengen an Robotik, Halbleitern und Auto-Fabrizatoren
+  wurden zu Noti Dock geliefert. Die Bauarbeiten sollen umgehend beginnen, doch Kommentatoren aus Imperium
+  und Föderation vermuten, dass die Anlage als Abhörstation dienen oder den Beginn einer Expansionsinitiative
+  darstellen könnte.
+player_impact_de: Unabhängige Piloten konnten Robotik, Halbleiter und Auto-Fabrizatoren nach Noti Dock
+  liefern, um den Bau des neuen Außenpostens der Allianz zu unterstützen.
+modern_impact_de: Das Projekt gehört zu den Expansionsaktivitäten der Allianz im Jahr 3302 und verdeutlicht
+  die strategischen Spannungen, die mit ihren Vorhaben zum Bau von Außenposten sowie möglichen Überwachungs-
+  oder Territorialzwecken verbunden waren.
+body_de: 'Ein Sprecher der Allianz gab bekannt, dass die Kampagne zur Errichtung eines neuen Außenpostens
+  die volle Unterstützung der galaktischen Gemeinschaft erhalten habe. Der Sprecher bestätigte, dass erhebliche
+  Mengen an Robotik, Halbleitern und Auto-Fabrizatoren nach Noti Dock geliefert worden seien, wodurch
+  mit dem Bau der neuen Station begonnen werden könne.
+
+
+  Harlyn Tavistok, ein Mitglied der Allianzversammlung, das die Kampagne überwacht hat, gab der Presse
+  eine kurze Erklärung:
+
+
+  „Wir sind dem Publikum für seine Unterstützung äußerst dankbar. Sie war für den Erfolg dieser Kampagne
+  entscheidend. Der Bau des neuen Außenpostens soll sofort beginnen. Bald werden wir eine wertvolle neue
+  Ressource in diesem Sektor haben.“
+
+
+  Der Erfolg der Kampagne ist jedoch von der Kritik imperialer und föderaler Kommentatoren überschattet
+  worden, die den Zweck des neuen Außenpostens in Frage stellten. Einige fragten sich, ob die erklärte
+  Absicht der Allianz, „das Bewusstsein zu wahren“, tatsächlich eine Anspielung auf die Überwachung imperialer
+  und föderaler Aktivitäten sei. Andere spekulierten, die Kampagne zum Bau des Außenpostens könne die
+  erste Phase einer Expansionsinitiative sein.
+
+
+  Harlyn Tavistok lehnte es ab, sich zu den Gerüchten zu äußern.'
+entities:
+- name: Alliance
+  type: faction
+  role: Initiator of the outpost construction campaign
+- name: Harlyn Tavistok
+  type: person
+  role: Alliance Assembly member overseeing the campaign
+- name: Noti Dock
+  type: station
+  role: Delivery point for construction materials
+arc_id: alliance-expansion
 ---
 
 

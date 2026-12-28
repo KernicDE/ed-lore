@@ -5,10 +5,13 @@ type: person
 first_seen_date: '3302-06-02'
 last_seen_date: '3302-07-21'
 mention_count: 4
-bio: Trinity Avon is a reporter for The Sovereign who covered the Dangerous Games
-  in 3302. She reported on the competition between five major factions seeking recognition
-  as official powers, including the Alliance Elite Diplomatic Corps and the Interstellar
-  Communist Union.
+bio: Trinity Avon is a reporter for The Sovereign who covered the Dangerous Games in 3302. She reported
+  on the competition between five major factions seeking recognition as official powers, including the
+  Alliance Elite Diplomatic Corps and the Interstellar Communist Union.
+bio_de: Trinity Avon ist eine Reporterin für The Sovereign, die 3302 über die Dangerous Games berichtete.
+  Sie berichtete über den Wettbewerb zwischen fünf großen Fraktionen, die Anerkennung als offizielle Mächte
+  anstrebten, darunter der Alliance Elite Diplomatic Corps und der Interstellar Communist Union.
+
 ---
 
 

@@ -4,20 +4,20 @@ title: Community Goal  The Rise to Power Continues
 slug: community_goal_the_rise_to_power_continues
 date: '3302-07-07'
 source: GitHub
-summary: The second stage of the Rise to Power competition requires pilots to steal
-  as many technical blueprints as possible for their chosen faction over one week.
-  The faction with the most blueprints will advance toward joining the galaxy's major
-  power players.
+summary: The second stage of the Rise to Power competition asks pilots to steal as many technical blueprints
+  as possible for their chosen faction. The faction with the most blueprints at the end of the week-long
+  stage will be declared the winner.
 player_impact: Steal technical blueprints for your chosen faction.
 persons: []
 groups: []
 locations: []
 topics:
-- sport
-- trade
+- crime
+- piracy
+- community-goal
 technologies: []
-modern_impact: Represents a structured community event encouraging piracy and theft
-  as competitive mechanics, reinforcing underworld gameplay loops.
+modern_impact: Represents a structured community event encouraging piracy and theft as competitive mechanics,
+  reinforcing underworld gameplay loops.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -25,6 +25,30 @@ related_uuids:
 - 4ddef4ba-58e1-5877-97dd-f84dd74097ba
 - ddcd30dd-50e9-5306-90f2-d01d799b9262
 - 8c3b3ebb-a297-5113-82a1-7bbf47cc653b
+title_de: 'Community-Goal: Der Weg an die Macht geht weiter'
+summary_de: Die zweite Phase des Wettbewerbs „Der Weg an die Macht“ fordert Piloten auf, für ihre gewählte
+  Fraktion möglichst viele technische Baupläne zu stehlen. Die Fraktion mit den meisten Bauplänen am Ende
+  der einwöchigen Phase wird zum Sieger erklärt.
+player_impact_de: Stehlt technische Baupläne für eure gewählte Fraktion.
+modern_impact_de: Dieses Ereignis entspricht einem strukturierten Community-Goal, das Piraterie und Diebstahl
+  als Wettbewerbsmechanismen fördert und damit Spielschleifen des Untergrunds stärkt.
+body_de: 'Die erste Phase der Kampagne „Der Weg an die Macht“ ist beendet, und die zweite steht kurz bevor.
+
+
+  Diese Phase des Wettbewerbs konzentriert sich auf das, was euphemistisch als Umlagerung von Gütern bezeichnet
+  wurde. Die Piloten werden aufgefordert, für ihre gewählte Fraktion so viele technische Baupläne wie
+  möglich zu sammeln. Die einzige Bedingung ist, dass die technischen Baupläne rechtswidrig beschafft
+  werden ... das heißt, gestohlen werden. Die Gruppe mit den meisten technischen Bauplänen am Ende der
+  Veranstaltung wird zum Sieger erklärt.
+
+
+  Der Wettbewerb „Der Weg an die Macht“ wird insgesamt drei Wochen dauern, und der Sieger wird in die
+  Reihen der größten Machtakteure der Galaxis aufsteigen.
+
+
+  Die Veranstaltung beginnt am 7. Juli 3302 und läuft eine Woche.'
+entities: []
+arc_id: rise-to-power
 ---
 
 The first stage of the Rise to Power campaign is over, and the second is about to begin. 

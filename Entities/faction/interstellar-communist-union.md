@@ -11,9 +11,12 @@ related_entities:
 - galcop
 - social-eleu-progressive-party
 - the-sovereign
-bio: Interstellar Communist Union is a organization in the Elite Dangerous universe,
-  active from 3302-06-02 to 3302-06-30. Frequently linked with Alliance Elite Diplomatic
-  Corps, Border Coalition, The Sovereign.
+bio: Interstellar Communist Union is a organization in the Elite Dangerous universe, active from 3302-06-02
+  to 3302-06-30. Frequently linked with Alliance Elite Diplomatic Corps, Border Coalition, The Sovereign.
+bio_de: Interstellar Communist Union ist eine Organisation im Universum von Elite Dangerous, die vom 02.06.3302
+  bis zum 30.06.3302 aktiv war. Sie wird häufig in Verbindung mit Alliance Elite Diplomatic Corps, Border
+  Coalition und The Sovereign gebracht.
+
 ---
 
 

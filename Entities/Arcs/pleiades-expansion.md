@@ -58,22 +58,22 @@ phases:
 - Galactic News  Federal Campaign Resumes (3302-07-11)
 - Freelance Report  Taskforce Athena Locks Down Segovan (3302-07-11)
 - Freelance Report  Federal Expansion Ignites Controversy (3302-07-09)
+- Community Goal  Federal Expansion Campaign Begins (3302-07-07)
 summary: The superpower race to colonise and militarise the Pleiades Nebula after barnacle discoveries
   and Thargoid activity made the region strategically vital.
 status: Ongoing
-outcome: Recovery in the Pleiades continues through starport restoration and local initiatives, with Aegis
-  maintaining and expanding research outposts. Early Federal expansion secured Pleiades Sector IH-V C2-16
-  and an outpost, while an Imperial base was established in Pleiades Sector AB-W B2-4. Permanent Federation,
-  Empire and Alliance military bases preserve regional militarization despite Federal withdrawal and eased
-  Federal–Imperial tensions. Persistent dissent and past corporate campaigns remain historical context,
-  their conflicts and appeals concluded.
+outcome: Recovery in the Pleiades continues through starport restoration and local initiatives, while
+  Aegis maintains and expands research outposts. The Federation and Empire retain early footholds in Pleiades
+  Sector IH-V C2-16 and AB-W B2-4, respectively, and permanent military bases of all three superpowers
+  sustain regional militarization despite Federal withdrawal and eased Federal–Imperial tensions. Past
+  dissent, corporate campaigns and their associated conflicts and appeals are concluded historical matters.
 significance: high
-outcome_de: Die Erholung in den Plejaden geht durch die Wiederherstellung von Raumhäfen und lokale Initiativen
-  weiter, während Aegis Forschungsaußenposten unterhält und ausbaut. Die frühe Föderationserweiterung
-  sicherte Pleiades Sector IH-V C2-16 und einen Außenposten, während eine imperiale Basis in Pleiades
-  Sector AB-W B2-4 entstand. Permanente Militärbasen der Föderation, des Imperiums und der Allianz erhalten
-  trotz föderalem Rückzug und entspannter Beziehungen die Militarisierung. Anhaltender Widerstand und
-  frühere Unternehmenskampagnen sind abgeschlossener historischer Hintergrund.
+outcome_de: Die Erholung in den Plejaden schreitet durch die Wiederherstellung von Raumhäfen und lokale
+  Initiativen fort, während Aegis seine Forschungsaußenposten unterhält und ausbaut. Die Föderation und
+  das Imperium behalten ihre frühen Stützpunkte in Pleiades Sector IH-V C2-16 beziehungsweise AB-W B2-4,
+  und dauerhafte Militärbasen aller drei Supermächte erhalten die Militarisierung der Region trotz des
+  föderalen Rückzugs und abgeklärter föderal-imperialer Spannungen. Frühere Unruhen, Unternehmenskampagnen
+  sowie die zugehörigen Konflikte und Appelle sind abgeschlossene historische Vorgänge.
 
 ---
 

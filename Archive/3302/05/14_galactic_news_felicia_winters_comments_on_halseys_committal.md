@@ -4,16 +4,18 @@ title: Galactic News  Felicia Winters Comments on Halsey's Committal
 slug: galactic_news_felicia_winters_comments_on_halseys_committal
 date: '3302-05-14'
 source: GitHub
-summary: Federal Shadow President Felicia Winters comments on former President Jasmina
-  Halsey's hospitalisation, expressing hope that she receives proper treatment while
-  dismissing questions about Halsey's alleged mystical experiences as distasteful.
-player_impact: None
+summary: Federal Shadow President Felicia Winters comments on former Federal President Jasmina Halsey's
+  hospitalisation, expressing hope that she receives the treatment she needs. She dismisses questions
+  about Halsey's alleged visions as distasteful and harmful to her recovery.
+player_impact: Not specifically mentioned
 persons:
 - Felicia Winters
 - Jasmina Halsey
 locations:
 - Mars
-modern_impact: GalNet community report documenting current events in the galaxy.
+modern_impact: This report illustrates the political and public debate surrounding Halsey's breakdown
+  and removal from power following her disappearance and rescue, themes that remained important to later
+  Federation politics.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -25,6 +27,43 @@ related_uuids:
 - 8c3b3ebb-a297-5113-82a1-7bbf47cc653b
 - e9e91d22-2b03-5a0c-868a-6552121530ea
 - f6889b8d-23e3-51bf-bd46-7c4a8414b829
+topics:
+- federation politics
+- jasmina halsey
+- felicia winters
+- mental health
+title_de: 'Galaktische Nachrichten: Felicia Winters äußert sich zu Halseys Unterbringung'
+summary_de: Die stellvertretende Präsidentin der Föderation, Felicia Winters, äußert sich zum Krankenhausaufenthalt
+  der ehemaligen föderalen Präsidentin Jasmina Halsey und hofft, dass sie die nötige Behandlung erhält.
+  Fragen nach Halseys angeblichen Visionen weist sie als geschmacklos zurück und erachtet sie als schädlich
+  für deren Genesung.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Bericht veranschaulicht die politische und öffentliche Debatte um Halseys Zusammenbruch
+  und ihre Machtverluste nach ihrem Verschwinden und ihrer Rettung. Diese Themen blieben auch für die
+  spätere Politik der Föderation von Bedeutung.
+body_de: "Bei einer kürzlichen Veranstaltung der The Mars Business Society beantwortete die stellvertretende\
+  \ Präsidentin der Föderation, Felicia Winters, eine Frage zur Einweisung der ehemaligen föderalen Präsidentin\
+  \ Jasmina Halsey in ein Krankenhaus: \n\n„Es war von Anfang an klar, dass sie ein traumatisches Erlebnis\
+  \ gehabt hatte und dass sich dies sowohl psychisch als auch physisch auf sie auswirkte. Ich hoffe, dass\
+  \ sie die Behandlung erhält, die sie braucht.“\n\nAls sie auf Halseys angebliche mystische Erlebnisse\
+  \ angesprochen wurde, antwortete Winters:\n\n„Offen gesagt finde ich diese Frage geschmacklos. Sie hat\
+  \ eine erschütternde Erfahrung gemacht – eine Erfahrung, die selbst den Stärksten von uns zugesetzt\
+  \ hätte –, und die Aufmerksamkeit auf ihre sogenannten ‚Visionen‘ zu lenken, ist kontraproduktiv für\
+  \ die Wiederherstellung ihrer geistigen Gesundheit.“"
+entities:
+- name: Felicia Winters
+  type: person
+  role: Federal Shadow President commenting on Halsey's condition
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President undergoing hospitalisation
+- name: Federation
+  type: faction
+  role: Superpower in whose political leadership the matter is discussed
+- name: The Mars Business Society
+  type: faction
+  role: Venue of Winters's public remarks
+arc_id: halsey-presidency
 ---
 
 

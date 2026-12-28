@@ -4,26 +4,25 @@ title: Freelance Report  Kessel Run Episode II
 slug: freelance_report_kessel_run_episode_ii
 date: '3302-04-25'
 source: GitHub
-summary: The Buckyball Racing Club organises a second 'Kessel Run' race celebrating
-  the antique film series 'Star Wars'. Participants will depart from George Lucas
-  in Leesti, visit every station named 'Kessel', and finish at Solo Orbiter in Altair.
-player_impact: Pilots participated in the Kessel Run race from Leesti to Altair via
-  stations named Kessel.
+summary: The Buckyball Racing Club organises a second 'Kessel Run' race celebrating the antique film series
+  'Star Wars'. Participants will depart from George Lucas in Leesti on 30 April, visit every station named
+  'Kessel', and finish at Solo Orbiter in Altair. The competition runs until 15 May, with a special event
+  planned for 4 May.
+player_impact: Pilots could enter the race, departing from George Lucas in Leesti on 30 April, visit every
+  station named 'Kessel', and complete the course at Solo Orbiter in Altair before 15 May.
 persons:
 - Commander Stern Winter
 groups:
 - Buckyball Racing Club
 locations:
 - Leesti
-- George Lucas Station
-- Solo Orbiter
 - Altair
-- Sol
 topics:
-- festival
 - sport
-- war
-modern_impact: Community celebration bringing pilots together.
+- community
+- festival
+modern_impact: The race exemplifies how the pilot community appropriates ancient popular culture for community
+  events and preserves long-standing player-run racing traditions.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -39,6 +38,50 @@ related_uuids:
 - 52d49d8c-9199-5a5a-bef8-ff57631c3701
 - e682eab8-3b94-5fbc-af53-b9a379442923
 - 0c4c43c4-ebae-5aa6-bf6e-dd9ef98b6ed7
+title_de: 'Freelance Report: Kessel Run, Episode II'
+summary_de: Der Buckyball Racing Club veranstaltet ein zweites Rennen „Kessel Run“ zur Feier der antiken
+  Filmreihe „Star Wars“. Die Teilnehmer starten am 30. April von George Lucas in Leesti, besuchen jede
+  Station mit dem Namen „Kessel“ und erreichen schließlich Solo Orbiter in Altair. Der Wettbewerb läuft
+  bis zum 15. Mai, ein besonderes Ereignis ist für den 4. Mai geplant.
+player_impact_de: Piloten konnten an dem Rennen teilnehmen, am 30. April von George Lucas in Leesti starten,
+  jede Station mit dem Namen „Kessel“ besuchen und die Strecke vor dem 15. Mai in Solo Orbiter in Altair
+  abschließen.
+modern_impact_de: Das Rennen zeigt, wie die Pilotengemeinschaft antike Populärkultur für eigene Veranstaltungen
+  nutzt und seit langem bestehende, von Spielern organisierte Renntraditionen pflegt.
+body_de: 'Der Buckyball Racing Club hat zur Feier der antiken Filmreihe ‚Star Wars‘ ein zweites Rennen
+  „Kessel Run“ organisiert. Obwohl der interstellare Reiseverkehr, wie er in den Filmen dargestellt wird,
+  inzwischen zum Alltag gehört, faszinieren sie noch immer einen großen Teil der galaktischen Gemeinschaft.
+
+
+  Die Teilnehmer starten am 30. April von George Lucas in Leesti und besuchen jede Station mit dem Namen
+  ‚Kessel‘, bevor sie Solo Orbiter in Altair erreichen. Der Wettbewerb läuft bis zum 15. Mai.
+
+
+  Am 4. Mai wird eine besondere Veranstaltung stattfinden. Der Buckyball Racing Club wird die Einzelheiten
+  rechtzeitig vorher bekannt geben.
+
+
+  Commander Stern Winter, Buckyball Racing Club'
+entities:
+- name: Buckyball Racing Club
+  type: faction
+  role: Organiser of the race
+- name: Commander Stern Winter
+  type: person
+  role: Representative of the Buckyball Racing Club
+- name: George Lucas
+  type: station
+  role: Starting station
+- name: Solo Orbiter
+  type: station
+  role: Finish station
+- name: Leesti
+  type: system
+  role: Starting system
+- name: Altair
+  type: system
+  role: Finish system
+arc_id: null
 ---
 
 

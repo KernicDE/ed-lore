@@ -4,24 +4,24 @@ title: Galactic News  Order Restored to Mehet
 slug: galactic_news_order_restored_to_mehet
 date: '3302-06-09'
 source: GitHub
-summary: Mehet Ltd announces the successful conclusion of its campaign to clear the
-  Mehet system of criminals and agitators, with hundreds of Pilots Federation commanders
-  responding to the appeal.
-player_impact: Collect rewards at Schwann Dock in Mehet if you contributed to the
-  bounty hunting initiative.
+summary: Mehet Ltd announces the successful conclusion of its campaign to eliminate agitators and criminals
+  in the Mehet system. Hundreds of Pilots Federation commanders responded, and rewards are now available
+  at Schwann Dock.
+player_impact: Pilots who contributed to the initiative could collect their rewards at Schwann Dock in
+  Mehet.
 persons: []
 groups:
 - Mehet Ltd
 - Pilots Federation
 locations:
 - Mehet
-- Schwann Dock
 topics:
 - crime
-- ship
-- war
+- bounty hunting
+- community goal
 technologies: []
-modern_impact: Anti-piracy operation protecting trade routes and civilian shipping.
+modern_impact: A routine example of 3302 anti-crime and bounty-hunting Community Goals that linked local
+  security operations to player participation and rewards.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -31,6 +31,42 @@ related_uuids:
 - b0d2d2cb-92b2-5150-8d45-459cf1c3017d
 - 91a4363a-ed82-5b38-ab60-d8981a6adc5b
 - c99011fc-1b5b-54c2-880e-5eadfbc7924e
+title_de: 'Galaktische Nachrichten: Ordnung in Mehet wiederhergestellt'
+summary_de: Mehet Ltd verkündet den erfolgreichen Abschluss ihrer Kampagne zur Beseitigung von Agitatoren
+  und Kriminellen im System Mehet. Hunderte Kommandanten der Pilotenföderation beteiligten sich, und die
+  Belohnungen können nun an der Schwann Dock abgeholt werden.
+player_impact_de: Piloten, die sich an der Initiative beteiligten, konnten ihre Belohnungen an der Schwann
+  Dock im System Mehet abholen.
+modern_impact_de: Ein beispielhaftes Anti-Kriminalitäts- und Kopfgeldjagd-Community-Goal des Jahres 3302,
+  das lokale Sicherheitsoperationen mit der Beteiligung der Spieler und entsprechenden Belohnungen verband.
+body_de: 'Mehet Ltd hat bekannt gegeben, dass ihre Kampagne zur Beseitigung von Agitatoren im System Mehet
+  erfolgreich war. Hunderte Piloten reagierten auf den Aufruf, stiegen in ihre Schiffe und beseitigten
+  die Kriminellen, die im System aktiv waren.
+
+
+  Nach dem Erfolg der Operation veröffentlichte Mehet Ltd eine kurze Erklärung gegenüber den Medien:
+
+
+  „Dank der tapferen Kommandanten der Pilotenföderation ist Mehet nun frei von den Übergriffen von Kriminellen
+  und Agitatoren. Im Namen der Bevölkerung von Mehet möchten wir unsere Dankbarkeit ausdrücken.“
+
+
+  Die Belohnungen für diejenigen, die sich an der Initiative beteiligten, können nun an der Schwann Dock
+  abgeholt werden.'
+entities:
+- name: Mehet Ltd
+  type: faction
+  role: Organised and announced the campaign to clear Mehet of agitators and criminals
+- name: Mehet
+  type: system
+  role: Star system targeted by the anti-crime campaign
+- name: Pilots Federation
+  type: faction
+  role: Organisation of the independent commanders who participated
+- name: Schwann Dock
+  type: station
+  role: Location where campaign rewards can be collected
+arc_id: null
 ---
 
 

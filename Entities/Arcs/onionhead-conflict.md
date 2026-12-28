@@ -4,36 +4,38 @@ name: Onionhead Conflict
 type: arc
 start_date: '3301-02-24'
 end_date: null
-article_count: 3
+article_count: 12
 key_entities:
 - President Halsey
 - Defence Force of Tanmark
 - Tanmark Posse
 - Farmers Union of Kappa Fornacis
 parent_arc: alliance-expansion
-description: The struggle over the cultivation, distribution, and legality of Lucan
-  Onionhead — a psychoactive plant native to Kappa Fornacis. The conflict pits Federal
-  authorities, who ban the drug, against frontier farmers and criminal organisations
-  who see it as a lucrative cash crop.
+description: The struggle over the cultivation, distribution, and legality of Lucan Onionhead — a psychoactive
+  plant native to Kappa Fornacis. The conflict pits Federal authorities, who ban the drug, against frontier
+  farmers and criminal organisations who see it as a lucrative cash crop.
 phases:
 - 'Phase 1: Tanmark Cultivation (3301-02-24)'
 - 'Phase 2: Tanmark Posse Crackdown (3301-03-03)'
-summary: The struggle over Lucan Onionhead cultivation and distribution, pitting Federal
-  drug enforcement against frontier farmers and criminal organizations.
+- Galactic News  Research Initiative Trumps Federal Campaign (3302-04-07)
+summary: The struggle over Lucan Onionhead cultivation and distribution, pitting Federal drug enforcement
+  against frontier farmers and criminal organizations.
 status: Ongoing
-outcome: Onionhead remains banned in Federation space but thrives in independent systems.
-  The conflict set precedents for Federal drug enforcement policies.
+outcome: Onionhead remains banned in Federation space but thrives in independent systems. A galactic research
+  initiative has superseded the Federal campaign, shifting emphasis from suppression toward study. The
+  conflict nevertheless established lasting precedents for Federal drug enforcement policies, while leaving
+  the substance’s wider distribution and legal status unchanged.
 significance: medium
-description_de: Der Konflikt um Anbau, Vertrieb und Legalität von Lucan-Onionhead –
-  einer psychoaktiven Pflanze, die auf Kappa Fornacis beheimatet ist. Der Konflikt
-  stellt die föderalen Behörden, die die Droge verbieten, gegen Grenzfarmer und
-  kriminelle Organisationen, die sie als lukrative Cashcrop betrachten.
-summary_de: Der Konflikt um Anbau und Vertrieb von Lucan-Onionhead, in dem die
-  föderale Drogenbekämpfung gegen Grenzfarmer und kriminelle Organisationen
-  antritt.
-outcome_de: Onionhead bleibt im föderalen Raum verboten, gedeiht aber in
-  unabhängigen Systemen. Der Konflikt schuf Präzedenzfälle für die föderale
-  Durchsetzung von Drogenpolitik.
+description_de: Der Konflikt um Anbau, Vertrieb und Legalität von Lucan-Onionhead – einer psychoaktiven
+  Pflanze, die auf Kappa Fornacis beheimatet ist. Der Konflikt stellt die föderalen Behörden, die die
+  Droge verbieten, gegen Grenzfarmer und kriminelle Organisationen, die sie als lukrative Cashcrop betrachten.
+summary_de: Der Konflikt um Anbau und Vertrieb von Lucan-Onionhead, in dem die föderale Drogenbekämpfung
+  gegen Grenzfarmer und kriminelle Organisationen antritt.
+outcome_de: Onionhead bleibt im Raum der Föderation verboten, gedieht jedoch in unabhängigen Systemen.
+  Eine galaktische Forschungsinitiative hat die föderale Kampagne abgelöst und das Gewicht von der Unterdrückung
+  auf die Erforschung verlagert. Der Konflikt schuf dennoch dauerhafte Präzedenzfälle für die Drogenbekämpfungspolitik
+  der Föderation, während sich die weitere Verbreitung und der Rechtsstatus der Substanz nicht änderten.
+
 ---
 
 

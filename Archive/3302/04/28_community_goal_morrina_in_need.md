@@ -4,12 +4,12 @@ title: Community Goal  Morrina in Need
 slug: community_goal_morrina_in_need
 date: '3302-04-28'
 source: GitHub
-summary: The Spinward Marches Alliance Concern launches an appeal for basic medicines,
-  water purifiers, and power generators to help the Morrina system recover from recent
-  criminal gang activity and civil unrest. Commanders Saool and Dennehy coordinate
-  the effort.
-player_impact: Pilots delivered basic medicines, water purifiers, and power generators
-  to Beaumont Dock in the Morrina system.
+summary: The Spinward Marches Alliance Concern launches an appeal for basic medicines, water purifiers,
+  and power generators to help the Morrina system recover from gang violence and civil unrest. Commander
+  Saool and Commander Dennehy coordinate the effort, which offers generous rewards to pilots delivering
+  supplies to Beaumont Dock.
+player_impact: Pilots could deliver basic medicines, water purifiers, and power generators to Beaumont
+  Dock in the Morrina system and receive generous rewards for doing so.
 persons:
 - Commander Saool
 - Commander Dennehy
@@ -17,15 +17,15 @@ groups:
 - Alliance
 - Spinward Marches Alliance Concern
 locations:
-- Morrina system
-- Beaumont Dock
+- Morrina
 topics:
-- crime
-- medicine
-- ship
 - trade
-- war
-modern_impact: Ship review and release information for the pilot community.
+- medicine
+- crime
+- community-goal
+modern_impact: The article documents an early Alliance relief effort following a conflict in Morrina and
+  illustrates how Community Goals supported both post-conflict reconstruction and independent pilot activity.
+  Its supplies and rewards are historical and no longer affect gameplay.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -35,6 +35,53 @@ related_uuids:
 - c1bb8505-258a-5bf5-93a5-f8c5de278630
 - 97d6dbd0-8054-57f7-b072-e6a7d62d43d9
 - d419b88a-de19-5028-b105-8b18ccccd9bd
+title_de: 'Community-Goal: Morrina in Not'
+summary_de: Die Spinward Marches Alliance Concern startet einen Aufruf für grundlegende Medikamente, Wasserreiniger
+  und Stromgeneratoren, um dem System Morrina nach der Kriminalität und den inneren Unruhen zu helfen.
+  Commander Saool und Commander Dennehy koordinieren die Aktion und versprechen Piloten großzügige Belohnungen
+  für die Lieferung der Güter zum Beaumont Dock.
+player_impact_de: Piloten konnten grundlegende Medikamente, Wasserreiniger und Stromgeneratoren zum Beaumont
+  Dock im System Morrina liefern und dafür großzügige Belohnungen erhalten.
+modern_impact_de: Der Artikel dokumentiert eine frühe humanitäre Hilfsaktion der Allianz nach den Kämpfen
+  in Morrina und zeigt, wie Community Goals sowohl dem Wiederaufbau als auch den Aktivitäten unabhängiger
+  Piloten dienten. Die damaligen Güterlieferungen und Belohnungen sind historisch und haben heute keine
+  Auswirkungen auf das Spiel.
+body_de: "Die Bewohner des Systems Morrina haben in jüngster Zeit erhebliche Entbehrungen erlitten, zunächst\
+  \ durch kriminelle Banden und anschließend infolge weitverbreiteter innerer Unruhen. Obwohl eine kürzlich\
+  \ durchgeführte Militäroperation erfolgreich war und die im System tätigen Agitatoren beseitigen konnte,\
+  \ ist ein Großteil Morrinas durch die Konflikte schwer in Mitleidenschaft gezogen worden. Viele Bürger\
+  \ leiden unter einem Mangel an Wasser und Strom. \n\nAls Reaktion darauf hat die Spinward Marches Alliance\
+  \ Concern einen Aufruf für lebenswichtige Vorräte gestartet, um die Schäden des langen Konflikts rückgängig\
+  \ zu machen. Die Organisation hat einen offenen Auftrag über grundlegende Medikamente, Wasserreiniger\
+  \ und Stromgeneratoren erteilt und versprochen, Piloten, die diese Güter zum Beaumont Dock liefern,\
+  \ großzügig zu belohnen. \n\nDie Sprecher der Organisation, Commander Saool und Commander Dennehy, veröffentlichten\
+  \ folgende Erklärung: \n\n„Im vergangenen Monat war das System Morrina von Konflikten erschüttert. Die\
+  \ galaktische Gemeinschaft ist zur Hilfe gekommen, um die kriminellen Elemente auszurotten, die das\
+  \ System verheert haben. Die Spinward Marches Alliance Concern hat nun begonnen, die planetare Infrastruktur\
+  \ zu reparieren und die Stromversorgung auf der Nachtseite des gezeitenfixierten Morrina 3 wiederherzustellen.\
+  \ Doch wir brauchen weitere Vorräte, um das System wieder auf die Beine zu bringen.“ \n\nDie Kampagne\
+  \ beginnt am 28. April 3302 und läuft eine Woche lang. Sollte das Endziel früher erreicht werden als\
+  \ geplant, endet die Kampagne sofort."
+entities:
+- name: Morrina
+  type: system
+  role: System affected by gang violence, civil unrest, and shortages of water and power
+- name: Spinward Marches Alliance Concern
+  type: faction
+  role: Organisation coordinating relief supplies and infrastructure repairs
+- name: Commander Saool
+  type: person
+  role: Organisation spokesperson
+- name: Commander Dennehy
+  type: person
+  role: Organisation spokesperson
+- name: Beaumont Dock
+  type: station
+  role: Delivery point for relief commodities
+- name: Morrina 3
+  type: system
+  role: Tidally locked planet undergoing infrastructure repairs and power restoration
+arc_id: null
 ---
 
 
