@@ -4,7 +4,7 @@ name: Imperial Succession Crisis
 type: arc
 start_date: '3301-03-12'
 end_date: null
-article_count: 65
+article_count: 83
 key_entities:
 - Chancellor Anders Blaine
 - Senator Denton Patreus
@@ -78,23 +78,42 @@ phases:
 - Aisling Duval Reviews her Security (3301-08-15)
 - Torval Offers Support to Patreus (3301-08-13)
 - What Sort of Man Can Kill an Emperor (3301-08-11)
+- Patreus Reacts Angrily to Crowd’s Taunts (3301-08-10)
+- Leaked Footage of Emperor’s Assassination (3301-08-09)
+- Millions Pay Respects (3301-08-08)
+- The Reign of Emperor Hengist Duval (3301-08-09)
+- Chancellor Blaine Issues Statement (3301-08-07)
+- Official Period of Mourning Begins (3301-08-06)
+- Gutamaya Shipyards Reinstates Restrictions (3301-08-06)
+- Emperor Hengist Duval Attacked During Wedding (3301-08-05)
+- Emperor Hengist Duval Dead (3301-08-05)
+- The Eve of the Wedding (3301-08-04)
+- Meet the Powers – Denton Patreus (3301-07-31)
+- Senator Patreus Supports Stability (3301-07-30)
+- Aisling Duval Questions Convenience of Emperor's Recovery (3301-07-29)
+- Is Arissa Lavigny Duval Next in Line (3301-07-28)
+- Meet the Powers – Arissa Lavigny Duval (3301-07-27)
+- Meet the Powers – Aisling Duval (3301-07-24)
+- Dignitaries Start Arriving on Capitol (3301-07-24)
+- Date Set for Imperial Wedding (3301-07-22)
+- The Emperor Speaks out for Unity (3301-07-18)
+- Long Live the Emperor! (3301-07-14)
 summary: The crisis surrounding Emperor Hengist Duval's failing health and the power vacuum it created
   among Imperial senators and Chancellor Blaine.
 status: Resolved
-outcome: Arissa Lavigny-Duval’s rule is formally established after her confirmation as Emperor by the
-  Senate, and the succession is stabilised, with Hadrian Duval identified as a potential heir. Elite rivalries
-  and Achenar tensions persist. Emperor’s Dawn has lost its shadow cells and Damon Clarke, but newly discovered
-  bases have prompted heightened security on Capitol. The Rochester scandal’s implications remain unclear,
-  and the failed assassination attempt on Denton Patreus continues to strain relations at court. Aisling
-  Duval’s courtship adds a new dynamic without threatening Arissa’s position.
+outcome: Emperor Hengist Duval was assassinated during his wedding, plunging the Empire into official
+  mourning and an acute succession crisis. Arissa Lavigny-Duval is considered a leading candidate, but
+  her accession is not established. Denton Patreus reacted angrily to crowd taunts, exposing court tensions;
+  leaked assassination footage and Chancellor Blaine’s statements have deepened scrutiny, while Aisling
+  Duval’s earlier questions about Hengist’s recovery add suspicion. Gutamaya shipyard restrictions reflect
+  heightened security.
 significance: medium
-outcome_de: Arissa Lavigny-Duvals Herrschaft ist nach ihrer formellen Bestätigung durch den Senat gefestigt,
-  und die Nachfolgefrage ist geklärt; Hadrian Duval gilt als möglicher Erbe. Rivalitäten zwischen den
-  Eliten und Spannungen in Achenar bestehen weiter. Emperor’s Dawn hat seine verborgenen Zellen und Damon
-  Clarke verloren, doch neu entdeckte Stützpunkte führten zu verschärften Sicherheitsmaßnahmen auf Capitol.
-  Die Auswirkungen des Rochester-Skandals sind weiterhin unklar, und der fehlgeschlagene Anschlag auf
-  Denton Patreus belastet das Hofleben. Aisling Duvals Werben um den Kaiser bringt eine neue Dynamik,
-  bedroht jedoch nicht Arissas Position.
+outcome_de: Kaiser Hengist Duval wurde während seiner Hochzeit ermordet, was das Imperium in offizielle
+  Trauer und eine akute Nachfolgekrise stürzte. Arissa Lavigny-Duval gilt als aussichtsreiche Kandidatin,
+  doch ihre Thronbesteigung ist nicht gesichert. Denton Patreus reagierte wütend auf Sprechchöre der Menge
+  und offenbarte damit Spannungen am Hof; geleakte Aufnahmen des Attentats und Erklärungen von Kanzler
+  Blaine verstärkten die Aufmerksamkeit, während Aisling Duvals frühere Zweifel an Hengists Genesung zusätzlichen
+  Verdacht nährten. Beschränkungen bei Gutamaya spiegeln verschärfte Sicherheitsmaßnahmen wider.
 
 ---
 

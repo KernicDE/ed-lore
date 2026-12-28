@@ -4,26 +4,25 @@ title: Children of Liberty call out Alliance Hypocrisy
 slug: children_of_liberty_call_out_alliance_hypocrisy
 date: '3301-08-07'
 source: GitHub
-summary: The group 'Children of Liberty' publicly criticized the Alliance for what
-  it called 'rampant hypocrisy,' claiming a huge gap exists between the Alliance's
-  professed ideals of liberty and the reality in many member systems. The group accused
-  the Alliance of tolerating despotism and tyranny within its borders and called on
-  Alliance supporters to back democratic factions over autocratic ones in affected
-  systems.
-player_impact: Pilots operating in Alliance space may encounter political tensions
-  between democratic and autocratic factions. Supporting democratic-aligned factions
-  aligns with the Children of Liberty's stated goals.
+summary: The group calling itself the Children of Liberty publicly accused the Alliance of rampant hypocrisy,
+  citing a huge gap between its ideals of liberty and self-determination and conditions in many member
+  systems. It criticised the Alliance for tolerating autocratic governments within its borders and urged
+  it and its supporters to back democratically aligned factions over autocratic ones.
+player_impact: Pilots can support democratically aligned factions over autocratic ones in affected Alliance
+  systems, contributing to the political reform the group demands.
 persons:
 - Virgil Kyle
 groups:
 - Alliance
 - Children of Liberty
-locations:
-- Alioth
+locations: []
 topics:
 - politics
-modern_impact: Political critique of Alliance governance highlighting tensions between
-  ideals and practice in member systems.
+- alliance
+- democracy
+modern_impact: The statement is an early example of criticism directed at contradictions between Alliance
+  ideals and its member systems' politics. It remains relevant background for understanding later debates
+  about Alliance governance and democratic reform.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -32,6 +31,47 @@ related_uuids:
 - 9a570699-1840-5d09-b9e3-bdcab0452b53
 - db3aa18a-17b5-5c0d-89d9-a455f88300f0
 - 148bcbc5-bd79-5fbf-ab67-4020c24a0ca8
+title_de: Children of Liberty rufen zur Kritik an der Heuchelei der Allianz auf
+summary_de: Die Gruppe namens Children of Liberty beschuldigte die Allianz öffentlich massiver Heuchelei
+  und verwies auf eine enorme Kluft zwischen ihren erklärten Idealen von Freiheit und Selbstbestimmung
+  und den Verhältnissen in vielen Mitgliedssystemen. Sie kritisierte die Allianz dafür, autokratische
+  Regierungsformen innerhalb ihrer Grenzen zu tolerieren, und forderte die Unterstützung demokratisch
+  orientierter Fraktionen.
+player_impact_de: Piloten können demokratisch orientierte Fraktionen gegenüber autokratischen in betroffenen
+  Systemen der Allianz unterstützen und damit zu der von der Gruppe geforderten politischen Reform beitragen.
+modern_impact_de: Die Erklärung ist ein frühes Beispiel für Kritik an den Widersprüchen zwischen den Idealen
+  der Allianz und der Politik ihrer Mitgliedssysteme. Sie bleibt relevant für das Verständnis späterer
+  Debatten über die Staatsführung der Allianz und demokratische Reformen.
+body_de: 'Eine Gruppe, die sich selbst „Children of Liberty“ nennt, hat eine öffentliche Erklärung zur
+  Allianz und zu dem abgegeben, was sie „massive Heuchelei“ nennt. Die Gruppe behauptet, zwischen den
+  erklärten Zielen und Werten der Allianz und der Realität in vielen ihrer Mitgliedssysteme bestehe eine
+  „enorme Kluft“.
+
+
+  „Für eine Organisation, die vorgibt, sich den Idealen von Freiheit und Selbstbestimmung zu verschreiben“,
+  heißt es in der Erklärung, „toleriert die Allianz innerhalb ihrer eigenen Grenzen sicherlich eine Menge
+  Despotismus und Tyrannei. Es wird höchste Zeit, dass die Allianz die massive Heuchelei angeht, diktatorischen
+  und anderen repressiven, undemokratischen Regierungsformen den Beitritt zu ihrem vermeintlichen Bollwerk
+  der Freiheit zu erlauben.“
+
+
+  Die Erklärung listete zahlreiche von der Allianz unterstützte Autokratien in verschiedenen Systemen
+  auf und rief die Allianz sowie ihre Unterstützer dazu auf, ernsthafte demokratische Reformen in diesen
+  Systemen zu fördern, indem sie demokratisch orientierte Fraktionen gegenüber autokratischen bevorzugen.
+
+
+  Commander Virgil Kyle'
+entities:
+- name: Children of Liberty
+  type: faction
+  role: Political group criticising the Alliance
+- name: Alliance
+  type: faction
+  role: Superpower accused of political hypocrisy
+- name: Virgil Kyle
+  type: person
+  role: Commander credited with reporting the statement
+arc_id: null
 ---
 
 

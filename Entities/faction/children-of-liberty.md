@@ -9,8 +9,12 @@ related_entities:
 - alliance
 - alioth
 - capitol
-bio: 'A political advocacy group active between 3301 and 3302, the Children of Liberty
-  criticised both Alliance and Imperial governance from a grassroots democratic perspective.'
+bio: A political advocacy group active between 3301 and 3302, the Children of Liberty criticised both
+  Alliance and Imperial governance from a grassroots democratic perspective.
+bio_de: Die Children of Liberty waren eine zwischen 3301 und 3302 aktive politische Interessenvertretung,
+  die sowohl die Regierungsführung der Allianz als auch die des Imperiums aus einer basisdemokratischen
+  Perspektive kritisierte.
+
 ---
 
 

@@ -14,11 +14,11 @@ description: A devastating infectious disease outbreak originating at Newton Doc
 summary: A deadly plague that threatened multiple systems and was ultimately cured by an unexpected source—Ceremonial
   Heike Tea.
 status: Resolved
-outcome: The Cerberus Plague remains contained after Ceremonial Heike Tea cured the pathogen and prevented
-  a galactic pandemic. The humanitarian campaign for Wilkes Orbital has concluded, while retrospective
-  reporting and commemoration, including remembrance of the victims, continue to reassess the crisis.
-  The heroes of Bast were saluted by the Buckyball Racing Club. A separate technical failure in the Warkushanui
-  system remains an unrelated new development.
+outcome: The Cerberus Plague remains contained after Ceremonial Heike Tea cured the pathogen and averted
+  a galactic pandemic. Pirates preying on medical supplies have been defeated in Bast, where the Buckyball
+  Racing Club saluted the heroes of Bast. The humanitarian campaign for Wilkes Orbital has ended, while
+  retrospective reporting, commemoration, and reassessment of the victims and crisis continue. A separate
+  technical failure in Warkushanui remains unrelated to the plague.
 phases:
 - 'Phase 1: Outbreak (3301-07-14)'
 - 'Phase 2: Spread (3301-07-20)'
@@ -29,12 +29,28 @@ phases:
 - Community Goal  Wilkes Orbital in Need (3302-03-17)
 - Technical Trouble in the Warkushanui System (3301-10-16)
 - Remembering the Victims of the Cerberus Plague (3301-10-06)
+- Pirates Defeated in Bast (3301-08-10)
+- Fight Against Cerberus Plague Gains Ground (3301-08-06)
+- Further Outbreaks of Cerberus Plague (3301-08-06)
+- Cerberus Plague Continues to Affect Starports (3301-08-06)
+- Pirates Targeting Medical Supply Ships (3301-08-05)
+- Fight Against Cerberus Plague Continues (3301-08-02)
+- Further Outbreaks of Cerberus Plague (3301-07-30)
+- Cerberus Plague Continues to Affect Starports (3301-07-30)
+- Cerberus Plague Breakthrough (3301-07-29)
+- Plague Fighters (3301-07-27)
+- Cerberus Plague Spreads to the Bastes, Maheou Ti and Ochoeng Systems (3301-07-23)
+- Cerberus Plague Outbreaks in the Bast, Una and Santjalan Systems (3301-07-23)
+- Cerberus Plague Shuts Down Station Services (3301-07-22)
+- Security Support Needed For Cerberus Plague Intervention (3301-07-16)
+- Reports of the Cerberus Plague beyond BD-02 4304 (3301-07-14)
+- Infection Running Rampant in BD 02 4304 (3301-06-30)
 article_count: 22
-outcome_de: Die Cerberus-Plage bleibt eingedämmt, nachdem Zeremonieller Heike-Tee das Pathogen geheilt
-  und eine galaktische Pandemie verhindert hat. Die humanitäre Kampagne für Wilkes Orbital ist abgeschlossen,
-  während Rückblickberichte und Gedenken, darunter das Erinnern an die Opfer, die Krise weiterhin bewerten.
-  Die Helden von Bast wurden vom Buckyball Racing Club geehrt. Ein separater technischer Ausfall im Warkushanui-System
-  stellt eine davon unabhängige neue Entwicklung dar.
+outcome_de: Die Zerenberus-Plage bleibt eingedämmt, nachdem Zeremonielles Heike-Tee den Erreger geheilt
+  und eine galaktische Pandemie verhindert hat. Die medizinische Vorräte bedrohenden Piraten wurden in
+  Bast besiegt, wo der Buckyball Racing Club die Helden von Bast ehrte. Die humanitäre Kampagne für Wilkes
+  Orbital ist beendet, während Rückschau, Gedenken und die Neubewertung der Opfer und der Krise andauern.
+  Ein separater technischer Ausfall in Warkushanui steht in keinem Zusammenhang mit der Plage.
 
 ---
 

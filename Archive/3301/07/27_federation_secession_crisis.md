@@ -4,15 +4,10 @@ title: Federation Secession Crisis
 slug: federation_secession_crisis
 date: '3301-07-27'
 source: GitHub
-summary: Debate rages in the Pegasi sector over Senator Arissa Lavigny-Duval's invitation
-  for Federation systems to become Imperial citizens. The governor of Wudjal, a Federation
-  system with more citizens than the entire Imperial population under Kumo Crew control,
-  condemned Hudson and Winters as 'spineless cowards and hypocrites' for failing to
-  respond to petitions for assistance. He recommended every Pegasi governor open an
-  Imperial embassy, stating 'at least Imperial citizenship means something' while
-  the Federation neglects its commitments.
-player_impact: Pilots operating in the Pegasi sector should expect political tension
-  as Federation systems consider accepting Imperial protection offers.
+summary: The governor of Wudjal sharply criticises Federal presidents Hudson and Winters for ignoring
+  pleas for help against Kumo Crew slavers. He urges every Pegasi governor to open an Imperial embassy
+  and declares that Wudjal will withhold tax payments to Sol until the Federation fulfils its obligations.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 - Zachary Hudson
@@ -23,15 +18,13 @@ groups:
 - Imperial Navy
 locations:
 - Wudjal
-- Sol
-- Pegasi Sector
 topics:
 - politics
 - slavery
-- war
+- secession
 arc_id: kumo-crew-rise
-modern_impact: Federation systems in Pegasi openly considering Imperial citizenship
-  reveals a severe crisis of confidence in Federal leadership.
+modern_impact: This shows how the Kumo Crew’s slave raids turned resentment towards Federal inaction into
+  an open secession crisis and boosted Imperial influence in the Pegasi sector.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -40,6 +33,53 @@ related_uuids:
 - c267b84b-57a2-5a63-8d0d-e2363834a969
 - 9e750763-9346-5d86-907c-9b475b25570b
 - d7919863-55c6-54c6-847a-3b0ca8e4ab06
+title_de: Krise der föderalen Sezession
+summary_de: Der Gouverneur von Wudjal kritisiert die föderalen Präsidenten Hudson und Winters scharf dafür,
+  dass sie Hilferufen angesichts der Sklavenjagden der Kumo Crew ignoriert haben. Er fordert sämtliche
+  Gouverneure im Pegasi-Sektor auf, eine imperiale Botschaft zu eröffnen, und erklärt, dass Wudjal keine
+  Zahlungen mehr nach Sol leisten wird, bis die Föderation ihre Verpflichtungen erfüllt.
+player_impact_de: Nicht ausdrücklich genannt
+modern_impact_de: Das zeigt, wie die Sklavenüberfälle der Kumo Crew den Unmut über das Untätigbleiben
+  der Föderation in eine offene Sezessionskrise verwandelten und den Einfluss des Imperiums im Pegasi-Sektor
+  stärkten.
+body_de: 'Die Debatte über die Einladung von Senatorin Lavigny-Duval, imperiale Staatsbürger zu werden,
+  wütet weiterhin in den lokalen Regierungen im gesamten Pegasi-Sektor. In einigen Systemen hat die Debatte
+  einen fieberhaften Höhepunkt erreicht.
+
+
+  „Unsere Hilfegesuche an die Föderation stoßen seit Monaten auf taube Ohren. Ich habe die verleumderischen
+  Beleidigungen gegen ‚imperiale Sklavenhändler‘ satt, während föderale Staatsbürger von der Kumo Crew
+  in die Sklaverei verschleppt werden. Hudson und Winters sind nichts weiter als rückgratlose Feiglinge
+  und Heuchler“, fauchte der wütende Gouverneur des Wudjal-Systems. „Das Wudjal-System ist die Heimat
+  von mehr föderalen Staatsbürgern als die gesamte imperiale Bevölkerung ausmacht, die von der Kumo Crew
+  besetzt wird. Bis die Föderation ihre Verpflichtungen uns gegenüber erfüllt, werden wir keinen einzigen
+  Credit nach Sol schicken. Ich empfehle jedem Gouverneur im Pegasi-Sektor, eine imperiale Botschaft zu
+  eröffnen. Imperiale Staatsbürgerschaft bedeutet wenigstens etwas.“
+
+
+  Commander Corrigendum'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperial senator whose invitation to become Imperial citizens sparked the debate
+- name: Hudson
+  type: person
+  role: Federal president criticised for failing to assist affected systems
+- name: Winters
+  type: person
+  role: Federal politician criticised for failing to assist affected systems
+- name: Federation
+  type: faction
+  role: Superpower accused of neglecting its commitments in Pegasi
+- name: Empire
+  type: faction
+  role: Superpower offering citizenship and diplomatic representation to Pegasi systems
+- name: Kumo Crew
+  type: faction
+  role: Pirate group forcibly enslaving Federation citizens
+- name: Wudjal
+  type: system
+  role: Federation system threatening to withhold payments to Sol
 ---
 
 

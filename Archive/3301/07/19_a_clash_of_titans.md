@@ -4,15 +4,13 @@ title: A Clash of Titans
 slug: a_clash_of_titans
 date: '3301-07-19'
 source: GitHub
-summary: Historian Sima Kalhana covers the first Federation-Achenar war (2323-2325).
-  Admiral Richard Morgan assembled a fleet at Beta Hydri to invade Achenar after it
-  refused to join the Federation. The Achenar defenders ambushed the Federal fleet
-  using pack-hunting formations against both the fleet and its fragile supply lines.
-  In 2325, the 'Great Battle of Liberation' saw every local ship pressed into service,
-  pushing the invaders back. Skirmishing continued for fifty years, during which Henson
-  Duval expanded into nearby systems, transforming Achenar from a single colony into
-  a pan-system empire.
-player_impact: None
+summary: Historian Sima Kalhana examines the 2323–2325 war between the Federation and Achenar, the first
+  large-scale interstellar conflict. Federal forces under Admiral Richard Morgan failed to establish a
+  foothold after Achenar ambushed the fleet and its fragile supply lines, while a mobilisation of civilian
+  and military ships expelled the invaders in the Great Battle of Liberation. Fifty years of subsequent
+  skirmishing coincided with Henson Duval’s expansion into neighbouring systems, transforming Achenar
+  from a single-system colony into a pan-system empire.
+player_impact: Not specifically mentioned
 persons:
 - Sima Kalhana
 - Richard Morgan
@@ -23,13 +21,11 @@ groups:
 locations:
 - Achenar
 - Beta Hydri
-- Sol
-- Capitol
 topics:
 - history
 - war
-modern_impact: The first Federation-Imperial war established the Empire as a permanent
-  galactic power and set the stage for centuries of superpower rivalry.
+modern_impact: The first Federation–Imperial war established the Empire as a permanent galactic power
+  and laid the foundations for centuries of rivalry between the superpowers.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -40,6 +36,80 @@ related_uuids:
 - e8386b9b-6418-583a-ac32-ea816fd08e8a
 - 8b3c0703-6e02-54c2-bece-95d8dbcb8c84
 - b1d1a750-565c-5b78-b645-eaa9906728f6
+title_de: Ein Kampf der Titanen
+summary_de: Die Historikerin Sima Kalhana behandelt den Krieg von 2323 bis 2325 zwischen der Föderation
+  und Achenar, den ersten groß angelegten interstellaren Konflikt. Die unter Admiral Richard Morgan stehenden
+  Föderationsstreitkräfte konnten keinen Stützpunkt errichten, nachdem Achenar die Flotte und ihre langen,
+  anfälligen Nachschublinie überfallen hatte; eine Mobilmachung ziviler und militärischer Schiffe vertrieb
+  die Invasoren in der Großen Befreiungsschlacht. Fünfzig Jahre weiterer Scharmützel gingen mit Henson
+  Duvals Expansion in benachbarte Systeme einher, wodurch sich Achenar von einer einzelnen Kolonie zu
+  einem pan-systemischen Imperium wandelte.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der erste Krieg zwischen Föderation und Imperium machte das Imperium zu einer dauerhaften
+  galaktischen Macht und legte den Grundstein für jahrhundertelange Rivalität zwischen den Supermächten.
+body_de: 'In diesem dritten Artikel der GalNet-Reihe über die entscheidenden Momente der Menschheitsgeschichte
+  erörtert die renommierte Historikerin Sima Kalhana den ersten Krieg zwischen der Föderation und dem,
+  was später zum Imperium werden sollte.
+
+
+  –
+
+
+  Obwohl es außerhalb des Sonnensystems bereits andere kleinere Vorfälle gegeben hatte, zeichnete sich
+  der Krieg zwischen der Föderation und Achenar – so hieß es damals – als erster groß angelegter interstellarer
+  Konflikt aus. Im Laufe der Jahre ist viel über die Gründe der Föderation für den Einmarsch in Achenar
+  spekuliert worden, insbesondere über die Behauptung, die Vernichtung der einheimischen intelligente
+  Spezies sei kaum mehr als ein dünner Vorwand gewesen. Zwar war die Weigerung von Achenar, der Föderation
+  beizutreten, zweifellos der Hauptgrund für die militärische Aktion, doch ist auch erwähnenswert, dass
+  der Schutz außerirdischer Kulturen und Lebensformen ein zentrales Grundprinzip der Gründung der Föderation
+  war.
+
+
+  Unter dem Kommando von Admiral Richard Morgan wurde eine Flotte bei Beta Hydri zusammengestellt und
+  begann gegen Ende des Jahres 2323 ihren Flug nach Achenar. Dieses Gebiet des Weltraums war zu jener
+  Zeit vergleichsweise unerforscht und dünn besiedelt, weshalb der Flotte die logistische Unterstützung
+  fehlte, die eine Mission dieses Ausmaßes erforderte.
+
+
+  Trotz einer langen und anfälligen Nachschublinie entschied sich Morgan, die Verteidiger in einer einzigen
+  großen Schlacht anzugreifen. Achenar wurde über den Plan informiert und legte den Invasoren einen Hinterhalt.
+  Dabei wandte man zunächst die berüchtigte Rudeljagdformation gegen die Föderationsflotte und danach
+  gegen deren Nachschublinie an.
+
+
+  Während des gesamten Jahres 2324 versuchte die Föderationsflotte weiterhin, im System einen Stützpunkt
+  zu errichten, jedoch mit wenig Erfolg. Die andauernde Abnutzung setzte den Invasoren zu, und im Jahr
+  2325 startete Achenar den Gegenschlag, der heute als „Große Befreiungsschlacht“ in Erinnerung ist. Jedes
+  örtliche Schiff, ob zivil oder militärisch, wurde für einen koordinierten Angriff auf sämtliche Teile
+  der Invasionsflotte eingesetzt.
+
+
+  Die Schlacht trieb die Föderationsflotte erfolgreich aus Achenar hinaus, und sie zog sich auf ihren
+  Stützpunkt bei Beta Hydri zurück. Durch die verbesserte Versorgung gestärkt, hielt die Föderationsflotte
+  ihre Position. Die Scharmützel zwischen den beiden Flotten dauerten weitere fünfzig Jahre an. In dieser
+  Zeit expandierte Henson Duval – im Bewusstsein der Notwendigkeit eines Puffergebiets rund um das Heimatsystem
+  – in die benachbarten Systeme. Dies läutete den Übergang von einer Ein-Sternsystem-Kolonie zu einem
+  pan-systemischen Imperium ein, und so entstand das Imperium, wie wir es heute kennen.'
+entities:
+- name: Sima Kalhana
+  type: person
+  role: Historian presenting the historical analysis
+- name: Federation
+  type: faction
+  role: Interstellar power that attempted to force Achenar to join
+- name: Achenar
+  type: system
+  role: Independent system that resisted Federal invasion
+- name: Richard Morgan
+  type: person
+  role: Admiral commanding the Federal invasion fleet
+- name: Beta Hydri
+  type: system
+  role: Assembly point and Federal base
+- name: Henson Duval
+  type: person
+  role: Leader whose expansion of Achenar into nearby systems helped create the Empire
+arc_id: null
 ---
 
 

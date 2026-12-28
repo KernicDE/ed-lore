@@ -4,14 +4,12 @@ title: Leaked Footage of Emperor’s Assassination
 slug: leaked_footage_of_emperors_assassination
 date: '3301-08-09'
 source: GitHub
-summary: Independent newsfeed Russell Networks in the Tulill system broadcast claimed
-  holographic footage of Emperor Hengist Duval’s assassination. Imperial networks
-  refused to show it and society was outraged. The unverified recording shows someone
-  resembling Brendan Paul Darius lunging from Senator Patreus’s entourage, stabbing
-  the Emperor repeatedly until taken down by guards. Others in Patreus’s entourage,
-  including Patreus himself, appeared genuinely shocked and attempted to stop the
-  attacker. Chancellor Anders Blaine condemned the broadcast.
-player_impact: None
+summary: The independent newsfeed Russell Networks in the Tulill system broadcast unverified holographic
+  footage allegedly showing Emperor Hengist Duval’s assassination. The recording depicts someone resembling
+  Brendan Paul Darius lunging from Senator Patreus’s entourage and repeatedly stabbing the Emperor before
+  guards bring him down. Imperial networks refused to air the footage, Chancellor Anders Blaine condemned
+  the broadcast, and Patreus’s entourage appeared genuinely shocked.
+player_impact: Not specifically mentioned
 persons:
 - Hengist Duval
 - Brendan Paul Darius
@@ -22,10 +20,11 @@ groups:
 locations:
 - Tulill
 topics:
+- assassination
 - scandal
 - succession
-modern_impact: Controversial broadcast of alleged assassination footage fuels debate
-  about the Emperor’s murder and Patreus’s involvement.
+modern_impact: The controversial broadcast became part of the disputed public record surrounding the Emperor’s
+  murder, sustaining questions about Darius, Patreus’s entourage, and Imperial succession politics.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -35,6 +34,57 @@ related_uuids:
 - 4aa8f9d6-81d7-5197-b8b4-7a3127e607b6
 - b8bb8126-dc7a-5d04-8acd-153c5c83d1de
 - afa832cd-a910-5a8c-9b14-37b1ae349975
+title_de: Geleakte Aufnahmen der Ermordung des Kaisers
+summary_de: Der unabhängige Nachrichtensender Russell Networks aus dem System Tulill strahlte unbestätigte
+  holografische Aufnahmen aus, die angeblich die Ermordung Kaiser Hengist Duvals zeigen. Die Aufnahme
+  zeigt eine Person, die Brendan Paul Darius ähnelt, wie sie aus dem Gefolge von Senator Patreus hervorstürmt
+  und den Kaiser wiederholt ersticht, bevor Wachen ihn überwältigen. Imperiale Sender verweigerten die
+  Ausstrahlung, Kanzler Anders Blaine verurteilte die Übertragung, und das Gefolge Patreus’ wirkte aufrichtig
+  schockiert.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die umstrittene Übertragung wurde Teil der umkämpften öffentlichen Darstellung der Ermordung
+  des Kaisers und hielt Fragen nach Darius, Patreus’ Gefolge und den Machtverhältnissen bei der imperialen
+  Thronfolge wach.
+body_de: 'Mit einem Schritt, der im gesamten Imperium Wellen des Abscheus auslöste, hat der unabhängige
+  Nachrichtensender Russell Networks, der im System Tulill ansässig ist, das ausgestrahlt, was angeblich
+  eine holografische Aufzeichnung der Ermordung Kaiser Hengist Duvals sein soll.
+
+
+  Imperiale Sender weigern sich, die Aufnahmen zu zeigen, und alle Schichten der imperialen Gesellschaft
+  sind über diese Beleidigung des Andenkens des Kaisers empört. Die Echtheit der Aufzeichnung wurde nicht
+  bestätigt, doch sie zeigt eindeutig eine Person, die wie Brendan Paul Darius aussieht, wie sie den Kaiser
+  angreift. Als der Kaiser am Gefolge von Senator Patreus vorbeikommt, wird gesehen, wie Darius aus der
+  Gruppe hervorstürmt. Daraufhin sticht er mit einer Klinge mehrmals auf den Kaiser ein und fügt ihm schwere
+  Gesichtsverletzungen zu, bis er von den nächststehenden Wachen überwältigt wird. Darin ist zu sehen,
+  dass sich andere Mitglieder von Patreus’ Gefolge, darunter Senator Patreus selbst, auf den Angreifer
+  zubewegen, um ihn offenbar aufzuhalten, und tatsächlich aufrichtig überrascht und schockiert wirken.
+
+
+  Kanzler Anders Blaine verurteilte die Übertragung in einer Erklärung und weigerte sich, sich zu ihrer
+  Echtheit zu äußern.'
+entities:
+- name: Russell Networks
+  type: faction
+  role: Independent newsfeed that broadcast the alleged assassination footage
+- name: Tulill
+  type: system
+  role: Base of Russell Networks
+- name: Hengist Duval
+  type: person
+  role: Emperor allegedly shown being assassinated
+- name: Brendan Paul Darius
+  type: person
+  role: Person resembling the attacker seen in the footage
+- name: Denton Patreus
+  type: person
+  role: Senator whose entourage included the alleged attacker; referred to as Patreus in the article
+- name: Anders Blaine
+  type: person
+  role: Chancellor who condemned the broadcast
+- name: Empire
+  type: faction
+  role: Imperial society and networks reacting to the broadcast
+arc_id: imperial-succession
 ---
 
 

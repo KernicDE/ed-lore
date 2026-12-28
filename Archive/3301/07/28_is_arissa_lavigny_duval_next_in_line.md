@@ -4,28 +4,23 @@ title: Is Arissa Lavigny Duval Next in Line
 slug: is_arissa_lavigny_duval_next_in_line
 date: '3301-07-28'
 source: GitHub
-summary: With the wedding of Florence Lavigny and Emperor Hengist Duval approaching,
-  Arissa Lavigny-Duval appears set to become heir apparent. During an Imperial Herald
-  political special, she expressed joy at the Emperor's recovery and stated she was
-  kept informed of his condition. When pressed about succession, she deflected with
-  regal dignity, stating debate about the Emperor's death would be rude and disrespectful.
-  She expressed hope for many years serving Emperor Hengist Duval. The live audience
-  booed the commentator and applauded her response.
-player_impact: None
+summary: With the wedding of Florence Lavigny and Emperor Hengist Duval approaching, Arissa Lavigny-Duval
+  appears certain to become heir apparent. During an Imperial Herald special she welcomed the Emperor's
+  recovery and rebuked a reporter for pressing questions about succession, earning applause from the audience.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 - Hengist Duval
 - Florence Lavigny
 groups:
 - Imperial Herald
-locations:
-- Capitol
-- Achenar
+locations: []
 topics:
 - succession
 - politics
-modern_impact: Arissa Lavigny-Duval's poised handling of succession questions strengthens
-  her image as a dignified heir apparent.
+- royal family
+modern_impact: This early moment in the imperial succession crisis shows how Arissa Lavigny-Duval publicly
+  positioned herself as a loyal, dignified potential heir before her later ascent to the Imperial throne.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -38,6 +33,50 @@ related_uuids:
 - fac79d14-4378-58ac-ac60-24bfc401a487
 - f2361796-acc5-5aa3-ad37-58d01d89aacf
 - 350a8432-3f6d-5638-adc6-a6e7e4c7d718
+title_de: Ist Arissa Lavigny Duval die Nächste in der Thronfolge?
+summary_de: Mit der bevorstehenden Hochzeit von Florence Lavigny und Kaiser Hengist Duval scheint Arissa
+  Lavigny-Duval sicher zur Thronerbin zu werden. In einer Sondersendung des Imperial Herald begrüßte sie
+  die Genesung des Kaisers und wies einen Reporter zurecht, der Nachfragen zur Thronfolge stellte, woraufhin
+  das Publikum ihr Beifall spendete.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Dieser frühe Moment in der kaiserlichen Thronfolgekrise zeigt, wie sich Arissa Lavigny-Duval
+  öffentlich als loyaler und würdevoller Thronfolgekandidat positionierte, bevor sie später selbst die
+  kaiserliche Krone übernahm.
+body_de: 'Da die Hochzeit ihrer Mutter mit dem Kaiser in gut einer Woche stattfinden soll, scheint es
+  nun sicher, dass Arissa Lavigny-Duval die Thronerbin werden wird. Als sie in einer Sondersendung des
+  Imperial Herald über die bevorstehende Hochzeit darauf angesprochen wurde, sagte sie:
+
+
+  „Wie alle imperialen Bürger bin ich überglücklich über die Genesung des Kaisers aus seinem Koma. Als
+  enges Familienmitglied wurde ich selbstverständlich über seinen Zustand informiert, und wir alle erwarteten,
+  dass er sich vollständig erholen würde.“
+
+
+  In einem Verstoß gegen die Etikette einer eigentlich leichten Unterhaltungssendung drängte der Reporter
+  auf eine direktere Antwort. Mit königlicher Würde antwortete Arissa Lavigny-Duval:
+
+
+  „Wir sind nur noch wenige Tage davon entfernt, dass der Kaiser wieder öffentlich auftritt. Zu versuchen,
+  darüber zu debattieren, was geschehen könnte, falls er in diesen Tagen sterben sollte, ist sowohl unhöflich
+  als auch respektlos gegenüber Unserem Kaiser. Ich freue mich auf viele Jahre im Dienst von Kaiser Hengist
+  Duval, in welcher Funktion er auch immer dies für angemessen hält.“
+
+
+  Das live zuschauende Online-Publikum buhte den Kommentator aus und spendete ihrer Antwort Beifall.'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Expected heir apparent and daughter of Florence Lavigny
+- name: Hengist Duval
+  type: person
+  role: Emperor of the Empire
+- name: Florence Lavigny
+  type: person
+  role: Mother of Arissa Lavigny-Duval and fiancée of Emperor Hengist Duval
+- name: Imperial Herald
+  type: faction
+  role: Imperial media outlet broadcasting the political special
+arc_id: imperial-succession
 ---
 
 

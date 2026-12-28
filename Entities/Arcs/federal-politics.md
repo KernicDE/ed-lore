@@ -4,7 +4,7 @@ name: Federal Politics
 type: arc
 start_date: '3301-03-16'
 end_date: null
-article_count: 81
+article_count: 84
 key_entities:
 - Zachary Hudson
 - Felicia Winters
@@ -36,29 +36,32 @@ phases:
 - Galactic News  Okinura Appeal Successful (3302-02-18)
 - Galactic News  Federation Begins Analysing Wreckage (3302-02-04)
 - Federal Times Reporter Named as Murder Suspect (3301-08-23)
+- Ex Governor Joel Xander Charged with Venality and Abuse of Office (3301-07-31)
+- Meet the Powers – Zachary Hudson (3301-07-30)
+- Meet the Powers – Felicia Winters (3301-07-29)
+- Governor Joel Xander Removed from Office and Arrested (3301-07-19)
 summary: The Federal political landscape from Halsey's presidency through Hudson's rise and his subsequent
   attempts to consolidate power beyond constitutional limits.
 status: Ongoing
 outcome: Zachary Hudson remains Federal President, opposed by Felicia Winters, with Isolde Rochester as
   Shadow Vice President. The disputed eight-year term limit stands; Winters rejects war with the Empire.
-  The Bulwark Project and fleet expansion dominate policy, despite criticism of presidential fleet upgrades.
-  Investigations into a Farragut’s loss and Starship One wreckage renew suspicions of Imperial involvement.
-  Hudson’s administration also faces scrutiny after a Federal Times reporter was named a murder suspect.
-  Jasmina Halsey’s campaign and the 3303 refugee-centre initiative succeeded.
+  The Bulwark Project and fleet expansion dominate policy, alongside scrutiny of presidential fleet upgrades,
+  a Farragut’s loss, Starship One wreckage and a Federal Times reporter named as a murder suspect. Hudson’s
+  administration is also linked to corruption concerns after ex-Governor Joel Xander’s removal, arrest
+  and charges of venality and abuse of office. Halsey’s campaign and the 3303 refugee initiative succeeded.
 significance: medium
 description_de: Die turbulente politische Landschaft der Föderation, geprägt von Präsidentschaftsnachfolge-Krisen,
   konstitutionellen Machtkämpfen und dem wandelnden Kräfteverhältnis zwischen Hudsons Republikanischer
   Partei und Winters' Liberaler Partei.
 summary_de: Die politische Landschaft der Föderation von Halseys Präsidentschaft über Hudsons Aufstieg
   bis zu seinen späteren Versuchen, die Macht über verfassungsrechtliche Grenzen hinaus zu konsolidieren.
-outcome_de: Zachary Hudson bleibt Präsident der Föderation, wird jedoch von Felicia Winters bekämpft,
-  während Isolde Rochester stellvertretende Schattenpräsidentin ist. Die umstrittene Amtszeitbegrenzung
-  von acht Jahren bleibt bestehen; Winters lehnt einen Krieg mit dem Imperium ab. Das Bulwark-Projekt
-  und die Flottenerweiterung bestimmen die Politik, obwohl die Modernisierung der Präsidentenflotte Kritik
-  auslöst. Ermittlungen zum Verlust einer Farragut und zur Auswertung des Wracks von Starship One nähren
-  erneut Verdacht gegen das Imperium. Nachdem ein Reporter des Federal Times als Mordverdächtiger genannt
-  wurde, steht Hudsons Regierung zudem unter Beobachtung. Jasmina Halseys Kampagne und die Initiativ für
-  Flüchtlingszentren von 3303 waren erfolgreich.
+outcome_de: Zachary Hudson bleibt Bundespräsident, wird von Felicia Winters bekämpft und hat Isolde Rochester
+  als Schatten-Vizepräsidentin. Die umstrittene Amtszeitbegrenzung von acht Jahren besteht; Winters lehnt
+  Krieg mit dem Imperium ab. Das Bulwark-Projekt und der Flottenausbau prägen die Politik, während die
+  Präsidentenflotte, der Verlust einer Farragut, Trümmer der Starship One und eine als Mordverdächtige
+  genannte Federal-Times-Reporterin Kritik auslösen. Auch der abgesetzte, verhaftete Ex-Gouverneur Joel
+  Xander, der wegen Käuflichkeit und Amtsmissbrauch angeklagt ist, belastet Hudsons Regierung. Halseys
+  Kampagne und die Flüchtlingsinitiative von 3303 gelangen.
 
 ---
 

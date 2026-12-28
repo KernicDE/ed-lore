@@ -4,18 +4,14 @@ title: Latest Powerplay Column
 slug: latest_powerplay_column
 date: '3301-07-09'
 source: GitHub
-summary: Weekly powerplay update covering all major powers. Arissa Lavigny-Duval continued
-  rapid expansion but lost Nunus and Varka due to overextension. Aisling Duval saw
-  strong support but failed to expand into Sounti. Zachary Hudson faced heavy enemy
-  activity but secured four systems. Felicia Winters secured Lambla and Carnoeck but
-  was countered near Imperial space. Zemina Torval lost three expansion attempts.
-  Denton Patreus fortified his space and secured four new systems. Edmund Mahon and
-  Li Yong-Rui both expanded successfully. Archon Delaine's growth was stopped by Imperial
-  counter-offensives in Cuchua and Matlehi. Pranav Antal's expansion into Ewah was
-  blocked.
-player_impact: Powerplay pilots should focus on fortification and expansion in their
-  pledged power's target systems. Each power faces different strategic challenges
-  this cycle.
+summary: Wöchentliches Powerplay-Update zu allen zehn Mächten. Arissa Lavigny-Duval expandierte trotz
+  Überdehnung weiter, verlor jedoch Nunus und Varka; Aisling Duval scheiterte erstmals bei einer Expansion,
+  diesmal in Sounti. Zachary Hudson, Felicia Winters, Denton Patreus, Edmund Mahon und Li Yong-Rui sicherten
+  neue Systeme, während Zemina Torval, Archon Delaine und Pranav Antal teils erhebliche Rückschläge hinnehmen
+  mussten.
+player_impact: Powerplay-Piloten konnten sich für eine Macht verpflichten und deren Befestigungs- oder
+  Expansionsziele unterstützen. Die Berichte zeigen insbesondere Bedarf an Verteidigung in Grenzsystemen
+  mit starker feindlicher Aktivität.
 persons:
 - Arissa Lavigny-Duval
 - Aisling Duval
@@ -35,9 +31,9 @@ locations:
 - Nunus
 - Varka
 - Sounti
-- Bonitou
 - Lambla
 - Carnoeck
+- Bonitou
 - Akkadia
 - 39 Tauri
 - Cuchua
@@ -46,8 +42,8 @@ locations:
 topics:
 - politics
 - war
-modern_impact: Snapshot of the galactic power balance, showing Imperial counter-offensives
-  against Kumo Crew and the ongoing competition between all ten powers.
+modern_impact: Das Update dokumentiert die frühe Machtbalance der Powerplay-Ära und die anfänglichen Erfolge
+  sowie Schwächen der zehn Mächte.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -61,6 +57,157 @@ related_uuids:
 - d7919863-55c6-54c6-847a-3b0ca8e4ab06
 - 16e19a12-9891-53fc-b098-58c5903c858b
 - 952d5b46-745c-57fb-bc9a-1458b6d1323a
+title_de: Neueste Powerplay-Kolumne
+summary_de: Wöchentliches Powerplay-Update zu allen zehn Mächten. Arissa Lavigny-Duval expandierte trotz
+  Überdehnung weiter, verlor jedoch Nunus und Varka; Aisling Duval scheiterte erstmals bei einer Expansion,
+  diesmal in Sounti. Zachary Hudson, Felicia Winters, Denton Patreus, Edmund Mahon und Li Yong-Rui sicherten
+  neue Systeme, während Zemina Torval, Archon Delaine und Pranav Antal teils erhebliche Rückschläge hinnehmen
+  mussten.
+player_impact_de: Powerplay-Piloten konnten sich für eine Macht verpflichten und deren Befestigungs- oder
+  Expansionsziele unterstützen. Die Berichte zeigen insbesondere Bedarf an Verteidigung in Grenzsystemen
+  mit starker feindlicher Aktivität.
+modern_impact_de: Das Update dokumentiert die frühe Machtbalance der Powerplay-Ära und die anfänglichen
+  Erfolge sowie Schwächen der zehn Mächte.
+body_de: 'Eine weitere Woche ist verstrichen, und die Mächtigen der Galaxis kämpfen weiterhin um Macht
+  und Einfluss. Wer ist aufgeblüht? Wer hatte zu kämpfen? Lesen Sie weiter, um es herauszufinden.
+
+
+  Arissa Lavigny-Duval setzte ihre rasche Expansion fort, obwohl ihre Streitkräfte dadurch dünn verteilt
+  waren, und verlor dabei die Systeme Nunus und Varka. Da es kaum tatsächliche feindliche Aktivitäten
+  gab, ist diese Überexpansion ein Problem für die zukünftigen Pläne der Senatorin.
+
+
+  Aisling Duval verzeichnet weiterhin ein enormes Maß an Unterstützung durch die Commanders und sehr wenig
+  feindliche Aktivitäten in ihrem Gebiet. Sie baut ihren Einfluss weiterhin in einem überwältigenden Tempo
+  aus. Allerdings wurde der Versuch ihrer Anhänger, sich nach Sounti auszudehnen, von föderalen Piloten
+  abgewehrt – der erste Misserfolg dieser Art bislang.
+
+
+  Zachary Hudson sieht sich weiterhin extrem hoher feindlicher Aktivität in den Systemen gegenüber, die
+  unter seiner Kontrolle stehen, wird diesen Angriffen jedoch durch starke Befestigung entgegengewirkt.
+  Hudson hat diese Woche versucht, vier weitere Systeme zu sichern, die sich innerhalb seines derzeitigen
+  Gebiets oder in unumstrittenem Raum befinden.
+
+
+  Felicia Winters hatte erneut Erfolg, da ihre verpflichteten Anhänger trotz massiver Einbrüche feindlicher
+  Flotten ihre Einflusssphäre erfolgreich sicherten. Auf der Expansionsfront fielen Winters’ Ergebnisse
+  gemischter aus: Lambla und Carnoeck wurden gesichert, doch Versuche, sich in Richtung imperialen Raums
+  auszudehnen, wurden entschieden abgewehrt.
+
+
+  Zemina Torval stößt weiterhin auf heftigen feindlichen Widerstand gegen ihre Expansion, insbesondere
+  in Gebieten an der Grenze zum Raum der Föderation. Infolgedessen sind drei ihrer Expansionsversuche
+  gescheitert. Dennoch hat sich Zemina Torvals Einfluss auf mehrere weitere Systeme ausgedehnt, und ihre
+  Grenzen sind gut befestigt.
+
+
+  Denton Patreus befindet sich nicht mehr in einer so prekären Lage wie vor zwei Zyklen, da es ihm gelungen
+  ist, das Großteil seines beanspruchten Raums zu sichern und zu befestigen. In seinem Gebiet kommt es
+  weiterhin zu erheblichen feindlichen Aktionen, hauptsächlich in Grenzsystemen. Infolgedessen sind mehrere
+  seiner Expansionsversuche gescheitert, obwohl es dem Senator gelungen ist, vier neue Systeme zu sichern.
+
+
+  Edmund Mahon hat diese Woche seine Machtbasis weiter gefestigt und ausgebaut. Obwohl Mahon in dem strategisch
+  günstig gelegenen Bonitou ein extrem hohes Maß feindlicher Aktivität feststellen musste, konnten fremde
+  Kräfte weder die Sicherheit seiner Systeme gefährden noch seine ehrgeizigen Expansionsversuche stoppen.
+
+
+  Li Yong-Rui von Sirius Gov baut seine Machtbasis in einem Gebiet des bewohnten Raums auf, das ebenso
+  gut oder besser ist als das von Edmund Mahon. Zwar haben Akkadia und 39 Tauri an der Grenze zur Föderation
+  hohe feindliche Aktivität erfahren, doch insgesamt verschiebt dieses Unternehmen seine Grenzen mit nur
+  wenig Schwierigkeiten nach außen.
+
+
+  Archon Delaine, der Anführer der Kumo Crew, war in diesem Zyklus Gegenstand einer imperialen Gegenoffensive.
+  Während die Versuche, seine Systeme zu untergraben, abgewehrt wurden, ist das Wachstum des Piratenkonglomerats
+  in dieser Woche zum Stillstand gekommen. Ein aggressiver Expansionsversuch nach Cuchua im Gebiet von
+  Patreus und ein weiterer nach Matlehi wurden beide entschieden abgewehrt.
+
+
+  Pranav Antal und sein Utopia besitzen weiterhin einen relativ bescheidenen politischen Einfluss. Angesichts
+  lediglich geringer feindlicher Aktionen expandieren sie langsam und festigen beständig die derzeitigen
+  Grenzen der Organisation. Die Ausnahme ist das föderale System Ewah, wo eine gezielte feindliche Reaktion
+  die utopischen Kräfte stoppte.
+
+
+  CMDR Cadoc'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperiale Senatorin und Powerplay-Macht
+- name: Aisling Duval
+  type: person
+  role: Imperiale Prinzessin und Powerplay-Macht
+- name: Zachary Hudson
+  type: person
+  role: Präsident der Föderation und Powerplay-Macht
+- name: Felicia Winters
+  type: person
+  role: Föderale Politikerin und Powerplay-Macht
+- name: Zemina Torval
+  type: person
+  role: Imperiale Senatorin und Powerplay-Macht
+- name: Denton Patreus
+  type: person
+  role: Imperiale Senator und Powerplay-Macht
+- name: Edmund Mahon
+  type: person
+  role: Premierminister der Allianz und Powerplay-Macht
+- name: Li Yong-Rui
+  type: person
+  role: Leiter von Sirius Gov und Powerplay-Macht
+- name: Archon Delaine
+  type: person
+  role: Anführer der Kumo Crew
+- name: Pranav Antal
+  type: person
+  role: Anführer von Utopia
+- name: CMDR Cadoc
+  type: person
+  role: Autor der Powerplay-Kolumne
+- name: Kumo Crew
+  type: faction
+  role: Piratenorganisation unter Archon Delaine
+- name: Sirius Gov
+  type: faction
+  role: Unternehmen unter Li Yong-Rui
+- name: Utopia
+  type: faction
+  role: Gesellschaft unter Pranav Antal
+- name: Nunus
+  type: system
+  role: Von Arissa Lavigny-Duval verlorenes System
+- name: Varka
+  type: system
+  role: Von Arissa Lavigny-Duval verlorenes System
+- name: Sounti
+  type: system
+  role: Gescheitertes Expansionsziel von Aisling Duval
+- name: Lambla
+  type: system
+  role: Von Felicia Winters gesichertes System
+- name: Carnoeck
+  type: system
+  role: Von Felicia Winters gesichertes System
+- name: Bonitou
+  type: system
+  role: Strategisch wichtiges System mit hoher feindlicher Aktivität
+- name: Akkadia
+  type: system
+  role: Grenzsystem mit hoher feindlicher Aktivität
+- name: 39 Tauri
+  type: system
+  role: Grenzsystem mit hoher feindlicher Aktivität
+- name: Cuchua
+  type: system
+  role: Gescheitertes Expansionsziel der Kumo Crew
+- name: Matlehi
+  type: system
+  role: Gescheitertes Expansionsziel der Kumo Crew
+- name: Ewah
+  type: system
+  role: Föderales System, in dem Utopias Expansion gestoppt wurde
+arc_id: null
 ---
 
 

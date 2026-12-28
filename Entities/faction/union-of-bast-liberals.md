@@ -11,10 +11,14 @@ related_entities:
 - heike
 - brunel-city-station
 - altair
-bio: The Union of Bast Liberals is a local faction in the Bast system that coordinated
-  the defence of medical supply ships during the Cerberus Plague crisis in 3301. It
-  placed bounties on pirates and organised pilot efforts to ensure antidote deliveries
-  reached affected systems.
+bio: The Union of Bast Liberals is a local faction in the Bast system that coordinated the defence of
+  medical supply ships during the Cerberus Plague crisis in 3301. It placed bounties on pirates and organised
+  pilot efforts to ensure antidote deliveries reached affected systems.
+bio_de: Die Union of Bast Liberals ist eine lokale Fraktion im Bast-System, die während der Cerberus-Seuche-Krise
+  im Jahr 3301 die Verteidigung von medizinischen Versorgungsschiffen koordinierte. Sie setzte Kopfgelder
+  auf Piraten aus und organisierte die Einsätze unabhängiger Piloten, um sicherzustellen, dass Antidotlieferungen
+  die betroffenen Systeme erreichten.
+
 ---
 
 # Union of Bast Liberals

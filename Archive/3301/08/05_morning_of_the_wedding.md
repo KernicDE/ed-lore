@@ -4,26 +4,25 @@ title: Morning of the Wedding
 slug: morning_of_the_wedding
 date: '3301-08-05'
 source: GitHub
-summary: On the morning of Emperor Hengist Duval's wedding to Florence Lavigny, well-wishers
-  lined the procession route throughout the night. Billions were expected to watch
-  the event live. Even Alliance citizens joined the celebrations. The Imperial Navy
-  and Naval Infantry provided security in dress whites. Sergeant Jenner, one of the
-  elite guards selected to escort the procession, called it the greatest honour of
-  her 30-year career.
-player_impact: None
+summary: On the morning of Emperor Hengist Duval's wedding to Florence Lavigny, well-wishers lined the
+  procession route throughout the night. Billions were expected to watch the event live. Even Alliance
+  citizens joined the celebrations. The Imperial Navy and Naval Infantry provided security in dress whites.
+  Sergeant Jenner, one of the elite guards selected to escort the procession, called it the greatest honour
+  of her 30-year career.
+player_impact: Not specifically mentioned
 persons:
 - Sergeant Jenner
 groups:
 - Alliance
 - Imperial Navy
 - Imperial Naval Infantry
-locations:
-- Capitol
-- Imperial Palace
+locations: []
 topics:
 - festival
-modern_impact: Final hours before the assassination of Emperor Hengist Duval at his
-  wedding ceremony.
+- imperial-ceremony
+- wedding
+- security
+modern_impact: Final hours before the assassination of Emperor Hengist Duval at his wedding ceremony.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -33,6 +32,54 @@ related_uuids:
 - a11f8077-fb84-5738-8f48-7987cb4b0500
 - e86d3225-ed06-59b9-b30f-b2c6a3f2dbae
 - 1813d631-33ed-5369-bbd2-74800ea6f185
+title_de: Hochzeitsmorgen
+summary_de: Am Morgen der Hochzeit von Kaiser Hengist Duval mit Florence Lavigny stehen gut gewillte Schaulustige
+  die ganze Nacht über entlang der Prozessionsroute. Milliarden Menschen sollen das Ereignis live verfolgen,
+  und selbst Bürger der Allianz schließen sich den Feierlichkeiten an. Die Kaiserliche Flotte und die
+  Marineinfanterie sorgen in prachtvollen weißen Uniformen für Sicherheit. Sergeant Jenner, eine der Elitewächterinnen
+  zur Begleitung der Prozession, nennt den Auftrag die größte Ehre ihrer 30-jährigen Laufbahn.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die letzten Stunden vor dem Attentat auf Kaiser Hengist Duval während seiner Hochzeitszeremonie.
+body_de: 'Obwohl die Zeremonie erst gegen Mittag beginnt, stehen gut gewillte Schaulustige die ganze Nacht
+  über entlang der Prozessionsroute, um sich einen guten Platz zu sichern. Das Wetter ist für diesen glückverheißenden
+  Tag klar und warm, und Milliarden Menschen sollen das Ereignis über syndizierte Unterhaltungskanäle
+  live verfolgen. Selbst die Menschen in der Allianz lassen sich von der Feststimmung anstecken und verzieren
+  ihre üblicherweise tristen „Moden“ mit glänzenden Accessoires.
+
+
+  Die Kaiserliche Flotte ist in großer Zahl vertreten. Die Marineinfanterie in ihren schönsten weißen
+  Galauniformen sorgt entlang der Route für Sicherheit und Schauwerte. Diesem Reporter gelang es, die
+  Strecke zusammen mit den Elitewächtern abzuschreiten, die zur Begleitung der Prozession ausgewählt wurden.
+  Als ihnen nach der Bedeutung dieser Aufgabe gefragt wurde, antwortete Sergeant Jenner:
+
+
+  „Nun, offensichtlich ist dies die größte Ehre unserer Laufbahn. Ich diene seit über 30 Jahren in der
+  Marineinfanterie, und das hier ist einfach unglaublich. Die meisten Soldaten werden zugeben, dass es
+  sie stolz macht, zu solchen Zeremonien eingesetzt zu werden, obwohl sie sich für den Kampfeinsatz gemeldet
+  haben.“'
+entities:
+- name: Hengist Duval
+  type: person
+  role: Emperor of the Empire whose wedding is imminent
+- name: Florence Lavigny
+  type: person
+  role: Bride of Emperor Hengist Duval
+- name: Jenner
+  type: person
+  role: Sergeant in the Naval Infantry and elite procession escort
+- name: Empire
+  type: faction
+  role: Superpower celebrating the Emperor's wedding
+- name: Alliance
+  type: faction
+  role: Superpower whose citizens are participating in the celebrations
+- name: Imperial Navy
+  type: faction
+  role: Military force providing a ceremonial presence and security
+- name: Naval Infantry
+  type: faction
+  role: Ceremonial security force along the procession route
+arc_id: null
 ---
 
 

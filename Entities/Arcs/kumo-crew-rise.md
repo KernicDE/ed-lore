@@ -4,7 +4,7 @@ name: Kumo Crew Rise
 type: arc
 start_date: '3301-06-05'
 end_date: null
-article_count: 33
+article_count: 34
 key_entities:
 - Archon Delaine
 - Kumo Crew
@@ -32,22 +32,34 @@ phases:
 - Imperial Inquisition and Emperor's Grace to Hold Meeting (3301-08-14)
 - Pegasi Pirate War (3301-08-12)
 - Rescued from the Kumo Crew (3301-08-13)
+- Smuggling on the Rise in Conflict Strewn Pegasi Sector (3301-07-31)
+- Pegasi Intervention Sparks Debate at Home (3301-07-30)
+- Operation Davy Jones - The Voices of Dissent (3301-07-29)
+- Federation Secession Crisis (3301-07-27)
+- The Code Leaves Archon Delaine's Crew (3301-07-24)
+- Operation Davy Jones - Frontline report (3301-07-24)
+- The Unfettering of the Pegasi Sector (3301-07-19)
+- Naval Academy Graduates join Operation Davy Jones in the Pegasi Sector (3301-07-11)
+- United Imperial Offensive into Pegasi Sector (3301-07-08)
+- Peace and Prosperity through Production (3301-07-03)
+- Terror in the Pegasi Sector (3301-06-24)
+- The Science of a Safer Society (3301-06-23)
 summary: Archon Delaine's transformation of the Kumo Crew from a loose pirate confederation into an organised
   political and military force controlling the Pegasi Sector.
 summary_de: Archon Delaines Transformation der Kumo Crew von einer lockeren Piratenvereinigung zu einer
   organisierten politischen und militärischen Kraft, die den Pegasi-Sektor kontrolliert.
 status: Ongoing
-outcome: The Kumo Crew remains a secure regional power in the Pegasi Sector, operating starports and fielding
-  forces capable of anti-xeno operations and expansion. Following the Pegasi Pirate War and the successful
-  Operation Uranus, it has targeted the Imperial princesses Aisling and Lavigny Duval, while Operation
-  Davy Jones raises further concerns. Diplomatic efforts continue over the sector. Stolen garrison supplies
-  in criminal hands underscore persistent illicit military trade.
-outcome_de: Die Kumo Crew bleibt eine sichere regionale Macht im Pegasi-Sektor, betreibt Starports und
-  verfügt über Streitkräfte für Anti-Xeno-Operationen und Expansion. Nach dem Pegasi-Piratenkrieg und
-  der erfolgreichen Operation Uranus nimmt sie die imperialen Prinzessinnen Aisling und Lavigny Duval
-  ins Visier, während Operation Davy Jones weitere Sorgen auslöst. Diplomatische Bemühungen um den Sektor
-  dauern an. Gestohlene Garnisonsvorräte in kriminellen Händen verdeutlichen den fortbestehenden illegalen
-  Militärhandel.
+outcome: The Kumo Crew remains a secure regional power in the Pegasi Sector, controlling starports and
+  maintaining forces for expansion and anti-xeno operations. Archon Delaine has lost The Code’s support.
+  The group has targeted princesses Aisling and Lavigny Duval, while Operation Davy Jones and illicit
+  military trade continue to concern imperial authorities. Diplomatic efforts persist amid contested Federation,
+  Imperial and pirate interests.
+outcome_de: Die Kumo Crew bleibt eine gesicherte regionale Macht im Pegasi-Sektor, kontrolliert Raumhäfen
+  und verfügt über Streitkräfte für Expansion und Operationen gegen Xenos. Archon Delaine hat die Unterstützung
+  von „The Code“ verloren. Die Gruppierung hat die Prinzessinnen Aisling und Lavigny Duval ins Visier
+  genommen, während Operation Davy Jones und unzulässiger Militärhandel die imperialen Behörden weiterhin
+  beunruhigen. Trotz umkämpfter Interessen von Föderation, Imperium und Piraten dauern die diplomatischen
+  Bemühungen an.
 significance: medium
 
 ---

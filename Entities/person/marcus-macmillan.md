@@ -5,10 +5,14 @@ type: person
 first_seen_date: '3301-07-24'
 last_seen_date: '3301-08-03'
 mention_count: 8
-bio: 'Marcus Macmillan is a President in Elite Dangerous lore, active from 3301-07-24
-  to 3301-08-03. Affiliated with Imperial Senate. Notable activities include: Political
-  commentator Marcus Macmillan profiles Princess Aisling Duval.; Political commentator
-  Marcus Macmillan profiles Senator Arissa Lavigny-Duval.'
+bio: 'Marcus Macmillan is a President in Elite Dangerous lore, active from 3301-07-24 to 3301-08-03. Affiliated
+  with Imperial Senate. Notable activities include: Political commentator Marcus Macmillan profiles Princess
+  Aisling Duval.; Political commentator Marcus Macmillan profiles Senator Arissa Lavigny-Duval.'
+bio_de: 'Marcus Macmillan ist ein Präsident im Hintergrund von Elite Dangerous und war vom 24.07.3301
+  bis zum 03.08.3301 aktiv. Zugehörig zum Imperialen Senat. Zu seinen nennenswerten Aktivitäten gehören:
+  Der politische Kommentator Marcus Macmillan porträtiert Prinzessin Aisling Duval.; Der politische Kommentator
+  Marcus Macmillan porträtiert Senatorin Arissa Lavigny-Duval.'
+
 ---
 
 

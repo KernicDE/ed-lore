@@ -11,11 +11,16 @@ related_entities:
 - core-dynamics
 - interstellar-press
 - jameson-memorial-review
-bio: 'Gutamaya Shipyards is a organization active in Elite Dangerous lore from 3301-08-06
-  to 3301-12-06. Frequently associated with Imperial Navy. Key activities include:
-  Gutamaya Shipyards has reinstated default rank-related restrictions on the Imperial
-  Clipper and Imperial Courier following the Emperor''s assassinat...; Gutamaya Shipyards
-  unveiled the Imperial Eagle, a successor to the Eagle Mk II.'
+bio: 'Gutamaya Shipyards is a organization active in Elite Dangerous lore from 3301-08-06 to 3301-12-06.
+  Frequently associated with Imperial Navy. Key activities include: Gutamaya Shipyards has reinstated
+  default rank-related restrictions on the Imperial Clipper and Imperial Courier following the Emperor''s
+  assassinat...; Gutamaya Shipyards unveiled the Imperial Eagle, a successor to the Eagle Mk II.'
+bio_de: 'Gutamaya Shipyards ist eine Organisation, die in der Lore von Elite Dangerous vom 06.08.3301
+  bis zum 06.12.3301 aktiv war. Sie wird häufig mit der Imperial Navy in Verbindung gebracht. Zu den wichtigsten
+  Aktivitäten gehören: Gutamaya Shipyards hat nach dem Attentat auf die Kaiserin die standardmäßigen,
+  rangbezogenen Beschränkungen für die Imperial Clipper und die Imperial Courier wieder eingeführt; Gutamaya
+  Shipyards präsentierte die Imperial Eagle, eine Nachfolgerin der Eagle Mk II.'
+
 ---
 
 

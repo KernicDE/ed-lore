@@ -4,14 +4,13 @@ title: Emperor's Grace Blocks People's Princess in Rishair
 slug: emperors_grace_blocks_peoples_princess_in_rishair
 date: '3301-07-05'
 source: GitHub
-summary: Aisling Duval's anti-slavery activists were expelled from Rishair after Admiral
-  Brennus of Emperor's Grace intervened. When diplomatic mediation failed, Brennus
-  contacted Senator Patreus, who established Rishair and surrounding systems as a
-  military preparation site under Operation BBH, legally suspending protest rights.
-  The action highlights tensions between Aisling's reform movement and traditional
-  Imperial power structures.
-player_impact: Pilots should expect heightened security and restricted protest rights
-  in Rishair and surrounding systems under military preparation status.
+summary: Aisling Duval's anti-slavery activists were expelled from Rishair after Admiral Brennus of Emperor's
+  Grace intervened. When diplomatic mediation failed, Brennus contacted Senator Patreus, who established
+  Rishair and surrounding systems as a military preparation site under Operation BBH, legally suspending
+  protest rights. The action highlights tensions between Aisling's reform movement and traditional Imperial
+  power structures.
+player_impact: Pilots should expect heightened security and restricted protest rights in Rishair and surrounding
+  systems under military preparation status.
 persons:
 - Denton Patreus
 - Aisling Duval
@@ -24,13 +23,12 @@ groups:
 - Imperial Navy
 locations:
 - Rishair
-- Chona
 topics:
 - diplomacy
 - slavery
 - politics
-modern_impact: Direct confrontation between Emperor's Grace and Aisling Duval's reform
-  movement demonstrates the limits of anti-slavery activism within the Empire.
+modern_impact: Direct confrontation between Emperor's Grace and Aisling Duval's reform movement demonstrates
+  the limits of anti-slavery activism within the Empire.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -43,6 +41,72 @@ related_uuids:
 - 1144032f-ba15-554f-ae2c-40a0e4be4ae8
 - b6d177c5-999b-5f92-9276-4ab97cb388eb
 - 4d13f85d-d14e-58df-a03e-2c68ee8c632a
+title_de: Emperor’s Grace blockiert „The People’s Princess“ in Rishair
+summary_de: Aisling Duvals Sklaverei-Gegner wurden aus Rishair vertrieben, nachdem Admiral Brennus von
+  Emperor’s Grace eingeschritten war. Als diplomatische Vermittlungsversuche scheiterten, kontaktierte
+  Brennus Senator Patreus, der Rishair und umliegende Systeme im Rahmen von Operation BBH zu einem militärischen
+  Vorbereitungsgebiet erklärte und damit das Protestrecht rechtlich aussetzte. Der Vorgang verdeutlicht
+  die Spannungen zwischen Aislings Reformbewegung und den traditionellen Machtstrukturen des Imperiums.
+player_impact_de: Unabhängige Piloten sollten in Rishair und den umliegenden Systemen mit verschärfter
+  Sicherheit und eingeschränktem Protestrecht im Rahmen des Status als militärisches Vorbereitungsgebiet
+  rechnen.
+modern_impact_de: Die direkte Konfrontation zwischen Emperor’s Grace und Aisling Duvals Reformbewegung
+  zeigt die Grenzen antislaverischer Aktivisten im Imperium auf.
+body_de: 'Letzte Woche war Rishair Schauplatz politischer Unruhen, als Aktivisten unter der Flagge von
+  „The People’s Princess“, Aisling Duval, einrückten, um den langjährigen imperialen Sklavenhandel von
+  Rishair zu stören. Diese Aktivisten konnten in zahlreichen imperialen Systemen sehr gefeierte und medienwirksam
+  ausgeschlachtete erfolgreiche Proteste verbuchen. Doch diese fanatischen, abtrünnigen Elemente, die
+  im Namen der People’s Princess agieren, wurden heute schonungslos daran erinnert, nicht in das korrekt
+  funktionierende imperiale Verfahren einzugreifen, nachdem die Vermittlungsversuche der Vertreter von
+  Admiral Brennus gescheitert waren.
+
+
+  Rishair ist derzeit das Hauptquartier von Admiral Brennus, dem Anführer von Emperor’s Grace und einem
+  einflussreichen Offizier der Imperial Navy. Obwohl Brennus sich nur selten in rein politische Angelegenheiten
+  einmischt, konnte er nicht tatenlos zusehen, wie die Politik den Handel in seinen wichtigen Systemen
+  behinderte. Nach gescheiterten Versuchen, die Angelegenheit diplomatisch zu lösen, wurde Brennus laut
+  einer anonymen Quelle aus dem Stab von Emperor’s Grace Folgendes sagen gehört: „Ich habe keine Geduld
+  für so etwas. Nehmt Kontakt mit Senator Patreus auf, der irgendwie die Fähigkeit besitzt, mit diesem
+  Unsinn umzugehen!“
+
+
+  Unmittelbar darauf wurde das System Rishair unter den Schutz von Senator Denton Patreus gestellt, als
+  Zeichen der Unterstützung für Admiral Brennus und Emperor’s Grace durch etwas, das bei Brennus’ Beratern
+  als Operation BBH bekannt geworden ist. Senator Patreus erklärte sich bereit, im Namen Brennus’ und
+  von Emperor’s Grace einzugreifen und Rishair sowie die umliegenden Systeme zu einem militärischen Vorbereitungsgebiet
+  zu erklären, wodurch sämtliche Protestrechte innerhalb der militarisierten Zone rechtlich ausgesetzt
+  werden.
+
+
+  Obwohl es zahlreiche Beschwerden von den vertriebenen Aktivisten gibt, gab es weder von Prinzessin Aisling
+  Duval noch von ihrem Stab einen Kommentar. Einige meinen, dies sei angesichts ihrer öffentlich bekannten
+  Beziehung zu Patreus nicht überraschend.
+
+
+  Raf von Thorn
+
+
+  Emperors Grace.'
+entities:
+- name: Aisling Duval
+  type: person
+  role: Imperial princess whose anti-slavery activists sought to disrupt the slave trade
+- name: Brennus
+  type: person
+  role: Admiral and leader of Emperor's Grace based in Rishair
+- name: Denton Patreus
+  type: person
+  role: Imperial senator who placed Rishair and surrounding systems under military protection
+- name: Emperor's Grace
+  type: faction
+  role: Imperial faction led by Admiral Brennus
+- name: Rishair
+  type: system
+  role: Headquarters of Admiral Brennus and site of the protest
+- name: Operation BBH
+  type: technology
+  role: Name given by Brennus's advisors to Patreus's military intervention
+arc_id: null
 ---
 
 

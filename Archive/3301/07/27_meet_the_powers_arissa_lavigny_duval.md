@@ -4,14 +4,12 @@ title: Meet the Powers – Arissa Lavigny Duval
 slug: meet_the_powers_arissa_lavigny_duval
 date: '3301-07-27'
 source: GitHub
-summary: Political commentator Marcus Macmillan profiles Senator Arissa Lavigny-Duval.
-  Daughter of the late Prince Aristide de Lavigny, she is technically a princess but
-  prefers to represent herself through achievements. She rivals Aisling Duval in popularity,
-  tackling hard issues head-on with a primary platform of honour and anti-corruption.
-  She is a familiar face in the Imperial court and her views often reflect the Emperor's.
-  The planned wedding between Emperor Hengist Duval and her mother Florence Lavigny
-  will secure her position as next in line.
-player_impact: None
+summary: Political commentator Marcus Macmillan profiles Senator Arissa Lavigny-Duval. The daughter of
+  the late Prince Aristide de Lavigny is a princess by birth but prefers to be defined by her achievements.
+  A rival to Aisling Duval in popularity, she campaigns against corruption under the banner of honour,
+  while her mother Florence Lavigny's planned marriage to Emperor Hengist Duval would secure her position
+  as next in line.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 - Aristide de Lavigny
@@ -21,14 +19,14 @@ persons:
 - Marcus Macmillan
 groups:
 - Imperial Senate
-locations:
-- Capitol
-- Achenar
+locations: []
 topics:
 - politics
 - succession
-modern_impact: Profile establishes Arissa Lavigny-Duval as a leading Imperial succession
-  candidate combining royal bloodline with a strong anti-corruption platform.
+- imperium
+modern_impact: This profile establishes Arissa Lavigny-Duval's combination of royal lineage, political
+  popularity and an anti-corruption platform, providing background for her later rise to the Imperial
+  throne.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -46,6 +44,57 @@ related_uuids:
 - 9c49827f-2623-5877-b5c6-d93509d0a595
 - fac79d14-4378-58ac-ac60-24bfc401a487
 - 350a8432-3f6d-5638-adc6-a6e7e4c7d718
+title_de: Die Mächtigen vorgestellt – Arissa Lavigny Duval
+summary_de: Der politische Kommentator Marcus Macmillan stellt Senatorin Arissa Lavigny-Duval vor. Die
+  Tochter des verstorbenen Prinzen Aristide de Lavigny ist zwar durch Geburt Prinzessin, lässt sich aber
+  lieber durch ihre Leistungen definieren. Popularitätsmäßig ist sie Aisling Duval ebenbürtig, tritt entschlossen
+  für Ehre und gegen Korruption ein, und die geplante Hochzeit ihrer Mutter Florence Lavigny mit Kaiser
+  Hengist Duval würde ihre Stellung als nächste Thronfolgerin absichern.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Dieses Porträt etabliert Arissa Lavigny-Duvals Verbindung aus königlicher Abstammung,
+  politischer Beliebtheit und einem Antikorruptionsprogramm und liefert damit Hintergrund für ihren späteren
+  Aufstieg zur Kaiserin des Imperiums.
+body_de: 'Im Rahmen dieser GalNet-Exklusivserie schreibt der politische Kommentator Marcus Macmillan seine
+  Meinung über einige der einflussreichen Persönlichkeiten des Jahres 3301. In diesem zweiten Artikel
+  widmet er sich einer der am meisten respektierten Frauen der imperialen Politik: Senatorin Arissa Lavigny-Duval.
+
+
+  Arissa Lavigny-Duvals Erfolg als Senatorin überstrahlt häufig die Tatsache, dass sie als Tochter des
+  verstorbenen Prinzen Aristide de Lavigny auch durch Geburt Prinzessin ist. Dass sie sich lieber mit
+  ihren Leistungen als bloß mit ihrer Abstammung darstellt, sagt viel über ihren Charakter aus. In der
+  imperialen Politik ist die richtige Abstammung natürlich ebenfalls ein Vorteil, und sie ist klug genug,
+  ihn zu nutzen, wenn es nötig ist.
+
+
+  An Beliebtheit ist sie mit Prinzessin Aisling Duval ebenbürtig, unter anderem weil sie bereit ist, sich
+  schwierigen Themen direkt zu stellen. Ihr wichtigstes politisches Programm ist das der Ehre, und einen
+  Großteil ihrer Aufmerksamkeit widmet sie dem Kampf gegen Korruption. Am kaiserlichen Hof ist sie ein
+  vertrautes Gesicht, und ihre Ansichten spiegeln häufig die des Kaisers wider. Die geplante Hochzeit
+  zwischen Kaiser Hengist Duval und ihrer Mutter Florence Lavigny wird ihre Stellung als nächste in der
+  Thronfolge absichern, falls dem Kaiser etwas zustoßen sollte.'
+entities:
+- name: Marcus Macmillan
+  type: person
+  role: Political commentator profiling Arissa Lavigny-Duval
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperial senator and potential successor to the Emperor
+- name: Aristide de Lavigny
+  type: person
+  role: Late Imperial prince and Arissa's father
+- name: Aisling Duval
+  type: person
+  role: Imperial princess and political rival in popularity
+- name: Hengist Duval
+  type: person
+  role: Emperor of the Empire
+- name: Florence Lavigny
+  type: person
+  role: Arissa's mother and planned bride of the Emperor
+- name: Empire
+  type: faction
+  role: Imperial superpower in which Arissa serves as senator
+arc_id: imperial-succession
 ---
 
 

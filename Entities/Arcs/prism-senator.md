@@ -22,18 +22,19 @@ phases:
 - Galactic News  Kahina Loren Stripped of her Rank (3302-10-14)
 - Galactic News  Kahina Loren Implicated in Patreus Assassination Attempt (3302-09-19)
 - Galactic News  Salomé – Pride or Prejudice (3302-08-19)
+- Prism Senator Missing (3301-07-21)
 summary: Senator Kahina Tijani Loren's Federation tour, her cryptic statements, and subsequent disappearance—events
   that presaged her transformation into the revolutionary figure known as Salomé.
 status: Resolved
-outcome: Senator Kahina Loren, who disappeared and later resurfaced as Commander Salomé, has been stripped
-  of her rank and title after her arrest for the attempted assassination of Admiral Patreus. Her trial
-  is under way. Patreus has separately denounced the London Treaty, intensifying the political tension
-  surrounding Loren’s downfall.
+outcome: Senator Kahina Loren, missing and later reappearing as Commander Salomé, has been stripped of
+  her rank and title following her arrest for attempting to assassinate Admiral Patreus. Her trial is
+  ongoing. Separately, Patreus has denounced the London Treaty, heightening the political tensions surrounding
+  Loren’s fall.
 significance: medium
 outcome_de: Senatorin Kahina Loren, die verschwand und später als Commander Salomé wieder auftauchte,
-  wurde nach ihrer Verhaftung wegen des Mordversuchs an Admiral Patreus ihres Ranges und Titels beraubt.
-  Ihr Prozess ist im Gange. Patreus hat derweil den Londoner Vertrag öffentlich verurteilt und damit die
-  politischen Spannungen im Umfeld von Loren zusätzlich verschärft.
+  wurde nach ihrer Verhaftung wegen des versuchten Attentats auf Admiral Patreus ihres Ranges und Titels
+  enthoben. Ihr Prozess läuft. Patreus hat sich separat gegen den Londoner Vertrag ausgesprochen, was
+  die politischen Spannungen im Zusammenhang mit Lorenos Sturz verschärft.
 
 ---
 

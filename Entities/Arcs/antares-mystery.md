@@ -4,7 +4,7 @@ name: Antares Mystery
 type: arc
 start_date: '3301-05-27'
 end_date: null
-article_count: 19
+article_count: 18
 key_entities:
 - Sirius Corporation
 - Sima Kalhana
@@ -30,20 +30,21 @@ phases:
 - Core Dynamics has Links to VP's Death (3301-09-01)
 - Agent Susan Monroe Part of VP's Protection Detail (3301-08-29)
 - Antares Incident Links to VP's Death (3301-08-28)
+- Five Killed in Shuttle Accident (3301-08-04)
+- Remembering the Antares Incident (3301-08-02)
 summary: The disappearance of the Highliner Antares during its maiden voyage in 3251, a mystery that spawned
   conspiracy theories and multiple false claims of wreckage discovery.
 status: Unresolved
-outcome: Sirius Corporation confirmed and analysed Antares wreckage but denies responsibility; the disaster
-  remains unresolved. Evidence linked the incident to Vice President Hudson’s death, implicated Core Dynamics
-  and protection agent Susan Monroe, and prompted investigations demanded by Winters and confirmed by
-  Hudson. A July 3302 memorial honours the victims, safety features were improved, and „Game of Shadows“
-  remains tied to the mystery.
+outcome: The Antares disaster remains unresolved. Sirius Corporation analysed the wreckage but denies
+  responsibility, while evidence implicating Core Dynamics and protection agent Susan Monroe linked the
+  incident to Vice President Hudson’s death. Investigations were confirmed, safety features improved,
+  and a memorial honours the victims. The „Game of Shadows“ connection persists.
 significance: medium
-outcome_de: Sirius Corporation bestätigte und analysierte Trümmer der Antares, bestritt jedoch jede Verantwortung;
-  die Katastrophe bleibt unaufgeklärt. Hinweise verbanden den Vorfall mit dem Tod des Vizepräsidenten
-  Hudson, belasteten Core Dynamics und die Schutzagentin Susan Monroe und führten zu Ermittlungen, die
-  Winters forderte und Hudson bestätigte. Ein Denkmal von Juli 3302 ehrt die Opfer, die Sicherheitstechnik
-  wurde verbessert, und „Game of Shadows“ bleibt mit dem Rätsel verknüpft.
+outcome_de: Die Antares-Katastrophe ist weiterhin ungeklärt. Die Sirius Corporation untersuchte das Wrack,
+  bestreitet jedoch die Verantwortung. Indizien belasten Core Dynamics und Schutzagentin Susan Monroe
+  und verbinden den Vorfall mit dem Tod von Vizepräsident Hudson. Untersuchungen wurden bestätigt, Sicherheitsvorkehrungen
+  verbessert und eine Gedenkstätte erinnert an die Opfer. Die Verbindung zu „Game of Shadows“ besteht
+  weiter.
 
 ---
 

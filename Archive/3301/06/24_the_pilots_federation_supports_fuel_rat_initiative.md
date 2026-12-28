@@ -4,13 +4,12 @@ title: The Pilots Federation Supports Fuel Rat Initiative
 slug: the_pilots_federation_supports_fuel_rat_initiative
 date: '3301-06-24'
 source: GitHub
-summary: The Pilots Federation backs the Fuel Rats, a group of independent pilots
-  who patrol the fringes of civilisation to rescue traders and explorers who have
-  run out of fuel. An estimated 63% of all deep space losses are attributed to fuel
-  exhaustion. Commander Murishani of the Fuel Rats issued public guidance on what
-  to do during a fuel shortage.
-player_impact: Pilots can contact the Fuel Rats for emergency fuel assistance in deep
-  space. The Pilots Federation maintains a list of active Fuel Rat members.
+summary: The Pilots Federation backs the Fuel Rats, a group of independent pilots who patrol the fringes
+  of civilisation to rescue traders and explorers who have run out of fuel. An estimated 63% of all deep
+  space losses are attributed to fuel exhaustion. Commander Murishani of the Fuel Rats issued public guidance
+  on what to do during a fuel shortage.
+player_impact: Pilots can contact the Fuel Rats for emergency fuel assistance in deep space. The Pilots
+  Federation maintains a list of active Fuel Rat members.
 persons:
 - Commander Murishani
 groups:
@@ -19,12 +18,12 @@ groups:
 locations: []
 topics:
 - exploration
-- piracy
-- ship
-- trade
+- rescue
+- fuel
+- pilots federation
 technologies: []
-modern_impact: Formal recognition of the Fuel Rats by the Pilots Federation established
-  them as a legitimate player-driven rescue service.
+modern_impact: Formal recognition of the Fuel Rats by the Pilots Federation established them as a legitimate
+  player-driven rescue service.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -39,6 +38,60 @@ related_uuids:
 - 0d798d5a-ae0c-5a99-9a72-a060772f4fcd
 - fedf5e1d-20a4-5558-a391-033b32aae950
 - b53ef110-e391-5d3e-9228-a6c6e28b50eb
+title_de: Die Pilotenföderation unterstützt die Initiative der Fuel Rats
+summary_de: Die Pilotenföderation unterstützt die Fuel Rats, eine Gruppe unabhängiger Piloten, die die
+  Außenbereiche der Zivilisation patrouillieren und Händler sowie Entdecker retten, denen der Treibstoff
+  ausgegangen ist. Schätzungsweise 63 Prozent aller Verluste im tiefen Raum werden auf Treibstoffmangel
+  zurückgeführt. Commander Murishani von den Fuel Rats gab öffentliche Empfehlungen dazu heraus, wie man
+  sich bei Treibstoffknappheit verhalten sollte.
+player_impact_de: Piloten können die Fuel Rats im tiefen Raum um Notfall-Treibstoffhilfe kontaktieren.
+  Die Pilotenföderation führt eine Liste aktiver Mitglieder der Fuel Rats.
+modern_impact_de: Die offizielle Anerkennung der Fuel Rats durch die Pilotenföderation etablierte sie
+  als legitimen, von den Spielern getragenen Rettungsdienst.
+body_de: 'Jedes Jahr gelten Tausende von Piloten im Schwarzen als vermisst.
+
+
+  Einige werden von Piraten aufgehalten. Andere fallen den Gefahren des Alls zum Opfer. Allerdings werden
+  schätzungsweise 63 Prozent aller Verluste im tiefen Raum auf Piloten zurückgeführt, denen der Treibstoff
+  schlicht in Gebieten ausgeht, in denen nur selten andere unterwegs sind.
+
+
+  Nun hofft eine neue Initiative, die von der Pilotenföderation unterstützt wird, diese Zahlen zu verändern.
+  Eine Gruppe unabhängiger Piloten, die sich selbst Fuel Rats nennt, hat begonnen, die äußeren Ränder
+  der Zivilisation zu patrouillieren. Ihre Mission? Händlern und Entdeckern Beistand zu leisten, bevor
+  ihre Lebenserhaltung ausfällt.
+
+
+  Commander Murishani von den Fuel Rats veröffentlichte die folgende öffentliche Mitteilung dazu, wie
+  man sich bei Treibstoffknappheit verhalten sollte:
+
+
+  1) Keine Panik. Panik kostet Treibstoff und Luft. Und beides wird Ihnen knapp!
+
+
+  2) Bleiben Sie bei Ihrem Schiff. Verlassen Sie den Supercruise. Stellen Sie den Schub auf 0. Deaktivieren
+  Sie nicht unbedingt benötigte Module.
+
+
+  3) Rufen Sie sofort die Fuel Rats um Hilfe. Die Zeit ist kostbar.
+
+
+  4) Verringern Sie Ihre Aktivität und den Nahrungsverbrauch. Sparen Sie Sauerstoff. Warten Sie auf Hilfe.
+
+
+  Eine vollständige Liste der aktiven Mitglieder der Fuel Rats ist bei der Pilotenföderation auf Anfrage
+  erhältlich.'
+entities:
+- name: Pilots Federation
+  type: faction
+  role: Backs the Fuel Rats initiative and maintains a list of active members
+- name: Fuel Rats
+  type: faction
+  role: Independent pilot group providing emergency rescue assistance
+- name: Murishani
+  type: person
+  role: Commander of the Fuel Rats who issued public safety guidance
+arc_id: null
 ---
 
 

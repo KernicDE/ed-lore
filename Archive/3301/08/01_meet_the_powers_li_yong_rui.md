@@ -4,13 +4,11 @@ title: Meet the Powers – Li Yong Rui
 slug: meet_the_powers_li_yong_rui
 date: '3301-08-01'
 source: GitHub
-summary: Political commentator Marcus Macmillan profiles Sirius Gov CEO Li Yong-Rui.
-  The Li dynasty's involvement with the Sirius Corporation traces back nearly 800
-  years. Li Yong-Rui earned doctorates in physics, politics, and economics by age
-  25, joined Sirius straight from college, and became Vice President of Forecasting
-  at 35. He now leads Sirius Corporation's Sirius Gov division, demonstrating proven
-  business acumen and insight into effective governance.
-player_impact: None
+summary: Political commentator Marcus Macmillan profiles Sirius Gov CEO Li Yong-Rui. The Li dynasty's
+  involvement with Sirius Corporation dates back to its founding almost 800 years ago. Li Yong-Rui earned
+  doctorates in physics, politics and economics by age 25, rose to Vice President of Forecasting by 35,
+  and was chosen to lead the Sirius Gov division.
+player_impact: Not specifically mentioned
 persons:
 - Li Yong-Rui
 - Marcus Macmillan
@@ -18,13 +16,13 @@ persons:
 groups:
 - Sirius Corporation
 - Sirius Gov
-locations:
-- Sirius
+locations: []
 topics:
-- corporate expansion
+- corporate governance
 - trade
-modern_impact: Profile of a major power leader shaping corporate governance and trade
-  in the galaxy.
+- power politics
+modern_impact: Profile of a major power leader whose background helps explain Sirius Gov’s approach to
+  corporate governance and its role in galactic politics.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -35,6 +33,52 @@ related_uuids:
 - 42255e4f-788f-5ba1-b12d-b1209e5ee2ba
 - c311da30-8564-5eb6-9f68-ef15394b87b6
 - 4a6785b4-2814-5bdd-aede-fcc93b522b79
+title_de: Die Mächtigen kennenlernen – Li Yong Rui
+summary_de: Der Politikkommentator Marcus Macmillan porträtiert Li Yong-Rui, den CEO von Sirius Gov. Die
+  Verbindung der Li-Dynastie zur Sirius Corporation reicht fast 800 Jahre bis zur Gründung des Unternehmens
+  zurück. Li Yong-Rui erwarb bereits mit 25 Jahren Doktortitel in Physik, Politik und Wirtschaft, wurde
+  mit 35 Jahren Vizepräsident der Prognoseabteilung und übernahm schließlich die Leitung der Sparte Sirius
+  Gov.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Das Porträt stellt einen wichtigen Mächtigen vor und erklärt den Hintergrund von Sirius
+  Govs Herangehensweise an Unternehmensführung und Regierungsführung sowie seine Bedeutung für die galaktische
+  Politik.
+body_de: 'Sirius-Gov-CEO Li Yong-Rui ist der Gegenstand dieses siebten Artikels des Politikkommentators
+  Marcus Macmillan über die wichtigsten Persönlichkeiten des Jahres 3301.
+
+
+  In ihrem historischen Artikel dieser Woche schrieb Sima Kalhana über die Gründung der Sirius Corporation.
+  Die Verbindung der Li-Dynastie mit der Sirius Corporation lässt sich fast 800 Jahre bis zur Gründung
+  des Unternehmens zurückverfolgen.
+
+
+  Bis zum Alter von 25 Jahren hatte Yong-Rui Doktortitel in Physik, Politik und Wirtschaft erworben. Sirius
+  stellte ihn direkt nach seinem Hochschulabschluss ein. Anschließend stieg er rasch in den höheren Ebenen
+  des Unternehmens auf, und im zarten Alter von 35 Jahren wurde Yong-Rui zum Vizepräsidenten der Prognoseabteilung
+  ernannt.
+
+
+  Er kann eine nachgewiesene Erfolgsbilanz in der Wirtschaft vorweisen, hat aber auch ein erhebliches
+  Verständnis für die weniger eindeutig fassbaren Bereiche bewiesen und insbesondere dafür, wie eine effektive
+  Regierung geführt wird. Mit diesen Fähigkeiten galt er als idealer Kandidat für die neue Sparte Sirius
+  Gov der Sirius Corporation.'
+entities:
+- name: Li Yong-Rui
+  type: person
+  role: CEO of Sirius Gov and subject of the profile
+- name: Sirius Gov
+  type: faction
+  role: Division of Sirius Corporation led by Li Yong-Rui
+- name: Sirius Corporation
+  type: faction
+  role: Corporation employing Li Yong-Rui and his family dynasty
+- name: Marcus Macmillan
+  type: person
+  role: Political commentator and author of the profile
+- name: Sima Kalhana
+  type: person
+  role: Author of a historical article about Sirius Corporation’s founding
+arc_id: null
 ---
 
 

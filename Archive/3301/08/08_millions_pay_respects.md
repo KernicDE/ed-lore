@@ -4,27 +4,26 @@ title: Millions Pay Respects
 slug: millions_pay_respects
 date: '3301-08-08'
 source: GitHub
-summary: Millions of senators, patrons, clients, citizens and slaves from across the
-  Empire are journeying to the Hall of Martyrs on Capitol to pay respects to Emperor
-  Hengist Duval. The queue stretches several miles with waiting times measured in
-  days. Palace officials announced viewings will continue around the clock until funeral
-  preparations begin. The Imperial Naval Infantry stations along the line provide
-  welfare support, while local residents offer food and drink. Those unable to travel
-  have created memorials in their own cities and colonies.
-player_impact: Pilots visiting Capitol should expect extreme crowds, long queues,
-  and heightened security around the Imperial Palace and Hall of Martyrs during the
-  mourning period.
+summary: Millions of mourners from across the Empire are travelling to the Hall of Martyrs on Capitol
+  to pay their respects to the late Emperor Hengist Duval. The viewing queue stretches for miles with
+  waits measured in days, while volunteers, the Imperial Naval Infantry and local residents support those
+  waiting. Memorials are also being held in cities, starports and colonies for those unable to make the
+  journey.
+player_impact: Pilots travelling to Capitol or the Achenar system should expect severe overcrowding, long
+  delays and a city operating beyond its normal capacity around the Imperial Palace and Hall of Martyrs.
 groups:
 - Imperial Naval Infantry
 locations:
 - Achenar
 - Capitol
-- Imperial Palace
 - Hall of Martyrs
+- Imperial Palace
 topics:
 - succession
-modern_impact: Massive public mourning demonstrating the deep affection Imperial citizens
-  held for Emperor Hengist Duval.
+- mourning
+- imperium
+modern_impact: The response illustrates the extraordinary public devotion to Hengist Duval and forms part
+  of the background to the Imperial succession crisis that followed his assassination.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -33,6 +32,49 @@ related_uuids:
 - 086e05e2-d614-5bf4-ba98-a1a0de0b1b06
 - a4320140-14b8-5703-93f8-eac831529ed7
 - ebe82c55-f297-59e6-86e9-44e8551b0ec8
+title_de: Millionen erweisen ihren Respekt
+summary_de: Millionen Trauernder aus dem gesamten Imperium reisen zur Halle der Märtyrer auf Capitol,
+  um dem verstorbenen Kaiser Hengist Duval ihre letzte Ehre zu erweisen. Die Warteschlange für die Aufbahrung
+  ist mehrere Meilen lang und die Wartezeiten betragen inzwischen Tage; Freiwillige, die Imperial Naval
+  Infantry und Anwohner unterstützen die Wartenden. Zudem werden in Städten, Sternenhäfen und Kolonien
+  Gedenkstätten für jene geschaffen, die nicht anreisen können.
+player_impact_de: Piloten mit Ziel Capitol oder im Achenar-System sollten mit extremem Gedränge, langen
+  Verzögerungen und einer über ihre normale Kapazität hinaus beanspruchten Stadt rund um den Kaiserpalast
+  und die Halle der Märtyrer rechnen.
+modern_impact_de: Die Reaktion verdeutlicht die außergewöhnliche öffentliche Verbundenheit mit Hengist
+  Duval und bildet einen Teil des Hintergrunds zur imperialen Thronfolgekrise nach seiner Ermordung.
+body_de: 'Millionen von Senatoren, Patrons, Klienten, Bürgern und Sklaven aus dem gesamten Imperium machen
+  sich auf den Weg zur Halle der Märtyrer auf Capitol im Achenar-System, um dem verstorbenen Kaiser ihre
+  letzte Ehre zu erweisen. Die Schlange zur Ansicht des Leichnams des Kaisers erstreckt sich bereits mehrere
+  Meilen vom Kaiserpalast, und die Wartezeit wird inzwischen in Tagen gemessen. Selbstverständlich verfügen
+  Senatoren, Patrons und Klienten jeweils über eigene Eingänge.
+
+
+  Beamte des Palastes haben angekündigt, dass die Ansichten rund um die Uhr weitergehen werden, bis am
+  Vorabend der Beerdigung die letzten Vorbereitungen für die Beisetzung beginnen. Freiwillige aus dem
+  Palastpersonal werden den Trauernden beistehen und dafür sorgen, dass die Schlange weitergeht.
+
+
+  Auch die Imperial Naval Infantry wird entlang der ständig länger werdenden Schlange stationiert werden
+  – nicht aus Sicherheitsgründen, sondern um das Wohlergehen der Wartenden zu gewährleisten. Die Bevölkerung
+  der Stadt ist während der Hochzeitsfeierlichkeiten über die normale Kapazität hinaus angewachsen, und
+  der Zustrom der Trauernden treibt die Stadt an die Belastungsgrenze. Zusätzlich zum militärischen Einsatz
+  stellen Anwohner den Menschen in der Schlange Speisen und Getränke zur Verfügung.
+
+
+  Diejenigen, die die Reise nach Capitol nicht antreten können, haben in ihren eigenen Städten, Sternenhäfen
+  und Kolonien Gedenkstätten errichtet und versammeln sich dort, um ihre letzte Ehre zu erweisen.'
+entities:
+- name: Hengist Duval
+  type: person
+  role: Deceased Emperor being mourned
+- name: Imperial Naval Infantry
+  type: faction
+  role: Military personnel supporting the welfare of mourners
+- name: Achenar
+  type: system
+  role: Location of Capitol and the Hall of Martyrs
+arc_id: imperial-succession
 ---
 
 

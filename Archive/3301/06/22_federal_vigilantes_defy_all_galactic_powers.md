@@ -4,15 +4,12 @@ title: Federal Vigilantes Defy All Galactic Powers
 slug: federal_vigilantes_defy_all_galactic_powers
 date: '3301-06-22'
 source: GitHub
-summary: Adle's Armada, a long-standing Federal-leaning vigilante group, declared
-  itself a sovereign power independent of all galactic powers. Post Commander Tyllerius
-  Adle originally pulled his force from a classified inter-factional combat force
-  in 3200, rebranding as Adle's Armada. The group recruits only the finest combat
-  pilots with clean consciences and has historically defended the defenceless. They
-  will now operate as their own power primarily in Ngaliba, Mbukuravi, and Kremainn,
-  creating their own governance system. Congress offered no comment at time of press.
-player_impact: Combat pilots with clean records may be recruited by Adle's Armada
-  to operate in Ngaliba, Mbukuravi, and Kremainn as an independent vigilante force.
+summary: Adle's Armada, a long-standing Federal-leaning vigilante group, declared itself a sovereign power
+  independent of all galactic superpowers. Post Commander Tyllerius Adle originally separated his force
+  from a classified inter-factional combat organisation in 3200, and the group now intends to establish
+  its own governance while operating mainly in Ngaliba, Mbukuravi, and Kremainn.
+player_impact: Highly skilled combat pilots with clean consciences may be recruited by Adle's Armada,
+  which will operate primarily in Ngaliba, Mbukuravi, and Kremainn as an independent vigilante force.
 persons:
 - Tyllerius Adle III
 - Tyllerius Adle III
@@ -26,8 +23,10 @@ locations:
 topics:
 - politics
 - independence
-modern_impact: Adle's Armada's declaration of sovereignty establishes a new independent
-  power born from Federal military roots, rejecting all superpower allegiances.
+- vigilantism
+modern_impact: The declaration illustrates the origins and self-governing ambitions of Adle's Armada,
+  an independent power with Federal military roots that later remained relevant to conflicts and power
+  politics in the Bubble.
 legacy_weight: 3
 significance: medium
 technologies: []
@@ -38,6 +37,60 @@ related_uuids:
 - cc1264c1-17e7-5557-a315-700f04a2f4d9
 - 0044ac89-dd97-5198-9eeb-55ddd5202574
 - 8983bd0b-577d-5ebe-8409-84849417ce65
+title_de: Föderale Selbstjustizleute trotzen allen galaktischen Mächten
+summary_de: Adle's Armada, eine seit Langem der Föderation zugeneigte Selbstjustizgruppe, erklärte sich
+  zu einer souveränen Macht, die unabhängig von allen galaktischen Mächten ist. Post Commander Tyllerius
+  Adle hatte seine Einheit ursprünglich im Jahr 3200 von einer geheimen interfraktionellen Kampforganisation
+  getrennt. Nun will die Gruppe ihre eigene Staatsführung aufbauen und hauptsächlich in Ngaliba, Mbukuravi
+  und Kremainn tätig sein.
+player_impact_de: Hervorragende Kampfpiloten mit einem einwandfreien Gewissen könnten von Adle's Armada
+  rekrutiert werden, die als unabhängige Selbstjustizmacht vor allem in Ngaliba, Mbukuravi und Kremainn
+  operieren wird.
+modern_impact_de: Die Unabhängigkeitserklärung begründet die Entstehung einer neuen unabhängigen Macht
+  mit föderalen militärischen Wurzeln, die jede Zugehörigkeit zu einer der Supermächte ablehnt.
+body_de: 'Eine seit Langem der Föderation zugeneigte Selbstjustizgruppe hat heute angekündigt, sich selbst
+  als eigene souveräne Macht zu erklären und damit allen großen galaktischen Mächten zu trotzen. Mitglieder
+  der Gruppe bezeichnen diesen Schritt als einen Kampf zwischen „Politikern, Sklavenhändlern und Kriegsherren“.
+
+
+  Stattdessen wird die Armada daran arbeiten, ihre eigene Form der Staatsführung zu schaffen, die auf
+  ihren eigenen besonderen Rechtsregeln beruht. Die Armada wird ihren Hauptsitz im System Ngaliba behalten,
+  in dem sie seit 2900 als föderale Abordnung einer geheimen interfraktionellen Kampfeinheit ansässig
+  ist. Post Commander Tyllerius Adle zog seine Einheit im Jahr 3200 aus der geheimnisvollen Organisation
+  ab und benannte sie dabei in „Adle''s Armada“ um.
+
+
+  Im Jahr 3301 gibt sich die Armada noch immer geheimnisvoll und nimmt nur die besten und gewissenhaftesten
+  Kampfpiloten in ihre Reihen auf.
+
+
+  Die Gruppe ist dafür bekannt, in Zeiten der Not aufzutauchen und Wehrlose gegen Mächte zu verteidigen,
+  die im Galaxy Böses im Schilde führen. Adle''s Armada wird fortan als eigene Macht im Universum handeln,
+  wobei Mitglieder der Gruppe vor allem in den Systemen Ngaliba, Mbukuravi und Kremainn tätig sein werden.
+
+
+  GalNet kontaktierte Mitglieder des Kongresses, um eine Stellungnahme einzuholen, hatte aber bis zur
+  Veröffentlichung dieser Meldung keine Antwort erhalten.'
+entities:
+- name: Adle's Armada
+  type: faction
+  role: Vigilante group declaring itself an independent sovereign power
+- name: Tyllerius Adle
+  type: person
+  role: Post Commander who separated his force from the secretive organisation
+- name: Congress
+  type: faction
+  role: Federal political body contacted for comment
+- name: Ngaliba
+  type: system
+  role: Headquarters of Adle's Armada and primary area of operations
+- name: Mbukuravi
+  type: system
+  role: Primary area of operations
+- name: Kremainn
+  type: system
+  role: Primary area of operations
+arc_id: null
 ---
 
 

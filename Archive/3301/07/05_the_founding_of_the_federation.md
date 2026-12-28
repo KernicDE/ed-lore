@@ -4,31 +4,31 @@ title: The Founding of the Federation
 slug: the_founding_of_the_federation
 date: '3301-07-05'
 source: GitHub
-summary: Historian Sima Kalhana's first article in a series on defining human moments
-  covers the Federation's founding. The Federation arose from the ashes of the Third
-  World War in the mid-21st century. The discovery of Martian fossils and the invention
-  of the hyperdrive by Li Qin Jao triggered explosive colonisation, leading to ecological
-  excesses that prompted Earth's intervention. In 2242, the Federation Accord united
-  many colonies, with Taylor Colony in Tau Ceti becoming the first signatory outside
-  Sol. The name briefly changed to 'Federation of Star Systems' before reverting.
-player_impact: None
+summary: Historian Sima Kalhana's first article in a series on defining moments of human history examines
+  the founding of the Federation. Emerging from the devastation of the Third World War, it developed amid
+  corporate-driven colonial expansion and ecological excess, leading to the Federation Accord of 2242
+  and the unification of numerous colonies. The name briefly changed to the Federation of Star Systems,
+  and Achenar's distant idealist colony is foreshadowed as the seed of future conflict.
+player_impact: Not specifically mentioned
 persons:
 - Sima Kalhana
 - Li Qin Jao
 groups:
 - Federation
 locations:
-- Sol
+- Earth
 - Mars
-- Achenar
+- Moon
+- Sol
 - Tau Ceti
-- Taylor Colony
+- Achenar
 topics:
 - history
-- corporate expansion
-- exploration
-modern_impact: Foundational history explaining the Federation's origins as a stabilising
-  force following corporate-driven colonial excess and the Third World War.
+- colonialism
+- federation origins
+modern_impact: Foundational history explaining the Federation's origins as a stabilising superpower after
+  war and corporate-driven colonial excess, while foreshadowing the emergence of Achenar and later conflict
+  between the superpowers.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -40,6 +40,86 @@ related_uuids:
 - 3a16fb01-6bfc-56cd-ac6d-f8d6aca44977
 - c9090a01-c935-51c2-80e1-8ee2060b7733
 - b1d1a750-565c-5b78-b645-eaa9906728f6
+title_de: Die Gründung der Föderation
+summary_de: Die Historikerin Sima Kalhana untersucht in ihrem ersten Artikel einer Reihe über entscheidende
+  Momente der Menschheitsgeschichte die Gründung der Föderation. Aus der Verwüstung des Dritten Weltkriegs
+  hervorgegangen, entwickelte sie sich vor dem Hintergrund von Unternehmens Expansion und ökologischen
+  Exzessen, was 2242 zum Föderationsabkommen und zur Vereinigung zahlreicher Kolonien führte. Der Name
+  änderte sich kurzzeitig in Föderation der Sternsysteme, während die ferne Idealistenkolonie in Achenar
+  als Keim späterer Konflikte vorweggenommen wird.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Grundlegende Geschichte, die die Entstehung der Föderation als stabilisierende Supermacht
+  nach Krieg und unternehmensgetriebener kolonialer Verheerung erklärt und zugleich die spätere Konfliktentwicklung
+  um Achenar vorwegnimmt.
+body_de: 'In dieser neuen, exklusiv für GalNet erscheinenden Serie besucht die berühmte Historikerin Sima
+  Kalhana die prägenden Momente der Menschheitsgeschichte seit unseren ersten mutigen Schritten ins All
+  bis zu der sterreumspannenden Spezies, zu der wir geworden sind. Im ersten Artikel spricht sie über
+  die Gründung der Föderation. Mit einer Geschichte, die sich über Jahrtausende erstreckt, ist sie die
+  älteste der großen Fraktionen.
+
+
+  -
+
+
+  In unserem modernen Zeitalter können wir uns kaum vorstellen, dass die Menschheit vor der Föderation
+  nur auf einer einzigen Welt lebte, abgesehen von einigen kleinen Kolonien auf dem Mars und dem Mond.
+  Noch fremder für unsere gegenwärtige Erfahrung ist die Tatsache, dass so viele unterschiedliche Stammesgruppierungen
+  oder ‚Länder‘ auf einer einzigen Welt existierten.
+
+
+  Die Föderation ging aus der Asche des Dritten Weltkriegs in der Mitte des 21. Jahrhunderts hervor. Der
+  Krieg verursachte auf dem gesamten Planeten gewaltige Verwüstung und dezimierte die Bevölkerung.
+
+
+  Viele verschiedene Faktoren veränderten danach die Einstellung der Menschheit. Der Aufstieg der Unternehmen,
+  die Entdeckung der ersten Fossilien auf dem Mars und die explosionsartig ansteigende Erforschung, die
+  durch die Erfindung des Hyperantriebs durch Li Qin Jao und andere im 22. Jahrhundert ausgelöst wurde
+  – zunächst durch unbemannte Sonden, dann durch bemannte Raumschiffe, wobei sie die in den vorangegangenen
+  Jahrzehnten entsandten Generationenschiffe überholten. Trotz der enormen damit verbundenen Gefahren
+  folgte eine massive Landnahme, die von den unersättlichen Unternehmen angeheizt wurde.
+
+
+  Erst als über ein Jahrhundert später einige ökologische Exzesse dieser frühen Kolonisten offenkundig
+  wurden, unternahm die Erde ihre ersten Schritte, gründete die Föderation und wurde zu dem kolossalen
+  Gebilde, das sie heute ist, und schuf eine gewisse Ordnung in dem, was zu einem unbeherrschbaren Freifor-all
+  geworden war.
+
+
+  Im Jahr 2242 wurde das Föderationsabkommen geschaffen, das bestimmte Rechte und Pflichten für die Mitglieder
+  festlegte und viele der neuen Kolonien vereinte, in einigen Fällen durch Gewalt. Nach einem kurzen Konflikt
+  wurde die Taylor-Kolonie in Tau Ceti die erste Unterzeichnerin außerhalb des Sol-Systems. Auch der Name
+  der Föderation wurde zu diesem Zeitpunkt in ‚Föderation der Sternsysteme‘ geändert, doch der Name setzte
+  sich nicht durch und kehrte schnell wieder zur schlichten Bezeichnung Föderation zurück.
+
+
+  Von da an bot die Föderation einen stabilen Rahmen, der die weitere Expansion der Menschheit in immer
+  entlegenere Sternsysteme ermöglichte, doch nicht alle Kolonien wollten daran teilhaben. Eine ferne frühe
+  Kolonie, die von einer Gruppe politischer Idealisten so weit wie möglich von der Erde entfernt im System
+  Achenar gegründet worden war, sollte schließlich einen weiteren entscheidenden Moment für die Föderation
+  und in der Tat die gesamte Menschheit auslösen.'
+entities:
+- name: Sima Kalhana
+  type: person
+  role: Historian and author of the article series
+- name: Federation
+  type: faction
+  role: Oldest major human faction, founded to impose order on colonial expansion
+- name: Li Qin Jao
+  type: person
+  role: Contributed to the invention of the hyperdrive in the 22nd century
+- name: Hyperdrive
+  type: technology
+  role: Invention that triggered explosive human exploration and colonisation
+- name: Federation Accord
+  type: faction
+  role: Agreement of 2242 defining members' rights and responsibilities and uniting many colonies
+- name: Taylor Colony
+  type: faction
+  role: Colony that, after a short conflict, became the first signatory outside the Sol system
+- name: Earth
+  type: faction
+  role: Humanity's original homeworld and the power that founded the Federation
+arc_id: null
 ---
 
 

@@ -4,16 +4,12 @@ title: Meet the Powers – Denton Patreus
 slug: meet_the_powers_denton_patreus
 date: '3301-07-31'
 source: GitHub
-summary: Political commentator Marcus Macmillan profiles Senator Denton Patreus. Seen
-  as the muscular aspect of the Imperial Senate, he is powerful though lagging behind
-  Lavigny-Duval and Torval. His low taxation record is funded through aggressive economic
-  and military conquests. Critics accuse him of unethical strong-arm tactics, but
-  supporters blame indebted governments. He commands deep credit reserves and a formidable
-  fleet from his Majestic-class Interdictor 'Imperial Freedom'. During the Emperor's
-  illness he called for succession by popularity rather than blood, but since Hengist
-  Duval's recovery he has steadfastly supported the Emperor, though his break from
-  tradition may have cost him popular support.
-player_impact: None
+summary: Marcus Macmillan porträtiert Senator Denton Patreus, den charismatischen, militärisch und wirtschaftlich
+  mächtigen Politiker aus Eotienses. Seine niedrigen Steuern finanziert er durch aggressive Expansion,
+  während Kritiker ihm skrupellose Machtausübung vorwerfen. Sein Vorschlag einer volksnahen Thronfolge
+  während der Kaiserkrankheit könnte ihm trotz späterer Unterstützung Hengist Duvals politische Popularität
+  gekostet haben.
+player_impact: Not specifically mentioned
 persons:
 - Denton Patreus
 - Arissa Lavigny-Duval
@@ -24,12 +20,13 @@ groups:
 - Imperial Senate
 locations:
 - Eotienses
-- Achenar
 topics:
 - politics
 - succession
-modern_impact: Profile reveals Patreus as a militarily powerful but politically compromised
-  senator whose populist succession bid may have alienated traditionalists.
+- profile
+modern_impact: Das Porträt erklärt Patreus’ spätere Machtbasis, seinen Reichtum und seine Flotte sowie
+  die politischen Spannungen um Popularität, Tradition und Thronfolge, die für seine Entwicklung zum imperialen
+  Machtfaktor wichtig sind.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -43,6 +40,67 @@ related_uuids:
 - bef5e1fc-35e0-511b-81be-d0e22866b0e2
 - 30353c5e-cb66-5b25-a591-cbe1fc83465a
 - 7cd5f83a-9675-5e63-9430-e53a2bd51e6f
+title_de: Die Mächtigen vorgestellt – Denton Patreus
+summary_de: Marcus Macmillan porträtiert Senator Denton Patreus, den charismatischen, militärisch und
+  wirtschaftlich mächtigen Politiker aus Eotienses. Seine niedrigen Steuern finanziert er durch aggressive
+  Expansion, während Kritiker ihm skrupellose Machtausübung vorwerfen. Sein Vorschlag einer volksnahen
+  Thronfolge während der Kaiserkrankheit könnte ihm trotz späterer Unterstützung Hengist Duvals politische
+  Popularität gekostet haben.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Das Porträt erklärt Patreus’ spätere Machtbasis, seinen Reichtum und seine Flotte sowie
+  die politischen Spannungen um Popularität, Tradition und Thronfolge, die für seine Entwicklung zum imperialen
+  Machtfaktor wichtig sind.
+body_de: 'Senator Denton Patreus ist das neueste Thema in diesem sechsten Artikel des Politikkommentators
+  Marcus Macmillan über die einflussreichen Persönlichkeiten des Jahres 3301.
+
+
+  Senator Patreus gilt häufig als die muskulöse Seite des Imperialen Senats. Er gehört zu den mächtigeren
+  Senatoren, obwohl er hinter den Schwergewichten Senator Lavigny-Duval und Senatorin Zamina Torval zurückbleibt,
+  und genießt die große Treue seiner Anhänger. Dies liegt zum Teil an seinem Rekord niedriger Steuern,
+  der durch aggressive wirtschaftliche und militärische Eroberungen finanziert wird.
+
+
+  Während einige dem Senator wegen seiner Machtaktiken unethisches Verhalten vorwerfen, entgegnen andere,
+  dass Regierungen, die sich selbst verschulden, nur sich selbst die Schuld geben könnten. Seine klugen
+  Richtlinien haben es ihm ermöglicht, enorme Kreditreserven und eine gewaltige Flotte zusammenzustellen,
+  wodurch er über eine Macht verfügt, die über seine eigentliche Stellung hinausgeht.
+
+
+  Er stammt aus Eotienses und ist ein charmanter, charismatischer Anführer, der es vorzieht, von seinem
+  Interdictor der Majestic-Klasse namens ‚Imperial Freedom‘ aus zu regieren. Während der Krankheit des
+  Kaisers forderte er, dass die Imperiale Krone nach Popularität und nicht nach Blutsverwandtschaft weitergegeben
+  wird. Seit der Genesung des Kaisers hat er Hengist Duval unerschütterlich unterstützt, doch viele fragen
+  sich, ob dieser Versuch eines Bruchs mit der Tradition seine Popularität in der breiten Bevölkerung
+  geschmälert hat.'
+entities:
+- name: Denton Patreus
+  type: person
+  role: Imperialer Senator und Porträtgegenstand
+- name: Marcus Macmillan
+  type: person
+  role: Politikkommentator und Autor
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperiale Senatorin
+- name: Zamina Torval
+  type: person
+  role: Imperiale Senatorin
+- name: Hengist Duval
+  type: person
+  role: Kaiser des Imperiums
+- name: Imperial Senate
+  type: faction
+  role: Imperiales Senat
+- name: Eotienses
+  type: system
+  role: Herkunftssystem Patreus’
+- name: Imperial Freedom
+  type: technology
+  role: Majestic-Klasse-Interdictor und Regierungssitz Patreus’
+- name: Majestic-class Interdictor
+  type: technology
+  role: Schiffsklasse von Patreus’ Flaggschiff
+arc_id: imperial-succession
 ---
 
 

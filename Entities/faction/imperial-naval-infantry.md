@@ -11,12 +11,18 @@ related_entities:
 - imperial-guard
 - achenar
 - hall-of-martyrs
-bio: 'Imperial Naval Infantry is a navy active in Elite Dangerous lore from 3301-08-05
-  to 3301-10-18. Frequently associated with Capitol, Imperial Palace, Imperial Guard.
-  Key activities include: Emperor Hengist Duval died en route to the Imperial Navy
-  Medical Facility near the Imperial Palace after being stabbed during his wedding
-  ceremony.; Arissa Lavigny-Duval was crowned Emperor in a ceremony at the Imperial
-  Palace in Capitol.'
+bio: 'Imperial Naval Infantry is a navy active in Elite Dangerous lore from 3301-08-05 to 3301-10-18.
+  Frequently associated with Capitol, Imperial Palace, Imperial Guard. Key activities include: Emperor
+  Hengist Duval died en route to the Imperial Navy Medical Facility near the Imperial Palace after being
+  stabbed during his wedding ceremony.; Arissa Lavigny-Duval was crowned Emperor in a ceremony at the
+  Imperial Palace in Capitol.'
+bio_de: 'Imperial Naval Infantry ist eine Marineeinheit, die in der Lore von Elite Dangerous vom 05.08.3301
+  bis zum 18.10.3301 aktiv war. Häufig in Verbindung gebracht mit Capitol, Imperial Palace und Imperial
+  Guard. Zu den wichtigsten Ereignissen gehören: Kaiser Hengist Duval starb auf dem Weg zum Imperial Navy
+  Medical Facility in der Nähe des Imperial Palace, nachdem er während seiner Hochzeitszeremonie niedergestochen
+  worden war. Arissa Lavigny-Duval wurde in einer Zeremonie im Imperial Palace in Capitol zur Kaiserin
+  gekrönt.'
+
 ---
 
 

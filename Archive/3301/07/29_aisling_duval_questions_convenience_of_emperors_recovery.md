@@ -4,28 +4,26 @@ title: Aisling Duval Questions Convenience of Emperor's Recovery
 slug: aisling_duval_questions_convenience_of_emperors_recovery
 date: '3301-07-29'
 source: GitHub
-summary: A secretly recorded discussion allegedly captures Princess Aisling Duval
-  questioning Chancellor Anders Blaine's motives and accusing him of manoeuvring to
-  make Arissa Lavigny-Duval the heir. The recording received universal condemnation.
-  Blaine refused direct comment but an aide claimed an investigation would be initiated.
-  Aisling issued a statement denying the recording's validity, calling it a barely
-  audible fabrication and promising her technicians would identify the perpetrators.
-player_impact: None
+summary: Eine angeblich heimlich aufgezeichnete Unterhaltung lässt Prinzessin Aisling Duval Anders Blaine
+  und andere eng mit dem Kaiser in Verbindung stehende Personen argwöhnen; sie behauptet, Arissa Lavigny-Duval
+  solle durch gezielte Manöver zur Thronerbin gemacht werden. Die Aufnahme wird allgemein verurteilt.
+  Blaine verweigert einen direkten Kommentar, während eine Aisling nahestehende Erklärung die Aufnahme
+  als kaum verständliche Fälschung zurückweist und die Aufklärung verspricht.
+player_impact: Not specifically mentioned
 persons:
 - Aisling Duval
 - Anders Blaine
 - Arissa Lavigny-Duval
 groups:
 - Imperial Senate
-locations:
-- Cemiess
-- Achenar
+locations: []
 topics:
-- investigation
 - succession
 - politics
-modern_impact: Leaked recording of Aisling Duval criticising Blaine and Arissa intensifies
-  succession rivalries and raises questions about palace intrigue.
+- investigation
+modern_impact: Die Aufnahme und ihre öffentliche Zurückweisung veranschaulichen die Machtkämpfe um die
+  kaiserliche Nachfolge im Jahr 3301 und Aisling Duvals Verhältnis zu Arissa Lavigny-Duval sowie Anders
+  Blaine. Sie gehört zum politischen Hintergrund der späteren Thronbesteigung Arissas.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -36,6 +34,48 @@ related_uuids:
 - 69b8ea0c-5e6f-5d31-8a63-0a98141b33ee
 - bd3d69a8-2184-593f-8bfa-62a8d265c1c4
 - 277367c4-5c11-59f1-80e0-1634dad32b10
+title_de: Aisling Duval hinterfragt die Umstände der Genesung des Kaisers
+summary_de: Eine angeblich heimlich aufgezeichnete Unterhaltung lässt Prinzessin Aisling Duval Anders
+  Blaine und andere eng mit dem Kaiser in Verbindung stehende Personen argwöhnen; sie behauptet, Arissa
+  Lavigny-Duval solle durch gezielte Manöver zur Thronerbin gemacht werden. Die Aufnahme wird allgemein
+  verurteilt. Blaine verweigert einen direkten Kommentar, während eine Aisling nahestehende Erklärung
+  die Aufnahme als kaum verständliche Fälschung zurückweist und die Aufklärung verspricht.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Die Aufnahme und ihre öffentliche Zurückweisung veranschaulichen die Machtkämpfe um
+  die kaiserliche Nachfolge im Jahr 3301 und Aisling Duvals Verhältnis zu Arissa Lavigny-Duval sowie Anders
+  Blaine. Sie gehört zum politischen Hintergrund der späteren Thronbesteigung Arissas.
+body_de: 'In einer heimlich aufgenommenen und offenbar unbefangen geführten Unterhaltung mit einer ihrer
+  Assistentinnen soll Prinzessin Aisling Duval angeblich die Motive von Senator Anders Blaine und anderer
+  Parteien in Frage stellen, die dem Kaiser nahestehen.
+
+
+  „Wie ist das möglich? Bin ich nicht die beliebteste Person im Imperium? Das ist ganz offensichtlich
+  ein Manöver, um sicherzustellen, dass Arissa die Erbin wird. Ich sehe jetzt schon ihren ärgerlich hochmütigen
+  Gesichtsausdruck vor mir. Dass Blaine denkt, sie würde ihn weitermachen lassen, wie er will.“
+
+
+  Die Aufnahme hat von Seiten beider Lager allgemeine Verurteilung erfahren. Senator Blaine verweigerte
+  einen direkten Kommentar, doch eine Assistentin behauptete, es werde eine Untersuchung eingeleitet.
+
+
+  Aisling Duval gab eine Erklärung ab, in der sie die Echtheit der Aufnahme bestritt:
+
+
+  „Diese sogenannte Aufnahme ist kaum verständlich und eindeutig eine Fälschung. Ich habe die verabscheuungswürdigen
+  Dinge, die in dieser abscheulichen Fantasie dargestellt werden, weder gesagt noch würde ich sie sagen.
+  Meine besten Techniker arbeiten bereits daran herauszufinden, wie dieser Betrug begangen wurde, und
+  Sie können sicher sein, dass die Verbrecher gefasst werden.“'
+entities:
+- name: Aisling Duval
+  type: person
+  role: Imperiale Prinzessin, deren angeblich aufgezeichnete Äußerungen Gegenstand des Artikels sind
+- name: Anders Blaine
+  type: person
+  role: Kanzler und Senator, dessen Motive Aisling Duval in der Aufnahme in Frage stellt
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Als mögliche Thronerbin genannte imperiale Adlige
+arc_id: imperial-succession
 ---
 
 

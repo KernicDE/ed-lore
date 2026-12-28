@@ -19,10 +19,10 @@ summary: The mystery of Unknown Artefacts—later identified as Thargoid probes�
   and hinted at alien presence before open contact.
 status: Identified
 outcome: Unknown Artefacts are recognised as Thargoid probes and regarded as harbingers of the Thargoids’
-  return. Meta-alloys remedied the station malfunctions they caused. Ishmael Palin’s research appeal has
-  concluded and he has retired from active research; the Firefly Fandango theory has been disproven. Canonn
-  continues related investigations. Ancient ruins and the Martian relic expanded archaeological research
-  but are unrelated to the probes’ Thargoid origin.
+  return; meta-alloys remedy the station malfunctions they cause. Ishmael Palin has retired from active
+  research, ending his research appeal, and the Firefly Fandango theory has been disproven. Canonn continues
+  related investigations. Ancient ruins and the Martian relic expanded archaeological research but are
+  unrelated to the probes’ Thargoid origin. A research breakthrough was reported on 10 July 3301.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
@@ -95,12 +95,14 @@ phases:
 - Palin Invited to Join Research Group (3301-09-27)
 - Federal Research Programme Terminated (3301-09-20)
 - Research into Strange Objects Begins (3301-09-13)
+- Breakthrough in Artefact Research (3301-07-10)
 article_count: 72
-outcome_de: Unknown Artefacts werden als Thargoiden-Sonden anerkannt und gelten als Vorboten der Rückkehr
-  der Thargoiden. Meta-Legierungen beseitigten die von ihnen verursachten Stationsstörungen. Ishmael Palins
-  Forschungsaufruf ist abgeschlossen, und er ist aus der aktiven Forschung ausgeschieden; die „Firefly-Fandango“-Theorie
-  wurde widerlegt. Canonn führt die entsprechenden Untersuchungen fort. Antike Ruinen und das Marsreliquiar
-  erweiterten die archäologische Forschung, sind jedoch nicht mit dem Thargoiden-Ursprung der Sonden verbunden.
+outcome_de: Unknown Artefacts gelten als Thargoid-Sonden und als Vorboten der Rückkehr der Thargoiden;
+  Meta-Legierungen beheben die von ihnen verursachten Stationsstörungen. Ishmael Palin hat seine Forschungsarbeit
+  eingestellt und sich vom aktiven Forschungsbetrieb zurückgezogen; die Firefly-Fandango-Theorie wurde
+  widerlegt. Canonn setzt die entsprechenden Untersuchungen fort. Die alten Ruinen und die Marsreliquie
+  erweiterten die archäologische Forschung, stehen jedoch in keinem Zusammenhang mit dem thargoidischen
+  Ursprung der Sonden. Am 10. Juli 3301 wurde ein Forschungsdurchbruch gemeldet.
 
 ---
 

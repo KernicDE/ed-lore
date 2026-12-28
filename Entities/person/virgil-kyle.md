@@ -5,10 +5,13 @@ type: person
 first_seen_date: '3301-03-18'
 last_seen_date: '3301-03-18'
 mention_count: 4
-bio: Virgil Kyle is an explorer and commander of the Asp 'Spirit of Indianapolis'. In
-  March 3301, he claimed to be the first to visit what he called Sol's 'true North Star'
-  at Wregoe TV-L C24-0, over 1,200 light-years north of Sol's position in the galactic
-  plane.
+bio: Virgil Kyle is an explorer and commander of the Asp 'Spirit of Indianapolis'. In March 3301, he claimed
+  to be the first to visit what he called Sol's 'true North Star' at Wregoe TV-L C24-0, over 1,200 light-years
+  north of Sol's position in the galactic plane.
+bio_de: Virgil Kyle ist ein Entdecker und Kommandant der Asp „Spirit of Indianapolis“. Im März 3301 beanspruchte
+  er, der Erste gewesen zu sein, der das aufgesucht habe, was er den „wahren Nordstern“ von Sol nannte,
+  bei Wregoe TV-L C24-0, mehr als 1.200 Lichtjahre nördlich der Position von Sol in der galaktischen Ebene.
+
 ---
 
 

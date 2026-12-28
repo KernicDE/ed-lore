@@ -4,7 +4,7 @@ name: Alliance Expansion
 type: arc
 start_date: '3301-02-22'
 end_date: null
-article_count: 33
+article_count: 30
 key_entities:
 - Edmund Mahon
 - Alliance
@@ -36,19 +36,22 @@ phases:
 - Community Goal  Alliance to Establish New Outpost (3302-04-14)
 - Freelance Report  Diplomatic Summit in Alioth (3302-03-22)
 - Prime Minister Mahon Holds Influence over 1,000 Systems (3301-10-12)
+- Prime Minister Mahon announces open trade agreement for Lave cluster (3301-06-28)
+- Prime Minister Mahon Announces Open Trade Agreement in Old World Cluster (3301-06-21)
 summary: The Alliance's transformation from a trade confederation into a major superpower through diplomatic
   expansion, scientific outposts, and economic campaigns.
 summary_de: Die Transformation der Allianz von einem Handelsbund zu einer bedeutenden Supermacht durch
   diplomatische Expansion, wissenschaftliche Außenposten und wirtschaftliche Kampagnen.
 status: Ongoing
-outcome: The Alliance holds substantial territory and recognized third-superpower status alongside the
-  Federation and Empire, reinforced by a California Nebula foothold, expanded outposts and diplomatic
-  activity. Prime Minister Mahon’s influence now extends over more than 1,000 systems, marking the arc’s
-  central political milestone.
-outcome_de: Die Allianz kontrolliert ein bedeutendes Gebiet und gilt neben der Föderation und dem Imperium
-  als anerkannte dritte Supermacht, gestützt durch ihren Fuß in der Kaliforniennebel-Region, zusätzliche
-  Außenposten und diplomatische Aktivitäten. Premier Mahons Einfluss erstreckt sich inzwischen auf mehr
-  als 1.000 Systeme und bildet den zentralen politischen Meilenstein des Handlungsstrangs.
+outcome: The Alliance holds recognized third-superpower status alongside the Federation and Empire, with
+  substantial territory, a California Nebula foothold, expanded outposts and active diplomacy. Prime Minister
+  Mahon’s influence spans over 1,000 systems. His government has announced open trade agreements for both
+  the Old Worlds and Lave clusters, strengthening Alliance commerce and extending its political reach.
+outcome_de: Die Allianz besitzt neben der Föderation und dem Imperium den anerkannten Status einer dritten
+  Supermacht, mit umfangreichem Territorium, einem Brückenkopf im California-Nebel, erweiterten Außenposten
+  und aktiver Diplomatie. Premierminister Mahons Einfluss reicht über mehr als 1.000 Systeme. Seine Regierung
+  hat offene Handelsabkommen für die Old Worlds und den Lave-Cluster angekündigt, wodurch sie den Allianzhandel
+  stärkt und ihren politischen Einfluss ausweitet.
 significance: high
 
 ---

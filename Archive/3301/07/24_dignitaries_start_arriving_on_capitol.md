@@ -4,12 +4,11 @@ title: Dignitaries Start Arriving on Capitol
 slug: dignitaries_start_arriving_on_capitol
 date: '3301-07-24'
 source: GitHub
-summary: Dignitaries from across the Empire are arriving on Capitol for Emperor Hengist
-  Duval's wedding to Florence Lavigny. Accommodation shortages have senators offering
-  stays to favoured visitors. The city has a festival atmosphere, with the secure
-  area around the Imperial Palace nicknamed 'the fragrant city' due to flowers and
-  finery. Chancellor Anders Blaine declared the wedding day a public holiday.
-player_impact: None
+summary: Dignitaries from across the Empire are arriving on Capitol for Emperor Hengist Duval's wedding
+  to Florence Lavigny, causing accommodation shortages that some senators exploit by hosting favoured
+  guests. While the city has a festive atmosphere, political deal-making continues, and security around
+  the Imperial Palace remains tight. Chancellor Anders Blaine has declared the wedding day a public holiday.
+player_impact: Not specifically mentioned
 persons:
 - Anders Blaine
 - Hengist Duval
@@ -19,15 +18,14 @@ groups:
 - Imperial Palace
 locations:
 - Capitol
-- Imperial Palace
 topics:
-- succession
 - wedding
-- diplomacy
+- succession
+- imperial politics
 arc_id: imperial-succession
 arc_chapter: Wedding preparations
-modern_impact: Imperial wedding preparations bring the Empire together in celebration,
-  temporarily masking underlying succession tensions.
+modern_impact: The celebrations briefly unified public opinion after Hengist Duval's recovery, but Florence
+  Lavigny's position and the continuing succession crisis helped shape the conflicts that followed.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -43,6 +41,48 @@ related_uuids:
 - 10bb4ee2-2697-5e84-8bff-573efc3c1214
 - 2b3db649-be10-5536-9c0f-cf9eaf68262d
 - 9c49827f-2623-5877-b5c6-d93509d0a595
+title_de: Würdenträger treffen auf Capitol ein
+summary_de: Würdenträger aus dem gesamten Imperium treffen auf Capitol für die Hochzeit von Kaiser Hengist
+  Duval mit Florence Lavigny ein. Die Unterbringungsnot machen es einigen Senatoren möglich, bevorzugten
+  Gästen Beherbergung anzubieten. Während die Stadt einen festlichen Charakter annimmt, werden weiterhin
+  politische Geschäfte gemacht, und die Sicherheitsvorkehrungen rund um den Imperialen Palast bleiben
+  streng. Kanzler Anders Blaine erklärt den Hochzeitstag zum Feiertag.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die Feierlichkeiten vereinten die öffentliche Stimmung nach der Genesung Hengist Duvals
+  kurzzeitig, doch Florence Lavignys Stellung und die anhaltende Thronfolgekrise prägten die späteren
+  Konflikte.
+body_de: 'In Szenen, die an den Januar erinnern, sind Würdenträger und Gäste aus den entferntesten Regionen
+  des Imperiums auf Capitol angekommen. Bereits jetzt fehlt es an geeigneten Unterkünften für die Gäste,
+  und verschiedene Senatoren nutzen dies aus, indem sie bevorzugten Besuchern Beherbergung zur Verfügung
+  stellen.
+
+
+  Obwohl die Stadt eine festliche Atmosphäre hat, nutzen viele den Zustrom einflussreicher Personen, um
+  Geschäfte abzuschließen und Pläne für die Zukunft zu schmieden. Seit der Genesung des Kaisers hat sich
+  die Stimmung unter den Bürgern deutlich verbessert, da sie dies als Ende der Unsicherheit der vergangenen
+  Monate ansehen. Die Sicherheitsvorkehrungen sind so streng wie je zuvor, und der gesicherte Bereich
+  um den Imperialen Palast hat aufgrund der Fülle an Blumen und Prunk entlang und rund um die ohnehin
+  schon opulenten Boulevards, Gärten und Gebäude den Spitznamen ‚die duftende Stadt‘ erhalten.
+
+
+  In einem Schritt, der beim Volk gut aufgenommen wurde, hat Kanzler Anders Blaine erklärt, dass der Hochzeitstag
+  ein Feiertag sein wird, damit alle gemeinsam mit dem Kaiser und seiner Familie feiern können.'
+entities:
+- name: Hengist Duval
+  type: person
+  role: Emperor of the Empire
+- name: Florence Lavigny
+  type: person
+  role: Bride of Emperor Hengist Duval
+- name: Anders Blaine
+  type: person
+  role: Chancellor of the Empire
+- name: Empire
+  type: faction
+  role: Imperial state preparing for the wedding
+- name: Capitol
+  type: system
+  role: Location of the imperial wedding celebrations
 ---
 
 

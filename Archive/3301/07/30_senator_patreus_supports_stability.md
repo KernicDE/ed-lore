@@ -4,14 +4,12 @@ title: Senator Patreus Supports Stability
 slug: senator_patreus_supports_stability
 date: '3301-07-30'
 source: GitHub
-summary: Senator Denton Patreus congratulated Emperor Hengist Duval on his recovery
-  and upcoming wedding, praising the stability the Emperor's return brings. He acknowledged
-  accusations that he sought to exploit the Emperor's absence but categorically denied
-  them, stating his actions have always been in the Empire's best interests and pledging
-  to support the Emperor's vision. Commentators noted his campaign has flagged compared
-  to rivals and speculated he is positioning himself as a kingmaker to break the deadlock
-  between Arissa Lavigny-Duval and Aisling Duval.
-player_impact: None
+summary: Senator Denton Patreus congratulated Emperor Hengist Duval on his recovery from his coma and
+  his upcoming wedding, stressing his commitment to stability and the Empire’s best interests. He denied
+  seeking to exploit the Emperor’s absence and pledged to support the Emperor’s vision. Commentators suggested
+  that his faltering campaign indicated an attempt to become a kingmaker in the succession struggle between
+  Arissa Lavigny-Duval and Aisling Duval.
+player_impact: Not specifically mentioned
 persons:
 - Denton Patreus
 - Hengist Duval
@@ -19,15 +17,14 @@ persons:
 - Aisling Duval
 groups:
 - Imperial Senate
-locations:
-- Capitol
-- Achenar
+locations: []
 topics:
 - succession
 - politics
-modern_impact: Patreus's speech supporting the Emperor while commentators see him
-  as a potential kingmaker highlights his strategic repositioning in the succession
-  race.
+- empire
+- senate
+modern_impact: Patreus’s public support for the Emperor, alongside speculation about a kingmaker role,
+  illustrates the shifting alliances and power calculations in the Imperial succession crisis of 3301.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -42,6 +39,57 @@ related_uuids:
 - 9c49827f-2623-5877-b5c6-d93509d0a595
 - fac79d14-4378-58ac-ac60-24bfc401a487
 - aee6dedc-728c-5094-b072-e619c36322e4
+title_de: Senator Patreus unterstützt Stabilität
+summary_de: Senator Denton Patreus gratulierte Imperator Hengist Duval zu seiner Genesung aus dem Koma
+  und seiner bevorstehenden Hochzeit und betonte sein Bekenntnis zur Stabilität und zum Wohl des Imperiums.
+  Er bestritt, die Abwesenheit des Imperators ausgenutzt zu haben, und versprach, dessen Zukunftsvision
+  zu unterstützen. Kommentatoren vermuteten, sein nachlassender Wahlkampf lasse auf den Versuch schließen,
+  sich als Königsmacher im Nachfolgestreit zwischen Arissa Lavigny-Duval und Aisling Duval zu positionieren.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Patreus’ öffentliche Unterstützung des Imperators zusammen mit den Spekulationen über
+  eine Rolle als Königsmacher verdeutlicht die wechselnden Bündnisse und Machtkalkulationen in der imperialen
+  Nachfolgekrise von 3301.
+body_de: 'Viele berichten, dass der Senat seit der Krönung Hengist Duvals vor fast 70 Jahren nicht mehr
+  eine so positive Stimmung erlebt habe. Dieses freudige Gefühl setzte sich auch heute fort, als Senator
+  Denton Patreus an der Reihe war, dem Imperator zu seiner Genesung und seiner bevorstehenden Hochzeit
+  zu gratulieren.
+
+
+  „Ich habe mich stets für Stabilität im Imperium ausgesprochen, und wir hätten uns keine größere Stabilität
+  wünschen können, als die Genesung des Imperators aus seinem Koma. Das Imperium hat unter der Abwesenheit
+  seines Vaters gelitten, und einige haben versucht, dies für ihre eigenen Ziele auszunutzen.
+
+
+  „Mir wurde vorgeworfen, dasselbe zu tun, doch ich kann allen versichern, dass meine Handlungen stets
+  dem besten Interesse des Imperiums gedient haben. Ich erkläre hier kategorisch und vor meinen geschätzten
+  Kollegen, dass ich alles tun werde, was notwendig ist, um den Imperator in seiner Vision für die Zukunft
+  zu unterstützen.“
+
+
+  Die Rede des Senators wurde gut aufgenommen. Einige Kommentatoren stellten jedoch wenig wohlwollend
+  fest, dass sein Wahlkampf im Vergleich zu dem seiner Rivalen an Schwung verloren habe, und dass Senator
+  Patreus versuche, sich als Königsmacher zu positionieren, um die Beliebtheitspatt zwischen Arissa Lavigny-Duval
+  und Aisling Duval zu durchbrechen.'
+entities:
+- name: Denton Patreus
+  type: person
+  role: Senator and contender in the Imperial succession
+- name: Hengist Duval
+  type: person
+  role: Emperor recovering from a coma and preparing to marry
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Contender in the Imperial succession
+- name: Aisling Duval
+  type: person
+  role: Contender in the Imperial succession
+- name: Empire
+  type: faction
+  role: Imperial state and political context
+- name: Senate
+  type: faction
+  role: Imperial governing body
+arc_id: imperial-succession
 ---
 
 
