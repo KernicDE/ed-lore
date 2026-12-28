@@ -9,6 +9,16 @@ related_entities:
 - hermine-delarue
 - captain-yuen
 - rendezvous-point
+bio_de: 'CMDR Nor fand das Funksignal. Das ist es, worauf es ankommt.
+
+
+  Während der Suche nach dem vermissten Kreuzer Guinevere von Universal Cartographics, als die Flotte
+  weite Bereiche absuchte und auf Signale wartete, die nie kamen, entdeckte Nor eine beschädigte DSSA-Bake,
+  die die Stimme eines Toten übermittelte. Die Aufnahme war alt. Die Flugbahn wies, nachdem Lya sie zurückverfolgt
+  hatte, auf permit-gesperrte Systeme im Sektor Praei2 – auf Koordinaten, die niemand hätte erkunden sollen.
+  Nor hielt über die Entdeckung keine Reden. Er protokollierte sie, lud die Rohdaten hoch und wartete
+  darauf, dass das Wissenschaftsteam aufholte. So haben unabhängige Piloten schon immer gearbeitet: den
+  Faden finden, daran ziehen und ihn jemandem übergeben, der versteht, was der Knoten bedeutet.'
 ---
 
 <!-- AUTO-GENERATED -->

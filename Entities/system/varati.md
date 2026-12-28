@@ -29,12 +29,18 @@ bio: 'Varati is a system in Elite Dangerous, significant from 3301-09-27 to 3303
   Group urges pilots to stop selling Unknown Artefacts, citing a strong correlation between UA sales ...;
   The technological plague continues to affect starports across inhabited space.'
 reserve: Pristine
-bio_de: 'Varati ist ein System in Elite Dangerous, das vom 27.09.3301 bis zum 25.05.3303 von Bedeutung
-  war. Es steht in Verbindung mit der Canonn Interstellar Research Group. Zu den bemerkenswerten Ereignissen
-  gehören: Dr. Arcanonn von der Canonn Interstellar Research Group fordert Piloten auf, den Verkauf von
-  Unknown Artefacts einzustellen, und verweist dabei auf eine starke Korrelation zwischen dem Verkauf
-  von UA ...; die technologische Seuche betrifft weiterhin Sternenhäfen im gesamten bewohnten Raum.'
+bio_de: 'Varati ist ein System, das zu denjenigen gehörte, die von der Welle technologischer Seuchen Ende
+  3301 betroffen waren. Im November 3301 meldete Bond Hub in Varati technische Störungen und Stromausfälle,
+  ähnlich denen, die gleichzeitig 64 Arietis, Warkushanui und Weyn Dock heimsuchten – ein Muster, das
+  schließlich mit der Kontamination durch Unknown Artefacts in Verbindung gebracht werden sollte. Die
+  Ingenieurin Stana Chapple bestätigte, dass die Station Systemstörungen unbekannten Ursprungs erlebte.
 
+
+  Das System wurde später als Forschungszentrum der Canonn Interstellar Research Group bekannt, die wissenschaftliche
+  Außenposten zur Untersuchung der technologischen Seuche und thargoidenbezogener Phänomene einrichtete.
+  Varatis Erfahrung veranschaulicht, wie scheinbar routinemäßige Wartungsprobleme von Stationen tatsächlich
+  frühe Anzeichen einer galaxisweiten Krise waren, die das menschliche Verständnis thargoider Technologie
+  und ihrer Fähigkeit, menschliche Infrastruktur zu stören, grundlegend verändern sollte.'
 ---
 
 <!-- AUTO-GENERATED -->

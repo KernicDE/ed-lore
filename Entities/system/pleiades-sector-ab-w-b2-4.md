@@ -29,13 +29,19 @@ bio: 'Pleiades Sector AB-W B2-4 is a system in Elite Dangerous, significant from
   discovered mysterious wreckage on planet 9a in the Pleiades Sector AB-W B2-4 system after a galaxy-wide
   h...; The Empire deployed an Imperial deputation including a Majestic-class Interdictor to the Pleiades
   Sector AB-W B2-4 system over the non-human shipwr...'
-bio_de: 'Pleiades Sector AB-W B2-4 ist ein System in Elite Dangerous, das vom 3302-08-31 bis zum 3303-10-14
-  von Bedeutung ist. Verbunden mit Föderation, Imperium. Bemerkenswerte Ereignisse sind unter anderem:
-  Die unabhängigen Piloten Noctrach und Ihazevich entdecken mysteriöse Wrackteile auf dem Planeten 9a
-  im System Pleiades Sector AB-W B2-4 nach einer galaxieweiten h...; Das Imperium entsendet eine imperiale
-  Deputation mit einer Interdictor-Klasse-Schiff vom Typ Majestic in das System Pleiades Sector AB-W B2-4
-  wegen der nicht menschlichen Schiffs...'
+bio_de: 'Pleiades Sector AB-W B2-4 ist ein System im Plejaden-Nebel, das während der frühen Phase des
+  Thargoid-Kontakts an Bedeutung gewann. Im August 3302 entdeckten die unabhängigen Piloten Noctrach und
+  Ihazevich die Überreste eines nicht menschlichen Raumschiffs auf dem Planeten 9a, nachdem eine galaxisweite
+  Suche durch die Granger Gang koordiniert worden war. Die Trümmer – von dem imperialen Veteranen Augustus
+  Sym als außerirdischen Ursprungs bestätigt – stellten einen der ersten bestätigten Funde von Überresten
+  nicht menschlicher Schiffe dar.
 
+
+  Die imperiale Marine errichtete später im September 3302 mit ihrer Merope Expeditionary Fleet einen
+  vorgeschobenen Operationsstützpunkt im System, um föderale Versuche zu unterlaufen, Quellen von Meta-Legierungen
+  zu monopolisieren. Die Verbindung von außerirdischer archäologischer Bedeutung und militärischem Wettbewerb
+  der Supermächte machte das System zu einem Schlüsselort im sich verschärfenden Konflikt der Plejaden,
+  der den Thargoid-Feindseligkeiten in vollem Umfang vorausging.'
 ---
 
 

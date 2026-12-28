@@ -13,10 +13,20 @@ related_entities:
 - tranquillity
 bio: A progressive faction in the Leesti system, Independent Leesti for Equality organised the Lunch in
   Leesti gastronomic festival in late 3303 through a massively successful rare food and drink appeal.
-bio_de: Eine fortschrittliche Fraktion im Leesti-System, Independent Leesti for Equality, organisierte
-  im späten Jahr 3303 durch einen überaus erfolgreichen Appell für seltene Lebensmittel und Getränke das
-  gastronomische Festival „Lunch in Leesti“.
+bio_de: 'Im November 3303 verwandelte Independent Leesti for Equality einen routinemäßigen Warenaufruf
+  in eine der meistgefeierten kulturellen Veranstaltungen des Jahres. Durch die Forderung nach Lieferungen
+  seltener Lebensmittel und Getränke an die George Lucas Station erzeugte die Fraktion einen gewaltigen
+  Zustrom von Gourmet-Zutaten aus der ganzen Galaxie – genug, um das gastronomische Festival Lunch in
+  Leesti zu unterstützen, das Besucher bis aus Tranquillity und Tarach Tor anzog.
 
+
+  Das Festival zeigte, wie unabhängige Fraktionen durch gemeinsame kulturelle Erfahrungen statt durch
+  militärische Eroberung oder wirtschaftliche Dominanz eine Gemeinschaftsidentität aufbauen konnten. Während
+  die Guardians of Tranquillity und andere benachbarte Fraktionen sich auf die territoriale Sicherheit
+  konzentrierten, investierte Independent Leesti for Equality in die Lebensqualität – eine Strategie,
+  die die Loyalität der Bewohner stärkte und positive galaktische Aufmerksamkeit auf sich zog. Die Veranstaltung
+  bewies, dass selbst Systeme, die vor allem für Handelsrouten und Piraterie bekannt waren, einen raffinierten
+  kulturellen Ruf entwickeln konnten.'
 ---
 
 

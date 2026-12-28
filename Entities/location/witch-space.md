@@ -9,6 +9,26 @@ related_entities:
 - ram-tah
 - john-ermitage
 - galcop
+bio_de: 'Witch-space. Das alte Wort. Das Wort, das Piloten benutzten, bevor „Hyperspace“ zur Unternehmensterminologie
+  wurde und „Frameshift-Korridor“ zu Prosa aus technischen Handbüchern.
+
+
+  Dr. Reuben Hale führte den Begriff auf das 23. Jahrhundert zurück: primitive Sprungantriebe, hohe Opferzahlen,
+  das Faraway-Gitter aus Überwachungssatelliten und Rettungsstationen. Schiffe, die ohne Aufsicht eintraten
+  und nie wieder auftauchten. Reisende, die glaubten, der Hyperspace sei von Geistern heimgesucht – „die
+  Geister der frühen Schiffe, die nach Faraway hineinfuhren und nicht wieder herauskamen.“ Eine große
+  Zahl von Schiffen kam nie an. Ihr Schicksal bleibt unbekannt. Hale nennt sie „die Vermissten“.
+
+
+  Während Distant Worlds 3 erlebte Jasmina Halsey Witch-space als etwas mehr als Abwesenheit. Einen Korridor,
+  der falsch atmete. Eine Präsenz, die Trauer und Verwirrung verspürte. Einen Impuls, fünfzehn Zyklen
+  lang, aus dem Takt. Ram Tahs Messungen der Guardian-Frequenzen und John Ermitages GalCop-Sensorarrays
+  wiesen beide in dieselbe Richtung: Witch-space ist nicht leer. Er enthält Strukturen – Gitter, Netzwerke,
+  Erinnerungen –, die älter sind als der menschliche FTL-Raumflug und ihn möglicherweise lange überdauern.
+
+
+  Das alte Wort besteht fort, weil die alte Angst fortbesteht. Wir haben gelernt, schneller als das Licht
+  zu reisen. Wir haben nicht gelernt, was mit uns reist.'
 ---
 
 <!-- AUTO-GENERATED -->

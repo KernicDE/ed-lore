@@ -26,10 +26,20 @@ semi_major_axis: 4.22
 rotational_period: 1.2152
 radius: 6275.79
 earth_masses: 1.08
-bio_de: Als föderales System mit engen Bindungen zu Core Dynamics und der Sol-Region war die Biggs Colony
-  Schauplatz des Medienforums von Professor Alba Tesreau im Jahr 3308, auf dem sie eine Reform der Aegis
-  vorschlug.
+bio_de: 'Biggs Colony nimmt eine strategisch bedeutsame Position nahe Sol, Altair und Mars ein und unterhält
+  enge industrielle Verbindungen zu Core Dynamics. Im Mai 3304 erschien das System in der wöchentlichen
+  Zusammenfassung von GalNet im Zusammenhang mit dem Zerfall der League of Reparation und der Verhaftung
+  ihres Anführers Riri McAllister, Ereignissen, die durch die Sicherheitskreise der Föderation hallten.
 
+
+  Vier Jahre später wählte Professor Alba Tesreau Biggs Colony, um ein Medienforum anzukündigen, das die
+  Wiedereinsetzung von Aegis als reformierte, drei Supermächte umfassende Anti-Xeno-Forschungsbehörde
+  forderte. Unter Verweis auf die Erfolge der von der Allianz finanzierten Affiliated Counter-Terrorism
+  unit im Kampf gegen die League of Reparation argumentierte Tesreau, dass koordinierte Zusammenarbeit
+  zwischen den Supermächten weiterhin unerlässlich sei, um die Thargoid-Bedrohung zu bewältigen. Der Ort
+  unterstrich, wie Systeme nahe dem föderalen Kern zunehmend als Schauplätze von Debatten dienten, die
+  die gemeinsame Reaktion der Menschheit auf Herausforderungen von Ausmaß prägten, die das Aussterben
+  zur Folge haben könnten.'
 ---
 
 

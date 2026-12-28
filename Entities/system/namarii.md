@@ -27,10 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Namarii
 bio: An Imperial industrial system with high security, Namarii was identified as one of five locations
   containing bases belonging to the insurgent organisation Emperor's Dawn during the 3301 succession crisis.
 reserve: Low
-bio_de: Namarii ist ein imperiales Industriesystem mit hohem Sicherheitsstatus. Während der Thronfolgekrise
-  von 3301 wurde es als einer von fünf Orten identifiziert, an denen Stützpunkte der Aufständischenorganisation
-  Emperor's Dawn lagen.
+bio_de: 'Namarii ist ein imperiales Industriesystem unter der Kontrolle der Fraktion Imperial Privateers,
+  das durch seine hohe Sicherheit und seine beträchtliche Bevölkerung auffällt. Im Oktober 3301 identifizierte
+  der Imperial Internal Security Service Namarii als eines von fünf Systemen, die Stützpunkte von Emperor''s
+  Dawn beherbergten, der aufständischen Organisation, die für die Ermordung von Kaiser Hengist Duval verantwortlich
+  war.
 
+
+  Senator Denton Patreus, der die imperiale Kampagne gegen die Aufständischen anführte, entsandte militärische
+  Flotten nach Namarii, parallel zu gleichzeitigen Operationen in Tabaldak und LTT 874. Dem Imperium nahestehende
+  Fraktionen erhielten die Erlaubnis, Piloten zu belohnen, die sich dem Kampf anschlossen, während Emperor''s
+  Dawn Gegenprämien an die Verteidiger aussetzte. Dadurch wurde das System zu einem Schwerpunkt der Bemühungen
+  des Imperiums, die terroristische Organisation vor der Krönung von Arissa Lavigny-Duval auszurotten.'
 ---
 
 <!-- AUTO-GENERATED -->

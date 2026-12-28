@@ -13,10 +13,18 @@ related_entities:
 bio: A philanthropic research organisation active in early 3305, the Ambrose Foundation became entangled
   in galactic media coverage alongside Vox Galactica, Wallglass Investigations and the clandestine gambling
   ring Jokers' Deck.
-bio_de: Die Ambrose Foundation, eine philanthropische Forschungsorganisation, die Anfang 3305 aktiv war,
-  geriet neben Vox Galactica, Wallglass Investigations und dem geheimen Glücksspielring Jokers' Deck in
-  die galaktische Medienberichterstattung.
+bio_de: 'Die Ambrose Foundation erschien im Februar und März 3305 auf den galaktischen Schlagzeilen als
+  Teil einer größeren Erzählung, die investigative Berichterstattung und riskante Intrigen umfasste. Sowohl
+  Vox Galactica als auch die Wallglass Investigations Agency berichteten über die Aktivitäten der Stiftung,
+  während ihr Name in Verbindung mit Jokers’ Deck auftauchte – einem exklusiven Glückssyndikat, zu dessen
+  Mitgliedern einige der mächtigsten Persönlichkeiten der Galaxis gehörten.
 
+
+  Obwohl die genaue Natur der Arbeit der Ambrose Foundation durch die Verschwiegenheit um Jokers’ Deck
+  teilweise verschleiert blieb, deutete ihre Prominenz neben großen Medien- und Geheimdienstorganisationen
+  darauf hin, dass sie an der Schnittstelle von Forschungsfinanzierung und elitären Mäzenatennetzwerken
+  tätig war. Die kurze, aber intensive Phase ihrer Sichtbarkeit veranschaulichte, wie selbst vermeintlich
+  wohltätige Organisationen in die verborgenen Machtstrukturen der Galaxis hineingezogen werden konnten.'
 ---
 
 

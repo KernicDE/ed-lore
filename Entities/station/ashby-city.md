@@ -23,9 +23,21 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Ashby City ist ein Sternenhafen in Luyten’s Star, der zwischen 3301 und 3307 wiederholt wegen
-  Berichten über rücksichtsloses Pilotenverhalten in seinen Andockbuchten genannt wurde.
+bio_de: 'Ashby City erwarb sich Anfang der 3300er-Jahre den ungewöhnlichen Ruf eines Sternenhafens, an
+  dem rücksichtsloses Pilotenverhalten zu einem dauerhaften Problem wurde. Händler an der Anlage von Luyten''s
+  Star berichteten wiederholt von Kommandanten, die gefährliche Manöver durch Andocköffnungen und um Stationsaufbauten
+  herum ausführten – Stunts, die sowohl die Piloten selbst als auch zivile Schiffe gefährdeten, die ihrem
+  normalen Betrieb nachgingen.
 
+
+  Die Verbindungen der Station zu Sirius Corporation, Sirius Atmospherics und Core Dynamics deuteten auf
+  ein geschäftiges kommerzielles Umfeld hin, in dem der hohe Verkehrsaufkommen sowohl Gelegenheiten als
+  auch Gefahren für Angeberei bot. Über sechs Jahre hinweg setzten sich die Berichte sporadisch fort,
+  was darauf hindeutet, dass weder die Stationsbehörden noch die Pilotenföderation das Verhalten vollständig
+  eindämmen konnten. Ashby Citys Erfahrungen veranschaulichten, wie selbst gewöhnliche Logistikknotenpunkte
+  eigene lokale Kulturen entwickeln konnten – in diesem Fall eine, die Draufgängerflüge dieser Art tolerierte
+  oder sogar ermutigte, während die meisten Stationen sie durch strenge Durchsetzung von Vorschriften
+  unterdrückt hätten.'
 ---
 
 <!-- AUTO-GENERATED -->

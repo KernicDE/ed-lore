@@ -15,12 +15,21 @@ bio: 'Nova Imperium is a organization active in Elite Dangerous lore from 3304-1
   associated with Paresa. Key activities include: Weekly summary covering the conclusion of the Fazia
   Silva homicide investigation with no convictions and Tashmira Silva assuming control of her sis...;
   Nova Imperium broadcasts a message to Imperial citizens via public media.'
-bio_de: 'Nova Imperium ist eine Organisation, die in der Elite-Dangerous-Überlieferung vom 01.11.3304
-  bis zum 21.02.3308 aktiv war. Häufig in Verbindung gebracht mit Paresa. Zu den wichtigsten Aktivitäten
-  gehören: Wöchentliche Zusammenfassung über den Abschluss der Mordermittlungen im Fall Fazia Silva ohne
-  Verurteilungen und die Übernahme der Kontrolle durch Tashmira Silva über ihre Schw...; Nova Imperium
-  verbreitet über die öffentlichen Medien eine Botschaft an die imperialen Bürger.'
+bio_de: 'Nova Imperium ist eine isolationistische Bewegung, die das traditionelle Engagement des Imperiums
+  in der Galaxie infrage stellte, von Kaeso Mordanticus gegründet wurde und den Anspruch erhob, Imperator
+  Hadrian Duval – den unehelichen Enkel von Kaiser Hengist – als ihre Galionsfigur zu haben. Die Gruppe
+  vertrat die Auffassung, dass sich das Imperium aus fremden Kriegen zurückziehen und sich auf seine innere
+  Stärke konzentrieren sollte, eine Position, die Unterstützung von Senatoren fand, die von den aggressiven
+  Maßnahmen Arissa Lavigny-Duvals enttäuscht waren. Im Jahr 3305 besiegten kaiserliche Streitkräfte Nova
+  Imperium in der Schlacht von Paresa, und Mordanticus wurde von Senator Denton Patreus auf dem Boden
+  des Senats exekutiert.
 
+
+  Die Bewegung überlebte den Tod ihres Gründers, wobei Hadrian Duval schließlich die Wiedereingliederung
+  in die Kaiserliche Familie als Prinz Hadrian anstrebte. Ein Attentat der NMLA im Jahr 3306 brachte ihn
+  beinahe ums Leben, doch das Eingreifen von Prinzessin Aisling Duval rettete ihn und ebnete den Weg für
+  seine Anerkennung als legitimer Duval-Erbe. Obwohl Nova Imperium als bewaffnete Rebellion zerschlagen
+  wurde, beeinflusst seine isolationistische Ideologie weiterhin die imperialen politischen Debatten.'
 ---
 
 

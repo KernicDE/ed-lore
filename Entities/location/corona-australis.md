@@ -9,6 +9,21 @@ related_entities:
 - alliance
 - turner
 - umbra-sagittarii
+bio_de: 'Corona Australis. Ein Sternbild, eine Richtung, eine Grenze.
+
+
+  In den Anfangstagen der Allianz drang eine von Captain Hieronymus Halsey geleitete Expedition auf Corona
+  Australis und darüber hinaus vor. Ihre letzte Übertragung ging kurz nach dem Passieren dieser Markierung
+  ein: Sie hatten den Rand des Nebels kaum hinter sich gelassen, da versagte der Kontakt. Die damals noch
+  junge und vorsichtige Allianz ließ den Verlust begraben. Cal erinnerte sich. Er sprach Jahrhunderte
+  später mit Hermine Delarue darüber und verband die Familientragödie der Halseys mit dem Zerfall von
+  GalCop und dem anschließenden Aufstieg der Turners auf Alioth.
+
+
+  Corona Australis steht für den Punkt, an dem Erkundung zur Aufopferung wird. Wo die Karte nicht mit
+  einer Warnung, sondern mit Stille endet. Piloten passieren ihn noch immer auf ihren Tiefsprung routen.
+  Die meisten sehen nur Sterne und Staub. Einige wenige – jene, die die Geschichte kennen – werden langsamer
+  und lauschen.'
 ---
 
 <!-- AUTO-GENERATED -->

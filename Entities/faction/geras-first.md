@@ -13,9 +13,21 @@ related_entities:
 - sirius-corporation
 bio: A faction in the Geras system, Geras First fought an all-out war against Ndozins State Inc in late
   3304 before hostilities abruptly concluded.
-bio_de: Eine Fraktion im Geras-System, Geras First, führte Ende 3304 einen erbitterten Krieg gegen Ndozins
-  State Inc, bevor die Feindseligkeiten abrupt endeten.
+bio_de: 'Im November 3304 wurde das Geras-System zu einem Mikrokosmos der Fraktionskriege, die unabhängige
+  Gebiete in der gesamten Galaxie heimsuchten. Geras First, das monatelange gegenseitige Angriffe durch
+  Ndozins State Inc überstanden hatte, befand sich in einem totalen Krieg mit seinem Rivalen – ein Konflikt,
+  der aufgrund der strategischen Lage des Systems die Aufmerksamkeit des Federal Security Service und
+  von Sirius Corporation auf sich zog.
 
+
+  Der Krieg endete so plötzlich, wie er zuvor an Intensität gewonnen hatte, wobei beide Fraktionen innerhalb
+  weniger Tage nach der formellen Kriegserklärung auf einen Waffenstillstand verzichteten. Die rasche
+  Beilegung ließ entweder auf äußeren Druck durch Beobachter der Supermächte oder auf die gegenseitige
+  Erkenntnis schließen, dass weitergehende Kampfhandlungen die wirtschaftliche Grundlage zerstören würden,
+  die beide Fraktionen unter ihre Kontrolle bringen wollten. Die Erfahrung von Geras First zeigte, wie
+  Konflikte zwischen Fraktionen in unabhängigen Systemen häufig Mustern von Eskalation und abrupten Deeskalation
+  folgten, die herkömmlicher militärischer Logik zuwiderliefen und stärker von wirtschaftlicher Kalkulation
+  als von strategischen Zielen bestimmt waren.'
 ---
 
 

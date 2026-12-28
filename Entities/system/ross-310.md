@@ -27,9 +27,17 @@ inara_url: https://inara.cz/elite/starsystem/?search=Ross%20310
 bio: A populous independent system with an agricultural economy, Ross 310 became a battleground between
   lawful and criminal factions in early 3304.
 reserve: Common
-bio_de: Ross 310, ein dicht besiedeltes unabhängiges System mit einer landwirtschaftlich geprägten Wirtschaft,
-  wurde Anfang 3304 zum Schauplatz von Kämpfen zwischen rechtmäßigen und kriminellen Fraktionen.
+bio_de: 'Im März 3304 standen kriminelle Ambitionen kurz davor, die Kontrolle über Ross 310 zu übernehmen,
+  als das Ross 310-Kartell eine koordinierte Offensive gegen Ross 310 Natural Services, die regierende
+  Fraktion des Systems, startete. Toru Jacobs, der für Natural Services sprach, warnte davor, das Kartell
+  sei „gut ausgerüstet und hochorganisiert“, und rief unabhängige Kampfpiloten auf, bei der Abwehr der
+  Übernahme zu helfen.
 
+
+  Der Konflikt zog Söldner und unabhängige Kommandanten in das System, wobei beide Fraktionen erhebliche
+  Belohnungen für Unterstützung auslobten. Anfang April war die Ordnung wiederhergestellt und der Machtanspruch
+  des Kartells gescheitert, obwohl die Episode zeigte, wie schnell kriminelle Organisationen die etablierte
+  Herrschaft in dicht besiedelten unabhängigen Systemen bedrohen konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

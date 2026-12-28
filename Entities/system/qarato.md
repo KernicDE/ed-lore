@@ -27,9 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Qarato
 bio: An independent democratic colony system, Qarato served as a critical logistics hub during Salvation's
   anti-Thargoid campaigns in late 3307.
 reserve: Common
-bio_de: Als unabhängiges demokratisches Koloniesystem diente Qarato Ende 3307 als entscheidender Logistikknotenpunkt
-  während Salvations Kampagnen gegen die Thargoiden.
+bio_de: 'Qarato ist ein unabhängiges demokratisches System mit einer Kolonie- und Raffineriewirtschaft,
+  das an einer strategisch wichtigen Position nahe dem Plejadennebel liegt. Im Dezember 3307 wurde das
+  System zu einem lebenswichtigen Logistikknotenpunkt, als die Streitkräfte von Salvation die Megaschiff
+  Heart of Taurus in Qarato als Sammelpunkt für geheime experimentelle Ausrüstung nutzten, die für den
+  Einsatz antimilitärischer Superwaffen gegen Xeno-Lebensformen bestimmt war.
 
+
+  Piloten sammelten die experimentellen Komponenten in Qarato und lieferten sie an Megaschiffe in Delphi,
+  Maia und Merope, wodurch es Salvation ermöglicht wurde, seine Waffen gegen Thargoid-Invasionen einzusetzen.
+  Die Rolle des Systems bei dieser Operation verdeutlichte, wie Grenzkolonien zu kritischen Knotenpunkten
+  galaxisweiter militärischer Logistiknetzwerke werden konnten, insbesondere während des sich verschärfenden
+  Konflikts mit den Thargoids.'
 ---
 
 <!-- AUTO-GENERATED -->

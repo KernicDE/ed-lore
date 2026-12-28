@@ -9,6 +9,17 @@ related_entities:
 - great-annihilator
 - barnards-loop
 - orion
+bio_de: 'Der Inner Orion Spur ist eine galaktische Subregion – ein Ast des Orionarms, der sich zum galaktischen
+  Kern hin erstreckt und reich an jungen Sternen, Nebeln und jener Sternendichte ist, die die Navigation
+  interessant macht. Die Fimbulthul kartografierte dieses Gebiet von 3309 bis Ende 3310, erkundete Routen
+  und stand nahe dem Great Annihilator in Kontakt mit der Azura Initiative.
+
+
+  Für Entdecker stellt der Spur einen Mittelweg dar: weit genug von der Blase entfernt, um sich wie eine
+  Grenzregion anzufühlen, nahe genug an Orion und Barnards Schleife, um spektakuläre Ausblicke zu bieten.
+  Für die Children Of The Core war er ein Prüfstand. Für Distant Worlds 3 war er eine Erinnerung – der
+  Ort, an dem eine Expedition endete und eine andere begann. Der Spur verändert sich nicht. Die Schiffe,
+  die ihn durchqueren, schon.'
 ---
 
 <!-- AUTO-GENERATED -->

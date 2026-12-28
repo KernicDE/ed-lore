@@ -17,12 +17,19 @@ bio: 'Hart Station is a starport in Elite Dangerous, significant from 3301-07-23
   has reached Hart Station in Bast, Hoard Orbital in Una, and Cantor Terminal in Santjalan.'
 system: Harma
 station_type: Orbital Station
-bio_de: 'Hart Station ist ein Sternenhafen in Elite Dangerous, der vom 23.07.3301 bis zum 11.08.3302 von
-  Bedeutung war. Steht in Verbindung mit Union of Bast Liberals und Newton Dock Medical. Zu den bemerkenswerten
-  Ereignissen gehören: Medizinisches Personal auf Hart Station lobte 765 unabhängige Piloten, die Medikamente
-  ins System Bast geliefert hatten. Die Cerberus-Seuche hat Hart Station in Bast, Hoard Orbital in Una
-  und Cantor Terminal in Santjalan erreicht.'
+bio_de: 'Hart Station ist ein Sternenhafen im Bast-System, der während des Ausbruchs der Zerberus-Seuche
+  im Jahr 3301 zum Schwerpunkt wurde. Im Juli 3301 gehörte die Station zu den ersten, die Infektionen
+  außerhalb der anfänglichen Ausbruchszone meldeten, wobei die Krankenhäuser rasch überlastet wurden,
+  als die Infektionsraten stiegen.
 
+
+  Das medizinische Personal auf Hart Station lobte die 765 unabhängigen Piloten, die Medikamente in das
+  Bast-System lieferten und es ihnen dadurch ermöglichten, Zeit für die Suche nach einem Heilmittel aufzuwenden.
+  Der Durchbruch gelang, als Patienten, die den zeremoniellen Heike-Tee erhielten, eine Besserung zeigten,
+  was zur Entdeckung führte, dass der seltene Tee aus Heike den Erreger heilen konnte. Die Erfahrung auf
+  Hart Station veranschaulichte, wie Sternenhäfen humanitäre Reaktionen auf galaktische Gesundheitskrisen
+  koordinieren konnten, und die entscheidende Rolle gemeinschaftlich organisierter Hilfe in medizinischen
+  Notfällen.'
 ---
 
 <!-- AUTO-GENERATED -->

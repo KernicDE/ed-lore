@@ -29,12 +29,18 @@ bio: 'Sosong is a system in Elite Dangerous, significant from 3308-04-21 to 3308
   placing over ten billion lives at risk.; Sirius Corporation claims the Thargoid incursions prove the
   necessity of its strategic defence pact with the Alliance.'
 reserve: Major
-bio_de: 'Sosong ist ein System in Elite Dangerous, das vom 21.04.3308 bis zum 29.06.3308 von Bedeutung
-  war. Assoziiert mit Salvation und der Allianz. Bemerkenswerte Ereignisse umfassen: Thargoidenflotten
-  fallen in die Systeme Didio, Novas und Sosong ein und gefährden dabei über zehn Milliarden Menschenleben.;
-  Die Sirius Corporation behauptet, die Thargoiden-Einfälle belegten die Notwendigkeit ihres strategischen
-  Verteidigungspakts mit der Allianz.'
+bio_de: 'Sosong ist ein der Föderation nahestehendes System, das im April 3308 zusammen mit Didio und
+  Novas zu den drei Kernsystemen der Supermächte gehörte, die von Thargoid-Flotten überfallen wurden.
+  Der gleichzeitige Angriff brachte über zehn Milliarden Menschen in Gefahr, und Sternenhäfen wurden direkt
+  mit ätzenden Enzymwaffen beschossen, wodurch Hunderttausende Menschen ums Leben kamen.
 
+
+  Die Invasion erfolgte kurz nachdem Aegis offiziell aufgelöst worden war, wodurch Frontline Solutions
+  vorübergehend die ehemalige Aegis-Flotte mit Freiwilligenpiloten betreiben musste. Die Allianz, das
+  Imperium und die Föderation stimmten sich mit Salvation ab, deren von den Guardians abgeleitete Superwaffen
+  sich gegen ähnliche Einfälle als wirksam erwiesen hatten. Sosongs Invasion verdeutlichte die katastrophale
+  Anfälligkeit des menschlichen Raums nach der Auflösung von Aegis und die verzweifelte Abhängigkeit der
+  Supermächte von unerprobten Waffen und Söldnerlogistik zum Schutz ihrer Kerngebiete.'
 ---
 
 <!-- AUTO-GENERATED -->

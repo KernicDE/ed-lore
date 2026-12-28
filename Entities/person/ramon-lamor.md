@@ -8,10 +8,14 @@ mention_count: 4
 bio: Ramon Lamor is the Deputy Communications Officer of Humason Orbital in the Carns system. In July
   3301, he announced plans to shift the system from mining to high-tech operations, acquiring robotics
   for new product lines and replacing extraction and industrial concerns.
-bio_de: Ramon Lamor ist der stellvertretende Kommunikationsoffizier von Humason Orbital im System Carns.
-  Im Juli 3301 kündigte er Pläne an, das System von der Bergbauwirtschaft auf Hightech-Aktivitäten umzustellen,
-  Robotik für neue Produktlinien anzuschaffen und die Extraktions- und Industrieunternehmen zu ersetzen.
-
+bio_de: Ramon Lamor ist stellvertretender Kommunikationsbeauftragter von Humason Orbital im System Carns.
+  Im Juli 3301 kündigte er ehrgeizige Pläne an, die Wirtschaft des Systems von der Bergbauwirtschaft auf
+  Hightech-Tätigkeiten umzustellen, nachdem Berichte darauf hindeuteten, dass der Bergbau unwirtschaftlich
+  werden würde. Lamor skizzierte ein umfangreiches Beschaffungsprogramm für Robotertechnik zur Unterstützung
+  neuer Produktlinien, die sowohl Abbaubetriebe als auch industrielle Unternehmen ersetzen sollten. Er
+  sagte bestehenden Unternehmen während des Übergangs finanzielle und logistische Unterstützung zu und
+  stellte den Wandel als eine Gelegenheit für Carns dar, zu einem größeren Akteur in der regionalen Wirtschaft
+  zu werden.
 ---
 
 

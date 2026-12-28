@@ -26,9 +26,20 @@ edsm_url: https://www.edsm.net/en/system/id/24482/name/Electra
 inara_url: https://inara.cz/elite/starsystem/?search=Electra
 bio: An independent cooperative system near the Pleiades, Electra was the site of the first confirmed
   Basilisk Interceptor encounters in late 3303.
-bio_de: Electra ist ein unabhängiges Kooperationssystem in der Nähe der Plejaden und war Ende 3303 der
-  Ort der ersten bestätigten Begegnungen mit Basilisk-Abfangjägern.
+bio_de: 'Im November 3303 kam es zu einer beunruhigenden Eskalation des Thargoidenkonflikts, als Piloten
+  im Elektra-System auf eine neue Klasse außerirdischer Schiffe stießen. Die Pilotenföderation stufte
+  sie schnell als Basilisk Interceptor ein – größer und schwerer bewaffnet als die zuvor dokumentierten
+  Varianten Scout und Cycl. Hohe Konzentrationen dieser Schiffe machten Elektra bald zu einem der gefährlichsten
+  Systeme im besiedelten Raum.
 
+
+  Aegis reagierte, indem sie Elektra als Schwerpunkt für die Anti-Thargoiden-Operationen bestimmte und
+  so Kampfpiloten aus der gesamten Galaxis zu einer verzweifelten Aktion zum Halten der Stellung heranzog.
+  The Hive, die das System kontrollierende kooperative Fraktion, musste feststellen, dass ihre Industriewirtschaft
+  vollständig von der militärischen Krise überschattet wurde, die sich in ihrem Himmel entfaltete. Elektras
+  kurzer, aber intensiver Moment in den Schlagzeilen zeigte, wie schnell sich die Thargoidenbedrohung
+  weiterentwickelte und die menschlichen Verteidigungsvorbereitungen mit jeder neu entdeckten Variante
+  übertraf.'
 ---
 
 

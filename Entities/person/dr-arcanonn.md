@@ -7,10 +7,20 @@ last_seen_date: '3301-05-23'
 mention_count: 4
 bio: The founder of the Canonn Interstellar Research Group, Dr Arcanonn was among the first scientists
   to successfully recover and study an Unknown Artefact, challenging Federal secrecy over alien technology.
-bio_de: Der Gründer der Canonn Interstellar Research Group, Dr. Arcanonn, gehörte zu den ersten Wissenschaftlern,
-  die erfolgreich ein Unbekanntes Artefakt bargen und untersuchten, und stellte sich damit der Geheimhaltung
-  der Föderation bezüglich außerirdischer Technologie entgegen.
+bio_de: 'Dr. Arcanonn gründete die Canonn Interstellar Research Group als Gemeinschaftsprojekt zur Untersuchung
+  der rätselhaften Artefakte, die im gesamten menschlichen Raum auftauchten. Im Mai 3301 gelang es seinem
+  Team nach der Organisation einer systemweiten Suche unter Beteiligung Dutzender Kommandanten, ein Unbekanntes
+  Artefakt von einem Konvoi der Federal Navy zu bergen, dessen Schiffe durch die Strahlung des Objekts
+  außer Gefecht gesetzt worden waren.
 
+
+  Das Artefakt trotzte jeder Analyse, widerstand den Entnahmeversuchen und beschädigte die Systeme jedes
+  Schiffes, das es transportierte. Frustriert über die Zurückhaltung der Föderation stellte Arcanonn der
+  Regierung von Präsidentin Halsey eine öffentliche Forderung: „Im Namen der gesamten Menschheit fordern
+  mein Team und ich Antworten. Die potenziellen Folgen der Existenz des Artefakts sind überwältigend.“
+  Sein Einsatz für Transparenz trug dazu bei, das Narrativ von Vertuschungsmaßnahmen der Regierung in
+  Bezug auf außerirdische Technologie zu etablieren, und führte Canonn auf seinen Weg als einer der führenden
+  unabhängigen Forschungsorganisationen der Galaxie.'
 ---
 
 

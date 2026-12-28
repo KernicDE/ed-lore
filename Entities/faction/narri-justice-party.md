@@ -13,9 +13,18 @@ related_entities:
 - iiss
 bio: A local faction in the Narri system, the Narri Justice Party oversaw construction of a Utopian military
   installation to defend the Sim-Archive from Thargoid attack in mid-3304.
-bio_de: Die Narri Justice Party, eine lokale Fraktion im Narri-System, überwachte Mitte 3304 den Bau einer
-  militärischen Einrichtung der Utopia, die das Sim-Archive vor Angriffen der Thargoiden schützen sollte.
+bio_de: 'Im Mai 3304 übernahm Narri Justice Party die Verantwortung für eines der strategisch sensibelsten
+  Projekte Utopias: den Bau einer militärischen Anlage zum Schutz des Sim-Archive vor potenziellen Thargoid-Angriffen.
+  Das Sim-Archive, das die digitalisierten Bewusstseinsmuster utopischer Bürger enthielt, stellte einen
+  einzigartigen kulturellen und technologischen Wert dar, den Pranav Antal um jeden Preis schützen wollte.
 
+
+  Die Justice Party koordinierte Materiallieferungen nach Bobko City und organisierte den Schutz von Händlern
+  gegen Piratenüberfälle, die den Baustellenverkehr auszunutzen suchten. Ihre Verbindungen zu Aegis und
+  dem Imperial Internal Security Service deuteten auf eine umfassendere defensive Koordination jenseits
+  der üblichen isolationistischen Haltung Utopias hin. Die Rolle der Narri Justice Party zeigte, wie selbst
+  lokale Fraktionen in galaxisweite strategische Angelegenheiten einbezogen werden konnten, wenn sich
+  in ihrem Gebiet Güter von universeller Bedeutung befanden.'
 ---
 
 

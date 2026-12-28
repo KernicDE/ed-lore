@@ -26,13 +26,17 @@ second_economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: true
-bio_de: 'Bond Hub ist ein System in Elite Dangerous und war vom 3301-11-02 bis 3302-04-22 bedeutsam. Assoziiert
-  mit Canonn Interstellar Research Group. Bemerkenswerte Ereignisse sind unter anderem: Professor D Luffy
-  an Bond Hub im System Varati bittet um Metalle (meta-alloys), um die technologische Plage einzudämmen,
-  von der Stationen betroffen sind. Dr. Arcanonn vom Canonn Interstellar Research Group dringt an die
-  Piloten, den Verkauf von Unknown Artefacts einzustellen, und verweist dabei auf eine starke Korrelation
-  zwischen dem Verkauf von UAs ...'
+bio_de: 'Bond Hub ist ein Sternenhafen im System Varati, der von der technologischen Plage von 3301–3302
+  betroffen war. Im November 3301 bestätigte die Ingenieurin Stana Chapple, dass die Station technische
+  Schwierigkeiten einschließlich Systemstörungen und Stromausfällen erlebte, die Teil einer sich ausbreitenden
+  Welle von Problemen waren, die auch 64 Arietis, Warkushanui und Weyn Dock betraf.
 
+
+  Die Station wurde zu einem Schwerpunkt der Bemühungen der Canonn Interstellar Research Group, Unknown
+  Artefacts zu verstehen, wobei Professor D. Luffy für Meta-Legierungen zur Umkehrung der technologischen
+  Plage warb. Bond Hub wurde schließlich wiederhergestellt, und das Canonn nutzte die Station als Basis
+  zur Koordinierung der Forschung über die außerirdischen Artefakte, die in bewohntem Raum Stationsstörungen
+  verursachten.'
 ---
 
 <!-- AUTO-GENERATED -->

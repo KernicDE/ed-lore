@@ -8,10 +8,20 @@ mention_count: 3
 bio: A leading researcher with the Canonn Interstellar Research Group, Dr Arcanonn confirmed the discovery
   of alien barnacle structures in the Pleiades Nebula and pioneered early meta-alloy investigations in
   early 3302.
-bio_de: Als führender Forscher der Canonn Interstellar Research Group bestätigte Dr Arcanonn die Entdeckung
-  außerirdischer Barnacle-Strukturen im Plejadennebel und leistete Anfang 3302 Pionierarbeit bei den frühen
-  Untersuchungen von Meta-Legierungen.
+bio_de: 'Im Januar 3302 machte Dr. Arcanonn von der Canonn Interstellar Research Group eine Entdeckung,
+  die das Verständnis der Menschheit von außerirdischem Leben grundlegend verändern sollte: die Bestätigung
+  außerirdischer „Barnacle“-Strukturen auf mindestens zwei Planeten im Pleiaden-Nebel. Der Fund lieferte
+  den ersten konkreten Beweis dafür, dass mit den Thargoids in Verbindung stehende biologische Formationen
+  nicht nur als treibende Artefakte, sondern als verankerte, planetengebundene Organismen mit komplexen
+  Fähigkeiten zur Mineralgewinnung existierten.
 
+
+  Arcanonn erkannte die Tragweite sofort und startete eine vierwöchige Untersuchung von Meta-Legierungen
+  und ihrem Zusammenhang mit den unbekannten Artefakten, die Sternenhäfen im bewohnten Raum lahmlegten.
+  Seine Arbeit schuf die grundlegende Verbindung zwischen Barnacle-Fundorten, der Produktion von Meta-Legierungen
+  und der technologischen Seuche – eine Ursache-Wirkungs-Kette, die letztlich die Entwicklung von Gegenmaßnahmen
+  ermöglichen würde. Obwohl spätere Forscher seine Ergebnisse weiter ausarbeiten und verfeinern würden,
+  bleiben Arcanonns frühe Beiträge zentral für die wissenschaftliche Darstellung des Erstkontakts.'
 ---
 
 

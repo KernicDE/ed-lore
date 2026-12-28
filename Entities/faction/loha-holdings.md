@@ -13,9 +13,20 @@ related_entities:
 - sirius-corporation
 bio: A corporate faction in the Loha system, Loha Holdings fought a brief but intense war against the
   New Loha Party in late 3304, ending a long-standing rivalry.
-bio_de: Eine gesellschaftliche Fraktion im Loha-System, kämpfte Loha Holdings Ende 3304 einen kurzen,
-  aber intensiven Krieg gegen die New Loha Party und beendete damit eine langjährige Rivalität.
+bio_de: 'Im November 3304 eskalierte eine langjährige Rivalität zwischen Loha Holdings und der New Loha
+  Party im Loha-System zu einem offenen Konflikt. Die Unternehmensfraktion, die von Interessengruppen
+  wie der Cordova Group unterstützt wurde, stellte sich ihrem politischen Rivalen in einem Krieg, der
+  tiefe Spaltungen innerhalb der Regierungsstruktur des Systems widerspiegelte – Spaltungen, die über
+  Jahre hinweg unter einer Oberfläche kooperativer Stabilität gegärt hatten.
 
+
+  Der Konflikt endete ebenso abrupt, wie er begonnen hatte, da beide Fraktionen innerhalb weniger Tage
+  einen Waffenstillstand akzeptierten. Die rasche Lösung legte nahe, dass keine der beiden Seiten einen
+  entscheidenden Vorteil erlangt hatte oder dass externer Druck von Beobachtern der Allianz und der Sirius
+  Corporation eine ausgehandelte Einigung erzwungen hatte. Die Rolle von Loha Holdings in dieser Episode
+  verdeutlichte, wie sich Unternehmen in unabhängigen Systemen als eigenständige politische Fraktionen
+  verhalten, Militärkräfte stellen und mit derselben Intensität um territoriale Kontrolle konkurrieren
+  können wie ideologische oder demokratische Bewegungen.'
 ---
 
 

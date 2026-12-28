@@ -26,9 +26,18 @@ edsm_url: https://www.edsm.net/en/system/id/15548/name/Dajoar
 inara_url: https://inara.cz/elite/starsystem/?search=Dajoar
 bio: A populous independent agricultural system, Dajoar was among the first systems outside the initial
   outbreak zone to be struck by the Cerberus Plague in mid-3301.
-bio_de: Dajoar, ein dicht besiedeltes unabhängiges Agrarsystem, gehörte Mitte 3301 zu den ersten Systemen
-  außerhalb der anfänglichen Ausbruchszone, die von der Cerberus-Seuche heimgesucht wurden.
+bio_de: 'Dajoar, mit über zweieinhalb Milliarden Einwohnern, fungiert als unabhängige landwirtschaftliche
+  Genossenschaft unter der Social Eleu Progressive Party. Seine Wirtschaft dreht sich um Landwirtschaft
+  und Industrie und macht es zu einem der am dichtesten besiedelten unabhängigen Systeme in seinem Sektor.
 
+
+  Der Juli 3301 brachte eine beispiellose Krise, als isolierte Fälle der Cerberus-Seuche auftraten, die
+  mit Reisenden in Verbindung gebracht wurden, die die Quarantäne von BD-02 4304 verlassen hatten, bevor
+  Beschränkungen durchgesetzt werden konnten. Chief Medical Officer Carl Simmons bestätigte die Infektionen
+  kurz nach ähnlichen Berichten aus Eleu und 20 Ophiuchi. Alle drei Systeme erklärten den Ausnahmezustand
+  und baten um den Schutz ihrer Hilfskonvois durch Kampfpiloten, was zeigte, wie schnell eine Krankheit
+  über Lichtjahre hinweg springen konnte, wenn der interstellare Reiseverkehr die Eindämmungsprotokolle
+  überholte.'
 ---
 
 

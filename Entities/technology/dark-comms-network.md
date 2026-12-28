@@ -9,12 +9,20 @@ bio: The dark-comms network is an encrypted communications system used by the Ne
   Army to coordinate terrorist operations across the galaxy. In 3307 it was identified by ACT investigators
   as bearing striking similarities to the Omega Grid employed by Imperial Intelligence, raising disturbing
   questions about how the NMLA obtained such sophisticated technology.
-bio_de: Das Dark-Comms-Netzwerk ist ein verschlüsseltes Kommunikationssystem, das von der Neo-Marlinist
-  Liberation Army zur Koordination terroristischer Operationen in der gesamten Galaxis eingesetzt wird.
-  Im Jahr 3307 stellten Ermittler der ACT fest, dass es auffällige Ähnlichkeiten mit dem von Imperial
-  Intelligence verwendeten Omega Grid aufweist, was besorgniserregende Fragen darüber aufwarf, wie die
-  NMLA eine so hochentwickelte Technologie erwerben konnte.
+bio_de: 'Das Dunkelkommunikationsnetz der NMLA war das technologische Rückgrat der tödlichsten Terroranschlagkampagne
+  der galaktischen Geschichte, ein verschlüsseltes Kommunikationssystem, das es Neo-Marlinist-Agenten
+  monatelang ermöglichte, Sternenhafen-Anschläge und politische Attentate unentdeckt zu koordinieren.
+  Anfang 3308 enthüllte ACT-Mitführer Captain Saskia Landau, dass das Netz auffällige Ähnlichkeiten mit
+  dem Omega Grid aufwies – einem ausgeklügelten System, das ausschließlich vom Imperial Intelligence zur
+  Koordination geheimer Operationen genutzt wurde –, was darauf hindeutete, dass Elemente innerhalb des
+  eigenen Sicherheitsapparats des Imperiums die Terroristen unterstützt hatten.
 
+
+  ACTs anschließende Kampagne, Omega-Grid-Bakensysteme in Systemen wie HIP 290 ausfindig zu machen und
+  zu entschlüsseln, machte die technische Ausgefeiltheit der Infrastruktur der NMLA deutlich. Abgefangener
+  Kommunikation entnommene Teilschlüssel ermöglichten es unabhängigen Piloten, bei der Entschlüsselung
+  des Netzes zu helfen, doch die Erkenntnis, dass Technologie des Imperial Intelligence gegen Bürger des
+  Imperiums eingesetzt worden war, bleibt eine der beunruhigendsten unbeantworteten Fragen der NMLA-Krise.'
 ---
 
 

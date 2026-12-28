@@ -13,10 +13,20 @@ related_entities:
 - herculean-machines
 bio: An independent media organisation active in late 3304, Broadcast Cobra sought to revolutionise galactic
   journalism by constructing a mobile broadcasting megaship capable of reaching frontier systems.
-bio_de: Eine unabhängige Medienorganisation, die Ende 3304 aktiv war. Broadcast Cobra strebte danach,
-  den galaktischen Journalismus zu revolutionieren, indem sie ein mobiles Übertragungsmegaschiff errichtete,
-  das in Grenzsysteme vordringen konnte.
+bio_de: 'Im Oktober 3304 kündigte Broadcast Cobra einen ehrgeizigen Plan an, in dem System HIP 16038 ein
+  Megaschiff zu bauen, das als mobiles Übertragungsstudio dienen sollte. Die Journalistin Alessandra Koa,
+  die im Namen der Organisation sprach, erklärte, dass das Schiff die Übertragung in Systeme jenseits
+  der Reichweite herkömmlicher Rundfunkanstalten ermöglichen würde – eine erhebliche Ausweitung des Medienzugangs
+  für Grenzgebiete, deren Bevölkerung von den großen, in Sol und Achenar ansässigen Netzwerken regelmäßig
+  ignoriert wurde.
 
+
+  Das Projekt fand die Unterstützung sowohl der Allianz als auch des Federal Security Service, was darauf
+  hindeutet, dass selbst offizielle Institutionen den Wert unabhängiger Medieninfrastruktur erkannten.
+  Obwohl sich die Betriebszeit des Megaschiffs als kurz erwies, inspirierte das Modell von Broadcast Cobra
+  spätere Bemühungen, die galaktische Nachrichtenverbreitung zu dezentralisieren. Die Organisation zeigte,
+  dass Journalismus im 34. Jahrhundert ebenso viel Mobilität wie Glaubwürdigkeit erforderte und dass die
+  entlegensten Systeme Geschichten hatten, die es wert waren, erzählt zu werden.'
 ---
 
 

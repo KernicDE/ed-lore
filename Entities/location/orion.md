@@ -9,6 +9,22 @@ related_entities:
 - fimbulthul
 - barnards-loop
 - col-70
+bio_de: 'Orion. Der Jäger. Ein Sternbild, das jede menschliche Kultur kannte, die je nach oben blickte
+  — und jetzt ein Reiseziel.
+
+
+  John Ermitage wählte es für Distant Worlds 3, nicht weil es einfach war, sondern weil es notwendig war.
+  „Um sicherzugehen, dass eine bestimmte Situation in diesem Gebiet unter wachsamen Augen steht“, sagte
+  er zu Lya. Bei der Situation handelte es sich um Collinder 70 und das dahinterliegende Umbra Sagittarii.
+  Die Route erforderte es, den durch Genehmigungen gesperrten COL-70-Sektor zu umgehen, die Strahlungsgefahren
+  von Barnards Schleife zu navigieren und Außenposten dort zu errichten, wo zuvor keine existiert hatten.
+  Cal erklärte sich bereit zu helfen, wenn auch widerwillig, denn Orion war ein Gebiet, das er verstand
+  — alter Raum, Raum vor der Föderation, die Art von Region, in der moderne Instrumente manchmal versagen
+  und ältere Instinkte triumphieren.
+
+
+  Der Jäger trägt eine Keule und einen Löwenpelz. Die DW3-Expedition trug Sensorsysteme und Hoffnung.
+  Beides sind, in gewisser Weise, Waffen.'
 ---
 
 <!-- AUTO-GENERATED -->

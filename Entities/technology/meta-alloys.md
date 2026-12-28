@@ -9,12 +9,22 @@ bio: 'meta-alloys is a technology in Elite Dangerous, mentioned from 3302-01-08 
   Dr Arcanonn of the Canonn Interstellar Research Group confirmed the discovery of alien ''barnacle''
   structures on at least two planets in the Pleiade...; Following the discovery of alien barnacles in
   the Pleiades Nebula, technical personnel at Obsidian Orbital conducted an eleventh-hour experiment us...'
-bio_de: 'Meta-Legierungen sind eine Technologie in Elite Dangerous, die vom 08.01.3302 bis zum 12.10.3303
-  erwähnt wird. Wichtige Entwicklungen: Dr Arcanonn von der Canonn Interstellar Research Group bestätigte
-  die Entdeckung fremdartiger „Barnacle“-Strukturen auf mindestens zwei Planeten in den Pleiade...; Nach
-  der Entdeckung fremdartiger Barnacles im Plejaden-Nebel führten Techniker in der Obsidian Orbital ein
-  Experiment in letzter Minute mit ... durch'
+bio_de: 'Meta-Legierungen sind ein einzigartiges Material, das von außerirdischen Seepockenstrukturen
+  erzeugt wird, die 3302 im Plejadennebelfel entdeckt wurden. Diese organometallischen Verbundwerkstoffe
+  besitzen bemerkenswerte Eigenschaften: Sie können von Thargoiden verursachte Stationsstörungen beheben,
+  Schiffsensoren vor außerirdischen Störungen schützen und als Katalysator für fortschrittliche menschliche
+  Technologie dienen. Die Forschung von Professor Ishmael Palin etablierte Meta-Legierungen als erstes
+  kommerziell rentables außerirdisches Produkt der Menschheit und verwandelte sie von einer wissenschaftlichen
+  Kuriosität in eine strategisch entscheidende Ressource.
 
+
+  Die Entdeckung löste sofort einen Wettlauf der Supermächte um die Kontrolle über die Seepockenstandorte
+  aus, wobei Streitkräfte der Föderation, des Imperiums und der Allianz entsandt wurden, um die Abbauverträge
+  zu sichern. Meta-Legierungen erwiesen sich als gefährlich destabilisierend – Thargoiden-Schiffe verteidigten
+  die Seepockenstandorte aktiv, und die Hetzjagd auf deren Abbau brachte unabhängige Piloten in direkten
+  Konflikt mit außerirdischen Verteidigungssystemen. Obwohl spätere technologische Entwicklungen die Abhängigkeit
+  der Menschheit von Meta-Legierungen verringerten, bleiben sie ein Symbol sowohl für das Potenzial als
+  auch für die Gefahren der Ausbeutung außerirdischen Lebens.'
 ---
 
 

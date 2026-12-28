@@ -10,9 +10,19 @@ related_entities:
 - vox-galactica
 bio: The security force responsible for Fort Dixon starport in the Vega system, Fort Dixon Security became
   embroiled in one of the era's most puzzling criminal investigations.
-bio_de: Die für den Sternenhafen Fort Dixon im Vega-System verantwortliche Sicherheitsorganisation Fort
-  Dixon Security geriet in eine der rätselhaftesten Kriminalermittlungen jener Zeit.
+bio_de: 'Die Fort Dixon Security ist die für Rechtseinhaltung und Stationsicherheit zuständige Abteilung
+  des Sternenhafens Fort Dixon im Vega-System. Im April 3305 leitete die Einheit eine umfangreiche Untersuchung
+  ein, nachdem die von Commander Bjorn Lennox angedockte Diamondback Explorer aus einer versiegelten Hangarbucht
+  gestohlen worden war, wobei es der Dieb irgendwie geschafft hatte, jede Schutzebene des Sicherheitsnetzwerks
+  und der Genehmigungsprüfungen der Station zu umgehen.
 
+
+  Die unter der Leitung von Sicherheitschefin Misaki Sanders stehende Untersuchung identifizierte den
+  Raumschifftechniker Gan Romero als den Täter. Romero hatte elf Jahre lang bei Fort Dixon gearbeitet
+  und war vorbestraft, führte ein stabiles Familienleben und schien kein Motiv zu haben. Der Fall entwickelte
+  sich zu einem der faszinierendsten Rätsel der Epoche, wobei Spekulationen Romeros unerklärliche Handlungen
+  schließlich mit telepathischem Kontakt zu einer unbekannten außerirdischen Intelligenz und den Berichten
+  über Visionen der ehemaligen Präsidentin Jasmina Halsey in Verbindung brachten.'
 ---
 
 

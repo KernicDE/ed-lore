@@ -12,9 +12,20 @@ related_entities:
 - santa-muerte
 bio: A corporate logistics firm best known for its annual festive gift-transport campaigns between 3301
   and 3303, Clauss Incorporated operated under CEO Nicolas St Clauss.
-bio_de: Clauss Incorporated war eine Logistikfirma, die vor allem für ihre jährlichen festlichen Geschenktransportkampagnen
-  zwischen 3301 und 3303 bekannt ist und unter CEO Nicolas St Clauss operierte.
+bio_de: 'Clauss Incorporated baute eine ungewöhnliche Unternehmensidentität rund um die freundliche Stimmung
+  der festlichen Jahreszeit auf. Jedes Jahr von 3301 bis 3303 organisierte das Unternehmen einen weihnachtlichen
+  Aufruf, in dem es die Piloten aufforderte, persönliche Geschenke von Frost Dock im Njambalba-System
+  zu Clauss Port im Santa-Muerte-System zu transportieren. CEO Nicolas St Clauss dankte den Teilnehmern
+  persönlich und pflegte einen Ruf für unternehmerische Gastfreundschaft, der in einer Galaxie auffiel,
+  in der die meisten Logistikunternehmen die anonyme Effizienz dem Gemeinschaftsengagement vorzogen.
 
+
+  Die Kampagnen zeigten, wie selbst routinemäßige Frachtoperationen durch narrative Einbettung in Markenbildungsmaßnahmen
+  umgewandelt werden konnten. Indem er Clauss Incorporated mit der Großzügigkeit der Feiertage statt mit
+  reinem Gewinn assoziierte, schuf Nicolas St Clauss emotionale Bindungen an die Pilotengemeinschaft,
+  die über eine einzelne Saison hinaus Bestand hatten. Obwohl die Aktivitäten der Fraktion im Vergleich
+  zu großen unternehmerischen Logistiknetzwerken bescheidenen Umfangs waren, hinterließen ihre festlichen
+  Kampagnen einen unverwechselbaren Eindruck in der Kultur des unabhängigen Gütertransports.'
 ---
 
 

@@ -16,13 +16,20 @@ bio: 'Loren''s Legion is a organization active in Elite Dangerous lore from 3302
   investigator Cornelius Gendymion releases a statement suggesting Federal Times reporter Elaine Boyd''s
   investigations into the Antares and ...; Loren''s Legion places an open order for tantalum to satisfy
   a spike in client demand.'
-bio_de: 'Loren''s Legion ist eine Organisation, die im Hintergrundgeschehen von Elite Dangerous vom 12.01.3302
-  bis zum 16.03.3303 aktiv ist. Sie steht häufig in Verbindung mit Prism, Hiram''s Anchorage und Adle''s
-  Armada. Zu den wichtigsten Aktivitäten gehören: Der kaiserliche Ermittler Cornelius Gendymion gibt eine
-  Erklärung ab, in der er die Ermittlungen der Federal-Times-Reporterin Elaine Boyd zu Antares und … andeutet;
-  Loren''s Legion gibt eine offene Bestellung über Tantal auf, um einem sprunghaften Anstieg der Kundennachfrage
-  nachzukommen.'
+bio_de: 'Loren''s Legion ist eine unabhängige Fraktion, die das Prism-System und seinen Sternenhafen Hiram''s
+  Anchorage kontrolliert. Die Organisation ist nach Lady Kahina Tijani Loren benannt, der imperialen Senatorin
+  und Entdeckerin, die auch als Salomé bekannt ist und deren umstrittener Prozess im Oktober 3302 der
+  Fraktion galaktische Bekanntheit verschaffte.
 
+
+  Während Loren''s Prozess in der Prism Hall of Justice setzten Loren''s Legion und imperiale Streitkräfte
+  enge Sicherheitsmaßnahmen rund um Hiram''s Anchorage durch, während die Anwesenheit von Admiral Denton
+  Patreus Fragen nach der richterlichen Unabhängigkeit aufwarf. Im März 3303 startete die Fraktion eine
+  erfolgreiche Aktion zur Beschaffung von Tantal zur Bewältigung wirtschaftlicher Probleme, an der sich
+  Hunderte unabhängiger Piloten beteiligten und Materialien nach Hiram''s Anchorage lieferten. Die Verbindung
+  von Loren''s Legion zur Salomé-Verschwörung, dem Antares-Rätsel und den umfassenderen Machtkämpfen innerhalb
+  des Imperiums machte sie zu einem bedeutenden Akteur in den politischen Intrigen der frühen 3300er-Jahre,
+  selbst als das Schicksal ihrer Gründerin von Kontroversen umgeben blieb.'
 ---
 
 

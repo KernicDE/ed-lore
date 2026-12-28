@@ -27,9 +27,20 @@ inara_url: https://inara.cz/elite/starsystem/?search=Amitrite
 bio: An Imperial military system with a tourism economy, Amitrite became a deadly trap for refugees fleeing
   the Pegasi Pirate War in September 3301.
 reserve: Depleted
-bio_de: Als imperiales Militärsystem mit einer auf Tourismus ausgerichteten Wirtschaft wurde Amitrite
-  im September 3301 zu einer tödlichen Falle für Flüchtlinge, die vor dem Pegasi Pirate War flohen.
+bio_de: 'Der September 3301 brachte eine humanitäre Katastrophe über das Amitrite-System, als Piraten
+  Flüchtlinge angriffen, die vor dem Pegasi Pirate War flohen. Die Defence Force of Amitrite, die bereits
+  darum kämpfte, die Ordnung in einem von Lavigny''s Legion kontrollierten System mit kaum zweihunderttausend
+  Einwohnern aufrechtzuerhalten, gab eine verzweifelte Warnung heraus: Ihre Kräfte seien zu stark überfordert,
+  um zivile Konvois zu schützen, und Flüchtlinge sollten das System entweder ganz meiden oder in schwer
+  bewaffneten Gruppen reisen.
 
+
+  Die Angriffe enthüllten die brutale Realität interstellarer Konflikte für Nichtkombattanten. Zivilisten,
+  die einer Kriegszone entkommen waren, fanden sich auf vermeintlich sicherem Gebiet als Ziele wieder,
+  gefangen zwischen den Raubzügen der Kumo Crew und der Unfähigkeit der Imperial Navy, umfassende Geleitschutz
+  zu bieten. Amitrites Erfahrung zeigte, wie sich Flüchtlingskrisen über mehrere Systeme hinweg fortsetzen
+  und kaskadieren konnten, wobei sie selbst die Verteidigungskapazitäten militarisierter Gebiete überforderten
+  und verzweifelte Menschen zu unmöglichen Entscheidungen über die Risiken zwangen, die sie eingehen wollten.'
 ---
 
 <!-- AUTO-GENERATED -->

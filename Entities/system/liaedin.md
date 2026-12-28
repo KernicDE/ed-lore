@@ -26,9 +26,18 @@ edsm_url: https://www.edsm.net/en/system/id/10533/name/Liaedin
 inara_url: https://inara.cz/elite/starsystem/?search=Liaedin
 bio: A Federation extraction system controlled by the Volungu Crimson Fortune Company, Liaedin was among
   the systems worst hit by the Volungu Blight in early 3301.
-bio_de: Liaedin ist ein Förderungssystem der Föderation unter der Kontrolle der Volungu Crimson Fortune
-  Company und gehörte Anfang 3301 zu den vom Volungu-Seuchenzug am schwersten betroffenen Systemen.
+bio_de: 'Bis Februar 3301 hatte die Volungu-Seuche trotz Quarantänemaßnahmen bereits Hunderte von Menschenleben
+  in Liaedin, LHS 3505 und Furbaide gefordert. Der Erreger breitete sich rasch unter den Bevölkerungen
+  aus, überforderte die örtlichen medizinischen Einrichtungen und machte die Grenzen der Unternehmensgesundheitsinfrastruktur
+  in Grenz-Extraktionssystemen deutlich.
 
+
+  Hoffnung keimte an Bord von Effinger Port auf, als das medizinische Personal einen therapeutischen Durchbruch
+  erzielte. Aisling Duval hatte Forschungsteams und Diagnosegeräte aus ihrem persönlichen Mäzenatinnennetzwerk
+  bereitgestellt, wodurch es den Ärzten möglich wurde, das Verhalten des Erregers zu ermitteln und eine
+  wirksame therapeutische Reaktion zu entwickeln. Der Erfolg glänzte Duvals Ruf als humanitäre Mäzenin
+  auf und bewies zugleich, dass rasches interstellares Zusammenwirken selbst neuartige biologische Bedrohungen
+  überwinden konnte.'
 ---
 
 

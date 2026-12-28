@@ -9,11 +9,19 @@ bio: The Cobra Mk III is a classic multipurpose spacecraft manufactured by Faulc
   its versatility and enduring popularity among independent pilots. An antique Cobra Mk III interred at
   the Tionisla Orbital Graveyard in 3302 became the subject of a mysterious encrypted transmission that
   attracted inter-superpower intelligence interest.
-bio_de: Die Cobra Mk III ist ein klassisches Mehrzweckraumschiff von Faulcon DeLacy, das für seine Vielseitigkeit
-  und seine anhaltende Beliebtheit bei unabhängigen Piloten bekannt ist. Eine antike, im Jahr 3302 auf
-  dem Tionisla Orbital Graveyard beigesetzte Cobra Mk III wurde Gegenstand einer geheimnisvollen verschlüsselten
-  Übertragung, die das Aufklärungsinteresse zwischen den Supermächten weckte.
+bio_de: 'Die Cobra Mk III ist seit Jahrzehnten eines der am weitesten verbreiteten Schiffe in der Galaxis
+  und wird von Händlern, Entdeckern und Kampfpiloten gleichermaßen wegen ihrer ausgewogenen Leistungsmerkmale
+  und umfangreichen Anpassungsmöglichkeiten geschätzt. Ihr ikonischer Status hat sie zu einem festen Bestandteil
+  unabhängiger Operationen in allen drei Supermächten gemacht, und sie dient weiterhin als zuverlässiges
+  Arbeitstier für Kommandanten jeden Erfahrungsstands.
 
+
+  Im August 3302 wurde eine antike Cobra Mk III mit der ungewöhnlichen Rumpfregistrierung „Cor meum et
+  animam“ auf dem Tionisla Orbital Graveyard bestattet, wo ihr Bordbake kurzzeitig die sich wiederholende
+  Sequenz „OTSEAFOTSEAF“ übertrug, bevor sie ausfiel. Später entschlüsselten Laiengruppen das Signal teilweise
+  und gaben eine Zahlenfolge von unbekannter Bedeutung preis, während die Nachrichtendienste der Allianz,
+  des Imperiums und der Föderation die Nachricht untersuchten. Der Vorfall trug zur Sammlung ungeklärter
+  Anomalien im tiefen Raum bei, die die galaktische Gemeinschaft weiterhin faszinieren.'
 ---
 
 

@@ -13,10 +13,20 @@ related_entities:
 - league-of-reparation
 bio: A corporate logistics firm active in the Niflhel system in mid-3304, Niflhel Corp coordinated large-scale
   commodity deliveries to Biruni Port with support from hundreds of independent pilots.
-bio_de: Niflhel Corp war ein Unternehmen für Unternehmenslogistik, das Mitte des Jahres 3304 im Niflhel-System
-  aktiv war, und koordinierte mit Unterstützung von Hunderten unabhängiger Piloten großangelegte Lieferungen
-  von Rohstoffen zum Sternenhafen Biruni Port.
+bio_de: 'Im Juni 3304 demonstrierte Niflhel Corp die Effizienz der unternehmerischen Lieferkettenverwaltung,
+  als sie offene Bestellungen über Kobalt, Halbleiter und synthetische Gewebe aufgab, die nach Biruni
+  Port geliefert werden sollten. Hunderte von Piloten reagierten und verursachten einen logistischen Aufschwung,
+  der sowohl die Beschaffungskapazitäten des Unternehmens als auch die Bereitschaft der Pilotengemeinschaft
+  zur Teilnahme an gut organisierten Handelskampagnen unter Beweis stellte.
 
+
+  Die Verbindungen des Unternehmens zu Rackham Capital Investments und seine Nähe zu den Operationen von
+  Aegis und Alliance Interpol ließen vermuten, dass es innerhalb eines Netzwerks von Organisationen tätig
+  war, die den Materialbedarf für die Kriegsanstrengungen gegen die Thargoiden deckten. Ihr kurzer, aber
+  intensiver Zeitraum dokumentierter Aktivitäten fiel mit der Krise der League of Reparation zusammen,
+  in deren Verlauf Biruni Port sowohl ein logistisches Drehkreuz als auch ein Ort politischer Bedeutung
+  war. Die Fähigkeit von Niflhel Corp, Lieferungen trotz regionaler Instabilität sicherzustellen, bewies
+  die Widerstandsfähigkeit unternehmerischer Logistiknetzwerke selbst in Phasen erhöhten Sicherheitsbedenks.'
 ---
 
 

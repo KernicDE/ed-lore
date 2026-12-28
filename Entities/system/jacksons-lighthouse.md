@@ -9,6 +9,20 @@ related_entities:
 - first-lattice
 - inra
 - colonia
+bio_de: 'Jackson''s Lighthouse ist ein Neutronensternsystem auf der Route zwischen der Bubble und Colonia
+  – eine Zwischenstation für Piloten, die die Neutronenautobahn passieren und auf dem eine FSD-Aufladung
+  durch das extreme Magnetfeld eines kollabierten Sterns ermöglicht wird. Das System ist nach seiner Funktion
+  benannt: ein Leuchtturm in der Dunkelheit, der Reisende durch einen der am stärksten frequentierten
+  Tiefraumkorridore der Galaxie führt.
+
+
+  Während der Distant Worlds 3-Expedition wurde Jackson''s Lighthouse in Diskussionen über die First-Lattice-Theorie
+  erwähnt – den hypertemporalen Rahmen, der Witchspace-Anomalien über riesige Entfernungen hinweg miteinander
+  verbindet. Lyas Modelle legten nahe, dass Neutronensterne als Knotenpunkte in diesem Gitter fungieren
+  könnten, wobei ihre extreme Physik Interferenzmuster erzeugt, die von der Quirium-Kontrolleinheit nachweisbar
+  wären. Die Verbindung zur INRA, der geheimnisvollen Organisation, die in den 3200ern Thargoiden jagte,
+  bleibt spekulativ. Doch Spekulation ist der Beginn der Wissenschaft, und Jackson''s Lighthouse ist ebenso
+  der Beginn vieler Tiefraumreisen.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -13,9 +13,20 @@ related_entities:
 - xelabara-republic-party
 bio: A criminal narcotics organisation active in the Xelabara system in late 3301, the Drug Empire maintained
   connections to Navigator Market and the Kappa Fornacis farming networks.
-bio_de: Das Drug Empire, eine kriminelle Drogenorganisation, die Ende 3301 im System Xelabara aktiv war,
-  unterhielt Verbindungen zu Navigator Market und den landwirtschaftlichen Netzwerken von Kappa Fornacis.
+bio_de: 'Das Drug Empire of Xelabara war ein Knotenpunkt eines weitgespannten Betäubungsmittelverteilungsnetzes,
+  das sich von landwirtschaftlichen Produktionssystemen bis zu den Konsumentenmärkten im gesamten besiedelten
+  Raum erstreckte. Von Xelabara aus tätig, mit Verbindungen zum Navigator Market und der Farmer''s Cooperative
+  of Kappa Fornacis, kontrollierte die Organisation Ende 3301 erhebliche Teile des illegalen Handels mit
+  Onionhead und Arzneimitteln.
 
+
+  Ihre Beziehungen zu scheinbar legitimen landwirtschaftlichen Genossenschaften verdeutlichten, wie tief
+  die Betäubungsmittelwirtschaft in die konventionelle Landwirtschaft vorgedrungen war. Unter der Schirmherrschaft
+  regionaler landwirtschaftlicher Verbände angebaute Ernten konnten mit minimalen Störungen des äußeren
+  Scheins rechtmäßigen Handels in illegale Kanäle umgeleitet werden. Die kurze, aber intensive Phase der
+  Sichtbarkeit des Drug Empire ließ entweder auf einen Machtkampf mit konkurrierenden Fraktionen oder
+  auf eine ungewöhnlich erfolgreiche Operation der Strafverfolgungsbehörden schließen, die die Organisation
+  vorübergehend ins Rampenlicht zwang.'
 ---
 
 

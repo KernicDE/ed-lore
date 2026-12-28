@@ -23,9 +23,16 @@ second_economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Eine Orbitalstation im System Paresa. Dyson City wurde zum Belohnungszentrum für eine der bedeutendsten
-  militärischen Auseinandersetzungen zwischen dem Imperium und Nova Imperium.
+bio_de: 'Dyson City ist eine Orbitstation im System Paresa, einem Ort, der im Januar 3305 zum Schwerpunkt
+  der Bemühungen des Imperiums wurde, den Aufstand des Nova Imperium niederzuschlagen. Nachdem die imperiale
+  Organisation Yupini Limited die isolationsitische Fraktion in der Schlacht von Paresa besiegt hatte,
+  holten Piloten, die eine der beiden Seiten unterstützt hatten, ihre Belohnungen in Dyson City ab.
 
+
+  Senator Denton Patreus nutzte den Sieg, um eine deutliche Warnung auszusprechen: „Das Imperium wird
+  keinen Aufstand dulden.“ Obwohl die militärischen Kräfte von Nova Imperium in Paresa geschwächt waren,
+  bedeutete das Überleben von Hadrian Duval und der Ideologie der Bewegung, dass die Rolle von Dyson City
+  im Konflikt nur ein Kapitel in einem längeren Kampf um die künftige Ausrichtung des Imperiums war.'
 ---
 
 <!-- AUTO-GENERATED -->

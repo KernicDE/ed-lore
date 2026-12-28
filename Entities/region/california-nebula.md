@@ -16,13 +16,21 @@ bio: 'California Nebula is a region in Elite Dangerous, significant from 3302-06
   Wobblytickle''s discovery of barnacles in the California Nebula while expressing concern over the loss
   of several barnac...; Weekly summary covering the dismantling of the League of Reparation and Riri McAllister''s
   arrest, the Church of Eternal Void being declared illegal...'
-bio_de: 'Der California Nebula ist eine Region in Elite Dangerous, die vom 07.06.3302 bis zum 09.03.3309
-  von Bedeutung war. Er wird mit der Allianz, den Kumo Crew und der Turner Research Group in Verbindung
-  gebracht. Zu den bedeutenden Ereignissen gehören: Dr. Arcanonn lobt Commander Wobblytickles Entdeckung
-  von Seepocken im California Nebula, äußert jedoch gleichzeitig seine Besorgnis über den Verlust mehrerer
-  Seepocken ...; wöchentliche Zusammenfassung zur Auflösung der League of Reparation und zur Verhaftung
-  von Riri McAllister sowie zur Erklärung der Church of Eternal Void für illegal ...'
+bio_de: 'Der California-Nebel ist ein großer Emissionsnebel, der sich etwa 1.000 Lichtjahre von Sol entfernt
+  befindet und nach seiner Ähnlichkeit mit dem alten Territorium auf der Erde benannt ist. Über seine
+  astronomische Bedeutung hinaus wurde der Nebel zu einem Schwerpunkt der Mensch-Thargoid-Kontakte, als
+  3302 innerhalb seiner Grenzen außerirdische Seezungen entdeckt wurden, was bestätigte, dass sich die
+  biologische Aktivität der Thargoiden weit über die Plejaden hinaus erstreckte. Die Turner Research Group
+  und die Canonn Interstellar Research Group leiteten die wissenschaftlichen Bemühungen, die Region zu
+  kartieren und zu untersuchen.
 
+
+  Der strategische Wert des Nebels stieg während der Thargoid-Invasion von 3308 dramatisch an, als die
+  Coalsack- und der California-Nebel zu den wichtigsten Schauplätzen der Antixenokriegsführung wurden.
+  Allianz- und unabhängige Kräfte starteten koordinierte Kampagnen, um Verteidigungssperren zu errichten,
+  während die Kumo Crew das Chaos nutzte, um ihre kriminellen Aktivitäten in benachbarten Systemen auszudehnen.
+  Der California-Nebel verkörpert somit sowohl die Grenze der menschlichen Erforschung als auch die Frontlinie
+  des existenziellen Kampfes der Menschheit.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -30,12 +30,20 @@ bio: 'Quivira is a system in Elite Dangerous, significant from 3301-04-13 to 330
   ships.; Senator Denton Patreus declared war on Quivira, sending thousands of Imperial vessels to attack
   non-Imperial ships.'
 reserve: Low
-bio_de: 'Quivira ist ein System in Elite Dangerous, das vom 13.04.3301 bis zum 13.08.3301 von Bedeutung
-  war. Es ist mit der People''s Quivira for Equality Party und Quivira Electronics Plc. verbunden. Zu
-  den bemerkenswerten Ereignissen gehören: Senator Denton Patreus erklärte offiziell den Krieg gegen Quivira,
-  wobei Tausende imperialer Schiffe nicht-imperiale Schiffe angriffen.; Senator Denton Patreus erklärte
-  den Krieg gegen Quivira und entsandte Tausende imperialer Schiffe, um nicht-imperiale Schiffe anzugreifen.'
+bio_de: 'Quivira ist ein unabhängiges System, das zum Schauplatz eines der frühesten hochkarätigen Konflikte
+  des 34. Jahrhunderts wurde. Im Mai 3301 erklärte Senator Denton Patreus Quivira offiziell den Krieg,
+  um Forderungen aus Schulden durchzusetzen, und entsandte Tausende imperialer Schiffe, um nicht-imperiale
+  Schiffe anzugreifen. Imperiale Bodentruppen nahmen Godel Dock ein, und die People''s Quivira for Equality
+  Party wurde gezwungen, sich nach Brendan Gateway zurückzuziehen, bevor sie mit Hilfe unabhängiger und
+  föderaler Piloten einen Gegenangriff startete.
 
+
+  Der Konflikt verschärfte sich weiter, als imperiale Interdictors der Majestic-Klasse den Luftraum von
+  Quivira betraten, und Millionen Flüchtlinge wurden nach Summerland und Persephone evakuiert. Der Krieg
+  machte die brutale Realität imperialer Schuldenzwangsvollstreckung und die Bereitschaft der Supermächte
+  deutlich, Großkampfschiffe gegen unabhängige Systeme einzusetzen. Der Widerstand von Quivira, unterstützt
+  von föderalen und unabhängigen Kommandanten, wurde zu einem frühen Beispiel dafür, wie galaktische Mächte
+  um wirtschaftliche Ansprüche kollidieren konnten – mit verheerenden humanitären Folgen.'
 ---
 
 <!-- AUTO-GENERATED -->

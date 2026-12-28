@@ -16,13 +16,19 @@ bio: 'EG Pilots is a organization active in Elite Dangerous lore from 3302-06-09
   has announced an initiative to create a new shipyard in the CPC 20 6743 system to produce capital ships
   for defending human space from hu...; The EG Pilots received the largest quantity of gold in the first
   Dangerous Games Wildcard event, though ultimate victory will not be determined unt...'
-bio_de: 'EG Pilots ist eine Organisation, die in der Lore von Elite Dangerous vom 09.06.3302 bis zum 23.03.3304
-  aktiv war. Häufig wird sie in Verbindung mit Social Eleu Progressive Party, The Sovereign und GalCop
-  gebracht. Zu ihren wichtigsten Aktivitäten gehörten: Yuri Grom kündigte eine Initiative zur Errichtung
-  einer neuen Werft im System CPC 20 6743 an, um Großkampfschiffe zur Verteidigung des menschlichen Raums
-  vor hu... zu produzieren; EG Pilots erhielt beim ersten Wildcard-Event der Dangerous Games die größte
-  Menge Gold, doch der endgültige Sieger wird erst feststehen, bis unt...'
+bio_de: 'EG Pilots ist eine unabhängige Pilotenfraktion, die im Juni 3302 den Dangerous Games Wildcard-Wettbewerb
+  gewann und damit das Recht erhielt, gegen fünf große Fraktionen um den offiziellen Supermachtstatus
+  anzutreten. Die Gruppe sammelte über drei Durchgänge des Wettbewerbs hinweg die größte Menge leitfähiger
+  Gewebe und demonstrierte damit ihre Fähigkeit, beträchtliche Unterstützung von der Gemeinschaft unabhängiger
+  Piloten zu gewinnen.
 
+
+  Nach ihrem Wildcard-Sieg trat EG Pilots in die Hauptrunde der Dangerous Games ein und trat dort gegen
+  das Alliance Elite Diplomatic Corps, die Border Coalition, GalCop, die Interstellar Communist Union
+  und die Social Eleu Progressive Party an. Die Reporterin Trinity Avon von The Sovereign merkte an, dass
+  EG Pilots zwar ihre organisatorische Fähigkeit bewiesen habe, die wahre Bewährungsprobe jedoch darin
+  bestehen werde, ob sie etablierte Mächte um einen dauerhaften Platz unter den einflussreichsten Fraktionen
+  der Galaxis herausfordern könnten.'
 ---
 
 

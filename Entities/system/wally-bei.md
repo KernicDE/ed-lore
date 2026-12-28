@@ -28,11 +28,19 @@ bio: Wally Bei is an independent star system with a corporate government and a p
   billion, located in the core worlds. In December 3304 it became the flashpoint for a brief but intense
   conflict between Wally Bei Technical and the Traditional Wally Bei Constitution Party over accusations
   of stolen food shipments.
-bio_de: Wally Bei ist ein unabhängiges Sternensystem mit einer Unternehmensregierung und einer Bevölkerung
-  von über fünf Milliarden, das sich in den Kernwelten befindet. Im Dezember 3304 wurde es zum Auslöser
-  eines kurzen, aber intensiven Konflikts zwischen Wally Bei Technical und der Traditional Wally Bei Constitution
-  Party wegen des Vorwurfs gestohlener Nahrungsmittellieferungen.
+bio_de: 'Das System Wally Bei ist ein stark besiedeltes unabhängiges System, das von Unternehmensinteressen
+  regiert wird und über eine Terraforming-Wirtschaft verfügt, die durch Landwirtschaft ergänzt wird. Im
+  Dezember 3304 brachen Feindseligkeiten zwischen zwei lokalen Fraktionen — Wally Bei Technical und der
+  Traditional Wally Bei Constitution Party — aus, nachdem ersteres letzterer vorgeworfen hatte, gestohlene
+  Lebensmittellieferungen zu transportieren, eine Behauptung, die die Constitution Party als Verleumdung
+  verurteilte, die darauf abzielte, ihre Handelsbeziehungen zu schädigen.
 
+
+  Beide Fraktionen riefen unabhängige Kampfpiloten auf und führten einen einwöchigen Feldzug, der ihre
+  Flotten erheblich dezimierte. Am 20. Dezember 3304 gaben die Führer der Organisationen eine gemeinsame
+  Erklärung ab, in der sie einräumten, dass militärische Führer überreagiert hätten, und sie einigten
+  sich aus humanitären Gründen auf die Beendigung der Feindseligkeiten, wobei die den Piloten auf beiden
+  Seiten geschuldeten Belohnungen eingehalten wurden.'
 ---
 
 

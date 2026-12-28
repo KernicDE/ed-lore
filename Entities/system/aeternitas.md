@@ -28,10 +28,18 @@ bio: One of the most populous independent systems in the galaxy with over eighte
   Aeternitas is a dictatorship controlled by the EG Union that has faced criminal insurgencies and shadowy
   connections to both INRA and the League of Reparation.
 reserve: Low
-bio_de: Aeternitas gehört mit über achtzehn Milliarden Einwohnern zu den bevölkerungsreichsten unabhängigen
-  Systemen der Galaxie. Es ist eine von der EG Union kontrollierte Diktatur, die mit kriminellen Aufständen
-  sowie dunklen Verbindungen sowohl zu INRA als auch zur League of Reparation zu kämpfen hatte.
+bio_de: 'Über achtzehn Milliarden Menschen leben unter der autoritären Herrschaft der EG Union in Aeternitas,
+  wodurch es zu einem der am dichtesten besiedelten unabhängigen Systeme des bekannten Weltraums gehört.
+  Ende 3302 war Aeternitas Industries gezwungen, Kopfgelder auf gesuchte Schiffe auszusetzen, nachdem
+  die kriminellen Aktivitäten auf ein Niveau angestiegen waren, das Handel und Pilotensicherheit in der
+  gesamten riesigen landwirtschaftlichen und industriellen Wirtschaft des Systems gefährdete.
 
+
+  Die Kampagne zur Säuberung des Systems von Unruhestiftern gelang mit Hilfe Hunderter unabhängiger Piloten,
+  doch der schlechte Ruf von Aeternitas wuchs nur noch. Bis 3304 war das System in Untersuchungen der
+  League of Reparation aufgetaucht und unterhielt beunruhigende historische Verbindungen zu INRA. Diese
+  Zusammenhänge legten nahe, dass Aeternitas unter der Oberfläche seiner Diktatur Geheimnisse barg, die
+  es mit einigen der dunkelsten Kapitel der jüngsten galaktischen Geschichte verbanden.'
 ---
 
 <!-- AUTO-GENERATED -->

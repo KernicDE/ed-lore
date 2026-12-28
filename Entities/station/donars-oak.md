@@ -15,9 +15,17 @@ bio: An orbital station in the Pleiades Sector IR-W d1-55, Donar's Oak became a 
   hub during the Thargoid conflict.
 system: Pleiades Sector IR-W d1-55
 station_type: Orbital Station
-bio_de: Eine Orbitalstation im Pleiades Sector IR-W d1-55. Donar's Oak wurde während des Thargoiden-Konflikts
-  zu einem bedeutenden humanitären Knotenpunkt.
+bio_de: 'Donar’s Oak ist eine Orbitstation im System Pleiades Sector IR-W d1-55, gelegen in einer der
+  vom Thargoid-Konflikt am stärksten betroffenen Regionen. Im August 3304 wurde sie zum Koordinationszentrum
+  einer großangelegten Rettungsaktion, nachdem anhaltende außerirdische Angriffe auf zivile Ziele Hunderte
+  Überlebende in beschädigten Rettungskapseln im gesamten Nebel zurückgelassen hatten.
 
+
+  Superintendentin Marla Poulsen von Aegis Research wies die Piloten an, geborgene Rettungskapseln und
+  Notfalllebensmittel – Obst, Gemüse, Getreide und Nahrungskartuschen – nach Donar’s Oak zu liefern. Die
+  Rolle der Station bei der Aktion verdeutlichte sowohl den menschlichen Preis der Thargoid-Aggression
+  als auch die logistischen Herausforderungen beim Schutz von Zivilisten in einem Kriegsgebiet, in dem
+  militärische Prioritäten die Suche- und Rettungsbemühungen häufig in den Schatten stellten.'
 ---
 
 <!-- AUTO-GENERATED -->

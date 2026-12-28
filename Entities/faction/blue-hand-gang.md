@@ -16,13 +16,20 @@ bio: 'Blue Hand Gang is a criminal active in Elite Dangerous lore from 3302-02-2
   successful conclusion of the Ceremonial Heike Tea appeal at Wilkes Orbital.; Authorities at Wilkes Orbital
   announce that Professor Ishmael Palin and his research team were among those rescued from the Blue Hand
   Gang in the O...'
-bio_de: 'Blue Hand Gang ist eine kriminelle Organisation im Hintergrund von Elite Dangerous, die zwischen
-  dem 25.02.3302 und dem 24.03.3302 aktiv war. Sie wird häufig mit Wilkes Orbital im Orulas-System in
-  Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: Gouverneur Lawrence kündigt den erfolgreichen
-  Abschluss der Ceremonial Heike Tea-Kampagne im Wilkes Orbital an.; Die Behörden von Wilkes Orbital verkünden,
-  dass Professor Ishmael Palin und sein Forschungsteam zu den Personen gehörten, die aus der Gefangenschaft
-  der Blue Hand Gang in der O...'
+bio_de: 'Die Blue Hand Gang ist eine rücksichtslose Verbrecherorganisation, die über Jahre hinweg das
+  dünn besiedelte System Orulas dominierte, bevor sie von einer von Bürgern getragenen Verteidigungsinitiative
+  herausgefordert wurde. Die Bande spezialisierte sich darauf, gestohlene Rettungskapseln in Konvois an
+  Hehler zu transportieren, die sie an zwielichtige pseudowissenschaftliche Einrichtungen verkauften,
+  die illegale Experimente an Menschen durchführten.
 
+
+  Im Februar 3302 gründete der ehemalige Soldat Rose Trebek die Joint Security Taskforce, um das System
+  Orulas zu säubern und erfahrene Kampfpiloten anzuwerben, damit sie die Konvois der Blue Hand abfangen
+  und die Rettungskapseln zurückholen. Die Aktivitäten der Bande verkörperten den brutalen Handel mit
+  menschlicher Fracht, der am Rande des zivilisierten Raums blühte, wo lokale Regierungen gelegentlich
+  kriminelle Operationen im Austausch für Schmiergelder stillschweigend duldeten. Die letztliche Niederlage
+  der Blue Hand Gang zeigte, wie sich von der Gemeinschaft getragener Widerstand dort durchsetzen kann,
+  wo offizielle Strafverfolgungsbehörden versagt hatten.'
 ---
 
 

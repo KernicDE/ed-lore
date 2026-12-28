@@ -9,6 +9,22 @@ related_entities:
 - commander-friggs
 - doctor-gery
 - mare-imbrium-wreckage
+bio_de: 'Es trieb dort, wo sich kein Schrott befinden dürfte. Rumpffragmente, Isoliermaterial, Keramikplatten
+  – die archäologische Dokumentation einer gewaltsamen Trennung. Jacky Hew entdeckte es während eines
+  routinemäßigen Suchdurchlaufs, als sein Nachlaufscanner aufleuchtete, obwohl dort nichts registriert
+  werden sollte.
+
+
+  Innerhalb des Trümmerfelds: das Rettungsmodul von Jasmina Halsey. Nach Flottenmaßstäben uralt. Eine
+  Fundchance von einer zu einer Million, die Hew mit charakteristischer Bescheidenheit schilderte. Das
+  Feld enthielt außerdem Überreste des Schiffs, das es transportiert hatte – nicht durch Waffen zerstört,
+  sondern durch einen strukturellen Ausfall, als hätte etwas es von innen heraus auseinandergerissen.
+  Doktor Gery untersuchte das Material später. Sein Bericht verwendete Formulierungen wie „anomale Belastungsmuster“
+  und „nicht standardkonforme Legierungszersetzung“. Was er meinte, war: Dieses Schiff starb auf eine
+  Weise, die sich physikalisch nicht ohne Weiteres erklären lässt.
+
+
+  Trümmerfelder sind im All weit verbreitet. Dieses war es nicht.'
 ---
 
 <!-- AUTO-GENERATED -->

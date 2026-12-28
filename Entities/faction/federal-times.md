@@ -11,17 +11,29 @@ related_entities:
 - federal-intelligence-agency
 - federal-security-service
 - alliance
-bio: The Federal Times is a prominent independent news organisation headquartered
-  in the Sol system. It operates as a critical voice against government overreach and
-  corporate corruption, breaking stories including the seizure of Professor Palin's
-  Thargoid research data in 3302 and consistently reporting on PDB surveillance abuses,
-  the Starship One conspiracy, and military misconduct. Its reporters have been targeted
-  by Federal agencies for their investigative work.
-bio_de: Die Federal Times ist eine bedeutende unabhängige Nachrichtenorganisation
-  und eine der wenigen wirklich kritischen Medienstimmen innerhalb der Föderation.
-  Anders als unternehmenskontrollierte Newsfeeds arbeitet sie mit redaktioneller
-  Unabhängigkeit, die sie in politischen Kreisen gleichermaßen respektiert und verhasst
-  macht.
+bio: The Federal Times is a prominent independent news organisation headquartered in the Sol system. It
+  operates as a critical voice against government overreach and corporate corruption, breaking stories
+  including the seizure of Professor Palin's Thargoid research data in 3302 and consistently reporting
+  on PDB surveillance abuses, the Starship One conspiracy, and military misconduct. Its reporters have
+  been targeted by Federal agencies for their investigative work.
+bio_de: 'Die Federal Times ist eine große unabhängige Nachrichtenorganisation, die zu den wenigen wirklich
+  kritischen Medienstimmen innerhalb der Föderation gehört. Anders als von Unternehmen kontrollierte Nachrichtenfeeds
+  agiert sie mit einer redaktionellen Unabhängigkeit, die sie in politischen Kreisen sowohl respektiert
+  als auch verhasst gemacht hat.
+
+
+  Die Times erlangte 3302 Prominenz, indem sie die Beschlagnahmung von Professor Palins Thargoid-Forschungsdaten
+  durch den Federal Security Service aufdeckte – ein staatlicher Eingriff in die wissenschaftliche Forschung,
+  der ihren Ruf begründete, offizielle Darstellungen in Frage zu stellen. Während der gesamten Thargoid-Konflikte
+  berichtete sie durchgehend über militärisches Fehlverhalten, Überwachungsmissbrauch durch das PDB und
+  die Verschwörung um die Starship One. Reporter wurden von Bundesbehörden Schikanen und rechtlichen Drohungen
+  ausgesetzt.
+
+
+  In der größeren galaktischen Medienlandschaft steht die Federal Times für das föderale Gegenstück zum
+  Imperial Herald des Imperiums und zur Alliance Tribune. Ihr Engagement für die Rechenschaftspflicht
+  der föderalen Macht hat ihr den Ruf einer der verlässlichsten Quellen für unzensierte Nachrichten im
+  föderalen Raum eingebracht.'
 ---
 
 

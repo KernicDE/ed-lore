@@ -18,13 +18,18 @@ bio: 'Hind Mine is a system in Elite Dangerous, significant from 3307-12-17 to 3
   Tanner''s rogue assault on Hind Mine, and its dissolution foll...'
 system: Harma
 station_type: Asteroid Base
-bio_de: 'Hind Mine ist ein System in Elite Dangerous, das vom 17.12.3307 bis zum 12.01.3309 von Bedeutung
-  war. Es wird mit Azimuth Biotech und Taurus Mining Ventures in Verbindung gebracht. Zu den bemerkenswerten
-  Ereignissen gehören: Kommodore Morag Halloran enthüllt, dass Hunderte von Marineoffizieren aus allen
-  drei Supermächten und von Sirius zurückgetreten sind, um sich Salavations Anti-Xeno- ... anzuschließen.;
-  Teil zwei verfolgt die Geschichte von Aegis von seiner Gründung 3303 über die Alexandria-Katastrophe
-  und Admiral Tanners eigenmächtigen Angriff auf Hind Mine bis zu seiner Auflösung nach ...'
+bio_de: 'Hind Mine ist eine Asteroidenbasis im T-Tauri-System, die Anfang 3309 als Forschungs- und Entwicklungseinrichtung
+  von Azimuth Biotech diente. CEO Torben Rademaker richtete bei Hind Mine eine Forschungsabteilung ein,
+  die speziell darauf ausgerichtet war, Antixeno-Waffen zu verbessern, wobei versucht wurde, die maximale
+  Anzahl an AX-Waffen zu erhöhen, die Schiffe einsetzen konnten.
 
+
+  Die Einrichtung stellte Azimuths strategische Neuorientierung weg von Salvations „esoterischer“ Superwaffenforschung
+  hin zu einer eher konventionellen Waffenentwicklung nach der Proteus-Wave-Katastrophe in HIP 22460 dar.
+  Hind Mines Rolle in der AX-Waffenforschung verdeutlichte Azimuths Versuch, sein öffentliches Image wiederherzustellen,
+  während es weiterhin vom Thargoid-Krieg profitierte, obwohl Kritiker darauf hinwiesen, dass die kommerziellen
+  Interessen des Unternehmens weiterhin untrennbar mit dem Konflikt verbunden blieben, zu dessen Verschärfung
+  es beigetragen hatte.'
 ---
 
 <!-- AUTO-GENERATED -->

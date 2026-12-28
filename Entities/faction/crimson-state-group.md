@@ -16,13 +16,20 @@ bio: 'Crimson State Group is a organization active in Elite Dangerous lore from 
   Halsey ordered Federal pilots to attack and destroy an unarmed refugee convoy fleeing Lugh 6, killing
   an estimated 9,322 innocent Federal...; President Halsey officially declared war on the Crimson State
   Group in Lugh.'
-bio_de: 'Crimson State Group ist eine Organisation, die in der Handlung von Elite Dangerous vom 22.02.3301
-  bis zum 26.03.3301 aktiv war. Sie wird häufig mit Lugh, Federal Navy und Lugh for Equality in Verbindung
-  gebracht. Zu ihren wichtigsten Aktivitäten gehören: Präsident Halsey ordnete föderale Piloten an, einen
-  unbewaffneten Flüchtlingskonvoi anzugreifen und zu zerstören, der aus Lugh 6 floh, wobei schätzungsweise
-  9.322 unschuldige föderale … getötet wurden; Präsident Halsey erklärte Crimson State Group offiziell
-  den Krieg in Lugh.'
+bio_de: 'Die Crimson State Group ist eine Unabhängigkeitsbewegung, die im Jahr 3301 die Kampagne für den
+  Austritt Lughs aus der Föderation anführte. Unter der Führung von Éamonn Uí Laoghaire erreichte die
+  Gruppe mit ihrem Unabhängigkeitsprogramm eine Zustimmungsrate von 91 Prozent unter der lokalen Bevölkerung,
+  obwohl diese Zahlen von der rivalisierenden Lugh for Equality Party bestritten wurden. Der Erfolg der
+  Bewegung bei der Mobilisierung öffentlicher Unterstützung löste einen der folgenreichsten Konflikte
+  des frühen 34. Jahrhunderts aus.
 
+
+  Im März 3301 erklärte Präsidentin Jasmina Halsey der Crimson State Group offiziell den Krieg und schickte
+  die Federal Navy, um das System zurückzugewinnen. Der darauffolgende Krieg um Lugh wurde zu einem prägenden
+  Moment von Halseys Präsidentschaft, legte die Brutalität der militärischen Intervention der Föderation
+  offen und trug zu der politischen Instabilität bei, die letztendlich ihre Regierung zu Fall bringen
+  sollte. Der Widerstand der Crimson State Group gegen die Streitkräfte der Föderation etablierte Lugh
+  als Symbol anti-föderaler Unabhängigkeitsbewegungen in der gesamten Galaxis.'
 ---
 
 

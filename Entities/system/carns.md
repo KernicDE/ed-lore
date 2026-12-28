@@ -24,10 +24,19 @@ bio: An independent high-tech cooperative system, Carns underwent a controversia
   in mid-3301 when Humason Orbital shifted from mining to technology operations, raising difficult questions
   about the fate of its imperial slave workforce.
 reserve: Common
-bio_de: Carns ist ein unabhängiges High-Tech-Kooperativsystem, das Mitte 3301 eine umstrittene wirtschaftliche
-  Umstrukturierung durchlief, als Humason Orbital vom Bergbau auf Technologieaktivitäten umstellte und
-  damit schwierige Fragen zum Schicksal seiner imperialen Sklavenbelegschaft aufwarf.
+bio_de: 'Im Juli 3301 kündigte Humason Orbital an, dass Carns nach geologischen Erkundungen, die darauf
+  hinwiesen, dass sich die Mineralvorkommen des Systems ihrer wirtschaftlichen Erschöpfung näherten, vom
+  Bergbau auf Hightech-Operationen umstellen würde. Die Entscheidung schien einfach genug – Anpassung
+  oder Niedergang –, doch die Folgeerklärung von Stellvertreter-Kommunikationsoffizier Ramon Lamor legte
+  die menschlichen Kosten offen, die sich unter der Unternehmenssprache verbargen.
 
+
+  Lamor skizzierte Pläne, die Arbeitskräfte imperialer Sklaven des Systems entweder umzuschulen oder zu
+  verkaufen, wobei Menschen als übertragbare Vermögenswerte im Rahmen einer Bilanzumstrukturierung behandelt
+  wurden. Die Ankündigung löste Verurteilung durch Gegner der Sklaverei aus und verdeutlichte, wie selbst
+  unabhängige, von Kooperativen regierte Systeme die berüchtigtste Arbeitspraxis des Imperiums fortsetzen
+  konnten. Carns’ Umwandlung vom Bergbau-Außenposten zum Technologiezentrum wurde so zu einem Fallbeispiel
+  für die ethischen Kompromisse, die in die galaktische wirtschaftliche Entwicklung eingebettet sind.'
 ---
 
 <!-- AUTO-GENERATED -->

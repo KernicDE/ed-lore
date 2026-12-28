@@ -27,9 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Tabaldak
 bio: An independent high-tech system that became a battleground during the Empire's campaign against the
   Emperor's Dawn insurgency in 3301.
 reserve: Common
-bio_de: Ein unabhängiges Hightech-System, das während der Kampagne des Imperiums gegen den Aufstand von
-  Emperor’s Dawn im Jahr 3301 zum Schlachtfeld wurde.
+bio_de: 'Tabaldak ist ein unabhängiges Hightech-System, das während der imperialen Thronfolgekrise von
+  3301 zu einem von fünf identifizierten Orten wurde, die Basen der Aufstandsorganisation Emperor’s Dawn
+  enthielten. Der Imperial Internal Security Service grenzte das System durch die Analyse von Erkundungsdaten
+  ein, die von unabhängigen Piloten übermittelt worden waren, was Senator Denton Patreus veranlasste,
+  militärische Flotten gegen die Außenposten der Aufständischen zu entsenden.
 
+
+  Die Kampagne in Tabaldak, gemeinsam mit gleichzeitigen Operationen in Namarii, LTT 874, Shambhala und
+  Svari, stellte eine groß angelegte Offensive dar, mit der die Terrororganisation ausgelöscht werden
+  sollte, die für die Ermordung von Kaiser Hengist Duval verantwortlich war. Patreus erklärte öffentlich,
+  dass das Imperium die Aufständischen zerschmettern werde, und erklärte, sie könnten der vollen Macht
+  der imperialen Streitkräfte nicht standhalten.'
 ---
 
 <!-- AUTO-GENERATED -->

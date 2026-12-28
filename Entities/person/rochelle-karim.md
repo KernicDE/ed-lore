@@ -10,14 +10,19 @@ bio: 'Rochelle Karim is a key figure in Elite Dangerous lore, active from 3305-0
   a portable 300-megaton nuclear warhead codenamed the Lucifer Device has been stolen from the attacked
   research outpost, repre...; A Federal Navy vessel discovers an unregistered research outpost with all
   occupants murdered, where advanced nuclear research was being conducted a...'
-bio_de: 'Rochelle Karim ist eine Schlüsselfigur in der Hintergrundgeschichte von Elite Dangerous, die
-  im Zeitraum vom 3305-02-08 bis 3305-04-11 aktiv war. Sie gehörte der Federal Intelligence Agency und
-  den Children of Tothos an. Zu den nennenswerten Aktivitäten gehören: Die FIA bestätigt, dass ein tragbarer
-  300-Megatonnen-Nuklearsprengkopf mit dem Codenamen Lucifer Device von dem angegriffenen Forschungsaußenposten
-  gestohlen wurde, repre...; Ein Schiff der Federal Navy entdeckt einen nicht registrierten Forschungsaußenposten,
-  dessen gesamte Bewohner ermordet wurden und in dem fortschrittliche Atomforschung durchgeführt wurde
-  a...'
+bio_de: 'Rochelle Karim ist eine leitende Agentin des Federal Intelligence Agency, die Anfang 3305 Operationen
+  gegen die Sekte Children of Tothos leitete. Im Februar 3305 untersuchte sie den Angriff auf einen geheimen
+  Forschungsaußenposten der Föderation, bei dem eine Prototyp-Kernwaffe gestohlen worden war. Karim drang
+  später in tiefgehender Tarnung in die Sekte ein, indem sie sich als Tothos-Anbeterin ausgab, um ihre
+  Reihen zu infiltrieren.
 
+
+  Im April 3305 verhinderte Karims Einheit, dass die Sekte die gestohlene Kernwaffe im Archambault Terminal
+  zur Detonation bringen konnte. Als der Sektenführer Barnabas Cole das Gerät aktivieren wollte, erschoss
+  Karim – die weiterhin eine Anhängerin vortäuschte – ihn, während andere FIA-Agenten die Akolythen festnahmen
+  und das Kontrolldeck sicherten. Ihre Operation bewies die Wirksamkeit tiefer verdeckter Infiltration
+  bei der Verhinderung von Terroranschlägen mit massenhaften Opferzahlen und zeigte die Bereitschaft des
+  FIA, erforderlichenfalls tödliche Gewalt anzuwenden, um Zivilbevölkerungen zu schützen.'
 ---
 
 

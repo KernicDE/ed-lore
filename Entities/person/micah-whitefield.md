@@ -10,13 +10,20 @@ bio: 'Micah Whitefield is a Scientist in Elite Dangerous lore, active from 3304-
   covering the foiled assassination attempt on Aisling Duval, Riri McAllister being shot during her trial,
   the FIA investigation into ...; The FIA apprehends further Far God cult members to determine if they
   communicate with Thargoids.'
-bio_de: 'Micah Whitefield ist ein Wissenschaftler im Lore von Elite Dangerous, aktiv von 3304-08-04 bis
-  3304-09-29. Er ist mit der Federal Intelligence Agency, dem Far-God-Kult und der Allianz verbunden.
-  Zu den bemerkenswerten Aktivitäten zählen: Wöchentliche Zusammenfassung über das vereitelte Attentat
-  auf Aisling Duval, Riri McAllister, die während ihres Prozesses erschossen wurde, die FIA-Ermittlungen
-  zu …; Die FIA ergreift weitere Mitglieder des Far-God-Kults, um zu ermitteln, ob sie mit den Thargoiden
-  kommunizieren.'
+bio_de: 'Senior Agent Micah Whitefield ist ein Offizier der Federal Intelligence Agency, der 3304 die
+  umstrittene Untersuchung gegen den Kult des Far God leitete. Whitefield überwachte eine Reihe von Razzien
+  in den Brutkirchen des Kultes in mehreren Systemen und ließ Anhänger festnehmen und verhören, um festzustellen,
+  ob sie mit Thargoid-Streitkräften in Kontakt standen oder von ihnen beeinflusst wurden. Die Einsätze
+  umfassten bewaffnete föderale Truppen, die gewaltsam in Gotteshäuser eindrangen und widerstandslose
+  Kultisten in gepanzerte Fahrzeuge zerrten.
 
+
+  Die Untersuchung spaltete die öffentliche Meinung, wobei einige Bürger versuchten, die Gläubigen zu
+  schützen, während andere die Festnahmen bejubelten. Whitefields Handeln wurde als notwendige Sicherheitsmaßnahmen
+  verteidigt, von Verfechtern der bürgerlichen Freiheitsrechte jedoch als religiöse Verfolgung verurteilt.
+  Die Untersuchung des Far-God-Kultes wurde zu einem prägenden Beispiel für das Spannungsverhältnis zwischen
+  den Erfordernissen der Terrorismusbekämpfung und den verfassungsmäßigen Schutzrechten der Religionsfreiheit
+  in der Föderation.'
 ---
 
 

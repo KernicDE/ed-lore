@@ -10,13 +10,20 @@ bio: 'Ricardo Bentonio is a Pirate in Elite Dangerous lore, active from 3301-08-
   claims on his programme ''Behind the Curtain'' that Thargoids are exerting direct influence over human
   society.; Conspiracy theorist Ricardo Bentonio claimed on his show The Hidden World that President Halsey
   was kidnapped by aliens when Starship One disappeared.'
-bio_de: 'Ricardo Bentonio ist ein Pirat im Hintergrund der Welt von Elite Dangerous, der vom 14.08.3301
-  bis zum 28.01.3303 aktiv war. Er ist der Federal Navy und Kruger 60 Free zugeordnet. Zu seinen bekanntesten
-  Aktivitäten gehören: Der Verschwörungstheoretiker Ricardo Bentonio behauptet in seiner Sendung „Behind
-  the Curtain“, dass Thargoids direkten Einfluss auf die menschliche Gesellschaft ausüben. Der Verschwörungstheoretiker
-  Ricardo Bentonio behauptete in seiner Sendung „The Hidden World“, dass Präsident Halsey von Außerirdischen
-  entführt wurde, als Starship One verschwand.'
+bio_de: 'Ricardo Bentonio ist ein Verschwörungstheoretiker und Moderator der Enthüllungssendung „The Hidden
+  World“, der Theorien über außerirdischen Einfluss auf die menschliche Gesellschaft am Rand des Mainstreams
+  verbreitet hat. Im August 3301 behauptete er in seiner Sendung, dass Präsidentin Jasmina Halsey von
+  Außerirdischen entführt worden sei, als Starship One verschwand, und bezeichnete die Ergebnisse des
+  offiziellen Berichts als falsch.
 
+
+  Bentonios Theorien fanden so große Beachtung, dass hochrangige Vertreter der Föderationsmarine gezwungen
+  waren, eine Stellungnahme zu seinen Anschuldigungen zu verweigern, während einige Kongressabgeordnete
+  ihn offen verspotteten. Anfang 3303 tauchte er wieder auf und behauptete, dass Thargoids direkten Einfluss
+  auf die menschliche Gesellschaft ausübten und unter der Bevölkerung wandelten. Obwohl er von etablierten
+  Politikern weithin als „Spinner“ abgetan wurde, zog Bentonios Sendung eine treue Anhängerschaft unter
+  jenen an, die den offiziellen Darstellungen misstrauten, wodurch er eine dauerhafte, wenn auch marginale
+  Gestalt in den galaktischen Medien wurde.'
 ---
 
 

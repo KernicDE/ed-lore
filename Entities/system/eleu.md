@@ -26,9 +26,18 @@ edsm_url: https://www.edsm.net/en/system/id/17394/name/Eleu
 inara_url: https://inara.cz/elite/starsystem/?search=Eleu
 bio: A populous independent agricultural system, Eleu was among the first systems outside the initial
   outbreak zone to report Cerberus Plague infections in mid-3301.
-bio_de: Eleu ist ein dicht besiedeltes unabhängiges Agrarsystem und gehörte Mitte 3301 zu den ersten Systemen
-  außerhalb der ursprünglichen Ausbruchszone, die Infektionen mit der Cerberus-Seuche meldeten.
+bio_de: 'Eleu ist ein unabhängiges kooperatives System mit über zwei Milliarden Einwohnern, das von der
+  Social Eleu Progressive Party regiert und von Sicherheitskräften mit hoher Sicherheitsstufe geschützt
+  wird. Im Juli 3301 wurde es eines von drei Systemen, die vereinzelte Vorfälle der Cerberus-Seuche bestätigten,
+  nachdem der Krankheitserreger aus der Quarantäne am Newton Dock in BD-02 4304 entkommen war.
 
+
+  Der leitende Arzt Carl Simmons führte die Infektionen auf Reisende zurück, die die Quarantänezone verlassen
+  hatten, bevor die Beschränkungen verhängt wurden. Eleu erklärte zusammen mit Dajoar und 20 Ophiuchi
+  den Notstand und rief unabhängige Piloten zu Unterstützung auf, um einen voll ausgebrochenen Ausbruch
+  zu verhindern. Die schnelle Reaktion des Systems verdeutlichte sowohl die Anfälligkeit des interstellaren
+  Reiseverkehrs für Krankheitsvektoren als auch die entscheidende Rolle, die unabhängige Kommandanten
+  in humanitären Krisen spielten.'
 ---
 
 

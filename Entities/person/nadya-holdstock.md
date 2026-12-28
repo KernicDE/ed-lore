@@ -9,6 +9,23 @@ related_entities:
 - jacky-hew
 - captain-yuen
 - doctor-gery
+bio_de: '„Ein Schiff kann man mit allem betreiben, was brennt. Die Frage ist nur, ob man ankommen will.“
+
+
+  Nadya Holdstock ist eine Treibstoffspezialistin und Technikerin, die sich der Distant-Worlds-3-Expedition
+  mit praktischem Wissen und null Toleranz für Abkürzungen anschloss. Vor dem Start arbeitete sie auf
+  15 G. Caeli, kaufte Technik und Vorräte für die Expeditions-Flottenträger ein und verwaltete das Inventar
+  von Handelsclans der Alten Welten. Als Commander LilacLight den verlassenen Prototyp fand, gehörte Holdstock
+  zu den Ersten, die die Rückstände untersuchten – Nanitenverbindungen, seltsame Filamente, Überreste
+  der Besatzung, die teilweise von etwas verzehrt worden waren, das die Protokolle nicht benennen konnten.
+  Sie brachte den Fund mit einem breiteren Muster auftauchender alter Technologien im modernen Weltraum
+  in Verbindung. Nicht akademisch. Praktisch. Die Art von Wissen, die entsteht, wenn man täglich gefährliche
+  Materialien handhabt und lernt, welche zubeißen.
+
+
+  Holdstock arbeitete auch mit Doktor Gery während der Quarantäne von Rainbow''s End zusammen und half,
+  Protokolle für Material zu erstellen, das in den 3310er-Jahren nicht existieren sollte. Sie verfasste
+  nie Aufsätze darüber. Sie sorgte einfach dafür, dass die Tanks voll und die Besatzung am Leben blieb.'
 ---
 
 <!-- AUTO-GENERATED -->

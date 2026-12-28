@@ -14,11 +14,16 @@ related_entities:
 bio: The Union of Bast Liberals is a local faction in the Bast system that coordinated the defence of
   medical supply ships during the Cerberus Plague crisis in 3301. It placed bounties on pirates and organised
   pilot efforts to ensure antidote deliveries reached affected systems.
-bio_de: Die Union of Bast Liberals ist eine lokale Fraktion im Bast-System, die während der Cerberus-Seuche-Krise
-  im Jahr 3301 die Verteidigung von medizinischen Versorgungsschiffen koordinierte. Sie setzte Kopfgelder
-  auf Piraten aus und organisierte die Einsätze unabhängiger Piloten, um sicherzustellen, dass Antidotlieferungen
-  die betroffenen Systeme erreichten.
+bio_de: 'Die Union of Bast Liberals ist eine lokale Fraktion im Bast-System, die während der Cerberus-Plagenkrise
+  von 3301 eine entscheidende Rolle spielte. Als Piratenschiffe begannen, Transportschiffe mit medizinischem
+  Nachschub anzugreifen, die das Cerberus-Gegenmittel beförderten, setzte die Union Kopfgelder auf die
+  Piraten aus und organisierte unabhängige Piloten, um die Bedrohung zu beseitigen.
 
+
+  Die Kampagne war überwältigend erfolgreich: 1.869 Piloten beteiligten sich, sodass das Gegenmittel über
+  zwanzig betroffene Systeme erreichen und die Plage wirksam aus Systemen wie Cantjarisni, Rajukru, Altair
+  und 39 Tauri ausrotten konnte. Die Sprecherin der Union drückte tiefe Dankbarkeit aus und betonte, dass
+  die Piloten durch ihr gemeinsames Engagement Tausende von Leben gerettet hätten.'
 ---
 
 # Union of Bast Liberals

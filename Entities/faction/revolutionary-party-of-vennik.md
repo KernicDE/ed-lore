@@ -11,9 +11,20 @@ related_entities:
 - nixon-enterprise
 bio: A faction that oversaw one of the longest-running terraforming projects in galactic history, the
   Revolutionary Party of Vennik brought Vennik 1 to the final stage of habitability in early 3302.
-bio_de: Die Revolutionary Party of Vennik war eine Fraktion, die eines der am längsten laufenden Terraforming-Projekte
-  der galaktischen Geschichte überwachte. Anfang 3302 brachte sie Vennik 1 in die Endphase der Bewohnbarkeit.
+bio_de: 'Jahrzehntelang verfolgte die Revolutionary Party of Vennik ein einziges Ziel: Vennik 1 von einem
+  lebensfeindlichen Felsen in eine Welt zu verwandeln, die menschliches Leben ermöglichen konnte. Im März
+  3302 verkündete die Partei, dass sie die letzte Phase dieses monumentalen Terraformingprojekts erreicht
+  habe – einen Meilenstein, der Generationen anhaltender Bemühungen und astronomischer Ressourceninvestitionen
+  entsprach.
 
+
+  Der Erfolg war nicht ohne Rückschläge. Die Kampagne erforderte eine Verlängerung um eine Woche, da sich
+  die Vorräte an Landanreicherungssystemen in nahegelegenen Systemen als unzureichend erwiesen, was die
+  Partei zwang, um zusätzliche Lieferungen durch unabhängige Piloten an die Nixon Enterprise zu appellieren.
+  Diese logistischen Herausforderungen verdeutlichten sowohl das Ausmaß von Terraformingoperationen als
+  auch die Abhängigkeit selbst etablierter Projekte von kontinuierlicher Wiederversorgung. Das jahrzehntelange
+  Engagement der Revolutionary Party für Vennik 1 demonstrierte, wie Fraktionspolitik kurzfristige Machtkämpfe
+  transzendieren konnte, wenn sie an Projekte von echter zivilisatorischer Bedeutung gebunden war.'
 ---
 
 

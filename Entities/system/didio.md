@@ -28,12 +28,19 @@ bio: 'Didio is a system in Elite Dangerous, significant from 3308-04-21 to 3308-
   Salvation, Alliance. Notable events include: Thargoid fleets invade the Didio, Novas, and Sosong systems,
   placing over ten billion lives at risk.; Sirius Corporation claims the Thargoid incursions prove the
   necessity of its strategic defence pact with the Alliance.'
-bio_de: 'Didio ist ein System in Elite Dangerous, das vom 21.04.3308 bis zum 29.06.3308 von Bedeutung
-  war. Es ist mit Salvation und Allianz verbunden. Zu den bemerkenswerten Ereignissen gehören: Thargoid-Flotten
-  dringen in die Systeme Didio, Novas und Sosong ein und bringen über zehn Milliarden Menschen in Gefahr.;
-  Sirius Corporation erklärt, die Thargoid-Einfälle bewiesen die Notwendigkeit ihres strategischen Verteidigungspakts
-  mit der Allianz.'
+bio_de: 'Didio ist ein System, das 3308 zum Brennpunkt der Kontroverse um den Verteidigungspakt zwischen
+  der Allianz und der Sirius Corporation wurde. Während der Erprobungsphase der strategischen Partnerschaft
+  war es eines der Systeme, in die die Allianz Defence Force mit logistischer Unterstützung von Sirius
+  entsandt wurde, wodurch die Fähigkeit des Megakonzerns zur Unterstützung alliierter Militäroperationen
+  demonstriert wurde.
 
+
+  Im Mai 3308 gehörte Didio zu den von Thargoiden überfallenen Systemen, und die erfolgreiche Verteidigung
+  mithilfe von Salvations Superwaffen überzeugte die Supermächte davon, die Technologie von Azimuth Biotech
+  zu unterstützen. Diios Rolle sowohl in der politischen Debatte über militärisch-industrielle Bündnisse
+  als auch in den tatsächlichen Kämpfen gegen die Thargoid-Invasion machte es zu einem Symbol für den
+  Kampf der Allianz, Sicherheitsbedürfnisse mit Bedenken wegen unternehmerischer Unterwanderung in Einklang
+  zu bringen.'
 ---
 
 

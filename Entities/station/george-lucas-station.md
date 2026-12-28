@@ -15,9 +15,16 @@ bio: An orbital station in the Leesti system, George Lucas Station has hosted so
   whimsical cultural events.
 system: Leesti
 station_type: Orbital Station
-bio_de: George Lucas Station ist eine Orbitstation im System Leesti und war Gastgeber einiger der eigensinnigeren
-  kulturellen Veranstaltungen der Galaxie.
+bio_de: 'Die George Lucas Station umkreist das System Leesti, einen Ort, der sowohl als Startlinie für
+  Rennen als auch als kulinarisches Ziel diente. Im Oktober 3301 wählte der von Leesti Azure Milk gesponserte
+  Buckyball Racing Club die Station als Startpunkt für die Kessel Run, ein Gedenkrennen mit Ziel im System
+  Jabbah, bei dem die Teilnehmer unterwegs an jeder Station mit dem Namen „Kessel“ anlegen mussten.
 
+
+  Zwei Jahre später war die Station Gastgeber des kulinarischen Festivals „Lunch in Leesti“, das einen
+  enormen Zustrom von Lieferungen anzog und die kulinarischen Möglichkeiten des Systems demonstrierte.
+  Diese Ereignisse waren zwar locker angelegt, zeigten jedoch, wie Grenzstationen selbst inmitten galaktischer
+  Konflikte zu Zentren der Gemeinschaftskultur und gemeinsamen Feiern werden konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

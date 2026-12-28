@@ -11,10 +11,22 @@ related_entities:
 - capitol
 bio: A political advocacy group active between 3301 and 3302, the Children of Liberty criticised both
   Alliance and Imperial governance from a grassroots democratic perspective.
-bio_de: Die Children of Liberty waren eine zwischen 3301 und 3302 aktive politische Interessenvertretung,
-  die sowohl die Regierungsführung der Allianz als auch die des Imperiums aus einer basisdemokratischen
-  Perspektive kritisierte.
+bio_de: 'Die Children of Liberty verstanden sich in einer turbulenten Phase der Supermachtpolitik als
+  ideologische Stachel im Fleisch. Im August 3301 veröffentlichte die Gruppe eine bissige Erklärung, in
+  der sie den Premierminister der Allianz, Edmund Mahon, dafür kritisierte, dass er autoritäre Regierungen
+  innerhalb der Mitgliedssysteme der Allianz duldete – ein Vorwurf, der das Selbstbild der Allianz als
+  Vorkämpferin demokratischer Werte im Kern traf. Die Kritik fand Anklang, weil sie die Kluft zwischen
+  der Rhetorik der Allianz und den praktischen Kompromissen offenlegte, die zur Aufrechterhaltung einer
+  losen Koalition unabhängiger Systeme erforderlich waren.
 
+
+  Ein Jahr später wandten die Children of Liberty ihre Aufmerksamkeit dem Imperium zu und argumentierten,
+  die Nachfolgekrise nach der Ermordung von Imperator Hengist Duval stelle mehr als einen dynastischen
+  Streit dar. Sie fassten sie als grundlegende Entscheidung darüber auf, ob der nächste Herrscher dem
+  Volk oder lediglich den Machtgrößen im Senat Rechenschaft schulden würde. Obwohl die Gruppe niemals
+  institutionelle Macht erlangte, verschaffte ihr die Bereitschaft, beide Supermächte aus einer konsequent
+  demokratischen Perspektive heraus herauszufordern, Respekt bei Reformern sowohl im Raum der Allianz
+  als auch im imperialen Raum.'
 ---
 
 

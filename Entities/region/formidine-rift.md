@@ -13,9 +13,18 @@ related_entities:
 - rho-cassiopeiae
 bio: A vast and treacherous region of space, the Formidine Rift has tested the limits of exploration technology
   and human endurance.
-bio_de: Der Formidine Rift ist eine weite und tückische Region des Weltraums, die die Grenzen der Erforschungstechnologie
-  und der menschlichen Ausdauer auf die Probe gestellt hat.
+bio_de: 'Der Formidine Rift ist eine notorisch schwer zu navigierende Region des Alls, die durch eine
+  geringe Sterndichte und tückische Routenführung gekennzeichnet ist, die viele angehende Entdecker ihre
+  Versuche gekostet hat. Im April 3302 erreichte Commander turkwinif Rho Cassiopeiae und vollbrachte damit,
+  was viele für unmöglich gehalten hatten: Er erreichte einen Hyperriesen der Klasse F, der von der Erde
+  aus mit bloßem Auge sichtbar ist und tief im Inneren des Rift liegt.
 
+
+  Die Reise erforderte eine speziell für Langstrecken-Hyperraumsprünge ausgerüstete Anaconda, eine sorgfältige
+  Routenplanung und zahlreiche FSD-Treibstoffeinspritzungen. Die Expedition bewies, dass selbst die feindseligsten
+  Regionen der Galaxis für entschlossene Piloten nicht unerreichbar waren, und der Formidine Rift wurde
+  anschließend zu einem Ziel für Elite-Entdecker, die ihre Fähigkeiten in einer der herausforderndsten
+  Umgebungen des Alls auf die Probe stellen wollten.'
 ---
 
 <!-- AUTO-GENERATED -->

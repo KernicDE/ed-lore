@@ -16,13 +16,18 @@ bio: 'Children of Raxxla is a organization active in Elite Dangerous lore from 3
   Tijani Loren, former senator of the Prism system, has been charged in connection with the attempted
   assassination of Admiral Denton Pat...; The Federation''s exploration data appeal was derailed by a
   competing initiative from the Children of Raxxla, forcing the resignation of Mars High A...'
-bio_de: 'Children of Raxxla ist eine Organisation, die in der Elite-Dangerous-Lore vom 19.08.3302 bis
-  zum 27.04.3303 aktiv ist. Sie wird häufig mit Imperial Citizen, Prism und Hawkin''s Gap in Verbindung
-  gebracht. Zu den wichtigsten Aktivitäten gehören: Lady Kahina Tijani Loren, ehemalige Senatorin des
-  Prism-Systems, wurde im Zusammenhang mit dem versuchten Attentat auf Admiral Denton Pat... angeklagt;
-  das Ersuchen der Föderation um Forschungsdaten wurde durch eine konkurrierende Initiative der Children
-  of Raxxla torpediert, was zum Rücktritt von Mars High A... führte.'
+bio_de: 'Die Children of Raxxla sind eine unabhängige Organisation und Explorationsgruppe, die 3302–3303
+  in die politischen Kontroversen um Lady Kahina Tijani Loren verwickelt war. Die Gruppe unterstützte
+  Loren, die ehemalige Senatorin des Systems Prism, die in ein Attentat auf Admiral Denton Patreus verwickelt
+  war, und stellte die offiziellen Darstellungen der imperialen Medien in Frage.
 
+
+  Ende 3302 vereitelten die Children of Raxxla die Explorationsdaten-Initiative der Föderation, indem
+  sie eine konkurrierende Initiative starteten, und trugen so zum Rücktritt der Verwaltung von Mars High
+  bei. Später veröffentlichte die Gruppe 3303 Berichte über die Entdeckung des Formidine Rift, die das
+  Wissen der Menschheit über die mysteriösen Regionen der Galaxie erweiterten. Die Children of Raxxla
+  stehen in der Lore von Elite Dangerous für die Verbindung von Exploration, politischem Widerstand und
+  alternativen Medien.'
 ---
 
 

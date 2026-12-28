@@ -26,10 +26,19 @@ edsm_url: https://www.edsm.net/en/system/id/19959/name/Iapodes
 inara_url: https://inara.cz/elite/starsystem/?search=Iapodes
 bio: A small independent democracy with a refinery economy, Iapodes was controlled by Sirius Inc during
   a brief period of mention in late 3301 and early 3302.
-bio_de: Iapodes ist eine kleine unabhängige Demokratie mit einer auf Raffinerien ausgerichteten Wirtschaft.
-  In dem kurzen Zeitraum, in dem das System Ende 3301 und Anfang 3302 erwähnt wurde, stand Iapodes unter
-  der Kontrolle von Sirius Inc.
+bio_de: 'Iapodes zählte bei der Aufnahme in die galaktischen Aufzeichnungen Ende 3301 kaum einhundertfünfzigtausend
+  Einwohner, eine winzige unabhängige Demokratie, die aus der Ferne von Sirius Inc. regiert wurde. Die
+  Raffinerie- und Terraforming-Wirtschaft des Systems ordnete es in eine Gruppe ähnlich bescheidener Siedlungen
+  ein, zu denen 49 Arietis, 64 Arietis und Warkushanui gehörten – alle erlebten die frühen Störungen durch
+  die technologische Seuche.
 
+
+  Obwohl Iapodes selbst nie zu einer bedeutenden Geschichte wurde, zeigten die Muster seiner gemeinsamen
+  Erwähnungen, wie die Seuche und andere Krisen der Jahre 3301–3302 gleichzeitig Systeme in enormen Entfernungen
+  betrafen. Das geringe Sicherheitsniveau und die kleine Bevölkerung des Systems machten es typisch für
+  die Grenzgebiete, in denen Sirius Corporation ihren Einfluss durch unternehmerische Verwaltung statt
+  durch direkten Besitz ausweitete. Iapodes repräsentierte die Art von stillem, unauffälligem System,
+  die das Bindegewebe bewohnten Raums bildete.'
 ---
 
 

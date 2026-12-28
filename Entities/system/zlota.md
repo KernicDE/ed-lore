@@ -29,12 +29,18 @@ bio: 'Zlota is a system in Elite Dangerous, significant from 3304-12-06 to 3308-
   superpowers offer bounties on Thargoid vessels while Salvation constructs anti-xeno superweapons.; Salvation''s
   anti-xeno superweapons completely repel Thargoid forces from Didio, Novas, and Sosong.'
 reserve: Pristine
-bio_de: 'Zlota ist ein System in Elite Dangerous, das vom 06.12.3304 bis zum 12.05.3308 von Bedeutung
-  war. Es wird mit den Children of Tothos, Zlota Federal Holdings und der Federal Intelligence Agency
-  in Verbindung gebracht. Zu den bedeutenden Ereignissen gehören: Die Supermächte setzen Kopfgelder auf
-  Thargoiden-Schiffe aus, während Salvation antixenonische Superwaffen baut. Salvations antixenonische
-  Superwaffen treiben Thargoiden-Streitkräfte vollständig aus Didio, Novas und Sosong.'
+bio_de: 'Zlota ist ein System in den Kernsystemen, das zum Hauptquartier der Children of Tothos wurde,
+  eines unbekannten Kults unter der Führung von Barnabas Cole. Im Dezember 3304 bat der Kult um seltene
+  Waren wie Aganippe Rush, Motrona Experience Jelly und Onion Head für eine geheimnisvolle Zeremonie,
+  wobei Zlota Federal Holdings Tötungsaufträge ausschrieb, um die Händler zu schützen, die diese Güter
+  lieferten.
 
+
+  Das System war auch in die Thargoid-Konflikte von 3308 verwickelt, als Salvations Anti-Xeno-Superwaffen
+  Thargoid-Truppen aus der Region vertrieben. Zlota Verbindung zu religiösen Bewegungen am gesellschaftlichen
+  Rand und seine Rolle im umfassenderen Thargoid-Krieg veranschaulichen, wie selbst vergleichsweise unbedeutende
+  Systeme zu Brennpunkten sowohl für esoterische Kultaktivitäten als auch für galaxieweite Militärkampagnen
+  werden konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

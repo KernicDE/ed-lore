@@ -13,10 +13,21 @@ related_entities:
 - sirius-corporation
 bio: An Empire-aligned organisation from Liaedin, Patron's Principles triggered a skirmish between Imperial
   and Federal forces in Volungu in early 3301 when it attempted unauthorised territorial expansion.
-bio_de: Patron's Principles, eine Organisation aus Liaedin mit Nähe zum Imperium, löste Anfang 3301 in
-  Volungu eine Scharmützel zwischen imperialen und föderalen Kräften aus, als sie einen nicht genehmigten
-  Gebietsausbau versuchte.
+bio_de: 'Im März 3301 machten die Patron''s Principles eine schmerzhafte Erfahrung mit den Grenzen imperialer
+  Geduld. Die Organisation, die dem Imperium nahestand, aber von Liaedin aus operierte, versuchte, ihre
+  Präsenz über die Grenzen ihres Heimatsystems hinaus nach Volungu auszudehnen. Dieser Schritt löste eine
+  Scharmützel zwischen imperialen und föderalen Streitkräften aus, nachdem die Föderation den Vorstoß
+  als imperialen Aggressionsakt interpretiert hatte.
 
+
+  Kanzler Anders Blaine handelte schnell, um den diplomatischen Schaden einzudämmen, und erklärte eindeutig,
+  dass die Patron''s Principles ohne Unterstützung des Imperial Senate gehandelt hatten. Die offizielle
+  Distanzierung offenbarte die prekäre Position imperiumsnaher Fraktionen, die unabhängige expansionsorientierte
+  Politik ohne formelle Genehmigung durch Capitol verfolgten. Obwohl die Patron''s Principles mit den
+  Familien Faveol und Blossom verbunden waren – mächtigen aristokratischen Häusern mit eigenen territorialen
+  Ambitionen –, fand sich die Organisation isoliert, als ihre Handlungen drohten, sich zu einem Konflikt
+  zwischen Supermächten hochzuschaukeln. Die Episode zeigte, dass die Nähe zum Imperium nur dann Privilegien
+  verlieh, wenn sich die untergeordneten Fraktionen innerhalb der vom Senat genehmigten Grenzen hielten.'
 ---
 
 

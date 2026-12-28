@@ -7,9 +7,18 @@ last_seen_date: '3305-05-31'
 mention_count: 4
 bio: Security Chief at Fort Dixon in the Vega system, Misaki Sanders led one of the most puzzling criminal
   investigations of the 3300s.
-bio_de: Misaki Sanders, Sicherheitschefin im Sternenhafen Fort Dixon im Vega-System, leitete eine der
-  rätselhaftesten Kriminalermittlungen der 3300er-Jahre.
+bio_de: 'Misaki Sanders war Sicherheitschefin im Sternenhafen Fort Dixon im Vega-System während eines
+  der ungewöhnlichsten Kriminalfälle der Station. Im April 3305 leitete sie die Untersuchung des Diebstahls
+  der Diamondback Explorer von Commander Bjorn Lennox aus einem abgeschlossenen Hangar, ein Verbrechen,
+  das angesichts der Sicherheitsprotokolle der Station unmöglich erschien.
 
+
+  Sanders'' Team identifizierte schließlich den Raumschifftechniker Gan Romero als Täter, doch der Fall
+  wurde nur noch rätselhafter. Ihre Analysten bergen Fragmente von Romeros verschlüsseltem Traumtagebuch,
+  in dem er von „einem Gebiet des Raums, nicht schwarz, sondern strahlend“ sprach und davon, dass er von
+  „Stimmen gerufen wurde, die nicht von etwas mit einem Körper kamen“. Während medizinische Fachleute
+  eine dissoziative Störung vermuteten, befeuerte der Fall Spekulationen über telepathischen Kontakt mit
+  außerirdischen Intelligenzen.'
 ---
 
 

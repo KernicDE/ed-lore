@@ -11,10 +11,18 @@ related_entities:
 - daurtu-jet-comms-plc
 bio: A player-driven faction active during the 3302 Rise to Power campaigns, the Azaleach Partnership
   coordinated political operations from Leoniceno Orbital in the Azaleach system.
-bio_de: Eine von Spielern getragene Fraktion, die während der Rise-to-Power-Kampagnen von 3302 aktiv war,
-  koordinierte die Azaleach Partnership politische Operationen von Leoniceno Orbital im System Azaleach
-  aus.
+bio_de: 'Während der Rise-to-Power-Kampagnen Anfang 3302 entwickelte sich Azaleach Partnership zu einer
+  koordinierenden Kraft für politische Operationen rund um Leoniceno Orbital. In Zusammenarbeit mit Daurtu
+  Jet Comms PLC nutzte die Fraktion ihre Position im System Azaleach, um Unterstützung von unabhängigen
+  Piloten zu organisieren und Ressourcen der Kampagne auf ihre gewählten Ziele zu lenken.
 
+
+  Der relativ kurze Zeitraum, in dem Partnership Bedeutung erlangte — knapp unter vier Monaten — spiegelte
+  die volatilen Züge des Formats Rise to Power wider, in dem Fraktionen aufgrund wöchentlicher Veränderungen
+  der Loyalität unabhängiger Piloten aufsteigen und wieder untergehen konnten. Obwohl sie nie die dauerhafte
+  Anerkennung großer Mächte wie Utopia oder Sirius Gov erlangte, zeigte Azaleach Partnership, wie kleinere
+  Organisationen ihre Kapazitäten über das übliche Maß hinaus einsetzen konnten, indem sie Ressourcen
+  bündelten und während kompetitiver Kampagnenzeiträume eine disziplinierte Logistik aufrechterhielten.'
 ---
 
 

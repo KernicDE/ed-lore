@@ -17,14 +17,22 @@ bio: 'Alliance Elite Diplomatic Corps is a corporation active in Elite Dangerous
   Corps returned control of Reorte to an Alliance-aligned faction.; Silver United Solutions deputised
   5,535 pilots over a weekend to crush the Zaonce Jet Gang and other pirate crews terrorising the Old
   Worlds.'
-bio_de: 'Alliance Elite Diplomatic Corps ist eine Korporation, die in der Hintergrundgeschichte von Elite
-  Dangerous vom 26.04.3301 bis zum 30.06.3302 aktiv ist. Sie wird häufig mit Social Eleu Progressive Party,
-  Interstellar Communist Union und The Sovereign in Verbindung gebracht. Zu den wichtigsten Aktivitäten
-  gehören: Nach drei Wochen Einsatz übertrug die Alliance Elite Diplomatic Corps die Kontrolle über Reorte
-  an eine an die Allianz gebundene Fraktion zurück. Silver United Solutions beauftragte an einem Wochenende
-  5.535 Piloten, um die Zaonce Jet Gang und andere Piratenbanden zu zerschlagen, die die Alten Welten
-  terrorisierten.'
+bio_de: 'Das Alliance Elite Diplomatic Corps ist eine diplomatische und paramilitärische Organisation,
+  die der Allianz angehört und tätig wird, um die Interessen der Allianz in umstrittenen Gebieten zu sichern.
+  Im Juli 3301 starteten Victoria Wolf VI von der Wolf 406 Transport Co und Commodore Helena Stone von
+  der Alliance Defence Force – beide Vorstandsmitglieder des Alliance Elite Diplomatic Corps – Operation
+  Augeas, eine Kampagne mit dem Ziel, BD-22 3573 von kriminellen Elementen zu befreien, die die örtlichen
+  Minenarbeiter und Händler belästigten.
 
+
+  Die Operation bot Prämien für alle Kopfgelder, die am Planck Orbital eingelöst wurden; die ADF beobachtete
+  die Lage und sollte nur bei einer Eskalation eingreifen, da das System nicht unter die Gerichtsbarkeit
+  der Allianz fiel. Das Corps war außerdem an der Rückgabe der Kontrolle über Systeme wie Reorte an mit
+  der Allianz verbündete Fraktionen beteiligt und bevollmächtigte Piloten, um Piratenbanden zu bekämpfen,
+  die die Old Worlds terrorisierten. Das Alliance Elite Diplomatic Corps repräsentiert den bevorzugten
+  Konfliktansatz der Allianz: diplomatisches Engagement, gestützt durch abgewogene militärische Unterstützung,
+  im Gegensatz zum offenen Imperialismus des Imperiums oder den von Konzerninteressen getriebenen Interventionen
+  der Föderation.'
 ---
 
 

@@ -25,11 +25,18 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Tshang City ist ein Sternenhafen im System Furuhjelm III-674, der als Logistikzentrum für die
-  Bemühungen der Allianz diente, einen wissenschaftlichen Außenposten im California-Nebel zu errichten.
-  Ende 3302 erhielt der Hafen Baumaterialien, die von unabhängigen Piloten geliefert wurden, die die Kampagne
-  von 160 SOAR zum Bau einer Forschungsstation auf California Sector BA-A E6 4 unterstützten.
+bio_de: 'Tshang City ist ein Sternenhafen im System Furuhjelm III-674, der Ende 3302 während des Vordringens
+  der Allianz in die California Nebula zu einem kritischen Logistikknotenpunkt wurde. Der Hafen diente
+  als Sammelstelle für eine von SOAR koordinierte Kampagne nach 160 Einheiten geologischer Ausrüstung,
+  Schutzanzügen für gefährliche Umgebungen und Pestiziden, die sämtlich für den Bau eines neuen wissenschaftlichen
+  Außenpostens in California Sector BA-A E6 4 bestimmt waren.
 
+
+  Hunderte unabhängiger Piloten reagierten auf die Kampagne und lieferten Materialien in ausreichender
+  Menge nach Tshang City, um die Ziele des Vorhabens zu erreichen. Die erfolgreiche Initiative ermöglichte
+  es der Allianz, eine dauerhafte Forschungspräsenz im Nebel aufzubauen, um Seepocken und Meta-Legierungen
+  zu untersuchen, obwohl einige Kritiker argumentierten, der Außenposten stelle einen Versuch dar, das
+  Eigentumsrecht an den organischen Strukturen zu beanspruchen.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -10,12 +10,18 @@ bio: 'Nestor Cartesius is a Senator in Elite Dangerous lore, active from 3303-10
   Nestor Cartesius has sparked widespread speculation about the INRA.; Further abandoned INRA outposts
   have been discovered, revealing that the mycoid fungus was an unplanned by-product of research and was
   tested on li...'
-bio_de: 'Nestor Cartesius ist ein Senator im Hintergrund von Elite Dangerous, der von 3303-10-19 bis 3304-08-11
-  aktiv war. Er war dem Imperial Internal Security Service und INRA zugehörig. Zu seinen bemerkenswerten
-  Aktivitäten gehören: Die Ermordung des imperialen Senators Nestor Cartesius hat weitreichende Spekulationen
-  über INRA ausgelöst. Weitere verlassene INRA-Außenposten wurden entdeckt, die zeigen, dass der Mykoidpilz
-  ein ungeplantes Nebenprodukt der Forschung war und an Li... getestet wurde.'
+bio_de: 'Nestor Cartesius ist ein imperialer Senator, der zum Ziel der League of Reparation wurde, der
+  terroristischen Organisation, die Nachkommen von INRA-Personal jagte. Im Juli 3304 bestätigte die tri-superpower-Taskforce,
+  die die Liga untersuchte, dass Senator Cartesius zu den prominente n Personen gehörte, die von der Gruppe
+  anvisiert wurden, die an den Angriffsorten „For Jameson“-Nachrichten hinterließ.
 
+
+  Die Kampagne der Liga gegen Cartesius und andere war darauf ausgelegt, Aufmerksamkeit zu erzeugen und
+  Angst unter Familien mit einer INRA-Verbindung zu verbreiten. Nach der Entschlüsselung des Kommunikationsnetzes
+  der Liga verhafteten oder eliminierten Taskforce-Offiziere jedes Mitglied der Organisation, während
+  Cartesius die Bedrohung überlebte. Die Zerschlagung der Liga beendete ein dunkles Kapitel des mit INRA
+  verbundenen Terrorismus, obwohl Fragen nach den wahren Beweggründen ihres Architekten Riri McAllister
+  offen blieben.'
 ---
 
 

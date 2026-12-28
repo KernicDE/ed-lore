@@ -15,9 +15,16 @@ bio: A high-security prison facility in the Daibo system, Koontz Asylum was inte
   of one of the Empire's most notorious prisoners.
 system: Daibo
 station_type: Orbital Station
-bio_de: Koontz Asylum ist eine Hochsicherheits-Haftanstalt im System Daibo und sollte die letzte Zielstation
-  eines der berüchtigtsten Gefangenen des Imperiums werden.
+bio_de: 'Koontz Asylum ist eine Hochsicherheitshaftanstalt im System Daibo, die für die gefährlichsten
+  Verbrecher des Imperiums konzipiert wurde. Ende 3302 wurde sie als Bestimmungsort für Lady Kahina Tijani
+  Loren ausgewählt, nachdem sie der versuchten Ermordung für schuldig befunden und ihres senatorischen
+  Ranges enthoben worden war; eine lebenslange Haftstrafe sollte ihre politische Karriere endgültig beenden.
 
+
+  Das Gefängnis erhielt seine berühmte Insassin nie. Ein Gefangenentransport, der Loren durch das System
+  Daibo brachte, wurde auf dem Weg nach Koontz Asylum abgefangen und zerstört, wodurch sie entkommen konnte.
+  Der Angriff, zu dem sich später die Children of Raxxla bekannten, verwandelte das, was das Ende von
+  Lorens Geschichte hätte sein sollen, in den Beginn ihres weitaus rätselhafteren zweiten Akts als Salomé.'
 ---
 
 <!-- AUTO-GENERATED -->

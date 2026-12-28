@@ -9,11 +9,21 @@ bio: Quinn Damico is a councillor in the Aranbarahun system who defended the Far
   of religion in 3304. While acknowledging the worshippers were strange, he insisted they were essentially
   harmless and warned that criminal acts against them, including incitement to violence, could result
   in prosecution.
-bio_de: Quinn Damico ist Stadtrat im System Aranbarahun, der 3304 das Recht des Far-God-Kults auf Religionsfreiheit
-  verteidigte. Obwohl er einräumte, dass die Gläubigen seltsam seien, bestand er darauf, dass sie im Wesentlichen
-  harmlos seien, und warnte, dass kriminelle Handlungen gegen sie, einschließlich Aufrufs zur Gewalt,
-  strafrechtlich verfolgt werden könnten.
+bio_de: 'Quinn Damico ist Stadtrat im System Aranbarahun und wurde während der Kontroverse um den Far-God-Kult
+  im Jahr 3304 zu einem bekannten Verteidiger der Religionsfreiheit. Als die öffentliche Feindseligkeit
+  gegen die Sekte, die Thargoiden anbetet, zunahm und die Kampagne gegen Außerirdische Juanita Bishop
+  ihre Vertreibung forderte, vertrat Damico eine verhaltene Haltung. Er räumte ein, dass die Kultanhänger
+  seltsam seien, bestand jedoch darauf, dass sie im Grunde harmlos seien, und warnte die Bürger, dass
+  kriminelle Handlungen gegen sie, einschließlich Anstiftung zur Gewalt, strafrechtlich verfolgt werden
+  könnten.
 
+
+  Damicos Verteidigung der Far-God-Anbeter beruhte auf dem Grundsatz, dass die Religionsfreiheit in allen
+  Systemen, in denen die Sekte präsent war, gesetzlich geschützt sei. Seine Position stand in scharfem
+  Gegensatz zu reaktionäreren Stimmen und zeigte, dass selbst in Zeiten verstärkter Fremdenfeindlichkeit
+  einige Beamte zu verfassungsrechtlichen Schutzgarantien bekannten. Die spätere Verfolgung des Kultes
+  durch andere Untergangspredigergruppen und Aktivisten gegen Außerirdische sollte Damicos Einschätzung
+  bestätigen, dass sie keine Sicherheitsbedrohung darstellten.'
 ---
 
 

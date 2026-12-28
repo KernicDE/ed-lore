@@ -29,12 +29,19 @@ bio: 'Robigo is a system in Elite Dangerous, significant from 3301-10-15 to 3302
   previously closed due to Unknown Artefact-related interference have been restored through the application
   of meta-alloys.'
 reserve: Pristine
-bio_de: 'Robigo ist ein System in Elite Dangerous, das vom 3301-10-15 bis zum 3302-05-20 von Bedeutung
-  war. Zu den bemerkenswerten Ereignissen gehören: Die technologische Seuche beeinträchtigt weiterhin
-  Sternenhäfen im besiedelten Raum. Mehrere Sternenhäfen, die zuvor wegen Störungen im Zusammenhang mit
-  Unbekannten Artefakten geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wieder
-  in Betrieb genommen.'
+bio_de: 'Robigo ist ein unabhängiges System, das im Rahmen des Expansionsprogramms des Unternehmens im
+  Jahr 3301 unter die Kontrolle von Sirius Corporation kam. Das System wurde eines von mehreren — neben
+  HIP 8396, Almagest, Sothis und Ceos —, die Sirius Corporation erwarb, mit dem Plan, ihre Volkswirtschaften
+  durch subventionierte Initiativen mit Hilfe unabhängiger Auftragnehmer und Piloten wiederzubeleben.
 
+
+  Die kontrollierende Fraktion des Systems betreibt Robigo Mines, einen Sternenhafen, der in der gesamten
+  Galaxie für seine gut bezahlten Passagiertransportmissionen zu entlegenen Zielen berühmt wurde. Die
+  auf Extraktion und Tourismus aufgebaute Wirtschaft des Systems machte es zu einem beliebten Ziel für
+  Piloten, die auf lukrative Aufträge hofften. Die Erfahrungen in Robigo unter der Verwaltung von Sirius
+  Corporation veranschaulichten, wie Unternehmenskontrolle Grenzmarktwirtschaften umgestalten konnte,
+  wenngleich die Wirtschaftswissenschaftlerin Roberta Unwin eine solche Expansion als „spekulativ“ charakterisierte
+  — sie werde häufig ohne unmittelbaren Gewinn im Sinn unternommen.'
 ---
 
 <!-- AUTO-GENERATED -->

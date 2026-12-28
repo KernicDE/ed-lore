@@ -13,10 +13,21 @@ related_entities:
 - von-bellingshausen-port
 bio: The technical team at Obsidian Orbital was at the forefront of meta-alloy research and technological
   plague mitigation in early 3302 before Professor Palin's disappearance halted their work.
-bio_de: Das technische Team von Obsidian Orbital stand Anfang 3302 an der Spitze der Meta-Legierungsforschung
-  und der Eindämmung der technologischen Seuche, bevor das Verschwinden von Professor Palin ihre Arbeit
-  stoppte.
+bio_de: 'Im ersten Quartal 3302 war das technische Team von Obsidian Orbital mit seinen Bemühungen, der
+  technologischen Plage mithilfe von Meta-Legierungen entgegenzuwirken, federführend – jenen exotischen
+  Materialien, die aus Thargoiden-Barnacle-Fundstätten gewonnen werden. Ihre Forschung zeigte vielversprechende
+  Ergebnisse, da Meta-Legierungsbehandlungen Systemausfälle in Obsidian Orbital linderten und die Hoffnung
+  aufkamen ließen, dass die kaskadenartigen Störungen, die Dutzende von Stationen betrafen, umkehrbar
+  sein könnten.
 
+
+  Der Fortschritt kam abrupt zum Erliegen, als Professor Ishmael Palin, der führende Forscher des Teams
+  und größte Experte der Galaxie für außerirdische Objekte, unter rätselhaften Umständen verschwand. Ohne
+  Palins Anleitung konnte das technische Team sein Verständnis der Funktionsweise von Meta-Legierungen
+  nicht vertiefen, und die Forschung stagnierte, während mehrere Sternenhäfen weiterhin von unbekannten
+  Artefaktstörungen heimgesucht wurden. Die Erfahrungen des Teams veranschaulichten sowohl das Durchbruchspotenzial
+  als auch die Fragilität modernster Xenoforschung, die von der Expertise einzelner Personen abhing, deren
+  Verlust ganze Fachgebiete um Monate oder Jahre zurückwerfen konnte.'
 ---
 
 

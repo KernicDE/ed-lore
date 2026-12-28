@@ -7,9 +7,17 @@ last_seen_date: '3304-08-19'
 mention_count: 4
 bio: Superintendent of Aegis Research, Marla Poulsen coordinated humanitarian rescue operations during
   the Thargoid conflict in the Pleiades Nebula.
-bio_de: Superintendentin von Aegis Research koordinierte Marla Poulsen humanitäre Rettungsoperationen
-  während des Thargoid-Konflikts im Plejadennebel.
+bio_de: 'Marla Poulsen ist Superintendentin von Aegis Research, der wissenschaftlichen Abteilung der anti-xenonhen
+  Organisation Aegis. Im August 3304 koordinierte sie eine groß angelegte Rettungsaktion im Plejadennebelfolg
+  nach anhaltenden Thargoid-Angriffen auf zivile Ziele, bei denen Hunderte Überlebende in beschädigten
+  Rettungskapseln über die gesamte Region hinweg gestrandet waren.
 
+
+  Poulsens Aktion verdeutlichte den menschlichen Preis des Thargoid-Konflikts, da die lokalen Systembehörden
+  alle Ressourcen der militärischen Verteidigung zugeführt hatten und die Such- und Rettungsbemühungen
+  vernachlässigten. Sie mobilisierte unabhängige Piloten, um belegte und beschädigte Rettungskapseln einzusammeln,
+  und forderte gleichzeitig Lebensmittelvorräte an, um die geretteten Zivilisten zu versorgen, bis sie
+  in spezielle Flüchtlingszentren gebracht werden konnten.'
 ---
 
 

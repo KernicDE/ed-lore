@@ -13,9 +13,20 @@ related_entities:
 - imperial-internal-security-service
 bio: An environmental and humanitarian faction active in late 3304, the HIP 29241 Green Party oversaw
   a successful escape pod recovery operation in the Meene system.
-bio_de: Die HIP 29241 Green Party, eine Umwelt- und humanitäre Fraktion, die Ende 3304 aktiv war, leitete
-  im Meene-System eine erfolgreiche Bergungsoperation zur Bergung von Rettungskapseln.
+bio_de: 'Im November 3304 demonstrierte die HIP 29241 Green Party, dass Umweltfraktionen bei Bedarf wirksam
+  auf humanitäre Operationen umschwenken konnten, wenn dies die Krise erforderte. In Zusammenarbeit mit
+  der Meene Defence Force und ausgehend von Felice Dock startete die Partei im Meene-System eine Rettungskapselbergungsoperation
+  – einen Such- und Rettungseinsatz, bei dem Piloten ausfindig gemacht und geborgen wurden, die im gefährlichen
+  Weltraum der Region gestrandet waren oder verloren gegangen waren.
 
+
+  Der erfolgreiche Abschluss der Kampagne innerhalb von Tagen spiegelte sowohl die organisatorische Kapazität
+  der Partei als auch die Bereitschaft unabhängiger Piloten wider, Rettungseinsätze unabhängig von ihrer
+  politischen Zugehörigkeit zu unterstützen. Die Beteiligung der Green Party verdeutlichte, wie Fraktionen,
+  die traditionell auf ökologische Anliegen ausgerichtet sind, ihre Logistiknetzwerke für die Notfallversorgung
+  nutzen konnten. Ihre Verbindungen zu Phoenix Base und dem Imperial Internal Security Service deuteten
+  darauf hin, dass der Rettungseinsatz weiterreichende strategische Implikationen hatte, die möglicherweise
+  mit der Beschaffung von Informationen oder der Bergung sensibler Personen aus feindlichem Gebiet zusammenhingen.'
 ---
 
 

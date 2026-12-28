@@ -13,9 +13,20 @@ related_entities:
 - inra
 bio: An Imperial faction active in the Didiomanja system, Didiomanja Emperor's Grace established the Tiverion
   Academy flight school for naval cadets in July 3304.
-bio_de: Didiomanja Emperor's Grace ist eine im System Didiomanja aktive imperiale Fraktion und gründete
-  im Juli 3304 die Fliegerschule Tiverion Academy für Marinekadetten.
+bio_de: 'Im Juli 3304 schloss die Fraktion Didiomanja Emperor''s Grace den Bau der Tiverion Academy ab,
+  einer eigens eingerichteten Flugschule, die die nächste Generation imperialer Marinekadetten ausbilden
+  sollte. Das Eröffnungsbankett an den Leydenfrost Docks zog Würdenträger aus dem gesamten Imperium an,
+  die eine Einrichtung feierten, von der erwartet wurde, dass sie strenge Kampfausbildung mit der für
+  imperiale Offiziere erwarteten philosophischen Indoktrination verbinden würde.
 
+
+  Der erfolgreiche Abschluss der Akademie bedeutete mehr als einen Meilenstein im Bauwesen; sie zeigte,
+  dass die Fraktion in der Lage war, langfristige Investitionen in die militärische Ausbildung zu sichern,
+  selbst während das Imperium sowohl mit den Thargoids als auch mit internem Widerstand existenzielle
+  Bedrohungen konfrontiert war. Indem sie sich mit dem übergeordneten Netzwerk der Emperor''s Grace verband,
+  stellte die Didiomanja-Fraktion sicher, dass ihre Kadetten mit Kontakten aus ihrer Ausbildung hervorgingen,
+  die weit über ihr Heimatsystem hinausreichten und sie von ihrem ersten Ausbildungstag an in der militärischen
+  Aristokratie des Imperiums verankerten.'
 ---
 
 

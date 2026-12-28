@@ -7,9 +7,20 @@ last_seen_date: '3303-03-24'
 mention_count: 3
 bio: A pioneering explorer active in the early 3300s, Commander Salomé was among the first participants
   in the historic Distant Worlds Expedition.
-bio_de: Als bahnbrechende Forscherin, die Anfang der 3300er Jahre aktiv war, gehörte Commander Salomé
-  zu den ersten Teilnehmern der historischen Distant Worlds Expedition.
+bio_de: 'Commander Salomé etablierte sich als eine der engagiertesten Entdeckerinnen des frühen 34. Jahrhunderts
+  und nahm an Expeditionen teil, die die Grenzen des kartierten Raums ausweiteten. Ihre bedeutendste Leistung
+  war die Distant Worlds Expedition, ein gewaltiges Unterfangen, das Hunderte von Piloten in die entlegensten
+  Regionen der Galaxie lockte. Salomé gehörte zu den ersten, die am Ziel der Expedition eintrafen, und
+  bewies damit sowohl navigationsisches Geschick als auch die Ausdauer, die für monatelange Reisen jenseits
+  der galaktischen Ebene erforderlich ist.
 
+
+  In einer Übertragung, in der sie Dr Kaii und Commander Erimus zum Erfolg der Expedition gratulierte,
+  offenbarte Salomé die Kameradschaft, die die Erkundungsgemeinschaft in dieser Epoche prägte. Im Gegensatz
+  zu den Machtkämpfen, die die Supermachtpolitik bestimmten, stand die Distant Worlds Expedition für reine
+  gemeinschaftliche Leistung – Piloten, die Routendaten, Rettungskoordinaten und moralische Unterstützung
+  über Zehntausende Lichtjahre hinweg teilten. Salomés Teilnahme verkörperte den Entdeckergeist, der später
+  noch ehrgeizigere Unternehmungen wie Distant Worlds 2 und 3 inspirieren sollte.'
 ---
 
 

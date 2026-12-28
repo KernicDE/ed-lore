@@ -7,9 +7,18 @@ last_seen_date: '3301-06-18'
 mention_count: 4
 bio: The flamboyant president of the Kappa Fornacis Farmers Union, whose defiant stand against Federal
   prohibition made him the face of the Onionhead conflict.
-bio_de: Der ausgefallene Präsident der Kappa Fornacis Farmers Union, dessen trotzige Haltung gegen das
-  Verbot durch die Föderation ihn zum Gesicht des Onionhead-Konflikts machte.
+bio_de: 'Georgio Algeria führte die Kappa Fornacis Farmers Union mit einem Stil, der eher an einen revolutionären
+  Poeten als an einen Agrarlobbyisten erinnerte. Im März 3301, sechs Monate nach dem Verbot von Onionhead
+  im Weltraum der Föderation, sprach er vor den Massen in Harvestport mit einer Botschaft unverhohlener
+  Trotzhaltung: „Ihr könnt die Ernte nicht aufhalten. Sie ist immer da draußen, Mann. Das ist die Natur,
+  so funktioniert das eben.“
 
+
+  Seine Erklärung, „das Volk weiß, was es will, und was es will, ist 100 % biologisch angebautes, original
+  Onionhead“, verwandelte einen lokalen Streit über Betäubungsmittel in ein Symbol für die Übergriffigkeit
+  der Föderation. Algerias Weigerung, kapitulieren, setzte einen Konflikt in Gang, in den sich Streitkräfte
+  der Föderation einmischten und ihn zu einer der farbenreichsten Systemkritiker der frühen 3300er Jahre
+  machte.'
 ---
 
 

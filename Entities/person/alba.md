@@ -9,6 +9,14 @@ related_entities:
 - john
 - meene
 - phoenix-base
+bio_de: 'Alba ist eine Spezialistin für Kommunikationsnetze der Guardian, die von Ram Tah auf der Phoenix
+  Base auf Meene hinzugezogen wurde, nachdem Uwe Toramunds Messungen eine beunruhigende Veränderung offenbart
+  hatten: Die sechs traditionellen Guardian-Frequenzen waren gleichzeitig verstummt und durch ein einziges
+  Pikohertz-Signal im Gravitationswellenbereich ersetzt worden. Ram Tah glaubte, dass Albas Fachwissen
+  helfen könnte festzustellen, ob die Anomalie auf die Bubble beschränkt war oder auf eine netzwerkweite
+  Verschlechterung hindeutete. Das Kapitel „Calling Alba“ erhält seinen Titel von dieser Einberufung –
+  einer Hilfeersuche, die unterstreicht, wie wenig die Menschheit noch über die Technologie versteht,
+  die sie von den Guardian übernommen hat.'
 ---
 
 <!-- AUTO-GENERATED -->

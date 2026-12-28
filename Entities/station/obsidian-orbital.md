@@ -23,9 +23,21 @@ second_economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Obsidian Orbital ist ein Sternenhafen im System Maia und der wichtigste Forschungsstützpunkt für
-  Thargoiden-Barnacles und Meta-Legierungen im Plejadennebel.
+bio_de: 'Obsidian Orbital ist ein Sternenhafen im System Maia, der im Jahr 3301 durch eine von der Gemeinschaft
+  getragene Kampagne errichtet wurde, um eine dauerhafte menschliche Präsenz im Plejadennebel zu etablieren.
+  Er wurde schnell zum wichtigsten Forschungszentrum für die Untersuchung von Thargoid-Seepocken und Metall-Legierungen,
+  wobei Professor Ishmael Palin eine Forschungsbasis an Bord der Station betrieb. Seine Lage im Epizentrum
+  der ersten Kontaktaufnahme machte ihn für Wissenschaftler von unschätzbarem Wert und zu einem vorrangigen
+  Ziel für Thargoid-Streitkräfte.
 
+
+  Die Station wurde von wiederholten Krisen heimgesucht, von geheimnisvollen technischen Störungen durch
+  die Beeinflussung Unbekannter Artefakte bis hin zu direkten Angriffen der Thargoids während des eskalierenden
+  Krieges. Trotz dieser Herausforderungen blieb Obsidian Orbital länger betriebsfähig als viele andere
+  Außenposten in den Plejaden und diente Forschern, Händlern und unabhängigen Piloten, die an der außerirdischen
+  Grenze tätig waren, als Lebensader. Sein Überleben und seine fortgesetzte Funktion symbolisieren die
+  Entschlossenheit der Menschheit, in einer der gefährlichsten Regionen der Galaxie einen Standpunkt zu
+  wahren.'
 ---
 
 # Obsidian Orbital

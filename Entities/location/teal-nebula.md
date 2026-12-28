@@ -7,6 +7,21 @@ related_entities:
 - jasmina-halsey
 - hermine-delarue
 - distant-worlds
+bio_de: 'Der Teal Nebula erscheint in den Expeditionsaufzeichnungen von Distant Worlds 3 als Wegpunkt
+  – eine Wolke aus ionisiertem Gas in der Region zwischen der Bubble und der tiefer gelegenen Grenze,
+  die durch ihre ungewöhnliche Färbung und ihre Lage entlang vermessener Tiefraumrouten auffällt.
+
+
+  Für die Expedition war es lediglich eine weitere Markierung auf einer Reise von Tausenden. Für die Piloten,
+  die durch ihn hindurchflogen, war er eine Erinnerung daran, dass die Schönheit der Galaxie selbst in
+  den funktionalsten Momenten der Erkundung bestehen bleibt. Die türkisfarbene Farbe des Nebels stammt
+  von Sauerstoff-Emissionslinien – demselben chemischen Merkmal, das den Himmel der Erde blau erscheinen
+  lässt, nur über Lichtjahre hinweg in eine leuchtende Gaswolke übertragen.
+
+
+  Manche Wegpunkte werden wegen des Treibstoffs gewählt. Andere als Schutz. Manche, wie der Teal Nebula,
+  werden gewählt, weil das menschliche Auge gelegentlich den Beweis braucht, dass das Universum nicht
+  vollständig feindselig ist.'
 ---
 
 <!-- AUTO-GENERATED -->

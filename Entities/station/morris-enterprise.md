@@ -23,9 +23,18 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Morris Enterprise ist eine Orbitstation im System Ebor und wurde zum Mittelpunkt eines seltenen
-  Versuchs, mit den Thargoids eine kommunikative Verständigung zwischen den Spezies zu erreichen.
+bio_de: 'Morris Enterprise kreist im Ebor-System, einem Ort, der im Juli 3304 Aufmerksamkeit aus einem
+  ungewöhnlich friedlichen Anlass erregte. Die unabhängige Organisation Cobra Wing nutzte die Station
+  als Sammelpunkt für Güter, die zum Bau eines Forschungsaußenpostens benötigt wurden, der nicht der Waffenentwicklung,
+  sondern der interspezifischen Kommunikation mit den Thargoiden gewidmet war – ein krasser Gegensatz
+  zu dem militärisch ausgerichteten Ansatz, der die meisten Anti-Xeno-Bemühungen dominierte.
 
+
+  Ein Sprecher von Cobra Wing fasste das Projekt philosophisch: „Ohne Kommunikation kann es kein Verständnis
+  geben. Ohne Verständnis kann es keinen Frieden geben.“ Piloten, die Materialien nach Morris Enterprise
+  lieferten, unterstützten eine der wenigen wissenschaftlichen Initiativen, die diplomatische Lösungen
+  für den Thargoidenkonflikt suchten, während die Supermächte der Galaxie Ressourcen in immer verheerendere
+  Superwaffen investierten.'
 ---
 
 <!-- AUTO-GENERATED -->

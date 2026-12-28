@@ -22,10 +22,18 @@ economy: Military
 have_market: true
 have_shipyard: false
 have_outfitting: false
-bio_de: Als Sternenhafen, der die Pleiades Resource Enterprise und die Merope Expeditionary Fleet versorgte,
-  fungierte PRE Logistics Support Gamma zwischen Ende 3302 und Mitte 3303 als kritischer Logistikknotenpunkt
-  in der Region der Plejaden.
+bio_de: 'PRE Logistics Support Gamma verankerte während der entscheidenden frühen Phase der Thargoid-Vorfälle
+  einen Eckpunkt des Versorgungsnetzwerks von Pleiades Resource Enterprise. In Abstimmung mit der Merope
+  Expeditionary Fleet wickelte der Sternenhafen den Transport von Kampfmitteln und Rettungsgütern sowie
+  Personenumschichtungen ab, die die imperialen Operationen in mehreren bedrohten Systemen aufrechterhielten.
 
+
+  Die Lage der Station in der Nähe von Merope und Pleiades Sector IH-V c2-5 brachte sie sowohl in leichte
+  Reichweite der Kampffront als auch der Ressourcengewinnungsanlagen, die den Kriegseinsatz antrieben.
+  Obwohl sie nie so gefeiert wurde wie vorgelagerte Außenposten wie Orcus Crag oder Moni''s Hub, verrichtete
+  PRE Logistics Support Gamma die wesentliche, aber wenig glorreiche Arbeit der Aufrechterhaltung der
+  Versorgungslinien. Ihre neunmonatige aktive Erwähnung in GalNet-Aufzeichnungen entsprach nahezu genau
+  der intensivsten Phase der anfänglichen Thargoid-Offensive.'
 ---
 
 <!-- AUTO-GENERATED -->

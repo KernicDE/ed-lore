@@ -8,6 +8,17 @@ related_entities:
 - beagle-point
 - distant-worlds
 - explorers-association
+bio_de: 'Die Abyss Region liegt jenseits des galaktischen Randes in Richtung des Kerns, eine riesige Ausdehnung
+  interstellaren Leerraums, in der die Sternendichte fast gegen null fällt. Piloten, die sich hierher
+  wagen, beschreiben das Gefühl, nach oben zu fallen — die vertraute Ebene der Milchstraße weicht zurück,
+  und vor einem liegt nichts als Dunkelheit, durchsetzt von dem gelegentlichen fernen Kugelsternhaufen.
+
+
+  Beagle Point liegt an ihrem fernen Rand, der Endpunkt der ursprünglichen Distant Worlds-Expedition.
+  Die Region ist zu einem Bewährungsfeld für Tiefraumforscher geworden, einem Ort, an dem die Belange
+  der Bubble in der Irrelevanz verschwinden und das einzige Maß, das zählt, darin besteht, wie weit man
+  sich von allem entfernt hat, was man kennt. Die Abyss interessiert sich nicht für Politik, Reichtum
+  oder Rang. Sie interessiert sich nur dafür, ob du genug Treibstoff mitgebracht hast.'
 ---
 
 <!-- AUTO-GENERATED -->

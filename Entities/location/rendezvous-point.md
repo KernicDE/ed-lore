@@ -9,6 +9,21 @@ related_entities:
 - cmdr-nor
 - lya
 - hermine-delarue
+bio_de: 'Ein Lesezeichen im All. Ein weißer Stern, eine Schiffsformation, eine vorübergehende Konstellation
+  aus Rümpfen und Navigationsverriegelungen.
+
+
+  Die DW3-Flotte versammelte sich am Rendezvous Point, um nach der vermissten Guinevere zu suchen. Kapitän
+  Yuen befahl breitwinklige Kegelsuchläufe mit Wachnetzen in Abständen von zwanzig Kilometern. Stundenlang
+  nichts. Dann fand CMDR Nor das Signalbaken – beschädigt, uralt, und sie übermittelte die Koordinaten
+  eines toten Mannes. Lya verfolgte ihre Flugbahn rückwärts bis Praei2. Die Suche wandelte sich von einer
+  Rettung in eine Untersuchung.
+
+
+  Rendezvous Point besitzt keine dauerhaften Bauwerke. Keine Geschichte. Es ist schlicht ein Ort, an dem
+  sich Entdecker zu treffen vereinbart hatten, zusammengeführt durch die Mathematik der Treibstoffeffizienz
+  und das menschliche Bedürfnis, nicht allein zu suchen. Solche Orte sind die Architektur von Tiefraumexpeditionen:
+  auf Karten unsichtbar, für das Überleben unerlässlich.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,18 +11,23 @@ related_entities:
 - owen-mckenna
 - core-dynamics
 - dr-ben-curtis
-bio: The Rhino is a heavy surface recon vehicle unveiled by Vodel in September 3312. The
-  largest SRV available, it is heavily armoured and sacrifices speed for superior grip
-  on harsh planetary terrain. It deploys only from a Large Vehicle Bay and carries
-  Wreaken Mining deployable mining rigs as standard, with an optional on-site refinery
-  module. Early-release field trials concluded with a resounding success.
-bio_de: Der Rhino ist ein schweres Oberflächenaufklärungsfahrzeug, das Vodel im
-  September 3312 vorstellte. Der größte verfügbare SRV ist schwer gepanzert und opfert
-  Geschwindigkeit zugunsten überlegener Traktion auf rauem planetaren Terrain. Er kann
-  nur aus einem Large Vehicle Bay eingesetzt werden und trägt serienmäßig deploybare
-  Bergbau-Rigs von Wreaken Mining, dazu ein optionales Raffinerie-Modul zur
-  Verarbeitung vor Ort. Die Feldversuche der Early-Release-Phase endeten mit einem
-  durchschlagenden Erfolg.
+bio: The Rhino is a heavy surface recon vehicle unveiled by Vodel in September 3312. The largest SRV available,
+  it is heavily armoured and sacrifices speed for superior grip on harsh planetary terrain. It deploys
+  only from a Large Vehicle Bay and carries Wreaken Mining deployable mining rigs as standard, with an
+  optional on-site refinery module. Early-release field trials concluded with a resounding success.
+bio_de: 'Der Rhino ist ein schweres Oberflächenerkundungsfahrzeug, das Vodel am 3312-09-02 als größtes
+  verfügbares SRV enthüllte. Es ist schwer gepanzert und opfert Geschwindigkeit für überlegenen Grip,
+  um schwieriges planetares Gelände zu durchqueren; seine Größe bedeutet, dass es nur aus einer in kompatiblen
+  Schiffen eingebauten großen Fahrzeughalle ausgesetzt werden kann.
+
+
+  Der Rhino ist das Produkt eines Joint Ventures zwischen Vodel und Wreaken Mining: Aussetzbare Bohranlagen
+  für den Abbau auf Planeten gehören zur Standardausrüstung, mit einem optionalen Raffineriemodul zur
+  Verarbeitung von Materialien vor Ort. Er kam in den Frühverkauf mit weiterer Verfügbarkeit bei Werften
+  geplant, und Wreaken begann Tage nach der Enthüllung damit, seine Anlage mit Piloten im System Ega im
+  Feld zu testen. Die Versuche endeten Mitte September, wobei beide Unternehmen das Fahrzeug als überwältigenden
+  Erfolg bezeichneten und sich dabei auf seine starke Geländeleistung und eine beispiellose Mineralienausbeute
+  beriefen.'
 ---
 
 <!-- AUTO-GENERATED -->

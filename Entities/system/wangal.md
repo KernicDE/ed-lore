@@ -27,12 +27,21 @@ bio: 'Wangal is a system in Elite Dangerous, significant from 3303-12-15 to 3304
   Angeli Imperial Enterprises. Notable events include: Angeli Imperial Enterprises has announced plans
   to build a Dionysus-class Agricultural Vessel to support resource-extraction operations in the Plei...;
   Angeli Imperial Enterprises has announced the successful conclusion of its commodity appeal.'
-bio_de: 'Wangal ist ein System in Elite Dangerous, das vom 15.12.3303 bis zum 02.02.3304 von Bedeutung
-  war. Es ist mit Angeli Imperial Enterprises verbunden. Zu den bemerkenswerten Ereignissen gehören: Angeli
-  Imperial Enterprises hat Pläne zum Bau eines landwirtschaftlichen Raumschiffs der Dionysus-Klasse angekündigt,
-  um die Rohstoffgewinnung im Plei... zu unterstützen; Angeli Imperial Enterprises hat den erfolgreichen
-  Abschluss seiner Warenkampagne bekanntgegeben.'
+bio_de: 'Wangal ist ein unabhängiges System, das periodische Ausbrüche krimineller Aktivitäten erlebt
+  hat, die das Eingreifen unabhängiger Piloten erforderten. Im Januar 3304 meldeten die Behörden einen
+  starken Anstieg der Zahl von Kriminellen, die im System aktiv waren, wobei Aufwiegler Piloten angriffen,
+  den Handel störten und Zwietracht stifteten.
 
+
+  Angeli Imperial Enterprises reagierte, indem es auf alle gesuchten Schiffe Tötungsaufträge aussetzte
+  und Piloten belohnte, die Kopfgeldscheine nach Nelder City lieferten. Die Anfälligkeit des Systems für
+  kriminelle Störungen veranschaulichte die Herausforderungen, denen sich Grenzsiedlungen gegenübersahen,
+  wenn sie die Sicherheit ohne die Unterstützung einer Supermachtflotte aufrechterhalten mussten. Wangals
+  Abhängigkeit von unternehmensgesponserten Kopfgeldprogrammen zur Wiederherstellung der Ordnung zeigte,
+  wie private Einheiten einspringen konnten, um Sicherheitslücken in Systemen zu schließen, in denen die
+  formale Strafverfolgung überlastet war. Die Erfahrungen des Systems waren typisch für viele unabhängige
+  Welten, die auf die Pilotenföderation und unternehmerische Milizen zum Schutz vor Piraterie und organisiertem
+  Verbrechen angewiesen waren.'
 ---
 
 

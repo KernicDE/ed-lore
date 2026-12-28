@@ -9,6 +9,15 @@ related_entities:
 - cmdr-drew-wagar
 - children-of-the-core
 - formidine-rift
+bio_de: Nahe des Schwarzen Lochs Great Annihilator, weit unterhalb der galaktischen Ebene, hat sich die
+  Azura Initiative als eine der abgelegensten dauerhaft bestehenden Gemeinschaften im bekannten Raum etabliert.
+  Unabhängig von den großen Supermächten entstand sie aus demselben Forschungsdrang, der auch Expeditionen
+  wie Distant Worlds antreibt – der Überzeugung, dass bewohnbare Welten jenseits der vermessenen Bubble
+  existieren. Im Jahr 3309 zielte die Vermessung Children Of The Core ausdrücklich darauf ab, Kontakt
+  mit der Siedlung Azura aufzunehmen, während sie in Richtung des Kerns nach Kandidaten für erdähnliche
+  Welten suchte. Dabei betrachtete sie die Initiative nicht lediglich als Zwischenstopp, sondern als Beweis
+  dafür, dass langfristiges Leben im Tiefenraum auch ohne unternehmerische oder staatliche Unterstützung
+  möglich ist.
 ---
 
 <!-- AUTO-GENERATED -->

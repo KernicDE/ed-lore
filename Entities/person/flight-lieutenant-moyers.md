@@ -9,6 +9,17 @@ related_entities:
 - elaine-howard
 - jacky-hew
 - nexus
+bio_de: 'Flight Lieutenant Moyers hatte die Scannerwache, als die Flotte die Veils Region erreichte. Stundenlang
+  nichts. Dann – ein Signal. Eine Masse von der Größe eines Trägers, wo kein Träger sein sollte. Moyers
+  protokollierte es, glich es mit dem DSSA-Register ab und fand keine Übereinstimmung. Er meldete es die
+  Befehlskette hinauf. Captain Yuen ordnete passive Scans an. Der Rest – die Enterung, die Nanitenkontamination,
+  die Entdeckung dessen, wozu der Prototyp gebaut worden war – fiel Howard und Hew zu. Moyers blieb auf
+  der Brücke, hielt den Perimeter sauber und beobachtete die Dunkelheit nach allem, was ebenfalls nicht
+  existieren sollte.
+
+
+  Manche Rollen sind kleiner als andere. Keine Rolle ist unbedeutend, wenn die Alternative die Überraschung
+  ist.'
 ---
 
 <!-- AUTO-GENERATED -->

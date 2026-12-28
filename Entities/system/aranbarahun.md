@@ -26,10 +26,19 @@ edsm_url: https://www.edsm.net/en/system/id/10473/name/Aranbarahun
 inara_url: https://inara.cz/elite/starsystem/?search=Aranbarahun
 bio: A Federation corporate system with over two billion inhabitants, Aranbarahun was repeatedly mentioned
   in GalNet summaries during the turbulent summer of 3304 as multiple major stories unfolded simultaneously.
-bio_de: Aranbarahun ist ein System mit über zwei Milliarden Einwohnern, das der Föderation untersteht
-  und corporate organisiert ist. Im turbulenten Sommer 3304 wurde es wiederholt in Zusammenfassungen von
-  GalNet erwähnt, während sich mehrere bedeutende Ereignisse gleichzeitig entfalteten.
+bio_de: 'Im Sommer 3304 wurde Aranbarahun ungewöhnlich häufig in den wöchentlichen Zusammenfassungen von
+  GalNet erwähnt, als sich mehrere große Handlungsstränge auf das System konzentrierten. Das von Terra-EX
+  Astro Corp kontrollierte Unternehmensgebiet wurde mit der Kontroverse um den Kult des Far God, dem vereitelten
+  Attentat auf Prinzessin Aisling Duval und den vertieften Ermittlungen der Federal Intelligence Agency
+  gegen die League of Reparation in Verbindung gebracht.
 
+
+  Die Erwähnung des Systems im Zusammenhang mit der Erschießung von Riri McAllister während ihres Prozesses
+  fügte eine weitere Schicht von Unglanz hinzu. Für eine kurze Zeit wurde Aranbarahun zum Mikrokosmos
+  der allgemeinen Instabilität der Galaxis – religiöser Extremismus, politische Gewalt und Selbstjustiz
+  zeigten sich alle innerhalb eines einzigen Systems der Föderation. Die herausragende Rolle der Fraktion
+  Aranbarahun Purple Creative während dieser Ereignisse legte nahe, dass selbst Kulturorganisationen von
+  den politischen Turbulenzen des Jahres 3304 erfasst werden konnten.'
 ---
 
 

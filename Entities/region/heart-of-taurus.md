@@ -16,13 +16,20 @@ bio: 'Heart of Taurus is a system in Elite Dangerous, significant from 3308-04-0
   in HIP 22460, declaring it will be the final battlefield to eradicate Thargoids from the galaxy, ...;
   Azimuth Biotech requests medical and military commodity deliveries to the Heart of Taurus in HIP 22460
   to support Proteus Wave construction and def...'
-bio_de: 'Heart of Taurus ist ein System in Elite Dangerous, das vom 07.04.3308 bis zum 03.11.3308 von
-  Bedeutung war. Es steht in Verbindung mit Salvation und Azimuth Biotech. Zu den bemerkenswerten Ereignissen
-  gehören: Salvation kündigt den Bau der Proteus Wave in HIP 22460 an und erklärt, dies werde die letzte
-  Schlacht zur Ausrottung der Thargoids in der Galaxie sein, ...; Azimuth Biotech bittet um die Lieferung
-  medizinischer und militärischer Güter nach Heart of Taurus in HIP 22460, um den Bau der Proteus Wave
-  zu unterstützen und def...'
+bio_de: 'Die Heart of Taurus ist ein Megaschiff von Azimuth Biotech, das im Juni und Juli 3308 im System
+  HIP 22460 als zentraler Lieferpunkt und logistischer Drehpunkt für den Bau der Proteus-Wave-Superwaffe
+  diente. Das Megaschiff war eines von mehreren für den Einsatz mobilisierten Azimuth-Schiffen, von dem
+  Salvation sagte, es werde „das letzte Schlachtfeld im Thargoiden-Krieg“ sein.
 
+
+  Commodore Morag Halloran koordinierte den Einsatz von der Bright Sentinel aus, während die Heart of
+  Taurus eingehende Ressourcen von unabhängigen Piloten empfing, die die Bauarbeiten unterstützten. Zwei
+  weitere Megaschiffe – Musashi und Glorious Prospect – waren im nahen System Pleiades Sector CW-U B3-2
+  stationiert, um zusätzliche logistische Unterstützung zu leisten. Streitkräfte der Alliance Defence
+  Force, der Federal Navy und der Imperial Navy bezogen ebenfalls Positionen in HIP 22460, und ihre Schiffe
+  wurden für den Kampf gegen Xenos modifiziert. Die Rolle der Heart of Taurus als Versorgungsknotenpunkt
+  der Proteus Wave machte sie während des Countdowns zu der katastrophalen Aktivierung der Superwaffe
+  zu einem der wichtigsten logistischen Knotenpunkte der Galaxis.'
 ---
 
 <!-- AUTO-GENERATED -->

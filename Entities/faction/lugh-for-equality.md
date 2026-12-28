@@ -16,14 +16,22 @@ bio: 'Lugh for Equality is a organization active in Elite Dangerous lore from 33
   State Group and Sons of Conn captured Hartsfield Market from the Lugh for Equality Party in a devastating
   blow for the Federation.; The Federal Navy''s strike on refugees and subsequent capture of Hartsfield
   Market caused mass confusion and defection among Federal pilots, with me...'
-bio_de: 'Lugh for Equality ist eine Organisation, die im Hintergrund von Elite Dangerous vom 2. März 3301
-  bis zum 26. März 3301 aktiv war. Sie wird häufig mit Lugh, der Crimson State Group und der Föderalen
-  Flotte in Verbindung gebracht. Zu den wichtigsten Ereignissen gehören: Die Crimson State Group und die
-  Sons of Conn eroberten den Hartsfield Market von der Partei Lugh for Equality – ein verheerender Schlag
-  für die Föderation. Der Angriff der Föderalen Flotte auf Flüchtlinge und die anschließende Eroberung
-  des Hartsfield Market führten zu massiver Verwirrung und Desertionen unter den Piloten der Föderation,
-  mit me…'
+bio_de: 'Die Lugh for Equality Party war die der Föderation verbundene regierende Fraktion in Lugh während
+  der Unabhängigkeitskrise von 3301, obwohl ihre Autorität auf wackligen Fundamenten ruhte. Als die Crimson
+  State Group die Partei der Mittäterschaft beim Verschwinden von 25.431 Kindern beschuldigte, nutzte
+  Lugh-Botschafter Éamonn Uí Laoghaire den Vorwurf, um Unterstützung der Bevölkerung für eine Trennung
+  von der föderalen Herrschaft zu mobilisieren. Die Partei bestritt die Angabe der Unabhängigkeitsbewegung
+  von 91 % Zustimmung in der Bevölkerung und veröffentlichte Statistiken, denen zufolge weniger als 30
+  % der Einwohner politisch engagiert waren – eine Erwiderung, die die Dynamik hin zum Krieg nicht aufzuhalten
+  vermochte.
 
+
+  Die Kontrolle der Partei über Hartsfield Market machte sie zu einem strategischen Ziel, und als Angriffe
+  der Flotte des Imperiums auf Flüchtlinge massenhafte Verwirrung unter loyalistischen Piloten auslösten,
+  nutzte die Crimson State Group das Chaos, um die Station zu erobern. Gegen Ende des Monats März 3301
+  war die Lugh for Equality Party zu einer vorübergehenden Waffenruhe mit den Rebellen gezwungen worden,
+  obwohl keine der beiden Seiten das Vertrauen einer kriegsmüden Bevölkerung genoss, die sowohl den Kongress
+  der Föderation als auch die Unabhängigkeitskämpfer verachtete.'
 ---
 
 

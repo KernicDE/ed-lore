@@ -26,10 +26,18 @@ edsm_url: https://www.edsm.net/en/system/id/19896/name/Chi%20Orionis
 inara_url: https://inara.cz/elite/starsystem/?search=Chi%20Orionis
 bio: A Federation high-tech system near Sol, Chi Orionis became the focal point of a major corporate scandal
   in 3302 when financial irregularities brought down MetaDrive Inc.
-bio_de: Chi Orionis, ein der Föderation angehörendes Hochtechnologiesystem nahe Sol, wurde 3302 zum Mittelpunkt
-  eines großen Unternehmensskandals, als Finanzunregelmäßigkeiten den Zusammenbruch von MetaDrive Inc.
-  verursachten.
+bio_de: 'Im August 3302 berichtete die Galactic Finance Times über Hinweise auf einen erheblichen wirtschaftlichen
+  Abschwung, der große Unternehmen einschließlich Sirius, Gutamaya und Core Dynamics betraf. Die Krise
+  fand bald einen Schwerpunkt in Chi Orionis, wo der unabhängige Prüfer BigSix schwerwiegende finanzielle
+  Anomalien bei MetaDrive Inc. aufdeckte, einem bedeutenden Technologieunternehmen mit Hauptsitz im System.
 
+
+  Die Enthüllungen lösten eine Kaskade von Untersuchungen aus, die Unregelmäßigkeiten in der Buchführung
+  und Fehlverhalten von Führungskräften offenlegten. Als einer der wirtschaftlichen Stützpunkte der Föderation,
+  regiert von der Earth Defense Fleet und getragen von der Hightech-Fertigung, hatte Chi Orionis seinen
+  Ruf auf Innovation und kommerzielle Rechtschaffenheit aufgebaut. Der MetaDrive-Skandal zerstörte dieses
+  Image und trug zu einer allgemeineren Marktinstabilität bei, wobei er Fragen zur behördlichen Aufsicht
+  in einer Zeit zunehmend komplexer interstellarer Unternehmensstrukturen aufwarf.'
 ---
 
 

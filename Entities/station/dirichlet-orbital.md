@@ -20,9 +20,18 @@ economy: Terraforming
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Dirichlet Orbital, eine Orbitalstation im System Yum Kamcabi, wurde zum logistischen Zentrum für
-  eine der humanitären Kampagnen von Jasmina Halsey nach dem Ende ihrer Präsidentschaft.
+bio_de: 'Dirichlet Orbital umkreist den Planeten im System Yum Kamcabi, einem Ort, der Anfang 3303 zum
+  Zentrum einer ungewöhnlichen humanitären Initiative wurde. Die ehemalige föderale Präsidentin Jasmina
+  Halsey, die kürzlich nach ihrer umstrittenen Amtsenthebung aus der Clearwater Clinic entlassen worden
+  war, wählte Dirichlet Orbital als Lieferort für eine Kampagne zum Bau eines Rehabilitationszentrums
+  für Opfer des föderal-imperialen Konflikts.
 
+
+  Die Yum Kamcabi Purple Life Industry finanzierte das Projekt, das nicht nur darauf abzielte, Kriegsopfer
+  mit Nahrung und Unterkunft zu versorgen, sondern auch Familien wiederzuvereinigen und Flüchtlinge bei
+  der Umsiedlung in neue Systeme zu unterstützen. Piloten, die Stromgeneratoren, Tantal und Polymere nach
+  Dirichlet Orbital lieferten, unterstützten Halseys Wandlung von einer in Ungnade gefallenen Politikerin
+  zu einer Fürsprecherin des Friedens.'
 ---
 
 <!-- AUTO-GENERATED -->

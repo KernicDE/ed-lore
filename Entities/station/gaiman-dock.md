@@ -17,11 +17,20 @@ bio: 'Gaiman Dock is a starport in Elite Dangerous, significant from 3301-10-23 
   starports across the galaxy.'
 system: Harma
 station_type: Orbital Station
-bio_de: 'Gaiman Dock ist ein Sternenhafen in Elite Dangerous, der vom 23.10.3301 bis zum 02.12.3303 von
-  Bedeutung war. Bemerkenswerte Ereignisse waren: Die technologische Seuche beeinflusst weiterhin Sternenhäfen
-  im besiedelten Raum. Aegis hat Pläne angekündigt, seine Forschungsabteilung mit über zwanzig neuen Laboratorien
-  in Sternenhäfen in der gesamten Galaxie erheblich auszubauen.'
+bio_de: 'Gaiman Dock ist ein Sternenhafen im System 49 Arietis, der Ende 3301 zu einem der frühesten bekannten
+  Opfer der technologischen Seuche wurde. Im Oktober 3301 berichtete der Handelspilot Blake Fry, dass
+  die Station mit einer „Vielzahl von Problemen“ zu kämpfen habe, darunter Stromausfälle und Systemausfälle,
+  und stellte einen direkten Zusammenhang zu Unbekannten Artefakten her, die erst kürzlich dorthin transportiert
+  worden waren.
 
+
+  Bis November 3301 waren die Dienste der Station vollständig eingestellt, die sich einer wachsenden Liste
+  betroffener Stationen im besiedelten Raum anschloss. Bis Januar 3302 hatte sich die technologische Seuche
+  auf 22 Systeme ausgebreitet, wobei Gaiman Dock zu denjenigen gehörte, in denen alle Dienste mit Ausnahme
+  des Andockens und des Zugangs zur Werft eingestellt worden waren. Die Erfahrung der Station spielte
+  eine entscheidende Rolle bei der Feststellung des kausalen Zusammenhangs zwischen Unbekannten Artefakten
+  und Systemausfällen von Stationen und half den Forschern, die von den außerirdischen Objekten ausgehende
+  Bedrohung zu verstehen, bevor die größeren Konsequenzen des Thargoid-Kontakts deutlich wurden.'
 ---
 
 <!-- AUTO-GENERATED -->

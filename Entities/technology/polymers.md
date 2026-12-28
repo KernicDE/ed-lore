@@ -9,11 +9,20 @@ bio: 'Polymers is a technology in Elite Dangerous, mentioned from 3307-04-15 to 
   Federation. Key developments: The Kumo Crew syndicate launches a campaign to construct up to five new
   Orbis starports in uninhabited systems near key trading regions.; The Kumo Crew''s starport construction
   campaign concludes successfully.'
-bio_de: 'Polymere sind eine Technologie in Elite Dangerous, die vom 15.04.3307 bis zum 25.06.3307 erwähnt
-  wird. Sie werden von der Pilotenföderation verwendet. Wichtige Entwicklungen: Das Syndikat Kumo Crew
-  startet eine Kampagne zum Bau von bis zu fünf neuen Orbis-Sternenhäfen in unbewohnten Systemen nahe
-  wichtiger Handelsregionen. Die Sternenhafen-Baukampagne der Kumo Crew endet erfolgreich.'
+bio_de: 'Polymere sind synthetische Materialien, die in der gesamten Galaxie weit verbreitet in Bauwesen,
+  Fertigung und Schiffbau eingesetzt werden. Im November 3305 gehörten Polymere zu den Gütern, die sowohl
+  das Imperium als auch die Föderation im Rahmen ihrer konkurrierenden Initiativen anforderten, um der
+  Besatzung des Generationenschiffs Golconda eine neue Heimat zu bieten. Das Material wurde an Megaschiffe
+  im System Upaniklis geliefert, um entweder den Bau einer planetaren Siedlung oder eines modernen Außenpostens
+  zu unterstützen.
 
+
+  Die Vielseitigkeit des Materials macht es für alles von der Abdichtung von Habitaten bis zur Herstellung
+  von Ausrüstung unerlässlich. Die Umsiedlungsmaßnahme der Golconda — bei der unabhängige Piloten Millionen
+  Tonnen Polymere, CMM-Verbundwerkstoffe, Titan, Beryllium und Thallium beisteuerten — zeigte, wie Polymervorkehrungsketten
+  zu humanitären Zwecken mobilisiert werden konnten. Polymere kamen auch in zahlreichen weiteren Baumaßnahmen
+  zum Einsatz, darunter der Initiative der Kumo Crew zum Bau von Sternenhäfen im Jahr 3307, bei der sie
+  zusammen mit Keramikverbundwerkstoffen für orbitale Infrastruktur verwendet wurden.'
 ---
 
 

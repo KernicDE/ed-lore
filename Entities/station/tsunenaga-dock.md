@@ -24,12 +24,19 @@ economy: Terraforming
 have_market: true
 have_shipyard: false
 have_outfitting: true
-bio_de: Tsunenaga Dock ist ein Sternenhafen im System Iapodes, der während der anfänglichen Ausbreitung
-  der technologischen Plage Ende 3301 und Anfang 3302 rätselhafte technische Störungen erlebte. Die Station
-  wurde unter den Einrichtungen aufgeführt, die unter Dienstunterbrechungen litten, die später auf Störungen
-  durch Unknown Artefacts zurückgeführt wurden, obwohl sie zunächst die vollständige Diensteinstellung
-  vermied, wie sie an anderen Häfen zu beobachten war.
+bio_de: 'Tsunenaga Dock ist ein Sternenhafen im System Iapodes, der ab November 3301 mysteriöse technische
+  Probleme meldete, als Teil der ersten Welle von Stationsstörungen, die später als technologische Seuche
+  bekannt werden sollten. Der Sternenhafen erschien auf frühen Listen betroffener Anlagen neben Hinz Hub
+  in Ngobe und Li Qing Jao in Sol, wobei Ingenieure Symptome feststellten, die denen ähnelten, die Sternenhäfen
+  in den Systemen Warkushanui und Arietis heimsuchten.
 
+
+  Als sich die Krise im Jahr 3302 verschärfte, wurde Tsunenaga Dock unter den Sternenhäfen eingeordnet,
+  die technische Probleme hatten, und nicht unter denen, deren Dienste vollständig eingestellt waren,
+  obwohl die Behörden warnten, dass Schließungen unvermeidlich werden könnten, wenn die Ursache nicht
+  behoben wurde. Die Probleme der Station wurden letztlich auf dieselbe Störung durch unbekannte Artefakte
+  zurückgeführt, die Dutzende von Anlagen im bewohnten Raum lahmlegte, und trugen zu der wachsenden Erkenntnis
+  bei, dass die Menschheit einer außerirdischen Bedrohung gegenüberstand.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -25,12 +25,19 @@ second_economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'The Oracle ist ein System in Elite Dangerous, das vom 01.06.3304 bis zum 14.12.3307 von Bedeutung
-  war. Es steht in Verbindung mit Aegis und der League of Reparation. Bemerkenswerte Ereignisse sind unter
-  anderem: die wöchentliche Zusammenfassung, die die Übernahme des Systems Socho durch die Socho Gold
-  Raiders, Aegis’ Erfolg mit Eagle Eye bei der Zurückdrängung der Thargoiden und fünf Schiffe ... betrifft;
-  die Kampagne zur Reparatur von Sternhäfen im Plejadennebels erhält enorme Mengen an Baumaterial.'
+bio_de: 'The Oracle ist ein Sternenhafen im Delphi-System, der im Mai 3307 einen katastrophalen Thargoid-Angriff
+  erlitt. Die Ausrichtungstriebwerke der Station fielen infolge einer kaskadierenden Systemstörung nach
+  Schäden durch Ätzenzyme aus, wodurch der gesamte Sternenhafen aus der Umlaufbahn kippte und auf Delphi
+  5 a zutrieb.
 
+
+  Als nur noch Stunden bis zur Kollision blieben, riskierten unabhängige Piloten ihr Leben, um Tausende
+  eingeschlossene Zivilisten zu retten, während Ingenieure die Ausrichtungssysteme notdürftig reparierten.
+  Die Station wurde mit Stunden an Reserve stabilisiert, wodurch verhindert wurde, was Sirius Inc als
+  „eine der schrecklichsten Katastrophen der modernen Geschichte“ bezeichnete. Der Vorfall um The Oracle
+  offenbarte eine Thargoid-Taktik, bei der die Ausrichtungssysteme von Stationen lahmgelegt werden, um
+  einen Zerfall der Umlaufbahn herbeizuführen. Dies veranlasste eigenmächtige Initiativen im gesamten
+  menschlichen Raum, Sternenhäfen gegen ähnliche Angriffe zu verstärken.'
 ---
 
 <!-- AUTO-GENERATED -->

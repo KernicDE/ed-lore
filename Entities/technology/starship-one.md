@@ -10,12 +10,23 @@ bio: 'Starship One is a technology in Elite Dangerous, mentioned from 3301-05-27
   contact with Navy HQ but could not explain the disappearance.; Acting President Felicia Winters addressed
   Starship One''s disappearance, stating early investigations suggested an explosive drive failure in
   hyper...'
-bio_de: 'Starship One ist eine Technologie in Elite Dangerous, die vom 3301-05-27 bis zum 3302-01-28 erwähnt
-  wurde. Verwendet von Jasmina Halsey und Core Dynamics. Wichtige Entwicklungen: Drei Schiffe aus dem
-  Guardian Wing von Starship One nahmen Kontakt mit dem Hauptquartier der Marine auf, konnten das Verschwinden
-  jedoch nicht erklären. Amtspräsidentin Felicia Winters äußerte sich zum Verschwinden von Starship One
-  und erklärte, erste Untersuchungen deuteten auf einen explosiven Triebwerksausfall im Hyper... hin.'
+bio_de: 'Starship One ist das Präsidentenschiff der Föderation, ein technologisch fortschrittlicher Passagierliner,
+  der als Haupttransportmittel des föderalen Präsidenten diente. Im Mai 3301 verschwand das Schiff während
+  einer Reise, an Bord Präsidentin Jasmina Halsey, und löste damit eine groß angelegte Suchaktion sowie
+  eine der bedeutendsten politischen Krisen der Geschichte der Föderation aus.
 
+
+  Die offizielle Untersuchung deutete zunächst auf einen Explosionsschaden am Antrieb im Hyperraum hin,
+  doch im Oktober 3306 wurde Chefingenieur Rory Webster wegen Massenmordes und Hochverrats angeklagt;
+  ihm wurde vorgeworfen, seine Ingenieurmannschaft angewiesen zu haben, die Hyperantriebssysteme von Starship
+  One zu sabotieren. Während des Prozesses änderte Webster sein Geständnis auf schuldig und behauptete,
+  auf „Anordnungen von ganz oben“ gehandelt zu haben – ein Geständnis, das drohte, eine Verschwörung auf
+  höchster Ebene aufzudecken. Der Fall wurde tief mit der Politik der Föderation verstrickt, wobei Präsident
+  Zachary Hudson den öffentlichen Protest nutzte, um sich als „der starke Mann der Föderation“ neu zu
+  positionieren, während die Aufnahme marlinistischer Flüchtlinge durch die Schattenpräsidentin Felicia
+  Winters an Popularität verlor. Die Zerstörung von Starship One und der darauffolgende Prozess legten
+  die Fragilität der staatlichen Führung der Föderation sowie das Ausmaß der politischen Intrigen auf
+  höchster Ebene offen.'
 ---
 
 

@@ -28,10 +28,18 @@ bio: An independent high-tech communist system controlled by the Nagii Union, Ng
   Ishmael Palin's extraterrestrial research before the technological plague disrupted operations across
   inhabited space.
 reserve: Major
-bio_de: Das unabhängige Hochtechnologie- und kommunistische System, das von der Nagii Union kontrolliert
-  wird, beherbergte Nganji kurzzeitig Professor Ishmael Palins außerirdische Forschung, bevor die technologische
-  Seuche den Betrieb im gesamten bewohnten Raum durcheinanderbrachte.
+bio_de: 'Professor Ishmael Palin wählte Nganji als Standort für die Fortsetzung seiner Forschung über
+  anomale außerirdische Objekte, nachdem sein von der Föderation unterstütztes Programm abgesetzt worden
+  war. Die unabhängige kommunistische Regierung der Nagii Union bot ihm Schutz vor politischer Einmischung,
+  und für mehrere Wochen pulsierten die Labore des Systems vor neuer Aktivität, während sein Team Fragmente
+  von Unknown Artefacts untersuchte.
 
+
+  Die Arbeit wurde abrupt beendet, als die technologische Seuche – ein kaskadenartiger Systemausfall,
+  der durch die Nähe zu außerirdischen Objekten ausgelöst wurde – Sternenhäfen im gesamten besiedelten
+  Raum außer Gefecht zu setzen begann. Nganji gehörte zu den betroffenen Systemen, wodurch Palin gezwungen
+  war, den Betrieb erneut einzustellen. Der Vorfall zeigte, wie außerirdische Artefakte selbst die isoliertesten
+  Forschungsprogramme stören konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

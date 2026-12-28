@@ -25,12 +25,18 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Leoniceno Orbital ist ein Sternenhafen in Elite Dangerous und war vom 27.05.3301 bis zum 21.05.3302
-  bedeutsam. Assoziiert mit Azaleach Partnership, Leoniceno Orbital medical staff. Zu den bemerkenswerten
-  Ereignissen gehören: Drei Schiffe aus der Guardian Wing von Starship One hatten Kontakt mit dem Marinehauptquartier,
-  konnten jedoch das Verschwinden nicht erklären. Präsident Zachary Hudson gibt bekannt, dass die Suche
-  nach Überlebenden von Starship One überwältigend positive Resonanz erhalten habe.'
+bio_de: 'Leoniceno Orbital ist ein Forschungsaußenposten der Föderation im System Azaleach, der nach dem
+  Verschwinden der Starship One im Mai 3301 als zentrales Sammel- und Analysezentrum für die Suche nach
+  ihr diente. Präsident Zachary Hudson kündigte Anfang 3302 an, dass Piloten, die Wrackteile nach Leoniceno
+  Orbital lieferten, im Rahmen der wiederaufgenommenen Anstrengungen der Föderation, das Schicksal der
+  damaligen Präsidentin Jasmina Halsey und ihrer Besatzung zu ermitteln, großzügig entschädigt würden.
 
+
+  Der Außenposten wurde zum Mittelpunkt eines der bedeutendsten politischen Rätsel der Föderation und
+  zog unabhängige Piloten sowie eine mysteriöse konkurrierende Organisation namens Daurtu Jet Comms PLC
+  an, die für Suchbeiträge noch größere Belohnungen bot. Die Rolle von Leoniceno Orbital in den Ermittlungen
+  zur Starship One verband lokale Infrastruktur der Föderation mit galaxisweiten Strafverfahren, die schließlich
+  im Prozess gegen Flottenadmiral Lucas Vincent gipfelten.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -23,9 +23,18 @@ second_economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Eine Orbitalstation im System Gateway. Dublin Citadel wurde im Jahr 3307 zu einem zentralen Ort
-  der politischen Wahlkampfarbeit der Allianz.
+bio_de: 'Dublin Citadel umkreist das System Gateway, ein Gebiet der Föderation, das im Mai 3307 in die
+  Politik der Allianz verwickelt wurde, als Premierminister Edmund Mahon es zum Ziel für Lieferungen im
+  Rahmen seiner Wiederwahlkampagne erklärte. Mahon bat um keramische Verbundwerkstoffe, Polymere und Supraleiter,
+  um seine auf Expansion ausgerichtete Agenda zu demonstrieren, und trat damit in direkte Konkurrenz zur
+  rivalisierenden Initiative von Stadträtin Nakato Kaine in Brett High in Tionisla.
 
+
+  Die Gemeinschaftskampagne in Dublin Citadel war mehr als nur symbolisch – ihr Ausgang sollte die Politik
+  des siegreichen Kandidaten prägen. Mahons Sieg, den die Umfragen vorhergesagt hatten, bedeutete, dass
+  die Lieferungen der Station direkt zu einer anschließenden Tritium-Abbauinitiative und zum Bau neuer
+  Sternenhäfen der Allianz beitrugen und so den Platz von Dublin Citadel in der Verwaltungsgeschichte
+  der Expansion der Allianz festigten.'
 ---
 
 <!-- AUTO-GENERATED -->

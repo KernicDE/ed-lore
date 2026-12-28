@@ -13,9 +13,21 @@ related_entities:
 - privateers-alliance
 bio: A corporate faction active in early 3304, Atlas Corporation constructed the ACS Overwatch megaship
   in the Lambda Arae system with support from Aegis and the Alliance.
-bio_de: Eine Unternehmensfraktion, die Anfang 3304 aktiv war, errichtete die Atlas Corporation das Megaschiff
-  ACS Overwatch im System Lambda Arae mit Unterstützung von Aegis und der Allianz.
+bio_de: 'Im April 3304 startete die Atlas Corporation eine ambitionierte Kampagne, um das Megaschiff ACS
+  Overwatch im System Lambda Arae zu bauen und das Schiff sowohl als kommerzielles Vermögenswert als auch
+  als Verteidigungsplattform zu positionieren. Das Projekt zog die Aufmerksamkeit von Aegis und der Allianz
+  auf sich, was darauf hindeutete, dass selbst private Unternehmensvorhaben mit den übergeordneten strategischen
+  Interessen von Supermächten übereinstimmen konnten, wenn sie richtig positioniert wurden.
 
+
+  Die Bauarbeiten erforderten massive Lieferungen von Waren an den Redi Market, die durch Kopfgeldaufträge
+  gegen gesuchte Schiffe geschützt wurden, die sich gegen Händler richteten, die versuchten, die Lieferkette
+  auszunutzen. Die Fähigkeit der Atlas Corporation, innerhalb weniger Tage sowohl Materialien als auch
+  Sicherheit zu gewährleisten, zeugte von bemerkenswerter logistischer Koordination. Obwohl sie in den
+  Aufzeichnungen kaum zwei Wochen lang aktiv war, veranschaulichte das ACS-Overwatch-Projekt, wie der
+  Bau von Megaschiffen Mitte der 3300er Jahre zu einer Standardstrategie für Unternehmenswachstum geworden
+  war, bei der Fraktionen darum konkurrierten, mobile Plattformen zu errichten, die ihre Macht über mehrere
+  Systeme hinweg projizieren konnten.'
 ---
 
 

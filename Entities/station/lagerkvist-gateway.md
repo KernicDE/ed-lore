@@ -18,13 +18,22 @@ bio: 'Lagerkvist Gateway is a system in Elite Dangerous, significant from 3301-0
   2,387,567 unregulated slaves c...'
 system: Varati
 station_type: Orbital Station
-bio_de: 'Lagerkvist Gateway ist ein System in Elite Dangerous, von Bedeutung vom 01.03.3301 bis zum 21.04.3301.
-  Assoziiert mit Imperial Slavers Association. Bemerkenswerte Ereignisse: Senatorin Zemina Torval nahm
-  die Herausforderung von Aisling Duval an, um festzustellen, welcher Position zur Sklaverei die Bürger
-  des Imperiums tatsächlich ihre Unterstützung zukommen lassen.; Senatorin Zemina Torval besiegte Aisling
-  Duval in ihrer Sklaverei-Wette, wobei die Imperial Slavers Association 2.387.567 nicht regulierte Sklaven
-  erwarb …'
+bio_de: 'Lagerkvist Gateway ist ein Sternenhafen im System Synteini, der zum Mittelpunkt einer der meistbeachteten
+  Auseinandersetzungen über die imperiale Sklaverei im frühen 33. Jahrhundert wurde. Im März 3301 nahm
+  Senatorin Zemina Torval die Herausforderung von Prinzessin Aisling Duval an, um zu ermitteln, welche
+  Position zur Sklaverei die Bürger des Imperiums tatsächlich unterstützten: Torval und die Imperial Society
+  kauften nicht regulierte Sklaven bei Lagerkvist Gateway, während Aislings Koalition in Mackenzie Relay
+  in Cemiess Spenden von Imperial Slaves zur Befreiung entgegennahm.
 
+
+  Im April 3301 bestätigte die Imperial Slavers Association, dass sie 2.387.567 nicht regulierte Sklaven
+  erworben hatte – im Vergleich zu den 1.149.756 befreiten Imperial Slaves durch Aislings Angels – und
+  dass die nicht regulierten Sklaven in Lagerkvist Gateway einer von der ISA zertifizierten Umschulung
+  unterzogen wurden. Die Absolventen sollten am folgenden Wochenende zum Verkauf angeboten werden. Die
+  Rolle von Lagerkvist Gateway als operativem Zentrum von Torvals Sklaverei-Wette machte es zu einem Symbol
+  der ideologischen Spaltung im Imperium über die Institution der imperialen Sklaverei, und die Verbindung
+  der Station mit der ISA festigte ihren Status als Knotenpunkt der umstrittensten wirtschaftlichen Praxis
+  des Imperiums.'
 ---
 
 <!-- AUTO-GENERATED -->

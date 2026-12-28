@@ -12,10 +12,21 @@ related_entities:
 - federal-times
 bio: A powerful narcotics cartel active in mid-3305, the Red Family developed a genetically engineered
   designer drug and became embroiled in a deadly confrontation with the Federal Intelligence Agency.
-bio_de: Das mächtige Drogenkartell Red Family war Mitte des Jahres 3305 aktiv, entwickelte eine gentechnisch
-  hergestellte Designer-Droge und geriet in eine tödliche Auseinandersetzung mit der Federal Intelligence
-  Agency.
+bio_de: 'Im Juli 3305 enthüllte das Red Family Cartel sein bislang schreckenerregendstes Produkt: ein
+  gentechnisch hergestelltes Designer-Betäubungsmittel, das weitaus süchtig machender war als jede bestehende
+  Substanz. Die Offenlegung durch die Mitbegründerin Jan Sandoval löste Erschütterungen bei den Strafverfolgungsbehörden
+  aus und veranlasste die Federal Intelligence Agency, sie im Schutzgewahrsam an ihrem Hauptsitz in Olympus
+  Village im Sol-System unterzubringen.
 
+
+  Das Kartell reagierte mit erschütternder Effizienz. Ein Söldnerkommando drang in das Hauptquartier der
+  FIA ein, um Sandoval in einem verwegenen Attentat zu töten – eine Operation, die sowohl die Ressourcen
+  der Red Family als auch ihre Bereitschaft offenbarte, im Herzen der Macht der Föderation zuzuschlagen.
+  Die Federal Times berichtete ausführlich über die Krise und verwandelte so eine Rauschgiftuntersuchung
+  in einen nationalen Sicherheitsnotstand. Die Fähigkeit des Red Family Cartel, der FIA auf deren eigenem
+  Terrain die Stirn zu bieten, begründete seinen Ruf als eine der gefährlichsten kriminellen Organisationen
+  auf dem Gebiet der Föderation, die auf einem Niveau operieren konnte, das zuvor nur Nachrichtendiensten
+  von Supermächten zugeordnet wurde.'
 ---
 
 

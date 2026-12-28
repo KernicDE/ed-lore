@@ -18,13 +18,22 @@ bio: 'Ramsbottom Hub is a system in Elite Dangerous, significant from 3302-07-07
   Segovan system a no-fly zone and placed Ramsbottom Hub in lockd...'
 system: Varati
 station_type: Orbital Station
-bio_de: 'Ramsbottom Hub ist ein System in Elite Dangerous, das vom 3302-07-07 bis zum 3302-07-14 Bedeutung
-  erlangte. Assoziiert mit Föderation, Future of Segovan, Imperium. Zu den bemerkenswerten Ereignissen
-  gehören: Die Ausweitungskampagne der Föderation wurde eingestellt, nachdem Ramsbottom Hub im Segovan-System
-  in den Ausnahmezustand versetzt wurde, wodurch Tausende Piloten nicht mehr d...; Eine Koalition aus
-  dem Imperium verbundener Kommandanten namens Taskforce Athena hat das Segovan-System zu einer Flugsperrzone
-  erklärt und Ramsbottom Hub in den Ausnahmezustand ver...'
+bio_de: 'Ramsbottom Hub ist ein Sternenhafen im Segovan-System, der im Juli 3302 während der Expansion
+  der Föderation in die Plejaden-Region zum Kristallisationspunkt für Spannungen zwischen der Föderation
+  und dem Imperium wurde. Die Föderation startete eine Kampagne zum Bau eines neuen föderalen Außenpostens
+  in Segovan, wobei Ramsbottom Hub als Sammelpunkt für Baumaterialien diente. Imperiale Piloten begannen,
+  Händler anzugreifen, die Fracht zum Sternenhafen lieferten, woraufhin die Behörden des Systems eine
+  systemweite Sperrung verhängten.
 
+
+  Die Föderation reagierte, indem sie zwei Schlachtkreuzer der Farragut-Klasse in das System entsandte,
+  die Behörden von der Aufhebung der Sperrung überzeugte und die Fortsetzung der Kampagne ermöglichte.
+  Ein föderaler Sprecher erklärte: „Die riesige Materialmenge, die vor der Sperrung nach Ramsbottom Hub
+  geliefert wurde, bedeutet, dass wir weiterhin zuversichtlich sind, unsere Basisziele erreichen zu können.“
+  Die Erfahrung von Ramsbottom Hub veranschaulichte den Stellvertreterkrieg zwischen dem Imperium und
+  der Föderation um die Expansion in die Plejaden – eine Rivalität, die sich mit dem Auftreten der Thargoids
+  dramatisch zuspitzen und die Region in das wichtigste Außerirdischen-Kriegsgebiet der Menschheit verwandeln
+  sollte.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -25,10 +25,18 @@ edsm_url: https://www.edsm.net/en/system/id/1314476/name/California%20Sector%20B
 inara_url: https://inara.cz/elite/starsystem/?search=California%20Sector%20BV-Y%20c7
 bio: A tiny Alliance theocracy deep within the California Nebula, California Sector BV-Y c7 became the
   site of a new scientific outpost supported by the Turner Research Group in 3303.
-bio_de: Als kleine theokratische Gemeinschaft der Allianz tief im Inneren der California Nebula wurde
-  California Sector BV-Y c7 im Jahr 3303 zum Standort eines neuen wissenschaftlichen Außenpostens, der
-  von der Turner Research Group unterstützt wurde.
+bio_de: 'Tief im California Nebula, fast tausend Lichtjahre von Sol entfernt, bot California Sector BV-Y
+  c7 wenig mehr als eine winzige landwirtschaftliche Bevölkerung von unter dreißigtausend Seelen, regiert
+  vom Allied Order of Exemplars. Dennoch identifizierte die Allianz im Mai 3303 diese abgelegene Theokratie
+  als idealen Standort für einen neuen wissenschaftlichen Außenposten und beauftragte die Turner Research
+  Group mit der Überwachung des Bauvorhabens.
 
+
+  Der Aufruf zu Baumaterialien fand massive Unterstützung durch Piloten, und bis Januar 3304 war der Außenposten
+  betriebsbereit. Der Erfolg des Projekts verdeutlichte sowohl das Engagement der Allianz für die Nebelforschung
+  als auch die Bereitschaft unabhängiger Piloten, sich auf extreme Distanzen zu begeben, um Gemeinschaftsziele
+  zu verfolgen. California Sector BV-Y c7 bewies, dass selbst die marginalsten Systeme strategisch bedeutsam
+  werden können, wenn sie an der Grenze wissenschaftlicher Erkundung liegen.'
 ---
 
 

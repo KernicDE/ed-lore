@@ -28,10 +28,21 @@ bio: A Federation industrial corporate system with over fifty million inhabitant
   flashpoint for a dramatic secession crisis in mid-3307 when the Azaladshu Free faction declared independence
   from the Federation.
 reserve: Major
-bio_de: Azaladshu ist ein föderatives Industrieunternehmenssystem mit über fünfzig Millionen Einwohnern.
-  Im Mai 3307 wurde es zum Auslöser einer dramatischen Abspaltungskrise, als die Fraktion Azaladshu Free
-  die Unabhängigkeit von der Föderation erklärte.
+bio_de: 'Im Juni 3307 traf die Fraktion Azaladshu Free die außergewöhnliche Entscheidung, sich von der
+  Föderation abzuspalten, und erklärte vier Systeme – darunter Azaladshu selbst – für unabhängig, als
+  direkten Protest gegen die Überwachungsgesetze, die vom Proactive Detection Bureau durchgesetzt wurden.
+  Die Rebellion stellte eine der schwerwiegendsten internen Herausforderungen der föderativen Autorität
+  dar, seit die moderne Supermacht gegründet wurde, und sie löste Erschütterungen in den Korridoren des
+  Kongresses auf dem Mars aus.
 
+
+  Föderative Streitkräfte mobilisierten, um den Aufstand niederzuschlagen, doch Azaladshu Free besiegte
+  Neche Inc und behauptete seine Unabhängigkeit. Der erfolgreiche Abbruch des Systems inspirierte ähnliche
+  separatistische Bewegungen in der Coalition of Uteran und in LP 726-6 Free und zeigte, dass selbst die
+  Grundprinzipien der Demokratie, die der Föderation eigen sind, die Bevölkerungen nicht davon abhalten
+  konnten, das zurückzuweisen, was sie als verfassungswidrige Machtüberschreitung betrachteten. Azaladshus
+  Rebellion bleibt ein Bezugspunkt für Debatten über die Grenzen staatlicher Sicherheit in einer freien
+  Gesellschaft.'
 ---
 
 <!-- AUTO-GENERATED -->

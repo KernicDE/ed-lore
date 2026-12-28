@@ -13,10 +13,21 @@ related_entities:
 - labour-party-of-caill-reddi
 bio: The military wing of Cosmic State, Hammer Arms negotiated an unprecedented arms agreement with Emperor's
   Grace in mid-3301 — the first such deal between an independent group and an Imperial faction.
-bio_de: Der Militärflügel von Cosmic State, Hammer Arms, schloss Mitte 3301 eine beispiellose Waffenvereinbarung
-  mit Emperor's Grace — es war der erste derartige Vertrag zwischen einer unabhängigen Gruppe und einer
-  imperialen Fraktion.
+bio_de: 'Im Juli 3301 erzielte Hammer Arms einen diplomatischen Durchbruch, der die Nachrichtendienste
+  der Supermächte erschüttern ließ. Der militärische Flügel von Cosmic State erzielte mit Emperor''s Grace
+  eine beispiellose Vereinbarung, die den ersten formellen Waffenhandel zwischen einer unabhängigen Organisation
+  und einer imperialen Fraktion darstellte. Die Vereinbarung deutete darauf hin, dass imperiale Hardliner
+  bereit waren, offizielle Kanäle zu umgehen, um Waffen und Unterstützung von unkonventionellen Verbündeten
+  zu erlangen.
 
+
+  Adle''s Armada, eine der Föderation zugeordnete Miliz, reagierte unverzüglich auf Berichte über den
+  Handel und betrachtete die Zusammenarbeit zwischen Unabhängigen und Imperialen als Bedrohung der regionalen
+  Stabilität. Der Vorfall verdeutlichte, wie verschwommen die Grenzen zwischen legitimen Fraktionsbündnissen
+  und illegalem Waffenhandel Anfang der 3300er Jahre geworden waren. Die Fähigkeit von Hammer Arms, die
+  Kluft zwischen unabhängigen und imperialen Militärstrukturen zu überbrücken, demonstrierte sowohl die
+  Flexibilität nicht zu Supermächten gehörender Akteure als auch die Risiken, die solche Vereinbarungen
+  für die formelle diplomatische Ordnung darstellten.'
 ---
 
 

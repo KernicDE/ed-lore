@@ -28,12 +28,18 @@ bio: 'Bast is a system in Elite Dangerous, significant from 3301-07-23 to 3302-0
   Union of Bast Liberals, Newton Dock Medical. Notable events include: Medical personnel at Hart Station
   praised 765 independent pilots who delivered medicines to the Bast system.; The Cerberus Plague has
   reached Hart Station in Bast, Hoard Orbital in Una, and Cantor Terminal in Santjalan.'
-bio_de: 'Bast ist ein System in Elite Dangerous, das von 3301-07-23 bis 3302-08-11 von Bedeutung war.
-  In Verbindung mit der Union of Bast Liberals und Newton Dock Medical. Bemerkenswerte Ereignisse sind:
-  Medizinisches Personal an der Hart Station würdigte 765 unabhängige Piloten, die Medikamente in das
-  Bast-System geliefert hatten. Die Cerberus-Seuche hat die Hart Station in Bast, Hoard Orbital in Una
-  und das Cantor Terminal in Santjalan erreicht.'
+bio_de: 'Bast ist ein Föderationssystem, das Mitte 3301 von der Cerberus-Seuche betroffen war. Die Hart
+  Station in Bast gehörte zu den ersten Sternenhäfen außerhalb der anfänglichen Ausbruchszone, die Infektionen
+  meldeten, zusammen mit der Hoard Orbital in Una und dem Cantor Terminal in Santjalan. Krankenhäuser
+  und Pflegeeinrichtungen waren rasch überlastet, während die Infektionsraten stiegen, und Freiwillige
+  sowie lokale Sicherheitskräfte unterstützten die Gesundheitsdienste.
 
+
+  Der Ausbruch in Bast verdeutlichte, wie schnell sich die Seuche jenseits der Eindämmungsgrenzen ausbreiten
+  konnte. Oberster Medizinischer Offizier Carl Simmons von der Newton Dock rief Piloten dazu auf, den
+  betroffenen Sternenhäfen medizinische Hilfe zu bringen. Basts Erfahrungen veranschaulichten die Herausforderung,
+  Reaktionen über Systemgrenzen hinweg auf galaktische Gesundheitsnotstände zu koordinieren, sowie die
+  entscheidende Rolle unabhängiger Piloten bei humanitären Hilfsmaßnahmen.'
 ---
 
 

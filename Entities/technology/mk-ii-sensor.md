@@ -9,6 +9,11 @@ related_entities:
 - nomad
 - faulcon-delacy
 - vista-genomics
+bio_de: Der Mk-II-Sensor ist ein verbessertes Nahsignal-Erkennungsmodul, das mit Faulcon DeLacys erkundungsorientierter
+  Schiffsklasse Nomad ausgerüstet wird. Er ergänzt den Mk-II-Bioscanner, indem er Piloten dabei unterstützt,
+  biologische Oberflächensignale auf kurze Distanz zu identifizieren. Während der Sanguineous-Rim-Initiative
+  im Juli 3312 wurde dem Modul bescheinigt, dass es die Produktivität der Reisen von Entdeckern und Exobiologen
+  verbessert.
 ---
 
 <!-- AUTO-GENERATED -->

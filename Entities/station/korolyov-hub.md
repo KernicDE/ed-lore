@@ -17,11 +17,21 @@ bio: 'Korolyov Hub is a system in Elite Dangerous, significant from 3301-11-25 t
   the application of meta-alloys.'
 system: Varati
 station_type: Orbital Station
-bio_de: 'Korolyov Hub ist ein System in Elite Dangerous und war vom 25.11.3301 bis zum 20.05.3302 bedeutsam.
-  Bemerkenswerte Ereignisse sind: Die technologische Seuche beeinträchtigt weiterhin Sternenhäfen im gesamten
-  bewohnten Raum. Mehrere Sternenhäfen, die zuvor aufgrund von Störungen durch Unbekannte Artefakte geschlossen
-  worden waren, wurden durch den Einsatz von Meta-Legierungen wiederhergestellt.'
+bio_de: 'Korolyov Hub ist ein Sternenhafen im System Arawere, der zu einem der frühesten bekannten Opfer
+  der technologischen Seuche wurde, die im Spätjahr 3301 und Frühjahr 3302 den bewohnten Weltraum überzog.
+  Bis Januar 3302 stellte die Station alle Dienste mit Ausnahme des Andockens und des Zugangs zur Werft
+  ein und reihte sich damit in eine wachsende Liste betroffener Sternenhäfen ein, darunter Gabriel Enterprise
+  in Harma, Gurragchaa Gateway in Warkushanui und Gaiman Dock in 49 Arietis.
 
+
+  Die Krise bei Korolyov Hub wurde schließlich auf Störungen zurückgeführt, die im Zusammenhang mit Unknown
+  Artefacts standen, da die zur Station transportierten außerirdischen Objekte kaskadenartige Systemausfälle
+  verursachten. Bis Februar 3302 hatte sich die technologische Seuche auf 22 Systeme ausgebreitet, wobei
+  Arawere zu den am schwersten betroffenen gehörte. Die Erfahrungen der Station waren beispielhaft für
+  das Muster der frühen Seuchenwelle: anfangs unerklärliche technische Fehlfunktionen, die zu vollständigen
+  Einstellungen der Dienste eskalierten und den größeren Xeno-Bedrohung vorausgingen, die die kommenden
+  Jahrzehnte dominieren sollte. Die Genesung von Korolyov Hub hing wie die anderer betroffener Stationen
+  vom späteren Einsatz der Meta-Legierungen ab, die in der Region der Plejaden entdeckt wurden.'
 ---
 
 <!-- AUTO-GENERATED -->

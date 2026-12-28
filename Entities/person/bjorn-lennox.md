@@ -7,9 +7,19 @@ last_seen_date: '3305-05-31'
 mention_count: 3
 bio: The owner of a Diamondback Explorer stolen from Fort Dixon in the Vega system in April 3305, Bjorn
   Lennox became entangled in one of the era's most puzzling criminal cases.
-bio_de: Bjorn Lennox, der Besitzer einer Diamondback Explorer, die im April 3305 von Fort Dixon im Vega-System
-  gestohlen wurde, geriet in einen der rätselhaftesten Kriminalfälle der Epoche.
+bio_de: 'Im April 3305 meldete Commander Bjorn Lennox den Diebstahl seiner Diamondback Explorer aus einer
+  versiegelten Hangar bay von Fort Dixon im Vega-System – ein Diebstahl, der angesichts der Sicherheitsprotokolle
+  der Station unmöglich erschien. Der Fall ließ die Ermittler ratlos zurück, bis der Raumschifftechniker
+  Gan Romero als Täter identifiziert wurde, doch die Erklärung vertiefte das Rätsel nur noch.
 
+
+  Als die offiziellen Ermittlungen ohne Ergebnis eingestellt wurden, äußerte Lennox eine verstörende Vermutung:
+  Romero könnte an „einen Ort gerufen worden sein, den die meisten Menschen nicht verstehen können“. Die
+  Bemerkung bezog sich auf verschlüsselte Traumtagebücher, die aus Romeros Quartier geborgen worden waren
+  und in denen er strahlende außerirdische Räume und körperlose Stimmen beschrieb. Lennox'' Bereitschaft,
+  auch Erklärungen jenseits der herkömmlichen kriminellen Psychologie in Betracht zu ziehen, verwandelte
+  ihn von einem Diebstahlopfer in einen unbeabsichtigten Zeugen eines der frühesten dokumentierten Fälle
+  möglichen telepathischen außerirdischen Kontakts.'
 ---
 
 

@@ -25,11 +25,16 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Weyn Dock ist ein Sternenhafen in Elite Dangerous und war vom 3301-10-29 bis 3303-12-02 bedeutsam.
-  Bemerkenswerte Ereignisse sind: Die technologische Seuche betrifft weiterhin Sternenhäfen im bewohnten
-  Raum.; Mehrere Sternenhäfen, die zuvor aufgrund von Störungen im Zusammenhang mit Unknown Artefacts
-  geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wiederhergestellt.'
+bio_de: 'Weyn Dock ist ein Sternenhafen im System 64 Arietis, der zu den ersten gehörte, die von der Technologiepest
+  von 3301–3302 betroffen waren. Im Oktober 3301 meldete die technische Leiterin Laura Bishop Stromausfälle
+  und weit verbreitete Systemausfälle, deren Ursache zunächst unbekannt war. Die Störungen der Station
+  waren Teil eines breiteren Musters, das mehrere Systeme betraf, darunter Warkushanui.
 
+
+  Die Technologiepest wurde schließlich auf unbekannte Artefakte zurückgeführt, und Weyn Dock wurde später
+  durch den Einsatz von Meta-Legierungen wiederhergestellt. Die Erfahrungen der Station waren ein Beispiel
+  für die rätselhafte und zerstörerische Natur früher Thargoid-Artefakte, die die Systeme von Sternenhäfen
+  im besiedelten Raum lahmlegen konnten, bevor die Menschheit ihre Herkunft oder ihren Zweck verstand.'
 ---
 
 <!-- AUTO-GENERATED -->

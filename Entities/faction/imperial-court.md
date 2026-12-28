@@ -15,12 +15,19 @@ bio: The Imperial Court is the governing and advisory body surrounding the Emper
   of loyal senators, counts and other nobility who serve the House of Duval. In early 3301 its members
   played a central role in investigating the assassination attempt on Emperor Hengist Duval, dispatching
   investigators to pursue leads extracted from the captured would-be assassin.
-bio_de: Der Imperial Court ist das regierende und beratende Gremium um den Kaiser des Imperiums, das sich
-  aus treuen Senatoren, Grafen und anderen Adeligen zusammensetzt, die dem Haus Duval dienen. Anfang 3301
-  spielten seine Mitglieder eine zentrale Rolle bei den Ermittlungen zum Attentatsversuch auf Kaiser Hengist
-  Duval und entsandten Ermittler, um Spuren zu verfolgen, die dem gefassten mutmaßlichen Attentäter entlockt
-  worden waren.
+bio_de: 'Der Kaiserliche Hof fungiert als engster Kreis der imperialen Staatsführung und umfasst Adlige
+  und Beamte, die dem Haus Duval treu ergeben sind und den Imperator beraten sowie Staatsangelegenheiten
+  verwalten. Nach dem vereitelten Attentatsversuch auf Imperator Hengist Duval im April 3301 spielten
+  Mitglieder des Kaiserlichen Hofs bei den anschließenden Ermittlungen eine wesentliche Rolle, wobei Graf
+  von Auerburg, Earl Rednam und Earl Khaelmin entsandt wurden, um den Informationen nachzugehen, die aus
+  der Vernehmung des gefangenen Angreifers gewonnen worden waren.
 
+
+  Das Handeln des Hofs während der Krise unterstrich seine Rolle sowohl als politisches Instrument als
+  auch als Sicherheitsapparat, wobei Prinzessin Arissa Lavigny-Duval sich auf ihre treuen Mitglieder stützte,
+  um Bemühungen außerhalb der traditionellen Kanäle des Imperialen Senats zu koordinieren. Die Untersuchung
+  deckte die Existenz einer umfassenderen Verschwörung gegen den Imperator auf, woraufhin Arissa den Feinden
+  des Hofs warnte, dass ihnen keine zweite Chance gegeben werde, zuzuschlagen.'
 ---
 
 

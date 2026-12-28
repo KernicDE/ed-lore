@@ -18,10 +18,21 @@ coords:
 edsm_url: https://www.edsm.net/en/system?search=Col%2070%20Sector
 bio: A distant sector more than twelve hundred light-years from Sol, Col 70 became the source of mysterious
   signals and a fatal radiation incident at a Wreaken Construction site between 3303 and 3308.
-bio_de: Col 70 ist ein abgelegener Sektor, der mehr als zwölfhundert Lichtjahre von Sol entfernt ist.
-  Zwischen 3303 und 3308 wurde er zur Quelle rätselhafter Signale sowie eines tödlichen Strahlenunfalls
-  an einem Standort von Wreaken Construction.
+bio_de: 'Mehr als zwölfhundert Lichtjahre von Sol entfernt nimmt Col 70 Sector eine Region des Weltraums
+  ein, die so abgelegen ist, dass selbst die Pilotenföderation dort nur minimal präsent ist. Im Januar
+  3303 entdeckten Sensoren ein schwaches Signal, das aus dem Sektor ausging und mit Tausenden geheimen
+  Nachrichten zusammenfiel, deren Verfolgung Geheimdienstanalysten nicht gelang. Das Rätsel vertiefte
+  sich, als eine unbekannte Person an einer Baustelle von Wreaken Construction tot infolge von Strahlenbelastung
+  gefunden wurde – ein Tod, der die Frage aufwarf, was das Bergbaukonglomerat so weit entfernt vom bewohnten
+  Raum baute.
 
+
+  In den folgenden fünf Jahren tauchte Col 70 immer wieder in Geheimdienstberichten auf, die mit dem Far-God-Kult
+  und imperialen Geheimdiensten in Verbindung gebracht wurden. Die extreme Entfernung des Sektors von
+  den Kernwelten machte ihn zu einem idealen Ort für Aktivitäten, die Geheimhaltung erforderten, doch
+  genau diese Isolation bedeutete, dass Vorfälle dort oft untersucht blieben. Col 70 steht für eine der
+  vielen dunklen Ecken der Galaxis, in denen die offizielle Aufsicht versagt und inoffizielle Akteure
+  ohne Rechenschaftspflicht agieren.'
 ---
 
 

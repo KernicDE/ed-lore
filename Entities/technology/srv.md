@@ -8,10 +8,25 @@ mention_count: 10
 bio: The Surface Recon Vehicle (SRV) is a planetary rover used for exploration, combat and mining. Long
   represented by Vodel's ubiquitous Scarab, the class gained a combat variant with the Scorpion in 3307
   and a heavy mining platform with the Rhino in 3312.
-bio_de: Das Surface Recon Vehicle (SRV) ist ein Planetenfahrzeug, das für Erkundung, Kampf und Abbau eingesetzt
-  wird. Lange Zeit wurde die Klasse von Vodels allgegenwärtigem Scarab repräsentiert. Im Jahr 3307 erhielt
-  sie mit dem Scorpion eine Kampfvariante und im Jahr 3312 mit dem Rhino eine schwere Abbaueinheit.
+bio_de: 'Das Surface Reconnaissance Vehicle (SRV) ist ein planetares Rover-Fahrzeug für die Oberflächenerkundung,
+  den Kampf und die Truppenunterstützung. Im Dezember 3307 veröffentlichte Vodel offiziell den Scorpion,
+  das erste neue Serienmodell eines SRV seit vielen Jahren, das speziell für Kampfeinsätze entwickelt
+  wurde. Die Entwicklung des Scorpion wurde durch die Übernahme von Vodel durch Core Dynamics im Jahr
+  3305 beschleunigt, die die Ingenieurteams von Vodel mit erheblichen finanziellen Mitteln versorgte.
 
+
+  Der Scorpion verfügt über eine zweiköpfige Kabine mit zusätzlichem Schutz, einen Plasastoß-Mehrfachwerfer
+  und den geschützten Aculeus-Raketenwerfer zur Bekämpfung von Zielen mit Schilden und Panzerung. Seine
+  rohe Kraft verleiht ihm ein außergewöhnliches Drehmoment für schwieriges Gelände und steile Anstiege.
+  Die SRV-Familie stellt eine Schlüsseltechnologie für planetare Operationen dar, wobei der Scorpion einen
+  bedeutenden Fortschritt bei den Fähigkeiten im Oberflächenkampf sowohl für unabhängige Operateure als
+  auch für militärische Streitkräfte markiert.
+
+
+  Im September 3312 enthüllte Vodel den Rhino, den größten SRV bis dato. Schwer gepanzert und opfert er
+  Geschwindigkeit für überlegenen Grip, benötigt er eine große Fahrzeughalle und wird serienmäßig mit
+  aussetzbaren Bohranlagen von Wreaken Mining ausgeliefert, was ihn zum ersten SRV macht, der von Grund
+  auf als schwere Mining- und Geländedurchquerungsplattform konzipiert wurde.'
 ---
 
 

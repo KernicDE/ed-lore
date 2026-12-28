@@ -25,12 +25,18 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Wilkes Orbital ist ein Sternenhafen in Elite Dangerous und von 25.02.3302 bis 19.05.3302 bedeutsam.
-  Verbunden mit Blue Hand Gang. Bemerkenswerte Ereignisse sind: Gouverneur Lawrence verkündet den erfolgreichen
-  Abschluss des Appells für zeremoniellen Heike-Tee an Wilkes Orbital.; Professor Ishmael Palin verkündet
-  seinen Rückzug vom Palin Institute und seine Pläne, sich auf ein Forschungszentrum auf Maia A 3 a zurückzuziehen,
-  um Unknown... zu studieren.'
+bio_de: 'Wilkes Orbital ist ein Sternenhafen im System Nespeleve, der im Jahr 3302 zum Mittelpunkt mehrerer
+  bedeutender Ereignisse wurde. Er diente als Zielort für Rettungskapseln, die der Blue Hand Gang im System
+  Orulas abgenommen worden waren und unerwartet den entführten Professor Ishmael Palin sowie sein Forschungsteam
+  enthielten. Nach ihrer Rettung entdeckte Gouverneur Lawrence, dass Palin und andere mit einer neuen
+  Variante der Cerberus-Seuche infiziert worden waren, was zu einem Appell um Zeremoniellen Heike-Tee
+  zur Heilung der Infizierten führte.
 
+
+  Die Rolle von Wilkes Orbital bei diesen Ereignissen verband die kriminelle Unterwelt, die xenologische
+  Forschung und Krisen der öffentlichen Gesundheit. Der Sternenhafen beherbergte außerdem spätere Appelle
+  von Professor Palin nach seiner Genesung und machte ihn so zu einem zentralen Ort der frühen Erforschung
+  von Thargoid-Artefakten und der menschlichen Reaktion auf den Kontakt mit Außerirdischen.'
 ---
 
 <!-- AUTO-GENERATED -->

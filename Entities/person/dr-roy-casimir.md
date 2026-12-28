@@ -8,10 +8,20 @@ mention_count: 3
 bio: Dr. Roy Casimir is a prominent figure in the Elite Dangerous universe, active from 3312-01-28 to
   3312-04-07. Closely associated with October Consortium, Holloway Bioscience Institute. Roy Casimir publishes
   first public Radicoida unica study.
-bio_de: Dr. Roy Casimir ist eine bedeutende Persönlichkeit im Universum von Elite Dangerous und war vom
-  28.01.3312 bis zum 07.04.3312 aktiv. Er ist eng mit October Consortium und dem Holloway Bioscience Institute
-  verbunden. Roy Casimir veröffentlicht die erste öffentliche Studie über Radicoida unica.
+bio_de: 'Dr. Roy Casimir ist leitender Forscher am Holloway Bioscience Institute und eine maßgebliche
+  Stimme in der exobiologischen Forschung. Er geriet Anfang des Jahres 3305 erstmals in galaktische Aufmerksamkeit,
+  als er Pläne zum Bau eines eigenen xenologischen Forschungszentrums im Nahuaru-System bekannt gab und
+  Materialien sowie Erkundungsdaten von unabhängigen Piloten anforderte.
 
+
+  Casimirs bedeutendste Arbeit begann im Jahr 3312 mit seiner Untersuchung von Radicoida unica, der einzigartigen
+  exobiologischen Pflanze, die im System HIP 87621 entdeckt wurde. Auf Grundlage von Daten des October
+  Consortium, das den Zugang zum System kontrollierte, beschrieb er die genetische Zusammensetzung der
+  Pflanze als „flüchtig“ und hob ihre bemerkenswerte zelluläre Widerstandsfähigkeit hervor. Er arbeitet
+  weiterhin mit dem October Consortium zusammen, um die Geheimnisse der Pflanze zu entschlüsseln, schließt
+  sich Ram Tahs Erkenntnis an, dass die Guardians die Art wahrscheinlich wegen ihrer medizinischen Eigenschaften
+  kultiviert haben, und äußert die Hoffnung, dass weitere Forschung praktische medizinische Anwendungen
+  offenbaren wird.'
 ---
 
 

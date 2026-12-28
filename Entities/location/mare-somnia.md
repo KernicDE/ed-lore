@@ -9,6 +9,22 @@ related_entities:
 - hermine-delarue
 - doctor-gery
 - alessia-verdi
+bio_de: 'Das Meer der Träume. Eine Region unterhalb der galaktischen Ebene, ungefähr tausend Lichtjahre
+  tiefer — weit genug, dass die vertrauten Spiralarme zu abstrakten Kurven werden, nah genug, dass die
+  Milchstraße noch immer den Himmel dominiert.
+
+
+  Rainbow''s End wurde hier während der Expedition Distant Worlds 3 errichtet. Der Standort wurde wegen
+  seiner Abgeschiedenheit gewählt: keine bedeutenden Handelsrouten, keine etablierten Siedlungen, kein
+  Grund für irgendeine Regierung, Aufmerksamkeit zu schenken. Deep Space Surveys baute die Station, um
+  experimentelle Hemmtechnologie unterzubringen, die aus Guardian- und Quirium-Forschung abgeleitet wurde
+  und dazu dient, Anomalien des Hexenraums zu untersuchen und sie potenziell einzudämmen. Die Region Mare
+  Somnia bot Privatsphäre. Sie bot auch Nähe zu dem, was die DW3-Expedition verfolgt hatte — dem Impuls,
+  der Kadenz, dem Ding, das in Jasmina Halsey durch den Hyperraumkorridor hindurchblickte und vor einem
+  Druck zurückwich, den es nicht verstand.
+
+
+  Manche Meere sind tiefer als andere. Dieses träumt in Frequenzen.'
 ---
 
 <!-- AUTO-GENERATED -->

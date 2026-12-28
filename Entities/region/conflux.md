@@ -9,6 +9,23 @@ related_entities:
 - alba
 - guardian
 - meene
+bio_de: 'Der Conflux ist eine Region mit Guardian-Ruinen – archäologischen Stätten, die über mehrere Systeme
+  verstreut sind und deren jede Fragmente einer Zivilisation birgt, die synthetische Geister entwickelte
+  und die Kontrolle über sie verlor. Ram Tah erforscht diese Stätten seit einem Jahrzehnt. Seine Assistentin
+  Uwe Toramund maß Frequenzen an acht von ihnen.
+
+
+  Als das Kommunikationsnetzwerk der Guardians zu entarten begann – sechs Kanäle ruhend, eine Pikohertz-Anomalie
+  im Gravitationswellenbereich – benötigte Ram Tah Daten aus einer Region, die weniger erforscht war als
+  die Bubble. John Ermitage kannte jemanden, der eine Expedition in den Conflux vorbereitete. Eine Freiberuflerin.
+  Unabhängig. In der Lage, Ruinen zu vermessen, ohne Aufmerksamkeit zu erregen. Ram Tah rief Alba an.
+  Das Kapitel „Calling Alba“ verdankt seinem Namen dieser Bitte.
+
+
+  Der Conflux ist der Ort, an dem Guardian-Geschichte zur Guardian-Gegenwart wird. Wo Ruinen aufhören,
+  Denkmäler zu sein, und anfangen, Beweise zu sein. Wo die ferne Vergangenheit in die unmittelbare Zukunft
+  greift, durch Frequenzen, die für menschliche Ohren zu niedrig sind, aber laut genug, um ein galaktisches
+  Netzwerk zu erschüttern.'
 ---
 
 <!-- AUTO-GENERATED -->

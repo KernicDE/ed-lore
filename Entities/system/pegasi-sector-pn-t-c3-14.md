@@ -28,12 +28,19 @@ bio: 'Pegasi Sector PN-T c3-14 is a system in Elite Dangerous, significant from 
   Associated with Kumo Crew, Pilots Federation. Notable events include: The Kumo Crew syndicate launches
   a campaign to construct up to five new Orbis starports in uninhabited systems near key trading regions.;
   The Kumo Crew''s starport construction campaign concludes successfully.'
-bio_de: 'Pegasi Sector PN-T c3-14 ist ein System in Elite Dangerous und von Bedeutung vom 3307-04-15 bis
-  3308-05-24. Assoziiert mit der Kumo Crew und der Pilotenföderation. Bemerkenswerte Ereignisse sind unter
-  anderem: Das Syndikat Kumo Crew startet eine Kampagne, um bis zu fünf neue Orbis-Sternenhäfen in unbewohnten
-  Systemen nahe wichtiger Handelsregionen zu errichten. Die Sternenhafen-Baukampagne der Kumo Crew wird
-  erfolgreich abgeschlossen.'
+bio_de: 'Pegasi Sector PN-T c3-14 ist ein System im Pegasi Sector, das während seiner Partnerschaft mit
+  der Kumo Crew als Operationsbasis für den Schlepperclan Blue Viper Club diente. Im Mai 3308 löste der
+  Blue Viper Club überraschend seine Verbindungen zu Archon Delaines Syndikat und verließ das System mit
+  unbekanntem Ziel, wobei er Kay Volantyne mitnahm.
 
+
+  Der Clan hatte seine Partnerschaft mit der Kumo Crew im Juli 3307 geschlossen und dabei eine neue Rauschgiftpflanze
+  bereitgestellt, die später als Onionhead-Gamma-Variante bekannt wurde. Das abrupte Verlassen von Pegasi
+  Sector PN-T c3-14 warf die Frage auf, ob Volantyne und Vidar Trask eine Verschwörung zur Absetzung Delaines
+  geplant hatten; es wurde spekuliert, dass ein geheimes Treffen im Glücksspielzirkel Jokers'' Deck die
+  finanzielle Unterstützung für einen gemeinsamen Staatsstreich geliefert habe. Die Rolle des Systems
+  im Bürgerkrieg der Kumo Crew verdeutlichte die Zerbrechlichkeit von Bündnissen zwischen Piratensyndikaten
+  und nomadischen Schlepperclans.'
 ---
 
 

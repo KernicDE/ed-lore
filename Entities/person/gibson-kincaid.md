@@ -10,13 +10,19 @@ bio: 'Gibson Kincaid is a President in Elite Dangerous lore, active from 3304-09
   vessels in the Pleiades Nebula and core systems, Aegis Core''s relocation from Socho to Sol...; Weekly
   summary covering the Alliance Assembly''s agreement to vote on Kincaid''s constitutional changes, the
   fire destroying Supratech''s facility, in...'
-bio_de: 'Gibson Kincaid ist in der Hintergrundgeschichte von Elite Dangerous ein Präsident und war vom
-  1. September 3304 bis zum 27. Juli 3305 aktiv. Er gehörte der Allianz an. Zu seinen bedeutenden Aktivitäten
-  gehören: eine wöchentliche Zusammenfassung über das Auftauchen von Thargoid-Schiffen des Typs Hydra
-  in der Pleiades Nebula und in den Kernsystemen sowie die Verlegung von Aegis Core von Socho nach Sol
-  …; eine wöchentliche Zusammenfassung über die Zustimmung der Allianzversammlung zu einer Abstimmung
-  über Kincaids Verfassungsänderungen und den Brand, der die Anlage von Supratech zerstörte, in …'
+bio_de: 'Gibson Kincaid war von 3304 bis 3305 Präsident der Allianz und gewann das Amt mit einem Programm
+  zur Stärkung der Exekutive der Allianz. Seine Amtszeit wurde von einer umstrittenen Verfassungsreformkampagne
+  dominiert, die das weitgehend zeremonielle Amt in eine mächtige exekutive Position mit direktem Befehl
+  über Militärstreitkräfte umwandeln sollte – ein Schritt, den Kritiker als schleichenden, den konsensualen
+  Traditionen der Allianz fremden Autoritarismus verurteilten.
 
+
+  Kincaids Untergang kam im Jahr 3305, als Ermittlungen eine Verschwörung unter Beteiligung von Mord,
+  Hochverrat und Korruption aufdeckten. Die Aussage von Admiral Frederick Yamamoto und ein Bericht der
+  Wallglass Investigations Agency deckten Kincaids Beteiligung an der Ermordung seines politischen Rivalen
+  Fazia Silva sowie seine Versuche auf, während der Amtsenthebungsverfahren aus Zaonce zu fliehen. Die
+  Allianzversammlung schaffte das Präsidentenamt im Anschluss vollständig ab und machte Kincaid so zugleich
+  zum ersten und letzten Inhaber eines Amtes, das kaum ein Jahr Bestand hatte.'
 ---
 
 

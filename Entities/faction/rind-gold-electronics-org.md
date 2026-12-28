@@ -13,9 +13,20 @@ related_entities:
 - angeli-imperial-enterprises
 bio: An Imperial corporate faction active in early 3304, Rind Gold Electronics Org successfully established
   a pilot-training centre at Wegner Market in the Rind system.
-bio_de: Rind Gold Electronics Org, eine imperiale Unternehmensfraktion, die Anfang 3304 aktiv war, errichtete
-  erfolgreich ein Pilotenschulungszentrum in Wegner Market im Rind-System.
+bio_de: 'Im April 3304 schloss die Rind Gold Electronics Org eine Kampagne ab, die den Pool ausgebildeter
+  Piloten des Imperiums erweitern sollte, indem in der Rind-Station Wegner Market ein eigens dafür vorgesehenes
+  Ausbildungszentrum errichtet wurde. Das Projekt zog Unterstützung von Angeli Imperial Enterprises an
+  und hielt sich in der Nähe von Achenar, was darauf hindeutete, dass es Rückendeckung durch Elemente
+  des imperialen Establishments genoss, die den wachsenden Bedarf an qualifiziertem Flugpersonal erkannten.
 
+
+  Die Verbindungen der Organisation zur INRA, wenn auch kurz und indirekt, deuteten auf eine mögliche
+  Beteiligung an geheimen Ausbildungsprogrammen jenseits der Standardpilotenzertifizierung hin. Die Lage
+  des Rind-Systems platzierte es innerhalb angemessener Reichweite sowohl des imperialen Kerns als auch
+  von Grenzgebieten, in denen erfahrene Piloten ständig benötigt wurden. Die erfolgreiche Kampagne der
+  Rind Gold Electronics Org veranschaulichte, wie Unternehmensorganisationen zur militärischen Bereitschaft
+  der Supermacht durch Infrastrukturaufbau beitragen konnten und dabei Ausbildungswege schufen, die sowohl
+  der Personalrekrutierung im privaten Sektor als auch dem Ausbau der imperialen Marine zugutekamen.'
 ---
 
 

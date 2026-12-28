@@ -29,12 +29,20 @@ bio: 'Hyades Sector RO-P b6-2 is a system in Elite Dangerous, significant from 3
   of the defeated Neo-Marlinist Order of Mudhrid arrive in the Marlinist Colonies aboard the Steel Majesty,
   requesting asylum.; Senator Lorcan Scordato negotiates a conditional amnesty for the Neo-Marlinist Order
   of Mudhrid.'
-bio_de: 'Hyades Sector RO-P b6-2 ist ein System in Elite Dangerous, das zwischen dem 09.04.3307 und dem
-  22.07.3307 von Bedeutung war. Es ist mit den Marlinist Colonies, der NMLA und der Marlinism Reformation
-  Party verbunden. Zu den bemerkenswerten Ereignissen gehören: Überlebende des besiegten Neo-Marlinist
-  Order of Mudhrid erreichen die Marlinist Colonies an Bord der Steel Majesty und bitten um Asyl. Senator
-  Lorcan Scordato verhandelt eine bedingte Amnestie für den Neo-Marlinist Order of Mudhrid.'
+bio_de: 'Hyades Sector RO-P b6-2 ist ein unabhängiges System, das nach der NMLA-Krise zu einem der wichtigsten
+  Orte für die politische Entwicklung der Marlinistischen Kolonien wurde. Das von der Exiled Marlinist
+  Assembly of Baltah''Sine unter einer Patronatsregierung kontrollierte System beherbergte wichtige Infrastruktur
+  für den aufkommenden Marlinistischen Staat.
 
+
+  Mitte 3307 war das System ein Schwerpunkt marlinistischer politischer Aktivitäten, während die Free
+  Marlinist Movement und die Marlinism Reformation Party bei den ersten Wahlen der Kolonien um Einfluss
+  konkurrierten. Das System war mit der umfassenderen Umsiedlungsbemühung für marlinistische Flüchtlinge
+  verbunden, durch die Millionen von imperialen Bürgern, die durch antiterroristische Ausgangssperren
+  vertrieben worden waren, neue Heimstätten jenseits der Grenzen des Imperiums fanden. Die Verbindung
+  von Hyades Sector RO-P b6-2 mit dem marlinistischen politischen Experiment machte es zu einem Symbol
+  der ideologischen Spaltung innerhalb der imperialen Gesellschaft und der Herausforderungen, demokratische
+  Staatsführung aus den Ruinen einer Terrorkampagne aufzubauen.'
 ---
 
 

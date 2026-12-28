@@ -13,10 +13,20 @@ related_entities:
 - sirius-corporation
 bio: A Federal scientific organisation based at Mars High, Mars High Astrocartography contributed to deep-space
   cartography efforts targeting the Formidine Rift, Norma Expanse and Beagle Point in 3302.
-bio_de: Mars High Astrocartography ist eine föderale wissenschaftliche Organisation mit Sitz am Sternenhafen
-  Mars High und trug 3302 zur Tiefraum-Kartografie im Zielgebiet Formidine Rift, Norma Expanse und Beagle
-  Point bei.
+bio_de: 'Mars High Astrocartography war im Jahr 3302 eine der führenden kartografischen Institutionen
+  des Weltraums der Föderation und produzierte kartografische Daten, die Expeditionen in die entlegensten
+  Regionen der Galaxie unterstützten. Die Arbeit der Organisation umfasste den Formidine Rift, die Norma
+  Expanse und Beagle Point – Ziele, die jenseits der Reichweite herkömmlicher Vermessungsmissionen lagen
+  und spezialisierter langreichweitiger kartografischer Verfahren bedurften.
 
+
+  Obwohl sie mit Sirius Corporation und dem in Sol ansässigen wissenschaftlichen Establishment verbunden
+  war, bewahrte Mars High Astrocartography ihre operative Unabhängigkeit, die ihr eine Zusammenarbeit
+  mit Organisatoren ziviler Expeditionen ermöglichte. Ihr achtmonatiger dokumentierter Tätigkeitszeitraum
+  fiel mit dem großen Explorationsboom von 3302 zusammen, als unabhängige Piloten tiefer in unerforschte
+  Räume vordrangen als je zuvor. Die Beiträge der Organisation zur galaktischen Kartografie blieben grundlegend
+  und lieferten die Basisdaten für die Navigation, auf denen spätere Generationen von Entdeckern aufbauen
+  würden.'
 ---
 
 

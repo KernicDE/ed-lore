@@ -21,9 +21,17 @@ economy: Service
 have_market: true
 have_shipyard: false
 have_outfitting: false
-bio_de: Darwin Research Facility, ein Forschungsaußenposten im California Nebula, diente der Allianz als
-  Basis für die wissenschaftliche Erforschung einer der faszinierendsten Regionen der Galaxie.
+bio_de: 'Die Darwin Research Facility befindet sich im System California Sector BV-Y c7, tief innerhalb
+  des California Nebula. Im Mai 3303 wählte die Allianz sie als Basis für eine Kampagne zur Ausweitung
+  ihrer Präsenz im Nebel aus und begründete dies damit, dass Föderation und Imperium „in Feindseligkeiten
+  verstrickt“ seien, während die Allianz eine stärker explorative Agenda verfolgen werde.
 
+
+  Die Turner Research Group unterstützte die Initiative, die Lieferungen geologischen Geräts, mikrogewebter
+  Kühlsschläuche, Gebäudefabriken und Energienetz-Baugruppen zum Bau neuer Außenposten vorsah. Die Darwin
+  Research Facility wurde so zu einem Symbol für die wissenschaftlichen Ambitionen der Allianz und etablierte
+  eine dauerhafte Forschungspräsenz in einer Region, die reich an Barnacle-Stätten und Thargoid-bezogenen
+  Phänomenen ist.'
 ---
 
 <!-- AUTO-GENERATED -->

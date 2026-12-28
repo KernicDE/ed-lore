@@ -27,9 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Banki
 bio: A small independent tourism system, Banki was briefly occupied by the Nijotec Syndicate before Federal
   forces reclaimed it in February 3301.
 reserve: Major
-bio_de: Banki ist ein kleines unabhängiges Tourismussystem, das kurzzeitig von den Nijotec Syndicate besetzt
-  wurde, bevor föderale Streitkräfte es im Februar 3301 zurückeroberten.
+bio_de: 'Präsidentin Jasmina Halsey ordnete im Februar 3301 einen umfassenden Angriff auf die Region Nijotec
+  an, beschuldigte das Nijotec Syndicate, sich an Schwachen zu bereichern, und erklärte, dass Kriminelle
+  im Raum der Föderation keine Zuflucht finden würden. Banki und BD+03 2338 gehörten zu den Systemen,
+  die von der Offensive erfasst wurden und durch eine Kombination aus Bestechung und Einschüchterung unter
+  die Kontrolle des Syndikats geraten waren.
 
+
+  Admiral Vincent äußerte später seine Zufriedenheit mit den Fortschritten der Föderationsstreitkräfte
+  bei der Rückeroberung beider Systeme. Für Bankis eine halbe Million Einwohner, die vor allem durch den
+  Tourismus sowie Koloniebetriebe unter dem demokratischen Benelux Commanders versorgt wurden, bedeutete
+  die Befreiung nach wochenlanger krimineller Besetzung die Rückkehr zu einer unabhängigen Regierung.
+  Die Kampagne verdeutlichte die Bereitschaft der Föderation, überwältigende marine Truppenstärke gegen
+  organisierte Kriminalität einzusetzen, die in der Nähe ihrer Grenzen operiert.'
 ---
 
 <!-- AUTO-GENERATED -->

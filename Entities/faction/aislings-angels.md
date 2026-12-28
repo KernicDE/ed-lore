@@ -16,13 +16,18 @@ bio: 'Aisling''s Angels is a organization active in Elite Dangerous lore from 33
   on the Imperial talk show ''A Fireside Chat With Serena'' and praised her ''Angels'' for cleaning up
   unruly elements on Cemiess.; Senator Zemina Torval defeated Aisling Duval in their slavery wager, with
   the Imperial Slavers Association acquiring 2,387,567 unregulated slaves c...'
-bio_de: 'Aisling''s Angels ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous
-  vom 30.03.3301 bis zum 12.01.3302 aktiv war. Sie wird häufig mit der Imperial Slavers Association in
-  Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: Aisling Duval trat in der imperialen
-  Talkshow „A Fireside Chat With Serena“ auf und lobte ihre „Angels“ dafür, dass sie unruhige Elemente
-  auf Cemiess beseitigt hatten. Senatorin Zemina Torval besiegte Aisling Duval in ihrer Wette über die
-  Sklaverei, wobei die Imperial Slavers Association 2.387.567 unregulierte Sklaven c…'
+bio_de: 'Aisling''s Angels ist eine Unterstützungsorganisation und politische Fraktion, die die fortschrittliche
+  Agenda von Prinzessin Aisling Duval innerhalb des Imperiums unterstützt. Die Gruppe spielte eine maßgebliche
+  Rolle in ihren Antisklaverei-Kampagnen und half dabei, Millionen imperiale Sklaven im Einklang mit Aislings
+  Wünschen zu befreien, umzuschulen und neu unterzubringen.
 
+
+  Mitte 3301 demonstrierten die Angels ihre organisatorische Leistungsfähigkeit, indem sie Tausende imperiale
+  Bürger für Aislings Sache mobilisierten, nachdem sie eine Wette gegen Senatorin Zemina Torval verloren
+  hatte – ein Rückschlag, von dem viele erwartet hatten, dass er ihre Kampagne beenden würde. Stattdessen
+  konzentrierten sich die Angels auf Öffentlichkeitsarbeit in sozialen Medien und finanzielle Anreize,
+  um mit Torval um Einfluss in der Nähe der Kernsysteme des Imperiums zu konkurrieren. Die Fraktion stellt
+  den Basisarm von Aislings politischer Bewegung dar und verbindet humanitäre Arbeit mit Wahlstrategie.'
 ---
 
 

@@ -26,9 +26,21 @@ edsm_url: https://www.edsm.net/en/system/id/782252/name/Arietis%20Sector%20XE-Z%
 inara_url: https://inara.cz/elite/starsystem/?search=Arietis%20Sector%20XE-Z%20b4
 bio: A sparsely populated independent military system, Arietis Sector XE-Z b4 was the site of a rare joint
   Federal-Imperial anti-Thargoid operation in early 3304.
-bio_de: Arietis Sector XE-Z b4 war ein dünn besiedeltes unabhängiges Militärsystem und war Anfang 3304
-  Schauplatz einer seltenen gemeinsamen Operation von Föderation und Imperium gegen die Thargoiden.
+bio_de: 'Im Februar 3304 wurde Arietis Sector XE-Z b4 eines von zwei Systemen, die Ziel einer seltenen
+  gemeinsamen föderativen-imperialen Operation waren, nachdem innerhalb seiner Grenzen große Ansammlungen
+  von Thargoid-Schiffen entdeckt worden waren. Admiral Denton Patreus verkündete bereits wenige Tage später
+  den erfolgreichen Abschluss der Kampagne und hob die ungewöhnliche Zusammenarbeit zwischen Supermächten
+  hervor, die einander gewöhnlich als strategische Konkurrenten betrachteten.
 
+
+  Die winzige Bevölkerung des Systems von weniger als dreißigtausend, die von der Anti Xeno Initiative
+  unter einer unabhängigen Patronatscharta regiert wurde, bot nur minimale einheimische Verteidigungskapazität.
+  Die meisten Kampfeinsätze konzentrierten sich auf Orcus Crag und die Anlage PRE Logistics Support Beta,
+  wobei föderative und imperiale Marineeinheiten koordiniert operierten – ein Anblick, der in der jüngsten
+  galaktischen Geschichte nahezu beispiellos war. Arietis Sector XE-Z b4 zeigte, dass selbst erbitterte
+  Rivalen gemeinsame Grundlagen finden konnten, wenn sie einer existenziellen außerirdischen Bedrohung
+  gegenüberstanden, obwohl Beobachter feststellten, dass die Zusammenarbeit nach dem Abklingen der unmittelbaren
+  Krise ebenso abrupt endete, wie sie begonnen hatte.'
 ---
 
 

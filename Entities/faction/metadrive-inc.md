@@ -16,12 +16,22 @@ bio: 'MetaDrive Inc. is a organization active in Elite Dangerous lore from 3302-
   Times reported evidence of a significant economic downturn among major corporations including Sirius,
   Gutamaya, and Core Dynam...; Independent auditor BigSix reported financial anomalies leading to MetaDrive
   Inc.'
-bio_de: 'MetaDrive Inc. ist eine Organisation, die in der Lore von Elite Dangerous vom 12.08.3302 bis
-  zum 17.02.3303 aktiv ist. Häufig assoziiert mit Chi Orionis, Sirius Corporation und BigSix. Zu den wichtigsten
-  Aktivitäten gehören: Die Galactic Finance Times berichtete über Belege für einen erheblichen wirtschaftlichen
-  Abschwung bei großen Unternehmen, darunter Sirius, Gutamaya und Core Dynam...; Der unabhängige Prüfer
-  BigSix meldete finanzielle Anomalien, die zu MetaDrive Inc. führten.'
+bio_de: 'MetaDrive Inc. war ein in Chi Orionis ansässiges Technologieunternehmen, das auf Hyperantriebsforschung
+  spezialisiert war; sein Zusammenbruch und seine Übernahme wurden zu einem der faszinierendsten Unternehmensrätsel
+  des frühen 34. Jahrhunderts. Im Jahr 3302 entdeckte der unabhängige Wirtschaftsprüfer BigSix finanzielle
+  Unregelmäßigkeiten, darunter Zahlungen an nicht offengelegte Lieferanten ohne entsprechende Kontroll-
+  und Ausgleichsmechanismen, wodurch das Unternehmen in die Insolvenzverwaltung kam.
 
+
+  Die Sirius Corporation griff unerwartet ein, um die in Schwierigkeiten geratene Firma zu stützen, und
+  enthüllte, dass es über Lizenzgespräche bezüglich MetaDrives „aufregender neuer Technologie“ geführt
+  hatte. Die Situation wurde noch bizarrer, als der Vorstandsvorsitzende Femi Dakarai unter unklaren Umständen
+  starb, der ehemalige Mitarbeiter Raan Corsen Dakarais Imperial Eagle stahl und verschwand und eine Reihe
+  von „Exodus-Dokumenten“, die Dakarais Angelegenheiten betrafen, nicht auffindbar war. Die Prüfung endete
+  damit, dass die Sirius Corporation die verbleibenden Vermögenswerte von MetaDrive übernahm, obwohl Fragen
+  nach verborgener Technologie und den Umständen von Dakarais Tod fortbestanden. MetaDrives Fall bleibt
+  ein Lehrbuchbeispiel dafür, wie Unternehmensspionage, finanzielle Unregelmäßigkeiten und rätselhafte
+  Todesfälle sich im hyperkompetitiven Technologiesektor miteinander verflechten können.'
 ---
 
 

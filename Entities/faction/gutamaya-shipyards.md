@@ -15,12 +15,20 @@ bio: 'Gutamaya Shipyards is a organization active in Elite Dangerous lore from 3
   Frequently associated with Imperial Navy. Key activities include: Gutamaya Shipyards has reinstated
   default rank-related restrictions on the Imperial Clipper and Imperial Courier following the Emperor''s
   assassinat...; Gutamaya Shipyards unveiled the Imperial Eagle, a successor to the Eagle Mk II.'
-bio_de: 'Gutamaya Shipyards ist eine Organisation, die in der Lore von Elite Dangerous vom 06.08.3301
-  bis zum 06.12.3301 aktiv war. Sie wird häufig mit der Imperial Navy in Verbindung gebracht. Zu den wichtigsten
-  Aktivitäten gehören: Gutamaya Shipyards hat nach dem Attentat auf die Kaiserin die standardmäßigen,
-  rangbezogenen Beschränkungen für die Imperial Clipper und die Imperial Courier wieder eingeführt; Gutamaya
-  Shipyards präsentierte die Imperial Eagle, eine Nachfolgerin der Eagle Mk II.'
+bio_de: 'Gutamaya Shipyards ist der führende Raumschiffhersteller des Imperiums und stellt ikonische Schiffe
+  wie die Imperial Cutter, Clipper, Courier und Eagle her. Die Werft ist ein Synonym für imperialen Ingenieurexcellenz
+  und liefert seit Jahrhunderten militärische und zivile Raumfahrzeuge an das Imperium. Seine Entwürfe
+  sind bekannt für ihre elegante Ästhetik, ihre leistungsstarken Schilde und ihre luxuriöse Innenausstattung,
+  die imperiale Werte wie Raffinesse und Prestige widerspiegeln.
 
+
+  Im Jahr 3305 ging Gutamaya Shipyards eine strategische Partnerschaft mit Core Dynamics, seinem föderalen
+  Pendant, ein, um eine limitierte Stückzahl der Eagle Mk II zu produzieren – einer Variante, die imperiale
+  Designphilosophie mit föderaler Kampferfahrung verbindet. Die Zusammenarbeit erregte Kontroversen, da
+  imperiale Traditionalisten jegliche Kooperation mit einem föderalen Hersteller ablehnten, doch das daraus
+  resultierende Schiff erfreute sich bei unabhängigen Piloten großer Beliebtheit. Gutamayas anhaltende
+  Vormachtstellung bei der Schiffsproduktion im Imperium macht es zu einem der wirtschaftlich bedeutendsten
+  Unternehmen im Imperium.'
 ---
 
 

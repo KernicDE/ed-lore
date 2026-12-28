@@ -27,9 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Anima
 bio: An Imperial industrial patronage system with nearly three million inhabitants, Anima served as a
   logistical hub for Herculean Machines during a major supply drive in late 3304.
 reserve: Major
-bio_de: Anima, ein industrielles Patronatsystem des Imperiums mit fast drei Millionen Einwohnern, diente
-  Herculean Machines während einer großen Versorgungskampagne Ende 3304 als logistischer Knotenpunkt.
+bio_de: 'Im September 3304 wählte Herculean Machines Anima zum Ziel einer umfangreichen Ressourcenbeschaffungsaktion
+  und bat um die Lieferung von Konsumtechnologie, Hardware-Diagnosesensoren und Computerbauteilen nach
+  Cowper Dock. Die Wahl spiegelte die Position des Systems im industriellen Gürtel des Imperiums und seine
+  Fähigkeit wider, unter der von den Booty Bay Butchers getragenen Herrschaft fortschrittliche Fertigungsvorgänge
+  zu unterstützen.
 
+
+  Supratech, der Rivale von Herculean Machines auf dem Markt für Personalcomputer, unterhielt ebenfalls
+  Verbindungen zu Anima und machte das System so zu einer ungewöhnlichen Arena des unternehmerischen Wettbewerbs.
+  Obwohl die Bevölkerung mit weniger als drei Millionen Menschen bescheiden blieb, verdeutlichte der strategische
+  Wert Animas für beide Unternehmen, wie selbst kleinere imperiale Kolonien zu Brennpunkten wirtschaftlicher
+  Rivalität zwischen großen Technologieunternehmen werden konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

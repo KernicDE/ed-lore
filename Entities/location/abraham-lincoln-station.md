@@ -9,6 +9,21 @@ related_entities:
 - felicia-winters
 - sol
 - earth
+bio_de: 'Über der Erde dreht sich Abraham Lincoln Station langsam in der Dunkelheit — Navigationslichter,
+  Werbetafeln, Tausende von Fenstern. Felicia Winters wählte dort einen kleineren Konferenzraum, als Jasmina
+  Halsey die Anwesenheit des Federal Intelligence Agency anforderte. Weniger Zuschauer. Weniger undichte
+  Stellen.
+
+
+  Die Station hat schon zuvor Entscheidungen miterlebt. Haushaltszuweisungen. Vertragsunterzeichnungen.
+  Krisenbewältigung durch Ausschüsse. Dies war anders: Eine ehemalige Präsidentin, die um Erlaubnis bat,
+  einem Impuls im Hyperraum nachzugehen. Winters presste ihren Daumen auf die Konsole. Die sichere Leitung
+  zur Imperial Embassy wurde mit einem leisen Ton entstummt. Diplomatie findet im Zeitalter der FTL-Reisen
+  noch immer in Räumen mit polierten Tischen und Aufnahmelichtern statt, die rot blinken und nicht blinzeln.
+
+
+  Lincoln Station ist der Ort, an dem die Föderation einen Gesandten ins Unbekannte autorisierte. Der
+  Papierkram wird Jahre in Anspruch nehmen.'
 ---
 
 <!-- AUTO-GENERATED -->

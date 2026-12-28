@@ -27,9 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Didiomanja
 bio: A Federal corporate system with a terraforming economy, Didiomanja became home to an Imperial naval
   flight school in 3304.
 reserve: Pristine
-bio_de: Als föderales Unternehmenssystem mit einer Terraforming-Wirtschaft wurde Didiomanja im Jahr 3304
-  zum Standort einer imperialen Marineluftfahrtschule.
+bio_de: 'Didiomanja ist ein System der Föderation im Besitz eines Unternehmens mit einer Bevölkerung von
+  über 370 Millionen, das für seine laufenden Terraforming-Projekte und seine Industrieinfrastruktur bekannt
+  ist. Im Juli 3304 schloss die Fraktion Didiomanja Emperor''s Grace den Bau der Tiverion Academy ab,
+  einer Fliegerschule zur Ausbildung neuer Generationen imperialer Marinekadetten.
 
+
+  Die Akademie wurde nach Admiral Mira Tiverion benannt, dem Gründungsmitglied der Fraktion, und ihre
+  Einweihung wurde mit einem verschwenderischen Bankett in Leydenfrost Dock begangen, für das exotische
+  Lebensmittel, seltene Getränke und Gold für ein Denkmal zur Erinnerung benötigt wurden. Das Projekt
+  veranschaulichte, wie dem Imperium nahestehende Fraktionen auf föderalem Territorium die militärische
+  Ausbildungsinfrastruktur aufrechterhalten und ausbauen konnten, selbst während die Spannungen zwischen
+  den Supermächten weiterhin hoch waren.'
 ---
 
 <!-- AUTO-GENERATED -->

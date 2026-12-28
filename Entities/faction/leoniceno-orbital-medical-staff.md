@@ -11,10 +11,20 @@ related_entities:
 - federal-times
 bio: The medical team at Leoniceno Orbital in the Azaleach system gained galactic attention in March 3302
   when they treated former Federal President Jasmina Halsey after her rescue from deep space.
-bio_de: Das medizinische Team von Leoniceno Orbital im System Azaleach erregte im März 3302 galaktische
-  Aufmerksamkeit, als es die ehemalige föderale Präsidentin Jasmina Halsey nach ihrer Rettung aus dem
-  tiefen Weltraum behandelte.
+bio_de: 'Im März 3302 sah sich das medizinische Personal von Leoniceno Orbital im Zentrum eines politischen
+  und medizinischen Dramas von galaktischer Bedeutung. Die frühere Föderationspräsidentin Jasmina Halsey,
+  die nach der Zerstörung von Starship One für tot gehalten worden war, wurde lebend in einer Rettungskapsel
+  entdeckt und zur Notbehandlung ins Azaleach-System transportiert. Das medizinische Team kündigte an,
+  sie bald aus einem künstlich herbeigeführten Koma zu holen, das ihr Leben während der langen Rettungsaktion
+  bewahrt hatte.
 
+
+  Präsident Zachary Hudson bestätigte den erfolgreichen Eingriff und verwandelte damit eine routinemäßige
+  medizinische Mitteilung in einen Moment von tiefgreifender politischer Tragweite. Halseys Überleben
+  bedrohte die Stabilität der Regierung Hudson, die ihre Macht in ihrer Abwesenheit konsolidiert hatte.
+  Das medizinische Personal von Leoniceno Orbital wurde so unwissentlich zu Teilnehmern der föderalen
+  Nachfolgepolitik, und ihre klinische Expertise ermöglichte eine politische Wiederauferstehung, die noch
+  jahrelang auf den Mars und darüber hinaus nachwirken sollte.'
 ---
 
 

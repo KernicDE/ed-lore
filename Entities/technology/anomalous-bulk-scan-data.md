@@ -8,10 +8,20 @@ mention_count: 4
 bio: A data format that became the focal point of a 3307 Federal surveillance debate, with President Hudson
   seeking to exploit it for expanded monitoring while Shadow President Winters championed privacy-protection
   countermeasures.
-bio_de: 'Ein Datenformat, das zum Schwerpunkt einer föderalen Überwachungsdebatte im Jahr 3307 wurde:
-  Präsident Hudson versuchte, es für eine ausgedehnte Überwachung zu nutzen, während Shadow President
-  Winters Gegenmaßnahmen zum Schutz der Privatsphäre vertrat.'
+bio_de: 'Die Entdeckung anomaler Massenscandaten im Jahr 3307 löste einen unmittelbaren politischen Wettbewerb
+  um ihre Nutzung aus. Präsident Zachary Hudson argumentierte, dass die Analyse dieser Datensätze die
+  Überwachungskapazitäten der Föderation dramatisch erweitern könnte, und stellte die Technologie als
+  unverzichtbar zur Identifizierung terroristischer Netzwerke und feindlicher Infiltranten dar. Seine
+  Regierung startete eine Datenerfassungskampagne, die Piloten dazu ermutigte, Scaninformationen aus dem
+  gesamten besiedelten Raum beizutragen.
 
+
+  Schattenpräsidentin Felicia Winters begegnete dem mit einer konkurrierenden Initiative für Technologien
+  zum Schutz der Privatsphäre und warnte, eine unbeschränkte Analyse von Massendaten würde bürgerliche
+  Freiheiten ohne nachweisbare Sicherheitsvorteile untergraben. Als die Kampagnen endeten, hatte Hudsons
+  Bemühen gemessen an den Rohdatenmengen Winters Vorgehen deutlich übertroffen – ein Ergebnis, das die
+  Regierung als öffentliche Zustimmung zu einer ausgedehnten Überwachung anführte, während Bürgerrechtsgruppen
+  es als Beleg für schleichenden Autoritarismus innerhalb der Föderation verurteilten.'
 ---
 
 

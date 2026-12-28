@@ -15,13 +15,19 @@ bio: 'Church of Eternal Void is a religious active in Elite Dangerous lore from 
   Frequently associated with Far God cult. Key activities include: The Church of Eternal Void, which worships
   the Guardians, declares war on the Far God cult.; Weekly summary covering Admiral Varma''s arrest, the
   Church of Eternal Void declaring war on the Far God cult, Aisling Duval''s wedding date announce...'
-bio_de: 'Die Kirche der Ewigen Leere ist eine religiöse Organisation, die in der Hintergrundgeschichte
-  von Elite Dangerous vom 12.07.3304 bis zum 10.10.3304 aktiv war. Sie wird häufig mit dem Fernen-Gott-Kult
-  in Verbindung gebracht. Zu den wichtigsten Aktivitäten gehören: Die Kirche der Ewigen Leere, die die
-  Hüter verehrt, erklärt dem Fernen-Gott-Kult den Krieg.; Wöchentliche Zusammenfassung mit Berichten über
-  die Verhaftung von Admiral Varma, die Kriegserklärung der Kirche der Ewigen Leere gegen den Fernen-Gott-Kult,
-  die Ankündigung des Hochzeitsdatums von Aisling Duval usw. ...'
+bio_de: 'Die Church of Eternal Void ist eine religiöse Organisation, die die Wächter verehrt und während
+  der Thargoiden-Konflikte im Jahr 3304 als lautstarker Gegner des Far-God-Kults auftrat. Kardinal Hieronymous
+  erklärte dem Far-God-Kult den Krieg und schwor, „ihr vergiftetes Glaubensbekenntnis auszulöschen und
+  sie aus der Galaxie zu vertreiben“. Nach dieser Erklärung erlebte die Kirche einen dramatischen Zuwachs
+  an Unterstützung, da sie den öffentlichen Hass gegenüber den Anhängern der Thargoiden-Verehrung für
+  sich nutzte.
 
+
+  Dr. Alfred Ulyanov, ein führender Exotheologe, stellte fest, dass die Kirche durch ihre binäre Theologie
+  von Wächtern gegen Thargoiden Hoffnung bot und sich als eine Kraft des Guten gegen das außerirdische
+  Böse positionierte. Die Kampagne der Kirche gegen den Far-God-Kult warf Fragen nach den Grenzen der
+  Religionsfreiheit in Kriegszeiten auf, wobei die Sicherheitskräfte die Bürger daran erinnerten, dass
+  die Far-God-Sekte rechtlich anerkannt und Feindseligkeit gegenüber ihren Mitgliedern strafbar war.'
 ---
 
 

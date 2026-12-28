@@ -7,9 +7,20 @@ last_seen_date: '3307-07-23'
 mention_count: 5
 bio: Onionhead gamma strain, commonly known as 'helix', is a genetically modified variant of the onionhead
   narcotic mass-produced by the Kumo Crew in 3307.
-bio_de: Der Onionhead-Gamma-Stamm, im Allgemeinen bekannt als „Helix“, ist eine gentechnisch veränderte
-  Variante des Rauschmittels Onionhead, die 3307 von der Kumo Crew in Massenproduktion hergestellt wurde.
+bio_de: 'Onionhead Gamma-Stamm, allgemein bekannt als „Helix“, ist eine genetisch modifizierte Variante
+  des Onionhead-Rauschmittels, die für Massenproduktion und breitere Verteilung entwickelt wurde. Im Gegensatz
+  zu den Alpha-, Beta- und Lucan-Stämmen, die auf natürlich angebauten Samen aus dem Panem-System beruhen,
+  verwendet der Gamma-Stamm synthetische Moleküle, die die halluzinogene Intensität verringern, aber künstliche
+  Kultivierung und eine längere Lagerhaltbarkeit ermöglichen.
 
+
+  Die Interstellar Health Organisation bestätigte 3307, dass der Gamma-Stamm für kommerzielle Skalierbarkeit
+  konstruiert wurde – eine Ausgefeiltheit, die auf eine Entwicklung durch eine unbekannte Forschungseinrichtung
+  schließen ließ, nicht durch den nomadischen Blue Viper Club, der ihn anfangs vertrieb. Das Syndikat
+  Kumo Crew unter Archon Delaine stellte Helix anschließend durch eine Partnerschaft mit dem Club in großem
+  Maßstab her, was systemweite Durchgreifaktionen auslöste. Der Gamma-Stamm stellt eine beunruhigende
+  Weiterentwicklung des Rauschmittelhandels dar: eine Designer-Droge, die in fortschrittlichen Unternehmenslaboren
+  konstruiert und über Piratennetzwerke vertrieben wird.'
 ---
 
 # Onionhead gamma strain

@@ -17,11 +17,17 @@ bio: 'Dantec Enterprise is a system in Elite Dangerous, significant from 3304-03
   successfully.'
 system: Maia
 station_type: Planetary Port
-bio_de: 'Dantec Enterprise ist ein System in Elite Dangerous, das vom 16.03.3304 bis zum 31.08.3304 von
-  Bedeutung war. In Verbindung mit Aegis. Zu den bemerkenswerten Ereignissen gehören: Nach den Thargoid-Einfällen
-  in die Kernsysteme hat Aegis Core eine Operation gegen die Thargoids in Socho gestartet; Die Operation
-  zur Säuberung Sochos von Thargoids wurde erfolgreich abgeschlossen.'
+bio_de: 'Dantec Enterprise ist ein Sternenhafen im Socho-System, der Mitte 3304 als Sammelpunkt für die
+  Sternenhafen-Reparaturinitiative von Aegis Core diente. Nach den Thargoid-Angriffen auf die Außenbezirke
+  der Kernsysteme rief Oberster Administrator Carter Armstrong unabhängige Piloten dazu auf, Baumaterialien
+  nach Dantec Enterprise zu liefern, von wo aus sie dann zu den betroffenen Sternenhäfen transportiert
+  wurden, um dort Reparaturen durchzuführen.
 
+
+  Die Initiative sollte die Bürger davon überzeugen, dass die Normalität trotz der außerirdischen Bedrohung
+  fortbestehen würde, und die Dienste in den Kernsystemen auf ihr früheres hohes Niveau zurückführen.
+  Die Rolle von Dantec Enterprise in der Reparaturkampagne unterstrich die entscheidende Bedeutung von
+  Logistikknotenpunkten für die Aufrechterhaltung der Infrastruktur während der frühen Phasen von Thargoid-Einbrüchen.'
 ---
 
 <!-- AUTO-GENERATED -->

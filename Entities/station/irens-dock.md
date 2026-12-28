@@ -15,9 +15,19 @@ bio: An orbital station in the Manite system, Iren's Dock was among the starport
   by the technological plague of early 3302.
 system: Manite
 station_type: Orbital Station
-bio_de: Iren's Dock, eine Orbitalstation im System Manite, gehörte zu den Sternenhäfen, die von der technologischen
-  Seuche Anfang 3302 am schwersten betroffen waren.
+bio_de: 'Iren''s Dock kreiste im System Manite, bis die technologische Seuche zu Beginn des Jahres 3302
+  ihre Schließung erzwang. Während andere Stationen, die von der Störung durch Unbekannte Artefakte betroffen
+  waren, bis Mai 3302 durch den Einsatz von Meta-Legierungen wieder in Betrieb genommen wurden, blieb
+  die Iren''s Dock hartnäckig außer Funktion, und ihre Dienste blieben noch lange nach Ackerman Market,
+  Gabriel Enterprise und Weyn Dock eingestellt, die bereits zur Normalität zurückgekehrt waren.
 
+
+  Die anhaltende Präsenz der Station auf der Liste geschlossener Einrichtungen diente als deutliche Erinnerung
+  daran, dass das Heilmittel aus Meta-Legierungen weder universell noch sofort wirksam war. Ein Mitglied
+  des technischen Teams der Iren''s Dock kommentierte damals, dass die Menschen zwar vorsichtig mit der
+  neuen Behandlung umgingen, aber „wenn Sie mich fragen, ist es einen Versuch wert“ – und brachte damit
+  sowohl die Hoffnung als auch die Unsicherheit zum Ausdruck, die den ersten Kontakt der Menschheit mit
+  Thargoiden-bezogenen Phänomenen kennzeichneten.'
 ---
 
 <!-- AUTO-GENERATED -->

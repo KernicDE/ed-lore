@@ -28,11 +28,19 @@ bio: Veroklist is an independent star system located in the periphery of inhabit
   a democracy with a low population and an extraction-based economy. In May 3304 it was selected by the
   Empire as the site for a new Riker-Class Prison Ship, with the Moritasgus Imperial Corporation overseeing
   construction and commodity appeals.
-bio_de: Veroklist ist ein unabhängiges Sternsystem am Rand des bewohnten Raums, das als Demokratie mit
-  geringer Bevölkerung und einer auf Rohstoffabbau ausgerichteten Wirtschaft regiert wird. Im Mai 3304
-  wurde es vom Imperium als Standort für ein neues Gefängnisschiff der Riker-Klasse ausgewählt, wobei
-  die Moritasgus Imperial Corporation die Bauaufsicht und die Güterappelle übernahm.
+bio_de: 'Veroklist ist ein dünn besiedeltes unabhängiges System am Rand des zivilisierten Raums, das durch
+  geringe Sicherheit und eine auf Extraktion und Hochtechnologie ausgerichtete Wirtschaft gekennzeichnet
+  ist. Im Mai 3304 kündigte das Imperium Pläne zum Bau eines neuen Gefängnisschiffs der Riker-Klasse im
+  System an, einer Einrichtung, die für Kriminelle gedacht war, die die imperiale Sklaverei akzeptiert
+  hatten, sich aber für die übliche korrigierende Bestrafung als zu gefährlich oder instabil erwiesen
+  hatten.
 
+
+  Die Moritasgus Imperial Corporation leitete das Projekt von Vaucouleurs Vision aus und startete einen
+  erfolgreichen Aufruf nach Waren für imperiale Sklaven und nichttödliche Waffen, der Hunderte von unabhängigen
+  Piloten in das System lockte. Superintendent Arnold Cochran bestätigte, dass die erweiterten Einrichtungen
+  nun einige der schlimmsten Straftäter des Imperiums sicher unterbringen konnten, wodurch Veroklists
+  Rolle als abgelegener Strafvollzugsaussenposten gefestigt wurde.'
 ---
 
 

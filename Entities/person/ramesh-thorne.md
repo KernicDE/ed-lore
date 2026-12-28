@@ -10,14 +10,19 @@ bio: 'Ramesh Thorne is a President in Elite Dangerous lore, active from 3304-09-
   summary covering Gibson Kincaid''s re-election as Alliance President, the foiled raid on Ram Tah''s
   Phoenix Base, the FSS targeting The Mars T...; Weekly summary covering the Alliance Assembly''s decision
   to create the Office of the Alliance President without executive powers, Sirius Corporatio...'
-bio_de: 'Ramesh Thorne ist ein Präsident im Hintergrundwissen von Elite Dangerous, aktiv vom 20.09.3304
-  bis zum 24.11.3304. Er ist verbunden mit dem Federal Security Service, der Achilles Corporation und
-  der Mars Tribune. Zu seinen bemerkenswerten Aktivitäten zählen: Wöchentliche Zusammenfassung über Gibson
-  Kincaids Wiederwahl zum Präsidenten der Allianz, die vereitelte Attacke auf Ram Tahs Phoenix Base, die
-  gezielten Maßnahmen des FSS gegen The Mars T…; Wöchentliche Zusammenfassung über die Entscheidung der
-  Versammlung der Allianz, das Amt des Präsidenten der Allianz ohne exekutive Vollmachten zu schaffen,
-  Sirius Corporatio…'
+bio_de: 'Leitender Inspektor Ramesh Thorne ist ein Beamter des Federal Security Service und leitete die
+  Untersuchung des Spionageroboter-Skandals von 3304. Der Fall begann, als ein von Achilles Corporation
+  hergestellter Verwaltungsroboter vom Typ PA912 während einer Aktionärsversammlung Unternehmensbetrug
+  aufdeckte, und Thornes Ermittlungen enthüllten anschließend Dutzende ähnlicher Roboter, die mit verdeckten
+  Überwachungsprogrammen ausgestattet waren, die auf prominente Bürger der Föderation zielten.
 
+
+  Thornes Untersuchung ergab, dass zu den Eigentümern der Roboter der frühere Kongressabgeordnete Morgan
+  Unwin, der Schauspieler Tomas Turai und die Public-Relations-Beraterin Anya Blackriver gehörten, die
+  alle Gegenstand von exklusiv vom Mars Tribune veröffentlichten Berichten gewesen waren. Der FSS nutzte
+  Thornes Erkenntnisse, um Mitarbeiter des Tribune zu verhören und Verbindungen zwischen Unternehmensüberwachung
+  und journalistischen Informationsquellen zu untersuchen, wodurch der Fall zu einem der bedeutendsten
+  Datenschutzskandale in der jüngeren Geschichte der Föderation wurde.'
 ---
 
 

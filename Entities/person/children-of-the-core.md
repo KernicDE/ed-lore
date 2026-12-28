@@ -9,6 +9,15 @@ related_entities:
 - cmdr-drew-wagar
 - azura-initiative
 - formidine-rift
+bio_de: 'Die Children Of The Core entstanden Ende der 3300er Jahre als eine lose Gemeinschaft von Piloten
+  und Vermessern, deren Bemühungen einem einzigen Ziel galten: bewohnbare Welten in Richtung des galaktischen
+  Kerns ausfindig zu machen. Ihre Arbeiten sind deshalb bemerkenswert, weil sie vollständig außerhalb
+  der etablierten Strukturen föderaler, imperialer oder Programmte der Allianz zur Erforschung stattfinden.
+  Im Mai 3309 wurde der Flottenträger Fimbulthul der Klasse Drake neu eingesetzt, um ihre Vermessung in
+  der Nähe des Great Annihilator zu unterstützen, was sowohl den Umfang ihres Ehrgeizes als auch den chronischen
+  Personalmangel unabhängiger Initiativen im Tiefenraum verdeutlichte. Die Arbeiten der COTC legten die
+  Grundlage für eine spätere Überschneidung mit dem eigenen Vorstoß der Expedition Distant Worlds 3 in
+  die Orion-Region und darüber hinaus.'
 ---
 
 <!-- AUTO-GENERATED -->

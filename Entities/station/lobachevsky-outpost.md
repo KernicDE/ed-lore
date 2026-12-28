@@ -22,9 +22,18 @@ economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: true
-bio_de: Ein Außenposten im System Pic Tok, der zu den Sternenhäfen gehörte, die von der technologischen
-  Seuche Anfang 3302 betroffen waren.
+bio_de: 'Lobachevsky Outpost ist eine Orbitalstation im Pic-Tok-System, die Anfang 3302 gezwungen war,
+  alle Dienste außer dem Andocken und dem Zugang zur Werft einzustellen, und damit eines der ersten Opfer
+  der sogenannten technologischen Plage wurde. Die geheimnisvollen Fehlfunktionen der Station waren Teil
+  einer weitverbreiteten Krise, die Anlagen im besiedelten Raum betraf und später mit den destabilisierenden
+  Auswirkungen von Unknown Artefacts in Verbindung gebracht wurde.
 
+
+  Der Außenposten gehörte zu mehreren Stationen, deren voller Betrieb nach dem Einsatz von Meta-Legierungen
+  wiederhergestellt wurde, jenes rätselhaften Materials, das an Barnacle-Fundorten im Plejaden-Sektor
+  gewonnen wird. Sein Schicksal veranschaulichte die Anfälligkeit der orbitalen Infrastruktur für außerirdische
+  technologische Einflussnahme während der ersten Welle der mit den Thargoiden in Zusammenhang stehenden
+  Phänomene.'
 ---
 
 <!-- AUTO-GENERATED -->

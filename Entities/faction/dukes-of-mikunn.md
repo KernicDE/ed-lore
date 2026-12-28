@@ -13,9 +13,20 @@ related_entities:
 - federal-navy
 bio: A mercenary faction active in early 3301, the Dukes of Mikunn fought as guerrilla forces during the
   Lugh crisis and later mobilised to assist systems affected by the Cerberus Plague.
-bio_de: Eine Anfang 3301 aktive Söldnerfraktion, kämpften die Dukes of Mikunn während der Lugh-Krise als
-  Guerillakräfte und mobilisierten später, um von der Cerberus-Plage betroffene Systeme zu unterstützen.
+bio_de: 'Die Dukes of Mikunn bewiesen, dass Söldnerfraktionen mehreren Herren dienen konnten, ohne ihre
+  operative Effektivität zu verlieren. Im März 3301 kämpften sie im Rahmen der Lugh-Krise zusammen mit
+  Emperor''s Grace und der East India Company als Guerillakräfte, während sie die Aufmerksamkeit der Föderation
+  ablenkten und die Crimson State Group so Informationen und Waffen beschaffen konnte. Ihr Söldnernetzwerk,
+  das über HR 7327 und Sefrys operierte, stellte die flexible Schlagkraft bereit, die Aufstandskampagnen
+  erforderten.
 
+
+  Vier Monate später zeigte dieselbe Organisation eine völlig andere Seite, indem sie ihre Kräfte mobilisierte,
+  um Systeme zu unterstützen, die von der Cerberus-Seuche verwüstet worden waren. Diese humanitäre Wende
+  zeigte, dass sich die Dukes of Mikunn als mehr als bloße Käufliche Schwertdeien verstanden — sie waren
+  eine eigenständige Militärmacht, die in der Lage war, ihre Einsätze selbst zu wählen. Die doppelte Rolle
+  der Fraktion in Kriegsführung und Hilfseinsätzen veranschaulichte, wie Söldnergruppen in den frühen
+  3300er-Jahren zunehmend die Grenzen zwischen kommerzieller Gewalt und bürgerlicher Verantwortung verwischten.'
 ---
 
 

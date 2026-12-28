@@ -16,13 +16,21 @@ bio: 'Palin Institute is a research active in Elite Dangerous lore from 3302-02-
   history of Thargoid contact from the discovery of Unknown Artefacts in 3301 through to recent attacks
   and the creation of...; Reports of further unprovoked Thargoid attacks in the Pleiades have reached
   the core systems, targeting Imperial and civilian ships in HIP 17225, H...'
-bio_de: 'Das Palin Institute ist eine Forschungseinrichtung, die im Elite-Dangerous-Lore zwischen dem
-  07.02.3302 und dem 27.10.3304 aktiv war. Häufig in Verbindung gebracht mit Maia, Obsidian Orbital und
-  Maia A 3 a. Zu den wichtigsten Aktivitäten gehören: Dieser Artikel erzählt die Geschichte des Kontakts
-  mit den Thargoiden von der Entdeckung unbekannter Artefakte im Jahr 3301 bis hin zu jüngsten Angriffen
-  und der Schaffung von…; Berichte über weitere unprovozierte Thargoid-Angriffe im Plejaden-Sektor haben
-  die Kernsysteme erreicht, die imperiale und zivile Schiffe in HIP 17225, H… ins Visier nahmen.'
+bio_de: 'Das Palin Institute ist eine wissenschaftliche Forschungsorganisation, die von Professor Ishmael
+  Palin gegründet wurde, um die im Jahr 3301–3302 aufgetretenen Unknown Artefacts und Phänomene der Barnacles
+  zu untersuchen. Als eigenes Forschungsinstitut mit festem Sitz wurde es während der Frühphase der Thargoid-Kontakte
+  zum führenden akademischen Zentrum für die Erforschung von Meta-Legierungen und zog Wissenschaftler
+  aus dem gesamten menschlichen Raum an, um die biologischen und technologischen Signaturen der Fremdwesen
+  zu studieren.
 
+
+  Im April 3302 kündigte Palin seinen Rückzug als Direktor an und verwies dabei auf „dunkle Kräfte“, die
+  sich seinen Idealen entgegenstellten, und übergab die Leitung an seine langjährige Verbündete Professor
+  Cora Shaw. Palin setzte seine persönliche Forschung in seinem Zentrum auf Maia A 3 a fort, während das
+  Institut unter Shaws Leitung seine umfassendere wissenschaftliche Aufgabe beibehielt. Die Arbeit des
+  Palin Institute legte vor der Invasion im großen Maßstab das grundlegende Verständnis der Thargoid-Technologie
+  und schloss die Lücke zwischen der Suche nach Anomalien an der Grenze und der systematischen xenologischen
+  Wissenschaft.'
 ---
 
 

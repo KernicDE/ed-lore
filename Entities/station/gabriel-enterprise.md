@@ -17,11 +17,17 @@ bio: 'Gabriel Enterprise is a system in Elite Dangerous, significant from 3301-1
   the application of meta-alloys.'
 system: Wolf 1301
 station_type: Orbital Station
-bio_de: 'Gabriel Enterprise ist ein System in Elite Dangerous, das vom 14.12.3301 bis zum 04.08.3303 von
-  Bedeutung war. Bemerkenswerte Ereignisse waren: Die technologische Seuche beeinflusst weiterhin Sternenhäfen
-  im besiedelten Raum. Mehrere Sternenhäfen, die zuvor wegen Störungen im Zusammenhang mit unbekannten
-  Artefakten geschlossen worden waren, wurden durch den Einsatz von Meta-Legierungen wiederhergestellt.'
+bio_de: 'Gabriel Enterprise ist ein Sternenhafen im System Harma, der von der technologischen Seuche der
+  Jahre 3301–3302 betroffen war. Im Dezember 3301 meldete die Station umfangreiche technische Probleme
+  einschließlich Systemausfällen und Stromausfällen, die Teil einer sich ausbreitenden Welle von Störungen
+  waren, von der mehrere Sternenhäfen im besiedelten Raum betroffen waren.
 
+
+  Die Störungen der Station wurden schließlich auf Unbekannte Artefakte zurückgeführt, und Gabriel Enterprise
+  wurde später durch den Einsatz von Meta-Legierungen wiederhergestellt. Die Erfahrung des Sternenhafens
+  veranschaulichte die rätselhafte und störende Natur der frühen Thargoid-Artefakte, die kritische Infrastruktur
+  lahmlegen konnten, bevor die Menschheit ihren Ursprung oder die Möglichkeiten verstand, ihren Auswirkungen
+  entgegenzuwirken.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -10,13 +10,18 @@ bio: 'Elaine Boyd is a President in Elite Dangerous lore, active from 3301-08-04
   Boyd upon her death revealed a connection between Vice President Nigel Smeaton''s death and the...;
   The Federal Times revealed that Agent Susan Monroe, whom Elaine Boyd was accused of murdering, was part
   of Vice President Nigel Smeaton''s protectio...'
-bio_de: 'Elaine Boyd ist eine Präsidentin im Hintergrundgeschehen von Elite Dangerous, die vom 04.08.3301
-  bis zum 23.04.3302 aktiv war. Sie war dem Federal Times verbunden. Zu ihren bemerkenswerten Aktivitäten
-  gehören: Verschlüsselte Datenpakete, die Elaine Boyd nach ihrem Tod automatisch versandte, deckten eine
-  Verbindung zwischen dem Tod von Vizepräsident Nigel Smeaton und dem … auf; Das Federal Times enthüllte,
-  dass Agentin Susan Monroe, deren Mord Elaine Boyd vorgeworfen wurde, zu Vizepräsident Nigel Smeatons
-  Sicherheitsd… gehörte.'
+bio_de: 'Elaine Boyd war eine Reporterin der Federal Times, die 3301 zu einer zentralen Figur im Antares-Verschwörungsskandal
+  wurde. Sie wurde beschuldigt, ihre Partnerin, Agentin Susan Monroe vom Presidential Protection Detail,
+  ermordet zu haben. Boyd tauchte unter, bevor ihre Leiche nach einem anonymen Hinweis in einem heruntergekommenen
+  Hotel in Wyrd gefunden wurde.
 
+
+  Eine Quelle aus vertraulichem Hintergrund enthüllte, dass ein Abschiedsbrief gefunden worden sei, in
+  dem Boyd angeblich erklärt habe, sie könne nicht länger mit der Schuld leben, ihre Geliebte getötet
+  zu haben. Die Federal Times lehnte eine Stellungnahme zu ihrem Schicksal ab. Boyds offenbarer Suizid
+  vertiefte den föderalen Skandal rund um den Antares-Vorfall und die Starship-One-Verschwörung und fügte
+  der politischen Krise, die schließlich zum Prozess gegen Flottenadmiral Lucas Vincent führen sollte,
+  eine Ebene persönlicher Tragödie hinzu.'
 ---
 
 

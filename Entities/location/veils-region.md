@@ -9,6 +9,18 @@ related_entities:
 - ram-tah
 - captain-yuen
 - flight-lieutenant-moyers
+bio_de: 'Die Veils-Region ist eine Zone der Tiefraumforschung in Richtung des galaktischen Kerns – ein
+  Netzwerk aus Nebeln, Staubwolken und Sternentstehungsgebieten, das Fernerkundungssensoren abschirmt
+  und die Navigation erschwert. Der Name ist beschreibend: Schichten von Störungen, die das verborgen,
+  was jenseits liegt, wie Vorhänge vor einem Fenster.
+
+
+  Während Distant Worlds 3 durchquerte die Expedition die Veils auf dem Weg nach Umbra Sagittarii. Lya
+  errichtete hier einen Beobachtungsposten und hatte dabei mit der Gerätekalibrierung im unvorhersehbaren
+  magnetischen Umfeld der Region zu kämpfen. In den Veils entdeckte Flight Lieutenant Moyers die anomale
+  Masse von Flottenträgergröße – das erste Anzeichen dafür, dass im genehmigungspflichtigen Raum etwas
+  schiefgelaufen war. Die Veils verursachten die Anomalie nicht. Sie verbargen sie lediglich, bis die
+  Flotte nahe genug herangekommen war, um das Signal durch das Rauschen hindurch zu hören.'
 ---
 
 <!-- AUTO-GENERATED -->

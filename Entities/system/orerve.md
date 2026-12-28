@@ -28,12 +28,21 @@ bio: 'Orerve is a system in Elite Dangerous, significant from 3305-09-13 to 3305
   Interstellar Association for Agriculture, Rockforth Corporation. Notable events include: The IAA confirms
   Rockforth''s EX7 fertiliser is linked to the blight.; The IAA, Rockforth, Vandermeer and Neomedical
   develop an agronomic treatment that reverses the blight''s effects.'
-bio_de: 'Orerve ist ein System in Elite Dangerous, das vom 13.09.3305 bis zum 31.10.3305 von besonderer
-  Bedeutung war. Es wird mit der Interstellar Association for Agriculture und der Rockforth Corporation
-  in Verbindung gebracht. Zu den bemerkenswerten Ereignissen gehören: Die IAA bestätigt, dass Rockforths
-  Düngemittel EX7 mit der Pflanzenkrankheit in Verbindung steht. Die IAA, Rockforth, Vandermeer und Neomedical
-  entwickeln eine landwirtschaftliche Behandlung, die die Auswirkungen der Pflanzenkrankheit umkehrt.'
+bio_de: 'Orerve ist ein bedeutendes landwirtschaftliches System der Föderation mit einer Bevölkerung von
+  2,5 Milliarden, das unternehmerisch von der Terra-EX Astro Corp regiert wird. Das sich im Kerngebiet
+  der bewohnten Welten befindliche System hat seine Wirtschaft auf die Landwirtschaft ausgerichtet und
+  gehört zu den wichtigsten Kornkammern des bewohnten Weltraums.
 
+
+  Im Oktober 3305 gehörte Orerve zu den ersten Systemen, die von einer verheerenden Pflanzenkrankheit
+  heimgesucht wurden, die sich auf Hunderte landwirtschaftlicher Welten ausbreitete. Die Interstellar
+  Association for Agriculture erklärte Orerve und Diso zu prioritären Zentren der Wiederherstellung, und
+  eine von der IAA in Zusammenarbeit mit der Rockforth Corporation, der Vandermeer Corporation und den
+  Neomedical Industries entwickelte agronomische Behandlung wurde an die Watson Station in Orerve ausgeliefert.
+  Die Behandlung erwies sich innerhalb von Stunden als wirksam, beseitigte den mutierten Krankheitserreger
+  und förderte die Erholung der noch lebenden Nutzpflanzen. Orerves Rolle als Testfall für das Gegenmittel
+  gegen die Pflanzenkrankheit demonstrierte die Kraft interstellarer wissenschaftlicher Zusammenarbeit
+  bei der Verhinderung eines Massenhungers.'
 ---
 
 

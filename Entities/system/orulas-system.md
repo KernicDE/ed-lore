@@ -29,12 +29,22 @@ bio: 'Orulas system is a system in Elite Dangerous, significant from 3302-02-25 
   Palin Institute and plans to relocate to a research centre on Maia A 3 a to study Unknown...; Authorities
   at Wilkes Orbital announce that Professor Ishmael Palin and his research team were among those rescued
   from the Blue Hand Gang in the O...'
-bio_de: 'Das System Orulas ist ein System in Elite Dangerous, das vom 25.02.3302 bis zum 12.05.3302 von
-  Bedeutung war. Es steht in Verbindung mit der Blue Hand Gang. Zu den bemerkenswerten Ereignissen gehören:
-  Professor Ishmael Palin kündigt seinen Rücktritt vom Palin-Institut an und plant den Umzug in ein Forschungszentrum
-  auf Maia A 3 a, um Unknown… zu untersuchen; Die Behörden von Wilkes Orbital geben bekannt, dass Professor
-  Ishmael Palin und sein Forschungsteam zu denen gehörten, die von der Blue Hand Gang in O… gerettet wurden.'
+bio_de: 'Jahrelang führte das dünn besiedelte System Orulas ein karges Dasein unter der Herrschaft der
+  Blue Hand Gang, einer kriminellen Organisation, die mit gestohlenen Rettungskapseln handelte, die an
+  dubiose pseudowissenschaftliche Unternehmen verkauft wurden, welche illegale Menschenexperimente durchführten.
+  Die örtlichen Behörden schauten bei diesem Handel weg, was zu Spekulationen führte, Beamte erhielten
+  regelmäßig Schmiergeldzahlungen der Bande – ein Vorwurf, der an Glaubwürdigkeit gewann, als die ehemalige
+  Soldatin Rose Trebek im Februar 3302 die Joint Security Taskforce gründete und feststellte, dass sie
+  ohne Regierungsunterstützung agieren musste.
 
+
+  Hunderte Kampfpiloten folgten Trebeks Aufruf, Blue-Hand-Konvois abzufangen und Rettungskapseln zurückzuholen.
+  Die Kampagne war über alle Erwartungen erfolgreich und befreite unzählige Gefangene – darunter Professor
+  Ishmael Palin und sein Forschungsteam, die auf dem Weg nach Maia entführt worden waren. Obwohl Trebek
+  warnte, „der Krieg ist noch lange nicht vorbei“, zeigte die Operation, wie eine von der Gemeinschaft
+  getragene Widerstandsbewegung dort erfolgreich sein konnte, wo die offiziellen Strafverfolgungsbehörden
+  versagt hatten, und verwandelte Orulas von einem kriminellen Lehensherrschaftsgebiet in ein Symbol unabhängiger
+  Selbstjustiz.'
 ---
 
 <!-- AUTO-GENERATED -->

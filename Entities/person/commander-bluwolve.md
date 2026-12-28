@@ -7,9 +7,19 @@ last_seen_date: '3302-07-20'
 mention_count: 4
 bio: An independent commander whose commentary captured the polarised debate over Federal intervention
   in the Pleiades barnacle fields.
-bio_de: Ein unabhängiger Kommandant, dessen Kommentare die polarisierte Debatte über die Intervention
-  der Föderation in den Barnacle-Feldern der Plejaden festhielten.
+bio_de: 'Commander BluWolve gehörte zu den unabhängigen Piloten, deren Stimmen Mitte des Jahres 3302 die
+  erbitterte Debatte über die föderative Präsenz in den Plejaden mitgeprägt haben. Als die Föderation
+  den Schlachtkreuzer Thanatos nach Merope 2 A entsandte, um die Ernte von Barnacles einzuschränken, berichtete
+  BluWolve über die gespaltene Reaktion der Gemeinschaft – einige Commanders begrüßten die Naturschutzbemühungen,
+  während andere das anprangerten, was sie als übergriffiges Eingreifen einer Supermacht in unabhängige
+  Angelegenheiten betrachteten.
 
+
+  BluWolve beteiligte sich auch an den Bemühungen, die Jaques Station zu retten, traf mit Meta-Legierungen
+  am gestrandeten Außenposten in Eol Prou RS-T d3-94 ein und schloss sich der Suche nach lokalen Barnacles
+  an, die Materialien für Reparaturen liefern könnten. Seine Aktivitäten veranschaulichten, wie unabhängige
+  Piloten in dieser Ära fließend zwischen politischem Kommentar, humanitärer Hilfe und wissenschaftlicher
+  Erkundung wechselten.'
 ---
 
 

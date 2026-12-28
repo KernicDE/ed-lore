@@ -14,13 +14,22 @@ bio: 'Zende Partners is a organization active in Elite Dangerous lore from 3305-
   launches a weekly megaship transport service from Zende to Synuefe EN-H d11-96, establishing The Prospect
   outpost in Guardian space ...; Zende Partners calls for increased deliveries of Guardian commodities
   to The Prospect in Synuefe EN-H d11-96, seeking to secure a technology broker...'
-bio_de: 'Zende Partners ist eine Organisation in der Lore von Elite Dangerous, die vom 29. April 3305
-  bis zum 30. Mai 3305 aktiv war. Sie wird häufig mit Synuefe EN-H d11-96, Segnen Exchange und Zende in
-  Verbindung gebracht. Zu den wichtigsten Aktivitäten zählen: Zende Partners führte einen wöchentlichen
-  Transportdienst mit einem Megaschiff von Zende nach Synuefe EN-H d11-96 ein und errichtete dabei den
-  Außenposten The Prospect im Wächterraum …; Zende Partners rief zu verstärkten Lieferungen von Wächtergütern
-  an The Prospect in Synuefe EN-H d11-96 auf, um einen Technologiehändler zu gewinnen …'
+bio_de: 'Zende Partners ist ein Transport- und Technologieunternehmen, das als erstes Unternehmen regelmäßige
+  Fährdienste zwischen den Kernsystemen und dem Guardian-Raum etablierte. Im April 3305 kündigte CEO Freya
+  Taine Pläne für einen Megaschiff-Transportservice an, der die Kernsysteme mit einem Endpunkt-Außenposten
+  im Guardian-Raum verbinden sollte, und rief die galaktische Gemeinschaft auf, aus fünf Kandidaten das
+  Zielsystem abzustimmen.
 
+
+  Der Dienst ging im Mai 3305 mit zwei Megaschiffen — Sadler''s Song und The Conduit — in Betrieb, die
+  wöchentlich zwischen Zende und Synuefe EN-H d11-96 verkehrten, wo der Außenposten The Prospect errichtet
+  wurde. Zende Partners kündigte außerdem die Entwicklung eines fortschrittlichen Militärmoduls auf Grundlage
+  der Guardian-Technologie an. Die Initiative markierte den Beginn der unternehmensgeführten Infrastruktur
+  Expansion in zuvor unzugängliche Regionen und machte Guardians-Ausgrabungsstätten für die Hauptströmung
+  der Pilotenaktivitäten zugänglich. Der konkurrierende Rüstungshersteller Segnen Exchange, vertreten
+  durch CEO Cedrik Stone, warnte, dass Zende Partners kein Monopol auf Guardian-Artefakte aus der Region
+  besitze, und verdeutlichte damit das konkurrierende wirtschaftliche Interesse an xenarchäologischer
+  Forschung und Technologieentwicklung.'
 ---
 
 

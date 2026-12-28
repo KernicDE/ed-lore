@@ -16,13 +16,17 @@ bio: 'Imperial Naval Infantry is a navy active in Elite Dangerous lore from 3301
   Hengist Duval died en route to the Imperial Navy Medical Facility near the Imperial Palace after being
   stabbed during his wedding ceremony.; Arissa Lavigny-Duval was crowned Emperor in a ceremony at the
   Imperial Palace in Capitol.'
-bio_de: 'Imperial Naval Infantry ist eine Marineeinheit, die in der Lore von Elite Dangerous vom 05.08.3301
-  bis zum 18.10.3301 aktiv war. Häufig in Verbindung gebracht mit Capitol, Imperial Palace und Imperial
-  Guard. Zu den wichtigsten Ereignissen gehören: Kaiser Hengist Duval starb auf dem Weg zum Imperial Navy
-  Medical Facility in der Nähe des Imperial Palace, nachdem er während seiner Hochzeitszeremonie niedergestochen
-  worden war. Arissa Lavigny-Duval wurde in einer Zeremonie im Imperial Palace in Capitol zur Kaiserin
-  gekrönt.'
+bio_de: 'Die Imperial Naval Infantry ist die Bodenstreitmacht des Imperiums und verantwortlich für planetare
+  Sicherheit, zeremonielle Pflichten und Kampfeinsätze. Im August 3301 stellte die Naval Infantry im feinsten
+  weißen Galaanzug Sicherheitskräfte für den Hochzeitszug von Kaiser Hengist Duval mit Florence Lavigny,
+  wobei Sergeant Jenner die Aufgabe als die größte Ehre ihrer 30-jährigen Laufbahn bezeichnete.
 
+
+  Die Präsenz der Naval Infantry bei der Hochzeit unterstrich die zeremonielle Bedeutung des imperialen
+  Militärs, obwohl die Ermordung Kaiser Hengists während der Zeremonie die Verletzlichkeit selbst der
+  am stärksten bewachten Veranstaltungen offenbarte. Die Infantry ist weiterhin sowohl als Kampftruppe
+  als auch als Symbol imperialen Ansehens tätig und spiegelt damit die Tradition des Imperiums wider,
+  militärische Funktion mit politischem Theater zu verbinden.'
 ---
 
 

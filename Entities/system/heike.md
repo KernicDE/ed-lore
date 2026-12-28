@@ -29,12 +29,20 @@ bio: 'Heike is a system in Elite Dangerous, significant from 3301-07-29 to 3305-
   the Bast system.; The Buckyball Racing Club is hosting a tribute race at Hart Station in the Bast system
   to honour the independent pilots who helped discover and dis...'
 reserve: Pristine
-bio_de: 'Heike ist ein System in Elite Dangerous und war vom 3301-07-29 bis zum 3305-09-05 von Bedeutung.
-  Zu den bemerkenswerten Ereignissen gehören: Medizinisches Personal an der Hart Station lobte 765 unabhängige
-  Piloten, die Medikamente in das System Bast geliefert hatten.; Der Buckyball Racing Club veranstaltet
-  an der Hart Station im System Bast ein Gedenkrennen, um die unabhängigen Piloten zu ehren, die zur Entdeckung
-  und zum Dis... beigetragen haben.'
+bio_de: 'Heike ist ein unabhängiges System, das vor allem als einzige Quelle von Zeremoniellem Heike-Tee
+  bekannt ist, einem seltenen Getränk, von dem sich erwies, dass es das Heilmittel gegen den verheerenden
+  Ausbruch der Cerberus-Seuche im Jahr 3301 enthielt. Der Tee wurde ursprünglich Patienten auf Hart Station
+  im System Bast lediglich angeboten, um ihre Stimmung aufzubessern, doch das medizinische Personal bemerkte,
+  dass diejenigen, die ihn tranken, eine deutliche Besserung ihres Gesundheitszustands zeigten.
 
+
+  Als andere Patienten ähnliche Genesungserfolge verzeichneten, wurden Proben an den Oberarzt Carl Simmons
+  auf Newton Dock in BD-02 4304 geschickt, der bestätigte, dass der Tee Inhaltsstoffe enthielt, die den
+  Cerberus-Erreger bekämpfen konnten. Die Entdeckung verwandelte Heike aus einem relativ unbekannten System
+  in einen kritischen logistischen Knotenpunkt, da die galaktische Gemeinschaft darum rannte, ausreichende
+  Mengen des seltenen Tees zu sammeln, um sie an seuchenbetroffene Stationen im gesamten besiedelten Weltraum
+  zu verteilen. Heikes Erfahrung zeigte, wie eine einzige Ware aus einem entlegenen System während einer
+  galaktischen Gesundheitskrise für Millionen über Leben und Tod entscheiden konnte.'
 ---
 
 <!-- AUTO-GENERATED -->

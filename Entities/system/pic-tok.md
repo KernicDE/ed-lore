@@ -27,9 +27,17 @@ inara_url: https://inara.cz/elite/starsystem/?search=Pic%20Tok
 bio: An independent extraction system that was affected by the technological plague crisis of early 3302,
   home to Lobachevsky Outpost.
 reserve: Pristine
-bio_de: Ein unabhängiges Abbau-System, das von der Technologie-Seuchenkrise Anfang 3302 betroffen war
-  und Heimat von Lobachevsky Outpost ist.
+bio_de: 'Pic Tok ist ein unabhängiges System, das sich auf den Abbau spezialisiert hat und in den Kernregionen
+  des bewohnten Raums liegt. Anfang 3302 gehörte das System zu den von der technologischen Seuche betroffenen
+  Systemen, einer geheimnisvollen Welle von Ausfällen an Sternenhäfen, die später mit Interferenzen unbekannter
+  Artefakte in Verbindung gebracht wurde. Lobachevsky Outpost in Pic Tok war während der Krise gezwungen,
+  sämtliche Dienste mit Ausnahme von Andock- und Werftzugang auszusetzen.
 
+
+  Die Erfahrungen des Systems spiegelten die Dutzender anderer im gesamten bewohnten Raum wider und trugen
+  zur wachsenden Erkenntnis bei, dass außerirdische Technologie die menschliche Infrastruktur störte.
+  Wie andere betroffene Orte wurden die Einrichtungen von Pic Tok schließlich durch den Einsatz von Meta-Legierungen
+  wiederhergestellt, die an Barnacle-Fundorten im Plejaden-Sektor gewonnen worden waren.'
 ---
 
 <!-- AUTO-GENERATED -->

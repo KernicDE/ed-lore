@@ -10,14 +10,19 @@ bio: 'Jan Sandoval is a Engineer in Elite Dangerous lore, active from 3305-06-29
   Jan Sandoval reveals the cartel has developed a genetically engineered designer narcotic far more addictive
   than existing sub...; Red Family co-founder Jan Sandoval unexpectedly surrenders to the Federal Intelligence
   Agency and offers to testify against the cartel''s leadership...'
-bio_de: 'Jan Sandoval ist ein Ingenieur in der Hintergrundgeschichte von Elite Dangerous und war vom 29.
-  Juni 3305 bis zum 2. August 3305 aktiv. Er stand in Verbindung mit der Federal Intelligence Agency und
-  dem Kartell Red Family. Zu den bemerkenswerten Aktivitäten zählen: Jan Sandoval, Mitbegründer von Red
-  Family, enthüllt, dass das Kartell eine gentechnisch entwickelte Designer-Droge hergestellt hat, die
-  weitaus stärker abhängig macht als bisherige Substanzen…; Jan Sandoval, Mitbegründer von Red Family,
-  stellt sich überraschend der Federal Intelligence Agency und bietet an, gegen die Führung des Kartells
-  auszusagen…'
+bio_de: 'Jan Sandoval ist Mitbegründerin der Red Family, einem der berüchtigtsten Drogenkartelle der Föderation.
+  Im Juni 3305 stellte sie sich unerwartet der Federal Intelligence Agency in deren Hauptquartier in Olympus
+  Village und bot an, gegen die Führung des Kartells auszusagen – einschließlich des Oberhaupts Oberon
+  Church, dessen Stellvertreterin sie angeblich war.
 
+
+  Executive Agent Viola Trask bezeichnete Sandovals Selbstanzeige als die „bei weitem berüchtigtste“ freiwillige
+  Verhaftung in der Geschichte der FIA. Sandoval wurde in Schutzhaft genommen, doch das Kartell reagierte
+  mit einem Söldner-Trupp, der im Juli 3305 das Hauptquartier der FIA infiltrierte und einen Mordanschlag
+  verübte. Der Trupp führte falsche Ausweispapiere mit sich, um die Sicherheitskontrollen zu umgehen,
+  wurde jedoch unschädlich gemacht, bevor er Sandoval erreichte. Ihre Aussage bildete schließlich die
+  nachrichtendienstliche Grundlage für die Zerschlagung der Red Family durch die FIA und machte sie zu
+  einer der folgenreichsten Informantinnen in der Geschichte der föderalen Drogenbekämpfung.'
 ---
 
 

@@ -13,9 +13,18 @@ related_entities:
 - lu-hub
 bio: A pirate crew operating in the Pegasi sector, the Hand Gang of Gandii fought for survival and acceptance
   into Archon Delaine's Kumo Crew empire.
-bio_de: Die im Pegasi-Sektor tätige Piratenbande Hand Gang of Gandii kämpfte um ihr Überleben und um ihre
-  Aufnahme in Archon Delaines Reich der Kumo Crew.
+bio_de: 'Die Hand Gang of Gandii war eine Piratenbande, die die brutale Meritokratie von Archon Delaines
+  expandierendem Verbrecherimperium verkörperte. Mitte 3301 erhielt die Bande den Befehl, im Rahmen eines
+  Initiationsritus die direkte Kontrolle über das Gandii-System zu übernehmen: Der Erfolg würde ihr volle
+  Mitgliedschaft in der Kumo Crew einbringen, während das Scheitern bedeutete, dass sie „wahrscheinlich
+  nie wieder gesehen würden“.
 
+
+  Der Feldzug der Bande, zusammen mit dem gleichzeitigen Angriff der Camorra of Krisha auf Krisha, stellte
+  Delaines Methode dar, verstreute Piraten in organisierte Warlords zu verwandeln, die seinen Willen und
+  seine Steuern durchsetzten. Obwohl ihr anfänglicher Aufruf an Verbündete eine enttäuschende Rekrutierung
+  ergab, veranschaulichte der Kampf der Hand Gang, wie die Kumo Crew kleinere Verbrechergruppen durch
+  eine Kombination aus gewalttätigen Chancen und tödlichen Konsequenzen in sich aufging.'
 ---
 
 

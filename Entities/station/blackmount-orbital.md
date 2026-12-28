@@ -22,9 +22,18 @@ economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: true
-bio_de: Blackmount Orbital ist ein föderaler Außenposten im System HIP 17692 nahe dem Plejaden-Nebel und
-  wurde speziell zur Überwachung der Thargoid-Aktivität in der Region gebaut.
+bio_de: 'Im Juli 3303 startete die Föderation eine Baukampagne, um in HIP 17692 einen eigenen Vermessungsaußenposten
+  zu errichten, nur knapp zwanzig Lichtjahre vom System Merope entfernt, in dem Thargoid-Einfälle erstmals
+  bestätigt worden waren. Aus dieser Anstrengung ging Blackmount Orbital hervor, das der Merope Expeditionary
+  Fleet einen vorgeschobenen Sammelplatz für Aufklärung und die wissenschaftliche Analyse außerirdischer
+  Schiffe und Oberflächenstandorte bot.
 
+
+  Das Pleiades Resource Enterprise koordinierte die Versorgungsflüge, die den Außenposten möglich machten,
+  und zog Tausende unabhängige Piloten in Transporteinsätze. Bis Januar 3304 war Blackmount Orbital voll
+  einsatzbereit und verkörperte den Entschluss der Föderation, eine militärisch-wissenschaftliche Präsenz
+  am Rand des von den Thargoiden besetzten Raums aufrechtzuerhalten, selbst als diplomatische Lösungen
+  weiterhin unerreichbar blieben.'
 ---
 
 <!-- AUTO-GENERATED -->

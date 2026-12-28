@@ -19,9 +19,18 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Nelder City ist eine Orbitstation im System Wangal und wurde unerwartet zum Bauplatz für eines
-  der skurrileren Gemeinschaftsprojekte der Galaxie.
+bio_de: 'Nelder City kreist im Wangal-System, einem Ort, der sich Anfang 3304 im Zentrum einer unerwartet
+  heiteren Initiative befand. Angeli Imperial Enterprises wählte die Station als Lieferort für Baumaterialien,
+  die zum Bau von DaMorg''s Bar and BBQ benötigt wurden, einem orbitalem Familienrestaurant, das die kulinarischen
+  Angebote Wangals vorbeifahrenden Raumfahrern präsentieren sollte.
 
+
+  Das Unternehmen zahlte deutlich über dem Marktpreis für Ausstattungsmaterialien und zog dadurch in großer
+  Zahl unabhängige Händler nach Nelder City. Ein Sprecher zitierte ein altes Sprichwort, um das Vorhaben
+  zu erklären: „Wenn der Wein reichlich fließt, fliegen Kummer und Sorge davon.“ Das Projekt bot einen
+  seltenen Moment der Heiterkeit inmitten der galaktischen Spannungen dieser Zeit und bewies, dass selbst
+  in einer Ära des Thargoidenkonflikts und des Rivalitäts zwischen den Supermächten noch Nachfrage nach
+  gutem Essen und geselliger Atmosphäre bestand.'
 ---
 
 <!-- AUTO-GENERATED -->

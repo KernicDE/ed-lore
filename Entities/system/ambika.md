@@ -24,10 +24,20 @@ inara_url: https://inara.cz/elite/starsystem/?search=Ambika
 bio: An independent industrial cooperative system, Ambika suffered severe famine and civil unrest in August
   3302 that prompted the Union Party to launch emergency relief and anti-piracy operations.
 reserve: Pristine
-bio_de: Als unabhängiges System mit einer industriellen Genossenschaft erlitt Ambika im August 3302 eine
-  schwere Hungersnot und innere Unruhen, die die Union Party veranlassten, Notfallhilfs- und Antipiraterieoperationen
-  zu starten.
+bio_de: 'Im August 3302 meldeten die Behörden im Ambika-System eine Krise, die seine vier Millionen Einwohner
+  bedrohte: Eine schwere Hungersnot hatte Unruhen ausgelöst, und Piratenbanden nutzten das Chaos, um Hilfskonvois
+  zu überfallen. Die Union Party of Ambika reagierte mit einer zweigleisigen Kampagne, in deren Rahmen
+  Piloten ersucht wurden, Notnahrungsmittel nach Goulart City zu liefern, während gleichzeitig Kopfgelder
+  auf die Piraten ausgesetzt wurden, die die Verteilung störten.
 
+
+  Die Krise offenbarte die Verwundbarkeit unabhängiger Kooperationssysteme, wenn Lieferketten zusammenbrachen.
+  Ohne die gewaltigen logistischen Reserven der Supermächte oder die Unternehmensinfrastruktur von Systemen
+  wie Sirius stützte sich Ambika vollständig auf freiwillige Piloten, um Verhungern und den gesellschaftlichen
+  Zusammenbruch zu verhindern. Der Erfolg der Kampagne innerhalb weniger Tage bewies sowohl die Reaktionsfähigkeit
+  der Gemeinschaft unabhängiger Piloten als auch die prekäre Natur der Grenzlandverwaltung – wo ein einziger
+  Ernteausfall oder eine Handelsunterbrechung eine stabile Kolonie in eine humanitäre Notstandszone verwandeln
+  konnte.'
 ---
 
 <!-- AUTO-GENERATED -->

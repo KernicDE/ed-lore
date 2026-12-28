@@ -9,6 +9,21 @@ related_entities:
 - jacky-hew
 - jasmina-halsey
 - thuecheae-mt-q-e5-8-system
+bio_de: 'Ein Bluterguss in der Dunkelheit. Rote Auswürfe entlang des Rands, wo junge Sterne durch den
+  Staub beißen.
+
+
+  Der Seldowitch-Nebel schwebt im System Thuecheae MT-Q e5-8 — eine Wolke aus Gas und Sternentrümmern,
+  die die Grenze zwischen erkundetem Raum und genehmigungspflichtigen Sektoren von Praei markiert. Commander
+  LilacLight scannte den Rand dieses Nebels, als die anomale Masse auf den Instrumenten erschien: von
+  der Größe eines Trägers, ohne Transponder, trieb sie auf eine Grenze zu, die sie nicht hätte überqueren
+  dürfen.
+
+
+  Nebel wie Seldowitch sind gewöhnlich. Ungewöhnlich ist, was sich in ihnen verbirgt. Der Prototypenträger
+  war nicht sichtbar, bis LilacLights präziser Scan seine Wärmesignatur vor der Umgebungsstrahlung des
+  Nebels aufzeichnete. Die Natur liefert die Tarnung. Der menschliche Ehrgeiz liefert die Geheimnisse,
+  die es zu verbergen lohnt.'
 ---
 
 <!-- AUTO-GENERATED -->

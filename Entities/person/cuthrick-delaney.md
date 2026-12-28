@@ -9,6 +9,23 @@ related_entities:
 - dr-reuben-hale
 - felicia-winters
 - sol
+bio_de: 'Alter Samt aus einer Blechbüchse. So klang Cuthrick Delaneys Stimme über die verschlüsselte Kommunikation
+  aus der imperialen Botschaft – amüsiert, bedacht, niemals hastig.
+
+
+  Er erschien innerhalb von Stunden nach Jasmina Halseys Zusammenbruch im Krankenhaus von Olympus Village,
+  ganz Haltung und makellosen Manschetten. Er empfahl Tionisla. Er empfahl Dr. Reuben Hale. Er korrigierte
+  Felicia Winters bezüglich der Phasenfehlerzählungen in der Audiotorium-Aufzeichnung und verbeugte sich
+  dann gerade so weit, um kein Anstoß zu erregen. Als Winters ihn mit einem marsianischen Unterausschuss
+  für Luftqualitätsnormen zu bedrohen drohte, antwortete er: „Ein Schicksal, das schlimmer ist als der
+  Tod.“ Während der Verhandlungen von Rainbow’s End vermittelte Delaney die dreigliedrige Aufsichtsvereinbarung,
+  die den Sternenhafen in Betrieb hielt – Föderation, Imperium, Allianz und Universal Cartographics, alle
+  unterzeichneten Dokumente, denen sie nicht trauten.
+
+
+  Delaneys Großvater bewahrte ein mit Eselsohren versehenes Lehrbuch alter Raumfahrerbegriffe in einem
+  richtigen Buch auf. Der Botschafter erbte sowohl das Buch als auch die Geduld, es zu lesen. In einem
+  Zeitalter sofortiger Kommunikation und sofortiger Urteile ist diese Geduld eine Waffe.'
 ---
 
 <!-- AUTO-GENERATED -->

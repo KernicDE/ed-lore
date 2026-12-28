@@ -14,10 +14,20 @@ related_entities:
 bio: A social organisation serving the Imperial elite, the Cemiess Imperial Society coordinated lavish
   supply drives to support Senator Simone Leatrix's celebrated festivities at her Achenar residence in
   late 3304.
-bio_de: Als soziale Organisation im Dienste der imperialen Elite koordinierte die Cemiess Imperial Society
-  gegen Ende des Jahres 3304 aufwendige Versorgungsaktionen, um die berühmten Festlichkeiten von Senatorin
-  Simone Leatrix an ihrem Wohnsitz in Achenar zu unterstützen.
+bio_de: 'Die Cemiess Imperial Society fungierte als logistischer Zweig für den aristokratischen gesellschaftlichen
+  Terminkalender des Imperiums und organisierte den materiellen Bedarf von Veranstaltungen, deren Ausmaß
+  kaum jemand außerhalb der imperialen Hierarchie zu ermessen vermochte. Im Dezember 3304 organisierte
+  die Gesellschaft Lieferungen von Lebensmitteln und geschliffenen Edelsteinen nach Mackenzie Relay in
+  Cemiess, die alle für den Bergsitz von Senatorin Simone Leatrix auf Capitol im Achenar-System bestimmt
+  waren.
 
+
+  Die darauffolgende Woche der Feierlichkeiten stellte den Höhepunkt imperialer Verschwendung dar – eine
+  Feier, die durch organisierte Versorgungsaktionen finanziert wurde und unabhängige Piloten dazu brachte,
+  die ästhetischen Anforderungen der Party einer einzigen Senatorin zu bedienen. Dass die Gesellschaft
+  galaktisch dimensionierte Logistik zu rein gesellschaftlichen Zwecken mobilisieren konnte, veranschaulichte
+  sowohl die Konzentration von Reichtum in den oberen Schichten des Imperiums als auch die Bereitschaft
+  der Pilotengemeinschaft, sich im Gegenzug für bescheidene Belohnungen daran zu beteiligen.'
 ---
 
 

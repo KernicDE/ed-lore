@@ -16,13 +16,23 @@ bio: 'Mars Tribune is a organization active in Elite Dangerous lore from 3301-06
   covering the Alliance Assembly''s agreement to vote on Kincaid''s constitutional changes, the fire destroying
   Supratech''s facility, in...; Weekly summary covering Gibson Kincaid''s re-election as Alliance President,
   the foiled raid on Ram Tah''s Phoenix Base, the FSS targeting The Mars T...'
-bio_de: 'Mars Tribune ist eine Organisation, die im Elite-Dangerous-Lore vom 09.06.3301 bis zum 24.11.3304
-  aktiv war. Häufig in Verbindung gebracht mit Mars, Cordova Group, Federal Security Service. Zu den wichtigsten
-  Aktivitäten zählen: Wöchentliche Zusammenfassung über die Zustimmung der Versammlung der Allianz, über
-  Kincaids Verfassungsänderungen abstimmen zu lassen, den Brand, der die Einrichtung von Supratech zerstörte,
-  in…; Wöchentliche Zusammenfassung über Gibson Kincaids Wiederwahl als Präsident der Allianz, den vereitelten
-  Überfall auf Ram Tahs Phoenix-Basis, die FSS, die The Mars T… ins Visier nahm'
+bio_de: 'Die Mars Tribune ist ein Federal Newsfeed mit Sitz im Sol-System, der dem Cordova Group und dem
+  Milliardär Kingsley Cordova gehört. Die Publikation erwarb sich ihren Ruf durch aggressive Enthüllungen
+  über Persönlichkeiten des öffentlichen Lebens und Prominente, doch im Jahr 3304 geriet sie in einen
+  großen Skandal, als der Federal Security Service sie mit einem Netzwerk von Spionage-Robotern in Verbindung
+  brachte. Die Ermittler entdeckten, dass die persönlichen Verwaltungsroboter mehrerer Ziele der Tribune
+  – darunter der ehemalige Kongressabgeordnete Morgan Unwin, der Schauspieler Tomas Turai und die PR-Beraterin
+  Anya Blackriver – verdeckte Überwachungsprogramme enthielten, die von Achilles Corporation hergestellt
+  worden waren.
 
+
+  Der FSS stellte fest, dass die Roboter Dutzender Personen des öffentlichen Lebens mit verborgenen Überwachungsprogrammen
+  ausgestattet worden waren, die möglicherweise die Quelle mehrerer Exklusivberichte der Tribune waren.
+  Cordova bestritt die Vorwürfe vehement, reichte formelle Beschwerden ein und drohte damit, empfindliche
+  Daten zu verbreiten, die die Roboter gesammelt hatten, falls die Ermittlungen fortgesetzt würden. Der
+  Skandal schädigte die Glaubwürdigkeit der Tribune schwer und warf tiefgreifende Fragen über die Grenzen
+  zwischen investigativem Journalismus, unternehmerischer Überwachung und illegalen Verletzungen der Privatsphäre
+  in der Föderation auf.'
 ---
 
 

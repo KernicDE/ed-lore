@@ -14,10 +14,19 @@ related_entities:
 bio: A religious faction that played a surprising role in the 3302 Rise to Power campaigns, the Border
   Coalition threw its support behind the Social Eleu Progressive Party after an emergency summit at Iren's
   Dock.
-bio_de: 'Eine religiöse Fraktion, die in den Aufstieg-zur-Macht-Kampagnen des Jahres 3302 eine überraschende
-  Rolle spielte: Die Border Coalition stellte sich nach einem Krisengipfel an Iren''s Dock hinter die
-  Social Eleu Progressive Party.'
+bio_de: 'Während der Rise-to-Power-Kampagnen von 3302 erwies sich die Border Coalition als unerwartete
+  politische Kraft, als ihre Führung einstimmig beschloss, die Social Eleu Progressive Party zu unterstützen.
+  Die Unterstützungserklärung folgte auf eine Krisensitzung bei Iren''s Dock und brachte die Koalition
+  in ein Bündnis mit einer vielschichtigen Mischung aus Partnern, darunter GalCop, der Interstellar Communist
+  Union und dem Alliance Elite Diplomatic Corps.
 
+
+  Die Entscheidung verwunderte politische Analysten, da der religiöse Charakter der Border Coalition im
+  Widerspruch zum säkularen, fortschrittlichen Programm ihres gewählten Kandidaten zu stehen schien. Dennoch
+  zeigte der Schritt, wie das Format Rise to Power – das ausdrücklich Fraktionen belohnte, die in der
+  Lage waren, breite Koalitionen zu bilden – ungewöhnliche Bündnisse hervorbringen konnte. Für einige
+  Wochen Mitte 3302 reichte der Einfluss der Border Coalition weit über ihren üblichen Wirkungskreis hinaus,
+  bevor sie so schnell wieder aus den Schlagzeilen verschwand, wie sie aufgetaucht war.'
 ---
 
 

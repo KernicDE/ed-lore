@@ -13,10 +13,21 @@ related_entities:
 - alliance
 bio: One of two factions involved in a brief civil conflict in the Betel system in late 3304, Betel Free
   ultimately accepted the end of hostilities alongside the Silver Creative Network.
-bio_de: Betel Free war eine von zwei Fraktionen, die Ende 3304 in einen kurzen Bürgerkrieg im System Betel
-  verwickelt waren, und akzeptierte schließlich gemeinsam mit dem Silver Creative Network das Ende der
-  Feindseligkeiten.
+bio_de: 'Betel Free trat als eine der wichtigsten Kriegsparteien in dem kurzen, aber intensiven Bürgerkrieg
+  auf, der im August 3304 im System Betel ausbrach. In Opposition zum Silver Creative Network kämpfte
+  die Fraktion um die Kontrolle über die kleine landwirtschaftliche Demokratie und vertrat eine konkurrierende
+  Vision für die Zukunft von Betel, die Unterstützung aus Bevölkerungskreisen fand, die durch die kulturellen
+  und wirtschaftlichen Politikmaßnahmen des Netzwerks verprellt worden waren.
 
+
+  Der Konflikt endete innerhalb von Tagen, wobei die Behörden bestätigten, dass beide Seiten eine Einstellung
+  der Feindseligkeiten akzeptiert hatten. General Hollis von der Sicherheit von Betel äußerte die Hoffnung
+  auf anhaltenden Frieden, obwohl die Schnelligkeit der Konfliktlösung darauf hindeutete, dass keine der
+  Fraktionen einen entscheidenden Vorteil errungen hatte. Die Beteiligung von Betel Free an dem Konflikt
+  verdeutlichte, wie selbst kleine demokratische Systeme innere Spaltungen erleben können, wenn konkurrierende
+  Fraktionen unvereinbare Regierungsmodelle anbieten. Das anschließend zurückhaltende Auftreten der Organisation
+  wies darauf hin, dass sie entweder in die politischen Arrangements der Nachkriegszeit integriert wurde
+  oder so viel Unterstützung verlor, dass sie keine bedeutende Kraft mehr blieb.'
 ---
 
 

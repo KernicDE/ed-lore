@@ -27,9 +27,20 @@ inara_url: https://inara.cz/elite/starsystem/?search=Olelbis
 bio: A Federation corporate industrial system with four million inhabitants, Olelbis briefly hosted an
   elaborate social function at Polyakov Orbital in late 3304.
 reserve: Major
-bio_de: Olelbis ist ein industrielles Unternehmenssystem der Föderation mit vier Millionen Einwohnern.
-  Ende 3304 war im Polyakov Orbital kurzzeitig eine aufwendige gesellschaftliche Veranstaltung zu Gast.
+bio_de: 'Im November 3304 kündigte Olelbis Holdings Pläne für eine aufwendige gesellschaftliche Veranstaltung
+  in der Polyakov Orbital an und verwandelte damit das bescheidene Industriesystem in eine unwahrscheinliche
+  Austragungsstätte für Unternehmensveranstaltungen. Die Veranstaltung erforderte eine erhebliche Rohstoffaktion,
+  um die benötigten Vorräte zu sichern, und zog Piloten in Transportmissionen für eine Veranstaltung,
+  die im Grunde eine High-Society-Party war, die von einem föderalen Rückgewinnungsunternehmen ausgerichtet
+  wurde.
 
+
+  Die Verbindungen des Systems sowohl zur Cordova Group als auch zum Nova Imperium ließen politische Dimensionen
+  hinter der gesellschaftlichen Oberfläche vermuten. Olelbis Holdings'' Fähigkeit, Ressourcen aus dem
+  gesamten System zu mobilisieren, zeigte, wie selbst relativ kleine Unternehmen Einfluss ausüben konnten,
+  wenn sie kritische Infrastruktur kontrollierten. Der erfolgreiche Abschluss der Aktion innerhalb weniger
+  Tage unterstrich die Effizienz von Logistiknetzwerken unter Pilotenführung, selbst wenn sie für Zwecke
+  eingesetzt wurden, die viele unabhängige Kommandanten als leichtfertig betrachtet hätten.'
 ---
 
 <!-- AUTO-GENERATED -->

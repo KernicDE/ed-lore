@@ -16,12 +16,21 @@ bio: 'Imperial Slavers Association is a organization active in Elite Dangerous l
   Zemina Torval defeated Aisling Duval in their slavery wager, with the Imperial Slavers Association acquiring
   2,387,567 unregulated slaves c...; The ''Great Slaver Showdown'' between Zemina Torval and Aisling Duval
   concluded with Torval''s victory.'
-bio_de: 'Die Imperial Slavers Association ist eine in der Hintergrundgeschichte von Elite Dangerous vom
-  01.03.3301 bis zum 13.06.3301 aktive Organisation. Häufig wird sie mit Lagerkvist Gateway, Synteini,
-  in Verbindung gebracht. Zu den wichtigsten Ereignissen gehören: Senatorin Zemina Torval besiegte Aisling
-  Duval in ihrer Sklavenwette, wobei die Imperial Slavers Association 2.387.567 unregulierte Sklaven erwarb
-  …; Der „Great Slaver Showdown“ zwischen Zemina Torval und Aisling Duval endete mit Torvals Sieg.'
+bio_de: 'Die Imperial Slavers Association ist die offizielle Gilde, die die Praxis der imperialen Sklaverei
+  regelt, einer genehmigten Form der Leibeigenschaft, die innerhalb der Grenzen des Imperiums zulässig
+  ist. Die ISA handelt unter der Autorität des Senats und bescheinigt die Ausbildung und den Verkauf imperialer
+  Sklaven, wobei sie sicherstellt, dass die Praxis dem imperialen Recht und der Tradition entspricht.
 
+
+  Im Juni 3301 verurteilte die ISA den Massenverkauf imperialer Sklaven an Schwarzmärkte der Kumo Crew
+  am Rande des imperialen Raums und gab eine Erklärung ab, in der es hieß: „Der Verkauf imperialer Sklaven
+  außerhalb der Grenzen des imperialen Raums ist auf Befehl des Senats strengstens untersagt.“ Die Gilde
+  warnte, dass jedes Mitglied, das bei einer solchen Tätigkeit ertappt würde, aus der Gilde ausgeschlossen
+  und den Behörden gemeldet werde. Der Vorfall legte die Spannungen zwischen der Regulierungsrolle der
+  ISA und der Realität der Durchsetzung an der Grenze offen, wo die imperialen Sicherheitsdienste manchmal
+  ein Auge beim illegalen Sklavenhandel zudrückten. Die öffentliche Haltung der ISA bekräftigte die formelle
+  Position des Imperiums, dass die imperiale Sklaverei eine regulierte Institution sei, die sich von der
+  unregulierten, von kriminellen Organisationen praktizierten Rechtsinhaberschaft unterscheidet.'
 ---
 
 

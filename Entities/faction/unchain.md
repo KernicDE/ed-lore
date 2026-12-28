@@ -16,13 +16,20 @@ bio: 'Unchain is a organization active in Elite Dangerous lore from 3304-06-14 t
   Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori Jameson''s denunciation
   of the Le...; Weekly summary covering the disappearance of Riri McAllister''s medical transport, Jarl
   Toredo''s resignation from Unchain, further FIA arrests of Fa...'
-bio_de: 'Unchain ist eine Organisation, die in der Spielwelt von Elite Dangerous vom 14. Juni 3304 bis
-  zum 20. Juli 3305 aktiv war. Sie steht häufig in Verbindung mit Eotienses und Universal Liberty. Zu
-  den wichtigsten Aktivitäten gehören: eine wöchentliche Zusammenfassung über die Fusion von Aisling Duvals
-  Kampagne gegen die Sklaverei mit Universal Liberty zur Gründung von Unchain sowie Lori Jamesons Verurteilung
-  der Le...; eine wöchentliche Zusammenfassung über das Verschwinden des medizinischen Transports von
-  Riri McAllister, Jarl Toredos Rücktritt aus Unchain und weitere Verhaftungen von Fa... durch die FIA.'
+bio_de: 'Unchain ist eine gemeinnützige Organisation zur Bekämpfung der Sklaverei, die von Prinzessin
+  Aisling Duval gegründet und unterstützt wird und sich der Ersetzung der imperialen Sklaverei durch Sozialfürsorge-
+  und Beschäftigungsprogramme widmet. Mitte 3304 ging Aisling Duvals Antisklaverei-Kampagne mit Universal
+  Liberty zusammen, um Unchain zu gründen, und machte die Organisation damit zu einer bedeutenden Kraft
+  für die Abschaffung der Sklaverei im Imperium.
 
+
+  Im Juli 3305 kaufte Unchain die Verträge von 4.000 imperialen Sklaven, die von der Aktivistengruppe
+  Autonomy auf Eotienses A 3 gewaltsam freigelassen worden waren, und stellte sie ein, um einen neuen
+  Hauptsitz zu bauen, während sie ihre Schulden abzahlten. Prinzessin Aisling erkannte die Ironie an,
+  dass eine Antisklaverei-Organisation vertragsgebundene Arbeiter einstellt, und beschrieb dies als praktische
+  Lösung für ein Problem, das das Imperium selbst verursacht hatte. Unchains Arbeit verdeutlicht sowohl
+  die Schwachstellen der imperialen Sklaverei als auch die komplexen politischen Dynamiken rund um die
+  Abschaffung im Imperium.'
 ---
 
 

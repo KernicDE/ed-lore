@@ -13,10 +13,20 @@ related_entities:
 - alliance
 bio: A player-driven faction active during the Lave conflict of 3301, Cosmic State allied with Adle's
   Armada in Operation Tomahawk to combat the CODE pirate collective.
-bio_de: Cosmic State war eine von Spielern getriebene Fraktion, die während des Lave-Konflikts von 3301
-  aktiv war. Sie verbündete sich mit Adle's Armada in der Operation Tomahawk, um das Piratenkollektiv
-  CODE zu bekämpfen.
+bio_de: 'Während des Konflikts um Lave im Jahr 3301 wurde Cosmic State zu einem der wichtigsten Kriegsparteien,
+  die sich der zunehmend festen Kontrolle des Piratenkollektivs CODE über das historische System entgegenstellten.
+  Statt allein zu kämpfen, schloss Cosmic State ein Bündnis mit Adle''s Armada unter dem Banner der Operation
+  Tomahawk – eine koordinierte Kampagne, die nicht nur Lave befreien, sondern den Angriff möglicherweise
+  auch auf Leesti ausweiten sollte.
 
+
+  Die Kommandanten Silk und Kudach waren die Feldführer der Operation und leiteten die gemeinsamen Streitkräfte
+  gegen CODEs fest verwurzelte Positionen. Die Partnerschaft mit Emperor''s Grace und Hammer Arms verschaffte
+  Cosmic State Zugang zu zusätzlichen Ressourcen und diplomatischer Legitimität und verwandelte einen
+  anfänglich lokalen Territorialstreit in eine breitere Koalitionsbemühung. Obwohl der letztliche Ausgang
+  des Krieges um Lave umstritten blieb, demonstrierte die Fähigkeit von Cosmic State, bündnisübergreifende
+  Allianzen aufzubauen, die zunehmend komplexe politische Landschaft, die von Spielern getragene Organisationen
+  in den frühen 3300er Jahren schufen.'
 ---
 
 

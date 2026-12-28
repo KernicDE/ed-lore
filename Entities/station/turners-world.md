@@ -18,14 +18,20 @@ bio: 'Turner''s World is a system in Elite Dangerous, significant from 3304-06-0
   Aisling Duval, Riri McAllister being shot during her trial, the FIA investigation into ...'
 system: Alioth
 station_type: Orbital Station
-bio_de: 'Turner''s World ist ein System in Elite Dangerous und war vom 09.06.3304 bis zum 05.08.3304 von
-  Bedeutung. In Verbindung mit der League of Reparation, dem Imperial Internal Security Service und der
-  Allianz. Zu den bemerkenswerten Ereignissen gehören: wöchentliche Zusammenfassung über den Mord an Chief
-  Inspector Kay Kilbride durch die League of Reparation, Reaktionen auf die Verlobung von Aisling Duval
-  und Jordan Rochester …; wöchentliche Zusammenfassung über den vereitelten Attentatsversuch auf Aisling
-  Duval, über Riri McAllister, die während ihres Prozesses angeschossen wurde, sowie über die Untersuchung
-  der FIA zu …'
+bio_de: 'Turner''s World ist ein Planet im System Alioth, einem der politisch bedeutsamsten Systeme der
+  Allianz. Im Juni 3304 war die Garden City Gallery des Planeten der Schauplatz eines hochkarätigen Kunstraubs,
+  bei dem ein wertvolles digitales Gemälde mit dem Titel *Youscape* aus einem mit Plasmagittern und Thermosensoren
+  geschützten Tresor aus Titan gestohlen wurde. Der Dieb hinterließ an seiner Stelle ein gesprühtes Motiv
+  einer zwinkernden Katze und versetzte die Sicherheitsexperten damit in Verwirrung.
 
+
+  Später in diesem Monat wurde Turner''s World zum Zündpunkt im Konflikt mit der League of Reparation,
+  als Chefinspektor Kay Kilbride von Alliance Interpol dort zusammen mit vier Kollegen ermordet wurde.
+  Kilbride war durch falsche Informationen in eine stillgelegte Gießerei in New Rossyth gelockt worden,
+  wo der gesamte Komplex explodierte – eine gezielte Vergeltungstat der Terrororganisation für ihre jüngsten
+  Erfolge gegen sie. Die Verbindung des Planeten mit sowohl raffinierten kriminellen Aktivitäten als auch
+  dem tödlichsten Anschlag der League of Reparation machte ihn zu einem Symbol der zunehmenden Instabilität
+  dieser Zeit.'
 ---
 
 <!-- AUTO-GENERATED -->

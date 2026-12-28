@@ -9,6 +9,22 @@ related_entities:
 - jacky-hew
 - cuthrick-delaney
 - hermine-delarue
+bio_de: 'Doktor Gery erschien am Rainbow’s End im prekärsten Moment der Expedition. Medizinische Qualifikationen,
+  gewiss. Doch die Fragen, die er stellte, waren nicht klinischer Natur.
+
+
+  Er untersuchte die Rückstände der Naniten-Verbindung, die vom verlassenen Prototypen-Flottenträger geborgen
+  worden waren. Er studierte die seltsamen Filamente, die die Körper der Besatzung teilweise zersetzt
+  hatten. Und er hörte zu – wirklich hin –, als Jasmina Halsey beschrieb, was die Caretaker ihr im Witch-Space
+  gezeigt hatten. Gerys Einschätzung war schonungslos: Die betreffende Technologie funktionierte nach
+  Prinzipien, die die moderne Medizinwissenschaft nicht modellieren, geschweige denn behandeln konnte.
+  Er empfahl Quarantäneprotokolle, die strenger waren als alles, was die DSS geplant hatte. Dann half
+  er, sie umzusetzen, und arbeitete gemeinsam mit Alessia Verdi und Jacky Hew in einem provisorischen
+  Labor, das in keiner Weise dafür geschaffen war, Material von einer solchen Gefährlichkeit zu verarbeiten.
+
+
+  Ob Gery von Deep Space Surveys eingesetzt, von Ermitages Netzwerk angeworben wurde oder einfach auftauchte,
+  weil jemand gebraucht wurde – die Aufzeichnungen schweigen dazu. Manche Spezialisten bevorzugen es so.'
 ---
 
 <!-- AUTO-GENERATED -->

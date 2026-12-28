@@ -41,13 +41,18 @@ materials:
   Tin: 1.15
   Yttrium: 1.15
   Mercury: 0.84
-bio_de: 'Maia A 3 a ist ein System in Elite Dangerous, das vom 15.04.3302 bis zum 09.09.3303 eine besondere
-  Bedeutung hatte. Es steht in Verbindung mit dem Palin Institute und der Föderation. Zu den bemerkenswerten
-  Ereignissen gehören: Professor Ishmael Palin kündigt seinen Rücktritt vom Palin Institute an und beruft
-  sich dabei auf „dunkle Kräfte“, die sich seinen Idealen entgegenstellen. Dr. Arcanonn von der Canonn
-  Interstellar Research Group bekundet seine Solidarität mit Professor Ishmael Palins Entscheidung, vom
-  Palin Institute zurückzutreten.'
+bio_de: 'Maia A 3 a ist ein Planet im Maia-System, der nach der Pensionierung von Professor Ishmael Palin
+  im April 3302 vom Palin-Institut zum Standort seines persönlichen Forschungszentrums wurde. Unter Berufung
+  auf „dunkle Kräfte“, die sich seinen Idealen entgegenstellten, übertrug Palin die Leitung an Professor
+  Cora Shaw und zog nach Maia A 3 a, um seine Forschung an Unknown Artefacts und Meta-Legierungen unauffälliger
+  fortzusetzen.
 
+
+  Das Forschungszentrum des Planeten wurde zu einem Ziel für Piloten mit Interesse an der Xenologie, obwohl
+  die Föderation Maia A 3 a später blockierte und den Zugang zu Palins Arbeiten einschränkte. Die Blockade
+  wurde schließlich im September 3303 aufgehoben. Maia A 3 a steht für das Spannungsverhältnis zwischen
+  unabhängiger wissenschaftlicher Forschung und staatlicher Kontrolle der xenologischen Forschung sowie
+  für die persönlichen Opfer, die Forscher auf der Suche nach dem Verständnis der Thargoiden brachten.'
 ---
 
 

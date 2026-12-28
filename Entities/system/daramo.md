@@ -28,10 +28,20 @@ bio: An independent agricultural cooperative system with over two billion inhabi
   battlefield in June 3302 when Imperial and pirate forces simultaneously attempted to seize it from Federation-aligned
   controllers.
 reserve: Common
-bio_de: Daramo, ein unabhängiges landwirtschaftliches Genossenschaftssystem mit mehr als zwei Milliarden
-  Einwohnern, wurde im Juni 3302 zum Schlachtfeld, als imperiale Kräfte und Piraten gleichzeitig versuchten,
-  es den föderationsnahen Kontrolleuren zu entreißen.
+bio_de: 'Im Juni 3302 brach im Daramo-System ein Dreikampf aus, in dem die Föderation gegen das Imperium
+  und Pirate King Archon Delaines Kumo Crew antrat. Admiral Yorke von der Föderationsmarine gab einen
+  Notruf an alle der Föderation verbundenen Piloten heraus, in dem er erklärte, Daramo habe beträchtlichen
+  strategischen Wert und werde nicht aufgegeben. Captain Danvers von der Imperialen Marine reagierte mit
+  gleichem Eifer und behauptete, das imperiale Recht würde die Bürger des Systems vor föderaler Misswirtschaft
+  schützen.
 
+
+  Nach drei Tagen intensiver Kämpfe bestätigten die Independents of Daramo den föderalen Sieg. Admiral
+  Yorkes Erklärung nach der Schlacht erwies sich als fast ebenso denkwürdig wie das Gefecht selbst: Er
+  verspottete die Ursprünge des Imperiums als „nichts weiter als eine Schar ahnungsloser Kolonisten auf
+  Achenar 6d“, während die Föderation über tausend Systeme kontrollierte. Die Bemerkung löste diplomatische
+  Nachwirkungen aus, die länger anhielten als die Schlacht, und verdeutlichte, wie selbst kleinere Gebietsstreitigkeiten
+  jahrhundertealte Animositäten zwischen Supermächten neu entfachen konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

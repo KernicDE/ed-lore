@@ -9,6 +9,24 @@ related_entities:
 - alessia-verdi
 - cuthrick-delaney
 - hermine-delarue
+bio_de: 'Errichtet während der Expedition Distant Worlds 3 in der Region Mare Somnia, tausend Lichtjahre
+  unterhalb der galaktischen Ebene. Errichtet, um experimentelle Inhibitortechnologie unterzubringen,
+  die aus Guardian- und Quirium-Forschung abgeleitet wurde. Im Geheimen gebaut, bis Geheimhaltung nicht
+  mehr aufrechtzuerhalten war.
+
+
+  Rainbow''s End wurde entwickelt, um Anomalien im Hexenraum zu untersuchen – und sie einzudämmen, falls
+  sich dies als möglich erwies. Die Existenz der Station sickerte während der letzten Phasen der Expedition
+  durch und löste eine dreigliedrige Krise aus: Föderation, Imperium und Allianz versuchten jeweils, sie
+  zu beanspruchen oder zu demontieren. Alessia Verdis Erpresserarchiv verhinderte dies. Botschafter Cuthrick
+  Delaney vermittelte eine Aufsichtsregelung. Deep Space Surveys behielt die Verantwortung für die Instandhaltung.
+  Die Station blieb betriebsbereit.
+
+
+  Es ist ein Ort, an dem Wissenschaft und Diplomatie unter Bedingungen aufeinandertreffen, für die keine
+  der beiden Disziplinen konzipiert wurde. Die Inhibitoren summen. Die Anomalien bestehen fort. Und irgendwo
+  in der Dunkelheit wartet etwas, das sich selbst einen Verwalter nennt, weiterhin auf eine Antwort, deren
+  Formulierung die Menschheit noch lernt.'
 ---
 
 <!-- AUTO-GENERATED -->

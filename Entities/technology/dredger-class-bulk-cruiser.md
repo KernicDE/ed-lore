@@ -9,12 +9,20 @@ bio: 'Dredger-class bulk cruiser is a technology in Elite Dangerous, mentioned f
   Used by Wallglass Investigations Agency, Francesca Wolfe, Pilots Federation. Key developments: Francesca
   Wolfe details the discovery of the Hesperus alongside the Scriveners Clan dredger in the Perseus Dark
   Region.; Pilots report new contact from ''Salvation'' near the Hesperus and Adamastor.'
-bio_de: 'Dredger-class bulk cruiser ist eine Technologie in Elite Dangerous, die vom 12.04.3307 bis zum
-  15.07.3307 erwähnt wird. Verwendet von Wallglass Investigations Agency, Francesca Wolfe, Pilotenföderation.
-  Wichtige Entwicklungen: Francesca Wolfe beschreibt die Entdeckung der Hesperus zusammen mit dem Dredger
-  des Scriveners Clan in der Perseus Dark Region.; Piloten melden neuen Kontakt mit „Salvation“ in der
-  Nähe der Hesperus und Adamastor.'
+bio_de: 'Der Bulk Cruiser der Dredger-Klasse ist ein Typ umgebauter Megaschiffe, der von nomadischen Clans
+  genutzt wird, die den tiefen Raum durchstreifen, Plündergut sammeln und gelegentlich Raubzüge durchführen.
+  Ursprünglich dazu konzipiert, natürliche und künstlich hergestellte Mineralien in Rohstoffe für Reisen
+  durch den tiefen Raum umzuwandeln, wurde das Design durch Verbesserungen an Hyperantrieben und Treibstoffabsaugsystemen
+  überflüssig. Einige wurden jedoch von nomadischen Stämmen übernommen und als Generationenschiffe in
+  Betrieb gehalten.
 
+
+  Jeder Dredger beherbergt Zehntausende von Menschen, deren Kulturen sich über Jahrzehnte oder Jahrhunderte
+  entwickelt haben. Die Clans handeln als Plünderer, durchqueren Systeme, um Ressourcen zu stehlen, wobei
+  manche aggressivere Methoden wie Überfälle auf ungeschützte Außenposten anwenden. Zu den bekannten Clans
+  gehören die Phagos, deren furchterregender Ruf Kinderalpträume inspirierte, und der Scriveners Clan,
+  der 3307 zusammen mit dem verlorenen Schiff Hesperus entdeckt wurde. Der Blue Viper Club nutzte später
+  einen modernisierten Dredger-Hyperantrieb, um einen Putschversuch gegen Archon Delaine zu unterstützen.'
 ---
 
 

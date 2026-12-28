@@ -9,6 +9,22 @@ related_entities:
 - jacky-hew
 - jasmina-halsey
 - nadya-holdstock
+bio_de: 'Eine Grenze. Nicht mehr.
+
+
+  Die Praei-two-Ebene markiert den Rand des durch Genehmigungen gesperrten Raums — eine mathematische
+  Fläche, jenseits derer zivile Navigationssysteme sich weigern, Kurse zu berechnen. Commander LilacLight
+  entdeckte den verlassenen Prototypen, der auf diese Grenze zutrieb: „faule Vektoren, keine Energie,
+  kein Transponder“. Die DW3-Expedition war nicht berechtigt, sie zu überschreiten. Sie beobachteten von
+  der legalen Seite aus, scannten passiv und schickten Enterungstrupps zu einer Hülle, die in einem Gebiet,
+  das leer sein sollte, nicht existieren dürfte.
+
+
+  Grenzen existieren aus Gründen. Manchmal sind die Gründe politischer Natur. Manchmal sind sie älter
+  als die Politik. Die Praei-two-Ebene ist der Ort, an dem die bekannte Galaxie endet und etwas anderes
+  beginnt. Was dieses Etwas ist, hat die DW3-Expedition nur erahnt — durch Bullaugen, durch Scanneranzeigen,
+  durch die Nanitenrückstände, die eine Besatzung vernichteten und keine Überlebenden zurückließen, die
+  erklären konnten, warum.'
 ---
 
 <!-- AUTO-GENERATED -->

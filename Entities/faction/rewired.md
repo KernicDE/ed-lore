@@ -13,10 +13,18 @@ related_entities:
 - alliance-interpol
 bio: An independent news feed known for prolific output and guerrilla-style journalism, Rewired has broken
   major stories across the galaxy despite criticism over its rapid-fire publishing pace.
-bio_de: Ein unabhängiger Nachrichtendienst, der für seine überaus produktive Berichterstattung und Guerilla-Journalismus
-  bekannt ist, hat Rewired trotz Kritik an seinem rasanten Veröffentlichungstempo bedeutende Enthüllungen
-  in der gesamten Galaxis veröffentlicht.
+bio_de: 'Rewired ist ein unabhängiger Nachrichtenkanal, der galaxisweit für sein außergewöhnliches Veröffentlichungsvolumen
+  bekannt ist und manchmal an einem einzigen Tag Hunderte von Beiträgen veröffentlicht. Während Kritiker
+  dem Nachrichtenstrom vorwerfen, dass er Geschwindigkeit über Genauigkeit stellt, hat ihm seine Guerilla-artige
+  Vorgehensweise ermöglicht, schneller als größere, etabliertere Konkurrenten zu reagieren und mehrere
+  bedeutende Meldungen als Erster zu bringen.
 
+
+  Mitte 3302 berichtete Rewired als Erstes darüber, dass die Ingenieure Broo Tarquin und Didi Vatermann
+  ihre Materialanforderungen für Schiffsmodifikationen erheblich gesenkt hatten, eine Entwicklung, die
+  ingenieurtechnische Dienstleistungen für unabhängige Piloten weitaus zugänglicher machte. Die Berichterstattung
+  des Kanals über die Krise im Socho-System und deren Verbindungen zu Operationen von Aegis Core demonstrierte
+  zudem seine Fähigkeit, über sensible militärisch-industrielle Themen zu berichten.'
 ---
 
 

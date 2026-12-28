@@ -27,11 +27,18 @@ bio: 'Persephone is a system in Elite Dangerous, significant from 3301-05-11 to 
   include: Senator Denton Patreus officially declared war on Quivira, with thousands of Imperial vessels
   attacking non-Imperial ships.; Senator Denton Patreus declared war on Quivira, sending thousands of
   Imperial vessels to attack non-Imperial ships.'
-bio_de: 'Persephone ist ein System in Elite Dangerous und von Bedeutung vom 3301-05-11 bis 3302-03-29.
-  Bemerkenswerte Ereignisse sind unter anderem: Senator Denton Patreus erklärt offiziell den Krieg an
-  Quivira, und Tausende imperiale Schiffe greifen nichtimperiale Schiffe an. Senator Denton Patreus erklärt
-  Quivira den Krieg und entsendet Tausende imperiale Schiffe, um nichtimperiale Schiffe anzugreifen.'
+bio_de: 'Während der Quivira-Krise von 3301 wurde das imperiale System Persephone zu einem Zufluchtsort
+  für Zivilisten, die vor Senator Denton Patreus’ Krieg zur Durchsetzung von Schulden flohen. Während
+  Millionen Einwohner von Quivira mit Hilfe unabhängiger Kommandanten nach Summerland evakuiert wurden,
+  nahm Persephone auch vertriebene Bevölkerungsgruppen auf, die Schutz vor dem imperialen Angriff auf
+  ihr Heimatsystem suchten.
 
+
+  Das System erlangte politische Bedeutung, als Prinzessin Arissa Lavigny-Duval dort eine humanitäre Präsenz
+  etablierte und Mitarbeiter von Lambardelli''s Legacy einsetzte, um Flüchtlinge zu unterstützen. Damit
+  lag Persephone an der Schnittstelle konkurrierenden imperialen Mitgefühls – Arissas organisierte Hilfsbemühungen
+  gegenüber Aisling Duvals paralleler Kampagne in Summerland –, da beide Prinzessinnen die Krise nutzten,
+  um politische Unterstützung unter den vertriebenen Bevölkerungsgruppen aufzubauen.'
 ---
 
 

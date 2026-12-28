@@ -29,13 +29,20 @@ bio: '78 Ursae Majoris is a system in Elite Dangerous, significant from 3301-03-
   people, erupted into civil war hours after news broke that it planned to secede from the Fe...; President
   Jasmina Halsey announced a tour of Federal frontier systems to build stronger links between Sol and
   distant colonies.'
-bio_de: '78 Ursae Majoris ist ein System in Elite Dangerous, das von 3301-03-17 bis 3301-05-31 von Bedeutung
-  war. Es steht in Verbindung mit den Alioth Independents. Bemerkenswerte Ereignisse sind: Das System
-  78 Ursae Majoris, Heimat von über 10 Milliarden Menschen, stürzte in einen Bürgerkrieg, nur Stunden
-  nachdem die Nachricht bekannt geworden war, dass es die Abspaltung von der Fe... plante; Präsidentin
-  Jasmina Halsey kündigte eine Tour durch Grenzsysteme der Föderation an, um die Verbindungen zwischen
-  Sol und fernen Kolonien zu stärken.'
+bio_de: '78 Ursae Majoris ist ein dicht besiedeltes Föderationssystem, das im März 3301 in einen Bürgerkrieg
+  ausbrach, als Rebellen ihre Absicht erklärten, sich von der Föderation loszusagen. Der Konflikt, der
+  über 10 Milliarden Einwohner betraf, begann nur wenige Stunden, nachdem die Nachricht von der geplanten
+  Abspaltung bekannt geworden war, und zeigte, wie schnell politische Unruhen in offene Kampfhandlungen
+  eskalieren konnten.
 
+
+  Der örtliche Farmer Gryph Jones kritisierte sowohl die Revolutionäre als auch die Regierung der Föderation
+  und argumentierte, dass die Konzentration der Föderation auf ferne Konflikte wie Lugh und die Onionhead-Krise
+  dazu geführt habe, dass Grenzsysteme vernachlässigt wurden. Der Bürgerkrieg im System verdeutlichte
+  das Spannungsverhältnis zwischen der Zentralisierung der Föderation und der lokalen Autonomie sowie
+  die Frage, wie die militärischen Verpflichtungen der Supermacht andernorts Instabilität näher an der
+  Heimat schaffen konnten. 78 Ursae Majoris wurde schließlich stabilisiert, doch die zugrunde liegenden
+  Missstände, die den Aufstand ausgelöst hatten, schwelten weiterhin in anderen Grenzsystemen.'
 ---
 
 

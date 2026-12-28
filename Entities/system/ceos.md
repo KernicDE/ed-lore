@@ -27,10 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Ceos
 bio: A Federation high-tech and terraforming colony on the fringes of inhabited space, Ceos became a focal
   point for Sirius Corporation expansion and meta-alloy research in the early 3300s.
 reserve: Pristine
-bio_de: Als Hochtechnologie- und Terraforming-Kolonie der Föderation am Rand des besiedelten Raums wurde
-  Ceos in den frühen 3300er-Jahren zu einem Schwerpunkt der Expansion der Sirius Corporation und der Erforschung
-  von Meta-Legierungen.
+bio_de: 'Am Rande des föderalen Weltraums, mehr als dreihundert Lichtjahre von Sol entfernt, verkörperte
+  Ceos die Art von Grenzkolonie, die Sirius Corporation für ihre Expansion anvisierte. Ende 3301 kündigte
+  der Unternehmensriese Pläne an, in Ceos und im benachbarten Sothis neue Sternenhäfen, Siedlungen und
+  Megaschiffe zu errichten und damit eine bescheidene High-Tech-Demokratie in einen Knotenpunkt unternehmerischer
+  Entwicklung zu verwandeln.
 
+
+  Die Bedeutung des Systems vertiefte sich im März 3304, als technisches Personal auf New Dawn Station
+  einen Durchbruch verkündete: Metall-Materialien konnten nun mit doppelter Effizienz eingesetzt werden,
+  um Interferenzen unbekannten Ursprungs im Zusammenhang mit Artefakten zu bekämpfen. Diese Entdeckung
+  hatte unmittelbare praktische Auswirkungen für Stationen, die durch die technologische Seuche lahmgelegt
+  worden waren, und festigte Ceos’ Ruf als Zentrum der Xenomaterialforschung im Einflussbereich der Sirius
+  Corporation.'
 ---
 
 <!-- AUTO-GENERATED -->

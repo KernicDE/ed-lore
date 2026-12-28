@@ -26,10 +26,19 @@ edsm_url: https://www.edsm.net/en/system/id/5464/name/Ackwada
 inara_url: https://inara.cz/elite/starsystem/?search=Ackwada
 bio: An Imperial extraction system with ninety million inhabitants, Ackwada was placed under martial law
   in September 3306 after the Empire suspected the Duduseklis Empire League of NMLA recruitment activities.
-bio_de: Ackwada, ein imperiales Abbausystem mit neunzig Millionen Einwohnern, wurde im September 3306
-  unter Kriegsrecht gestellt, nachdem das Imperium die Duduseklis Empire League des Rekrutierens von Mitgliedern
-  für die NMLA verdächtigte.
+bio_de: 'Im September 3306 wurde über Ackwada ebenso wie über drei weitere Systeme — Beatis, Chana und
+  Nahuatl — das Kriegsrecht verhängt, während der Imperial Internal Security Service einen koordinierten
+  Gegenschlag gegen mutmaßliche NMLA-Sympathisanten unternahm. Die Duduseklis Empire League, die jahrelang
+  offen in Ackwada tätig gewesen war, wurde plötzlich zum Ziel von Massenverhaftungen und Vermögensbeschlagnahmungen,
+  als das Imperium terroristische Rekrutierungsnetzwerke an der Wurzel durchtrennen wollte.
 
+
+  Die Geschwindigkeit und der Umfang der Operation spiegelten sowohl die Ernsthaftigkeit der NMLA-Bedrohung
+  als auch die Bereitschaft des Imperiums wider, die normale Regierungsführung auszusetzen, wenn es um
+  Sicherheit ging. Für Ackwadas neunzig Millionen Einwohner vollzog sich der Übergang von korporativer
+  Stabilität zur Militärbesatzung mit minimalem Vorwarnzeit. Die Erfahrungen des Systems zeigten, wie
+  selbst gut etablierte Imperiumsgebiete zu Notstandsgebieten werden konnten, wenn die herrschende Macht
+  existenzielle Bedrohungen ihrer Autorität feststellte.'
 ---
 
 

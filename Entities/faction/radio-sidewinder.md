@@ -13,10 +13,20 @@ related_entities:
 - alioth
 bio: An independent media organisation active between 3301 and 3302, Radio Sidewinder maintained close
   ties to the Fuel Rats and covered exploration events including expeditions to Sagittarius A*.
-bio_de: Radio Sidewinder war eine unabhängige Medienorganisation, die zwischen 3301 und 3302 aktiv war.
-  Sie pflegte enge Beziehungen zu den Fuel Rats und berichtete über Explorationsereignisse, darunter Expeditionen
-  nach Sagittarius A*.
+bio_de: 'Radio Sidewinder erschuf sich im galaktischen Medienlandschaft durch die Konzentration auf Geschichten,
+  die die großen Netzwerke ignorierten, eine einzigartige Nische: Rettungsaktionen, Meilensteine der Erkundung
+  und den alltäglichen Heldenmut unabhängiger Piloten. Zwischen 3301 und 3302 gewann die Organisation
+  durch ihre Verbindung zu den Fuel Rats eine treue Anhängerschaft, indem sie Berichte über Piloten sendete,
+  die in den Tiefen des Weltraums vor dem Treibstoffmangel gerettet worden waren.
 
+
+  Die Berichterstattung der Station erstreckte sich über Rettungsoperationen hinaus auf bedeutende Erkundungsereignisse,
+  darunter Expeditionen zu Sagittarius A*, dem supermassereichen Schwarzen Loch im Zentrum der Galaxie.
+  Ihre Verbindungen zur Allianz, zur Interstellar Press und nach Alioth deuteten darauf hin, dass sich
+  die unabhängige Stimme von Radio Sidewinder selbst innerhalb des etablierten Medienökosystems Respekt
+  verdient hatte. Obwohl es nie so groß wurde wie Vox Galactica oder die Federal Times, zeigte Radio Sidewinder,
+  dass es ein Publikum für Journalismus gab, der die Leistungen von Piloten statt die Politik der Supermächte
+  zelebrierte.'
 ---
 
 

@@ -28,11 +28,19 @@ bio: 'Summerland is a system in Elite Dangerous, significant from 3301-05-11 to 
   include: Emperor Arissa Lavigny-Duval is rescued after being secretly imprisoned by Darkwater Inc for
   nearly a year.; The Empire declares Darkwater Inc a hostile military target for abducting Emperor Arissa.'
 reserve: Common
-bio_de: 'Summerland ist ein System in Elite Dangerous, das vom 3301-05-11 bis zum 3308-02-24 von Bedeutung
-  war. Zu den bemerkenswerten Ereignissen gehören: Kaiserin Arissa Lavigny-Duval wird gerettet, nachdem
-  sie fast ein Jahr lang heimlich von Darkwater Inc gefangen gehalten wurde. Das Imperium erklärt Darkwater
-  Inc aufgrund der Entführung von Kaiserin Arissa zu einem feindlichen militärischen Ziel.'
+bio_de: 'Summerland ist ein imperiales System, das im Februar 3308 zum Schauplatz der entscheidenden Schlacht
+  von Summerland wurde, die die Terrorbedrohung durch die NMLA beendete. Die private Militärfirma Darkwater
+  Inc, die NMLA-Terroristen ausgebildet und Kaiserin Arissa Lavigny-Duval auf Befehl der Lords of Restoration
+  fast ein Jahr lang gefangen gehalten hatte, wurde durch das Zusammenwirken imperialer Kräfte und unabhängiger
+  Piloten vernichtet.
 
+
+  Oberst Ronan Brock, der Anführer der Söldner, kam während der Kämpfe ums Leben, als er aus dem Megaschiff
+  Onyx Storm floh und von imperialen Hilfstruppen abgeschossen wurde. Nach der Schlacht setzte das Imperium
+  den Praetorian Vigil als neue kontrollierende Fraktion ein, der direkt der Kaiserin unterstellt ist.
+  Der Sieg markierte das Ende der groß angelegten militärischen Fähigkeiten der NMLA, obwohl die ACT feststellte,
+  dass einzelne neomarlinistische Extremisten weiterhin existieren könnten. Summerland stellt somit das
+  letzte Schlachtfeld der NMLA-Krise und die Wiederherstellung imperialer Autorität dar.'
 ---
 
 <!-- AUTO-GENERATED -->

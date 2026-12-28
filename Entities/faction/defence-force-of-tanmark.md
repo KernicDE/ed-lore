@@ -14,10 +14,22 @@ related_entities:
 bio: The local security force of the Tanmark system, the Defence Force found itself simultaneously involved
   in Onionhead agricultural partnerships and open warfare against the Tanmark Posse criminal gang in early
   3301.
-bio_de: Als lokale Sicherheitsstreitmacht des Systems Tanmark war die Defence Force Anfang 3301 gleichzeitig
-  in landwirtschaftliche Partnerschaften rund um Onionhead und in offene Kämpfe gegen die Verbrecherbande
-  Tanmark Posse verwickelt.
+bio_de: 'Die Defence Force of Tanmark befand sich Anfang 3301 in einer widersprüchlichen Position: Sie
+  arbeitete mit der Farmers Union of Kappa Fornacis zusammen, um die Produktion von Lucan Onionhead zu
+  steigern, während sie gleichzeitig die Tanmark Posse bekämpfte, die kriminelle Organisation, die für
+  einen Großteil des illegalen Anbaus eben dieser Nutzpflanze verantwortlich war. Der Widerspruch machte
+  die verschwommenen Grenzen zwischen staatlich genehmigter Landwirtschaft und illegalen Betäubungsmitteln
+  in einem System deutlich, in dem Onionhead sowohl als traditionelles Arzneimittel als auch als kontrollierte
+  Substanz diente.
 
+
+  Der offene Konflikt brach aus, als die Defence Force gegen versteckte Onionhead-Anlagen auf Luca vorging
+  und auf entschlossenen Widerstand der Tanmark Posse stieß. Die tiefe Einbindung der Bande in die landwirtschaftliche
+  Wirtschaft Tanmarks machte sie zu weit mehr als einer bloßen kriminellen Belästigung; sie stellte eine
+  alternative Machtstruktur mit eigenen Lieferketten, Vertriebsnetzen und politischem Einfluss dar. Die
+  Kampagne der Defence Force veranschaulichte, wie schwierig es war, die Onionhead-Produktion zu unterdrücken,
+  ohne die legitimen Landwirte zu schädigen, die für ihren Lebensunterhalt von derselben Nutzpflanze abhängig
+  waren.'
 ---
 
 

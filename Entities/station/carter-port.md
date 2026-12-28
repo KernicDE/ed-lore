@@ -22,9 +22,18 @@ economy: Tourism
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Eine Orbitstation im Rhea-System, die Anfang 3302 zu den Sternenhäfen gehörte, die durch die technologische
-  Seuche handlungsunfähig gemacht wurden.
+bio_de: 'Carter Port ist eine Orbitstation im Rhea-System, die Anfang 3302 gezwungen war, sämtliche Dienste
+  außer dem Andocken und dem Zugang zur Schiffswerft einzustellen, und damit zu einem der Opfer der technologischen
+  Seuche wurde. Die geheimnisvollen Störungen der Station waren Teil einer weitverbreiteten Krise, die
+  Sternenhäfen im gesamten besiedelten Raum betraf und später dem destabilisierenden Einfluss unbekannter
+  Artefakte zugeschrieben wurde.
 
+
+  Die Schließung der Station trug zur wachsenden Dringlichkeit der Suche nach Lösungen bei, die schließlich
+  in Form von Meta-Legierungen gefunden wurde, die aus Bauernstellen im Plejaden-Sektor gewonnen wurden.
+  Carter Port gehörte zu den Einrichtungen, die durch diese Behandlung wiederhergestellt wurden, und verdeutlichte
+  sowohl die Anfälligkeit der menschlichen Infrastruktur für außerirdische Einflussnahme als auch die
+  Wirksamkeit von Meta-Legierungen als Gegenmaßnahme.'
 ---
 
 <!-- AUTO-GENERATED -->

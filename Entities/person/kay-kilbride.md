@@ -10,13 +10,19 @@ bio: 'Kay Kilbride is a Commander in Elite Dangerous lore, active from 3304-05-1
   Aisling Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori Jameson''s
   denunciation of the Le...; Weekly summary covering Thargoids being repelled from core systems to Bhal,
   three starports restored to full functionality, Aisling Duval''s engagem...'
-bio_de: 'Kay Kilbride ist ein Commander aus der Lore von Elite Dangerous, der von 3304-05-17 bis 3304-07-28
-  aktiv war. Zugehörig zu League of Reparation, Alliance Interpol und INRA. Zu den bemerkenswerten Aktivitäten
-  gehören: ein wöchentlicher Überblick zur Zusammenlegung von Aisling Duvals Anti-Sklaverei-Kampagne mit
-  Universal Liberty zur Gründung von Unchain, Lori Jamesons Verurteilung der Le...; ein wöchentlicher
-  Überblick dazu, dass die Thargoids aus den Kernsystemen bis Bhal zurückgeschlagen wurden, drei Sternenhäfen
-  wieder voll funktionsfähig sind und Aisling Duvals Verlobung ...'
+bio_de: 'Kay Kilbride ist Chief Inspector bei der Alliance Interpol und leitete 3304 die multilaterale
+  Task Force, die die League of Reparation untersuchte. Als der unabhängige Journalist Flint „Firemaker“
+  Lafosse Theorien veröffentlichte, die die League mit seit mehreren Jahren ungelösten Mordfällen in Verbindung
+  brachten, warnte Kilbride öffentlich vor „haltlosen Vermutungen“, die Verwirrung stifteten, während
+  die Ermittler konkreteren Spuren nachgingen.
 
+
+  Kilbrides besonnene Vorgehensweise bei der League-Untersuchung spiegelte den Schwerpunkt der Alliance
+  Interpol auf evidenzbasierter Terrorismusbekämpfung wider, in einer Zeit, in der die League Nachkommen
+  von INRA-Mitgliedern in allen drei Supermächten zum Ziel machte. Ihre Führung der gemeinsamen Task Force
+  – einschließlich der Zusammenarbeit mit imperialen und föderalen Behörden – zeigte, dass die Strafverfolgung
+  selbst inmitten der Rivalität der Supermächte gegen Bedrohungen koordiniert vorgehen konnte, die politische
+  Grenzen überschritten.'
 ---
 
 

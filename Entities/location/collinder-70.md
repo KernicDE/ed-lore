@@ -9,6 +9,19 @@ related_entities:
 - cal
 - pilots-federation
 - orion
+bio_de: 'Collinder 70 grenzt an die Orion-Region – einen Sektor, der während der Distant-Worlds-3-Expedition
+  von John Ermitage überwacht werden sollte. Die Pilotenföderation bat Deep Space Surveys, dort verschwundene
+  Schiffe zu untersuchen. Cal bezeichnete die Region als „the Umbra Sagittarii“, den Schatten des Schützen,
+  ein Gebiet, das Entdecker einst für verflucht hielten.
+
+
+  Was Collinder 70 bedeutsam macht, ist nicht, was bekannt ist, sondern was vermutet wird. Der verschwundene
+  Kreuzer von Universal Cartographics. Die gescheiterte Expedi­tion der Allianz unter der Führung von
+  Hieronymus Halsey. Die Häufigkeit, mit der Schiffe spurlos verschwinden. Ermitage wählte Orion teilweise
+  deshalb als Ziel von DW3, weil es der Flotte ermöglichte, diesen benachbarten Sektor weiterhin „mit
+  wachsamen Augen“ zu überwachen. Ob diese Wachsamkeit etwas anderes als weitere Fragen zutage förderte,
+  geht aus den Expeditionsaufzeichnungen nicht hervor. Manche Überwachung liefert Informationen. Manche
+  liefert nur tiefere Unruhe.'
 ---
 
 <!-- AUTO-GENERATED -->

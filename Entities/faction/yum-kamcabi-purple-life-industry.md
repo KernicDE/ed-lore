@@ -13,9 +13,17 @@ related_entities:
 - jotunheim
 bio: A corporate entity based in the Yum Kamcabi system, Yum Kamcabi Purple Life Industry provided crucial
   financial backing for humanitarian construction efforts during the 3300s.
-bio_de: Yum Kamcabi Purple Life Industry ist ein Unternehmen mit Sitz im System Yum Kamcabi und stellte
-  im 33. Jahrhundert entscheidende finanzielle Unterstützung für humanitäre Bauvorhaben bereit.
+bio_de: 'Yum Kamcabi Purple Life Industry ist eine Unternehmensorganisation mit Sitz im System Yum Kamcabi
+  und vor allem für ihre finanzielle Unterstützung der humanitären Kampagnen der ehemaligen föderalen
+  Präsidentin Jasmina Halsey Anfang 3303 bekannt. Das Unternehmen stellte die für die Errichtung eines
+  Rehabilitationszentrums für Opfer des föderal-imperialen Konflikts erforderliche Finanzierung bereit,
+  wobei die Baumaterialien an Dirichlet Orbital in seinem Heimatsystem geliefert wurden.
 
+
+  Das Engagement des Unternehmens verdeutlichte die Rolle, die unabhängige wirtschaftliche Interessengruppen
+  bei der Wiederherstellung nach einem Konflikt spielen können, selbst während die föderalen und imperialen
+  Behörden weiterhin uneins waren. Ihre Partnerschaft mit Halsey unterstrich den Übergang der ehemaligen
+  Präsidentin vom politischen Amt zum Einsatz für den Frieden nach ihrer umstrittenen Absetzung.'
 ---
 
 

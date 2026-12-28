@@ -24,11 +24,20 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Sagan Port ist ein Sternenhafen im System Mundjiga, der 3302 als Bauzentrum für einen neuen Interdictor
-  der Majestic-Klasse diente. Unter der Koordination von Leutnant Severin und mit Unterstützung der Mundjiga
-  Patrons of Law wurde der Hafen zu einem Schwerpunkt imperialer Logistik und von der Gemeinschaft getriebener
-  militärischer Expansion.
+bio_de: 'Im April 3302 kündigte Admiral Denton Patreus Pläne an, die Imperiale Flotte mit einem neuen
+  Interdictor der Majestic-Klasse zu verstärken, und wählte Sagan Port im Mundjiga-System als Baustelle
+  aus. Lieutenant Severin überwachte das Projekt und gab einen offenen Auftrag für Versorgungsgüter heraus,
+  wobei er den Mundjiga Patrons of Law die Befugnis erteilte, Piloten zu belohnen, die Baumaterialien
+  zum Hafen lieferten. Die Kampagne zog begeisterte Unterstützung von treuen imperialen Piloten und privaten
+  Militärunternehmern auf sich, darunter die Praetorians und Loren''s Legion, die Versorgungskonvois gegen
+  Piraten verteidigten.
 
+
+  Innerhalb einer Woche lieferte die galaktische Gemeinschaft Tausende Tonnen unerlässlicher Materialien
+  nach Sagan Port, was den raschen Bau des neuen Interdictors ermöglichte. Die erfolgreiche Kampagne zeigte
+  die Fähigkeit des Imperiums, zivile und militärische Ressourcen für den Flottenausbau zu mobilisieren,
+  wobei Lieutenant Severin sich im Namen von sich selbst und Admiral Patreus bei den Unterstützern dafür
+  bedankte, dass sie die Fähigkeit des Imperiums zur Bewältigung äußerer Bedrohungen gestärkt hatten.'
 ---
 
 <!-- AUTO-GENERATED -->

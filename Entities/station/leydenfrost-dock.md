@@ -22,9 +22,18 @@ economy: Terraforming
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Leydenfrost Dock, eine Orbitstation im System Didiomanja, diente im Juli 3304 als Logistikknotenpunkt
-  für eine große imperiale Feierlichkeit.
+bio_de: 'Leydenfrost Dock liegt im System Didiomanja, einem dem Imperium angehörigen Gebiet, das im Juli
+  3304 zum Ausgangspunkt einer ungewöhnlichen Verbindung aus militärischer Erinnerungsfeier und kulinarischer
+  Verschwendung wurde. Die Fraktion Didiomanja Emperor''s Grace nutzte die Station als Sammelstelle für
+  exotische Lebensmittel, seltene Getränke und Gold, um die Einweihung der Tiverion Academy zu feiern,
+  einer neuen Flugschule für Kadetten der imperialen Marine.
 
+
+  Der doppelte Zweck der Kampagne – die Ausstattung eines üppigen Banketts und zugleich die Beschaffung
+  von Material für ein Denkmal zu Ehren des verstorbenen Admirals Mira Tiverion, eines Gründungsmitglieds
+  der Organisation – veranschaulichte, wie imperiale Fraktionen praktische Ausbildungsinfrastruktur und
+  symbolische Ehrung miteinander verbanden. Piloten, die Waren nach Leydenfrost Dock lieferten, unterstützten
+  damit sowohl die künftigen Piloten des Imperiums als auch dessen Verehrung der militärischen Tradition.'
 ---
 
 <!-- AUTO-GENERATED -->

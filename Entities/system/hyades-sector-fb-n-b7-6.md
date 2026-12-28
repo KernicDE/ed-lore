@@ -22,9 +22,21 @@ edsm_url: https://www.edsm.net/en/system/id/78411/name/Hyades%20Sector%20FB-N%20
 inara_url: https://inara.cz/elite/starsystem/?search=Hyades%20Sector%20FB-N%20b7-6
 bio: An anarchy system in the Hyades region, Hyades Sector FB-N b7-6 became ground zero for the Taranis
   anomaly in late 3308, triggering a ferocious wave of Thargoid attacks.
-bio_de: Als Anarchie-System in der Hyades-Region wurde Hyades Sector FB-N b7-6 Ende 3308 zum Ausgangspunkt
-  der Taranis-Anomalie, die eine heftige Welle von Thargoid-Angriffen auslöste.
+bio_de: 'Spät im Jahr 3308 brachte eine erschreckende Entwicklung für die Region der Hyaden, als die Außenseiter-Signalquelle
+  mit der Bezeichnung Taranis schließlich in Hyades Sector FB-N b7-6 eintraf. Der Anarchiestatus des Systems
+  — keine formale Regierung, keine Wirtschaft, keine ständige Bevölkerung — bot keine Verteidigungsinfrastruktur,
+  die den darauffolgenden Thargoiden-Ansturm hätte verlangsamen können. Innerhalb von Tagen war die Region
+  von dem erfasst, was Militäranalysten als die heftigste Welle außerirdischer Angriffe seit den ursprünglichen
+  Plejaden-Einbrüchen beschrieben.
 
+
+  Alle drei Supermächte stellten Marinekräfte zur Verteidigung der umliegenden Systeme, doch die Anarchie
+  im Epizentrum selbst blieb außerhalb ihrer Kapazität zu halten. Die Taranis-Anomalie zeigte, dass sich
+  die strategischen Fähigkeiten der Thargoiden weit über die isolierten Scharmützel früherer Jahre hinaus
+  entwickelt hatten und dass die Außenseiter-Signalquellen etwas Grundlegend Verschiedenes von konventionellen
+  Invasionsflotten darstellten. Hyades Sector FB-N b7-6 markierte damit einen Wendepunkt des Krieges —
+  den Moment, in dem die Menschheit erkannte, dass sie nicht mehr gegen vereinzelte Einfälle, sondern
+  gegen einen koordinierten Angriff von planetarem Ausmaß kämpfte.'
 ---
 
 

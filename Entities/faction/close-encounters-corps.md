@@ -13,9 +13,19 @@ related_entities:
 - federal-security-service
 bio: A corporate exploration faction, Close Encounters Corps constructed a scientific megaship in the
   BD-12 1172 system in late 3304 to support planetary mapping and nebula research.
-bio_de: Eine korporative Erkundungsfraktion, die Close Encounters Corps, errichtete Ende 3304 ein wissenschaftliches
-  Megaschiff im System BD-12 1172, um planetare Kartografie und Nebelforschung zu unterstützen.
+bio_de: 'Im Oktober 3304 kündigte das Close Encounters Corps Pläne an, ein spezielles wissenschaftliches
+  Megaschiff im System BD-12 1172 zu bauen, das als mobile Basis für die Kartierung und Erkundung der
+  Planeten in der umliegenden Nebelregion dienen sollte. Das Projekt stellte eine bedeutende private Investition
+  in die Weltraumforschung in weiter Entfernung dar und positionierte das Unternehmen an der Schnittstelle
+  zwischen kommerzieller Erkundung und akademischer Forschung.
 
+
+  Die Wareneinsammlung wurde innerhalb weniger Tage erfolgreich abgeschlossen und demonstrierte sowohl
+  das Interesse der Pilotengemeinschaft an erkundungsorientierten Initiativen als auch die Fähigkeit des
+  Unternehmens, Logistik schnell zu mobilisieren. Obwohl das Megaschiff des Close Encounters Corps kleiner
+  war als von Supermächten unterstützte wissenschaftliche Vorhaben, bot es ein Modell dafür, wie private
+  Unternehmen das kartografische Wissen in Regionen voranbringen konnten, die von offiziellen Stellen
+  noch nicht priorisiert wurden.'
 ---
 
 

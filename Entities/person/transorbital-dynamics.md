@@ -9,6 +9,15 @@ related_entities:
 - deep-space-surveys
 - explorers-association
 - collinder-285-sector
+bio_de: Transorbital Dynamics ist eine Unternehmensorganisation, die wiederholt als leiser Geldgeber groß
+  angelegter ziviler Expeditionen in Erscheinung trat. Ihre Partnerschaft mit Deep Space Surveys reicht
+  mindestens bis zur Expedition Distant Worlds 3305 zurück, als die beiden Organisationen zusammenarbeiteten,
+  um Erkundungsdaten den Händen der Föderation zu entziehen und sie stattdessen an die Explorers Association
+  und „nicht angegliederte Parteien“ zu leiten. Während der Planung von Distant Worlds 3 verhandelte ein
+  Vertreter von Transorbital in einem grauen Anzug im Sektor Collinder 285 direkt mit John Ermitage, organisierte
+  schwere Frachtlieferungen und logistische Unterstützung und sorgte zugleich dafür, dass die Expedition
+  unabhängig von staatlicher Aufsicht blieb. Die genaue Eigentümerstruktur des Unternehmens und seine
+  langfristigen Interessen bleiben undurchsichtig.
 ---
 
 <!-- AUTO-GENERATED -->

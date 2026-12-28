@@ -16,12 +16,21 @@ bio: 'Imperial Inquisition is a organization active in Elite Dangerous lore from
   Kain of the Imperial Inquisition will meet Admiral Varrwen Mako Brennus of Emperor’s Grace at Lindblad
   Port in Rishair.; The Pleiades Resource Enterprise is preparing to assault the Empire-controlled Pleiades
   Sector IH-V c2-16 system.'
-bio_de: 'Imperial Inquisition ist eine Organisation, die in der Lore von Elite Dangerous vom 14.08.3301
-  bis zum 18.08.3302 aktiv ist. Sie wird häufig mit i Sola Prospect, Brestla und Sol in Verbindung gebracht.
-  Zu ihren wichtigsten Aktivitäten gehören: Oberinquisitor Mavia Kain von Imperial Inquisition wird Admiral
-  Varrwen Mako Brennus von Emperor’s Grace im Lindblad Port in Rishair treffen. Pleiades Resource Enterprise
-  bereitet einen Angriff auf das vom Imperium kontrollierte System Pleiades Sector IH-V c2-16 vor.'
+bio_de: 'The Imperial Inquisition ist eine traditionalistische imperiale Fraktion, die sich der Wahrung
+  imperialer Werte und dem Kampf gegen Bedrohungen der Stabilität des Imperiums verschrieben hat. Unter
+  der Führung von High Inquisitor Mavia Kain fungiert die Fraktion als religiös-militärische Organisation
+  mit engen Verbindungen zu Emperor''s Grace und anderen konservativen imperialen Gruppierungen.
 
+
+  Im August 3301 traf High Inquisitor Kain mit Admiral Varrwen Mako Brennus von Emperor''s Grace in Lindblad
+  Port in Rishair zusammen, um über das Attentat auf Imperator Duval und gemeinsame Militäroperationen
+  gegen die Kumo Crew im Pegasi-Sektor zu sprechen. Das Treffen unterstrich die Rolle der Fraktion als
+  Koordinatorin traditionalistischen Widerstands sowohl gegen äußere Bedrohungen als auch gegen inneren
+  Widerspruch. The Imperial Inquisition setzte sich auch für den Ausbau der Bergbauinfrastruktur auf Brestla
+  A1 ein und demonstrierte damit ihr Interesse an wirtschaftlicher Expansion neben ihren militärischen
+  und ideologischen Aktivitäten. Die Aktivitäten der Fraktion verdeutlichen, wie sich imperialer Konservatismus
+  sowohl in diplomatischer Koordination als auch in direkten Maßnahmen gegen vermeintliche Feinde des
+  Staates manifestiert.'
 ---
 
 

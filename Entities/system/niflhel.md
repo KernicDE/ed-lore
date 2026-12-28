@@ -30,13 +30,20 @@ bio: 'Niflhel is a system in Elite Dangerous, significant from 3304-06-15 to 330
   covering Aisling Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori
   Jameson''s denunciation of the Le...'
 reserve: Low
-bio_de: 'Niflhel ist ein System in Elite Dangerous, das vom 15.06.3304 bis zum 03.11.3304 von Bedeutung
-  war. Es wird mit Niflhel Corp in Verbindung gebracht. Bemerkenswerte Ereignisse sind: Senator Caspian
-  Leopold startet eine Initiative zum Bau eines Rehabilitationszentrums für Zivilisten, die von verstärkten
-  militärischen Aktionen im Kor... betroffen sind; Wöchentliche Zusammenfassung über die Zusammenlegung
-  von Aisling Duvals Antisklaverei-Kampagne mit Universal Liberty zu Unchain, Lori Jamesons Verurteilung
-  des Le...'
+bio_de: 'Niflhel ist ein unabhängiges demokratisches System, das während des Thargoid-Konflikts Mitte
+  der 3300er Jahre zu einem Zentrum humanitärer Hilfe wurde. Im Juni 3304 startete Senator Caspian Leopold
+  eine Initiative zum Bau eines Rehabilitationszentrums für Zivilisten, die von verstärkten militärischen
+  Operationen in den Kernsystemen betroffen waren; die Niflhel Corp überwachte das Projekt.
 
+
+  Die Initiative erforderte Lieferungen von Kobalt, Halbleitern und synthetischen Stoffen nach Biruni
+  Port im System Niflhel, wobei die Organisation zum Schutz teilnehmender Händler Tötungsaufträge für
+  gesuchte Schiffe ausgab. Ein Sprecher von Senator Leopold erklärte, „eine Eskalation der Feindseligkeiten
+  sowohl durch die Thargoids als auch durch die Menschen habe viele unschuldige Zivilisten ohne Nahrung
+  oder Obdach zurückgelassen“, und dass die Zufluchtstätte die Sicherheit der Flüchtlinge garantieren
+  werde. Niflhels Rolle als humanitärer Knotenpunkt zeigte, wie Grenzsysteme Ressourcen für den Schutz
+  von Zivilisten im galaktischen Krieg mobilisieren konnten, und Senator Leopolds Initiative dort war
+  ein Beispiel für das individuelle politische Handeln angesichts der menschlichen Kosten des Thargoid-Konflikts.'
 ---
 
 <!-- AUTO-GENERATED -->

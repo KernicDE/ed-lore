@@ -9,6 +9,21 @@ related_entities:
 - children-of-the-core
 - azura-initiative
 - formidine-rift
+bio_de: 'Im Jahr 3306 als Shekinah gebaut. Nach der Ursa Major Stream Survey umbenannt. Mit Meta-Legierungsabschirmung
+  und einem GalCop-Sensorarray für den tiefen Raum umgerüstet, dessen Zweck ungewiss ist. Die Fimbulthul
+  ist ein Trägerschiff der Drake-Klasse, das drei verschiedenen Herren gedient hat: der Erkundung, dem
+  Krieg und erneut der Erkundung.
+
+
+  Operation Caldwell 1. Der erneute Besuch der Zurara. Thargoid-Aufklärung. Die Children-Of-The-Core-Vermessung
+  in der Nähe des Great Annihilator. Schließlich Distant Worlds 3 – entsandt in die Orion-Region und zum
+  Barnardschen Ring als Tiefraum-Expeditionsträger, um den Trailblazers bei der Suche nach einer Route
+  durch den genehmigungspflichtigen COL-70-Sektor zu helfen. Die Geschichte des Trägers spiegelt das eigene
+  Zwiespältige der Galaxie wider: Jede Generation zweckentfremdet dieselben Rümpfe für neue Notfälle und
+  hofft, dass die Strahlungsabschirmung hält und die Laborgeräte sich noch kalibrieren lassen.
+
+
+  Seitdem ist die Fimbulthul im Einsatz. Sie klagt nicht.'
 ---
 
 <!-- AUTO-GENERATED -->

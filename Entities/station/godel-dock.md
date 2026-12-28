@@ -23,9 +23,19 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Godel Dock ist eine Orbitstation im System Quivira und wurde unerwartet zum Hauptsitz einer populären
-  Widerstandsbewegung gegen die imperiale Schuldenrückführung.
+bio_de: 'Godel Dock umkreiste das unabhängige System Quivira, eine Nation von 37,5 Millionen Einwohnern,
+  die ihre Unabhängigkeit durch industriellen Handel aufrechterhalten hatte, bis eine Rezession sie zwang,
+  Überbrückungskredite von Silver Universal Plc aufzunehmen. Im Mai 3301, als Senator Denton Patreus rechtliche
+  Schritte zur Rückforderung der Schuld einleitete, richtete die People''s Quivira for Equality Party
+  ihr Verteidigungs-Hauptquartier an Bord von Godel Dock ein.
 
+
+  Die Station wurde zum Sammelpunkt für unabhängige Piloten, die Patreus'' aggressive Taktiken ablehnten,
+  wobei die Bank of Zaonce einen Verteidigungsfonds für jene finanzierte, die Quivira zu Hilfe kamen.
+  Obwohl imperiale Streitkräfte die Station letztendlich sicherten und den Konflikt beendeten, machte
+  die Rolle von Godel Dock im Widerstand sie zu einem Symbol dafür, wie schnell Handelsstreitigkeiten
+  zu systemweiten Konfrontationen eskalieren konnten, an denen Söldner, Unternehmen und Senatoren von
+  Supermächten beteiligt waren.'
 ---
 
 <!-- AUTO-GENERATED -->

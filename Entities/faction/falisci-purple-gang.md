@@ -13,10 +13,20 @@ related_entities:
 - ngaiawang
 bio: A pirate collective active in the Falisci system in early 3301, the Falisci Purple Gang was rapidly
   crushed by Imperial forces after the Citizens of Tradition declared war on them.
-bio_de: Das Falisci Purple Gang war ein Piratenkollektiv, das Anfang 3301 im System Falisci aktiv war.
-  Nachdem die Citizens of Tradition ihnen den Krieg erklärt hatten, wurde es rasch von kaiserlichen Streitkräften
-  zerschlagen.
+bio_de: 'Die Herrschaft der Falisci Purple Gang über das Falisci-System endete im März 3301 mit erschütternder
+  Geschwindigkeit. Fünf Tage nachdem die Citizens of Tradition dem Piratenkollektiv den Krieg erklärt
+  hatten, hatten kaiserliche Streitkräfte ihre Flotte dezimiert und nur eine Handvoll Überlebender zurückgelassen,
+  die ihre bröckelnden Gebietsansprüche sowohl gegen die Citizens of Tradition als auch gegen Tausende
+  loyale imperialer Bürger verteidigen mussten, die in das System strömten, um an der Niederlage teilzunehmen.
 
+
+  Der schnelle Zusammenbruch der Gang machte die Verletzlichkeit krimineller Organisationen deutlich,
+  die sich auf lokale Einschüchterung statt auf institutionelle Unterstützung stützten. Anders als die
+  Kumo Crew oder größere Syndikate mit diversifizierten Einnahmequellen hatte die Falisci Purple Gang
+  ihre Vermögenswerte in einem einzigen System konzentriert, was sie zu einem leichten Ziel für koordinierte
+  Militäroperationen machte. Die anschließende Dominanz der Social Falisci Partnership in der Region zeigte,
+  wie schnell eine legitime Regierung wiederhergestellt werden konnte, wenn sowohl imperiale Autorität
+  als auch lokale Milizen sich gemeinsam gegen die organisierte Kriminalität stellten.'
 ---
 
 

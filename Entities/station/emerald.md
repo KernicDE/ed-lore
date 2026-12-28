@@ -18,12 +18,19 @@ bio: 'Emerald is a system in Elite Dangerous, significant from 3301-02-21 to 330
   Duval and Jordan Rochester''s engage...'
 system: Cemiess
 station_type: Planetary Port
-bio_de: 'Emerald ist ein System in Elite Dangerous, das vom 21.02.3301 bis zum 29.09.3308 von Bedeutung
-  war. Im Zusammenhang mit Imperial Palace. Zu den bemerkenswerten Ereignissen gehören: Wochenübersicht
-  über die Vertreibung der Thargoiden aus den Kernsystemen nach Bhal, drei Sternenhäfen werden wieder
-  voll funktionsfähig, Aisling Duvals Verlobu...; Wochenübersicht über den Mord an Chief Inspector Kay
-  Kilbride durch die League of Reparation, Reaktionen auf die Verlobung von Aisling Duval und Jordan Rochester...'
+bio_de: 'Emerald ist der Heimatplanet von Prinzessin Aisling Duval und ein bedeutender Ort innerhalb des
+  Imperiums. Als Operationsbasis der „Volksprinzessin“ war Emerald Gastgeber zahlreicher politischer und
+  kultureller Veranstaltungen, darunter die Enthüllung der Kunstinstallation Prism’s Shades, die Aisling
+  3304 gemeinsam mit dem föderalen Botschafter Jordan Rochester bereiste, was Spekulationen über eine
+  mögliche romantische Verbindung zwischen Imperium und Föderation anheizte.
 
+
+  Die Verbindung des Planeten mit Aisling hat ihn zu einem Symbol ihrer besonderen Mischung aus aristokratischem
+  Privileg und fortschrittlichem Einsatz gegen die Sklaverei gemacht. Obwohl Emerald nicht das politische
+  Gewicht von Capitol oder Achenar besitzt, sichert seine kulturelle Bedeutung als Wohnsitz von Aisling
+  Duval, dass es ein Ort medialen Interesses und imperiöser Höfloscherei bleibt. Der Planet steht für
+  die weichere, kosmopolitischere Seite der Macht des Imperiums im Gegensatz zur militärischen Strenge
+  der Kernsysteme der Duval.'
 ---
 
 <!-- AUTO-GENERATED -->

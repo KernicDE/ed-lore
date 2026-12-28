@@ -12,6 +12,12 @@ related_entities:
 - nomad
 - mk-ii-biological-scanner
 - mk-ii-sensor
+bio_de: Die Magrathea ist ein Forschungs-Megaschiff, das im HD 232819-System stationiert ist. Im Juli
+  3312 diente sie als Anmeldezentrale für die von Vista Genomics und Faulcon DeLacy durchgeführte Erkundungsinitiative
+  im Sanguineous Rim, bei der Piloten biologische Proben sammelten, um die genetische Vielfalt in den
+  äußeren Randgebieten der Galaxis zu bewerten. Die Initiative wurde später als Erfolg gewertet, wodurch
+  die Nomad sowie ihr Mk II Biological Scanner und ihr Mk II Sensor für die Exobiologie an der Frontier
+  bestätigt wurden.
 ---
 
 <!-- AUTO-GENERATED -->

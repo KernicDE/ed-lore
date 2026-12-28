@@ -24,12 +24,21 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Hartsfield Market ist ein System in Elite Dangerous, das vom 13.03.3301 bis zum 26.03.3301 von
-  Bedeutung war. Es wird mit Crimson State Group, Federal Navy und Lugh for Equality in Verbindung gebracht.
-  Zu den bemerkenswerten Ereignissen gehören: Präsident Halsey erklärte der Crimson State Group in Lugh
-  offiziell den Krieg.; Die Crimson State Group und die Sons of Conn eroberten Hartsfield Market von der
-  Partei Lugh for Equality, ein verheerender Schlag für die Föderation.'
+bio_de: 'Hartsfield Market ist ein Sternenhafen im Lugh-System, der im März 3301 zum entscheidenden Schlachtfeld
+  des Lugh-Unabhängigkeitskrieges wurde. Die Station, in der die Hauptsteuerungen des gesamten militärischen
+  Verteidigungsnetzes von Lugh untergebracht waren, wurde von der Crimson State Group und den Sons of
+  Conn aus den Händen der Lugh for Equality Party erobert, was als verheerender Schlag für die Föderation
+  beschrieben wurde.
 
+
+  Die Kämpfe waren besonders blutig, wobei Zehntausende auf beiden Seiten ums Leben kamen. Föderale Streitkräfte
+  gelang es, die Bridge beinahe 78 Stunden lang zu halten, nachdem der Rest der Station gefallen war,
+  doch schließlich durchbrachen die Sons of Conn die Verteidigung, um ihre Beute zu beanspruchen. Die
+  Eroberung verschaffte der Crimson State Group die Kontrolle über Lughts Satellitenverteidigungssystem
+  und ermöglichte ihr, Einfluss im gesamten System auszuüben. Präsidentin Jasmina Halsey erklärte der
+  Crimson State Group offiziell den Krieg, um darauf zu reagieren. Der Fall von Hartsfield Market markierte
+  einen Wendepunkt in dem Konflikt und zeigte, wie die Kontrolle über die Kommandoprotokolle eines einzigen
+  Sternenhafens über das Schicksal eines ganzen Systems entscheiden konnte.'
 ---
 
 <!-- AUTO-GENERATED -->

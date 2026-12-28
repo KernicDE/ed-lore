@@ -22,10 +22,18 @@ economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Coats Hub, ein Sternhafen, der während der Krise der technologischen Plage als Beobachtungspunkt
-  diente, lieferte Ende 3301 frühzeitige Warnungen über sich verschlechternde Bedingungen an nahe gelegenen
-  Raumstationen.
+bio_de: 'Als sich die technologische Seuche im späten Jahr 3301 durch die Sternenhäfen im bewohnten Raum
+  ausbreitete, wurde Coats Hub zu einem wichtigen Beobachtungsposten zur Verfolgung des Krisenverlaufs.
+  Techniker Sam Norris berichtete, dass Gurragchaa Gateway offenbar unter besonders schweren Störungen
+  litt, doch instabile Kommunikation verhinderte die Bestätigung des vollen Ausmaßes der Schäden.
 
+
+  Die Lage der Station innerhalb eines Sternhaufens, zu dem Warkushanui, 49 Arietis und 64 Arietis gehörten,
+  brachte sie ins Zentrum einer der am stärksten betroffenen Regionen. Die Berichte von Coats Hub trugen
+  zum aufkommenden Verständnis bei, dass die Seuche nicht zufällig auftrat, sondern Mustern folgte, die
+  mit der Nähe der Stationen zu unbekannten Artefakten zusammenhingen. Obwohl Coats Hub nie so gefeiert
+  wurde wie die Stationen, die Behandlungen mit Meta-Legierungen vorantrieben, spielte es eine stille,
+  aber wesentliche Rolle im Frühwarnnetz, das letztlich zur Eindämmung der Krise beitrug.'
 ---
 
 <!-- AUTO-GENERATED -->

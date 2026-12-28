@@ -9,6 +9,21 @@ related_entities:
 - jacky-hew
 - jasmina-halsey
 - nadya-holdstock
+bio_de: 'Ein gewöhnlicher Stern. Ein einsamer Planet. Und etwas, das nicht existieren dürfte.
+
+
+  Das Thuecheae MT-Q e5-8 System war unauffällig, bis der Scan von Commander LilacLight die kalte Masse
+  entdeckte: von der Größe eines Trägers, ohne Energieversorgung, treibend in Richtung der Praei-zwei-Grenze.
+  Die DW3-Expedition änderte ihren Kurs. Elaine Howard und Jacky Hew gingen an Bord des Schiffes. Sie
+  fanden Hypertriebwerkstechnologie aus der Zeit der GalCop, Rückstände von Nanit-Verbindungen und Besatzungsüberreste,
+  die mit den Schottwänden verschmolzen waren. Die Protokolle deuteten auf eine Evakuierung mittels T-9
+  hin. Nadya Holdstock brachte die Technologie mit uralten Mustern in Verbindung.
+
+
+  Das System selbst ist unschuldig. Ein Hauptstern vom Typ K, eine Felswelt, nichts auf den Karten, das
+  auf eine Gefahr hindeuten würde. Doch Gefahr kündigt sich nicht durch Sternphänomene an. Manchmal treibt
+  sie leise auf einer trägen Flugbahn vor sich hin und wartet darauf, dass jemand genau genug hinsieht,
+  um zu bemerken, dass sie dort nicht sein dürfte.'
 ---
 
 <!-- AUTO-GENERATED -->

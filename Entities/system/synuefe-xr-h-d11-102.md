@@ -24,12 +24,21 @@ bio: 'Synuefe XR-H d11-102 is a system in Elite Dangerous, significant from 3302
   Notable events include: Independent pilot ''xdeath'' discovered mysterious ruins in the Synuefe XR-H
   d11-102 system.; Engineer Ram Tah comments on newly discovered Guardian sites, noting that while structures
   follow a pattern, codex-data pillar configurations diffe...'
-bio_de: 'Synuefe XR-H d11-102 ist ein System in Elite Dangerous, das vom 31.10.3302 bis zum 10.02.3303
-  von Bedeutung war. Zu den nennenswerten Ereignissen gehören: Ein unabhängiger Pilot namens ‚xdeath‘
-  entdeckte geheimnisvolle Ruinen im System Synuefe XR-H d11-102.; Der Ingenieur Ram Tah äußerte sich
-  zu neu entdeckten Guardian-Stätten und merkte an, dass die Strukturen zwar einem Muster folgen, die
-  Konfigurationen der Codex-Datenpfeiler jedoch untersc...'
+bio_de: 'Synuefe XR-H d11-102 ist ein abgelegenes System, das zu einer der wichtigsten archäologischen
+  Stätten der galaktischen Geschichte wurde, als der unabhängige Pilot „xdeath“ dort im Oktober 3302 geheimnisvolle
+  antike Ruinen entdeckte. Aufnahmen der Stätte zeigten komplexe Bauwerke und Erdwerke, die sofort Spekulationen
+  über einen nichtmenschlichen Ursprung befeuerten.
 
+
+  Die Entdeckung löste einen galaktischen Ansturm von Piloten aus, die die Stätte untersuchen wollten,
+  und obwohl keine sofortige formale Vermessung durchgeführt wurde, wurden die Ruinen bald als Überreste
+  der Guardian-Zivilisation erkannt – der ersten bestätigten Beleg für eine frühere intelligente Spezies
+  in der Galaxis. Ingenieur Ram Tah kommentierte den Fund später und merkte an, dass Guardian-Bauwerke
+  zwar wiedererkennbaren Mustern folgten, die Anordnungen der Codex-Datenpfeiler sich jedoch von Stätte
+  zu Stätte unterschieden. Die Entdeckung in Synuefe veränderte die Xenarchäologie grundlegend und belegte,
+  dass die Menschheit nicht die einzige Spezies war, die in der Galaxis eine Zivilisation errichtet hatte.
+  Sie ebnete den Weg für die Guardian-Forschungsprogramme, die sich später im Krieg gegen die Thargoids
+  als entscheidend erweisen sollten.'
 ---
 
 

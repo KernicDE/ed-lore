@@ -26,10 +26,19 @@ edsm_url: https://www.edsm.net/en/system/id/4803/name/Mu%20Koji
 inara_url: https://inara.cz/elite/starsystem/?search=Mu%20Koji
 bio: An Imperial agricultural system with over a billion inhabitants, Mu Koji became a battleground in
   3302 when rival superpowers launched competing military operations to seize control.
-bio_de: Mu Koji, ein landwirtschaftliches System des Imperiums mit über einer Milliarde Einwohnern, wurde
-  3302 zum Schlachtfeld, als rivalisierende Supermächte konkurrierende Militäroperationen zur Erringung
-  der Kontrolle starteten.
+bio_de: 'Im September 3302 entsandten das Imperium und die Föderation gleichzeitig Militärstreitkräfte
+  nach Mu Koji, wobei jede Seite darauf bedacht war, eine ihr wohlgesinnte Regierung einzusetzen. Das
+  Xuangu Crimson Major Network führte die imperiale Kampagne an, während die Mu Koji Resistance die föderalen
+  Interessen vertrat. Über Wochen hinweg wurde das System zum Mikrokosmos des Supermachtkonflikts, da
+  beide Fraktionen unabhängigen Piloten, die bereit waren, auf ihrer Seite zu kämpfen, Kampfmarken und
+  materielle Anreize anboten.
 
+
+  Das Xuangu Crimson Major Network setzte sich schließlich durch und verkündete die erfolgreiche Extraktion
+  von Geheimdienstinformationen aus erbeuteten föderalen Konvois. Der imperiale Sieg in Mu Koji zeigte,
+  wie der Kalte Krieg der Mächte häufig in Stellvertreterkonflikten in strategisch wertvollen Systemen
+  ausbrach, wobei die örtlichen Bevölkerungen zwischen rivalisierenden Vorstellungen von Herrschaft gefangen
+  wurden.'
 ---
 
 

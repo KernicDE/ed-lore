@@ -13,9 +13,18 @@ related_entities:
 - hip-17225-a-1
 bio: A Federal organisation based in the Segovan system that spearheaded military infrastructure expansion
   toward the Pleiades sector in 3302.
-bio_de: Eine Organisation der Föderation mit Sitz im Segovan-System, die 3302 die Expansion militärischer
-  Infrastruktur in Richtung Plejaden-Sektor vorantrieb.
+bio_de: 'The Future of Segovan ist eine föderale Organisation mit Sitz im Segovan-System, die im Juli
+  3302 eine ehrgeizige Kampagne startete, um eine Kette föderaler Marinevorposten zu errichten, die sich
+  von Segovan bis in den Plejaden-Sektor erstrecken sollte. Die Initiative zielte darauf ab, Nachversorgungspunkte
+  für föderale Schiffe zu schaffen und laufende Operationen in der Nähe der Seepockenfundstellen der Region
+  und der zunehmenden Präsenz der Thargoiden zu unterstützen.
 
+
+  Trotz wiederholter Versuche imperialer Piloten, die Lieferungen zu stören, sammelte die Kampagne erfolgreich
+  große Mengen an Baumaterialien beim Ramsbottom Hub und ermöglichte so den Beginn der Arbeiten am ersten
+  Vorposten. Das Projekt stellte eine frühe Phase offensichtlicher föderaler militärischer Expansion in
+  Richtung Plejaden dar und bereitete den Boden für nachfolgende Stellvertreterkonflikte mit dem Imperium
+  um den Zugang zu Metallegerungen und außerirdischen Fundstätten.'
 ---
 
 

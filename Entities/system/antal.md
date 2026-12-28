@@ -26,10 +26,19 @@ edsm_url: https://www.edsm.net/en/system/id/10528/name/Antal
 inara_url: https://inara.cz/elite/starsystem/?search=Antal
 bio: An independent high-tech communist system governed by the Guardians of Harmony, Antal is the historical
   home of Utopia and the legacy of Rishi Antal's transcendental technology research.
-bio_de: Antal ist ein unabhängiges, hochtechnologisch ausgerichtetes kommunistisches System unter der
-  Herrschaft der Guardians of Harmony. Es ist die historische Heimat von Utopia und das Erbe von Rishi
-  Antals Forschungen zu transzendentaler Technologie.
+bio_de: 'Lange bevor Pranav Antal zum Simguru wurde und Utopia als galaktische Supermacht etablierte,
+  diente das System Antal als Prüfstand für die radikale technologische Vision seines Vorgängers Rishi
+  Antal. Der Stützpunkt von Utopia auf Antal soll Geräte beherbergt haben, die der konventionellen imperialen
+  oder föderalen Technologie um Jahre voraus waren, doch die Organisation ist über die genaue Natur dieser
+  Fortschritte für gewöhnlich verschwiegen.
 
+
+  Die kommunistische Regierung des Systems unter den Guardians of Harmony spiegelt das philosophische
+  Bekenntnis von Utopia zum kollektiven Nutzen statt individueller Bereicherung wider. Mit fast fünfzehn
+  Millionen Einwohnern, deren Lebensgrundlage durch Hightech-Fertigung und Raffineriebetriebe gesichert
+  ist, stellt Antal die ursprüngliche Vorlage für die Kommunen dar, die sich später im Raum von Utopia
+  verbreiten sollten. Seine fortwährende Bedeutung als Bevölkerungszentrum und als Symbol des Vermächtnisses
+  der Familie Antal sorgt dafür, dass es zentral für die Identität der Supermacht bleibt.'
 ---
 
 

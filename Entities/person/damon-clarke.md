@@ -10,13 +10,19 @@ bio: 'Damon Clarke is a Emperor in Elite Dangerous lore, active from 3301-09-18 
   Princess Aisling Duval revealed that some of Chancellor Anders Blaine''s advisors had connections to
   Emperor''s Dawn, the same insurgent group linked...; Following revelations of alleged links between
   her office and Emperor''s Dawn, Princess Aisling Duval issued a statement denying all knowledge of th...'
-bio_de: 'Damon Clarke ist ein Kaiser im Hintergrundwissen von Elite Dangerous und war vom 18.09.3301 bis
-  zum 16.03.3302 aktiv. Er ist Imperial Herald, Emperor''s Dawn und dem Imperial Internal Security Service
-  zugeordnet. Zu seinen bemerkenswerten Aktivitäten gehören: Prinzessin Aisling Duval enthüllte, dass
-  einige Berater von Kanzler Anders Blaine Verbindungen zu Emperor''s Dawn hatten, derselben Aufständischengruppe,
-  mit der …; Nach den Enthüllungen über mutmaßliche Verbindungen zwischen ihrem Amt und Emperor''s Dawn
-  gab Prinzessin Aisling Duval eine Erklärung ab, in der sie jegliches Wissen davon abstreitete …'
+bio_de: 'Damon Clarke war ein imperialer Industrieller und Gönner von Prinzessin Aisling Duval, dessen
+  Reederei D and C Shipping Inc. in den Skandal um Emperor’s Dawn Ende 3301 verwickelt wurde. Der Imperial
+  Herald veröffentlichte Beweise dafür, dass Clarkes Unternehmen drei Jahre zuvor die Finanzierung und
+  Organisation von Waffenlieferungen an bekannte Mitglieder von Emperor’s Dawn ermöglicht hatte, was eine
+  Krise für Aislings Kampagne auslöste.
 
+
+  Obwohl keine direkte Verbindung zwischen Aisling und dem Aufstand behauptet wurde, führte der Skandal
+  zu einem dramatischen Einbruch ihrer Werte in Meinungsumfragen. Clarke war für eine Stellungnahme nicht
+  erreichbar, doch sein Unternehmen verteidigte seine Geschäfte als legitime Reedereitätigkeit. Im März
+  3302 wurde Clarke tot aufgefunden, was der Untersuchung einen düsteren Abschluss gab. Sein Fall bleibt
+  eine der undurchsichtigsten Episoden der Nachfolgekrise und verdeutlicht, wie imperiale Politik durch
+  das Handeln wohlhabender Geldgeber destabilisiert werden konnte.'
 ---
 
 

@@ -9,12 +9,19 @@ bio: Admiral Varrwen Mako Brennus is a senior Imperial Navy officer and the lead
   an influential Imperial faction. In mid-3301 he ordered all members of Emperor's Grace to support Senator
   Denton Patreus after Patreus defended the organisation against false treason charges, and later blocked
   anti-slavery activists from operating in his headquarters system of Rishair.
-bio_de: Admiral Varrwen Mako Brennus ist ein ranghoher Offizier der Imperialen Marine und der Anführer
-  von Emperor's Grace, einer einflussreichen imperialen Fraktion. Mitte des Jahres 3301 ordnete er alle
-  Mitglieder von Emperor's Grace an, Senator Denton Patreus zu unterstützen, nachdem Patreus die Organisation
-  gegen falsche Verratvorwürfe verteidigt hatte, und verhinderte später, dass Antisklaverei-Aktivisten
-  in seinem Hauptquartierssystem Rishair tätig wurden.
+bio_de: 'Varrwen Mako Brennus dient als Admiral in der imperialen Flotte und befehligt Emperor’s Grace,
+  eine mächtige, dem imperialen Thron treu ergebene Fraktion. Im Juni 3301 erließ er einen persönlichen
+  Befehl, der alle Mitglieder von Emperor’s Grace anwies, Senator Denton Patreus zu unterstützen, und
+  damit die frühere Verteidigung der Organisation durch den Senator gegen unbegründete Hochverratsvorwürfe
+  vor dem imperialen Senat belohnte.
 
+
+  Über politische Bündnisse hinaus zeigte Brennus einen konsequenten, unbeugsamen Ansatz zur Aufrechterhaltung
+  der Ordnung in seinen Systemen. Im Juli 3301, als mit Aisling Duval verbundene Sklaverei-Gegner versuchten,
+  den Sklavenhandel in Rishair zu stören, intervenierte Brennus direkt; nachdem diplomatische Vermittlung
+  fehlgeschlagen war, arrangierte er, dass Senator Patreus das System im Rahmen der Operation BBH zu einem
+  militärischen Vorbereitungsstandort machte, wodurch Protestrechte rechtmäßig ausgesetzt und die Aktivisten
+  ausgewiesen wurden.'
 ---
 
 

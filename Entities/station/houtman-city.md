@@ -22,10 +22,20 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Houtman City ist ein großer Sternenhafen im Aeternitas-System, diente als Verwaltungs- und Verteilungszentrum
-  von Aeternitas Industries und wurde später mit Ermittlungen von INRA und der Liga der Reparation in
-  Verbindung gebracht.
+bio_de: 'Houtman City diente während des turbulenten Zeitraums, in dem die Unternehmenseinheit gegen kriminelle
+  Aufstände in ihrem Mutter­system kämpfte, als zentrales Verwaltungszentrum für Aeternitas Industries.
+  Gegen Ende des Jahres 3302 wurde der Sternenhafen zum Verteilungszentrum für Belohnungen an die Hunderte
+  Piloten, die dabei geholfen hatten, Aeternitas von Agitatoren zu säubern, wodurch seine Rolle als wirtschaftliches
+  und logistisches Herzstück des Systems gefestigt wurde.
 
+
+  Der Ruf des Sternenhafens wurde bis 3304 komplizierter, als er in Ermittlungen auftauchte, die sowohl
+  mit INRA als auch mit der League of Reparation verbunden waren. Diese Verbindungen legten nahe, dass
+  die belebten Märkte und Frachtbays von Houtman City als Umschlagplätze für Materialien oder Personal
+  gedient haben könnten, die mit einigen der geheimnisvollsten Organisationen der Galaxie in Verbindung
+  standen. Was als einfache Unternehmensstation für Belohnungen begonnen hatte, war bis 3304, ob durch
+  Zufall oder Absicht, zu einem Knotenpunkt in Netzwerken geworden, die weit über den legitimen Handel
+  hinausreichten.'
 ---
 
 <!-- AUTO-GENERATED -->

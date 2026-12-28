@@ -15,9 +15,20 @@ bio: An Aegis mobile research megaship, the Archimedes operated in coordination 
   and Taurus Mining Ventures during a brief but active deployment in mid-3307.
 system: PMD2009 48
 station_type: Megaship
-bio_de: Die Archimedes ist ein mobiles Forschungs-Megaschiff von Aegis, das während eines kurzen, aber
-  aktiven Einsatzes Mitte 3307 in Abstimmung mit der Pilotenföderation und Taurus Mining Ventures operierte.
+bio_de: 'Das Megaschiff Archimedes diente Aegis während der sich verschärfenden Thargoid-Konflikte Mitte
+  3307 als mobile Forschungs- und Logistikplattform. Gemeinsam mit dem Megaschiff Glorious Prospect und
+  im Auftrag von Taurus Mining Ventures stellte das Schiff wissenschaftliche Analyse- und Materialverarbeitungskapazitäten
+  in der Region PMD2009 48 bereit – einem Grenzgebiet, in dem die herkömmliche Stationsinfrastruktur keinen
+  dauerhaften Betrieb unterstützen konnte.
 
+
+  Obwohl die Archimedes in den GalNet-Aufzeichnungen kaum zwei Wochen lang aktiv war, zeigte sie, wie
+  die Megaschiff-Technologie die Logistik der Kriegsführung im Tiefenraum verändert hatte. Im Gegensatz
+  zu festen Anlagen, die zu vorhersehbaren Zielen wurden, konnten mobile Plattformen sich in Reaktion
+  auf sich verändernde Bedrohungsmuster verlegen. Die Beteiligung der Pilotenföderation an der Unterstützung
+  der Archimedes unterstrich, wie unabhängige Piloten selbst zu offiziell sanktionierten militärisch-wissenschaftlichen
+  Operationen unverzichtbar geworden waren und dabei die Grenzen zwischen Freiwilligennetzwerken und strategischen
+  Vermögenswerten der Supermächte verwischten.'
 ---
 
 <!-- AUTO-GENERATED -->

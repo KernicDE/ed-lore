@@ -7,6 +7,9 @@ related_entities:
 - rainbows-end
 - jasmina-halsey
 - hermine-delarue
+bio_de: Dieser Eintrag bezieht sich auf beiläufige Erwähnungen der Station in Expeditionsaufzeichnungen
+  und Kommunikationen, in denen der vollständige Kontext noch nicht geklärt war. Das vollständige Profil
+  ist unter Rainbow's End zu finden.
 ---
 
 <!-- AUTO-GENERATED -->

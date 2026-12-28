@@ -22,9 +22,18 @@ economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Ein Allianzsystem mit engen Verbindungen zur Pilotenföderation, Gateway und Tionisla: Brett High
-  tauchte Mitte 3307 kurz in strategischen Mitteilungen der Allianz auf.'
+bio_de: 'Brett High nahm innerhalb des Systemnetzwerks der Allianz eine Position von mäßiger strategischer
+  Bedeutung ein. Es liegt in der Nähe von Gateway und pflegt enge Beziehungen sowohl zur Pilotenföderation
+  als auch zu Tionisla. Mitte 3307 tauchte das System ungewöhnlich häufig in Mitteilungen der Allianz
+  auf, was entweder auf eine vorübergehende logistische Konzentration oder auf eine Veränderung der regionalen
+  Verteidigungshaltung hindeutete.
 
+
+  Die Nähe des Systems zu Dublin Citadel – einem weiteren wichtigen Standort der Allianz – brachte es
+  in eine Gruppe politisch bedeutsamer Gebiete, die das Rückgrat der Expansion der Allianz in diesem Sektor
+  bildeten. Obwohl Brett High selbst nie zum Schwerpunkt einer großen Kampagne oder Krise wurde, deutete
+  sein wiederholtes Auftreten an der Seite besser bekannter Systeme darauf hin, dass die Planer der Allianz
+  es als verlässlichen Knotenpunkt innerhalb ihrer umfassenderen strategischen Struktur betrachteten.'
 ---
 
 <!-- AUTO-GENERATED -->

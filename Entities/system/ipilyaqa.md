@@ -26,9 +26,18 @@ edsm_url: https://www.edsm.net/en/system/id/3477/name/Ipilyaqa
 inara_url: https://inara.cz/elite/starsystem/?search=Ipilyaqa
 bio: An Imperial high-tech system where Emperor's Dawn insurgents maintained a secret "shadow cell" after
   their main base was destroyed.
-bio_de: Ein imperiales Hochtechnologiesystem, in dem Aufständische von Emperor’s Dawn nach der Zerstörung
-  ihrer Hauptbasis eine geheime „Schattenzelle“ unterhielten.
+bio_de: 'Ipilyaqa ist ein imperiales Hightech-System mit über dreizehn Millionen Einwohnern, das von der
+  Fraktion Likedeeler of Michel kontrolliert wird. Ende 3301 entdeckte der Imperial Internal Security
+  Service, dass Emperor''s Dawn – die Aufständischengruppe, die für die Ermordung von Imperator Hengist
+  Duval verantwortlich war – die Zerstörung ihrer Basis in Kausalya überlebt hatte, indem sie geheime
+  „Schattenzellen“ in Ipilyaqa, Dakshmandi und Ch''i Lin eingerichtet hatte.
 
+
+  Senator Denton Patreus, der den Feldzug gegen die Terroristen anführte, gab die Entdeckung öffentlich
+  bekannt und schwor, die verbliebenen Zellen auszurotten. Die Existenz dieser verborgenen Stützpunkte
+  bewies sowohl die Widerstandsfähigkeit des Aufständischennetzwerks als auch die Grenzen anfänglicher
+  militärischer Siege und zwang das Imperium, sich einer diffuseren und beständigeren Bedrohung zu stellen,
+  als es zunächst angenommen hatte.'
 ---
 
 

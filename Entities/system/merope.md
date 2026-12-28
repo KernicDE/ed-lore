@@ -30,13 +30,20 @@ bio: 'Merope is a system in Elite Dangerous, significant from 3301-07-10 to 3308
   identity of the nearest ce...; Dr Arcanonn of the Canonn Interstellar Research Group confirmed the discovery
   of alien ''barnacle'' structures on at least two planets in the Pleiade...'
 reserve: Pristine
-bio_de: 'Merope ist ein System in Elite Dangerous und war vom 3301-07-10 bis zum 3308-09-01 von Bedeutung.
-  Es wird der Canonn Interstellar Research Group, der Föderation und Aegis zugeordnet. Bemerkenswerte
-  Ereignisse sind unter anderem: Dr Arcanonns Canonn-Forschungsteam entdeckte, dass unbekannte Artefakte
-  ein verzerrtes Morsecode-Signal aussenden, das die Identität des nächsten ce... überträgt; Dr Arcanonn
-  von der Canonn Interstellar Research Group bestätigte die Entdeckung außerirdischer „Barnacle“-Strukturen
-  auf mindestens zwei Planeten in den Pleiade...'
+bio_de: 'Merope ist ein Schlüsselsystem im Plejadennebel und einer der ersten Orte, an denen die Menschheit
+  direkte Hinweise auf Aktivitäten der Thargoiden entdeckte. 3301 wurden auf seinen Planeten außerirdische
+  Seepockenstrukturen entdeckt, gefolgt von unbekannten Artefakten, die verzerrte Signale ausstrahlten
+  und auf den nächsten Himmelskörper verwiesen. Das System wurde zum Brennpunkt des Supermachtkonflikts,
+  wobei sowohl die Föderation als auch das Imperium Streitkräfte entsandten, um den Zugang zu Metalegierungen
+  zu sichern – dem wertvollen Material, das von den Seepocken produziert wird.
 
+
+  Die Atlas Research Group baute eine bedeutende Präsenz in Merope auf, operierte von Reed''s Rest aus
+  und startete Verteidigungsinitiativen, um die Schifffahrt vor Thargoidenangriffen zu schützen. Trotz
+  dieser Bemühungen blieb Merope verwundbar; bis 3305 waren die Thargoidenstreitkräfte in großer Stärke
+  zurückgekehrt, und das System wurde zur Frontlinie des sich verschärfenden Konflikts. Heute steht Merope
+  als Symbol sowohl für den ersten Kontakt der Menschheit mit Außerirdischen als auch für die anhaltende
+  Gefahr an der Thargoidenfront.'
 ---
 
 <!-- AUTO-GENERATED -->

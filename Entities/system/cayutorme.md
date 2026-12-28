@@ -27,9 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Cayutorme
 bio: An independent industrial dictatorship, Cayutorme was the scene of a swift and brutal Imperial Navy
   campaign in November 3301 that destroyed the Cayutorme Syndicate mercenary fleet.
 reserve: Common
-bio_de: Als unabhängige industrielle Diktatur war Cayutorme im November 3301 Schauplatz einer schnellen
-  und brutalen Kampagne der Imperialen Flotte, die die Söldnerflotte des Cayutorme Syndicate zerstörte.
+bio_de: 'Im November 3301 startete die kaiserliche Flotte eine Strafkampagne gegen das Cayutorme Syndikat,
+  dessen Söldnerflotte die tatsächliche Kontrolle über dieses unabhängige Industriegestirnsystem übernommen
+  hatte. Die kaiserlichen Streitkräfte und ihre unterstützenden Kommandanten errangen eine Reihe vernichtender
+  Siege, die dem Syndikat eine drastische Wahl ließen: Kapitulation oder angesichts eintreffender Verstärkungen
+  der Totalen Vernichtung ins Angesicht sehen.
 
+
+  Die Kampagne endete innerhalb einer Woche. Kaiserliche Truppen stellten auf Cayutorme die Ordnung wieder
+  her, während der Syndikatführer Kyle Kurowski vermisst wurde und sein Schicksal ungewiss blieb. Beschlagnahmte
+  Schiffe wurden über Adkins Port zu reduzierten Preisen zum Verkauf angeboten, was unabhängigen Piloten
+  eine ungewöhnliche Gelegenheit bot, militärisches Gerät zu erwerben. Die Operation verdeutlichte sowohl
+  die Bereitschaft des Imperiums, in nominal unabhängige Systeme einzugreifen, als auch die verheerende
+  Effizienz kaiserlicher Flottentaktik, wenn sie gegen unregelmäßige Streitkräfte eingesetzt wird.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -14,11 +14,18 @@ related_entities:
 bio: The Spinward Marches Alliance Concern is an Alliance-aligned humanitarian organisation. In 3302 it
   led a successful relief campaign for the Morrina system following criminal gang activity and civil unrest,
   and later supported Alliance exploration outposts in the California Nebula.
-bio_de: Die Spinward Marches Alliance Concern ist eine der Allianz nahestehende humanitäre Organisation.
-  Im Jahr 3302 leitete sie nach kriminellen Bandenaktivitäten und bürgerlichen Unruhen eine erfolgreiche
-  Hilfskampagne für das Morrina-System und unterstützte später Erkundungsaußenposten der Allianz im California
-  Nebula.
+bio_de: 'Die Spinward Marches Alliance Concern ist eine dem Bündnis der Allianz nahestehende humanitäre
+  Organisation, die sich auf Hilfe nach Konflikten und den Wiederaufbau der Infrastruktur spezialisiert
+  hat. Im Jahr 3302 startete sie einen großen Hilfsappell für das Morrina-System, nachdem kriminelle Banden
+  und innere Unruhen die Bevölkerung ohne Wasser und Strom zurückgelassen hatten. Die Kommandanten Saool
+  und Dennehy koordinierten die Aktion, bei der erfolgreich Medikamente, Wasserreiniger und Stromgeneratoren
+  zum Beaumont Dock geliefert wurden.
 
+
+  Nach der Morrina-Kampagne bekundete die Organisation den Wunsch, Allianzoperationen fern der Kernsysteme
+  zu unterstützen, darunter die Terraformierung von Morrina 4 und die Errichtung von Erkundungsaußenposten
+  tief im Orion Arm. Ihre Arbeit veranschaulicht, wie Gruppen mit Allianzbindung humanitäre Hilfe über
+  traditionelle militärische und politische Grenzen hinaus ausweiten.'
 ---
 
 # Spinward Marches Alliance Concern

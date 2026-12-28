@@ -8,6 +8,18 @@ related_entities:
 - orion
 - barnards-loop
 - col-70
+bio_de: 'Ein offener Sternhaufen in der Orionregion — junge Sterne, helle Nebelleuchten, die Art von Sternenkindergarten,
+  die sowohl Schönheit als auch Strahlungsgefahren hervorbringt. Die Fimbulthul schloss sich hier im Januar
+  3312 der Flotte von Distant Worlds 3 an und begann damit die viermonatige Reise zur galaktischen Grenze.
+
+
+  Für Piloten ist der Haufen NGC 1981 ein Wegpunkt. Für die DW3-Expedition war er die Startlinie. Die
+  Kolonisierungsinitiative „Shoulder of Orion“ hatte bereits Trailblazer durch dieses Gebiet geschickt,
+  um Routen rund um den genehmigungspflichtigen Sektor COL 70 auszukundschaften. Die Nähe des Haufens
+  zu Barnards Schleife macht ihn zu einem natürlichen Sammelpunkt für Expeditionen, die sich zum Rand
+  hin aufmachen. Sein Alter — in astronomischen Begriffen — bedeutet, dass die Sterne heiß brennen und
+  die Navigation schwierig ist. Perfekt für eine Expedition, die Schiffe und Besatzungen prüfen wollte,
+  bevor die wahre Dunkelheit begann.'
 ---
 
 <!-- AUTO-GENERATED -->

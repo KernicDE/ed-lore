@@ -10,13 +10,19 @@ bio: 'Mordanticus is a Senator in Elite Dangerous lore, active from 3305-01-05 t
   Nova Imperium in the Paresa system, with Senator Patreus calling on Imperial auxiliaries to support
   Yupini L...; Nova Imperium is defeated in the Battle of Paresa by Imperial forces led by Yupini Limited,
   with Senator Patreus warning that the Empire will not t...'
-bio_de: 'Mordanticus ist ein Senator in der Hintergrundgeschichte von Elite Dangerous und war vom 05.01.3305
-  bis zum 13.04.3305 aktiv. Er ist Nova Imperium und Imperial Herald zugehörig. Zu seinen bemerkenswerten
-  Aktivitäten gehören: Im System Paresa erklärt das Imperium den offenen Konflikt mit Nova Imperium, wobei
-  Senator Patreus die imperialen Hilfstruppen zur Unterstützung von Yupini L... aufruft; Nova Imperium
-  wird in der Schlacht von Paresa von imperialen Streitkräften unter der Führung von Yupini Limited besiegt,
-  wobei Senator Patreus warnt, dass das Imperium nicht t...'
+bio_de: 'Mordanticus, auch bekannt als Herzog Kaeso Mordanticus, war der Imperator und Militärbefehlshaber
+  von Nova Imperium, einer isolationistischen Fraktion, die Anfang 3305 das politische Establishment des
+  Imperiums herausforderte. Er formierte Militärstreitkräfte im Paresa-System und erklärte, dass Hadrian
+  Duval Kaiser werden sollte, und lehnte die Autorität von Kaiserin Arissa Lavigny-Duval und des Imperialen
+  Senats ab.
 
+
+  Im Januar 3305 erklärte das Imperium Nova Imperium den offenen Krieg, und Mordanticus wurde während
+  der Schlacht von Paresa gefangen genommen, nachdem seine Flotte zerstört worden war. Er wurde dem gesamten
+  Imperialen Senat vorgeführt, um sich Anklagen wegen Hochverrats zu stellen, wobei politische Beobachter
+  spekulierten, Kaiserin Arissa wolle ein öffentliches Exempel an ihm statuieren. Seine Gefangennahme
+  versetzte der isolationistischen Sache einen tödlichen Schlag, obwohl Nova Imperium im Paresa-System
+  überlebte und später unter der Führung von Hadrian Duval in die imperiale Machtstruktur integriert wurde.'
 ---
 
 

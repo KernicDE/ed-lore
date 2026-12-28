@@ -10,13 +10,18 @@ bio: 'Cora Shaw is a Scientist in Elite Dangerous lore, active from 3302-04-15 t
   of Thargoid contact from the discovery of Unknown Artefacts in 3301 through to recent attacks and the
   creation of...; Reports of further unprovoked Thargoid attacks in the Pleiades have reached the core
   systems, targeting Imperial and civilian ships in HIP 17225, H...'
-bio_de: 'Cora Shaw ist eine Wissenschaftlerin im Hintergrundwissen von Elite Dangerous, aktiv vom 15.04.3302
-  bis zum 27.10.3304. Sie ist dem Palin-Institut, Aegis und der Cordova Group angehörig. Zu ihren bemerkenswerten
-  Aktivitäten zählen: Dieser Artikel schildert die Geschichte des Thargoid-Kontakts von der Entdeckung
-  unbekannter Artefakte im Jahr 3301 bis hin zu jüngsten Angriffen und der Gründung von...; Meldungen
-  über weitere unprovozierte Thargoid-Angriffe in den Plejaden haben die Kernsysteme erreicht, bei denen
-  imperiale und zivile Schiffe in HIP 17225, H...'
+bio_de: 'Professor Cora Shaw ist eine Wissenschaftlerin und die Nachfolgerin von Ishmael Palin als Direktorin
+  des Palin Institute. Im April 3302 kündigte Palin seinen Rückzug aus der aktiven Forschung an, wobei
+  er „dunkle Kräfte“ anführte, die seinen Idealen entgegenwirkten, und übertrug die Direktion an Shaw,
+  die er als seine engste Verbündete seit vielen Jahren bezeichnete.
 
+
+  Unter Shaws Leitung setzte das Palin Institute seine Forschung an Unknown Artefacts und Meta-Legierungen
+  fort und bewahrte seine Stellung als führende Autorität für Thargoiden-bezogene Phänomene. Shaw arbeitete
+  außerdem während der frühen Thargoiden-Konflikte mit Aegis zusammen und trug zum wissenschaftlichen
+  Verständnis der außerirdischen Bedrohung bei. Ihre Führung des Instituts bewahrte Palins Vermächtnis,
+  während sie sich gleichzeitig der sich rasch entwickelnden Thargoiden-Krise anpasste, die die galaktischen
+  Angelegenheiten in den folgenden Jahrzehnten bestimmen sollte.'
 ---
 
 

@@ -23,9 +23,18 @@ second_economy: Industrial
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Biruni Port, ein Sternenhafen im Niflhel-System, beherbergte 3304 Senator Caspian Leopolds Initiative
-  zum Bau eines zivilen Rehabilitationszentrums für die von den intensivierten Militäroperationen Betroffenen.
+bio_de: 'Senator Caspian Leopold wählte Biruni Port als Standort für ein ehrgeiziges Rehabilitationszentrum,
+  das darauf ausgelegt war, Zivilisten zu unterstützen, die durch verstärkte militärische Aktionen in
+  benachbarten Systemen vertrieben worden waren. Das Projekt spiegelte die wachsenden Besorgnisse des
+  Senats über Kollateralschäden aus den sich ausweitenden Grenzkampagnen des Imperiums wider, und Niflhel
+  Corp leistete logistische Unterstützung für die Bauarbeiten.
 
+
+  Später im selben Jahr erschien Biruni Port in einer breiteren GalNet-Berichterstattung, als Aisling
+  Duvals Antisklavereikampagne mit Universal Liberty zu Unchain verschmolz und Lori Jameson die Aktivitäten
+  der League of Reparation verurteilte. Die Station diente damit sowohl als physischer Rehabilitationsort
+  als auch als symbolischer Ort, an dem sich widersprüchliche Erzählungen über imperiale Reformen und
+  Selbstjustiz überschnitten.'
 ---
 
 <!-- AUTO-GENERATED -->

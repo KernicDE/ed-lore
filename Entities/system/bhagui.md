@@ -28,10 +28,19 @@ bio: A Federal industrial corporate system with four and a half million inhabita
   galactic attention in late 3304 when its citizens attempted to resurrect the ancient Earth tradition
   of Oktoberfest.
 reserve: Pristine
-bio_de: Bhagui ist ein föderales industrielles Unternehmenssystem mit viereinhalb Millionen Einwohnern,
-  das Ende 3304 kurzzeitig galaktisches Aufsehen erregte, als seine Bürger versuchten, die alte Erdtradition
-  des Oktoberfestes wiederzubeleben.
+bio_de: 'Ende 3304 kündigten die Bürger von Bhagui einen ehrgeizigen Plan an, das Oktoberfest wiederzubeleben,
+  das uralte bayerische Erntefest, das auf der Erde über ein Jahrtausend lang Bestand gehabt hatte. Mould
+  Federal Mining Incorporated, die kontrollierende Unternehmensfraktion des Systems, unterstützte die
+  Initiative mit einer offenen Bestellung von Fleisch, Fisch und Bier und versprach Belohnungen an Piloten,
+  die Vorräte nach Leavitt Port lieferten.
 
+
+  Die Feier enthüllte eine sanftere Seite der Unternehmenskultur der Föderation, in der selbst Bergbaukonglomerate
+  den Wert kultureller Traditionen für die Aufrechterhaltung der Moral unter Industriearbeitnehmern erkannten.
+  Obwohl die Verbindungen des Systems zu Herculean Machines und Achilles Corporation es in das umfassendere
+  Netzwerk von Technologie- und Rohstoffgewinnungsunternehmen einordneten, zeigte Bhaguis Oktoberfest-Kampagne,
+  wie Grenzgesellschaften trotz ihrer Trennung von der Geburtsstätte der Menschheit durch Hunderte von
+  Lichtjahren danach strebten, ihre Bindungen an das Erbe der Erde zu bewahren.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -13,10 +13,20 @@ related_entities:
 - dohkwithi
 bio: The governing body of the Alliance in early 3301, the Alliance of Independent Systems under Prime
   Minister Edmund Mahon maintained strict neutrality during the Lugh secession crisis.
-bio_de: Die Regierungskörperschaft der Allianz zu Beginn des Jahres 3301, die Alliance of Independent
-  Systems unter Premierminister Edmund Mahon, wahrte während der Sezessionskrise in Lugh eine strenge
-  Neutralität.
+bio_de: 'Im März 3301 übermittelte Premierminister Edmund Mahon der Crimson State Group und anderen Separatisten
+  aus Lugh eine unmissverständliche Botschaft: Die Allianz würde sich nicht in die föderale Verwaltung
+  des Systems einmischen. Mahon erklärte, dass keine Gesetze gebrochen und keine Rechte missbraucht worden
+  seien, und erklärte, dass jeder Antrag auf Aufnahme in die Allianz automatisch abgelehnt würde, bis
+  sich Lugh vollständig von der Föderation abgespalten habe.
 
+
+  Diese Position spiegelte sowohl den legalistischen Ansatz der Allianz in den Beziehungen zwischen den
+  Supermächten als auch ihre strategische Zurückhaltung wider. Anders als das Imperium, das die Schwäche
+  der Föderation möglicherweise ausgenutzt hätte, um seinen Einfluss auszudehnen, stellte die Allianz
+  unabhängiger Systeme unter Mahon stabile diplomatische Grenzen über territoriale Opportunismus. Die
+  Haltung enttäuschte Lugh-Separatisten, die auf die Unterstützung der Allianz gehofft hatten, bewahrte
+  aber den Ruf der Supermacht für prinzipielle Nichteinmischung – einen Ruf, der später Systeme anziehen
+  sollte, die Zuflucht vor internen Konflikten des Imperiums und der Föderation suchten.'
 ---
 
 

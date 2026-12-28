@@ -16,13 +16,18 @@ bio: 'Meene Defence Force is a organization active in Elite Dangerous lore from 
   Gibson Kincaid''s re-election as Alliance President, the foiled raid on Ram Tah''s Phoenix Base, the
   FSS targeting The Mars T...; Weekly summary covering the mercenary incursion against Ram Tah''s Phoenix
   Base in Meene, the FSS suspension of Lieutenant Inspector Ramesh Thorne, ...'
-bio_de: 'Meene Defence Force ist eine Organisation, die im Hintergrund von Elite Dangerous von 3304-10-19
-  bis 3304-11-30 aktiv war. Sie wird häufig mit Meene, Phoenix Base und Ram Tah in Verbindung gebracht.
-  Zu den wichtigsten Aktivitäten zählen: Wöchentliche Zusammenfassung zur Wiederwahl von Gibson Kincaid
-  als Präsident der Allianz, zum vereitelten Überfall auf Ram Tahs Phoenix Base, zur Zielausrichtung des
-  FSS auf The Mars T...; Wöchentliche Zusammenfassung über den Söldnereinfall gegen Ram Tahs Phoenix Base
-  in Meene, zur Suspendierung von Leutnant Inspektor Ramesh Thorne durch den FSS, ...'
+bio_de: 'Die Meene Defence Force ist die örtliche Sicherheitsbehörde im Meene-System und für den Schutz
+  von Ram Tahs Forschungsaußenposten Phoenix Base verantwortlich. Im November 3304 leitete der Sicherheitschef
+  Harper Vargas von der Meene Defence Force nach einer Scharmützel mit Söldnern, die es auf Phoenix Base
+  abgesehen hatten, eine Operation ein, um besetzte und beschädigte Rettungskapseln aus den Söldnerschiffen
+  zu bergen, die Überlebenden zu verhören und ihre Auftraggeber zu identifizieren.
 
+
+  Die Streitmacht arbeitete in Abstimmung mit der HIP 29241 Green Party zusammen, um die Bergungsinitiative
+  zu überwachen, und setzte auf gesuchte Schiffe Kopfgelder aus, um mitwirkende Piloten zu schützen. Die
+  Rolle der Meene Defence Force bei der Verteidigung von Ram Tahs xenologischen Forschungen zeigte, wie
+  Sicherheitsorganisationen an der Grenze die Unterstützung unabhängiger Piloten nutzten, um nach unternehmensgesponserten
+  Angriffen auf wissenschaftliche Einrichtungen Informationen zu sammeln.'
 ---
 
 

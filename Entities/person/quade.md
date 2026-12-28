@@ -10,13 +10,17 @@ bio: 'Quade is a Pirate in Elite Dangerous lore, active from 3301-08-13 to 3301-
   United Offensive have rescued scores of marked slaves from Kumo Crew vessels in the Pegasi sector.;
   Officials at Ocrinox''s Orbiter announced plans to build a state-of-the-art resettlement facility for
   Pegasi Pirate War refugees.'
-bio_de: 'Quade ist ein Pirat in der Hintergrundgeschichte von Elite Dangerous und war vom 13.08.3301 bis
-  zum 29.09.3301 aktiv. Zugehörigkeiten: Libertas Cooperative, Kumo Crew. Zu den bemerkenswerten Aktivitäten
-  gehören: Imperiale Kommandanten, die an der United Offensive teilnahmen, haben Dutzende gekennzeichneter
-  Sklaven von Schiffen der Kumo Crew im Pegasi-Sektor gerettet. Die Verantwortlichen von Ocrinox''s Orbiter
-  kündigten Pläne für den Bau einer modernen Umsiedlungseinrichtung für Flüchtlinge des Pegasi Pirate
-  War an.'
+bio_de: 'Commander Quade ist ein föderaler Pilot, der im August 3301 an der United Offensive gegen die
+  Kumo Crew im Pegasi-Sektor teilnahm. Quade unterzeichnete seinen Bericht von den Frontlinien des Pegasi-Piratenkrieges,
+  in dem er die imperiale Rettung von markierten Sklaven von Schiffen der Kumo Crew und ihre Umsiedlung
+  an einen sicheren Ort durch Kommandeure der Sirius Corporation dokumentierte.
 
+
+  Quades Berichte hoben die humanitäre Dimension des Konflikts hervor, darunter den Fall von Aasha, einer
+  ehemaligen imperialen Sklavin und Maschinenbauingenieurin, die aus der Stasis an Bord eines Piratenschiffes
+  in Comanga gerettet wurde. Seine Berichterstattung lieferte eine seltene unabhängige Bestätigung der
+  Zusammenarbeit zwischen imperialen und föderalen Kräften während einer der größten Antipirateriekampagnen
+  des frühen 34. Jahrhunderts.'
 ---
 
 

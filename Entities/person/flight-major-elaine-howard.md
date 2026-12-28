@@ -9,6 +9,9 @@ related_entities:
 - captain-yuen
 - hermine-delarue
 - rendezvous-point
+bio_de: „Flight Major“ ist der Rang, den sie während ihres Dienstes in der Aufklärungs- und Erkundungsflügelsektion
+  der Allianz bekleidete, was sich in den Dienstplantafeln und Funkprotokollen der Expedition Distant
+  Worlds 3 widerspiegelt. Das vollständige Profil finden Sie unter Elaine Howard.
 ---
 
 <!-- AUTO-GENERATED -->

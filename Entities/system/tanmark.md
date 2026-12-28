@@ -30,12 +30,18 @@ bio: 'Tanmark is a system in Elite Dangerous, significant from 3301-02-24 to 330
   The Defence Force of Tanmark and the Farmers Union of Kappa Fornacis announced success in increasing
   local Lucan Onionhead production.'
 reserve: Depleted
-bio_de: 'Tanmark ist ein System in Elite Dangerous, das vom 24.02.3301 bis zum 12.07.3307 von Bedeutung
-  war. Im Zusammenhang mit Defence Force of Tanmark. Zu den nennenswerten Ereignissen gehören: Die Canonn
-  Interstellar Research Group entschlüsselte einen Teil der Übertragungen von Unbekannten Artefakten (AEOs)
-  und entdeckte, dass diese schematische Diagramme enthalten...; Die Defence Force of Tanmark und die
-  Farmers Union of Kappa Fornacis verkündeten den Erfolg bei der Steigerung der örtlichen Lucan-Onionhead-Produktion.'
+bio_de: 'Tanmark ist ein Imperium-System, das für seine Rolle im Onionhead-Handel und in der landwirtschaftlichen
+  Produktion bekannt ist. Anfang 3301 ging die Defence Force of Tanmark eine Partnerschaft mit der Farmers
+  Union of Kappa Fornacis ein, um die lokale Produktion von Lucan Onionhead zu steigern, und lieferte
+  dafür über 500.000 Tonnen Landanreicherungssysteme nach Cassie-L-Peia. Das Büro von Präsidentin Jasmina
+  Halsey betonte erneut, dass Onionhead in allen Föderationsgerichtsbarkeiten illegal sei, und verdeutlichte
+  damit die Spannung zwischen dem Verbot der Föderation und den lokalen landwirtschaftlichen Volkswirtschaften.
 
+
+  Das System wurde auch mit der xenologischen Forschung in Verbindung gebracht, als die Canonn Interstellar
+  Research Group im Jahr 3301 Übertragungen von Unknown Artefacts entschlüsselte. Tanmarks zweifache Bedeutung
+  im Rauschgifthandel und in der frühen Forschung über Außerirdische veranschaulicht, wie Rand-Systeme
+  zu Schwerpunkten zahlreicher galaxisweiter Kontroversen werden konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

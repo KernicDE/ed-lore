@@ -13,10 +13,21 @@ related_entities:
 - far-god-cult
 bio: An independent faction active in mid-3304, Cobra Wing pursued the controversial goal of establishing
   Thargoid inter-species communication research at a new outpost in the Ebor system.
-bio_de: Eine unabhängige Fraktion, die Mitte 3304 aktiv war, verfolgte Cobra Wing das umstrittene Ziel,
-  die interspeziesbezügliche Kommunikationsforschung mit den Thargoiden in einem neuen Außenposten im
-  Ebor-System zu etablieren.
+bio_de: 'Im Juli 3304 kündigte Cobra Wing eine ambitionierte und umstrittene Initiative an: den Bau eines
+  eigens für die Forschung bestimmten Außenpostens im Ebor-System, um die interspezifische Kommunikation
+  der Thargoiden zu untersuchen. Während sich die meisten Maßnahmen gegen fremde Arten auf militärische
+  Abschreckung konzentrierten, spiegelte der Ansatz von Cobra Wing den Einfluss der Church of Eternal
+  Void und des Far-God-Kults wider – Fraktionen, die Kontakte mit Außerirdischen durch eine theologische
+  statt einer strategischen Brille betrachteten.
 
+
+  Die Kampagne erhielt enthusiastische Unterstützung von Piloten, und der Außenposten wurde bald einsatzbereit.
+  Die Forscher von Cobra Wing begannen, von den Anlagen der Morris Enterprise aus, die Verhaltensmuster
+  der Thargoiden auf Anzeichen sprachlicher oder symbolischer Kommunikation zu analysieren. Obwohl Mainstream-Wissenschaftler
+  und Vertreter von Aegis zutiefst skeptisch blieben, stellte das Projekt einen seltenen Versuch dar,
+  die rätselhafteste Intelligenz der Galaxis zu verstehen, statt sie zu vernichten. Die Arbeit von Cobra
+  Wing stellte die vorherrschende Annahme infrage, dass die einzige für die Menschheit tragfähige Beziehung
+  zu den Thargoiden ein totaler Krieg sei.'
 ---
 
 

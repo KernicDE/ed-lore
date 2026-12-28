@@ -28,12 +28,19 @@ bio: 'Novas is a system in Elite Dangerous, significant from 3302-11-03 to 3308-
   Salvation, Alliance, Imperial Navy. Notable events include: Thargoid fleets invade the Didio, Novas,
   and Sosong systems, placing over ten billion lives at risk.; Sirius Corporation claims the Thargoid
   incursions prove the necessity of its strategic defence pact with the Alliance.'
-bio_de: 'Novas ist ein System in Elite Dangerous, das vom 03.11.3302 bis zum 29.06.3308 von Bedeutung
-  war. Es steht in Verbindung mit Salvation, der Allianz und der Imperial Navy. Bemerkenswerte Ereignisse
-  sind: Thargoid-Flotten dringen in die Systeme Didio, Novas und Sosong ein und bringen damit über zehn
-  Milliarden Menschenleben in Gefahr. Die Sirius Corporation erklärt, die Thargoid-Einfälle belegten die
-  Notwendigkeit ihres strategischen Verteidigungspakts mit der Allianz.'
+bio_de: 'Novas ist ein System, das im Mai 3308 zu den von Thargoid-Streitkräften überfallenen Systemen
+  gehörte. Der Einfall der Thargoids in Novas, zusammen mit Didio und Sosong, wurde zunächst durch den
+  Einsatz von Salvations einzigartigen, auf Guardian-Technologie beruhenden Superwaffen zurückgeschlagen
+  – ein Sieg, der alle drei Supermächte davon überzeugte, Azimuth Biotech bei der Weiterentwicklung dieser
+  Technologie zu unterstützen.
 
+
+  Die erfolgreiche Verteidigung von Novas stellte einen Wendepunkt im Krieg gegen die Thargoids dar, da
+  sie zeigte, dass Salvations Waffen Thargoid-Schiffe in einem Ausmaß neutralisieren konnten, das zuvor
+  für unmöglich gehalten worden war. Jedoch offenbarte das spätere Scheitern der Proteus-Welle bei HIP
+  22460 die katastrophalen Risiken, die mit dem Vertrauen auf Azimuths Technologie verbunden waren, und
+  die Thargoids kehrten schließlich mit noch größerer Stärke in Systeme wie Novas zurück, als die Maelstroms
+  eintrafen.'
 ---
 
 

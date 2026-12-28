@@ -8,6 +8,17 @@ related_entities:
 - hermine-delarue
 - distant-worlds
 - beagle-point
+bio_de: 'Eorl Auwsy SY-Z d13-450. Eine Systembezeichnung, die einem alles und nichts verrät: Koordinaten
+  in einem galaktischen Raster, ein Stern ungewissen Typs, ein Ort auf keiner Touristenroute.
+
+
+  Die Expedition Distant Worlds 3 durchquerte Dutzende solcher Systeme. Die meisten erregten keine besondere
+  Erwähnung. Dieses erscheint in den Aufzeichnungen, weil jemand – Jasmina Halsey, Hermine Delarue oder
+  ein Routenplaner, dessen Name nie vermerkt wurde – es als Wegpunkt auf dem langen Marsch in Richtung
+  Beagle Point und darüber hinaus notierte. Systeme mit Namen wie Eorl Auwsy SY-Z d13-450 bilden das Verbindungsgewebe
+  der Tiefraumforschung: einzeln unscheinbar, in ihrer Gesamtheit unentbehrlich. Ohne sie könnten die
+  großen Expeditionen ihre Routen nicht über die Galaxie hinweg verknüpfen. Jedes ist ein Komma in einem
+  Lichtjahre umspannenden Satz.'
 ---
 
 <!-- AUTO-GENERATED -->

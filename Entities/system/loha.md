@@ -27,9 +27,17 @@ inara_url: https://inara.cz/elite/starsystem/?search=Loha
 bio: A Federal industrial system where a long-standing corporate rivalry exploded into open warfare in
   late 3304.
 reserve: Major
-bio_de: Ein föderales Industriesystem, in dem eine langjährige Rivalität zwischen Unternehmen Ende 3304
-  in offenen Krieg ausbrach.
+bio_de: 'Loha ist ein föderales Unternehmenssystem mit einer Bevölkerung von fast vierundzwanzig Millionen
+  und einer Industriewirtschaft, das von der Fraktion Federal Liberal Command kontrolliert wird. Im November
+  3304 eskalierte eine erbitterte Rivalität zwischen Loha Holdings und der New Loha Party nach Jahren
+  schwelender Spannungen zu einem offenen Konflikt.
 
+
+  Loha Holdings beschuldigte seine Rivalen, Transportschiffe gekapert und ihre Besatzungen ermordet zu
+  haben, wobei die New Loha Party diese Vorwürfe als eine falsche-Flagge-Operation abtat, die darauf abzielte,
+  sie zu diskreditieren. Da keine der beiden Seiten über ausreichende Streitkräfte verfügte, um allein
+  zu siegen, wandten sich beide Fraktionen an unabhängige Kampfpiloten und boten erhebliche Belohnungen
+  für Unterstützung in einem wochenlangen Kampf um die Kontrolle des Systems.'
 ---
 
 <!-- AUTO-GENERATED -->

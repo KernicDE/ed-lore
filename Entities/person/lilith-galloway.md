@@ -9,12 +9,17 @@ bio: 'Lilith Galloway is a Engineer in Elite Dangerous lore, active from 3304-06
   with Aegis. Notable activities include: Weekly summary covering the Socho system being overtaken by
   the Socho Gold Raiders, Aegis''s Eagle Eye success in repelling Thargoids, five ships de...; The campaign
   to repair starports in the Pleiades Nebula receives huge quantities of construction materials.'
-bio_de: Lilith Galloway ist eine Ingenieurin in der Hintergrundwelt von Elite Dangerous und war vom 1.
-  Juni 3304 bis zum 17. April 3305 aktiv. Sie ist Aegis angegliedert. Zu den nennenswerten Aktivitäten
-  zählen ein Wochenbericht über die Übernahme des Systems Socho durch die Socho Gold Raiders und den Erfolg
-  von Aegis im Rahmen von Eagle Eye bei der Abwehr der Thargoids. Außerdem erhielt die Kampagne zur Reparatur
-  der Sternenhäfen im Gebiet der Pleiades Nebula enorme Mengen an Baumaterialien.
+bio_de: 'Lilith Galloway ist Senior Engineer bei Aegis und spielte eine Schlüsselrolle im Programm der
+  Organisation für Guardian-Technologie. Im April 3305 kündigte sie die Partnerschaft von Aegis mit dem
+  Ingenieur Ram Tah an, um Guardian-bezogene Technologie in größerem Maßstab herzustellen, und setzte
+  damit Aegis’ beträchtliche Ressourcen für die Produktion von Hybridwaffen ein.
 
+
+  Galloway bestätigte, dass Technologiehändler lizenzierte Vertreiber der Trident-, Javelin- und Lance-XG-Jäger
+  bleiben würden. Ihre Führung in der Partnerschaft zwischen Aegis und Ram Tah half dabei, die Guardian-Technologieforschung
+  innerhalb der primären anti-xenonischen Organisation der Menschheit zu institutionalisieren und die
+  nachhaltige Entwicklung der Hybridmodule zu sichern, die im Kampf gegen die Thargoiden entscheidend
+  wurden.'
 ---
 
 

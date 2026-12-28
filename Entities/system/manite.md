@@ -27,9 +27,16 @@ inara_url: https://inara.cz/elite/starsystem/?search=Manite
 bio: An Imperial industrial system, Manite was among the systems affected by the technological plague
   that crippled starports across inhabited space in early 3302.
 reserve: Major
-bio_de: Manite ist ein imperiales Industriesystem und gehörte zu den Systemen, die von der technologischen
-  Seuche betroffen waren, die Anfang 3302 Sternenhäfen im gesamten bewohnten Raum lahmlegte.
+bio_de: 'Manite ist ein imperiales Industriesystem mit mittlerem Sicherheitsrating und einer auf industrielle
+  Produktion und Rohstoffabbau basierenden Wirtschaft. Anfang 3302 war das System von der technologischen
+  Seuche betroffen, als Iren''s Dock, seine wichtigste Orbitstation, anfing, die mysteriösen Fehlfunktionen
+  zu erleiden, die später mit Störungen durch Unknown Artefacts in Verbindung gebracht wurden.
 
+
+  Während einige Sternenhäfen bis Mai 3302 durch den Einsatz von Meta-Alloys wiederhergestellt wurden,
+  gehörte Iren''s Dock in Manite weiterhin zu denen, die geschlossen blieben. Dies unterstrich sowohl
+  die lückenhafte Verfügbarkeit des Gegenmittels als auch die anhaltende Anfälligkeit orbitaler Infrastruktur
+  für fremde technologische Störungen während der ersten Welle der Thargoiden-bezogenen Phänomene.'
 ---
 
 <!-- AUTO-GENERATED -->

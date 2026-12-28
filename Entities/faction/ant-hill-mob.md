@@ -16,13 +16,20 @@ bio: 'Ant Hill Mob is a organization active in Elite Dangerous lore from 3302-10
   Hill Mob, Maia''s controlling faction, launched an offensive against the Pleiades Resource Enterprise
   after the Federation stationed a Farra...; The Pleiades Resource Enterprise has successfully overcome
   resistance from the Ant Hill Mob to gain a foothold in the Maia system.'
-bio_de: 'Ant Hill Mob ist eine Organisation, die in der Lore von Elite Dangerous vom 27.10.3302 bis zum
-  17.11.3302 aktiv ist. Sie wird häufig mit Pleiades Resource Enterprise, Maia und Obsidian Orbital in
-  Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: The Ant Hill Mob, die kontrollierende
-  Fraktion von Maia, startete einen Angriff gegen Pleiades Resource Enterprise, nachdem die Föderation
-  ein Farra... stationiert hatte; Die Pleiades Resource Enterprise hat den Widerstand der Ant Hill Mob
-  erfolgreich überwunden und sich im Maia-System einen Stützpunkt gesichert.'
+bio_de: 'The Ant Hill Mob ist eine unabhängige Fraktion, die wiederholt die Kontrolle der Pleiades Resource
+  Enterprise über das System Maia im Plejaden-Nebel herausgefordert hat. Im November 3302 initiierte die
+  Mob eine Militärkampagne mit dem Ziel, die Position des der Föderation nahestehenden Enterprise in Maia
+  zu schwächen, wobei Hunderte unabhängige Piloten die Bemühungen unterstützten, indem sie Kämpfer von
+  PRE angriffen und Kampfwaffen an die Sicherheitskräfte des Systems lieferten.
 
+
+  Trotz anhaltender unabhängiger Opposition behauptete die Pleiades Resource Enterprise ihre Position
+  und ging siegreich aus dem Konflikt hervor. Eine Sprecherin von PRE erklärte, dass „die galaktische
+  Gemeinschaft unsere Position in Maia unterstützt“ und dass „The Ant Hill Mob akzeptieren muss, dass
+  die Pleiades Resource Enterprise hier bleiben wird“. Der Widerstand von The Ant Hill Mob stellte einen
+  der frühen Versuche unabhängiger Fraktionen dar, die föderale Expansion in die Plejaden anzufechten
+  – eine Region, die bald zum Epizentrum des Thargoid-Konflikts und zu einem der am stärksten strategisch
+  umkämpften Sektoren der Galaxis werden sollte.'
 ---
 
 

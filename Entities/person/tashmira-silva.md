@@ -10,13 +10,20 @@ bio: 'Tashmira Silva is a President in Elite Dangerous lore, active from 3304-09
   of the Fazia Silva homicide investigation with no convictions and Tashmira Silva assuming control of
   her sis...; President Gibson Kincaid is removed from office by the Alliance Assembly on charges of treason,
   murder and corruption, and is detained while attemp...'
-bio_de: 'Tashmira Silva ist eine Präsidentin in der Hintergrundgeschichte von Elite Dangerous und war
-  vom 14. September 3304 bis zum 13. Juni 3305 aktiv. Sie ist der Allianz und Alliance Interpol zugehörig.
-  Zu den nennenswerten Aktivitäten gehören: eine wöchentliche Zusammenfassung über den Abschluss der Mordermittlungen
-  im Fall Fazia Silva ohne Verurteilungen und Tashmira Silvas Übernahme der Kontrolle über […]; Präsident
-  Gibson Kincaid wird vom Allianz-Parlament wegen Hochverrats, Mordes und Korruption seines Amtes enthoben
-  und wird festgenommen, während er versucht, […].'
+bio_de: 'Tashmira Silva ist eine Unternehmensführungskraft, die die Kontrolle über das Unternehmensimperium
+  der Familie Silva übernahm, nachdem ihre Schwester Fazia Silva im Oktober 3304 ermordet worden war.
+  Fazia hatte bei der Präsidentschaftswahl der Allianz kandidiert, als sie auf Hume Orbital vergiftet
+  wurde – ein Mord, der offiziell unaufgeklärt bleibt, bei dem jedoch weithin ein Zusammenhang mit politischen
+  Rivalen vermutet wurde.
 
+
+  Tashmiras bedeutendster politischer Einsatz kam Mitte 3305, als sie privat einen Bericht der Wallglass
+  Investigations Agency über den Tod ihrer Schwester in Auftrag gab. Der Bericht deckte zusammen mit der
+  Aussage von Admiral Frederick Yamamoto Gibson Kincaids Verschwörung zur Ermordung von Fazia Silva sowie
+  sein umfassenderes Muster aus Verrat, Mord und Korruption auf. Tashmiras öffentliche Erklärung nach
+  Kincaids Amtsenthebung – „Die Allianz ist von einer derart korrupten Präsenz gereinigt worden“ – unterstrich
+  sowohl ihren persönlichen Verlust als auch ihre Rolle bei der Aufdeckung einer der schwerwiegendsten
+  Verfassungskrisen in der Geschichte der Allianz.'
 ---
 
 

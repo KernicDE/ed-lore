@@ -9,6 +9,13 @@ related_entities:
 - nomad
 - faulcon-delacy
 - vista-genomics
+bio_de: Der biologische Scanner Mk II ist ein verbessertes exobiologisches Probenahmemodul, das von Faulcon
+  DeLacy als Standardausrüstung für das von einem Schiff ausgestartete Erkundungsschiff Nomad eingeführt
+  wurde. Er bietet eine größere Reichweite als frühere Scanner und ermöglicht es Piloten, biologische
+  Oberflächensignale direkt vom Schiff aus zu lokalisieren. Während der gemeinsamen Initiative von Vista
+  Genomics und Faulcon DeLacy im Sanguineous Rim im Juli 3312 wurde dem Scanner zugeschrieben, dass die
+  exobiologische Probenahme und Forschung damit effizienter ausfällt als mit früheren Ausrüstungskombinationen
+  für Forscher.
 ---
 
 <!-- AUTO-GENERATED -->

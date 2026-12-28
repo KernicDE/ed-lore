@@ -10,14 +10,19 @@ bio: 'Maddox Hurd is a President in Elite Dangerous lore, active from 3304-08-17
   Hurd''s criminal connections causing investor flight from Herculean Machines, the announcement of Alliance
   presidenti...; Weekly summary covering Vanya Driscoll''s analysis of Alliance presidential candidates,
   Lloyd Hardacre''s arrest after his robot exposed corporate fr...'
-bio_de: 'Maddox Hurd ist ein Präsident in der Hintergrundgeschichte von Elite Dangerous und war vom 17.08.3304
-  bis zum 03.01.3305 aktiv. Er war mit Herculean Machines, Supratech und der Allianz verbunden. Zu den
-  nennenswerten Aktivitäten zählen: eine wöchentliche Zusammenfassung über Maddox Hurds kriminelle Verbindungen,
-  die zur Investorenflucht aus Herculean Machines führten, sowie die Ankündigung der Präsidentschaftswahlen
-  der Allianz…; eine wöchentliche Zusammenfassung über Vanya Driscolls Analyse der Präsidentschaftskandidaten
-  der Allianz und über Lloyd Hardacres Verhaftung, nachdem sein Roboter Unternehmensbetrug aufgedeckt
-  hatte…'
+bio_de: 'Maddox Hurd ist der Gründer und CEO von Herculean Machines, einem Technologieunternehmen, das
+  im Jahr 3304 in eine hochkarätige Rivalität mit Supratech um das Design persönlicher Computer verwickelt
+  wurde. Hurds Unternehmen entwickelte den Duradrive, einen robusten persönlichen Computer, der Supratechs
+  rivalisierenden Torc schließlich auf der Rackham Ultratech Expo übertraf und so Unternehmensfinanzierung
+  sowie Marktdynamik sicherte.
 
+
+  Hurds Karriere erlitt einen erheblichen Rückschlag, als freigegebene Unterlagen des Federal Security
+  Service enthüllten, dass er beim Aufbau seines Unternehmens fünf Jahre zuvor finanzielle Zuwendungen
+  von Personen angenommen hatte, die mit organisierten Verbrechensnetzwerken verbunden waren, darunter
+  der Red Family. Hurd wies die Enthüllung als eine von Supratech inszenierte Schmutzkampagne zurück,
+  und Herculean Machines erholte sich ausreichend, um die Expo zu dominieren. Sein öffentliches Auftreten
+  ist geprägt von aggressivem Konkurrenzkampf und scharfer Kritik an konkurrierenden Unternehmen.'
 ---
 
 

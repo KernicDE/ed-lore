@@ -7,9 +7,19 @@ last_seen_date: '3303-07-15'
 mention_count: 4
 bio: The Ocellus starport is a spherical station design prioritising research facilities, exemplified
   by The Oracle in the Pleiades.
-bio_de: Der Ocellus-Sternenhafen ist ein kugelförmiges Stationsdesign, das Forschungseinrichtungen in
-  den Vordergrund stellt, wie beispielsweise The Oracle in den Plejaden.
+bio_de: 'Der Ocellus-Sternenhafen ist ein unverwechselbares Stationsdesign, das durch seinen kugelförmigen
+  Hauptkörper und äußere Andockarme gekennzeichnet ist und ihm das Aussehen eines massiven mechanischen
+  Seeigels verleiht. Das Design priorisiert Forschungs- und wissenschaftliche Einrichtungen, wodurch Ocellus-Stationen
+  beliebte Optionen für den Einsatz in der Nähe wissenschaftlich interessanter Orte sind.
 
+
+  Die bekannteste Ocellus-Station ist The Oracle, die 3303 in den Pleiades Sector IR-W d1-55 verlegt wurde,
+  um dort ein eigenes Forschungszentrum an einer Thargoid-Strukturstätte zu errichten. Administrator Ahmed
+  hoffte, die Einrichtung würde dabei helfen, grundlegende Fragen zu Thargoid-Absichten und -Kommunikation
+  zu beantworten. The Oracle erlitt später schwere Schäden während der Thargoid-Eskalation und wurde zu
+  einem der prominentesten zivilen Verluste des frühen Thargoid-Krieges. Das Ocellus-Design bleibt in
+  der gesamten Galaxis im Einsatz und wird für seine Forschungskapazitäten und sein unverwechselbares
+  Profil geschätzt.'
 ---
 
 # Ocellus starport

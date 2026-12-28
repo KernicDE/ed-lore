@@ -27,9 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Gandii
 bio: A Federal democratic system with an industrial economy, Gandii became a proving ground for aspiring
   pirates seeking entry into the Kumo Crew.
 reserve: Major
-bio_de: Gandii ist ein föderatives demokratisches System mit einer Industriewirtschaft und wurde zu einem
-  Prüfstein für angehende Piraten, die sich der Kumo Crew anschließen wollten.
+bio_de: 'Gandii ist ein föderales demokratisches System mit fast vierzig Millionen Einwohnern und einer
+  Industriewirtschaft, das von den New Gandii Democrats kontrolliert wird. Mitte 3301 wurde es von Archon
+  Delaine als Ziel für einen brutalen Initiationsritus ausgewählt: Die Hand Gang of Gandii erhielt den
+  Befehl, das System zu besetzen, wobei Erfolg ihnen die volle Mitgliedschaft in der Kumo Crew einbringen
+  sollte, während Scheitern bedeutete, dass sie „wahrscheinlich nie wieder gesehen werden“ würden.
 
+
+  Die Kampagne zog Piraten und Söldner ins System, doch der Aufruf der Hand Gang an potenzielle Verbündete
+  brachte enttäuschend wenige Rekruten. Gandii''s Verwandlung von einem stabilen föderalen Besitz in ein
+  Piratenschlachtfeld veranschaulichte, wie Delaines expansionspolitische Maßnahmen die Staatsführung
+  im gesamten Pegasi-Sektor durcheinanderbrachten und demokratische Verwaltung durch kriminelle Kriegsherrschaft
+  ersetzten.'
 ---
 
 <!-- AUTO-GENERATED -->

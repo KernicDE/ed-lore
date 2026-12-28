@@ -16,14 +16,20 @@ bio: 'Pleiades Resource Enterprise is a corporation active in Elite Dangerous lo
   include: The Federation has issued a public appeal for exploration data in the Pleiades Nebula, coordinated
   by the Pleiades Resource Enterprise, to gather c...; The Federation announces plans to construct a survey
   outpost in HIP 17692 to monitor Thargoid activity near the Pleiades.'
-bio_de: 'Pleiades Resource Enterprise ist ein Unternehmen, das in der Hintergrundgeschichte von Elite
-  Dangerous vom 11.08.3302 bis zum 07.07.3303 aktiv war. Es wird häufig in Verbindung mit Maia, Ant Hill
-  Mob und der Merope Expeditionary Fleet gebracht. Zu den wichtigsten Aktivitäten gehören: Die Föderation
-  hat eine öffentliche Aufforderung zur Abgabe von Erkundungsdaten im Plejadennebel herausgegeben, die
-  von Pleiades Resource Enterprise koordiniert wird, um c...; Die Föderation gibt Pläne für den Bau eines
-  Vermessungsaußenpostens in HIP 17692 bekannt, um die Thargoid-Aktivitäten in der Nähe der Plejaden zu
-  überwachen.'
+bio_de: 'Das Pleiades Resource Enterprise ist eine dem Imperium nahestehende Unternehmensfraktion, die
+  eine bedeutende Rolle bei der Ausweitung des menschlichen Einflusses in den Plejadennebel während des
+  frühen Zeitraums der Thargoid-Kontakte spielte. Ende 3302 überwand das Unternehmen erfolgreich den Widerstand
+  der Ant Hill Mob, um einen strategisch wichtigen Stützpunkt im Maia-System zu errichten. Dabei wies
+  es Behauptungen zurück, seine Expansion sei von Föderationsbeamten inszeniert worden, und beteuerte,
+  unabhängig gehandelt zu haben.
 
+
+  Der Sieg des Enterprise in Maia war Teil eines umfassenderen Musters des Wettbewerbs zwischen Unternehmen
+  und Stellvertreterkriegen von Supermächten in den Plejaden, in dem Fraktionen um die Kontrolle über
+  Systeme mit reichen Vorkommen an Meta-Legierungen und um das Potenzial für Thargoid-Forschung stritten.
+  Weniger sichtbar als große Schiffsbauer oder Medienkonglomerate, veranschaulicht das Pleiades Resource
+  Enterprise, wie Unternehmen in einer der turbulentesten Perioden der jüngeren galaktischen Geschichte
+  als Vorhut der territorialen Expansion in umkämpfte Grenzregionen dienten.'
 ---
 
 

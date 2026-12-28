@@ -7,9 +7,18 @@ last_seen_date: '3303-02-03'
 mention_count: 4
 bio: A former Imperial senator from Prism whose dramatic fall from grace and secret identity as Salomé
   made her one of the most controversial figures in Imperial politics.
-bio_de: Eine ehemalige imperiale Senatorin aus Prism, deren dramatischer Fall und deren geheime Identität
-  als Salomé sie zu einer der umstrittensten Figuren der imperialen Politik machten.
+bio_de: 'Nur wenige imperiale Karrieren endeten so spektakulär wie die von Lady Kahina Loren, der Senatorin
+  von Prism, die Ende 3302 ihres Ranges und Titels beraubt wurde, nachdem sie in einen Mordanschlag auf
+  Senator Denton Patreus verwickelt worden war. Ihrem Prozess ging ein inzwischen berühmter im Fernsehen
+  ausgetragener Schlagabtausch mit Prinzessin Aisling Duval voraus, in dem Loren die Anklagepunkte als
+  Inszenierung abtat und Duvals Angriffe mit vernichtender Verachtung erwiderte.
 
+
+  Hinter ihrer öffentlichen Persona war Loren auch als Salomé bekannt, eine von den geheimnisvollen Children
+  of Raxxla verehrte Gestalt. Die Bekenntnisse der Gruppe zu Gewalttaten, die in ihrem Namen verübt wurden,
+  und ihre Bezeichnung für sie mit diesem Alias nährten die Spekulation, dass ihr politischer Niedergang
+  mit weit tiefer gehenden Geheimnissen rund um Raxxla und die Machtstrukturen des Imperiums verbunden
+  war.'
 ---
 
 

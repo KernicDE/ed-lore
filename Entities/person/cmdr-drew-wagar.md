@@ -9,6 +9,14 @@ related_entities:
 - children-of-the-core
 - azura-initiative
 - formidine-rift
+bio_de: Im Juli 3306 führte CMDR Drew Wagar eine Expedition an Bord des Flottenträgers Shekinah – später
+  in Fimbulthul umbenannt – durch, um die verlassene Megaschiff Zurara in der Formidine Rift erneut aufzusuchen.
+  Die Reise war Teil eines allgemeinen Wiederaufflackerns des Interesses an Generationenschiffen und der
+  dunklen Geschichte des Rift, einer Region, die bereits Jahrzehnte zuvor durch das Verschwinden der Dynasty
+  Expedition berüchtigt geworden war. Wagars Arbeit trug dazu bei, die verstreuten Fragmente dieses Rätsels
+  zusammenzufügen, indem sie die Spur zurückgelassener Schiffe und verschlüsselter Aufzeichnungen verfolgte,
+  die bis heute einen Bezugspunkt für Tiefenraumforscher bilden, die die dunkleren Kapitel der Expansion
+  vor der Föderation untersuchen.
 ---
 
 <!-- AUTO-GENERATED -->

@@ -27,9 +27,17 @@ inara_url: https://inara.cz/elite/starsystem/?search=Taygeta
 bio: An independent extraction system in the Pleiades Nebula, Taygeta was the site of one of the first
   Thargoid Medusa-class Interceptor attacks on a civilian starport.
 reserve: Pristine
-bio_de: Taygeta ist ein unabhängiges Abbausystem in der Plejaden-Nebelregion und war Schauplatz eines
-  der ersten Angriffe von Thargoiden-Interceptoren der Medusa-Klasse auf einen zivilen Sternenhafen.
+bio_de: 'Taygeta ist ein unabhängiges Kooperationssystem im Plejadennebel mit einer Wirtschaft, die auf
+  Extraktion und Landwirtschaft basiert. Im Dezember 3303 wurde das System zum Schwerpunkt des Thargoid-Konflikts,
+  als Titan''s Daughter, seine wichtigste Orbitstation, von einer zuvor unbekannten Klasse von Thargoid-Schiffen
+  angegriffen wurde, die als Interceptor Medusa klassifiziert wurden.
 
+
+  Der Überfall markierte eine beängstigende Eskalation der Thargoid-Aggression, da das außerirdische Schiff
+  Abschaltfelder einsetzte, um die Verteidigung der Station zu neutralisieren, bevor es den Hauptreaktor
+  ins Visier nahm. Der Angriff verursachte erhebliche Schäden und Hunderte von Todesopfern, woraufhin
+  die Systembehörden zur Ruhe aufriefen und gleichzeitig unabhängige Piloten um Notvorräte und Unterstützung
+  bei der zivilen Evakuierung baten.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -8,6 +8,22 @@ related_entities:
 - children-of-raxxla
 - great-annihilator
 - formidine-rift
+bio_de: 'Der größte Kugelsternhaufen der Milchstraße. Zehn Millionen Sterne, gepackt in eine Kugel von
+  hundertfünfzig Lichtjahren Durchmesser, so dicht, dass der Nachthimmel jedes Planeten in seinem Inneren
+  keine Dunkelheit hätte — nur Abstufungen der Helligkeit.
+
+
+  Die Fimbulthul trägt ihren Namen nach dem Sternstrom, der mit Omega Centauri verbunden ist: dem Fimbulthul-Stream,
+  einem Strom aus Sternen, die über Milliarden Jahre durch galaktische Gezeiten aus dem Haufen gerissen
+  wurden. CMDR Drew Wagars Expedition zur Zurara im Formidine Rift führte durch diese Region und knüpfte
+  Verbindungen zwischen dem Haufen, dem Rift und der dunkleren Geschichte der Generationenschiffe. Auch
+  Operation Caldwell 1 der Children of Raxxla operierte hier und suchte zwischen den Sternen nach Antworten.
+
+
+  Omega Centauri ist alt — älter als die galaktische Scheibe selbst, möglicherweise der übrig gebliebene
+  Kern einer Zwerggalaxie, die von der Milchstraße verschlungen wurde. Er hat Zivilisationen in der ganzen
+  Galaxie aufsteigen und untergehen sehen. Er urteilt nicht. Er leuchtet einfach weiter, gleichgültig
+  gegenüber den Entdeckern, die durch seinen äußeren Halo ziehen und sich fragen, was er gesehen hat.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -10,13 +10,19 @@ bio: 'Daxton Sung is a key figure in Elite Dangerous lore, active from 3303-08-1
   ships from the Pleiades Nebula, signaling a potential end to the Federal-Imperial cold war.; Following
   the Federation''s withdrawal, the Empire has pulled its ships from the Pleiades Nebula, signaling the
   end of the Federal-Imperial cold war.'
-bio_de: 'Daxton Sung ist eine Schlüsselfigur im Hintergrund von Elite Dangerous und war vom 12.08.3303
-  bis zum 12.01.3304 aktiv. Er ist mit Imperial Herald, Aegis und der Föderation assoziiert. Zu seinen
-  bemerkenswerten Aktivitäten gehören: Die Föderation hat ihre Schiffe aus dem Plejadennebel abgezogen,
-  was auf ein mögliches Ende des Föderal-Imperialen Kalten Krieges hindeutet. Nach dem Abzug der Föderation
-  hat das Imperium seine Schiffe ebenfalls aus dem Plejadennebel abgezogen, womit der Föderal-Imperiale
-  Kalte Krieg offenbar endete.'
+bio_de: 'Daxton Sung ist ein politischer Kommentator des Imperial Herald, der den föderal-imperialen Kalten
+  Krieg im Plejadennebel im Jahr 3303 behandelte. Im August 3303 berichtete er über die Errichtung von
+  Außenposten durch die Sirius Corporation im System Merope und argumentierte, das Megakonzern spiele
+  „auf lange Sicht“ und positioniere sich in der Nähe thargoidischer Barnacles, um die Kontrolle über
+  die Meta-Legierungsgewinnung zu übernehmen, sollte sich die Föderation zurückziehen.
 
+
+  Sungs Analyse erwies sich als hellsichtig, denn beide Supermächte zogen ihre militärischen Kräfte später
+  in jenem Jahr tatsächlich aus den Plejaden ab, was den Kalten Krieg faktisch beendete. Sein Kommentar
+  hob die wachsende strategische Bedeutung thargoidischer Materialien und die Bereitschaft von Unternehmensakteuren
+  wie Sirius hervor, die durch den Rückzug der Supermächte entstehenden Lücken auszunutzen. Sungs Berichterstattung
+  veranschaulichte den Schwerpunkt des Imperial Herald auf der föderalen Unternehmensstrategie in der
+  frühen Phase des Thargoid-Kontakts.'
 ---
 
 

@@ -27,9 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Nehet
 bio: An Imperial feudal system with high security, Nehet was the site of Princess Arissa Lavigny-Duval's
   early campaign against organised crime in 3301.
 reserve: Depleted
-bio_de: Nehet ist ein imperiales Lehnsystem mit hohem Sicherheitsstandard und war 3301 der Schauplatz
-  der frühen Kampagne von Prinzessin Arissa Lavigny-Duval gegen die organisierte Kriminalität.
+bio_de: 'Nehet ist ein imperiales Feudalsystem mit einer Bevölkerung von mehr als zehn Millionen, das
+  durch seine hohe Sicherheit und seine technologieorientierte Wirtschaft auffällt. Im April 3301 wurde
+  es zu einem der ersten Erprobungsgebiete für den Antikorruptionskreuzzug von Prinzessin Arissa Lavigny-Duval,
+  als sie Angriffe gegen den Nehet Silver Ring anordnete, eine kriminelle Organisation, die im System
+  unter dem Deckmantel der Patrons of Law operierte.
 
+
+  Die Kampagne der Prinzessin gelang es, die Kriminalität auf ein beherrschbares Maß zu senken, und brachte
+  unerwartete Erträge: Die in Nehet und im benachbarten System Mictlan aufgedeckten Beweise wiesen auf
+  kriminelle Netzwerke in LTT 9810 hin und dehnten damit die Reichweite der Operation aus. Diese frühen
+  Siege festigten Arissas Ruf als Reformatorin, die bereit war, Korruption direkt anzugehen – eine Grundlage,
+  die sich als zentral für ihren erfolgreichen Anspruch auf den imperialen Thron erweisen sollte.'
 ---
 
 <!-- AUTO-GENERATED -->

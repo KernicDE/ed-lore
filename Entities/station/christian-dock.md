@@ -24,10 +24,19 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Christian Dock ist ein Sternenhafen im System Nganji. Er diente als Basis für eine unabhängige
-  wissenschaftliche Untersuchung unbekannter Artefakte und wurde Ende 3301 zum Schauplatz einer unerklärten
-  Begegnung auf geringe Distanz mit einem Schiff.
+bio_de: 'Christian Dock wurde Ende 3301 zu einem unwahrscheinlichen Zentrum außerirdischer Forschung,
+  als eine unabhängige wissenschaftliche Initiative dort ihre Arbeit aufnahm, um unbekannte Objekte zu
+  untersuchen, die in der Nähe entdeckt worden waren. Die Nähe der Station zu den Fundstellen machte sie
+  zu einer naheliegenden Basis, und der Homeland Scientific Council gewährte dem Vorhaben institutionelle
+  Unterstützung.
 
+
+  Die Forschung nahm eine beunruhigende Wendung, als Chloe Anders vom Überwachungsteam von Christian Dock
+  meldete, ein unidentifiziertes Raumschiff habe in geringer Entfernung die Station umkreist, bevor es
+  abrupt aufgebrochen sei. Der Vorfall heizte Spekulationen an, die Intelligenz, welche die Artefakte
+  erschaffen hatte, sei nun aktiv auf der Suche nach ihnen – oder nach den Menschen, die sie untersuchten.
+  Der kurze Moment wissenschaftlicher Bedeutung von Christian Dock verdeutlichte sowohl die Chancen als
+  auch die Risiken, sensible Forschung an ungeschützten zivilen Sternenhäfen anzusiedeln.'
 ---
 
 <!-- AUTO-GENERATED -->

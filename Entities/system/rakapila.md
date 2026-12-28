@@ -25,9 +25,17 @@ inara_url: https://inara.cz/elite/starsystem/?search=Rakapila
 bio: An independent corporate system with an industrial and high-tech economy, Rakapila has been the focus
   of local economic development initiatives and corporate investment.
 reserve: Common
-bio_de: Rakapila ist ein unabhängiges Wirtschaftssystem mit einer Industrie- und Hochtechnologiewirtschaft
-  und war Schwerpunkt lokaler Initiativen zur wirtschaftlichen Entwicklung sowie von Unternehmensinvestitionen.
+bio_de: 'Rakapila ist ein unabhängiges Konzernsystem mit einer Bevölkerung von ungefähr 89.000 und einer
+  Wirtschaft, die auf industrieller Fertigung und Hochtechnologie beruht. Mitte 3303 startete die People''s
+  Rakapila Progressive Party eine Warenaktion, um die Wirtschaft des Systems nach einem Bevölkerungsanstieg
+  anzukurbeln, und bat um die Lieferung von Haushaltsgeräten, Konsumtechnologie und Kleidung nach Stone
+  Enterprise.
 
+
+  Das wirtschaftliche Profil des Systems zog Anfang 3305 weitere Aufmerksamkeit auf sich, als ein Investor
+  Supratech ins Visier nahm, ein Unternehmen mit Geschäftsaktivitäten in Rakapila. Diese Entwicklungen
+  verdeutlichen, wie kleinere unabhängige Systeme gemeinschaftsgetriebene Initiativen und ausländische
+  Investitionen nutzen, um Wachstum zu steuern und ihre Wirtschaften zu diversifizieren.'
 ---
 
 <!-- AUTO-GENERATED -->

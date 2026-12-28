@@ -16,13 +16,19 @@ bio: 'Lave Radio Network is a media active in Elite Dangerous lore from 3302-03-
   Aisling Duval''s anti-slavery campaign merging with Universal Liberty to form Unchain, Lori Jameson''s
   denunciation of the Le...; Weekly summary covering the murder of INRA descendant Luca Hem by the League
   of Reparation, Aisling Duval hosting Jordan Rochester and Caspian Leop...'
-bio_de: 'Lave Radio Network ist ein Medienunternehmen, das in der Elite-Dangerous-Lore vom 03.03.3302
-  bis zum 17.06.3304 aktiv war. Häufig in Verbindung gebracht mit Lave Station, Lave Jet Family und Lave.
-  Zu den wichtigsten Aktivitäten gehören: wöchentliche Zusammenfassung zu Aisling Duvals Kampagne gegen
-  die Sklaverei, die sich mit Universal Liberty vereinigt, um Unchain zu bilden, Lori Jamesons Verurteilung
-  der Le…; wöchentliche Zusammenfassung zum Mord an Luca Hem, einem Nachkommen der INRA, durch die League
-  of Reparation sowie dazu, dass Aisling Duval Jordan Rochester und Caspian Leop… empfängt'
+bio_de: 'Das Lave Radio Network ist eine unabhängige Medienorganisation mit Sitz im Sternenhafen Lave
+  Station, die ihre Sendungen galaxisweit ausstrahlt. Im März 3302 startete das Netzwerk eine Kampagne
+  zum Bau eines neuen interstellaren Transmitterrelais im Diso-System, nachdem es entdeckt hatte, dass
+  sein bestehender Transmitter beschädigt und ausgeschlachtet worden war. Es appellierte an Piloten, Blutkristalle
+  aus dem Cherbones-System zu liefern, ein seltenes Material, das in seinen Transmittergeräten verwendet
+  wird.
 
+
+  Die Aktivitäten des Netzwerks verdeutlichten die Herausforderungen, denen unabhängige Medien in der
+  Galaxis gegenüberstehen, darunter Plünderer, die Ausrüstung ausschlachten, und steigende Immobilienpreise
+  im Lave-System. Die Kampagnen des Lave Radio Network zeigten, wie von der Gemeinschaft getragene Initiativen
+  die interstellare Kommunikationsinfrastruktur aufrechterhalten und eine Alternative zu unternehmenskontrollierten
+  Mediennetzwerken bieten können.'
 ---
 
 

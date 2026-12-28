@@ -14,10 +14,20 @@ related_entities:
 bio: A religious faction that achieved the remarkable feat of seizing control of the strategically vital
   Facece system from the Empire in early 3302, the Allied Facece Order sent shockwaves through Imperial
   political and military circles.
-bio_de: Die Allied Facece Order ist eine religiöse Fraktion, der es gelang, Anfang 3302 die strategisch
-  bedeutsame Kontrolle über das System Facece aus den Händen des Imperiums zu übernehmen, was in den politischen
-  und militärischen Kreisen des Imperiums großes Aufsehen erregte.
+bio_de: 'Im Januar 3302 gelang der Allied Facece Order, was nur wenige unabhängige Fraktionen gewagt hatten:
+  Sie eroberte die Kontrolle über Facece, ein für das Imperium von tiefgreifender strategischer Bedeutung
+  befindliches System, von den Streitkräften der Imperialen Marine. Die strategischen Siege der religiösen
+  Fraktion gegen erfahrene imperiale Kommandeure legten Schwachstellen in der territorialen Verteidigung
+  der Supermacht offen, die noch wenige Jahre zuvor undenkbar gewesen wären.
 
+
+  Die Besetzung löste im Imperium Erschütterungen aus, veranlasste Notfallsitzungen der Marineplaner und
+  warf die Frage auf, wie eine unabhängige religiöse Bewegung eine ausreichende Kampfkraft aufgebaut hatte,
+  um imperiale Streitkräfte auf ihrem eigenen Gebiet zu besiegen. Der Imperial Herald berichtete ausführlich
+  über die Krise, während Capitol die Entwicklungen mit wachsender Besorgnis verfolgte. Obwohl das System
+  Facece schließlich wieder unter imperiale Kontrolle gelangen sollte, zeigte der vorübergehende Sieg
+  der Allied Facece Order, dass selbst die am besten gesicherten Gebiete einer Supermacht durch entschlossene
+  Aufständische Fraktionen herausgefordert werden konnten.'
 ---
 
 

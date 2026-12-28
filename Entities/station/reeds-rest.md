@@ -23,9 +23,16 @@ second_economy: High Tech
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Reed’s Rest ist eine Orbitstation im Merope-System, die zu den Sternenhäfen gehörte, die während
-  der Eskalation des außerirdischen Konflikts im Jahr 3304 Ziel von Angriffen der Thargoiden wurden.
+bio_de: 'Reed''s Rest ist eine Orbitstation im Merope-System, einer Region, die an vorderster Front des
+  Kontakts zwischen Menschen und Thargoids steht. Im Januar 3304 wurde die Station von Thargoid-Streitkräften
+  angegriffen und wurde neben Obsidian Orbital im nahen Maia-System eines der jüngsten Opfer des sich
+  verschärfenden Konflikts.
 
+
+  Der Angriff verursachte erhebliche Schäden und erforderte die Evakuierung von Zivilisten sowie Notlieferungen
+  von Versorgungsgütern. Bis Mitte 3304 gehörte Reed''s Rest zu den Stationen, die wieder voll funktionsfähig
+  waren, was die Widerstandsfähigkeit der Infrastruktur in den Plejaden trotz wiederholter außerirdischer
+  Angriffe auf die Sternenhäfen der Region unter Beweis stellte.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -9,6 +9,24 @@ related_entities:
 - hermine-delarue
 - captain-yuen
 - jasmina-halsey
+bio_de: 'Praei2. Eine Sektorenbezeichnung. Eine verschlossene Tür.
+
+
+  Das Baken-Signal von CMDR Nor — beschädigt und mit der Stimme eines Toten sendend — führte bis hierher
+  zurück. Lya kartografierte die Flugbahn: durch Genehmigungen gesperrte Systeme, Koordinaten, deren Anerkennung
+  die Standard-Navigations­software verweigerte. Dem Kreuzer Guinevere der Universal Cartographics hatte
+  nichts in Praei2 zu suchen. Dennoch hatte irgendetwas ihn dorthin gelockt, oder irgendetwas hatte ihn
+  herausgelockt und lediglich eine Bake zurückgelassen.
+
+
+  Der Name bedeutet in keiner bekannten Sprache etwas. Möglicherweise ist er ein Akronym. Möglicherweise
+  eine Katalognummer, die von einem Vermessungsprogramm vergeben wurde, das nicht mehr existiert. Entscheidend
+  ist die Stille: ein Sektor, in dem Schiffe verschwinden, in dem Baken versagen, in dem die größte kartografische
+  Organisation der Galaxie zugibt, keine Karten zu besitzen.
+
+
+  Manche Schlösser gibt es, um Menschen draußen zu halten. Andere gibt es, um etwas drinnen zu halten.
+  Praei2 klärt nicht auf, welches von beidem zutrifft.'
 ---
 
 <!-- AUTO-GENERATED -->

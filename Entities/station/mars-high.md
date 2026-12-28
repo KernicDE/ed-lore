@@ -23,10 +23,19 @@ second_economy: Service
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Mars High ist eine große Orbitalstation im Mars-System und eine der bedeutendsten Raumhäfen der
-  Föderation; zugleich war sie Schauplatz eines denkwürdigen diplomatischen Vorfalls unter Beteiligung
-  von Senatorin Kahina Tijani Loren.
+bio_de: 'Mars High ist eine bedeutende Orbitstation im Mars-System und dient als wichtiger Knotenpunkt
+  innerhalb der Kerngebiete der Föderation. Im März 3301 wurde die Station zum Schauplatz eines kleineren
+  diplomatischen Zwischenfalls, als Senatorin Kahina Tijani Loren von Prism die Landeerlaubnis für ihren
+  Imperial Courier verweigert wurde. Anstatt die Verzögerung hinzunehmen, positionierte Loren ihr Schiff
+  direkt im Andockbereich der Station und weigerte sich, sich zu rühren, bis sie eine Landeplattform erhielt;
+  später bemerkte sie, dass sie es nicht leiden könne, zu spät zu kommen.
 
+
+  Der Vorfall verdeutlichte die Spannungen zwischen imperialen und föderativen Verwaltungsprotokollen,
+  wobei inoffizielle Berichte von Händlern darauf hindeuteten, dass das Personal von Mars High das Schiff
+  der Senatorin absichtlich an das Ende der Warteschlange geleitet hatte. Die Rolle der Station in dieser
+  Episode verankerte sie fest in den Überlieferungen rund um Lorens kontroversen Rundgang durch den Raum
+  der Föderation.'
 ---
 
 <!-- AUTO-GENERATED -->

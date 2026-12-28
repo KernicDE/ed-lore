@@ -16,13 +16,20 @@ bio: 'Buckyball Racing Club is a organization active in Elite Dangerous lore fro
   The Buckyball Racing Club is hosting a tribute race at Hart Station in the Bast system to honour the
   independent pilots who helped discover and dis...; The Buckyball Racing Club, sponsored by Leesti Azure
   Milk, announced the Kessel Run commemorative race from October 31 to November 15, 3301.'
-bio_de: 'Der Buckyball Racing Club ist eine Organisation, die im Hintergrund von Elite Dangerous vom 26.10.3301
-  bis zum 23.02.3303 aktiv ist. Häufig in Verbindung gebracht mit der Pilotenföderation, George Lucas
-  Station und Leesti. Zu den wichtigsten Aktivitäten gehören: Der Buckyball Racing Club veranstaltet ein
-  Gedenkrennen auf der Hart Station im Bast-System zu Ehren der unabhängigen Piloten, die zur Entdeckung
-  und zum Abbau von ... beigetragen haben; Der Buckyball Racing Club, gesponsert von Leesti Azure Milk,
-  kündigte das Gedenkrennen Kessel Run für den Zeitraum vom 31. Oktober bis zum 15. November 3301 an.'
+bio_de: 'Der Buckyball Racing Club ist eine nicht genehmigte unabhängige Organisation, die im gesamten
+  der Galaxie schnelle Punkt-zu-Punkt-Rallyefahrten organisiert. Gegründet von Enthusiasten extremen Fliegens,
+  begründete der Club seinen Ruf durch eine Reihe anspruchsvoller Ausdauerbewerbe, die sowohl das Navigationsvermögen
+  als auch die technische Auslegung der Schiffe unter Druck auf die Probe stellten.
 
+
+  Das bekannteste Ereignis des Clubs ist der Buckyball Run A*, eine permanente Ausdauerherausforderung,
+  die 3301 ins Leben gerufen wurde und die Piloten dazu auffordert, so schnell wie möglich von Sol zum
+  Sagittarius A* – dem supermassereichen Schwarzen Loch im galaktischen Zentrum – zu rasen. Der Buckyball
+  Racing Club hat außerdem Gedenkrennen mit jeweils eigenem Motto, Wohltätigkeitsveranstaltungen, bei
+  denen Schüler gefahren wurden, sowie saisonale Wettbewerbe in den Old Worlds organisiert. Obwohl sie
+  von keiner offiziellen Stelle gebilligt wird, ist die Organisation zu einer gefeierten Institution innerhalb
+  der Gemeinschaft unabhängiger Piloten geworden, die den Geist wettbewerbsorientierter Erforschung und
+  Risikobereitschaft verkörpert, der die Pilotenföderation auszeichnet.'
 ---
 
 

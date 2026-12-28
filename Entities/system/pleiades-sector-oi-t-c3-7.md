@@ -26,10 +26,20 @@ edsm_url: https://www.edsm.net/en/system/id/1578411/name/Pleiades%20Sector%20OI-
 inara_url: https://inara.cz/elite/starsystem/?search=Pleiades%20Sector%20OI-T%20c3-7
 bio: A sparsely populated Imperial extraction system near the Pleiades, Pleiades Sector OI-T c3-7 became
   a major combat theatre in 3303 after large Thargoid concentrations were detected.
-bio_de: Pleiades Sector OI-T c3-7 ist ein dünn besiedeltes imperiales Extraktionssystem nahe den Plejaden
-  und wurde 3303 zu einem wichtigen Kampfschauplatz, nachdem große Konzentrationen von Thargoiden festgestellt
-  worden waren.
+bio_de: 'Bis Mitte 3303 hatte sich Pleiades Sector OI-T c3-7 Arietis Sector XE-Z b4 als prioritäres Kampfgebiet
+  angeschlossen, nachdem Sensoren große Konzentrationen von Thargoiden-Schiffen ausmachten, die in seinen
+  Grenzen operierten. Die Merope Expeditionary Fleet übernahm das taktische Kommando, während Pleiades
+  Resource Enterprise die Rettungs- und Bergungsoperationen leitete – eine Arbeitsteilung, die den Ansatz
+  des Imperiums in der Krise widerspiegelte, indem militärische Auseinandersetzungen von humanitärer Logistik
+  getrennt wurden.
 
+
+  Die winzige ständige Bevölkerung des Systems von kaum fünfzigtausend Menschen, die von den Knights of
+  the People unter imperialer Vormundschaft regiert wurde, leistete dem fremdartigen Vordringen minimalen
+  Widerstand. Die meisten Einwohner wurden evakuiert oder suchten Schutz in unterirdischen Extraktionsanlagen,
+  während Kampfpiloten Thargoiden-Schiffe im Luftraum des Systems bekämpften. Pleiades Sector OI-T c3-7
+  zeigte, wie selbst die unbedeutendsten Siedlungen strategisch lebenswichtig werden können, wenn sie
+  entlang der Front eines interstellaren Krieges zwischen Arten liegen.'
 ---
 
 

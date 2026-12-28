@@ -18,13 +18,19 @@ bio: 'Hudson Dock is a starport in Elite Dangerous, significant from 3301-02-27 
   as the Federation began construction of a new Farragut-class battlecruise...'
 system: Rhea
 station_type: Orbital Station
-bio_de: 'Hudson Dock ist ein Sternenhafen in Elite Dangerous und war vom 27.02.3301 bis zum 19.03.3301
-  bedeutsam. Er steht in Verbindung mit Core Dynamics, der Federal Navy und Universal Cartographics. Zu
-  den bedeutenden Ereignissen gehören: Core Dynamics kündigte eine neue Phase der Partnerschaft mit der
-  Federal Navy an, um mehrere neue Großkampfschiffe zu bauen, von denen das erste bereits im Bau war...;
-  Zwei Kriegsmeldungen: (1) Der Konflikt zwischen der Federal Navy und den Polahukuna Raiders verschob
-  sich, als die Föderation mit dem Bau eines neuen Schlachtkreuzers der Farragut-Klasse begann...'
+bio_de: 'Hudson Dock ist eine Werft im System BD+03 2338, die als bedeutende Produktionsstätte für Großkampfschiffe
+  der föderalen Flotte diente. Im Februar 3301 kündigte Core Dynamics eine neue Partnerschaftsstufe mit
+  der föderalen Flotte an, um mehrere neue Großkampfschiffe zu bauen, wobei das erste Schiff bereits in
+  der Hudson Dock gebaut wurde.
 
+
+  Das Projekt erregte Aufmerksamkeit, als Gerüchte aufkamen, die Finanzierung stamme von einer nicht identifizierten
+  politischen Super-PAC-Organisation, die für dieselbe Gruppe gehalten wurde, die zuvor dem Schattenpräsidenten
+  Zachary Hudson zum Amtsgewinn verholfen hatte. Core Dynamics lud Piloten ein, Baumaterialien an Vertreter
+  an Bord der Hudson Dock zu liefern, um beim Bau zu helfen. Die Rolle der Werft bei der Produktion föderaler
+  Großkampfschiffe machte sie zu einem Symbol der militärisch-industriellen Partnerschaft zwischen der
+  föderalen Regierung und Core Dynamics, und ihre Lage im System BD+03 2338 stellte sie ins Zentrum der
+  föderalen Flottenexpansion in einer Zeit eskalierender Spannungen zwischen Supermächten.'
 ---
 
 <!-- AUTO-GENERATED -->

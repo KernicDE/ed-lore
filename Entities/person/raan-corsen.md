@@ -9,12 +9,18 @@ bio: 'Raan Corsen is a Commander in Elite Dangerous lore, active from 3302-09-23
   with MetaDrive Inc.. Notable activities include: A weak signal from the Col 70 Sector has been detected,
   coinciding with thousands of covert messages.; Commander Salomé (Kahina Tijani Loren) was killed in
   the Arumclaw system by a bounty hunter known as ''Besieger'', while her co-conspirators remain a...'
-bio_de: 'Raan Corsen ist ein Commander in der Lore von Elite Dangerous, aktiv vom 23.09.3302 bis zum 04.05.3303.
-  Assoziiert mit MetaDrive Inc. Zu den bemerkenswerten Ereignissen gehören: Aus dem Sektor Col 70 wurde
-  ein schwaches Signal festgestellt, das mit Tausenden geheimen Nachrichten zusammenfällt.; Commander
-  Salomé (Kahina Tijani Loren) wurde im System Arumclaw von einem Kopfgeldjäger namens „Besieger“ getötet,
-  während ihre Mitverschwörer weiterhin ein ...'
+bio_de: 'Raan Corsen ist ein ehemaliger Mitarbeiter von MetaDrive Inc., der nach dem Diebstahl der Imperial
+  Eagle des verstorbenen Firmenvorsitzenden Femi Dakarai während einer unabhängigen Prüfung Ende 3302
+  zu einem berüchtigten Flüchtigen wurde. Das Schiff wurde später im System Alioth abgestürzt gefunden,
+  Corsen selbst war jedoch kurz nach dem Diebstahl verschwunden.
 
+
+  Im Jahr 3303 tauchte Corsen wieder als einer von drei identifizierten Tätern des Diebstahls von Meta-Legierungen
+  auf Darnielle''s Progress auf, zusammen mit der für tot gehaltenen Senatorin Kahina Tijani Loren („Commander
+  Salomé“) und der ehemaligen Allianz-Agentin Tsu Annabelle Singh. Das Imperium setzte ein galaxyweit
+  gültiges Kopfgeld von 500.000 Credits auf Corsen aus und riet Piloten, ihn „auf Anblick zu beschießen“.
+  Seine Beteiligung sowohl am Verschwinden während der MetaDrive-Prüfung als auch an der Salomé-Verschwörung
+  machte ihn im Jahr 3303 zu einem der meistgesuchten Kriminellen der Galaxis.'
 ---
 
 

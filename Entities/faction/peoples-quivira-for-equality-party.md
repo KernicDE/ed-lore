@@ -16,13 +16,21 @@ bio: 'People''s Quivira for Equality Party is a organization active in Elite Dan
   include: Senator Denton Patreus officially declared war on Quivira, with thousands of Imperial vessels
   attacking non-Imperial ships.; Imperial forces loyal to Senator Patreus secured Godel Dock in Quivira,
   ending the war.'
-bio_de: 'People''s Quivira for Equality Party ist eine Organisation, die in der Lore von Elite Dangerous
-  vom 01.05.3301 bis zum 19.05.3301 aktiv war. Sie wird häufig mit Quivira, Godel Dock und Quivira Electronics
-  Plc in Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: Senator Denton Patreus erklärte
-  Quivira offiziell den Krieg, wobei Tausende imperiale Schiffe nicht-imperiale Schiffe angriffen; den
-  auf Senator Patreus loyalen imperialen Streitkräften gelang es, Godel Dock in Quivira zu sichern und
-  den Krieg zu beenden.'
+bio_de: 'Die People''s Quivira for Equality Party geriet ins Zentrum eines der brutalsten Schuldeneintreibungskriege
+  der imperialen Geschichte, als Senator Denton Patreus im Jahr 3301 rechtliche Schritte gegen Quivira
+  einleitete. Das System hatte während einer Rezession Kredite von Silver Universal Plc aufgenommen, und
+  als steigende Zinssätze dazu führten, dass die Partei diese nicht mehr bedienen konnte, beschlagnahmte
+  Quivira Electronics Plc – im Auftrag Patreus – Stapledon Dock und begann, freiberufliche Rückforderungsagenten
+  anzuheuern, um die Schuld mit Gewalt einzutreiben.
 
+
+  Anstatt sich zu ergeben, richtete die Partei bei der Bank of Zaonce einen Verteidigungsfonds ein und
+  trommelte Hunderte unabhängige und föderale Piloten für ihre Sache zusammen. Obwohl imperiale Streitkräfte
+  schließlich Godel Dock sicherten und den Krieg beendeten, gelang es der Partei, Millionen von Zivilisten
+  nach Summerland und Persephone zu evakuieren. In einem bemerkenswerten politischen Richtungswechsel
+  verpflichtete sich die geschlagene Partei in den Dienst von Prinzessin Aisling Duval – und verwandelte
+  so eine Geschichte der militärischen Niederlage in eine Geschichte humanitärer Überlebenskunst und strategischer
+  Neuausrichtung.'
 ---
 
 

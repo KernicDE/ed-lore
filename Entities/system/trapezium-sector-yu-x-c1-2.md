@@ -22,12 +22,20 @@ bio: 'Trapezium Sector YU-X c1-2 is a system in Elite Dangerous, significant fro
   discover the Proteus, an Anaconda from the Hesperus, at a historical battlefield on Trapezium Sector
   YU-X c1-2 1a.; Aegis and Taurus Mining Ventures launch rival Guardian artefact collection campaigns
   in PMD2009 48.'
-bio_de: 'Trapezium Sector YU-X c1-2 ist ein System in Elite Dangerous, das vom 18.06.3307 bis zum 17.08.3309
-  von Bedeutung war. In Verbindung gebracht wird es mit Taurus Mining Ventures, Azimuth Biochemicals und
-  Aegis. Zu den bemerkenswerten Ereignissen gehören: Piloten entdecken die Proteus, eine Anaconda aus
-  der Hesperus, auf einem historischen Schlachtfeld in Trapezium Sector YU-X c1-2 1a. Aegis und Taurus
-  Mining Ventures starten rivalisierende Kampagnen zur Sammlung von Guardian-Artefakten in PMD2009 48.'
+bio_de: 'Trapezium Sector YU-X c1-2 ist ein abgelegenes System, das zum Ort einer der bedeutendsten xenarchäologischen
+  Entdeckungen der galaktischen Geschichte wurde. Im Juni 3307 entdeckten Piloten, die Signalbaken verfolgten
+  und Anweisungen der geheimnisvollen, als „Salvation“ bekannten Gestalt folgten, die Proteus – eine Anaconda
+  des uralten Megaschiffs Hesperus – auf dem Mond Trapezium Sector YU-X c1-2 1a.
 
+
+  Der Ort enthielt materielle Beweise für den uralten Krieg zwischen den Guardians und den Thargoids,
+  wobei sowohl Guardian- als auch Thargoid-Technologie in unmittelbarer Nähe zueinander gefunden wurde.
+  Die Proteus war von einem Wissenschaftsteam von Azimuth Biochemicals in eine Forschungseinrichtung umgewandelt
+  worden, das nach der Übernahme der Hesperus durch Saboteure des rivalisierenden Unternehmens Pharmasapien
+  im Jahr 3113 geflohen war. Professor Alba Tesreau von Aegis Research beschrieb die Entdeckung als „materiellen
+  Beweis für den Krieg zwischen den Guardians und den Thargoids“, und Aegis bereitete ein Megaschiff vor,
+  um Untersuchungen durchzuführen, in der Hoffnung, dass der Fundort nach dem Verschwinden der Alexandria
+  eine neue Quelle von Guardian-Artefakten für die Forschung gegen die Xenos liefern würde.'
 ---
 
 

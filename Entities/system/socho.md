@@ -28,11 +28,18 @@ bio: 'Socho is a system in Elite Dangerous, significant from 3304-03-16 to 3304-
   Aegis. Notable events include: Following Thargoid incursions into the core systems, Aegis Core has launched
   a counter-Thargoid operation in Socho.; The operation to clear Socho of Thargoids has concluded successfully.'
 reserve: Pristine
-bio_de: 'Socho ist ein System in Elite Dangerous, das vom 16.03.3304 bis zum 02.09.3304 von Bedeutung
-  war. Assoziiert mit Aegis. Bemerkenswerte Ereignisse umfassen: Nach den Einfällen der Thargoiden in
-  die Kernsysteme startete Aegis Core eine Operation gegen die Thargoiden in Socho.; Die Operation zur
-  Säuberung Sochos von Thargoiden wurde erfolgreich abgeschlossen.'
+bio_de: 'Socho ist ein System, das im März 3304 zum Schwerpunkt antimilitärischer Thargoiden-Einsätze
+  wurde, als Aegis Core nach Überfällen in die Kernsysteme eine groß angelegte Gegenoffensive gegen die
+  Thargoiden startete. Die Operation beauftragte unabhängige Piloten mit der Zerstörung von Thargoiden-Schiffen
+  sowie mit der Lieferung bio-mechanischer Leiter, Antriebselemente und Waffenteile an Dantec Enterprise
+  für eine vergleichende Analyse der Scout- und Interceptor-Varianten.
 
+
+  Die Operation in Socho war ein Beispiel für die Frühphase der militärisierten Antwort der Menschheit
+  auf die Thargoiden, in der Aegis versuchte, die biologischen und technologischen Grundlagen der Außerirdischen
+  zu verstehen, indem sie systematisch Wrackteile zerstörter Schiffe sammeln und analysieren ließ. Die
+  Lage Sochos in den Kernsystemen machte das System zu einem strategisch bedeutsamen Testgelände für koordinierte
+  Antixeno-Taktiken, bevor der Konflikt sich zu einem umfassenden Krieg über mehrere Nebel hinweg ausweitete.'
 ---
 
 <!-- AUTO-GENERATED -->

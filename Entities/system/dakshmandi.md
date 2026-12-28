@@ -27,10 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Dakshmandi
 bio: An independent feudal system in the fringes of Imperial space, Dakshmandi concealed one of several
   Emperor's Dawn insurgent cells uncovered by the Imperial Internal Security Service in late 3301.
 reserve: Depleted
-bio_de: Dakshmandi, ein unabhängiges Feudalsystem am Rand des imperialen Raums, verbarg eine von mehreren
-  rebellischen Zellen von Emperor’s Dawn, die im späten Jahr 3301 vom Imperial Internal Security Service
-  aufgedeckt wurden.
+bio_de: 'Senator Denton Patreus enthüllte im September 3301, dass Emperor’s Dawn – die Aufständische Gruppe,
+  die hinter der Ermordung von Imperator Hengist Duval steckte – die Zerstörung ihrer Basis in Kausalya
+  durch die Föderationsmarine überlebt hatte, indem sie sich in verborgene „Schattenzellen“ in zahlreichen
+  Systemen verteilt hatte. Der Geheimdienst des Imperiums bestätigte anschließend aktive Zellen in Dakshmandi,
+  Ipilyaqa und Ch’i Lin und zeigte damit, dass die Ausschaltung der Führungsspitze der Organisation deren
+  operative Fähigkeit nicht beseitigt hatte.
 
+
+  Dakshmandi bot unter der feudalen Herrschaft der White Scar Contingency geografische Isolation und minimale
+  Kontrolle, die sich für verdeckte militante Aktivitäten eigneten. Die Entdeckung zwang das Imperium,
+  sich einer unbequemen Realität zu stellen: Emperor’s Dawn hatte sich durch Sympathisanten innerhalb
+  des imperialen Territoriums festgesetzt, die den gewalttätigen Monarchismus der Organisation als legitimen
+  Widerstand gegen einen korrupten Senat betrachteten.'
 ---
 
 <!-- AUTO-GENERATED -->

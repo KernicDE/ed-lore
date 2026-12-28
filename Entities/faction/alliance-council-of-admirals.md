@@ -13,10 +13,19 @@ related_entities:
 - donaldson-starport
 bio: The supreme military command body of the Alliance, the Council of Admirals suffered a devastating
   scandal in 3304 when one of its senior members was arrested for collusion with terrorist networks.
-bio_de: Das oberste militärische Kommandogremium der Allianz, der Admiralitätsrat, wurde 3304 von einem
-  verheerenden Skandal erschüttert, als eines seiner hochrangigen Mitglieder wegen Kollaboration mit terroristischen
-  Netzwerken verhaftet wurde.
+bio_de: 'Der Allianzrat der Admirale ist die oberste militärische Autorität innerhalb der Allianz, koordiniert
+  die Alliance Defence Force und legt die strategische Politik für die Militäroperationen der Supermacht
+  fest. Über Jahrzehnte vermittelte er ein Bild professioneller Integrität, das sich vom politischen Machtkalkül
+  unterschied, das die imperialen und föderalen Militärkommandos prägte.
 
+
+  Dieses Bild zerbrach im November 3304, als Admiral George Varma von der Sondereinheit der League of
+  Reparation am Donaldson-Sternenhafen in Alioth verhaftet wurde. Agentin Niamh Seutonia beschuldigte
+  Varma, Ladung der Alliance Defence Force an terroristische Zellen umgeleitet zu haben, und identifizierte
+  ihn als „Nexus“ – einen Schlüsselverschwörer innerhalb der Kommandostruktur der Liga. Die Verhaftung
+  erschütterte das Militärestablishment der Allianz und warf ernste Fragen darüber auf, wie tief die terroristische
+  Organisation selbst die vertrauenswürdigsten Institutionen der galaktischen Staatsführung unterwandert
+  hatte.'
 ---
 
 

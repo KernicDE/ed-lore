@@ -28,10 +28,20 @@ bio: An Imperial industrial dictatorship controlled by the Imperial Navy Austral
   one of several Emperor's Dawn insurgent cells discovered by the Imperial Internal Security Service in
   late 3301.
 reserve: Common
-bio_de: Eine von der Fraktion Imperial Navy Australia kontrollierte imperiale industrielle Diktatur, in
-  der Ch'i Lin eine von mehreren vom Imperial Internal Security Service Ende 3301 entdeckten Aufständischenzellen
-  von Emperor's Dawn verbarg.
+bio_de: 'Unter den drei Systemen, in denen Emperor''s Dawn nach der Zerstörung seiner Basis auf Kausalya
+  durch die Föderationsflotte seine geheimen „Schatten“-Zellen eingerichtet hatte, stach Ch''i Lin als
+  imperialistische Diktatur unter der Kontrolle der Fraktion Imperial Navy Australia hervor. Die Entdeckung
+  durch das IISS bestätigte, dass die Aufständischen nicht nur unabhängige Grenzsysteme infiltriert hatten,
+  sondern auch Gebiete, die unmittelbar mit dem Imperium selbst verbunden waren.
 
+
+  Die Enthüllung von Senator Denton Patreus im September 3301 offenbarte die Tiefe der Bedrohung: Emperor''s
+  Dawn hatte sich auf die Enthauptung seiner Führung vorbereitet, indem es sich auf zahlreiche verborgene
+  Zellen verteilt hatte, die jeweils in der Lage waren, ihre Operationen unabhängig fortzusetzen. Ch''i
+  Lins Umgebung mit hoher Sicherheitsstufe und seine Industriewirtschaft boten sowohl Tarnung als auch
+  Ressourcen für heimliche militante Aktivitäten. Die Entdeckung zwang zu einer schmerzhaften Neubewertung
+  der imperialen Fähigkeiten zur Aufstandsbekämpfung und zeigte, dass selbst Systeme mit offen loyalistischer
+  Regierung Feinde des Staates beherbergen konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

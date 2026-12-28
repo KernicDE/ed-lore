@@ -22,9 +22,20 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Haack Gateway, eine Orbitstation im System Halbangaay, gehörte zu den ersten Opfern der technologischen
-  Seuche.
+bio_de: 'Haack Gateway war eine Orbitalstation im Halbangaay-System, die im Januar 3302 gezwungen war,
+  sämtliche Dienste mit Ausnahme des Andockens und des Zugangs zum Schiffsbau stillzulegen, und wurde
+  damit einer der ersten zwölf Sternenhäfen, die durch die technologische Seuche lahmgelegt wurden. Die
+  rätselhaften Störungen, die später mit Störungen durch unbekannte Artefakte in Verbindung gebracht wurden,
+  traten ohne Vorwarnung auf und breiteten sich mit alarmierender Geschwindigkeit im bewohnten Weltraum
+  aus.
 
+
+  Im Gegensatz zu einigen Stationen, die bis Mai 3302 durch Behandlungen mit Metall-Legierungen wieder
+  vollständig in Betrieb genommen wurden, verlief die Erholung von Haack Gateway langsamer, und die Station
+  blieb über Monate auf der Liste der betroffenen Anlagen. Die langwierige Stilllegung der Station veranschaulichte
+  die ungleichmäßige Wirkung der technologischen Seuche und die Grenzen früher Gegenmaßnahmen und diente
+  als mahnendes Beispiel für die Anfälligkeit der Menschheit gegenüber technologischen Störungen durch
+  Außerirdische.'
 ---
 
 <!-- AUTO-GENERATED -->

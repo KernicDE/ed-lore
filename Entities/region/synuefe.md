@@ -20,12 +20,18 @@ bio: 'Synuefe is a system in Elite Dangerous, significant from 3303-01-05 to 330
   Salvation, Balones Gold Touch Systems. Notable events include: Taurus Mining Ventures begins research
   in Synuefe on a Guardian-related site for Salvation.; Taurus Mining Ventures requests pilot assistance
   for mining operations linked to Salvation''s research.'
-bio_de: 'Synuefe ist ein System in Elite Dangerous und war vom 05.01.3303 bis zum 18.04.3308 von Bedeutung.
-  Es steht in Verbindung mit Salvation und Balones Gold Touch Systems. Zu den bedeutenden Ereignissen
-  gehören: Taurus Mining Ventures beginnt im Auftrag von Salvation mit der Erforschung eines mit den Guardians
-  in Verbindung stehenden Fundorts in Synuefe; Taurus Mining Ventures bittet Piloten um Unterstützung
-  bei Bergbauoperationen im Zusammenhang mit den Forschungen von Salvation.'
+bio_de: 'Synuefe ist ein abgelegenes System im Guardian-Raum, das im Jahr 3308 zu einem wichtigen Standort
+  für Salvations Forschungsoperationen wurde. Taurus Mining Ventures führte im Auftrag Salvations wissenschaftliche
+  Studien und Bergbauoperationen im System Synuefe CE-R C21-6 durch und förderte dabei Ressourcen, die
+  mit der Guardian-Technologie in Verbindung standen. Das Fehlen atypischer Strahlung im System warf Fragen
+  nach dem wahren Zweck der Bergbauoperationen auf.
 
+
+  Die Rolle Synuefes in Salvations Netzwerk verdeutlichte, wie anonyme wissenschaftliche Persönlichkeiten
+  unternehmerische Ressourcen in unbekannten Regionen mobilisieren konnten, um an außerirdische Technologie
+  zu gelangen. Die Verbindung des Systems zu Guardian-Stätten verlieh ihm strategische Bedeutung im größeren
+  Thargoiden-Konflikt, selbst als die Supermächte darüber debattierten, ob Salvations Methoden ethisch
+  vertretbar oder wirksam seien.'
 ---
 
 <!-- AUTO-GENERATED -->

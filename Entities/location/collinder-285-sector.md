@@ -9,6 +9,17 @@ related_entities:
 - transorbital-dynamics
 - deep-space-surveys
 - explorers-association
+bio_de: 'Ein orangefarbener Stern. Schiffe auf Landeplätzen. Ein Trailblazer-Megaschiff, das Schiffe im
+  Ganzen verschluckt und sie als für die Expedition bereite Hüllen wieder ausspuckt.
+
+
+  Der Sektor Collinder 285 diente 3311 als operationales Hauptquartier für die Planung von Distant Worlds
+  3. Hier traf Hermine Delarue sich mit Cal in ihrem Büro von Deep Space Surveys und handelte über Lavian-Brandy
+  seinen zögerlichen Rekrutierungszuspruch aus. Hier leitete John Ermitage – für diesen Anlass aus seiner
+  Halbstarre geholt – die Route der Expedition in Richtung Orion und lehnte die überfüllten Weltraumbars
+  von Pallaeni zugunsten von etwas Ambitionierterem ab. Der Sektor ist auf Karten unscheinbar. Seine Bedeutung
+  ist vollkommen menschlich: ein Raum, in dem drei Menschen beschlossen, zehntausend Piloten in die Dunkelheit
+  zu schicken und zu sehen, was antwortete.'
 ---
 
 <!-- AUTO-GENERATED -->

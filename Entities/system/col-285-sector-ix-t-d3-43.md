@@ -26,10 +26,20 @@ edsm_url: https://www.edsm.net/en/system/id/85287/name/Col%20285%20Sector%20IX-T
 inara_url: https://inara.cz/elite/starsystem/?search=Col%20285%20Sector%20IX-T%20d3-43
 bio: A remote independent cooperative system controlled by the Canonn faction, Col 285 Sector IX-T d3-43
   became the site of a dedicated research outpost for studying Unknown Artefacts in 3302.
-bio_de: Col 285 Sector IX-T d3-43, ein abgelegenes unabhängiges Kooperativsystem, das von der Fraktion
-  Canonn kontrolliert wird, wurde im Jahr 3302 zum Standort eines eigenen Forschungsaußenpostens für die
-  Untersuchung Unbekannter Artefakte.
+bio_de: 'Die Canonn Interstellar Research Group wählte dieses unauffällige Raffinerie-System im März 3302
+  für eines ihrer wichtigsten Projekte aus: einen hochmodernen Forschungsaußenposten, der der Erforschung
+  Unbekannter Artefakte gewidmet war. Weit abseits der wichtigsten Handelsrouten, aber nahe genug an der
+  Plejadenregion, in der die fremden Objekte zuerst entdeckt worden waren, bot Col 285 Sector IX-T d3-43
+  die Isolation, die für gefährliche Forschung erforderlich war, verbunden mit einem angemessenen Zugang
+  zu Ausgangsmaterialien.
 
+
+  Die Kampagne zur Errichtung des Außenpostens endete innerhalb von drei Monaten erfolgreich und brachte
+  Hunderte von Piloten dazu, Baumaterial über Dutzende von Lichtjahren hinweg zu transportieren. Bis Juni
+  3302 war die Einrichtung betriebsbereit, wodurch die Stellung von Canonn als führende unabhängige Autorität
+  für außerirdische Artefakte gefestigt wurde. Der Außenposten bleibt ein Beleg dafür, was freiwillige
+  wissenschaftliche Organisationen erreichen konnten, während die Supermächte noch darüber stritten, ob
+  Kontakt mit Außerirdischen eine ernsthafte institutionelle Aufmerksamkeit rechtfertigte.'
 ---
 
 

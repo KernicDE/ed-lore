@@ -15,11 +15,19 @@ bio: Moritasgus Imperial Corporation is an Imperial corporate entity that overse
   infrastructure contracts. In May 3304 it was awarded the contract to construct a new Riker-Class Prison
   Ship in the Veroklist system, placing commodity orders for Imperial slaves and non-lethal weapons to
   staff the facility.
-bio_de: Moritasgus Imperial Corporation ist eine imperiale Unternehmenseinheit, die Verträge über Sicherheits-
-  und Justizvollzugsinfrastruktur überwacht. Im Mai 3304 wurde ihr der Auftrag zum Bau eines neuen Gefängnisschiffs
-  der Riker-Klasse im System Veroklist erteilt. Dazu bestellte sie Waren für imperiale Sklaven und nichttödliche
-  Waffen zur Ausstattung und Besetzung der Einrichtung.
+bio_de: 'Moritasgus Imperial Corporation ist ein imperialer Auftragnehmer, der sich auf Korrektur- und
+  Sicherheitsinfrastruktur spezialisiert hat und häufig mit dem Imperium zusammenarbeitet, um dessen Strafvollzugseinrichtungen
+  zu erweitern. Im Mai 3304 wurde das Unternehmen beauftragt, im System Veroklist ein neues Gefängnisschiff
+  der Riker-Klasse zu bauen, ein Schiff, das für Verbrecher konzipiert wurde, die sich der imperialen
+  Sklaverei unterworfen hatten, aber als zu gefährlich oder instabil für die übliche korrigierende Bestrafung
+  galten.
 
+
+  Die Organisation startete eine erfolgreiche Güterkampagne, bei der imperiale Sklaven und nichttödliche
+  Waffen nach Vaucouleurs Vision geliefert werden sollten, wobei Hunderte von Piloten Materialien beisteuerten
+  und Händler schützten. Nach Abschluss des Vorhabens kündigte die Sprecherin Superintendent Arnold Cochran
+  an, dass die erweiterten Einrichtungen nun einige der schlimmsten Verbrecher des Imperiums sicher unterbringen
+  könnten.'
 ---
 
 

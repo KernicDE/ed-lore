@@ -17,11 +17,24 @@ bio: Tionisla Orbital Graveyard is a starport in the Elite Dangerous universe, s
   "OTSEAFOTSEAF" before a power failure.
 system: Tionisla
 station_type: Orbital Station
-bio_de: Tionisla Orbital Graveyard ist ein Sternenhafen im Universum von Elite Dangerous, bedeutsam vom
-  05.08.3302 bis zum 02.12.3302. In Verbindung mit der Regierung von Tionisla und der Föderation. Erstmals
-  seit über hundert Jahren wurde ein neues Schiff im Tionisla Orbital Graveyard bestattet; kurz zuvor
-  übermittelte es die sich wiederholende Nachricht „OTSEAFOTSEAF“, bevor es zu einem Stromausfall kam.
+bio_de: 'Tausende verlassene Raumschiffe. Mehrere Epochen. Ein Lagrange-Punkt, an dem tote Schiffshüllen
+  in einer ewigen Danse macabre rotieren, lediglich gestört von Sicherheitspatrouillen, die vergeblich
+  versuchen, Plünderer und Touristen abzuschrecken.
 
+
+  The Graveyard ist Tionislas sichtbarstes Denkmal – und ihr irreführendstes. Die eigentliche Bewahrung
+  findet im Nebengebäude der Historical Society statt, wo Dr. Reuben Hale Artefakte aus der Faraway-Ära
+  bis zum Zusammenbruch von GalCop kuratiert. Während der Expedition Distant Worlds 3 verbarg sich eine
+  unbekannte Operateurin oder ein unbekannter Operateur unter den rotierenden Sarkophagen des Graveyards,
+  lauschte bei Kerzenschein Vivaldi und empfing kodierte lateinische Nachrichten über veraltete Ausrüstung.
+  Als das Schiff des Agenten abgerufen wurde, verließ es auf leise Weise den Ort – ein weiterer Geist
+  unter den Tausenden, die bereits anwesend waren.
+
+
+  The Graveyard enthält Schiffe von Cowell & MgRath, Kruger, Irrikon, Lance & Ferman – Herstellern, die
+  längst nicht mehr existieren. Es ist eine Bibliothek der Überalterung. Jede Hülle steht für eine Technologie,
+  die einst hochmodern, einst unverzichtbar, einst mit Menschenleben anvertraut war. Dann ersetzt. Dann
+  vergessen. Dann lediglich durch die Stille zwischen den Sternen geehrt.'
 ---
 
 <!-- AUTO-GENERATED -->

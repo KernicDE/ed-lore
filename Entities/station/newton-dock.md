@@ -24,12 +24,20 @@ economy: Agriculture
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Newton Dock ist ein Sternenhafen in Elite Dangerous, der vom 30.06.3301 bis zum 11.08.3302 von
-  Bedeutung war. Er ist mit Newton Dock Medical verbunden. Zu den bemerkenswerten Ereignissen gehören:
-  Das medizinische Personal der Hart Station lobte 765 unabhängige Piloten, die Medikamente ins Bast-System
-  geliefert hatten.; Der Chefärztliche Leiter Carl Simmons bestätigte vereinzelte Vorfälle der Cerberus-Plage
-  in Dajoar, Eleu und 20 Ophiuchi, die vermutlich durch Reisende aus BD… verursacht wurden.'
+bio_de: 'Newton Dock ist ein Sternenhafen im System BD-02 4304, der während des Ausbruchs der Cerberus-Seuche
+  im Jahr 3301 zu einem entscheidenden Zentrum der medizinischen Forschung wurde. Der Oberarzt der Station,
+  Carl Simmons, leitete die Suche nach einem Heilmittel, nachdem sich die Seuche über ihre ursprüngliche
+  Ausbruchzone hinaus ausgebreitet und mehrere Systeme infiziert hatte, darunter Bast, Una und Santjalan.
 
+
+  Im Juli 3301 bestätigte Simmons einen potenziellen Durchbruch, als Patienten in Hart Station im System
+  Bast, denen Zeremonieller Heike-Tee angeboten wurde, eine Besserung zeigten. Tests ergaben, dass der
+  seltene Tee, der nur im System Heike vorkommt, Zutaten enthielt, die die vom Krankheitserreger Befallenen
+  tatsächlich heilen konnten. Simmons warnte jedoch davor, dass das Sammeln ausreichender Mengen eine
+  Herausforderung sein würde. Die Rolle von Newton Dock als Koordinationszentrum der Seuchenforschung
+  veranschaulichte, wie Sternenhäfen als Zentren für galaktische Gesundheitskrisen dienen konnten, und
+  Simmons'' Arbeit dort stellte eine der ersten erfolgreichen Zusammenarbeiten zwischen unabhängigen Piloten
+  und medizinischen Behörden dar, um eine systemweite Epidemie zu bekämpfen.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -30,13 +30,20 @@ bio: '42 n Persei is a system in Elite Dangerous, significant from 3304-01-05 to
   activist Timothy Culver argues that Thargoid incursions are defensive reprisals for the Proteus Wave
   and mycoid bioweapon, calling for d...'
 reserve: Pristine
-bio_de: '42 n Persei ist ein System in Elite Dangerous, das von 3304-01-05 bis 3308-09-30 von Bedeutung
-  war. Es steht in Verbindung mit Sirius Inc. Bemerkenswerte Ereignisse sind: Thargoid-Schiffe dringen
-  in einem koordinierten Angriff in die bewohnten Systeme 42 n Persei, Chun Pindit und Tekkeitjal ein,
-  der erste Vorstoß dieser Art seit dem P...; der Xeno-Friedensaktivist Timothy Culver vertritt die Ansicht,
-  dass Thargoid-Vorstöße Verteidigungsvergeltungen für die Proteus-Welle und die Mykoid-Biowaffe seien,
-  und fordert d...'
+bio_de: '42 n Persei ist ein unabhängiges System mit einer Bevölkerung von etwa 1,2 Millionen Menschen,
+  das von der Anti Xeno Initiative unter einer Patronatsregierung kontrolliert wird. In der Nähe der Grenze
+  zu den Kontaktzonen zwischen Menschen und Thargoiden gelegen, spiegelte die Extraktions- und Militärwirtschaft
+  des Systems seine Position am Rande umkämpften Raums wider.
 
+
+  Im September 3308 war 42 n Persei eines von drei bewohnten Systemen — neben Chun Pindit und Tekkeitjal
+  —, die einem koordinierten Thargoidenangriff zum Opfer fielen, dem ersten derartigen Vorstoß in bewohnte
+  Gebiete seit dem Vorfall um die Proteus-Welle. Über sieben Millionen Menschen waren in den drei Systemen
+  bedroht, und obwohl keine Sternenhäfen direkt angegriffen wurden, evakuierten Zivilisten aus Angst vor
+  der Beschießung mit ätzenden Enzymen en masse. Der Angriff zeigte eine taktische Weiterentwicklung der
+  Thargoidenstrategie und erweiterte den Krieg über die Konfliktzone um HIP 22460 hinaus auf bewohnte
+  Gebiete. Die Erfahrungen von 42 n Persei bewiesen, dass selbst unabhängige Systeme fern der wichtigsten
+  Angriffsfronten nicht sicher vor Thargoideneinfällen sein konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

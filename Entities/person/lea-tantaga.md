@@ -7,9 +7,19 @@ last_seen_date: '3302-04-01'
 mention_count: 4
 bio: A molecular chemist whose breakthrough at Obsidian Orbital proved crucial to combating the technological
   plague of early 3302.
-bio_de: Ein Molekularchemiker, dessen Durchbruch in der Obsidian Orbital entscheidend für die Bekämpfung
-  der technologischen Seuche Anfang 3302 war.
+bio_de: 'Als Professor Ishmael Palin auf dem Weg nach Maia verschwand, wäre die Forschung zu Meta-Legierungen
+  möglicherweise vollständig zum Erliegen gekommen, wäre da nicht Lea Tantaga gewesen. Mit Unterstützung
+  der Canonn Interstellar Research Group arbeitend, demonstrierte die Molekularchchemikerin im März 3302
+  vom Obsidian Orbital aus, dass Meta-Legierungen die molekularen Störungen neutralisieren konnten, die
+  durch Unknown Artefacts verursacht wurden – der Schlüssel zum Verständnis der technologischen Seuche,
+  die Sternenhäfen im gesamten besiedelten Raum lahmlegte.
 
+
+  Tantaga war offen über die Grenzen der Entdeckung. Unverarbeitete Meta-Legierungen waren nur mäßig wirksam,
+  und der Prozess ihrer Raffination in Materialien, die in der Lage waren, den Selbstreparaturmechanismus
+  der Artefakte zu überwinden, war noch nicht abgeschlossen. Dennoch öffnete ihre Arbeit die Tür zu einer
+  Lösung, wodurch betroffene Sternenhäfen ihre Märkte für den Verkauf von Meta-Legierungen öffneten, selbst
+  während heftige Kontroversen über die Zerstörung von Barnacles bei der Gewinnung tobten.'
 ---
 
 

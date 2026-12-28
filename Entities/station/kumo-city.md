@@ -17,12 +17,19 @@ bio: 'Kumo City is a system in Elite Dangerous, significant from 3307-07-02 to 3
   to mass-produce ''helix'', a recreational drug believed to originate from the Blue Viper Club dredger.'
 system: Harma
 station_type: Orbital Station
-bio_de: 'Kumo City ist ein System in Elite Dangerous, von Bedeutung vom 02.07.3307 bis zum 24.05.3308.
-  Assoziiert mit Kumo Crew, Pilotenföderation. Bemerkenswerte Ereignisse: Eine Baggeranlage des Blue Viper
-  Club betritt das System Pegasi Sector PN-T c3-14 und nimmt Position in der Nähe von Kumo City ein.;
-  Das Syndikat Kumo Crew fordert Lieferungen an, um „helix“ in großem Maßstab herzustellen, eine Genussdroge,
-  die mutmaßlich von der Baggeranlage des Blue Viper Club stammt.'
+bio_de: 'Kumo City ist ein Orbis-Sternenhafen im System Pegasi Sector PN-T c3-14 und einer von fünf Sternenhäfen,
+  die der Piratenkriegsherr Archon Delaine im Rahmen der territorialen Expansion seines Syndikats Kumo
+  Crew errichten ließ. Die Station dient als wichtiger Knotenpunkt für die Operationen des Syndikats im
+  Pegasi Sector, einer Region, die mit Piraterie und organisierter Kriminalität gleichgesetzt wird.
 
+
+  Im Juli 3307 traf eine Baggeranlage des Blue Viper Club ein und nahm eine Position nahe Kumo City ein
+  – ein nomadischer Dredger Clan, der für Drogenschmuggel und Überfälle bekannt war. Unmarkierte Personalshuttles,
+  die zwischen der Baggeranlage und der Station verkehrten, deuteten auf eine Partnerschaft zwischen dem
+  Clan und der Kumo Crew hin. Diese Allianz brachte „Helix“ hervor, eine Rauschdroge, die später als Onionhead-Gamma-Stamm
+  bekannt wurde, und markierte das erste Mal, dass ein Dredger Clan den bewohnten Weltraum betrat. Die
+  Partnerschaft bestand bis Mai 3308, als der Blue Viper Club die Beziehungen abrupt abbrach und während
+  eines gescheiterten Staatsstreichversuchs gegen Delaine abzog.'
 ---
 
 <!-- AUTO-GENERATED -->

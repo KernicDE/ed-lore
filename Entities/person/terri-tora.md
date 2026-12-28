@@ -5,16 +5,20 @@ type: person
 first_seen_date: '3311-09-02'
 last_seen_date: '3312-07-09'
 mention_count: 3
-bio: Terri Tora is a xenobiologist whose investigation of rumours about HIP 87621
-  triggered widespread interest in the system. She disappeared in late 3311 after stowing
-  away on an October Consortium megaship, was discovered in the permit-locked system,
-  and was incarcerated on charges of corporate espionage before being released in July
-  3312.
-bio_de: Terri Tora ist eine Xenobiologin, deren Untersuchung von Gerüchten über HIP
-  87621 weit verbreitetes Interesse am System auslöste. Ende 3311 versteckte sie sich
-  auf einem Megaschiff des October Consortium, wurde innerhalb des permit-gesperrten
-  Systems entdeckt und wegen Unternehmensspionage inhaftiert, bevor sie im Juli 3312
-  freigelassen wurde.
+bio: Terri Tora is a xenobiologist whose investigation of rumours about HIP 87621 triggered widespread
+  interest in the system. She disappeared in late 3311 after stowing away on an October Consortium megaship,
+  was discovered in the permit-locked system, and was incarcerated on charges of corporate espionage before
+  being released in July 3312.
+bio_de: Terri Tora ist eine Xenobiologin, deren Untersuchung von Gerüchten über eine bedeutende Entdeckung
+  im System HIP 87621 ein weitreichendes Interesse an dem durch eine Genehmigung geschützten System auslöste.
+  Im späten Jahr 3311 schlich sie sich als blinder Passagier auf ein Megaschiff von October Consortium,
+  wurde nach der Umgehung seiner Genehmigungssperre innerhalb des Systems entdeckt und wegen Unternehmensspionage
+  inhaftiert. Der öffentliche Aufruf ihres Kollegen Professor Frank Raddix, nach Informationen über ihr
+  Verschwinden zu suchen, führte Tausende von Piloten nach HIP 87621. Im Juli 3312 ordnete Lexi October
+  unerwartet Toraas Freilassung ohne weitere Anklagen an und erklärte, dass jüngste Ereignisse und die
+  Unterzeichnung der October Accords eine fortgesetzte Haft unnötig gemacht hätten. Tora vertrat stets
+  die Ansicht, dass ihr einziger Beweggrund das Wissen gewesen sei und dass Entdeckungen wie Radicoida
+  unica nicht geheim gehalten werden sollten.
 ---
 
 

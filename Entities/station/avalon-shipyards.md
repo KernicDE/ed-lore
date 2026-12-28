@@ -15,10 +15,21 @@ bio: A high-profile shipyard facility, Avalon became briefly famous in mid-3301 
   Senator Kahina Tijani Loren's Imperial Courier Seven Veils undergoing significant performance upgrades.
 system: Avalon
 station_type: Orbital Station
-bio_de: Avalon, eine hochkarätige Werftanlage, wurde Mitte des Jahres 3301 kurzzeitig berühmt, als durchgesickerte
-  Bilder den Imperial Courier Seven Veils von Senator Kahina Tijani Loren zeigten, der umfangreiche Leistungsverbesserungen
-  durchlief.
+bio_de: 'Die Werften von Avalon erlangten im Mai 3301 galaktischen Berühmtheitsgrad, als durchgesickerte
+  Bilder zeigten, dass Senatorin Kahina Tijani Lorens persönlicher Imperial Courier, die Seven Veils,
+  umfangreiche Modifikationen durchlief. Die Aufrüstungen umfassten Antriebe, Schilde und Komponenten
+  des Frame-Shift-Antriebs – Verbesserungen, die nahelegten, dass Loren mit Situationen rechnete, die
+  sowohl erhöhte Mobilität als auch Abwehrfähigkeit erforderten.
 
+
+  Die Indiskretion, über die der Imperial Herald berichtete, befeuerte Spekulationen über Lorens künftige
+  Pläne zu einer Zeit, als ihre politische Position weiterhin prekär war. Eine Senatorin, die ihr persönliches
+  Schiff für Hochleistungseinsätze vorbereitet, könnte alles von ausgedehnten diplomatischen Reisen bis
+  hin zur schnellen Evakuierung planen. Die Rolle der Werften von Avalon in diesem Vorgang zeigte, wie
+  selbst routinemäßige Instandhaltungseinrichtungen zu Zentren politischer Intrigen werden können, wenn
+  zu ihren Kunden Figuren gehören, die ebenso kontrovers sind wie die „Lady of the Prism“. Die Verbindung
+  der Werft sowohl mit Sol als auch mit dem imperialen Hof unterstrich ihre Position am Schnittpunkt der
+  militärisch-industriellen Komplexe der Supermächte.'
 ---
 
 <!-- AUTO-GENERATED -->

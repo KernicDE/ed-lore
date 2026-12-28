@@ -10,13 +10,21 @@ bio: 'Olav Redcourt is a Emperor in Elite Dangerous lore, active from 3304-07-05
   assassination attempt on Aisling Duval, Riri McAllister being shot during her trial, the FIA investigation
   into ...; Weekly summary covering the mercenary incursion against Ram Tah''s Phoenix Base in Meene,
   the FSS suspension of Lieutenant Inspector Ramesh Thorne, ...'
-bio_de: 'Olav Redcourt ist ein Kaiser in der Lore von Elite Dangerous, aktiv vom 3304-07-05 bis zum 3304-11-17.
-  Er ist mit Bonespire Publishing, Allianz, verbunden. Zu seinen bemerkenswerten Aktivitäten zählen: Wöchentliche
-  Zusammenfassung über das vereitelte Attentat auf Aisling Duval, die Erschießung von Riri McAllister
-  während ihres Prozesses, die FIA-Ermittlungen gegen ...; Wöchentliche Zusammenfassung über den Söldereinfall
-  gegen Ram Tahs Phoenix-Basis in Meene, die Suspendierung von Lieutenant Inspector Ramesh Thorne durch
-  den FSS, ...'
+bio_de: 'Olav Redcourt ist ein gefeierten Schriftsteller, der für seine abenteuerliche historische Romanreihe
+  über den Korsarenkönig bekannt ist. Im Juli 3304 begann er eine interstellare Buchtournee für seinen
+  vierzehnten Roman, „Corsair King and the Storm of Desire“, bei der er über fünfzig Reiseziele in den
+  Kernsystemen besuchte. Während der Tournee machte er gegenüber Reportern zunehmend wirre Äußerungen,
+  darunter „sprang wie ein verdammter menschlicher Flipper durch den Weltraum“ und „nichts als Fleisch
+  für die Wurstfabrik“.
 
+
+  Redcourt brach die Tournee im August 3304 ab und wurde später als vermisst gemeldet, was Besorgnis bei
+  Fans und seinem Verlag Bonespire Publishing auslöste. Er wurde im November 3304 lebendig in einem abgelegenen
+  Schriftstellerrefugium auf dem Rhea-Archipel aufgefunden, wo er an einem neuen Science-Fiction-Roman
+  arbeitete. Sein Agent, Margot Hist, erklärte, dass sie von der Besorgnis nichts gewusst habe, da sie
+  im Urlaub gewesen sei und es in Skyglow Havens keine Kommunikationseinrichtungen gegeben habe. Redcourts
+  Wende zur Science-Fiction enttäuschte die Fans der Korsarenkönig-Reihe, verdeutlichte jedoch den Druck,
+  dem kommerzielle Schriftsteller in der galaktischen Verlagsbranche ausgesetzt sind.'
 ---
 
 

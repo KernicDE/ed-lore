@@ -10,10 +10,20 @@ related_entities:
 - wasden-colony
 bio: An independent mining consortium active in early 3302, the Carmack Intergalactic Mining Association
   organised a prospectors' competition that doubled the number of known pristine metallic ring locations.
-bio_de: Die Carmack Intergalactic Mining Association war ein unabhängiges Bergbaukonsortium, das Anfang
-  3302 aktiv war und einen Wettbewerb für Prospektoren organisierte, durch den sich die Zahl der bekannten
-  Fundorte von unberührten Metallringen verdoppelte.
+bio_de: 'Der Carmack Intergalactic Mining Association war bewusst, dass Erkundung und Handel zwei Seiten
+  derselben Medaille waren. Im Februar 3302 startete Benjamin Gorrister eine Initiative, die unabhängige
+  Piloten dazu aufforderte, Vorkommen unberührter metallischer Ringe zu entdecken – Asteroidenfelder mit
+  wertvollen Mineralien, die bislang nicht von großen Bergbauunternehmen ausgebeutet worden waren. Die
+  Resonanz übertraf alle Erwartungen.
 
+
+  Bis Mai verkündete Maxim "VicTic" Kammerer, dass der Erschließungswettbewerb der CIMA-Prospektoren die
+  Zahl der in galaktischen Datenbanken bekannten Vorkommen unberührter metallischer Ringe verdoppelt hatte.
+  Die Leistung stellte einen Triumph der kollaborativen Kartografie dar und zeigte, wie unabhängige Piloten
+  das kollektive Wissen schneller voranbringen konnten als unternehmerische Vermessungsteams, die innerhalb
+  traditioneller Hierarchien arbeiteten. Die Arbeit der Vereinigung erweiterte die wirtschaftliche Karte
+  der Galaxie grundlegend und erschloss neue Ressourcenfronten, die nachfolgende Bergbauaktivitäten über
+  Jahrzehnte hinweg unterstützen sollten.'
 ---
 
 

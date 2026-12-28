@@ -9,10 +9,21 @@ related_entities:
 - carns
 bio: The corporate entity operating Carns' primary starport, Humason Orbital oversaw a controversial economic
   restructuring in mid-3301 that involved retraining or selling the station's imperial slave workforce.
-bio_de: Das Unternehmen, das Carns’ wichtigsten Sternenhafen betrieb, Humason Orbital, überwachte Mitte
-  3301 eine umstrittene wirtschaftliche Umstrukturierung, die die Umschulung oder den Verkauf der käiserlichen
-  Sklavenbelegschaft der Station beinhaltete.
+bio_de: 'Die Geschäftsführung von Humason Orbital kündigte im Juli 3301 eine umfassende Neuorganisation
+  an, nachdem geologische Untersuchungen ergaben, dass die Bodenschätze von Carns sich ihrem Ende näherten.
+  Der Umstieg der Station vom Bergbau auf hochtechnologische Aktivitäten erforderte eine grundlegend andere
+  Arbeitskraft und zwang die Verwaltung, sich mit dem Schicksal der imperialen Sklaven auseinanderzusetzen,
+  die die bisherige Wirtschaft getragen hatten.
 
+
+  Die Lösung war brutal pragmatisch: Sklaven mit übertragbaren Fähigkeiten sollten für Tätigkeiten im
+  Technologiesektor umgeschult werden, während die übrigen auf Humason Orbital mit erheblichen, von den
+  örtlichen Behörden finanzierten Preisnachlässen verkauft werden sollten. Die Ankündigung löste breite
+  Verurteilung durch Antisklaverei-Aktivisten aus, die darauf hinwiesen, dass die Behandlung von Menschen
+  als Wert an Vermögen zu liquidierenden Vermögenswerten im Zuge einer Umstrukturierung die moralische
+  Bankrotters imperialer Arbeitspraktiken offenlege. Die Entscheidung von Humason Orbital wurde zu einem
+  Fallbeispiel dafür, wie wirtschaftliche Umbrüche im Imperium oft tiefgreifendes menschliches Leid hinter
+  unternehmerischen Euphemismen verbargen.'
 ---
 
 

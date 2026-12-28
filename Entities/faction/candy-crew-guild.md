@@ -10,9 +10,21 @@ related_entities:
 - bella-port
 bio: A criminal faction with unorthodox ambitions, the Candy Crew Guild combined illegal activities with
   legitimate racing and scientific endeavours between 3302 and 3303.
-bio_de: Eine kriminelle Fraktion mit unkonventionellen Ambitionen verband die Candy Crew Guild zwischen
-  3302 und 3303 illegale Aktivitäten mit legitimen Wettrennen und wissenschaftlichen Bestrebungen.
+bio_de: 'Die Candy Crew Guild widersetzte sich einer einfachen Einordnung als kriminelle Organisation.
+  Obwohl sie eindeutig als illegal eingestuft wurde, reichten ihre Aktivitäten von traditionellem Schmuggel
+  bis hin zur Unterstützung von Buckyball-Rennfahrern – darunter Commander Nookie Mr.Smith, der das Rennen
+  Kick The Alien zur Halbzeit anführte, gefolgt von den gleichgesinnten Gildenmitgliedern Raijiin und
+  Rewision. Diese doppelte Identität ermöglichte es der Fraktion, offen zu agieren und gleichzeitig profitable
+  kriminelle Nebengeschäfte aufrechtzuerhalten.
 
+
+  Ende 3303 kündigte die Gilde noch ehrgeizigere Pläne an: die Errichtung einer Großschiffswerft und eines
+  wissenschaftlichen Forschungsschiffs im System Irusan. Der Vorschlag ließ ein langfristiges strategisches
+  Denken erkennen, das für kriminelle Organisationen ungewöhnlich war, und positionierte die Candy Crew
+  Guild als eine Fraktion, die Legitimität durch Infrastruktur anstatt durch politische Bündnisse anstrebte.
+  Ob die Werft jemals fertiggestellt wurde, bleibt unklar, doch allein die Ankündigung zeigte, wie sehr
+  sich die Grenzen zwischen kriminellen und unternehmerischen Unternehmungen in den Grenzsystemen des
+  frühen 34. Jahrhunderts verwischt hatten.'
 ---
 
 

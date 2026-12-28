@@ -9,11 +9,21 @@ bio: 'Tritium is a technology in Elite Dangerous, mentioned from 3307-05-21 to 3
   Federation, Alliance. Key developments: The Alexandria megaship jumps from Delphi to HIP 16538, triggering
   a Thargoid attack.; The superpowers jointly suspend Aegis operations and authorise an inquiry into the
   Alexandria''s disappearance.'
-bio_de: 'Tritium ist eine Technologie in Elite Dangerous, die vom 3307-05-21 bis zum 3307-07-27 erwähnt
-  wurde. Verwendet von der Pilotenföderation und der Allianz. Wichtige Entwicklungen: Das Megaschiff Alexandria
-  springt von Delphi nach HIP 16538, wodurch ein Thargoid-Angriff ausgelöst wird.; Die Supermächte setzen
-  gemeinsam den Betrieb von Aegis aus und autorisieren eine Untersuchung des Verschwindens der Alexandria.'
+bio_de: 'Tritium ist ein radioaktives Wasserstoffisotop, das als Haupttreibstoff für Flottenträger dient,
+  die riesigen mobilen Sternenhäfen, die von der Brewer Corporation Ende der 3300er Jahre eingeführt wurden.
+  Die Eigenschaften dieses Isotops machen es ideal für den Antrieb der großen Reichweite ermöglichenden
+  Sprungantriebe, mit denen Flottenträger gewaltige Entfernungen durch die Galaxie zurücklegen.
 
+
+  Im September 3306 ging die Brewer Corporation eine Partnerschaft mit Kavanagh Spaceframes Ltd und Steel
+  Castle Inc ein, um Raffinerieaußenposten zu vollwertigen Sternenhäfen auszubauen und dadurch gezielt
+  die Treibstoffversorgung der Flottenträger zu verbessern, nachdem Kunden Bedenken geäußert hatten, dass
+  große Schiffe wie Anacondas, Corvettes und Clippers nicht an Raffinerieaußenposten andocken konnten,
+  um Tritiumtreibstoff aufzunehmen. Die Bauinitiative erweiterte die Treibstoffinfrastruktur in zehn Systemen,
+  wobei neue Orbis- und Coriolis-Stationen bis Oktober 3306 in Betrieb genommen wurden. Der Abbau und
+  Transport von Tritium wurde zu einer bedeutenden wirtschaftlichen Tätigkeit, wobei Torval-Mastopolos
+  Mining und andere Abbaunternehmen groß angelegte Kampagnen durchführten, um die wachsende Nachfrage
+  der Besitzer von Flottenträgern zu decken.'
 ---
 
 

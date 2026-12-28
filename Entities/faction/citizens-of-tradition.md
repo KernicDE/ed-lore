@@ -16,14 +16,19 @@ bio: 'Citizens of Tradition is a organization active in Elite Dangerous lore fro
   Patreus''s warning, Falisci pirates continue plundering traders en route to Dongzi and Ngaiawang.; Two
   war updates: (1) The Federal Navy-Polahukuna Raiders conflict shifted as the Federation began construction
   of a new Farragut-class battlecruise...'
-bio_de: 'Citizens of Tradition ist eine Organisation, die im Hintergrundgeschehen von Elite Dangerous
-  vom 27.02.3301 bis zum 11.04.3301 aktiv war. Sie wird häufig mit Falisci, Ngaiawang und Dornier Terminal
-  in Verbindung gebracht. Zu den wichtigsten Aktivitäten gehören: Trotz der Warnung von Senator Patreus
-  plündern Piraten aus Falisci weiterhin Händler, die sich auf dem Weg nach Dongzi und Ngaiawang befinden.;
-  Zwei Aktualisierungen zum Kriegsgeschehen: (1) Der Konflikt zwischen der Federal Navy und den Polahukuna
-  Raiders verschob sich, als die Föderation mit dem Bau eines neuen Schlachtkreuzers der Farragut-Klasse
-  begann ...'
+bio_de: 'Die Citizens of Tradition sind eine imperiale Fraktion, die für ihre entschiedene Unterstützung
+  von Senator Denton Patreus bekannt ist. Anfang 3301 wurde beobachtet, wie sich Kriegsschiffe der Fraktion
+  an den Grenzen von Falisci zusammenzogen, nachdem Patreus eine scharfe Warnung an Piraten ausgesprochen
+  hatte, die Händler auf dem Weg nach Dongzi und Ngaiawang geplündert hatten.
 
+
+  Commander Shole von den Citizens of Tradition erklärte, dass die Fraktion den Befehl habe, Händler zu
+  schützen, und warnte die Piraten von Falisci davor, die Grenze zu überschreiten. Imperiale Kommandanten,
+  die bereit waren, sich dem Kampf anzuschließen, wurde nahegelegt, die Citizens of Tradition am Dornier
+  Terminal in Ngaiawang aufzusuchen. Die militärische Mobilisierung der Fraktion zeigte Patreus’ aggressive
+  Expansionspolitik und seinen Einsatz von Stellvertreterkräften zur Sicherung imperialer Handelsrouten,
+  veranschaulichte zugleich aber auch, wie imperiale Senatoren verbündete Fraktionen einsetzen konnten,
+  um ihren Willen jenseits des Senatssaals durchzusetzen.'
 ---
 
 

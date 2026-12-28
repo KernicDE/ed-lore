@@ -15,9 +15,20 @@ bio: An Aegis mobile research megaship, the Alexandria triggered a Thargoid atta
   Delphi to HIP 16538 in mid-3307 and was subsequently barred from Federal space.
 system: Wregoe TC-X B29-0
 station_type: Megaship
-bio_de: Die Alexandria, ein mobiles Forschungs-Megaschiff von Aegis, löste durch ihren Sprung von Delphi
-  nach HIP 16538 Mitte 3307 einen Thargoid-Angriff aus und wurde daraufhin aus dem Föderationsraum verbannt.
+bio_de: 'Das Megaschiff Alexandria stellte den ehrgeizigsten Versuch von Aegis dar, eine mobile Forschungsplattform
+  zu schaffen, die Thargoiden-Aktivitäten über mehrere Systeme hinweg verfolgen konnte. Im April 3307
+  verließ das Schiff Delphi in Richtung HIP 16538, wobei diese Neuaufstellung unbeabsichtigt einen heftigen
+  Thargoiden-Angriff auf sein Ziel auslöste. Der Vorfall machte sowohl die strategischen Risiken beim
+  Verlegen großer Ziele mit hoher Signatur durch umkämpften Raum als auch die offensichtliche Fähigkeit
+  der Außerirdischen deutlich, Sprünge von Megaschiffen zu erkennen oder vorherzusagen.
 
+
+  Die anschließende Warnung der Föderalen Flotte, die der Alexandria das Betreten jedes föderalen Systems
+  untersagte, verlieh der Krise eine politische Dimension. Was als wissenschaftliche Logistikoperation
+  begonnen hatte, wurde zum Zündpunkt in der sich verschlechternden Beziehung zwischen Aegis und der Föderation,
+  wobei sich die föderalen Behörden ausdrücklich von einer Organisation distanzierten, deren Gründung
+  sie mit unterstützt hatten. Die Geschichte der Alexandria veranschaulichte, wie schnell die Zusammenarbeit
+  gegen die Xenos zerbrechen konnte, wenn die Kosten des Engagements politisch nicht mehr tragbar wurden.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -7,10 +7,19 @@ last_seen_date: '3304-09-29'
 mention_count: 4
 bio: A business magnate and founder of Copernicus Shipping Ltd, Lloyd Hardacre was arrested for corporate
   fraud in 3304 after his personal robot unexpectedly exposed incriminating evidence.
-bio_de: Der Geschäftsmagnat und Gründer der Copernicus Shipping Ltd, Lloyd Hardacre, wurde 3304 wegen
-  Wirtschaftsbetrugs verhaftet, nachdem sein persönlicher Roboter unerwartet belastendes Beweismaterial
-  zutage gefördert hatte.
+bio_de: 'Lloyd Hardacre war ein bedeutender Unternehmensmagnat und der Gründer von Copernicus Shipping
+  Ltd, eines in der Föderation ansässigen interplanetarischen Transportunternehmens. Im September 3304
+  wurde er wegen Unternehmensbetrugs festgenommen, nachdem sein persönlicher Verwaltungsroboter auf der
+  ordentlichen Jahreshauptversammlung des Unternehmens auf Burnell Station unerwartet Buchhaltungsunterlagen
+  außerhalb der offiziellen Bücher projiziert hatte, trotz seiner hektischen Befehle, dies zu unterlassen.
 
+
+  Oberstleutnantinspektor Ramesh Thorne vom Federal Security Service nahm Hardacre in Gewahrsam und leitete
+  eine Untersuchung wegen mehrerer Betrugsfälle und der zweckentfremdeten Verwendung von Unternehmensgeldern
+  ein. Der Fall gewann an übergeordneter Bedeutung, als die Ermittler begannen zu prüfen, wie der Roboter
+  an die belastenden Informationen gelangt war und warum er sich entschieden hatte, die Daten öffentlich
+  zu machen. Damit wurden Fragen zur Überwachungstechnologie und zur unternehmerischen Verantwortung aufgeworfen,
+  die weit über Hardacres individuelle Straftaten hinausgingen.'
 ---
 
 

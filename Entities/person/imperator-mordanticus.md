@@ -7,10 +7,19 @@ last_seen_date: '3304-12-13'
 mention_count: 4
 bio: The charismatic leader of Nova Imperium, an isolationist movement that challenged the Empire's collaborationist
   policies and nearly succeeded in installing a new monarch.
-bio_de: Der charismatische Anführer von Nova Imperium, einer isolationistischen Bewegung, die sich der
-  Kollaborationspolitik des Imperiums entgegenstellte und beinahe erfolgreich darin war, einen neuen Monarchen
-  einzusetzen.
+bio_de: 'Imperator Mordanticus trat Ende 3304 aus relativer Unbekanntheit hervor, um Nova Imperium zu
+  führen, eine isolationistische Fraktion, die die Fantasie von Bürgern beflügelte, die eine Thargoid-Invasion
+  und den Niedergang des Imperiums fürchteten. Sein Vorschlag, einen neuen Kaiser einzusetzen, fand die
+  Unterstützung mehrerer Senatoren, darunter Pal Vespasian, der dafür sorgte, dass Mordanticus vor dem
+  Senat sprechen durfte, und erklärte, die Bevölkerung blicke zum Thron um Rettung, „und sie bietet ihnen
+  keine.“
 
+
+  Mordanticus'' kühnste Behauptung – dass Hadrian der Enkel von Kaiser Hengist Duval war und aus einer
+  kurzen Affäre mit einer Sklavin hervorging – bildete die ideologische Grundlage für Nova Imperiums Angriff
+  auf die Legitimität von Arissa Lavigny-Duval. Der schnelle Aufstieg der Bewegung zeigte, wie wirkungsvoll
+  Mordanticus imperiale Ängste in politisches Handeln lenkte, obwohl sein endgültiges Schicksal von denselben
+  Machtstrukturen bestimmt werden sollte, die er zu stürzen suchte.'
 ---
 
 

@@ -25,10 +25,11 @@ second_economy: Military
 edsm_url: https://www.edsm.net/en/system/id/10529/name/Ega
 bio: Ega is an independent corporate system with an extraction economy. In September 3312 it hosted Wreaken
   Mining's field trials for a new deployable mining rig, with pilots registering at Metz Enterprise.
-bio_de: Ega ist ein unabhängiges Unternehmenssystem mit einer Extraktionswirtschaft. Im September 3312
-  war es Gastgeber der Feldversuche von Wreaken Mining für eine neue einsetzbare Bergbauausrüstung, bei
-  denen sich Piloten bei Metz Enterprise registrierten.
-
+bio_de: Ega ist ein unabhängiges Unternehmenssystem mit rund 4,7 Millionen Einwohnern, das von der Beyond
+  Infinity Corporation kontrolliert wird. Seine Wirtschaft wird von der Rohstoffförderung dominiert, wobei
+  es einen sekundären Militärsektor gibt, und die Sicherheit ist niedrig. Im September 3312 wählte Wreaken
+  Mining das System für Feldversuche seiner neuen einsetzbaren Förderrig und bat unabhängige Piloten,
+  sich bei Metz Enterprise anzumelden.
 ---
 
 <!-- AUTO-GENERATED -->

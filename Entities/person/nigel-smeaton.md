@@ -10,13 +10,20 @@ bio: 'Nigel Smeaton is a President in Elite Dangerous lore, active from 3301-07-
   sent by Elaine Boyd upon her death revealed a connection between Vice President Nigel Smeaton''s death
   and the...; The Federal Times revealed that Agent Susan Monroe, whom Elaine Boyd was accused of murdering,
   was part of Vice President Nigel Smeaton''s protectio...'
-bio_de: 'Nigel Smeaton ist ein Präsident in der Lore von Elite Dangerous und war vom 3301-07-29 bis zum
-  3302-04-23 aktiv. Ihm sind Federal Times und Core Dynamics zugeordnet. Zu seinen bedeutenden Aktivitäten
-  gehören: Verschlüsselte Datenpakete, die von Elaine Boyd nach ihrem Tod automatisch versandt wurden,
-  offenbarten einen Zusammenhang zwischen dem Tod von Vizepräsident Nigel Smeaton und dem …; Die Federal
-  Times enthüllte, dass Agent Susan Monroe, deren Mord Elaine Boyd vorgeworfen wurde, Teil von Vizepräsident
-  Nigel Smeatons Schutz…'
+bio_de: 'Nigel Smeaton war der Vizepräsident der Föderation, dessen Tod Anfang 3301 offiziell als Unfall
+  erklärt wurde, obwohl die Umstände auf ein Verbrechen hindeuteten. Verschlüsselte Datenpakete, die die
+  Journalistin Elaine Boyd bei ihrem Tod automatisch verschickt hatte, enthüllten, dass Smeaton mit einem
+  Besatzungsmitglied des Highliners Antares verwandt war, das 50 Jahre zuvor auf seiner Jungfernfahrt
+  verschwunden war. Er hatte eine private, inoffizielle Untersuchung des Vorfalls durchgeführt und verdächtigte
+  Sabotage statt eines Ausfalls der Antriebskomponenten.
 
+
+  Smeaton hatte mit leitenden Offizieren gesprochen, die an der ursprünglichen Antares-Untersuchung beteiligt
+  gewesen waren, und Boyds Informationen ließen vermuten, dass er getötet worden sein könnte, um seine
+  Ermittlungen zu stoppen. Die Enthüllung verband seinen Tod mit dem Antares-Zwischenfall und Core Dynamics
+  und deutete auf eine weitreichende Verschwörung hin, die sich über Jahrzehnte erstreckte. Smeatons Fall
+  bleibt eines der bedeutendsten ungelösten politischen Rätsel der Föderationsgeschichte und legt die
+  gefährliche Schnittstelle zwischen Wirtschaftsmacht und staatlicher Geheimhaltung offen.'
 ---
 
 

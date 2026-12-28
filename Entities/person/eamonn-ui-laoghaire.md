@@ -10,13 +10,19 @@ bio: Éamonn Uí Laoghaire is a diplomat in the Elite Dangerous universe, active
   offered generous payouts to independent pilots supporting Lugh at Balandin Gateway. Ambassador Éamonn
   Uí Laoghaire declared Lugh a sovereign state and invoked ancient prophecy from the 'Leabhar Gabhála
   Lugh' that the Sons of Conn would aid Lugh in its time of need.
-bio_de: Éamonn Uí Laoghaire ist ein Diplomat im Universum von Elite Dangerous, der vom 10.03.3301 bis
-  zum 13.03.3301 aktiv war. Eng verbunden mit Crimson State Group, Allianz und Föderation. Als Reaktion
-  bot Éamonn Uí Laoghaire unabhängigen Piloten großzügige Zahlungen für ihre Unterstützung Lughs am Balandin
-  Gateway an. Botschafter Éamonn Uí Laoghaire erklärte Lugh zu einem souveränen Staat und berief sich
-  auf eine uralte Prophezeiung aus dem „Leabhar Gabhála Lugh“, wonach die Söhne Conns Lugh in seiner Not
-  beistehen würden.
+bio_de: 'Éamonn Uí Laoghaire war der Botschafter und das öffentliche Gesicht der Crimson State Group und
+  führte 3301 die Unabhängigkeitsbewegung im Lugh-System an. Er trat für Lughs Bestreben nach Souveränität
+  von der Föderation ein, erreichte eine Zustimmungsrate von 91 % für die Abspaltung unter der lokalen
+  Bevölkerung und strebte eine diplomatische Anerkennung durch die Allianz auf Alioth an.
 
+
+  Uí Laoghaire wurde zum Symbol des Widerstands gegen die föderale Herrschaft, indem er sich auf die uralte
+  Prophezeiung des „Leabhar Gabhála Lugh“ berief – dass die Söhne Conns Lugh in seiner dunkelsten Stunde
+  zur Hilfe kommen würden – und unabhängigen Piloten großzügige Auszahlungen anbot, die für die Crimson
+  State Group kämpfen würden. Als Präsidentin Jasmina Halsey den Krieg erklärte und föderale Streitkräfte
+  Seega Port stürmten, wurde die Rebellion niedergeschlagen und Uí Laoghaires Traum eines unabhängigen
+  Lugh starb mit ihr. Sein Vermächtnis als Märtyrer für die Selbstbestimmung der Kolonien besteht fort,
+  und der Lugh-Unabhängigkeitskrieg bleibt einer der berüchtigtsten Konflikte von Halseys Präsidentschaft.'
 ---
 
 

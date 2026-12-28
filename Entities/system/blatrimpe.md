@@ -27,10 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Blatrimpe
 bio: A heavily populated Federation corporate agricultural system with over twenty-seven billion inhabitants,
   Blatrimpe became a logistics hub for Bonespire Publishing and technology corporations in 3304.
 reserve: Low
-bio_de: Blatrimpe, ein stark besiedeltes landwirtschaftliches Unternehmenssystem der Föderation mit über
-  27 Milliarden Einwohnern, wurde im Jahr 3304 zu einem Logistikknotenpunkt für Bonespire Publishing und
-  Technologieunternehmen.
+bio_de: 'Siebenundzwanzig Milliarden Menschen nennen Blatrimpe ihr Zuhause, wodurch es eines der bevölkerungsreichsten
+  Systeme unter föderaler Unternehmensverwaltung ist. Von der Fraktion Minutemen kontrolliert und durch
+  riesige landwirtschaftliche und Raffineriebetriebe gestützt, zog die schiere Größe des Systems große
+  kommerzielle Interessen an, darunter Bonespire Publishing, das Mitte 3304 eine groß angelegte Tour von
+  Blatrimpe nach Procyon organisierte.
 
+
+  Die industrielle Bedeutung des Systems vertiefte sich, als Maddox Hurd, CEO eines großen Technologieunternehmens,
+  einen dringenden Bedarf an Unterhaltungselektronik, Hardware-Diagnosesensoren und Computerkomponenten
+  bekanntgab, die nach Boltzmann Hub geliefert werden sollten. Die Kampagne lockte Tausende Piloten zu
+  Transportoperationen und verdeutlichte, wie selbst Systeme mit überwiegend landwirtschaftlichen Volkswirtschaften
+  zu Schwerpunkten für Hightech-Logistik werden können, wenn sich die Unternehmensnachfrage an einem einzigen
+  Ort konzentriert.'
 ---
 
 <!-- AUTO-GENERATED -->

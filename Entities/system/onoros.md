@@ -26,9 +26,18 @@ edsm_url: https://www.edsm.net/en/system/id/47636709/name/Onoros
 inara_url: https://inara.cz/elite/starsystem/?search=Onoros
 bio: An Imperial high-tech system in the Witch Head Nebula, Onoros was among the first systems overwhelmed
   when Thargoids returned to the enclave in 3306.
-bio_de: Onoros ist ein imperiales Hochtechnologiesystem im Witch Head Nebula. Als die Thargoids 3306
-  in die Enklave zurückkehrten, gehörte Onoros zu den ersten Systemen, die überrannt wurden.
+bio_de: 'Onoros liegt in der Witch Head Nebula und ist ein System unter imperialer Diktatur, das von The
+  Imperial Exemplars kontrolliert wird. Im Oktober 3306 war es eines von fünf Systemen, die von Thargoid-Schiffen
+  überrannt wurden – ein plötzliches Wiederaufflammen der Aktivitäten, das den gesamten sechzehn Systeme
+  umfassenden Witch Head Enclave bedrohte, der im Vorjahr nach der Entdeckung neuer Barnacle-Stätten kolonisiert
+  worden war.
 
+
+  Captain Warren Lamar, der Sicherheitschef des Alliance Expeditionary Pact, gab einen dringenden Aufruf
+  an unabhängige Piloten heraus, Onoros und die benachbarten Systeme zu verteidigen, und warnte davor,
+  dass der Angriff sich zu einer Invasion im vollen Ausmaß ausweiten könnte. Die erneute Präsenz der Thargoids
+  zeigte, dass die Expansion der Menschheit in Nebelgebiete weiterhin prekär blieb, selbst nach anfänglichen
+  militärischen Erfolgen.'
 ---
 
 

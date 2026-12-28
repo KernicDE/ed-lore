@@ -15,10 +15,20 @@ bio: An outpost in the Pleiades region, Agassiz Settlement became associated wit
   God and the Pleiades Concordat during the heightened tensions of mid-3307.
 system: Etain
 station_type: Planetary Settlement
-bio_de: Agassiz Settlement ist ein Außenposten in der Region der Plejaden, der in der Zeit der zunehmenden
-  Spannungen Mitte 3307 in Verbindung mit dem Order of the Far God und dem Pleiades Concordat gebracht
-  wurde.
+bio_de: 'Agassiz Settlement nahm im Juli 3307 eine periphere, aber aufschlussreiche Position in der komplexen
+  politischen Landschaft der Plejaden-Region ein. Die Verbindungen des Außenpostens sowohl zur Order of
+  the Far God — dem Thargoiden-verehrenden Kult, dem die Mainstream-Gesellschaft mit Feindseligkeit begegnete
+  — als auch zum Pleiades Concordat, einem lokalen Verwaltungsgremium, das versuchte, Ordnung inmitten
+  außerirdischer Einbrüche aufrechtzuerhalten, brachten ihn in einen unangenehmen Schnittpunkt widersprüchlicher
+  Loyalitäten.
 
+
+  Panjabell und Moore Hub, beide über gemeinsame Versorgungslinien und Verteidigungsabkommen mit Agassiz
+  Settlement verbunden, befanden sich in einer ähnlich prekären Lage, da sie zwischen der Duldung von
+  Kultaktivitäten und der Aufrechterhaltung der operativen Standards der Pilotenföderation hin- und hergerissen
+  waren. Die kurze Periode des öffentlichen Interesses an dem Außenposten in den GalNet-Aufzeichnungen
+  veranschaulichte, wie selbst die kleinsten Siedlungen in den Plejaden in den übergreifenden Kampf der
+  Region um die Definition der Beziehung der Menschheit zu der Thargoiden-Präsenz verstrickt werden konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -14,10 +14,17 @@ related_entities:
 bio: The Collective is a mysterious group of anti-authority hacktivists active in 3304. They believe all
   information should be publicly available and have no spokespersons or apparent leaders, making them
   nearly impossible to investigate.
-bio_de: Das Kollektiv ist eine mysteriöse Gruppe antiautoritärer Hacktivisten, die im Jahr 3304 aktiv
-  ist. Die Mitglieder sind der Überzeugung, dass sämtliche Informationen öffentlich zugänglich sein sollten.
-  Das Kollektiv hat weder Sprecher noch erkennbare Anführer, was eine Untersuchung nahezu unmöglich macht.
+bio_de: 'Das Collective ist eine Gruppe von autori­tätsfeindlichen Hacktivisten, die der Überzeugung sind,
+  dass alle Informationen öffentlich zugänglich sein sollten. Im Jahr 3304 aktiv, erlangten sie Berüchtigung
+  durch den Diebstahl von einer Milliarde Credits aus dem persönlichen Konto des Milliardärs Zachary Rackham,
+  die sie an ehemalige Mitarbeiter verteilten, denen die Rente verweigert worden war.
 
+
+  Die Gruppe hat weder Sprecher noch erkennbare Anführer, was Ermittlungen außerordentlich erschwert.
+  Als Anarchisten genießen sie es, das Gesetz zu missachten, während sie ihre eigenen Identitäten geheim
+  halten. Die einen sehen in ihnen unverantwortliche Kriminelle, die anderen in modernen Robin Hoods.
+  Ihre Existenz unterstreicht die Verletzlichkeit selbst der wohlhabendsten Personen gegenüber entschlossenen
+  Cyberangriffen.'
 ---
 
 # The Collective

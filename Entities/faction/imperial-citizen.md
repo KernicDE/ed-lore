@@ -16,12 +16,19 @@ bio: 'Imperial Citizen is a organization active in Elite Dangerous lore from 330
   Kahina Tijani Loren of Prism has disappeared from her Imperial suite on Capitol.; An assassination attempt
   on Admiral Denton Patreus at Mackenzie Relay in the Cemiess system was thwarted by the Imperial Internal
   Security Service.'
-bio_de: 'Imperial Citizen ist eine Organisation, die im Elite-Dangerous-Hintergrundgeschehen vom 21.07.3301
-  bis zum 28.10.3302 aktiv ist. Sie wird häufig mit Prism, Emperor''s Dawn und Children of Raxxla in Verbindung
-  gebracht. Zu den wichtigsten Aktivitäten gehören: Senatorin Kahina Tijani Loren von Prism ist aus ihrer
-  imperialen Suite auf Capitol verschwunden. Ein Attentat auf Admiral Denton Patreus am Mackenzie Relay
-  im System Cemiess wurde vom Imperial Internal Security Service vereitelt.'
+bio_de: 'Imperial Citizen ist ein Medienunternehmen und eine politische Fraktion, das über die inneren
+  Konflikte des Imperiums berichtete, darunter die Nova-Imperium-Krise Anfang 3305. Die Berichterstattung
+  der Fraktion dokumentierte Senator Denton Patreus'' Aufruf an imperiale Hilfstruppen, Yupini Limited
+  gegen die isolationistische Flotte im System Paresa zu unterstützen, sowie die Appelle von Imperator
+  Mordanticus um galaktische Unterstützung.
 
+
+  Die Berichterstattung von Imperial Citizen über die Schlacht von Paresa hob die Bereitschaft des Imperiums
+  hervor, militärische Gewalt gegen inneren Widerspruch einzusetzen, und markierte die erste offene Konfrontation
+  mit einer bedeutenden dissidenten Fraktion seit der Marlinisten-Flüchtlingskrise. Die Rolle der Fraktion
+  als imperiale Nachrichtenquelle machte sie zu einem wichtigen Kanal staatlicher Propaganda in Zeiten
+  politischer Instabilität, einschließlich der Nachfolgedebatten, die auf die Ermordung von Imperator
+  Hengist Duval folgten.'
 ---
 
 

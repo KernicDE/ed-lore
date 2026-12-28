@@ -14,10 +14,18 @@ related_entities:
 bio: A cultural and logistics faction operating in the booming Aranbarahun system, Aranbarahun Purple
   Creative organised commodity drives and construction projects during the politically turbulent summer
   of 3304.
-bio_de: Aranbarahun Purple Creative ist eine Kultur- und Logistikfraktion, die im boomenden System Aranbarahun
-  aktiv ist. Im politisch turbulenten Sommer des Jahres 3304 organisierte sie Güterbeschaffungskampagnen
-  und Bauprojekte.
+bio_de: 'Inmitten der politischen Turbulenzen von 3304 hob sich die Fraktion Aranbarahun Purple Creative
+  dadurch ab, dass sie ambitionierte kommerzielle Projekte verfolgte, statt sich unmittelbar politisch
+  zu engagieren. Im August desselben Jahres kündigte die Organisation Pläne an, ein massives Frachtschiff
+  für den Transport von Gütern aus Aranbarahuns rasch expandierender Wirtschaft zu bauen, wobei sie offene
+  Aufträge für Waren vergab, die unter bewaffnetem Schutz an das Barnes Terminal zu liefern waren.
 
+
+  Die Fähigkeit der Fraktion, Ressourcen zu sichern und groß angelegte Baumaßnahmen zu koordinieren, während
+  die Federal Intelligence Agency im selben System die Aktivitäten der League of Reparation untersuchte,
+  zeugte von bemerkenswertem operativem Fokus. Obwohl sie nach ihrer Klassifizierung vor allem eine Kulturorganisation
+  war, verhielt sich Aranbarahun Purple Creative eher wie ein kommerzielles Unternehmen und nutzte die
+  boomende Bevölkerung und industrielle Produktion des Systems, um stets größere Projekte zu finanzieren.'
 ---
 
 

@@ -25,13 +25,19 @@ economy: High Tech
 have_market: true
 have_shipyard: false
 have_outfitting: true
-bio_de: 'Glorious Prospect ist ein System in Elite Dangerous, das vom 30.06.3308 bis zum 26.01.3309 von
-  Bedeutung war. In Verbindung mit Azimuth Biotech. Zu den bemerkenswerten Ereignissen gehören: Salvation
-  kündigt die Errichtung der Proteus-Welle in HIP 22460 an und erklärt, dass dies das letzte Schlachtfeld
-  zur Auslöschung der Thargoiden aus der Galaxie sein werde, ...; Azimuth Biotech startet eine Bergbaukampagne,
-  um Rohstoffe zum Megaschiff Glorious Prospect in LHS 157 zu liefern, und strebt den Wiederaufbau der
-  unternehmerischen Infr... an'
+bio_de: 'Glorious Prospect ist ein Megaschiff im System LHS 1163, das Anfang 3309 als Produktionszentrum
+  für den experimentellen Waffenstabilisator von Azimuth Biotech diente. Azimuth forderte Lieferungen
+  von Meta-Legierungen, Isoliermembranen, HN-Stoßdämpferhalterungen und Beryllium an das Megaschiff an,
+  um das Modul in Massenproduktion herzustellen; es ermöglichte Schiffen, zusätzliche Anti-Xeno-Waffen
+  auszurüsten.
 
+
+  Die Initiative markierte Azimuths erste große von der Gemeinschaft getragene Produktionskampagne im
+  post-Salvation-Zeitalter, bei der Beiträge unabhängiger Piloten genutzt wurden, um die Produktion eines
+  kommerziell proprietären Kriegsmaterials hochzufahren. Während der Waffenstabilisator von Piloten, die
+  gegen die Thargoiden-Bedrohung kämpften, weitgehend begrüßt wurde, wiesen Kritiker darauf hin, dass
+  Azimuth kommerziell von einem Konflikt profitieren könne, der vieler Meinung nach durch seine eigene
+  Operation Proteus Wave im System HIP 22460 ausgelöst worden war.'
 ---
 
 <!-- AUTO-GENERATED -->

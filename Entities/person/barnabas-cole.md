@@ -10,13 +10,19 @@ bio: 'Barnabas Cole is a Pirate in Elite Dangerous lore, active from 3304-12-06 
   Agency reveals that the Children of Tothos cult has stolen a portable nuclear weapon called the Lucifer
   Device from a rese...; The Children of Tothos seize control of Archambault Terminal in the Chun Tstar
   system, threatening to detonate the Lucifer Device and forcing the F...'
-bio_de: 'Barnabas Cole ist ein Pirat in der Hintergrundgeschichte von Elite Dangerous und war vom 06.12.3304
-  bis zum 11.04.3305 aktiv. Er war mit den Children of Tothos und der Federal Intelligence Agency verbunden.
-  Zu den nennenswerten Vorgängen gehören: Die Federal Intelligence Agency gibt bekannt, dass der Kult
-  Children of Tothos eine transportable Atomwaffe namens „Lucifer Device“ aus einem rese… gestohlen hat;
-  die Children of Tothos ergreifen die Kontrolle über den Archambault Terminal im System Chun Tstar, drohen
-  mit der Zündung des Lucifer Device und zwingen die F…'
+bio_de: 'Barnabas Cole war der Anführer der Children of Tothos, eines apokalyptischen Kultes, der Anfang
+  3305 Archambault Terminal besetzte und mit der Detonation einer Nuklearwaffe drohte, die als Lucifer
+  Device bekannt war. Cole orchestrierte eine Kampagne von Massenopfer-Zeremonien, die durch die Tötung
+  von Millionen Bewohnern des Sternenhafens die Gottheit Tothos heraufbeschwören sollten.
 
+
+  Im April 3305, als Cole kurz davor stand, das Lucifer Device zu aktivieren, wurde er von Senior Agent
+  Rochelle Karim von der Federal Intelligence Agency erschossen, die sich als Gläubige ausgegeben und
+  den Kult infiltriert hatte. Die Tiefeninfiltrationsoperation der FIA – zu der auch die inszenierte Tötung
+  eines Teammitglieds gehörte, um Zugang zu erlangen – entschärfte die Waffe erfolgreich und ließ Coles
+  Jünger festnehmen. Der Vorfall um die Children of Tothos zeigte sowohl die tödliche Bedrohung durch
+  apokalyptische Kulte als auch die Wirksamkeit nachrichtendienstlicher Infiltration zur Verhinderung
+  von Massenmordanschlägen.'
 ---
 
 

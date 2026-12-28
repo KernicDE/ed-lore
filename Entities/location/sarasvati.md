@@ -9,6 +9,21 @@ related_entities:
 - galactic-cooperative
 - equinox-project
 - alliance
+bio_de: 'Sarasvati. Benannt nach einem uralten Fluss, der vor Beginn der überlieferten Geschichte floss
+  und dann in der Wüste versickerte.
+
+
+  Das Equinox-Projekt baute hier Beobachtungsplattformen — Arrays zur Überwachung des tiefen Weltraums,
+  die isogene Helium-Fluidrouter und Firmware erforderten, die kein modernes System nachbilden kann. Als
+  GalCop im Jahr 3174 zusammenbrach, wurde das Projekt aufgegeben. „Niemand würde kommen“, sagten sie.
+  Die Plattformen wurden nicht abgebaut. Sie blieben zurück, um im Dunkeln zu verrotten.
+
+
+  John Ermitage akzeptierte dieses Urteil nicht. Er schickte Kontaktpersonen nach Sarasvati, nachdem die
+  letzten freien Auftragnehmer und „Weltraum-Selfie-Jäger“ abgereist waren. Zwei GalCop-Arrays wurden
+  geborgen, zweckentfremdet und auf den Wissenschaftsträgern der DW3 installiert. Cal war außer sich,
+  als er es erfuhr: „Du hast was?!“ Doch Ermitage lächelte nur. Manche Technologie ist zu wertvoll, um
+  zu verkommen. Manche Flüsse, selbst verlorene, lassen sich wieder zum Fließen bringen.'
 ---
 
 <!-- AUTO-GENERATED -->

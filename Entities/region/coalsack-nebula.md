@@ -16,13 +16,19 @@ bio: 'Coalsack Nebula is a region in Elite Dangerous, significant from 3306-11-2
   the Delphi system and multiple systems in the California, Coalsack and Pleiades Nebulas.; Commodore
   Morag Halloran reveals that hundreds of naval officers from all three superpowers and Sirius have resigned
   to join Salvation''s anti-xeno ...'
-bio_de: 'Der Coalsack Nebula ist eine Region in Elite Dangerous, die vom 26.11.3306 bis zum 15.11.3308
-  von Bedeutung war. Sie wird mit der Pilotenföderation, der Sirius Corporation und der Allianz in Verbindung
-  gebracht. Zu den bedeutenden Ereignissen gehören: Thargoid-Streitkräfte dringen in das System Delphi
-  und in mehrere Systeme in den Nebeln California, Coalsack und Plejaden ein.; Commodore Morag Halloran
-  enthüllt, dass Hunderte Marineoffiziere aller drei Supermächte und von Sirius ausgetreten sind, um sich
-  Salvations Anti-Xeno-... anzuschließen ...'
+bio_de: 'Der Coalsack-Nebel ist ein dunkler Nebel, der im späten 3300er-Jahrzehnt zu einem Schwerpunkt
+  der Expansion der Allianz und des Thargoid-Konflikts wurde. Im November 3306 startete die Allianz eine
+  Kampagne zum Bau von Außenposten im Nebel, die durch Planetenvermessungsdaten ausgelöst wurde, die an
+  Bord des verlassenen Megaschiffs Adamastor entdeckt worden waren. Die Initiative zielte darauf ab, kommerzielle
+  und wissenschaftliche Aktivitäten einzurichten, um neue Quellen für Meta-Legierungen zu finden, während
+  Kommodore Morag Halloran vor einer zu erwartenden starken Thargoid-Präsenz warnte.
 
+
+  Die Kampagne wurde rasch durch die Ereignisse überholt. Im Dezember 3306 griffen Thargoid-Streitkräfte
+  sowohl den Coalsack- als auch den Witch Head-Nebel an, zerstörten die jungen Außenposten und bestätigten
+  die extreme Gefahr von Unternehmensexpansionen in von Thargoiden besetzte Regionen. Der Coalsack verkörpert
+  somit sowohl den Ehrgeiz des expansionistischen Supermachtdenkens als auch die katastrophale Realität
+  der Unvorbereitetheit der Menschheit auf anhaltenden Thargoid-Widerstand.'
 ---
 
 <!-- AUTO-GENERATED -->

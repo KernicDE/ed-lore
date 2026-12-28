@@ -7,9 +7,17 @@ last_seen_date: '3302-09-07'
 mention_count: 4
 bio: A Utopian explorer who spoke for humanity's expansionist ambitions at the founding symposium of the
   Pioneers Cooperative in 3302.
-bio_de: Ein utopischer Entdecker, der auf dem Gründungssymposium der Pioneers Cooperative im Jahr 3302
-  die expansionsorientierten Bestrebungen der Menschheit vertrat.
+bio_de: 'Commander Gan vertrat Utopia auf dem Gründungssymposium der Pioneers Cooperative im Januar 3302,
+  einer Veranstaltung, die Delegierte aus über zwanzig Organisationen unabhängiger Piloten zusammenbrachte,
+  darunter Loren''s Legion, den Canonn, Adle''s Armada und die Distant Worlds Admins. Die Versammlung
+  strebte eine formelle Unterstützung der Expansion der Menschheit über die Kernsysteme hinaus an.
 
+
+  Gan brachte die utopische Philosophie in einem einzigen Satz zum Ausdruck: „Leben heißt wachsen, und
+  die Menschheit muss sich immer weiter nach außen drängen.“ Unter Berufung auf den Erfolg der utopischen
+  Kommune in Takurua und Obsidian Orbital in Maia als Beweis für die Durchführbarkeit von Siedlungen im
+  tiefen Raum trug Gan zur Etablierung der Pioneers Cooperative als koordinierender Körperschaft für unabhängige
+  Explorations- und Kolonisationsbemühungen in der gesamten Galaxie bei.'
 ---
 
 

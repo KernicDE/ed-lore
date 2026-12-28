@@ -9,6 +9,20 @@ related_entities:
 - jacky-hew
 - nadya-holdstock
 - captain-yuen
+bio_de: '„Kalte Masse. Trägergröße. Kein Transponder. Keine Energie. Treibt auf die Praei-two-Ebene zu.“
+
+
+  Dieser Funkruf – ruhig, präzise, fast gelangweilt – stammte von Commander LilacLight. Irgendwo. Weit
+  weg vom Hauptkonvoi, lautlos fliegend, leeren Raum abtastend, der leer hätte bleiben sollen. Das Bild,
+  das sie zurückschickten, zeigte einen Rumpf, der entlang der Wirbelsäule zu groß war, mit Wölbungen
+  dort, wo Docks hätten sein sollen, ohne Rufzeichen, ohne Lackierung. Ein Prototyp. Ein Geheimnis, das
+  jemand gebaut und vergessen hatte zu benennen.
+
+
+  LilacLight spekulierte nicht. Jagte keine Gespenster. Erfasste den Kontakt, behielt die Position bei,
+  wartete auf Befehle. Das Kennzeichen eines Piloten, der versteht, dass eine Entdeckung nur der erste
+  Satz eines viel längeren Dokuments ist. Eines, dessen Lektüre die DW3-Expedition wochenlang in Anspruch
+  nehmen würde.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -10,13 +10,19 @@ bio: 'Torvan Dast is a key figure in Elite Dangerous lore, active from 3304-02-0
   Reparation and Riri McAllister''s arrest, the Church of Eternal Void being declared illegal...; Weekly
   summary covering the foiled assassination attempt on Aisling Duval, Riri McAllister being shot during
   her trial, the FIA investigation into ...'
-bio_de: 'Torvan Dast ist eine zentrale Figur in der Geschichte von Elite Dangerous, die von 3304-02-02
-  bis 3304-08-05 aktiv war. Sie war der Allianz angehörig. Zu ihren bedeutsamen Aktivitäten gehören: Wöchentliche
-  Zusammenfassungen zur Zerschlagung der League of Reparation und zur Verhaftung von Riri McAllister,
-  zur Verkündung der Illegalität der Church of Eternal Void …; wöchentliche Zusammenfassungen zur vereitelten
-  Mordanschlag auf Aisling Duval, zu Riri McAllister, die während ihres Prozesses erschossen wurde, und
-  zur Untersuchung der FIA bezüglich …'
+bio_de: 'Torvan Dast ist ein Beamter der Allianz, der als Sprecher und Projektkoordinator für Infrastrukturinitiativen
+  der Allianz tätig war. Im Februar 3304 kündigte er Pläne an, einen Orbis-Sternenhafen im System Synuefai
+  EB-R c7-5 zu errichten, der zwischen den Kernsystemen und den Außenposten der Allianz im California
+  Nebula liegen sollte.
 
+
+  Dast erklärte, der neue Sternenhafen werde „die Lücke zwischen den Siedlungen und dem galaktischen Kern
+  schließen und das Risiko für Schiffe verringern, die zum California Nebula und von dort zurück reisen“.
+  Die Initiative wurde von der LP 128-32 Corporation überwacht, die offene Aufträge für Rohstoffe und
+  Tötungsaufträge gegen gesuchte Schiffe ausgab, um Händler zu schützen. Dasts Rolle im Sternenhafenprojekt
+  veranschaulichte die Strategie der Allianz, in Infrastruktur im tiefen Weltraum zu investieren, um die
+  Anbindung an ihre Grenzgebiete zu stärken und sowohl den Handel als auch die wissenschaftliche Expansion
+  in die Region des California Nebula zu unterstützen.'
 ---
 
 

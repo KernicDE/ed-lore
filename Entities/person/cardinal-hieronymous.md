@@ -10,13 +10,19 @@ bio: 'Cardinal Hieronymous is a Admiral in Elite Dangerous lore, active from 330
   of Eternal Void, which worships the Guardians, declares war on the Far God cult.; Weekly summary covering
   Admiral Varma''s arrest, the Church of Eternal Void declaring war on the Far God cult, Aisling Duval''s
   wedding date announce...'
-bio_de: 'Kardinal Hieronymous ist ein Admiral in der Lore von Elite Dangerous und war vom 12.07.3304 bis
-  zum 29.07.3304 aktiv. Er ist dem Far God cult, der Church of Eternal Void und der Allianz angehörig.
-  Zu seinen bemerkenswerten Aktivitäten gehören: Die Church of Eternal Void, die die Guardians verehrt,
-  erklärt dem Far God cult den Krieg.; Wöchentliche Zusammenfassung zur Verhaftung von Admiral Varma,
-  zur Kriegserklärung der Church of Eternal Void an den Far God cult und zur Ankündigung des Hochzeitstermins
-  von Aisling Duval…'
+bio_de: 'Kardinal Hieronymous ist der Anführer der Church of Eternal Void, einer religiösen Randbewegung,
+  die die Guardians als göttliche Beschützer gegen die Thargoid-Bedrohung verehrt. Im Juli 3304 erklärte
+  er dem Far-God-Kult den Krieg – einer rivalisierenden Sekte, die die Thargoids verehrt – und schwor,
+  „ihre giftige Doktrin auszurotten und sie aus der Galaxis zu tilgen“.
 
+
+  Die Erklärung des Kardinals löste eine Welle der Gewalt gegen Anhänger des Far God in mehreren Systemen
+  aus, bei der Mitglieder der Kirche Brutstätten-Kapellen mit Brandbomben angriffen und Bürger zur Angriffe
+  auf Kultisten zwangen. Hieronymous lobte diese Angriffe öffentlich als „das gerechte Werk der Guardians“,
+  während die Zahl der Toten unter den Anhängern des Far God auf Hunderte anstieg. Die rechtswidrige Hetze
+  der Kirche führte Ende Juli 3304 zur Verhaftung Hieronymus'', wobei die Behörden die Church of Eternal
+  Void in jedem System, in dem sie tätig war, für illegal erklärten. Sein Fall bleibt ein bedeutendes
+  Beispiel dafür, wie Kriegsparanoia in staatlich gebilligte religiöse Verfolgung ausarten kann.'
 ---
 
 

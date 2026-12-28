@@ -30,13 +30,25 @@ bio: Maia is a system in the Pleiades Nebula, roughly 380 light years from Sol. 
   research base on Maia A 3 a. Maia served as a logistical hub for superpower expansion into the Pleiades
   and was the site of the first confirmed Thargoid destruction of a Federal capital ship in 3303.
 reserve: Pristine
-bio_de: Maia ist ein System im Plejaden-Nebel, etwa 380 Lichtjahre von Sol entfernt. Nach der Krise um
-  die Unknown Artefacts im Jahr 3301 wurde es zum Epizentrum der Erforschung von Kontakten zwischen Menschen
-  und Thargoids. Das System enthält Obsidian Orbital – eine der ersten von der Gemeinschaft errichteten
-  Stationen im tiefen Weltraum – und beherbergt Palins Forschungsbasis auf Maia A 3 a. Maia diente als
-  logistischer Knotenpunkt für die Expansion der Supermächte in die Plejaden und war 3303 Schauplatz der
-  ersten bestätigten Zerstörung eines föderalen Großkampfschiffs durch Thargoids.
+bio_de: 'Vor 3301 war Maia ein abgelegenes, weitgehend unbewohntes System am Rand der bewohnten Blase.
+  Das änderte sich mit dem Phänomen der Unknown Artefacts. Im Juli 3301 ergaben Untersuchungen von Canonn
+  in Maia, dass UAs verzerrte Signale aussandten, die die Identität des nächstgelegenen Himmelskörpers
+  übermittelten, was das wissenschaftliche Interesse an den Plejaden entfachte. Bis Dezember 3301 hatte
+  sich die „technologische Seuche“ auf die neu errichtete Obsidian Orbital ausgebreitet.
 
+
+  Im Januar 3302 führte ein auf Obsidian Orbital empfangenes Signal Piloten zur Entdeckung von Barnacle-Standorten,
+  die Metalle aus Meta-Legierungen produzierten, sogenannte Meta-Alloys. Professor Ishmael Palin errichtete
+  eine Forschungsbasis und rief zu Lieferungen auf, doch die Kampagne wurde gewaltsam, als Demonstranten
+  die Station blockierten. Palins spätere Entführung im Februar 3302 – und der Schwarzmarktverkauf von
+  Tausenden Tonnen Meta-Alloys – vertiefte das Geheimnis, das das System umgab.
+
+
+  Maias strategische Bedeutung eskalierte in den Jahren 3302-3303 weiter. Die Föderation und das Imperium
+  nutzten es als Logistikdrehkreuz für die Expansion in den Plejaden, während die Ant Hill Mob das der
+  Föderation nahestehende Pleiades Resource Enterprise in einem Stellvertreterkrieg bekämpfte. Im September
+  3303 wurde das System zum Schauplatz der ersten bestätigten Thargoid-Zerstörung eines föderalen Hauptschiffes
+  – eines Schlachtkreuzers der Farragut-Klasse – was eine dramatische Eskalation des Konflikts markierte.'
 ---
 
 <!-- AUTO-GENERATED -->

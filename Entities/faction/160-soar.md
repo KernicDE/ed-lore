@@ -13,10 +13,18 @@ related_entities:
 - california-sector-ba-a-e6
 bio: An Alliance faction active in late 3302, 160 SOAR coordinated supply drives to support California
   Nebula colonisation efforts from its base at Tshang City in the Furuhjelm III-674 system.
-bio_de: Eine Fraktion der Allianz, die Ende des Jahres 3302 aktiv war. 160 SOAR koordinierte von ihrem
-  Stützpunkt in der Tshang City im System Furuhjelm III-674 aus Versorgungsaktionen zur Unterstützung
-  der Kolonisierungsbemühungen im Kalifornischen Nebel.
+bio_de: 'Während des Besiedlungsvorstoßes im California Nebula gegen Ende 3302 diente 160 SOAR als zentraler
+  Logistikkoordinator für die Expansionsbestrebungen der Allianz. Von Tshang City im System Furuhjelm
+  III-674 aus organisierte die Fraktion Aufrufe für geologisches Gerät, Anzüge für gefährliche Umgebungen
+  und Pestizide – die wesentlichen Werkzeuge für die Errichtung nachhaltiger Siedlungen unter Nebelbedingungen.
 
+
+  Die Kampagne zog Piloten aus dem gesamten Allianzraum in weiträumige Transportoperationen, die die industriellen
+  Kapazitäten von Furuhjelm III-674 mit der unerschlossenen Grenze jenseits davon verbanden. Die Arbeit
+  von 160 SOAR zeigte, wie sich die Besiedlung durch die Allianz auf freiwillige Logistiknetzwerke stützte,
+  statt auf die zentral gesteuerten, von Sirius Corporation bevorzugten Unternehmenslieferketten. Obwohl
+  die Fraktion kaum drei Monate lang aktiv war, schuf sie eine Vorlage für die kooperative Entwicklung
+  der Grenzregionen, die die Allianz in späteren Expansionswellen wiederholt.'
 ---
 
 

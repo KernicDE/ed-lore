@@ -8,11 +8,18 @@ mention_count: 4
 bio: Nicolas St Clauss is the chief executive officer of Clauss Incorporated, a galaxy-wide distributor
   of luxury commodities. In late 3301 he launched a festive community appeal calling on independent pilots
   to transport Special Gifts from Frost Dock in Njambalba to Clauss Port in Santa Muerte.
-bio_de: Nicolas St Clauss ist der Vorstandsvorsitzende von Clauss Incorporated, eines galaktaweiten Händlers
-  für Luxusgüter. Ende 3301 rief er zu einer festlichen Gemeinschaftsaktion auf, in deren Rahmen unabhängige
-  Piloten aufgefordert wurden, Special Gifts von Frost Dock in Njambalba nach Clauss Port in Santa Muerte
-  zu transportieren.
+bio_de: 'Nicolas St Clauss leitet Clauss Incorporated, ein Unternehmen, das auf die Verteilung von Luxusgütern
+  im besiedelten Raum spezialisiert ist. Im Dezember 3301 richtete er einen öffentlichen Aufruf für Special
+  Gifts an die unabhängigen Piloten, sie zur Beförderung der Waren vom Sternenhafen Frost Dock im System
+  Njambalba zum Sternenhafen Clauss Port in Santa Muerte zu veranlassen, und bot großzügige finanzielle
+  Anreize sowie kostenlose Schiffe für unerfahrene Teilnehmer.
 
+
+  Der Aufruf endete erfolgreich, nachdem Hunderte von Piloten dem Ruf gefolgt waren, die angeforderten
+  Güter geliefert hatten und sowohl Bezahlung als auch Schiffe erhalten hatten. St Clauss dankte den Teilnehmern
+  dafür, dass sie halfen, Freude in der gesamten Galaxis zu verbreiten, und die Kampagne wurde zu einem
+  bemerkenswerten Beispiel dafür, wie saisonale Unternehmensinitiativen die Gemeinschaft der unabhängigen
+  Piloten mobilisieren konnten.'
 ---
 
 

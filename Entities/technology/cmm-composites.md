@@ -9,11 +9,21 @@ bio: CMM composites are a high-grade construction material essential for buildin
   and military vessels, most prominently used in Imperial Majestic-class Interdictors. They have also
   been requested for Aegis anti-Thargoid development initiatives, establishing them as a critical dual-use
   resource in both conventional and xeno-defence shipbuilding.
-bio_de: CMM-Verbundwerkstoffe sind ein hochwertiger Baustoff, der für den Bau großer Raumschiffe und militärischer
-  Schiffe unerlässlich ist und vor allem in Majestic-Abfangjägern des Imperiums verwendet wird. Sie werden
-  auch für die anti-Thargoid-Entwicklungsprojekte von Aegis angefordert und gelten damit als kritische
-  Ressource mit doppeltem Verwendungszweck sowohl im konventionellen als auch im xenofeindlichen Schiffbau.
+bio_de: 'CMM-Verbundwerkstoffe sind ein hochwertiges Baumaterial, das für den Bau großer Raumschiffe und
+  militärischer Schiffe unerlässlich ist und am häufigsten beim Bau imperialer Interceptoren der Majestic-Klasse
+  verwendet wird. Im Juli 3302 startete die Lavigny''s Legion eine Kampagne zum Bau von drei neuen Interceptoren
+  für die imperiale Flotte und erteilte im Marker Depot im Carthage-System offene Aufträge über Thallium,
+  thermische Kühlaggregate und CMM-Verbundwerkstoffe. Zahlreiche unabhängige Piloten reagierten darauf
+  und lieferten die Materialien, die zur Erweiterung der Kapitalsschiffstreitkräfte des Imperiums erforderlich
+  waren.
 
+
+  Die strategische Bedeutung des Materials ging über den imperialen Schiffbau hinaus. Im September 3303
+  führte Aegis CMM-Verbundwerkstoffe zusammen mit Tantal und Thargoid-Gewebemproben unter den Ressourcen
+  auf, die für seine zweite Entwicklungsinitiative gegen die Thargoids benötigt wurden. Diese doppelte
+  Verwendung – zur Unterstützung sowohl konventioneller militärischer Expansion als auch experimenteller
+  Xenoverteidigungsforschung – machte CMM-Verbundwerkstoffe zu einer kritischen industriellen Ressource,
+  deren Verfügbarkeit das Tempo der militärischen Bereitschaft der Menschheit bestimmen konnte.'
 ---
 
 

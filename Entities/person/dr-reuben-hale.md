@@ -9,6 +9,22 @@ related_entities:
 - cuthrick-delaney
 - felicia-winters
 - sol
+bio_de: 'Tionislas Annexe riecht nach Konservierungsölen und altem Metall. Dieser Geruch haftet an Dr.
+  Reuben Hales Händen – grauäugig, dünn, dauerhaft vom Schmutz der Werkstatt verschmiert –, wie einst
+  die Kreide des Lehrers an die Schuldust.
+
+
+  Hale kuratiert die gefährlichste Sammlung der Historical Society: nicht den Friedhof draußen, sondern
+  die Erinnerung daran, wie die Menschheit lernte, die Entfernung zu überlisten. Das Faraway-Gitter. Das
+  Quirium-Wunder. Der Zusammenbruch von GalCop und das anschließende Verbot kognitiver KI, zu spät, als
+  hätte man eine Tür abgeschlossen, nachdem das Feuer bereits durch sie hindurchgegangen ist. Für Schiffe,
+  die in den Hyperraum sprangen und nie wieder auftauchten, prägte er den Begriff „die Vermissten“ – eine
+  klinische Formulierung für eine von Gespenstern heimgesuchte Statistik. Als Jasmina Halseys Auditorium-Aufzeichnung
+  mit dem Rhythmus einer Quirium-Kontrolleinheit übereinstimmte, die seit zwei Jahrhunderten nicht mehr
+  auf menschlichen Kontakt reagiert hatte, erschrak Hale nicht. Er dokumentierte die Verwahrungskette,
+  verpackte die Einheit in nicht reaktivem Schaumstoff und überreichte sie ihr. „Die Vermissten haben
+  Spuren im Witch-Space hinterlassen“, sagte er. „Vielleicht ist jetzt der Zeitpunkt gekommen, diese Geister
+  zu finden und sie zur Ruhe zu bringen.“'
 ---
 
 <!-- AUTO-GENERATED -->

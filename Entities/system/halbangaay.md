@@ -27,10 +27,18 @@ inara_url: https://inara.cz/elite/starsystem/?search=Halbangaay
 bio: A populous independent agricultural system, Halbangaay was among the systems hit by the technological
   plague when Haack Gateway was forced to close in early 3302.
 reserve: Pristine
-bio_de: Halbangaay ist ein dicht besiedeltes unabhängiges landwirtschaftliches System und gehörte zu den
-  Systemen, die von der technologischen Seuche betroffen waren, als Haack Gateway Anfang 3302 geschlossen
-  werden musste.
+bio_de: 'Halbangaay ist ein unabhängiges demokratisches System mit fast vier Milliarden Einwohnern, das
+  von der Fraktion G-CLAN regiert wird und durch landwirtschaftliche und industrielle Produktion versorgt
+  ist. Im Januar 3302 geriet das System in die Krise um die technologische Seuche, als Haack Gateway,
+  seine wichtigste Orbitalstation, gezwungen wurde, wegen Störungen im Zusammenhang mit unbekannten Artefakten
+  sämtliche Dienste bis auf das Andocken und den Zugang zur Werft einzustellen.
 
+
+  Die Schließung von Haack Gateway war Teil einer sich rasch ausweitenden Krise, die schließlich Dutzende
+  Sternenhäfen im besiedelten Weltraum betreffen sollte. Halbangaays Erfahrungen veranschaulichten, wie
+  selbst Systeme mit hohem Sicherheitsstatus und beträchtlicher Bevölkerung durch fremde technologische
+  Störungen lahmgelegt werden konnten, und trugen zur wachsenden Dringlichkeit bei, Lösungen zu finden,
+  die schließlich zum Durchbruch bei Meta-Legierungen führen sollten.'
 ---
 
 <!-- AUTO-GENERATED -->

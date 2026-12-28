@@ -14,11 +14,22 @@ related_entities:
 bio: 'Jokers'' Deck is a organization in the Elite Dangerous universe, active from 3305-02-23 to 3305-03-09.
   Frequently linked with Diso, Ambrose Foundation, The Rewired. Key milestones: Supratech rescue (3305),
   Joker''s Deck incident (3307), and current control of HIP 87621 through October Accords.'
-bio_de: Jokers' Deck ist eine Organisation im Universum von Elite Dangerous, die vom 23. Februar 3305
-  bis zum 9. März 3305 aktiv war. Sie wird häufig mit Diso, der Ambrose Foundation und The Rewired in
-  Verbindung gebracht. Zu den wichtigsten Meilensteinen zählen die Rettung von Supratech (3305), der Zwischenfall
-  um Joker's Deck (3307) sowie die derzeitige Kontrolle über HIP 87621 im Rahmen der October Accords.
+bio_de: 'Jokers'' Deck ist ein exklusiver und geheimnisvoller Glücksspielzirkel, zu dessen Mitgliedern
+  einige der reichsten und mächtigsten Persönlichkeiten der Galaxis gehören – Vorstandsvorsitzende großer
+  Unternehmen, hochrangige Politiker, niedere Adelige, Piratenfürsten und Oberhäupter von Kartellen. Die
+  Gruppe agiert anonym und unauffindbar, wobei die Organisatoren für die Behörden vollkommen unbekannt
+  bleiben.
 
+
+  Bekannt wurde der Zirkel 3305 durch seine Verbindung zum Skandal um die Ambrose Foundation. Lady Talitha
+  Ambrose, die Erbin der Stiftung, soll bei einer Partie von Deadlock Poker mit extrem hohen Einsätzen
+  bei Jokers'' Deck das gesamte milliarden Credits schwere Vermögen ihrer Familie verloren haben. Der
+  Journalist Flint „Firemaker“ Lafosse enthüllte, dass Talitha seit Jahren Mitglied gewesen sei, und einige
+  Anwesende glaubten, das Spiel sei von Mitspielern manipuliert worden, die ihre allseits bekannte Spielsucht
+  ausnutzen wollten. Der Fall zeigte, wie Jokers'' Deck als räuberische Institution fungiert, die Spielsucht
+  gegen die eigenen Mitglieder einsetzt und Vermögen selbst aus den privilegiertesten Dynastien der Galaxis
+  herauszieht. Trotz seiner Bekanntheit ist die Gruppe weiterhin aktiv, und ihre Organisatoren wurden
+  nie identifiziert.'
 ---
 
 

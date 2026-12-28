@@ -29,13 +29,20 @@ bio: 'Pleiades Sector CW-U B3-2 is a system in Elite Dangerous, significant from
   the Proteus Wave construction in HIP 22460, declaring it will be the final battlefield to eradicate
   Thargoids from the galaxy, ...; Vox Galactica reporter Jade Sanderlyn broadcasts from HIP 22460 describing
   intense fighting, seven capital ships with experimental weaponry, and Si...'
-bio_de: 'Pleiades Sector CW-U B3-2 ist ein System in Elite Dangerous, das vom 3308-06-30 bis zum 3308-08-11
-  von Bedeutung ist. Verbunden mit Azimuth Biotech, Alliance Defence Force. Bemerkenswerte Ereignisse
-  sind unter anderem: Salvation kündigt den Bau der Proteus Wave in HIP 22460 an und erklärt, dass es
-  das letzte Schlachtfeld zur Auslöschung der Thargoids in der Galaxie sein werde, ...; Die Vox-Galactica-Reporterin
-  Jade Sanderlyn sendet aus HIP 22460 und beschreibt heftige Kämpfe, sieben Großkampfschiffe mit experimentellen
-  Waffen und Si...'
+bio_de: 'Pleiades Sector CW-U B3-2 ist ein unabhängiges System in der Region Plejaden, das während der
+  Proteus-Welle-Krise von 3308 zu einem kritischen Aufmarschgebiet wurde. Das von der Anti Xeno Initiative
+  unter einer Patronatsregierung kontrollierte System beherbergte das Megaschiff Musashi, das als Verlegungspunkt
+  für Piloten diente, die an der Verteidigung von Salvations Superwaffenprojekt im nahe gelegenen HIP
+  22460 beteiligt waren.
 
+
+  Im Juli 3308 kündigte Kommodore Morag Halloran an, dass Thargoid-Kampfbonds für Piloten, die die Proteus-Welle
+  verteidigten, beim Megaschiff Musashi im System Pleiades Sector CW-U B3-2 abgegeben werden könnten,
+  wobei die engagiertesten Kommandanten mit Salvations vorgefertigten Guardian-Gauss-Kanonen belohnt würden.
+  Die strategische Lage des Systems nahe HIP 22460 machte es zu einem lebenswichtigen Logistikknotenpunkt
+  für die Koalition aus Flottenkräften der Supermächte, die die Operationen von Azimuth Biotech unterstützte.
+  Die Rolle von Pleiades Sector CW-U B3-2 in der Proteus-Welle-Kampagne veranschaulichte, wie Grenzsysteme
+  zu Brennpunkten für militärische Operationen werden konnten, die die Galaxie entscheidend prägten.'
 ---
 
 

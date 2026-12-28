@@ -23,9 +23,18 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Neville Horizons ist ein Sternenhafen im System Kaushpoos und diente sowohl der logistischen Unterstützung
-  explorativer Expansionen als auch der Forschung gegen die Xenos.
+bio_de: 'Neville Horizons befindet sich im System Kaushpoos und dient als Ausgangspunkt für einige der
+  ehrgeizigsten Projekte im Plejadennebel. Ende 3301 nutzte die Explorer''s Association, unterstützt von
+  der Brewer Corporation und Universal Cartographics, die Station als Sammelpunkt für Metalle, die für
+  den Bau des ersten Sternenhafens im Weltraum jenseits besiedelter Gebiete im Nebel benötigt wurden –
+  ein Meilenstein in der Expansion der Menschheit in unbewohnte Gebiete.
 
+
+  Zwei Jahre später richtete die Allianz in Neville Horizons eine Forschungsinitiative ein, um Instrumente
+  zur Analyse von Thargoid-Material zu entwickeln. Die Kampagne suchte nach unbekannten Schiffssignaturen,
+  organischer Schaltkreise und Technologiekomponenten und spiegelte wider, wie sich die Station von einem
+  Wahrzeichen der Erforschung zu einer Einrichtung an vorderster Front im Kampf um das Verständnis der
+  außerirdischen Bedrohung entwickelte.'
 ---
 
 <!-- AUTO-GENERATED -->

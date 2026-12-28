@@ -9,12 +9,19 @@ bio: 'Juanita Bishop is a President in Elite Dangerous lore, active from 3304-06
   with Far God cult, Federal Congress, Federal Intelligence Agency. Notable activities include: The Far
   God cult, a fringe religion worshipping Thargoids, faces widespread mistrust and hostility.; The Church
   of Eternal Void, which worships the Guardians, declares war on the Far God cult.'
-bio_de: 'Juanita Bishop ist eine Präsidentin im Elite-Dangerous-Universum und war vom 30. Juni 3304 bis
-  zum 22. Dezember 3304 aktiv. Sie ist mit dem Far God cult, dem Federal Congress und der Federal Intelligence
-  Agency verbunden. Zu den nennenswerten Vorgängen zählen: Der Far God cult, eine Randreligion, die die
-  Thargoiden verehrt, sieht sich weitverbreitetem Misstrauen und Feindseligkeit ausgesetzt. Die Church
-  of Eternal Void, die die Guardians verehrt, erklärt dem Far God cult den Krieg.'
+bio_de: 'Juanita Bishop ist eine Anti-Xeno-Aktivistin, die 3304 durch ihre lautstarke Verurteilung des
+  Far-God-Kults, einer Randreligion, die die Thargoiden verehrt, bekannt wurde. Sie stützte ihre Anhängerschaft
+  auf Angst und Paranoia, forderte die Regierungen auf, Kultmitglieder auszuweisen, und beschuldigte sie,
+  außerirdische Kollaborateure zu sein, die sich in die menschliche Gesellschaft einschleichen.
 
+
+  Im August 3304 stellte Bishop eine unabhängige Kandidatur für den Kongress der Föderation auf und versprach,
+  die Far-God-Sekte zu verbieten. Später forderte sie die Todesstrafe für alle ihre Anhänger, was erhebliche
+  Debatten unter den Kongressabgeordneten auslöste. Ihre Kampagne brach im Oktober zusammen, nachdem die
+  Untersuchung des Journalisten Gethin Okonkwo keine Beweise für eine Verbindung des Kults zu den Thargoiden
+  ergeben hatte, und der Kongress verurteilte sie wegen des Schürens öffentlicher Unruhen und der Verletzung
+  der Religionsfreiheit. Später wurde sie als diskreditierte Politikerin bezeichnet, als sie erfolglos
+  ein Verbot von Okonkwo Sektendarstellung verlangte.'
 ---
 
 

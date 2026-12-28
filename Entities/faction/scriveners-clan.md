@@ -16,12 +16,22 @@ bio: 'Scriveners Clan is a organization active in Elite Dangerous lore from 3307
   activities include: Francesca Wolfe details the discovery of the Hesperus alongside the Scriveners Clan
   dredger in the Perseus Dark Region.; Pilots report new contact from ''Salvation'' near the Hesperus
   and Adamastor.'
-bio_de: 'Der Scriveners Clan ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous
-  vom 27.04.3307 bis zum 23.06.3308 aktiv ist. Häufig in Verbindung gebracht wird sie mit Orion University,
-  Azimuth Biochemicals und Perseus Dark Region KC-V c2-2. Zu ihren wichtigsten Aktivitäten gehören: Francesca
-  Wolfe beschreibt die Entdeckung der Hesperus zusammen mit dem Dredger des Scriveners Clan in der Perseus
-  Dark Region. Piloten melden einen neuen Kontakt von „Salvation“ in der Nähe der Hesperus und der Adamastor.'
+bio_de: 'Der Scriveners Clan ist ein Baggerclan – eine der nomadischen Gesellschaften, die in umgebauten
+  Großkreuzern durch die Galaxie ziehen – und stammt ursprünglich von einer Flotte von Forschungsschiffen
+  ab, die einem seit langem vergessenen wissenschaftlichen Konsortium gehörten. Über Jahrhunderte der
+  Isolation entwickelten sie eine autarke Kultur, die ihren „Knowledge Core“, ein riesiges Archiv angesammelter
+  Daten, eifersüchtig hütet. Ihre Gesellschaft ist um scholastisch-militärische Ränge organisiert, darunter
+  Forschungsfeldwebel und Dozentengeneräle.
 
+
+  Im Jahr 3307 erregte der Scriveners Clan galaktisches Aufsehen, als ihr Bagger neben dem Megaschiff
+  Hesperus in der Perseus Dark Region entdeckt wurde. Sie beanspruchten das uralte Schiff von Azimuth
+  Biochemicals als Berggut und bauten seine Antriebe aus, doch unabhängige Piloten gelang es, vor dem
+  Hochladen vier codierte Datendateien aus den veralteten Firewalls des Baggers zu extrahieren. Später
+  leistete der Clan Widerstand gegen Versuche der Orion University, das Eigentum an ihrem Bagger geltend
+  zu machen, wobei Advocacy ihr Recht auf Unabhängigkeit verteidigte. Die Scriveners veranschaulichen,
+  wie Isolation einzigartige Kulturen bewahren kann, zugleich aber auch dazu führt, dass solche Gruppen
+  zu Zielen institutioneller Ansprüche auf ihr angesammeltes Wissen werden.'
 ---
 
 

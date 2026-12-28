@@ -26,13 +26,17 @@ second_economy: Colony
 have_market: true
 have_shipyard: false
 have_outfitting: true
-bio_de: 'Phoenix Base ist ein Außenposten in Elite Dangerous, der vom 02.12.3302 bis zum 30.11.3304 von
-  Bedeutung war. Verbindung mit Meene Defence Force und Sirius Corporation. Zu den bemerkenswerten Ereignissen
-  gehören: wöchentliche Zusammenfassung über Gibson Kincaids Wiederwahl zum Präsidenten der Allianz, den
-  vereitelten Überfall auf Ram Tahs Phoenix Base und die FSS-Zielerfassung von The Mars T...; wöchentliche
-  Zusammenfassung über die Entscheidung der Allianzversammlung, das Amt des Präsidenten der Allianz ohne
-  Exekutivbefugnisse zu schaffen, Sirius Corporatio...'
+bio_de: 'Phoenix Base ist ein Forschungsaußenposten, der zum Hauptlabor von Ram Tahs Untersuchung der
+  Guardian-Ruinen in Synuefe XR-H d11-102 wurde, nachdem sein ursprüngliches Forschungszentrum an Felice
+  Dock im System Meene im Dezember 3302 schwer durch Vandalen beschädigt worden war. Der Umzug umfasste
+  strenge Sicherheitsmaßnahmen zum Schutz der xenologischen Forschung vor weiterer Einmischung.
 
+
+  Die Basis diente als Ram Tahs operativem Hauptquartier während seiner wegweisenden Arbeit an der Entschlüsselung
+  der Guardian-Technologie, die sich später als entscheidend für das Verständnis sowohl der Thargoid-Schwachstellen
+  als auch von Salvations auf Guardian-Technologie basierender Superwaffe erwies. Phoenix Base stellt
+  somit eine wichtige Stätte im Übergang von der Suche nach Grenzphänomenen zur systematischen xenoarchäologischen
+  Wissenschaft dar, die die Reaktion der Menschheit auf die Thargoid-Bedrohung prägte.'
 ---
 
 <!-- AUTO-GENERATED -->

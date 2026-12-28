@@ -9,12 +9,19 @@ bio: Adamastor megaship is a technology in the Elite Dangerous universe, mention
   3307-06-18. Developed or used by Azimuth Biochemicals. Pilots report new contact from 'Salvation' near
   the Hesperus and Adamastor. Commander Tyler Thorsen describes receiving a request to locate old signal
   beacons that could help find survivors from the megaship.
-bio_de: Adamastor megaship ist eine Technologie im Universum von Elite Dangerous, die vom 27.04.3307 bis
-  zum 18.06.3307 erwähnt wurde. Sie wurde von Azimuth Biochemicals entwickelt oder verwendet. Piloten
-  berichten von neuem Kontakt mit „Salvation“ in der Nähe der Hesperus und der Adamastor. Commander Tyler
-  Thorsen beschreibt, dass er die Bitte erhielt, alte Signalbaken ausfindig zu machen, die bei der Suche
-  nach Überlebenden vom Megaschiff helfen könnten.
+bio_de: 'Die Adamastor war ein Forschungsmegaschiff von Azimuth Biochemicals, das 3111 verschwand, nachdem
+  möglicherweise die erste überlieferte Begegnung der Menschheit mit den Thargoiden stattgefunden hatte.
+  Das Schiff tauchte 3306 wieder auf, als es nach nahezu 200 Jahren Reise mit Unterlichtgeschwindigkeit
+  auf Autopilot in das System Chukchan eintrat, ohne Spur seiner Besatzung.
 
+
+  Untersuchungen ergaben, dass die Adamastor Überlebende eines planetaren Erkundungsteams im System Musca
+  Dark Region PJ-P b6-1 aufgenommen hatte, die auf Thargoid-Artefakte gestoßen waren. Die Rückkehr des
+  Wracks löste eine Ereigniskette aus, die den Anti-Xeno-Krieg neu gestalten sollte: Ein ruhendes Kommunikationsbake
+  im Schiff empfing ein geheimnisvolles Signal von der anonymen Gestalt, die als Salvation bekannt war.
+  Dies führte zur Entdeckung der Hesperus und schließlich zur Forschungseinrichtung Proteus. Die Reise
+  der Adamastor von 3111 bis 3306 gilt als eine der bemerkenswertesten Geisterschiff-Geschichten der galaktischen
+  Geschichte.'
 ---
 
 

@@ -18,13 +18,20 @@ bio: 'Homeland is a system in Elite Dangerous, significant from 3304-08-11 to 33
   long-range scans revealed ...'
 system: Beta Hydri
 station_type: Orbital Station
-bio_de: 'Homeland ist ein System in Elite Dangerous und war vom 11.08.3304 bis zum 08.09.3311 bedeutsam.
-  Es steht in Verbindung mit MacArthur Mining Ltd. Zu den bedeutenden Ereignissen gehören: Wöchentliche
-  Zusammenfassung über das Verschwinden von Riri McAllisters Sanitätstransporter, den Rücktritt von Jarl
-  Toredo aus Unchain und weitere Verhaftungen durch die FIA von Fa...; Zachary Rackham finanzierte eine
-  galaxisweite Erkundungsinitiative, bei der Piloten felsige und hochmetallhaltige Welten scannen sollten,
-  nachdem Langstreckenscans ...'
+bio_de: 'Homeland ist ein Planet im System Beta Hydri und vor allem als Geburtsort von Zachary Rackham
+  bekannt – des milliardenschweren Unternehmers, angehenden Föderationspräsidenten und angeblich früheren
+  Piraten, der als „Calico Zack“ bekannt ist. Rackham Capital Investments besitzt die Mehrheit der Anteile
+  an der Beta Hydri Corporation und gab Rackham dadurch viele Jahre lang eine regierende Rolle im System.
 
+
+  Im April 3308 erklärte ein Sprecher von Rackham Capital Investments, Rackham sei „begeistert davon,
+  etwas an seine frühere Gemeinschaft zurückzugeben“, und verwies auf Investitionen in lokale Unternehmen
+  einschließlich MacArthur Mining Ltd sowie den Bau von Rackham''s Spire, die die Bauindustrie in Los
+  Pioneros wiederbelebten. Der Journalistin Bryanna Blanco von der Federal Times zufolge waren Rackhams
+  Staatsbürgerschaftsdokumente jedoch nie öffentlich gemacht worden, was Spekulationen schürte, er könne
+  aus „irgendeiner anarchischen Provinz, in der die Piraterie ein Lebensstil ist“, stammen und nicht aus
+  der Föderation. Homeland wurde damit zu einem Symbol für die verwischten Grenzen zwischen legitimen
+  Unternehmertum und kriminellen Ursprüngen in Rackhams umstrittener Biografie.'
 ---
 
 <!-- AUTO-GENERATED -->

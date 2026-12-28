@@ -23,10 +23,19 @@ second_economy: Extraction
 have_market: true
 have_shipyard: false
 have_outfitting: false
-bio_de: Clauss Port ist ein Sternenhafen im System Santa Muerte und war zwischen 3301 und 3303 das Ziel
-  einer jährlichen festlichen Kampagne zum Transport von Geschenken, die von Clauss Incorporated organisiert
-  wurde.
+bio_de: 'In jeder Weihnachtszeit führte Clauss Incorporated eine skurrile Logistikaktion durch, die Tausende
+  von Piloten dazu brachte, persönliche Geschenke von Frost Dock in Njambalba zu Clauss Port in Santa
+  Muerte zu transportieren. CEO Nicolas St Clauss dankte den Teilnehmern stets öffentlich und pflegte
+  so einen Ruf für unternehmerische Wohlwollen, der mit den härteren, auf Bergbau und Rohstoffgewinnung
+  spezialisierten Firmen kontrastierte, die den größten Teil des umliegenden Raums beherrschten.
 
+
+  Der über mehrere Jahre anhaltende Erfolg der Kampagne zeigte, wie selbst routinemäßige Frachtrouten
+  zu Gemeinschaftsereignissen werden konnten, wenn sie in eine festliche Erzählung eingebettet waren.
+  Für Santa Muerte, ein System, das eher für seine genossenschaftliche Verwaltung und spirituelle Obertöne
+  bekannt ist, verlieh die Geschenkesammlung in Clauss Port einer ansonsten stillen Ecke der Galaxie eine
+  zusätzliche Schicht kommerzieller Wärme. Die Aktion bewies, dass Sternenhäfen durch Tradition ebenso
+  gut eine Identität aufbauen konnten wie durch Handel.'
 ---
 
 <!-- AUTO-GENERATED -->

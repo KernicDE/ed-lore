@@ -10,13 +10,23 @@ bio: 'Unknown Artefacts is a technology in Elite Dangerous, mentioned from 3301-
   Research Group decoded part of the transmissions from Unknown Artefacts (AEOs), discovering they contain
   schematic diagrams...; Dr Arcanonn of the Canonn Interstellar Research Group confirmed the discovery
   of alien ''barnacle'' structures on at least two planets in the Pleiade...'
-bio_de: 'Unknown Artefacts sind eine Technologie in Elite Dangerous, die vom 3301-05-20 bis zum 3302-08-30
-  erwähnt wurde. Verwendet von der Canonn Interstellar Research Group, Dr. Arcanonn und Ishmael Palin.
-  Wichtige Entwicklungen: Die Canonn Interstellar Research Group entschlüsselte einen Teil der Übertragungen
-  der Unknown Artefacts (AEOs) und entdeckte, dass diese schematische Diagramme enthalten...; Dr. Arcanonn
-  von der Canonn Interstellar Research Group bestätigte die Entdeckung außerirdischer „Barnacle“-Strukturen
-  auf mindestens zwei Planeten in den Plejaden...'
+bio_de: 'Unbekannte Artefakte – später als Thargoid-Sensoren identifiziert – waren die ersten außerirdischen
+  Objekte, auf die die Menschheit im 34. Jahrhundert stieß, noch vor der Entdeckung von Barnacles und
+  aktiven Thargoid-Schiffen. Diese blumenähnlichen Geräte gaben charakteristische Geräusche ab, verursachten
+  Schiffsstörungen und sendeten schematische Diagramme aus, nachdem sie von der Canonn Interstellar Research
+  Group entschlüsselt worden waren. Sie wurden vor allem im Pleiaden-Nebel und in der Nähe von Merope
+  gefunden und bildeten die erste greifbare Evidenz der Menschheit dafür, dass die Thargoiden nicht nur
+  Legende waren.
 
+
+  Die Artefakte erwiesen sich sowohl als wissenschaftlich unbezahlbar als auch als gefährlich störend.
+  Ihre elektromagnetischen Emissionen konnten Sternenhafen-Systeme außer Gefecht setzen, und ihre offensichtliche
+  Empfindlichkeit gegenüber menschlicher Präsenz deutete auf einen aktiven – wenn auch unbegreiflichen
+  – Zweck hin. Forschungen von Dr. Arcanonn und Professor Ishmael Palin ergaben, dass es sich bei den
+  Artefakten um biologisch-mechanische Hybriden handelte, die auf nahegelegene Himmelskörper zeigten und
+  faktisch als thargoidische Navigationsbaken dienten. Diese frühen Arbeiten legten den Grundstein für
+  alle spätere Xenoforschung und bestätigten, dass die Menschheit es mit einer technologisch überlegenen
+  Spezies zu tun hatte.'
 ---
 
 

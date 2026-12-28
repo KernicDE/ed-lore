@@ -16,13 +16,19 @@ bio: 'Merope Expeditionary Fleet is a navy active in Elite Dangerous lore from 3
   and Federation have announced a joint initiative to counter Thargoid activity in the HIP 17692 system.;
   Admiral Denton Patreus has announced the successful conclusion of the joint Federal-Imperial operation
   in the HIP 17692 system.'
-bio_de: 'Die Merope Expeditionary Fleet ist eine Marine, die in der Elite-Dangerous-Lore vom 22.09.3302
-  bis zum 23.02.3304 aktiv war. Sie wird häufig mit Merope, Maia und Pleiades Resource Enterprise in Verbindung
-  gebracht. Zu ihren wichtigsten Aktivitäten gehören: Das Imperium und die Föderation haben eine gemeinsame
-  Initiative zur Bekämpfung der Thargoid-Aktivitäten im System HIP 17692 angekündigt. Admiral Denton Patreus
-  hat den erfolgreichen Abschluss der gemeinsamen föderalen-imperialen Operation im System HIP 17692 bekannt
-  gegeben.'
+bio_de: 'Die Merope Expeditionary Fleet ist eine imperialische Militärstreitmacht, deren Aufgabe es ist,
+  die imperiale Präsenz im Plejaden-Nebel während der frühen Meta-Legierungen-Goldgräberstimmung auszuweiten.
+  Im September 3302 leitete die Flotte den Bau einer vorgeschobenen Operationsbasis im System Pleiades
+  Sector AB-W B2-4 ein, um föderationellen Versuchen entgegenzuwirken, die Quellen von Meta-Legierungen
+  rund um die Seepocken-Stätten zu monopolisieren.
 
+
+  Die Flotte erteilte im Obsidian Orbital im Maia-System offene Aufträge über Stromgeneratoren, Tantal
+  und Auto-Fabrikatoren und lud Piloten ein, zu diesem imperialen Ausbau beizutragen. Ihre Operationen
+  verkörperten das strategische Bemühen des Imperiums, die föderationelle Expansion in die Plejaden während
+  der Anfangsphase der Thargoid-Kontaktära auszugleichen, und positionierten die imperialen Streitkräfte
+  so, dass sie die Ressourcen an Meta-Legierungen sichern konnten, bevor die Spannungen zwischen den Supermächten
+  in einen offenen Konflikt eskalierten.'
 ---
 
 

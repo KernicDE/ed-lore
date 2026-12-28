@@ -27,9 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Betel
 bio: A small independent agricultural democracy, Betel experienced a brief but intense civil conflict
   in late 3304 between the Silver Creative Network and Betel Free factions.
 reserve: Depleted
-bio_de: Betel war eine kleine unabhängige landwirtschaftliche Demokratie und erlebte Ende 3304 einen kurzen,
-  aber heftigen Bürgerkonflikt zwischen dem Silver Creative Network und den Betel Free.
+bio_de: 'Im August 3304 brach auf Betel offener Krieg aus, als Silver Creative Network und Betel Free
+  um die Kontrolle über die winzige landwirtschaftliche Demokratie kämpften. Mit knapp vierhunderttausend
+  Einwohnern und einem von Flotta Stellare verwalteten Umfeld mit niedriger Sicherheitsstufe bot das System
+  begrenzte Ressourcen, jedoch einen erheblichen symbolischen Wert für beide Fraktionen, die bestrebt
+  waren, ihren Einfluss auszudehnen.
 
+
+  Bis Anfang September bestätigten die Behörden, dass der Konflikt beendet war. General Hollis von der
+  Betel-Sicherheit gab eine Erklärung ab, in der er die Hoffnung auf einen langanhaltenden Frieden zum
+  Ausdruck brachte, doch die Kürze des Krieges deutete darauf hin, dass keine der beiden Seiten einen
+  entscheidenden Sieg errungen hatte. Betels Erfahrung verdeutlichte, wie selbst die kleinsten unabhängigen
+  Systeme zu Schlachtfeldern für Stellvertreterkonflikte zwischen Fraktionen werden konnten, deren Ambitionen
+  die tatsächliche strategische Bedeutung des Gebiets bei Weitem übertrafen.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -23,9 +23,18 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Eine Orbitalstation im System CPC 20 6743: Lyakhov Dock diente 3304 als logistische Drehscheibe
-  für Yuri Groms ambitioniertes Projekt einer Werft für Großkampfschiffe.'
+bio_de: 'Lyakhov Dock ist eine Orbitalstation im CPC-20-6743-System, die Anfang 3304 zu einem Schwerpunkt
+  des Ausbaus unabhängiger militärischer Infrastruktur wurde. Yuri Groms EG Union wählte die Station als
+  Lieferort für Güter aus, die zum Bau einer neuen Werft benötigt wurden, die Großkampfschiffe der Farragut-Klasse
+  herstellen können sollte und der Stärkung der Verteidigung gegen sowohl menschliche als auch außerirdische
+  Bedrohungen dienen sollte.
 
+
+  Hunderte unabhängige Piloten lieferten Baumaterialien nach Lyakhov Dock, während EG Pilots und verbündete
+  Kampfverbände Agitatoren in den umliegenden Systemen beseitigten, um die Handelsrouten zu schützen.
+  Die Kampagne stellte eine erhebliche Investition unabhängiger Mächte in die schwere militärische Fertigung
+  dar und spiegelte zunehmende Besorgnis über die Bereitschaft der Menschheit für eine mögliche Invasion
+  der Thargoiden wider.'
 ---
 
 <!-- AUTO-GENERATED -->

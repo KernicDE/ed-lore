@@ -14,11 +14,17 @@ related_entities:
 bio: Olelbis Holdings is a faction based in the Olelbis system, operating out of Polyakov Orbital. In
   November 3304 the organisation launched a commodity appeal to supply an elaborate social function, placing
   open orders for rare delicacies and offering rewards to contributing pilots.
-bio_de: Olelbis Holdings ist eine Fraktion mit Sitz im System Olelbis, die von Polyakov Orbital aus operiert.
-  Im November 3304 startete die Organisation einen Warenaufruf zur Versorgung einer aufwendigen gesellschaftlichen
-  Veranstaltung, gab offene Bestellungen für seltene Delikatessen auf und bot Belohnungen für beitragende
-  Piloten.
+bio_de: 'Olelbis Holdings ist eine lokale Fraktion mit Sitz in Polyakov Orbital im System Olelbis, die
+  für ihren Einsatz von Handelsinitiativen und Gemeinschaftsveranstaltungen zur Stärkung ihrer wirtschaftlichen
+  Position bekannt ist. Im November 3304 kündigte die Organisation eine aufwendige gesellschaftliche Veranstaltung
+  an und stellte offene Aufträge über Deuringas-Trüffel, Mokojing Beast Feast und Mulachi Giant Fungus,
+  wobei sie unabhängige Piloten, die diese seltenen Güter lieferten, mit Belohnungen lockte.
 
+
+  Die Kampagne wurde innerhalb einer Woche erfolgreich abgeschlossen, wobei Hunderte von Piloten die Initiative
+  durch die Lieferung von Gütern und die Beseitigung von Agitatoren unterstützten, um die Sicherheit der
+  Händler zu gewährleisten. Die Veranstaltung bestärkte Olelbis Holdings in seiner Fähigkeit, Netzwerke
+  unabhängiger Piloten sowohl für wirtschaftliche als auch für gesellschaftliche Zwecke zu mobilisieren.'
 ---
 
 

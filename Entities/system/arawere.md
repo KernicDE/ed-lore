@@ -29,12 +29,19 @@ bio: 'Arawere is a system in Elite Dangerous, significant from 3301-06-24 to 330
   previously closed due to Unknown Artefact-related interference have been restored through the application
   of meta-alloys.'
 reserve: Major
-bio_de: 'Arawere ist ein System in Elite Dangerous, das vom 24.06.3301 bis zum 20.05.3302 von Bedeutung
-  war. Zu den bedeutenden Ereignissen gehören: Die technologische Plage betrifft weiterhin Sternenhäfen
-  im gesamten bewohnten Raum. Mehrere Sternenhäfen, die zuvor aufgrund von Störungen im Zusammenhang mit
-  Unknown Artefacts geschlossen worden waren, konnten durch den Einsatz von Meta-Legierungen wieder in
-  Betrieb genommen werden.'
+bio_de: 'Arawere ist ein unabhängiges Konföderationssystem mit einer Bevölkerung von etwa 11,6 Millionen
+  und einer Industriewirtschaft, die durch Extraktion unterstützt wird. Das System im Pegasi-Sektor geriet
+  erstmals im Juni 3301 in das galaktische Blickfeld, als Archon Delaines Kumo Crew es zu einem ihrer
+  wachsenden Machtbereiche machte und das Netzwerk des Piratensyndikats damit auf über 160 Systeme ausweitete.
 
+
+  Arawere wurde später von der technologischen Seuche erfasst, die im späten Jahr 3301 und Anfang 3302
+  den besiedelten Raum überzog. Sein Sternenhafen Korolyov Hub gehörte zu denen, deren Dienste aufgrund
+  von Störungen im Zusammenhang mit Unknown Artefacts eingestellt wurden, und im Februar 3302 wurde die
+  Station zu den Systemen mit den schwerwiegendsten Störungen gezählt. Die Erfahrungen des Systems veranschaulichten
+  den doppelten Druck, dem Grenzsiedlungen ausgesetzt waren: Verletzlichkeit gegenüber organisierter Piraterie
+  auf der einen und mysteriösen fremdartigen technologischen Einmischungen auf der anderen Seite. Araweres
+  Lage im instabilen Pegasi-Sektor machte es zum Gradmesser für die Instabilität, die diese Ära kennzeichnete.'
 ---
 
 <!-- AUTO-GENERATED -->

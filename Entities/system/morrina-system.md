@@ -27,10 +27,20 @@ edsm_url: https://www.edsm.net/en/system?search=Morrina
 bio: An Alliance system with nearly a billion inhabitants, Morrina experienced severe civil unrest in
   early 3302 due to rampant criminal activity that prompted the Pro-Alliance Party to issue system-wide
   kill orders.
-bio_de: Morrina, ein System der Allianz mit fast einer Milliarde Einwohnern, erlebte Anfang 3302 schwere
-  soziale Unruhen infolge grassierender Kriminalität, die die Pro-Allianz-Partei zur Verhängung systemweiter
-  Tötungsaufträge veranlasste.
+bio_de: 'Bis April 3302 war das System Morrina im Chaos versunken. Weit verbreitete zivile Unruhen, angeheizt
+  durch grassierende kriminelle Aktivitäten, bedrohten die Stabilität einer Bevölkerung von fast einer
+  Milliarde Menschen. Die Morrina Pro-Alliance Party reagierte in Zusammenarbeit mit der Spinward Marches
+  Alliance Concern mit außergewöhnlichen Maßnahmen: Todesbefehle gegen alle gesuchten Schiffe und erhebliche
+  Belohnungen für Piloten, die Kopfgeldscheine bei Barjavel Vision einlieferten.
 
+
+  Die Kampagne spiegelte sowohl die Schwere der Krise als auch die charakteristische Abhängigkeit der
+  Allianz von unabhängigen Piloten für die innere Sicherheit wider. Anders als das Imperium oder die Föderation,
+  die möglicherweise uniformierte Truppen entsandt hätten, delegierte die Allianz die Strafverfolgung
+  an Kopfgeldjäger und freiwillige Kämpfer. Die Erfahrungen des Systems Morrina zeigten, wie dieses Modell
+  unter extremem Druck erfolgreich sein konnte – sofern genügend Piloten dem Aufruf folgten. Innerhalb
+  weniger Wochen verkündete die Pro-Alliance Party erhebliche Fortschritte bei der Wiederherstellung der
+  Ordnung.'
 ---
 
 <!-- AUTO-GENERATED -->

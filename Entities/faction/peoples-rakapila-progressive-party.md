@@ -11,10 +11,21 @@ related_entities:
 - supratech
 bio: A progressive faction in the Rakapila system, the People's Rakapila Progressive Party organised commodity
   drives to stimulate economic growth after a population surge between 3303 and 3305.
-bio_de: Die People's Rakapila Progressive Party, eine fortschrittliche Fraktion im Rakapila-System, organisierte
-  nach einem Bevölkerungsanstieg zwischen 3303 und 3305 Rohstoffsammelaktionen, um das Wirtschaftswachstum
-  anzukurbeln.
+bio_de: 'Als Reaktion auf ein rasches Bevölkerungswachstum, das die vorhandene Infrastruktur überforderte,
+  startete die People''s Rakapila Progressive Party eine Reihe von Warenkampagnen, die Haushaltsgeräte,
+  Unterhaltungselektronik und Kleidung nachfragten. In Zusammenarbeit mit Stone Enterprise und Supratech
+  strebte die Fraktion danach, eine demografische Herausforderung in eine wirtschaftliche Chance zu verwandeln,
+  indem sie sicherstellte, dass Neuankömmlinge Zugang zu den Gütern hatten, die für die Gründung von Haushalten
+  und ein produktives Leben notwendig waren.
 
+
+  Die Initiative erstreckte sich über knapp zwei Jahre und spiegelte sowohl das Ausmaß des Bevölkerungssprungs
+  als auch die methodische Vorgehensweise der Fraktion bei der Entwicklung wider. Im Gegensatz zu Fraktionen,
+  die sich auf militärische Expansion oder politische Manöver verließen, konzentrierte sich die Progressive
+  Party auf greifbare Verbesserungen der Lebensqualität. Ihre Partnerschaft mit großen Technologieunternehmen
+  wie Supratech stellte sicher, dass die wachsende Bevölkerung von Rakapila moderne Ausrüstung erhielt,
+  und positionierte das System für eine nachhaltige Expansion statt für die chaotische Überbevölkerung,
+  unter der weniger organisierte Kolonien litten.'
 ---
 
 

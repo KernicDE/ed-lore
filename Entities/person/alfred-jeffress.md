@@ -9,12 +9,20 @@ bio: 'Alfred Jeffress is a Commander in Elite Dangerous lore, active from 3301-0
   activities include: Reclusive philanthropist Alfred Jeffress announced a galaxy-wide treasure hunt with
   a share of his fortune as the prize.; Reclusive philanthropist Alfred Jeffress announced his second
   galaxy-wide treasure hunt, offering a share of his personal fortune to the winner.'
-bio_de: 'Alfred Jeffress ist ein Commander im Universum von Elite Dangerous, der von 3301-09-22 bis 3302-03-29
-  aktiv war. Zu seinen bemerkenswerten Aktivitäten gehören: Der scheue Philanthrop Alfred Jeffress kündigte
-  eine galaxisweite Schatzsuche an, bei der ein Anteil seines Vermögens als Preis ausgeschrieben wurde.
-  Der scheue Philanthrop Alfred Jeffress kündigte seine zweite galaxisweite Schatzsuche an und bot dem
-  Gewinner einen Anteil seines persönlichen Vermögens an.'
+bio_de: 'Alfred Jeffress ist ein zurückgezogen lebender milliardenschwerer Philanthrop, der sein Vermögen
+  mit dem Handel seltener und exotischer Güter machte, bevor er ein Jahrzehnt auf einer ausgedehnten Galaxisreise
+  verbrachte. Zwischen September 3301 und März 3302 wurde er für eine Reihe galaxisweiter Schatzsuchen
+  bekannt, bei denen er rätselhafte Objekte im Weltraum verbarg und einem Anteil seines enormen Vermögens
+  an denjenigen anbot, der sie fand.
 
+
+  Jeffress’ Suchen folgten einem Muster: Er veröffentlichte kryptische Rätsel, die die Teilnehmer durch
+  mehrere Systeme führten. Seine erste Suche endete im November 3301, als Commander Woodhouse Zeitkapseln
+  fand, die in Slipher Hub in Faust 68, Dickensport in Fomalhaut und schließlich im System Cernunnos versteckt
+  waren. Im Dezember 3301 kündigte er eine zweite und im März 3302 eine dritte Suche an, die jeweils „anspruchsvoller“
+  sein sollten als die vorherige. Obwohl die Suchen letztlich unbeschwerte Gemeinschaftsveranstaltungen
+  waren, zeigten sie, wie ein einzelner wohlhabender Mensch Hunderte unabhängiger Piloten in der gesamten
+  Galaxis mobilisieren konnte.'
 ---
 
 

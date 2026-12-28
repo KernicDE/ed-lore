@@ -28,10 +28,19 @@ bio: An independent industrial cooperative with twenty-three million inhabitants
   the three systems that confirmed secondary Cerberus Plague infections in July 3301 after the disease
   escaped containment at Newton Dock.
 reserve: Pristine
-bio_de: Als unabhängige Industrie-Genuossenschaft mit 23 Millionen Einwohnern gehörte 20 Ophiuchi im Juli
-  3301 zu den drei Systemen, die Sekundärinfektionen mit der Cerberus-Seuche bestätigten, nachdem sich
-  die Krankheit aus dem Newton Dock ausgebrochen war.
+bio_de: 'Als die Cerberus-Seuche die Quarantäne in Newton Dock in BD-02 4304 durchbrach, trugen Reisende,
+  die bereits abgereist waren, die Infektion in drei benachbarte Systeme. 20 Ophiuchi war eines davon;
+  dort wurden Mitte Juli 3301 zusammen mit Dajoar und Eleu isolierte Fälle bestätigt. Alle drei Systeme
+  riefen den Notstand aus und appellierten an Kopfgeldjäger und Kampfpiloten, ihre Hilfskonvois vor Störungen
+  zu schützen.
 
+
+  Das rasche Reagieren des Systems spiegelte sowohl die Schwere der Bedrohung als auch die Unzulänglichkeit
+  interstellarer Protokolle zur Eindämmung von Krankheiten wider. Regiert von der Social Eleu Progressive
+  Party auf Grundlage einer Genossenschaftscharta, kam die industrielle Wirtschaft von 20 Ophiuchi zum
+  Stillstand, als die Quarantänemaßnahmen in Kraft traten. Der Ausbruch diente als frühe Warnung dafür,
+  wie schnell sich Krankheitserreger über Lichtjahre hinweg ausbreiten konnten in einer Galaxie, die auf
+  ständige zivile Reisen angewiesen war.'
 ---
 
 <!-- AUTO-GENERATED -->

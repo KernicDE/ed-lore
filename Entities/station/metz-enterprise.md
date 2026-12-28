@@ -14,9 +14,9 @@ related_entities:
 bio: Metz Enterprise is a station in the Ega system. In September 3312 it served as the registration point
   for Wreaken Mining's field trials of a new deployable mining rig.
 system: Ega
-bio_de: Metz Enterprise ist eine Station im System Ega. Im September 3312 diente sie als Anmeldestelle
-  für die Feldversuche von Wreaken Mining mit einem neuen einsetzbaren Mining-Gerät.
-
+bio_de: Metz Enterprise ist eine Station im Ega-System. Im September 3312 wies Wreaken Mining unabhängige
+  Piloten an die Station, um ihr Interesse an Feldversuchen für die neue mobilen Abbaumodul des Unternehmens
+  zu registrieren, das zudem in Verbindung mit Vodels Rhino-SRV getestet wurde.
 ---
 
 <!-- AUTO-GENERATED -->

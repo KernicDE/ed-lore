@@ -9,12 +9,18 @@ bio: Baroness Oksana Ambrose is the head of the Ambrose Foundation, a multi-bill
   involved in corporate investment and charity work. In February 3305 she oversaw the foundation's collapse
   after its entire fortune was liquidated and transferred to anonymous accounts, and subsequently hired
   the Wallglass Investigations Agency to locate her missing daughter.
-bio_de: Baronessin Oksana Ambrose ist die Leiterin der Ambrose Foundation, einer adeligen Institution
-  mit einem Vermögen in Höhe von mehreren Milliarden Credits, die sich mit Unternehmensinvestitionen und
-  Wohltätigkeitsarbeit befasst. Im Februar 3305 kam es unter ihrer Leitung zum Zusammenbruch der Stiftung,
-  nachdem ihr gesamtes Vermögen liquidert und auf anonyme Konten übertragen worden war. Anschließend beauftragte
-  sie die Wallglass Investigations Agency damit, ihre vermisste Tochter zu finden.
+bio_de: 'Baroness Oksana Ambrose stand der Ambrose Foundation vor, einer jahrhundertealten Institution,
+  die den Reichtum mehrerer königlicher und adeliger Häuser vereinte und Vermögenswerte von fast dreihundert
+  Milliarden Credits verwaltete. Im Februar 3305 verlor die Stiftung ihr gesamtes Vermögen über Nacht,
+  als ihre Beteiligungen liquidiert und auf anonyme Konten übertragen wurden, die über die gesamte Galaxis
+  verstreut waren, wodurch die Organisation faktisch ruiniert wurde.
 
+
+  Ambrose erklärte öffentlich ihre Überzeugung, dass ihre Tochter, Lady Talitha Ambrose, entführt und
+  gefoltert worden sei, um die Autorisierungscodes für das Familienerbe herauszugeben. Unter Verwendung
+  der letzten Notreserven der Stiftung engagierte sie die Wallglass Investigations Agency, um Talitha
+  ausfindig zu machen und zu retten, während das Verschwinden weit verbreitete Spekulationen auslöste,
+  ob die Erbin entführt worden war oder den Verlust selbst inszeniert hatte.'
 ---
 
 

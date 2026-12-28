@@ -9,6 +9,8 @@ related_entities:
 - deep-space-surveys
 - lave
 - transorbital-dynamics
+bio_de: „John“ ist der vertraute Name, unter dem der Gründer der Expedition Distant Worlds 3 in seinem
+  engsten Kreis bekannt ist. Das vollständige Profil finden Sie unter John Ermitage.
 ---
 
 <!-- AUTO-GENERATED -->

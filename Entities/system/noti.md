@@ -27,10 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Noti
 bio: A Federation corporate system controlled by Olympus Trading Corp, Noti became notorious in late 3301
   when reports emerged of clandestine genetic experiments at Weber Gateway.
 reserve: Major
-bio_de: Bei Noti handelt es sich um ein Unternehmenssystem der Föderation, das von Olympus Trading Corp
-  kontrolliert wird. Es wurde Ende 3301 berüchtigt, als Berichte über heimliche genetische Experimente
-  an der Weber Gateway auftauchten.
+bio_de: 'Ende 3301 behauptete der Federal-Times-Reporter Marc Garfield, eine geheime Ausbildungsstätte
+  in Weber Gateway beobachtet zu haben, in der genetisch veränderte Menschen durch brutale Konditionierung
+  zu „Master Chefs“ gemacht wurden. Der Bericht beschrieb Sklaven, die einem unerbittlichen Ausbildungsprogramm
+  unterzogen wurden, um perfekte kulinarische Diener für die Elite zu schaffen. Obwohl dies offiziell
+  abgestritten wurde, lösten die Berichte öffentliche Empörung und Forderungen nach einer imperialen Untersuchung
+  von genetischen Praktiken von Unternehmen aus.
 
+
+  Eine anonyme Nachricht verstärkte später die Behauptungen und beschrieb, wie die Experimente unter dem
+  Deckmantel legitimer Unternehmensaktivitäten durchgeführt wurden. Die Revolutionary Noti Value Party
+  nutzte den Skandal, um den Griff von Olympus Trading Corp auf das System zu erschüttern, und verwandelte
+  Noti von einer ruhigen industriellen Provinz in einen Brandpunkt der Debatten über die Bioethik von
+  Unternehmen und die Menschenrechte in der Föderation.'
 ---
 
 <!-- AUTO-GENERATED -->

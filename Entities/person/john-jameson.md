@@ -9,13 +9,20 @@ bio: 'John Jameson is a Commander in Elite Dangerous lore, active from 3303-12-1
   with INRA, League of Reparation. Notable activities include: Following the discovery of further INRA
   outposts, Emperor Arissa Lavigny-Duval and Alliance Prime Minister Edmund Mahon have denounced the now-defu...;
   The murder of Imperial Senator Nestor Cartesius has sparked widespread speculation about the INRA.'
-bio_de: 'John Jameson ist ein Commander im Hintergrund von Elite Dangerous und war vom 14.12.3303 bis
-  zum 29.07.3304 aktiv. Er ist der INRA und der League of Reparation zugeordnet. Zu seinen bemerkenswerten
-  Aktivitäten gehören: Nach der Entdeckung weiterer INRA-Außenposten haben Kaiserin Arissa Lavigny-Duval
-  und der Allianz-Premierminister Edmund Mahon die inzwischen außer Funktion befindliche ... verurteilt;
-  die Ermordung des imperialen Senators Nestor Cartesius hat zu weitreichenden Spekulationen über die
-  INRA geführt.'
+bio_de: 'Commander John Jameson war ein legendärer Pilot aus den 3100er-Jahren, der zu einem tragischen
+  Symbol für die moralische Bankrotthaltung des Intergalactic Naval Reserve Arm wurde. Im Ersten Thargoid-Krieg
+  meldete sich Jameson freiwillig für eine Mission, bei der das Mykoid-Virus eingesetzt werden sollte
+  – eine biologische Waffe, die die Thargoid-Flotte lahmlegen sollte. Ohne sein Wissen hatte die INRA
+  sein Schiff sabotiert, um sicherzustellen, dass er nicht überlebte, um die Wahrheit ans Licht zu bringen,
+  wodurch er sowohl zum Überbringer der Waffe als auch zu ihrem letzten Opfer wurde.
 
+
+  Die Entdeckung von Jamesons Schiff und seinen Aufzeichnungen im Jahr 3304 offenbarte das volle Ausmaß
+  des Verrats der INRA, löste weitverbreitete Empörung aus und motivierte direkt die terroristische Kampagne
+  der League of Reparation gegen Nachfahren von INRA-Angehörigen. Jamesons Schicksal verwandelte ihn von
+  einem vergessenen Kriegshelden in einen Märtyrer, dessen Opfer die dunkelsten Kapitel der menschlich-xeno
+  Kriegsführung offenlegte. Seine Geschichte bleibt eine mahnende Erzählung darüber, wie militärische
+  Institutionen individuelle Integrität für strategische Vorteile opfern.'
 ---
 
 

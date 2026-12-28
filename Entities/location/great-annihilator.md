@@ -9,6 +9,20 @@ related_entities:
 - azura-initiative
 - inner-orion-spur
 - omega-centauri
+bio_de: 'Ein Schwarzes Loch. Nicht das größte in der Galaxis – dieser Titel gehört Sagittarius A* –, aber
+  eines der am unheilvollsten benannten. Der Great Annihilator liegt unterhalb der galaktischen Ebene,
+  seine Akkretionsscheibe ist ein blauer Fleck aus Röntgenstrahlung vor der Dunkelheit.
+
+
+  Die Children-Of-The-Core-Vermessung operierte im Jahr 3309 nahe dieser Singularität, wobei die Fimbulthul
+  der Unterstützung ihrer Suche nach erdähnlichen Welten in Richtung des galaktischen Zentrums zugewiesen
+  war. Die Azura Initiative etablierte sich in derselben Region und bewies damit, dass menschliche Gemeinschaften
+  selbst im Schatten von etwas bestehen können, das Licht verschlingt. Piloten, die den Annihilator besuchen,
+  berichten von einer psychologischen Wirkung: dem Gefühl, dass der Himmel über ihnen nicht stimmt, dass
+  unten und oben ihre Bedeutung vertauscht haben, dass die vertraute Geografie der Galaxis umgekehrt wurde.
+
+
+  Der Name ist melodramatisch. Die Physik ist es nicht.'
 ---
 
 <!-- AUTO-GENERATED -->

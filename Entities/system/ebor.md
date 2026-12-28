@@ -27,10 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Ebor
 bio: An independent democratic system with an industrial economy, Ebor became the site of an unusual scientific
   initiative focused on peaceful Thargoid communication.
 reserve: Common
-bio_de: Ebor ist ein unabhängiges demokratisches System mit einer Industriewirtschaft und wurde zum Schauplatz
-  einer ungewöhnlichen wissenschaftlichen Initiative, die sich auf die friedliche Kommunikation mit den
-  Thargoiden konzentrierte.
+bio_de: 'Ebor ist ein unabhängiges demokratisches System mit einer Bevölkerung von über zwanzig Millionen,
+  das von der Fraktion Cobra Wing kontrolliert wird. Im Juli 3304 rückte dieses sonst unscheinbare Industriesystem
+  ins Zentrum galaktischer Aufmerksamkeit, als Cobra Wing eine Kampagne zum Bau eines Forschungsaußenpostens
+  startete, der der kommunikation zwischen Spezies mit den Thargoiden gewidmet sein sollte – eine seltene
+  friedliche Initiative angesichts des vorherrschenden militärischen Ansatzes gegenüber der außerirdischen
+  Bedrohung.
 
+
+  Die Kampagne wurde begeistert aufgenommen, und Piloten lieferten Güter an Morris Enterprise im System,
+  um den Bau zu unterstützen. Cobra Wing stellte das Projekt in idealistischen Begriffen dar und argumentierte,
+  dass ohne Kommunikation kein Verständnis und ohne Verständnis kein Frieden möglich seien. Ebor wurde
+  so zu einem Symbol für diejenigen, die glaubten, dass Diplomatie statt Zerstörung die beste Hoffnung
+  auf eine Lösung des Thargoidenkonflikts böte.'
 ---
 
 <!-- AUTO-GENERATED -->

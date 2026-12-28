@@ -9,6 +9,22 @@ related_entities:
 - lya
 - hermine-delarue
 - john-ermitage
+bio_de: 'Der Schatten des Bogenschützen. Ein Name, den Cal alten Navigationskarten aus der Zeit vor der
+  Föderation entnahm – aus einer Zeit, in der Erkunder glaubten, die Region jenseits des galaktischen
+  Kerns sei verflucht.
+
+
+  Dichte interstellare Wolken. Eine Sternendichte, die die Navigation im Tiefraum gefährlich macht. Energieausbrüche
+  aus dem Zentrum, die Sensoren stören und bei überreizten Piloten Halluzinationen hervorrufen. Die letzte
+  Expeditionsmission der Allianz zur Kartierung der Umbra Sagittarii scheiterte. Geführt wurde sie von
+  Hieronymus Halsey. Sie kehrten nie zurück.
+
+
+  Während Distant Worlds 3 verspürte Jasmina Halsey die Anziehungskraft der Anomalie, kernwärts und in
+  Richtung der Rotation – direkt auf den Shadow zu. Lyas Karten bestätigten dies. Hermine Delarue fügte
+  der Expeditionsroute trotz Treibstoffbedenken und des Aberglaubens alter Weltraumfahrer den Verzweigungsast
+  hinzu. „Da sind Drachen“, hatte Cal gewarnt. Die DW3-Flotte flog trotzdem dorthin. Manche Grenzen sind
+  nicht dazu bestimmt, sicher zu sein. Sie sind dazu bestimmt, überschritten zu werden.'
 ---
 
 <!-- AUTO-GENERATED -->

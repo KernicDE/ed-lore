@@ -8,10 +8,21 @@ mention_count: 3
 bio: A general in the Imperial Navy, Anthony Corvus publicly challenged Senator Denton Patreus's optimistic
   assessments of the Emperor's Dawn campaign in late 3301, warning that the insurgents operated as a resilient
   cell network.
-bio_de: Ein General der kaiserlichen Flotte, Anthony Corvus, stellte Ende 3301 öffentlich die optimistischen
-  Einschätzungen von Senator Denton Patreus zur Kampagne gegen Emperor's Dawn infrage und warnte, dass
-  die Aufständischen als widerstandsfähiges Zellennetzwerk agierten.
+bio_de: 'General Anthony Corvus trat im September 3301 als seltene Stimme der Vorsicht innerhalb des imperialen
+  Militärapparats hervor, indem er die zuversichtlichen Vorhersagen von Senator Denton Patreus, Emperor''s
+  Dawn werde schnell ausgerottet werden, öffentlich in Frage stellte. Corvus beschrieb die Aufständischen
+  als eine gut organisierte Zellorganisation, die „überraschend schwer auszulöschen“ sei, und stellte
+  fest, dass neue Zellen auftauchten, sobald bestehende zerstört wurden.
 
+
+  Die Einschätzung des Generals erwies sich als hellsichtig. Innerhalb weniger Monate wurden Schattenzellen
+  in Dakshmandi, Ipilyaqa und Ch''i Lin entdeckt – ein Umstand, der bestätigte, dass Emperor''s Dawn sich
+  auf eine Enthauptung vorbereitet hatte, indem es seine Operationen über mehrere verborgene Knotenpunkte
+  verteilte. Corvus'' Bereitschaft, einem politisch mächtigen Senator wie Patreus zu widersprechen, bewies
+  sowohl seine institutionelle Unabhängigkeit als auch sein Verständnis der Realitäten der Aufstandsbekämpfung.
+  Der Imperial Herald zwar seine Äußerungen verbreitete, waren es jedoch die nachfolgenden Ereignisse,
+  die seine Analyse bestätigten und Corvus als einen der wenigen imperialen Offiziere etablierten, die
+  das Ausmaß der terroristischen Bedrohung zutreffend einschätzten.'
 ---
 
 

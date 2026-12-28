@@ -10,13 +10,18 @@ bio: 'Majestic-class Interdictor is a technology in Elite Dangerous, mentioned f
   relationship, tracing it from the Beta Hydri battlecruiser construction in March t...; The Empire deployed
   an Imperial deputation including a Majestic-class Interdictor to the Pleiades Sector AB-W B2-4 system
   over the non-human shipwr...'
-bio_de: 'Majestic-class Interdictor ist eine Technologie in Elite Dangerous, die vom 21.07.3302 bis zum
-  12.10.3303 erwähnt wird. Genutzt von Imperium und Föderation. Wichtige Entwicklungen: Politische Kommentatoren
-  bewerten die sich verschlechternden Beziehungen zwischen Föderation und Imperium und führen sie auf
-  den Bau des Schlachtkreuzers Beta Hydri im März t... zurück; Das Imperium entsandte eine imperialistische
-  Abordnung einschließlich eines Majestic-class Interdictor in das System Pleiades Sector AB-W B2-4 wegen
-  des nicht menschlichen Schiffswr...'
+bio_de: 'Der Interdictor der Majestic-Klasse ist das wichtigste Großkampfschiff des Imperiums, ein riesiges
+  Schiff, das für die Systemkontrolle und Flottenführung ausgelegt ist. Ende 3306 schloss die Imperial
+  Navy den Bau von vier neuen Interdictoren der Majestic-Klasse im Rahmen eines parallelen militärischen
+  Aufbaus mit der Föderation ab, die gleichzeitig fünf Schlachtkreuzer der Farragut-Klasse in Dienst stellte.
 
+
+  Der Interdictor der Majestic-Klasse verfügt über hochmoderne medizinische Einrichtungen, die in der
+  Lage sind, lebensbedrohlich verletzte Personen zu behandeln, wie gezeigt wurde, als Prinzessin Aisling
+  Duval Imperator Hadrian Duval nach einem NMLA-Attentat im November 3306 in eine Krankenstation eines
+  Schiffs der Majestic-Klasse brachte. Das Schiff dient sowohl als mobiles Kommandozentrum als auch als
+  Symbol imperialer Militärmacht, wobei neue Schiffe Erprobungsfahrten in Systemen wie Chimechilo, Orannika,
+  Theta Indi und Zelano durchführen.'
 ---
 
 

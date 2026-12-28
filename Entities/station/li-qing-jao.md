@@ -23,9 +23,17 @@ second_economy: Service
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: Li Qing Jao, eine Orbitstation im System Sol, gehörte zu den Einrichtungen, die von der technologischen
-  Seuche betroffen waren, die Anfang 3302 den bewohnten Weltraum durchzog.
+bio_de: 'Li Qing Jao ist eine Orbitalstation im Sol-System, der historischen Hauptstadt der Föderation.
+  Ende 3301 und Anfang 3302 erlebte die Station technische Probleme im Rahmen der weitverbreiteten Krise
+  durch die technologische Plage, die Dutzende Sternenhäfen im besiedelten Raum betraf und später auf
+  den destabilisierenden Einfluss von Unknown Artefacts zurückgeführt wurde.
 
+
+  Die Aufnahme der Station in die Liste der betroffenen Anlagen unterstrich die wahllos zuschlagende Natur
+  der technologischen Plage, die sowohl Kernsysteme als auch Grenzausläufer traf. Wie andere betroffene
+  Stationen trugen die Störungen auf Li Qing Jao zur dringenden Suche nach einer Lösung bei, die schließlich
+  zur Erkenntnis führte, dass Meta-Legierungen, die an Barnacle-Fundorten gewonnen werden konnten, den
+  Schaden umkehren konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

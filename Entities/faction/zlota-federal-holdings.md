@@ -12,11 +12,16 @@ related_entities:
 bio: Zlota Federal Holdings is a corporate entity in the Zlota system with alleged connections to the
   Children of Tothos cult. In 3304–3305 the FIA discovered that its executives had covertly redirected
   public funds to finance illegal nuclear weapons research, including the Lucifer Device.
-bio_de: Zlota Federal Holdings ist ein Unternehmen im System Zlota mit angeblichen Verbindungen zur Sekte
-  Children of Tothos. In den Jahren 3304–3305 entdeckte die FIA, dass seine Führungskräfte heimlich öffentliche
-  Gelder umgelenkt hatten, um illegale Kernwaffenforschung zu finanzieren, einschließlich des Lucifer
-  Device.
+bio_de: 'Zlota Federal Holdings ist ein Unternehmen im Zlota-System, dem mutmaßlich Verbindungen zum Kult
+  der Children of Tothos nachgesagt werden. Ende 3304 forderte das Unternehmen seltene Handelswaren einschließlich
+  Aganippe Rush, Motrona Experience Jelly und Onion Head für eine angebliche arkane Zeremonie.
 
+
+  Im Jahr 3305 enthüllte Senior Agent Rochelle Karim der Federal Intelligence Agency, dass Führungskräfte
+  von Zlota Federal Holdings heimlich öffentliche Gelder umgeleitet hatten, um illegale Forschungen an
+  Atomwaffen zu finanzieren. Die FIA vermutete, dass eine Führungskraft den Diebstahl des Prototyps Lucifer
+  Device arrangiert hatte, um ihn auf dem Schwarzmarkt zu verkaufen. Der Fall zeigte auf, wie korrupte
+  Unternehmensvertreter mit öffentlichem Geld Massenvernichtungswaffen finanzieren konnten.'
 ---
 
 # Zlota Federal Holdings

@@ -28,11 +28,19 @@ bio: Ts'ao Tach is a Federal corporate system with a refinery economy, controlle
   Group. In June 3307 it became the decisive battleground where Core Dynamics and its ally defeated Jupiter
   Division, ending the corporatist breakaway faction's bid to replace Federal democracy with corporate
   rule.
-bio_de: Ts'ao Tach ist ein föderales Unternehmenssystem mit einer Raffineriewirtschaft, das von Silver
-  Legal Group kontrolliert wird. Im Juni 3307 wurde es zum entscheidenden Schlachtfeld, auf dem Core Dynamics
-  und sein Verbündeter Jupiter Division besiegten und damit den Versuch der separatistischen korporatistischen
-  Fraktion beendeten, die föderale Demokratie durch eine Unternehmensherrschaft zu ersetzen.
+bio_de: 'Ts''ao Tach ist ein Föderationssystem, das von Unternehmensinteressen regiert und von der Silver
+  Legal Group kontrolliert wird und in einer Region liegt, die während der korporatistischen Krise von
+  3307 strategisch von entscheidender Bedeutung wurde. Anfang Juni 3307 lieferten sich Core Dynamics und
+  die Silver Legal Group im System einen offenen Konflikt mit Jupiter Division und waren entschlossen,
+  die abtrünnige Fraktion zu zerschlagen, die Unterstützung für die Vision von Unternehmensherrschaft
+  des ehemaligen Vorstandsvorsitzenden Jupiter Rochester gesammelt hatte.
 
+
+  Bis zum 10. Juni 3307 war Jupiter Division besiegt und wurde von Core Enterprises, einer Tochtergesellschaft
+  von Core Dynamics, übernommen, was das faktische Ende der korporatistischen Rebellion markierte. Die
+  Schlacht in Ts''ao Tach demonstrierte, dass das föderale Unternehmensestablishment keinen internen Aufstand
+  dulden würde, und die Rolle des Systems als letztes Schlachtfeld gegen Rochesters Bewegung zementierte
+  seinen Platz in der föderalen politischen Geschichte.'
 ---
 
 

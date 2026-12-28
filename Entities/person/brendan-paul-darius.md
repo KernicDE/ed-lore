@@ -9,12 +9,19 @@ bio: 'Brendan Paul Darius is a Emperor in Elite Dangerous lore, active from 3301
   Affiliated with Imperial Guard. Notable activities include: Emperor Hengist Duval was attacked by a
   high-ranking official during his wedding ceremony to Florence Lavigny.; Chancellor Anders Blaine accepted
   governance of the Empire until the succession is determined.'
-bio_de: 'Brendan Paul Darius ist ein Kaiser in der Lore von Elite Dangerous, der vom 05.08.3301 bis zum
-  27.08.3301 aktiv war. Er war Imperial Guard zugehörig. Zu seinen bemerkenswerten Aktivitäten gehören:
-  Kaiser Hengist Duval wurde während seiner Hochzeitszeremonie mit Florence Lavigny von einem hochrangigen
-  Offiziellen angegriffen. Kanzler Anders Blaine übernahm die Regentschaft über das Imperium, bis die
-  Nachfolge geregelt ist.'
+bio_de: 'Brendan Paul Darius war ein hoher imperialer Beamter, der Kaiser Hengist Duval während der Hochzeitszeremonie
+  des Kaisers mit Florence Lavigny im August 3301 ermordete. Darius stach auf den Kaiser ein, wurde daraufhin
+  von Angehörigen der Kaiserlichen Garde getötet und starb, bevor er verhört werden konnte. Der Anschlag
+  löste einen vollständigen Kommunikationsausfall über Capitol aus und stürzte das Imperium in seine schwerste
+  Thronfolgekrise seit Jahrhunderten.
 
+
+  Nachfolgende Untersuchungen verbanden Darius mit der isolationsorientierten Rebellengruppe Emperor''s
+  Dawn und enthüllten, dass seine Tat Teil einer umfassenderen Verschwörung gegen die Dynastie der Duvals
+  war. Die Ermordung legte tiefe Brüche in der imperialen Stabilität offen und setzte eine Ereigniskette
+  in Bewegung, die die imperiale Politik neu gestalten sollte – von Arissa Lavigny-Duvals letztendlichem
+  Aufstieg über die Terror-Kampagne der NMLA bis hin zum Skandal der Lords of Restoration. Darius'' Name
+  bleibt für den erfolgreichsten Königsmord der modernen imperialen Geschichte stehen.'
 ---
 
 

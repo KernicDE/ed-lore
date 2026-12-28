@@ -18,13 +18,21 @@ bio: 'Ocrinox''s Orbiter is a system in Elite Dangerous, significant from 3301-0
   facility for Pegasi Pirate War refugees.'
 system: Maia
 station_type: Planetary Port
-bio_de: 'Ocrinox''s Orbiter ist ein System in Elite Dangerous, das vom 16.09.3301 bis zum 22.09.3304 von
-  Bedeutung war. Es steht in Verbindung mit Libertas Cooperative und Munshin Manatee Meat. Zu den bemerkenswerten
-  Ereignissen gehören: eine wöchentliche Zusammenfassung mit Vanya Driscolls Analyse der Präsidentschaftskandidaten
-  der Allianz sowie Lloyd Hardacres Verhaftung nach dem Sturm auf das Unternehmen durch seinen Roboter…;
-  Die Verantwortlichen von Ocrinox''s Orbiter kündigten Pläne zum Bau einer modernsten Umsiedlungsanlage
-  für Flüchtlinge aus dem Pegasi-Piratenkrieg an.'
+bio_de: 'Ocrinox''s Orbiter ist ein Sternenhafen im System Munshin, der im September 3304 zum Mittelpunkt
+  eines ungewöhnlichen landwirtschaftlichen Projekts zum Bau eines Megaschiffs wurde. Die Libertas Cooperative
+  kündigte Pläne an, im Auftrag des Lebensmittellieferanten Munshin Manatee Meat ein Megaschiff zur Zucht
+  von Seekühen zu errichten, wobei die Tiere an Bord des Schiffs gezüchtet, verarbeitet und für den Vertrieb
+  vorbereitet werden sollten.
 
+
+  Progenitor Selena Conley von der Libertas Cooperative erklärte, das Projekt werde „ihr Produkt einer
+  deutlich breiteren Verbraucherschicht zugänglich machen“, und es wurden offene Bestellungen für Bodenverbesserungssysteme,
+  Tierüberwachungsgeräte, Aquaponiksysteme und Marineausrüstung aufgegeben, die an Ocrinox''s Orbiter
+  geliefert werden sollten. Der Sternenhafen diente außerdem als Logistikknotenpunkt für Umsiedlungsmaßnahmen
+  für Flüchtlinge im Pegasi-Sektor, wobei die Libertas Cooperative humanitäre Initiativen in der Region
+  überwachte. Die Verbindung von Ocrinox''s Orbiter mit sowohl dem Seekuh-Megaschiff-Projekt als auch
+  der Flüchtlingshilfe verdeutlichte, wie Grenzsternenhäfen zu Zentren für innovative wirtschaftliche
+  und humanitäre Programme werden konnten.'
 ---
 
 <!-- AUTO-GENERATED -->

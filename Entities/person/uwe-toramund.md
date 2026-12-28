@@ -9,6 +9,21 @@ related_entities:
 - meene
 - phoenix-base
 - alba
+bio_de: 'Stoisch. Präzise. Unerschütterlich angesichts von Ram Tahs vulkanartigen Augenbrauen.
+
+
+  Uwe Toramund ist der leitende Laborassistent an der Phoenix Base auf Meene — eine Position, die bescheiden
+  klingt, bis man versteht, was Ram Tah von seinem Personal verlangt. Toramund führte die Messungen durch,
+  die die Guardian-Frequenzanomalie aufdeckten: acht Standorte, sechs traditionelle Kanäle, die verstummt
+  waren, ein Picohertz-Signal im Gravitationswellenbereich. Er prüfte auf Störungen. Prüfte erneut. Prüfte
+  noch einmal. „Das ist kein Schluss, Ram. Das ist physikalisch. Man kann es messen.“
+
+
+  Dieser Satz veränderte die Richtung der Expedition. Denn wenn das Guardian-Netzwerk sich verschlechterte,
+  lief jedes Schiffsmodul, das auf Guardian-Technologie beruhte — Booster, Waffen, Schilde — auf geliehener
+  Zeit. Toramund feierte die Entdeckung nicht. Er aktualisierte sein Holofac und wartete auf den nächsten
+  Auftrag. Die Guardians hätten seine Ruhe nicht verstanden. Menschen jedenfalls geraten anders in Panik
+  als Maschinen.'
 ---
 
 <!-- AUTO-GENERATED -->

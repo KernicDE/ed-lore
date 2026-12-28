@@ -27,13 +27,19 @@ bio: 'Vega is a system in Elite Dangerous, significant from 3305-04-25 to 3305-0
   is stolen from Fort Dixon in the Vega system by an unknown thief who bypassed all security protocols,...;
   Fort Dixon Security identifies starship technician Gan Romero as the individual who stole a docked Diamondback
   Explorer in the Vega system, though ...'
-bio_de: 'Vega ist ein System in Elite Dangerous, das vom 25.04.3305 bis zum 31.05.3305 von Bedeutung war.
-  Es steht in Verbindung mit Fort Dixon Security und Vox Galactica. Zu den bemerkenswerten Ereignissen
-  gehören: Der Diamondback Explorer von Commander Bjorn Lennox wird von Fort Dixon im System Vega von
-  einem unbekannten Dieb gestohlen, der sämtliche Sicherheitsprotokolle umging ...; Fort Dixon Security
-  identifiziert den Raumschifftechniker Gan Romero als denjenigen, der im System Vega einen angedockten
-  Diamondback Explorer gestohlen hat, wobei allerdings ...'
+bio_de: 'Vega ist ein großes bewohntes System, das zum Mittelpunkt eines der rätselhaftesten kriminellen
+  Rätsel der 3300er wurde. Im April 3305 wurde Commander Bjorn Lennox'' Diamondback Explorer vom Sternenhafen
+  Fort Dixon von einem unbekannten Dieb gestohlen, der sämtliche Sicherheitsprotokolle umging, die Berechtigungsprüfungen
+  außer Kraft setzte und die Station ungehindert verließ. Sicherheitschefin Misaki Sanders gab zu, dass
+  die Behörden der Station „at a loss to explain“ der Diebstahl sei.
 
+
+  Der Fall nahm eine noch seltsamere Wendung, als der Dieb – später als Gan Romero identifiziert – mit
+  den Visionen der früheren Präsidentin Jasmina Halsey und ihren traumgetriebenen Verschwinden in Verbindung
+  gebracht wurde, was Fragen nach möglichem telepathischem Kontakt mit Außerirdischen aufwarf. Vegas Fort-Dixon-Vorfall
+  zeigte, dass selbst die sichersten Sternenhafensysteme von Kräften kompromittiert werden konnten, die
+  jeder konventionellen Erklärung trotzten, und wurde zu einem der faszinierendsten ungelösten Rätsel
+  dieser Ära.'
 ---
 
 

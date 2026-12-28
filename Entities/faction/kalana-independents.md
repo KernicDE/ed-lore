@@ -13,10 +13,21 @@ related_entities:
 - moore-prospect
 bio: A player-driven faction active during the superpower proxy conflict in the Mu Koji system in late
   3302, the Kalana Independents supported the Federal-aligned campaign against Imperial forces.
-bio_de: Die Kalana Independents waren eine von Spielern getriebene Fraktion, die im späten Jahr 3302 während
-  des Supermacht-Stellvertreterkonflikts im Mu-Koji-System aktiv war und die föderationsnahe Kampagne
-  gegen die imperialen Streitkräfte unterstützte.
+bio_de: 'Die Kalana Independents entwickelten sich während des Konflikts um Mu Koji im September 3302
+  zu einem bedeutenden Akteur, als das Imperium und die Föderation gleichzeitig Truppen entsandten, um
+  die Kontrolle über das strategisch wertvolle System zu übernehmen. In Abstimmung mit der Bujold Enterprise
+  und dem Cutter Club unterstützte die Fraktion die von der Föderation ausgerichtete Kampagne, die eine
+  Annexion von Mu Koji durch das Imperium und damit die Unterwerfung der mehr als eine Milliarde Einwohner
+  verhindern wollte.
 
+
+  Obwohl sich das vom Imperium unterstützte Xuangu Crimson Major Network letztendlich durchsetzte, verdeutlichte
+  die Beteiligung der Kalana Independents, wie von Spielern geprägte Fraktionen den Ausgang von Stellvertreterkriegen
+  zwischen Supermächten beeinflussen konnten. Ihre Verbindungen zu Kalana und Moore Prospect deuteten
+  auf ein Netzwerk verbündeter Systeme hin, die sich während territorialer Streitigkeiten gegenseitig
+  unterstützten. Die kurze, aber intensive Aktivitätsperiode der Fraktion veranschaulichte die Volatilität
+  der Grenzpolitik, in der lokale Kräfte durch Entscheidungen in fernen Hauptstädten plötzlich strategische
+  Bedeutung erlangen konnten.'
 ---
 
 

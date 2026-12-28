@@ -9,6 +9,19 @@ related_entities:
 - barnards-loop
 - children-of-the-core
 - formidine-rift
+bio_de: 'Zugangsbeschränkt. Das ist die offizielle Bezeichnung für COL 70 – einen Sektor des Weltraums
+  nahe Orion und Barnards Schleife, den zivile Piloten ohne die Genehmigung einer nicht genannten Macht
+  nicht betreten dürfen.
+
+
+  Die Gründe für die Sperrung bleiben geheim, doch die Spekulationen reichen von Thargoid-Aktivität über
+  alte Guardian-Stätten bis hin zu Infrastruktur, über die die Supermächte lieber nicht sprechen. Während
+  der Distant-Worlds-3-Expedition half die Fimbulthul den Trailblazers, eine Route entlang des schwierigen
+  COL-70-Perimeters auszukundschaften und dabei alles zu kartieren, was sich ohne Überschreiten der Grenze
+  kartieren ließ. Die Region steht für ein wiederkehrendes Motiv in der Elite-Dangerous-Lore: Die Galaxis
+  ist größer, als es die Karten zulassen, und manche Türen bleiben verschlossen, nicht weil niemand den
+  Schlüssel besitzt, sondern weil diejenigen, die ihn haben, sich uneinig sind, ob der Raum dahinter geöffnet
+  werden sollte.'
 ---
 
 <!-- AUTO-GENERATED -->

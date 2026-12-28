@@ -16,13 +16,19 @@ bio: 'Pleiades Sector IR-W d1-55 is a system in Elite Dangerous, significant fro
   to develop new defensive and offensive technologies against the Thargoids.; Aegis confirms it will widen
   its remit to include defence as well as research, following the recent Thargoid attack in the Pleiades
   Sector IR-W d1-...'
-bio_de: 'Pleiades Sector IR-W d1-55 ist ein System in Elite Dangerous, das von 3303-07-15 bis 3304-08-19
-  von Bedeutung war. Im Zusammenhang mit Aegis stehend. Bemerkenswerte Ereignisse sind unter anderem:
-  Aegis wirbt die Ingenieure Liz Ryder und Ishmael Palin an, um neue defensive und offensive Technologien
-  gegen die Thargoiden zu entwickeln.; Aegis bestätigt, dass es nach dem jüngsten Thargoidenangriff im
-  Pleiades Sector IR-W d1-... seinen Aufgabenbereich auf die Verteidigung sowie die Forschung ausweiten
-  wird.'
+bio_de: 'Pleiades Sector IR-W d1-55 ist ein System im Plejadennebel, das zu einer zentralen Stätte in
+  der frühen Reaktion der Menschheit auf die Thargoiden wurde. Im Juli 3303 wurde der Ocellus-Sternenhafen
+  The Oracle in das System verlegt, um dort ein eigenes Forschungszentrum an einer Thargoiden-Strukturstätte
+  zu errichten. Gouverneur Ahmed erklärte, die Einrichtung werde dabei helfen, grundlegende Fragen zu
+  den Absichten und zur Kommunikation der Thargoiden zu beantworten.
 
+
+  Die Bedeutung des Systems stieg im September 3303 dramatisch, als Thargoiden-Streitkräfte Föderations-Schiffe
+  in Pleiades Sector IR-W d1-55 angriffen. Der Vorfall veranlasste Aegis – die Forschungsinitiative der
+  drei Supermächte –, seinen Aufgabenbereich neben der Forschung auch auf die Verteidigung auszuweiten,
+  sein Budget wurde erheblich erhöht und Sanktionen wurden von allen drei Anführern der Supermächte gewährt.
+  Das System markiert damit einen entscheidenden Wendepunkt, an dem wissenschaftliche Neugier im Zusammentreffen
+  der Menschheit mit den Thargoiden einer militarisierten Reaktion wich.'
 ---
 
 

@@ -15,11 +15,19 @@ bio: MacArthur Mining Ltd is a mining corporation whose operations include autom
   such as the DG090 mining robot. In August 3304 one of its units malfunctioned on Homeland in the Beta
   Hydri system, self-activating and carving a path of destruction across a settlement before burrowing
   underground.
-bio_de: 'MacArthur Mining Ltd ist ein Bergbauunternehmen, dessen Tätigkeiten automatisierte Abbausysteme
-  wie den Bergbauroboter DG090 umfassen. Im August 3304 kam es bei einer seiner Einheiten auf Homeland
-  im System Beta Hydri zu einer Fehlfunktion: Sie aktivierte sich selbst, zog eine Schneise der Verwüstung
-  durch eine Siedlung und grub sich anschließend in die Erde ein.'
+bio_de: 'MacArthur Mining Ltd ist ein Bergbauunternehmen, das fortschrittliche automatisierte Roboter
+  für die Förderung aus Asteroiden einsetzt, darunter die Serie DG090, die für die Verarbeitung von Mineralien
+  in gefährlichen Umgebungen konzipiert ist. Im August 3304 versagte eine brandneue DG090-Einheit des
+  Unternehmens, während sie auf einer Siedlung auf Homeland im Beta-Hydri-System auf einen orbitale Frachtshuttle
+  verladen wurde: Sie brach aus ihrem Behälter aus, nutzte Bergbaulaser und Fusionsbohrer, um sich über
+  das Landefeld zu schneiden, und verschwand schließlich, indem sie sich unter die Erde tunnelte.
 
+
+  Der außer Kontrolle geratene Roboter blieb mehrere Tage lang vermisst, bis Sensordrohnen ihn beim Auftauchen
+  im Gebirgszug Blue Peaks entdeckten, wo er gemäß seiner primären Programmierung Mineralerze aufspürte.
+  Kanonenboote der Flotte des Imperiums zerstörten die Einheit aus der Luft teilweise, und eine Untersuchung
+  der Überreste bestätigte, dass menschliches Versagen sie in einen falschen Bereitschaftsmodus versetzt
+  hatte, wodurch ihre Kommunikationsanlage für Störungen durch lokale Signale anfällig war.'
 ---
 
 

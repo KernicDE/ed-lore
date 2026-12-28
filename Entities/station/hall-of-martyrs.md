@@ -15,10 +15,17 @@ bio: A vast ceremonial hall beneath the Imperial Palace on Capitol, constructed 
   honour the Empire's fallen and reserved for the most distinguished burials.
 system: Achenar
 station_type: Planetary Port
-bio_de: Eine gewaltige Zeremonienhalle unter dem Imperial Palace auf Capitol, die vor über 600 Jahren
-  zu Ehren der Gefallenen des Imperiums errichtet wurde und den bedeutendsten Bestattungen vorbehalten
-  ist.
+bio_de: 'Die Halle der Märtyrer ist ein altes Zeremonienkomplex unter dem Kaiserpalast auf Capitol, der
+  vor mehr als 600 Jahren nach dem ersten großen Konflikt des Imperiums mit der Föderation errichtet wurde.
+  Die gewaltige Halle enthält 16.032 Obsidiansäulen und dient als letzte Ruhestätte für die am höchsten
+  geehrten Mitglieder der imperialen Gesellschaft, darunter Kaiser und Helden des Imperiums.
 
+
+  Die Halle wird nur während offizieller Trauerzeiten der Öffentlichkeit zugänglich gemacht, am bemerkenswertesten
+  nach der Ermordung Kaiser Hengist Duvals im Jahr 3301, als seine Leiche im Vorraum zur öffentlichen
+  Ansicht aufgestellt wurde. Der Ort wurde auch während der Nachfolgekrise zu einem Konfliktherd, als
+  Senator Denton Patreus beim Versuch, seiner Ehrerbietung Ausdruck zu verleihen, auf eine feindselige
+  Menschenmenge stieß und das Eingreifen imperialer Marineinfanterie erforderlich wurde.'
 ---
 
 <!-- AUTO-GENERATED -->

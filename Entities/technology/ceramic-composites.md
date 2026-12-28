@@ -9,11 +9,20 @@ bio: 'Ceramic composites is a technology in Elite Dangerous, mentioned from 3307
   Used by Pilots Federation. Key developments: The Kumo Crew syndicate launches a campaign to construct
   up to five new Orbis starports in uninhabited systems near key trading regions.; The Kumo Crew''s starport
   construction campaign concludes successfully.'
-bio_de: 'Ceramic Composites ist eine Technologie in Elite Dangerous, die vom 15.04.3307 bis zum 25.06.3307
-  erwähnt wird. Verwendet von der Pilotenföderation. Wichtige Entwicklungen: Das Syndikat Kumo Crew startet
-  eine Kampagne zum Bau von bis zu fünf neuen Orbis-Sternenhäfen in unbewohnten Systemen nahe wichtiger
-  Handelsregionen. Die Kampagne des Kumo Crew zum Bau von Sternenhäfen wird erfolgreich abgeschlossen.'
+bio_de: 'Keramikverbundwerkstoffe sind hochentwickelte Baumaterialien, die in groß angelegten Projekten
+  der Orbitalinfrastruktur in der gesamten Galaxis verwendet werden. Mitte 3307 erteilte das Syndikat
+  Kumo Crew offene Aufträge über Keramikverbundwerkstoffe im Rahmen einer Kampagne zum Bau von bis zu
+  fünf neuen Orbis-Sternenhäfen in unbewohnten Systemen in der Nähe wichtiger Handelsregionen, was die
+  Bedeutung des Materials für den modernen Bau von Sternenhäfen verdeutlichte.
 
+
+  Die Verbundwerkstoffe bilden zusammen mit Polymeren und anderen Rohmaterialien einen wesentlichen Bestandteil
+  der Tragwerke, die bei den Stationsdesigns Orbis und Coriolis zum Einsatz kommen. Ihre hitzebeständigen
+  und hochfesten Eigenschaften machen sie unverzichtbar für den Widerstand gegen thermische und mechanische
+  Belastungen in orbitalen Lebensräumen. Die erfolgreiche Kampagne des Kumo Crew zum Bau von Sternenhäfen,
+  die im Juni 3307 mit dem Betrieb mehrerer neuer Stationen abgeschlossen wurde, veranschaulichte, wie
+  selbst kriminelle Syndikate industrielle Materialbeschaffung nutzen konnten, um eine dauerhafte Infrastruktur
+  zu errichten.'
 ---
 
 

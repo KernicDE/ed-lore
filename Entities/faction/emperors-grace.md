@@ -16,13 +16,19 @@ bio: 'Emperor''s Grace is a organization active in Elite Dangerous lore from 330
   Varma''s arrest, the Church of Eternal Void declaring war on the Far God cult, Aisling Duval''s wedding
   date announce...; Forensic accountants working for Princess Arissa Lavigny-Duval uncovered that rogue
   members of Silver Allied Network channelled attack funds throug...'
-bio_de: 'Emperor''s Grace ist eine in der Lore von Elite Dangerous vom 26.03.3301 bis 15.07.3304 aktive
-  Organisation. Häufig wird sie mit der Allianz und HR 706 in Verbindung gebracht. Zu den wichtigsten
-  Aktivitäten gehören: Ein wöchentlicher Bericht über Admiral Varmas Verhaftung, die Kriegserklärung der
-  Church of Eternal Void an den Far-God-Kult und die Ankündigung des Hochzeitstermins von Aisling Duval
-  ...; forensische Buchhalter im Dienst von Prinzessin Arissa Lavigny-Duval deckten auf, dass abtrünnige
-  Mitglieder des Silver Allied Network Angriffsgelder durch ... leiteten'
+bio_de: 'Emperor''s Grace ist eine imperialistische Fraktion mit Sitz im HR-706-System, die enge historische
+  Bindungen an Senator Denton Patreus unterhält. Im Jahr 3301 wurde die Führung der Fraktion im Zusammenhang
+  mit einem versuchten Giftanschlag auf Kaiser Hengist Duval im Imperialen Palast angeklagt. Die Ermittler
+  von Prinzessin Arissa Lavigny-Duval verfolgten das Geld für das Attentat über Silver Allied Network
+  und Silver Universal Plc bis in das System und belasteten damit Emperor''s Grace in der Verschwörung.
 
+
+  Die Fraktion leistete Arissas Untersuchung zunächst Widerstand und legte beim Senat einen offiziellen
+  Einspruch ein, wurde jedoch auf Befehl Patreus'' selbst zum Nachgeben gezwungen. Patreus bestritt anschließend,
+  von der Verschwörung gewusst zu haben, weigerte sich jedoch, die Entfernung von Mitgliedern von Emperor''s
+  Grace aus HR 706 zu gestatten. Der Skandal schwächte Patreus'' Machtbasis und verschärfte die imperiale
+  Nachfolgekrise, während Emperor''s Grace weiterhin ein warnendes Beispiel dafür ist, wie regionale Fraktionen
+  in hochrangige Intrigen am Hof verstrickt werden können.'
 ---
 
 

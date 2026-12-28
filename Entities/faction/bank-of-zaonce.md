@@ -16,13 +16,19 @@ bio: 'Bank of Zaonce is a organization active in Elite Dangerous lore from 3301-
   by the Alliance Assembly on charges of treason, murder and corruption, and is detained while attemp...;
   President Gibson Kincaid is accused of receiving billions in undeclared campaign funds from the Bank
   of Zaonce, prompting the Alliance Assembly to ...'
-bio_de: 'Die Bank of Zaonce ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous
-  vom 1. Mai 3301 bis zum 13. Juni 3305 aktiv ist. Sie wird häufig mit Zaonce und der Allianz in Verbindung
-  gebracht. Zu den wichtigsten Aktivitäten gehören: Präsident Gibson Kincaid wird von der Allianzversammlung
-  wegen Hochverrats, Mordes und Korruption aus dem Amt entfernt und wird festgenommen, während er versuch...;
-  Präsident Gibson Kincaid wird beschuldigt, von der Bank of Zaonce Milliarden an nicht deklarierten Wahlkampfgeldern
-  erhalten zu haben, woraufhin die Allianzversammlung ...'
+bio_de: 'Die Bank of Zaonce ist eine der einflussreichsten Finanzinstitutionen der Galaxie mit Hauptsitz
+  im System Zaonce der Allianz. Sie übt erheblichen Einfluss auf den interstellaren Handel aus und dient
+  als zentrale Säule der wirtschaftlichen Infrastruktur der Allianz. Ihre Reichweite geht weit über die
+  Grenzen der Allianz hinaus, mit Investitionen und Finanzdienstleistungen im unabhängigen und im Unternehmensraum.
 
+
+  Im Jahr 3307 geriet die Bank of Zaonce in die Marlinist-Flüchtlingskrise, als bekannt wurde, dass die
+  Bank Finanzdienstleistungen für marlinistische Kolonien bereitgestellt und damit indirekt Gemeinschaften
+  unterstützt hatte, die das Imperium als politisch subversiv betrachtete. Imperiale Senatoren verurteilten
+  das Vorgehen der Bank als stillschweigende Unterstützung von Aufruhr, während Vertreter der Allianz
+  die kommerzielle Neutralität der Institution verteidigten. Der Vorfall verdeutlichte die Spannung zwischen
+  der offenen Wirtschaftspolitik der Allianz und imperialen Empfindlichkeiten in Bezug auf den Marlinismus,
+  wobei die Bank of Zaonce zwischen konkurrierenden politischen Kräften gefangen war.'
 ---
 
 

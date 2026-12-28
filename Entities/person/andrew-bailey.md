@@ -7,9 +7,21 @@ last_seen_date: '3301-05-31'
 mention_count: 3
 bio: Mayor of the Alioth Independents and administrator of Townshend Hub, Andrew Bailey led the security
   campaign that secured 78 Ursae Majoris for the Alliance in May 3301.
-bio_de: Als Bürgermeister der Alioth Independents und Verwalter von Townshend Hub leitete Andrew Bailey
-  die Sicherheitskampagne, die 78 Ursae Majoris im Mai 3301 für die Allianz sicherte.
+bio_de: 'Im Mai 3301 demonstrierte Bürgermeister Andrew Bailey von den Alioth Independents, wie lokale
+  Führung galaktische Ressourcen mobilisieren konnte, als er eine Sicherheitskampagne zur Sicherung von
+  78 Ursae Majoris startete. Unabhängige Piloten folgten seinem Aufruf in großer Zahl und verwandelten
+  eine regionale Stabilitätsoperation in eine Schau der gemeinschaftlichen Organisation der Allianz. Der
+  Erfolg der Kampagne stärkte Baileys Ruf als fähiger Verwalter, der verstand, wie man das Pilotennetz
+  zur territorialen Konsolidierung nutzen konnte.
 
+
+  Baileys öffentliche Äußerungen offenbarten sowohl politischen Weitblick als auch trockenen Humor. Als
+  Spekulationen über prominenten Besuch in seinem Herrschaftsbereich aufkamen, begrüßte er die Aufmerksamkeit,
+  bemerkte jedoch bedauernd, dass ein hoher Würdenträger nicht nach Alioth kommen würde – eine Bemerkung,
+  die auf die komplexen diplomatischen Protokolle hindeutete, die die Bewegung zwischen Supermächten-Gebieten
+  regelten. Als Bürgermeister von Townshend Hub verkörperte Bailey den pragmatischen, nicht ideologischen
+  Regierungsstil, der die lokale Verwaltung der Allianz von den starreren Hierarchien des Imperiums und
+  der Föderation unterschied.'
 ---
 
 

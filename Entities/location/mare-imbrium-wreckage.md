@@ -9,6 +9,20 @@ related_entities:
 - commander-friggs
 - debris-field
 - nexus
+bio_de: 'Der Name erinnert an Mondmeere. Die Wirklichkeit ist düsterer.
+
+
+  Das Mare Imbrium Wreckage ist ein Trümmerfeld, in dem Jacky Hew die uralte Rettungskapsel von Jasmina
+  Halsey barg – ein Fund, den er als „bildlich gesprochen eineinmillionmal so wahrscheinlich wie alles
+  andere“ bezeichnete. Die Wrackteile enthielten nicht nur Hüllenfragmente, sondern Hinweise auf ein Schiff,
+  das durch Kräfte zerstört worden war, deren Merkmale nicht mit konventionellen Waffensignaturen übereinstimmten.
+  Commander Friggs und Doktor Gery stellten eine Verbindung zwischen der Fundstätte und dem Nexus her,
+  was auch immer dieses Wesen oder diese Organisation repräsentiert. Die Wrackteile liegen in einer Region,
+  die die DW3-Expedition bereits als anomal gekennzeichnet hatte: seltsame Messwerte, Ausrüstungsausfälle
+  und das Gefühl, dass sich der Weltraum selbst nicht gemäß seinen Vorgaben verhielt.
+
+
+  Manche Wracks erzählen Geschichten. Dieses stellt Fragen.'
 ---
 
 <!-- AUTO-GENERATED -->

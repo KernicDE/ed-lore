@@ -29,12 +29,18 @@ bio: 'Beta Hydri is a system in Elite Dangerous, significant from 3301-07-19 to 
   first Federation-Achenar war (2323-2325).; Political commentators review the deteriorating Federal-Imperial
   relationship, tracing it from the Beta Hydri battlecruiser construction in March t...'
 reserve: Low
-bio_de: 'Beta Hydri ist ein System in Elite Dangerous, das vom 19.07.3301 bis zum 19.05.3308 bedeutsam
-  war. In Verbindung mit Federal Times und MacArthur Mining Ltd. Zu den bedeutsamen Ereignissen gehören:
-  Der Historiker Sima Kalhana befasst sich mit dem ersten Föderation-Achenar-Krieg (2323–2325).; Politische
-  Kommentatoren analysieren die sich verschlechternden Beziehungen zwischen Föderation und Imperium und
-  verfolgen deren Entwicklung von der Errichtung des Schlachtkreuzers Beta Hydri im März t... zurück'
+bio_de: 'Beta Hydri ist ein Föderationssystem, das im Jahr 3308 zum kommerziellen und politischen Hauptsitz
+  des Unternehmers Zachary Rackham wurde. Rackham Capital Investments besitzt die Mehrheit der Anteile
+  an der Beta Hydri Corporation, der kontrollierenden Fraktion des Systems, wodurch Rackham durch seinen
+  Sitz im Verwaltungsrat direkten Einfluss auf die lokale Verwaltung hat.
 
+
+  Rackhams Investitionen im System umfassen Rackham''s Spire, die Hotelkette Luxe Somptueux (umbenannt
+  in Rackham''s Rooms) und MacArthur Mining Ltd. Sein zunehmendes Eingreifen in die Verwaltungsstruktur
+  von Beta Hydri warf Fragen nach seiner verfassungsrechtlichen Eignung für ein Amt in der Föderation
+  auf, insbesondere als er später für das Präsidentenamt der Föderation kandidierte. Der Planet Homeland
+  innerhalb des Systems gilt als Rackhams Geburtsort, obwohl der Federal-Times-Journalist Bryanna Blanco
+  feststellte, dass seine Staatsbürgerschaftsdokumente nie öffentlich überprüft wurden.'
 ---
 
 <!-- AUTO-GENERATED -->

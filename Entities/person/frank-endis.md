@@ -13,12 +13,20 @@ related_entities:
 - cobra
 - mk-ii-biological-scanner
 - mk-ii-sensor
-bio: Frank Endis is the Chief of Design and Chief Engineer at Faulcon DeLacy. He first
-  appeared in 3307 in connection with Core Dynamics and Vodel, and in 3312 led the design
-  of the Nomad and the Anaconda Mk II.
-bio_de: Frank Endis ist Chefkonstrukteur und Chefingenieur bei Faulcon DeLacy. Er trat
-  erstmals 3307 in Verbindung mit Core Dynamics und Vodel in Erscheinung und leitete
-  3312 die Konstruktion der Nomad sowie der Anaconda Mk II.
+bio: Frank Endis is the Chief of Design and Chief Engineer at Faulcon DeLacy. He first appeared in 3307
+  in connection with Core Dynamics and Vodel, and in 3312 led the design of the Nomad and the Anaconda
+  Mk II.
+bio_de: Frank Endis ist Chief of Design und Chief Engineer bei Faulcon DeLacy. Im Juni 3312 kündigte er
+  die limitierte Veröffentlichung der Nomad an, eines von Schiffen ausgeschleusten Erkundungsschiffs,
+  das unabhängig fliegen kann und mit einem verbesserten biologischen Mk-II-Scanner sowie einem Mk-II-Sensor
+  zum Auffinden biologischer Oberflächensignale ausgestattet ist. Er vertrat Faulcon DeLacy in seiner
+  Partnerschaft mit Vista Genomics und erklärte, dass die Initiative Sanguineous Rim darauf abziele, Daten
+  von den Rändern der Galaxie zu sammeln. Im Juli 3312 berichtete er, dass die Nomad sowie ihre Scanner-
+  und Sensormodule die Probennahme und Forschung der Exobiologie effizienter gemacht hätten als frühere
+  Erkundungsausrüstungen. Im Oktober 3312 stellte er die Anaconda Mk II als „eines unserer besten Großschiffe“
+  vor und kündigte zwei Tage später die vierfachen Feldversuche in HD 232819, AD Leonis, Reorte und HR
+  8061 an, wobei er argumentierte, dass sich die Anaconda, anders als die meisten Neuvorstellungen, die
+  ein oder zwei Fähigkeiten testen, stets als vielseitiges Schiff bewährt habe.
 ---
 
 

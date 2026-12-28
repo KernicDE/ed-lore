@@ -9,13 +9,17 @@ bio: 'Corrigendum is a Commander in Elite Dangerous lore, active from 3301-07-24
   with Kumo Crew, Imperial Navy, Lavigny''s Legion. Notable activities include: Two weeks into Operation
   Davy Jones, Imperial forces continue their siege of the Pegasi sector.; Debate rages in the Pegasi sector
   over Senator Arissa Lavigny-Duval''s invitation for Federation systems to become Imperial citizens.'
-bio_de: 'Corrigendum ist ein Commander im Hintergrund von Elite Dangerous, der vom 24.07.3301 bis zum
-  14.05.3302 aktiv war. Er ist der Kumo Crew, der Kaiserlichen Marine und Lavigny''s Legion angeschlossen.
-  Zu seinen bemerkenswerten Aktivitäten gehören: Zwei Wochen nach Beginn der Operation Davy Jones setzen
-  die kaiserlichen Streitkräfte ihre Belagerung des Pegasi-Sektors fort. Im Pegasi-Sektor tobt eine heftige
-  Debatte über die Einladung der Senatorin Arissa Lavigny-Duval, dass Systeme der Föderation kaiserliche
-  Staatsbürger werden können.'
+bio_de: 'Corrigendum ist das militärische Rufzeichen eines Kommandanten von Lavignys Legion, den imperialen
+  Streitkräften, die Senatorin Arissa Lavigny-Duval die Treue halten. Während der Operation Davy Jones
+  im Juli 3301 diente Corrigendum als Offizier an der Front im imperialen Feldzug gegen die Kumo Crew
+  im Pegasi-Sektor und meldete, dass Archon Delaines Streitkräfte unter heftigen Gefechten in Anedjete,
+  Sopontet und Huichi aus dem imperialen Raum vertrieben worden seien.
 
+
+  Corrigendum lehnte öffentlich jede diplomatische Einigung mit der Kumo Crew ab und erklärte, das Imperium
+  „weigere sich, mit Geiselnehmern zu verhandeln“ – eine kompromisslose Haltung, die Lavigny-Duvals unversöhnliche
+  Position gegen Piraterie und Sklaverei widerspiegelte. Als Kampfführer und Sprecher von Lavignys Legion
+  verkörperte Corrigendum die aggressive Haltung der imperialen Marine während der Feldzüge im Pegasi-Sektor.'
 ---
 
 

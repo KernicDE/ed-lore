@@ -27,10 +27,19 @@ inara_url: https://inara.cz/elite/starsystem/?search=Furuhjelm%20III-674
 bio: An Alliance industrial democracy with nearly forty million inhabitants, Furuhjelm III-674 served
   as a logistics hub for the 160 S.O.A.R. faction's California Nebula colonisation efforts.
 reserve: Major
-bio_de: Furuhjelm III-674 ist eine industrielle Demokratie der Allianz mit fast vierzig Millionen Einwohnern
-  und diente als Logistikknotenpunkt für die Bemühungen der Fraktion 160 S.O.A.R. um die Kolonisierung
-  der California Nebula.
+bio_de: 'Furuhjelm III-674 bildete Ende 3302 einen Eckpfeiler der Expansion der Allianz in die Region
+  des California Nebula. Die Fraktion 160 S.O.A.R., die von dem Sternenhafen Tshang City des Systems aus
+  tätig war, koordinierte eine ehrgeizige Versorgungskampagne, die geologisches Gerät, Schutzanzüge für
+  gefährliche Umgebungen und Pestizide forderte, um neue Siedlungen im Nebel zu unterstützen.
 
+
+  Die Kampagne lockte Tausende unabhängiger Piloten in Langstreckentransportoperationen und verband die
+  industrielle Kapazität der fast vierzig Millionen Einwohner von Furuhjelm III-674 mit der unberührten
+  Grenze jenseits des besiedelten Raums. Als eine Allianzdemokratie mit Institutionen nach dem Vorbild
+  der Erde bot das System einen starken Kontrast zu den Unternehmens- und Lehensmodellen, die einen Großteil
+  des umliegenden Gebiets beherrschten. Seine Rolle bei der Kolonisierung des California Nebula zeigte,
+  dass die Expansion der Allianz auf freiwilligen Logistiknetzwerken beruhte, statt auf der zentral gesteuerten
+  Unternehmensentwicklung, wie sie die Sirius Corporation bevorzugte.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -25,12 +25,18 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Felice Dock ist ein Sternenhafen in Elite Dangerous, der vom 3302-11-03 bis zum 3304-11-15 von
-  Bedeutung war. Er ist mit United Meene Labour assoziiert. Zu den bedeutenden Ereignissen gehören: Der
-  Appell von Engineer Ram Tah um Daten aus den Synuefe-Ruinen endet erfolgreich; Ram Tah, der führende
-  Experte für die Guardians in der Galaxie, hat bekanntgegeben, dass seine Forschungsfinanzierung bald
-  enden wird.'
+bio_de: 'Felice Dock ist ein Sternenhafen im System Meene, der das Forschungszentrum von Ram Tah beherbergte,
+  bis es im Dezember 3302 bei einem Akt der Vandalismus schwer beschädigt wurde. Der Angriff richtete
+  sich gegen Ram Tahs Untersuchung der Guardian-Ruinen in Synuefe XR-H d11-102 und führte dazu, dass zahlreiche
+  Einrichtungen irreparabel beschädigt wurden.
 
+
+  Die örtlichen Sicherheitskräfte taten den Vorfall als „wohl das Werk von Gelegenheitsdieben“ ab und
+  stuften ihn als geringprioritär ein, doch Ram Tah erklärte, der Angriff sei ein gezielter Versuch gewesen,
+  seine Forschung zu untergraben. Er verlegte sein Programm unter strengen Sicherheitsprotokollen nach
+  Phoenix Base und wies darauf hin, dass mehrere Agenturen deutlich gemacht hätten, dass sie die Ruinen
+  für persönliche, politische oder militärische Vorteile nutzen wollten. Die Zerstörung von Felice Dock
+  markierte einen Wendepunkt in der Sicherheit der xenologischen Forschung.'
 ---
 
 <!-- AUTO-GENERATED -->

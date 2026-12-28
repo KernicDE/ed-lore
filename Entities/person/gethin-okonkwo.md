@@ -10,13 +10,19 @@ bio: 'Gethin Okonkwo is a Journalist in Elite Dangerous lore, active from 3304-0
   Gethin Okonkwo has highlighted the rise of radical doomsayer cults in the core systems, driven by fears
   of the Thargoid threat.; Dr Alfred Ulyanov, a leading expert in exotheology, publishes an article on
   a fringe religion that worships Thargoids as divine messengers of an en...'
-bio_de: 'Gethin Okonkwo ist ein Journalist im Universum von Elite Dangerous und war vom 19. Mai 3304 bis
-  zum 22. Dezember 3304 aktiv. Er steht in Verbindung mit dem Far-God-Kult, der Federal Intelligence Agency
-  und der Allianz. Zu den bedeutendsten Aktivitäten zählen: Der unabhängige Reporter Gethin Okonkwo hat
-  auf den Aufstieg radikaler Weltuntergangskulte in den Kernsystemen hingewiesen, der von der Furcht vor
-  der Bedrohung durch die Thargoiden angetrieben wird; Dr. Alfred Ulyanov, ein führender Experte für Exotheologie,
-  veröffentlicht einen Artikel über eine Randreligion, die Thargoiden als göttliche Boten eines … verehrt.'
+bio_de: 'Gethin Okonkwo ist ein Journalist und soziologischer Kommentator, der ausführlich über die gesellschaftlichen
+  Auswirkungen der Thargoid-Konflikte geschrieben hat. Im Jahr 3304 veröffentlichte er einen Bericht,
+  der das Aufkommen von Untergangskulten als Reaktion auf die Rückkehr der Thargoids hervorhob und auf
+  die psychische Fragilität von Bevölkerungen lenkte, denen existenzielle außerirdische Bedrohungen gegenüberstehen.
+  Seine Arbeit wurde von dem Exotheologen Dr. Alfred Ulyanov in einer späteren Studie über den Kult des
+  Fertigen Gottes zitiert – eine Randreligion, die die Thargoids als göttliche Boten verehrt.
 
+
+  Okonkwo hat sich in seiner journalistischen Arbeit auf die Ränder der galaktischen Gesellschaft konzentriert
+  und verfolgt, wie Angst und Unsicherheit neue religiöse und soziale Bewegungen erzeugen. Seine Berichterstattung
+  lieferte eine frühe Warnung vor der Ausbreitung von Bewegungen, die die Thargoids unterstützen, und
+  vor den sozialen Bedingungen, die Bürger anfällig für extremistische Ideologien machen. Dadurch etablierte
+  er sich als respektierte Stimme zu den menschlichen Kosten interspezifischer Konflikte.'
 ---
 
 

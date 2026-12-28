@@ -26,13 +26,19 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Mackenzie Relay ist ein System in Elite Dangerous, das vom 3301-03-06 bis zum 3308-09-29 von
-  Bedeutung war. Es wird dem Imperial Internal Security Service und Stop Slavery Stupid zugeordnet. Zu
-  den bemerkenswerten Ereignissen gehören: Ein Attentatsversuch auf Admiral Denton Patreus an Mackenzie
-  Relay im System Cemiess wurde durch den Imperial Internal Security Service vereitelt.; *Pilotenföderation
-  – ALARM* Safeguard Interstellar benötigt Lieferungen von Medikamenten zur Behandlung der Opfer des jüngsten
-  Terroranschlags der NMLA.'
+bio_de: 'Mackenzie Relay ist ein Sternenhafen im Cemiess-System – dem Heimatsystem von Prinzessin Aisling
+  Duval – und war eines von vier imperialen Sternenhäfen, die im September 3306 bei koordinierten Terroranschlägen
+  der NMLA ins Visier genommen wurden. Die Station erlitt mehrere Explosionen, zu denen sich die Neo-Marlinist
+  Liberation Army bekannte, was einen erheblichen Aufstieg von den bisherigen kleineren Aktivitäten der
+  Gruppe bedeutete.
 
+
+  Die Anschläge auf Mackenzie Relay, Tsiolkovsky Terminal, Garrido Market und Muller Terminal stellten
+  die ersten koordinierten Sternenhafen-Bombardierungen im großen Stil durch die NMLA dar und zeugten
+  sowohl von einer Zunahme der Ressourcen als auch von einem Übergang zu tragbaren, militärtauglichen
+  Sprengstoffen. Der Imperial Internal Security Service identifizierte die Täter als neo-marlinistische
+  politische Extremisten, deren Hass auf die Kaiserliche Familie die Angriffe auf Sternenhäfen unter dem
+  Banner der Duvals motivierte.'
 ---
 
 <!-- AUTO-GENERATED -->

@@ -15,12 +15,22 @@ bio: 'Marlinist is a organization active in Elite Dangerous lore from 3307-01-01
   associated with NMLA, Alliance. Key activities include: Edmund Mahon has launched a political campaign
   to be elected As the Alliance’s leader for a second term.; Leaders from The Alliance, Empire and Federation
   have agreed a series of minor treaties at the diplomatic gathering in The Sirius system.'
-bio_de: 'Marlinist ist eine Organisation, die in der Lore von Elite Dangerous vom 01.01.3307 bis zum 06.03.3309
-  aktiv war. Sie wird häufig mit NMLA und der Allianz in Verbindung gebracht. Zu den wichtigsten Aktivitäten
-  gehören: Edmund Mahon hat eine politische Kampagne gestartet, um für eine zweite Amtszeit als Anführer
-  der Allianz gewählt zu werden. Die Anführer von Allianz, Imperium und Föderation haben auf dem diplomatischen
-  Treffen im Sirius-System eine Reihe kleinerer Abkommen geschlossen.'
+bio_de: 'Marlinismus ist eine von Marlin Duval begründete politische Ideologie. Marlin Duval gründete
+  im 23. Jahrhundert die Republik Achenar, bevor ihr Bruder Henson Duval sie in das Imperium umwandelte.
+  Marlinisten setzen sich für die Ablösung der erblichen imperialen Herrschaft durch einen gewählten Senat
+  und demokratische Repräsentation ein und finden insbesondere in den Randsystemen des Imperiums Unterstützung,
+  in denen die imperiale Autorität am schwächsten ist. Die Ideologie blieb jahrhundertelang ein Minderheitenglauben,
+  bis die Neo-Marlinistische Befreiungsarmee (NMLA) in den 3300er-Jahren eine Terrorkampagne startete,
+  bei der Sternenhäfen bombardiert und imperiale Amtsträger ermordet wurden.
 
+
+  Die Gewalt der NMLA löste eine Massenflucht marlinistischer Flüchtlinge in die Föderation aus und verursachte
+  eine humanitäre Krise, die einen Krieg zwischen Supermächten zu provozieren drohte. Im Jahr 3306 vermittelte
+  Sirius Corporation eine Lösung, indem sie unabhängige marlinistische Kolonien gründete, während das
+  marlinistische Parlament versuchte, sich von den Terroristen zu distanzieren. Der Versuch der Partei
+  für die Reformation des Marlinismus, die NMLA politisch zu vertreten, scheiterte, und die Kolonien haben
+  seither unter politischen Machtkämpfen und ausländischer Einmischung zu kämpfen, um ihre Unabhängigkeit
+  aufrechtzuerhalten.'
 ---
 
 

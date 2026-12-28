@@ -9,6 +9,18 @@ related_entities:
 - nexus
 - mare-imbrium-wreckage
 - debris-field
+bio_de: 'Commander Friggs. Das ist der Name im Log. Nichts weiter.
+
+
+  Ein Pilot, der mit der Expedition Distant Worlds 3 geflogen ist. Der dabei war, als Jasmmina Halseys
+  Rettungskapsel im Trümmerfeld von Mare Imbrium auftauchte. Der Doctor Gery mit dem Nexus verbunden hat,
+  was auch immer das war. Die Aufzeichnungen sind spärlich. Friggs taucht auf, handelt und verschwindet
+  wieder in der Flotte. Keine Rufzeichenhistorie. Keine Staffelzugehörigkeit. Nur ein Commander, der zufällig
+  zur richtigen Zeit am richtigen Ort war – oder am falschen, je nachdem, ob man an Zufälle glaubt, wenn
+  uralte Technologie im Spiel ist.
+
+
+  Manche Piloten sind so. Geister mit Rumpfnummern.'
 ---
 
 <!-- AUTO-GENERATED -->

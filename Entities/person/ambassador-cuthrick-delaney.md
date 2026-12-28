@@ -7,10 +7,18 @@ last_seen_date: '3303-03-16'
 mention_count: 4
 bio: The chief diplomatic representative of Loren's Legion, Ambassador Cuthrick Delaney became a controversial
   figure after Senator Kahina Tijani Loren delegated Prism system responsibilities to him in 3301.
-bio_de: Der Chef-diplomatische Vertreter von Loren's Legion, Botschafter Cuthrick Delaney, wurde nach
-  der Delegation der Verantwortlichkeiten für das Sternensystem Prism durch Senatorin Kahina Tijani Loren
-  im Jahr 3301 zu einer umstrittenen Figur.
+bio_de: 'Cuthrick Delaney war das öffentliche Gesicht von Loren''s Legion und übernahm die externen Beziehungen
+  sowie die Ressourcenappelle für die von Senatorin Kahina Tijani Loren geführte Fraktion. Im Jahr 3301
+  löste Lorens Entscheidung, die Verantwortung für das Prism-System an Delaney zu delegieren, eine schwere
+  politische Gegenreaktion aus, die in ihrer Aberkennung des Senatorenstands gipfelte – eine Strafe, die
+  viele Beobachter für unverhältnismäßig und politisch motiviert hielten.
 
+
+  Trotz des Skandals setzte Delaney seine diplomatische Arbeit fort. Gegen Ende des Jahres 3302 kündigte
+  er an, dass der Appell von Loren''s Legion um Tantal von der galaktischen Gemeinschaft enthusiastisch
+  aufgenommen worden sei, was zeige, dass die Fraktion sowohl ihre operative Kapazität als auch ihre öffentliche
+  Unterstützung behalten habe. Seine Laufbahn veranschaulichte, wie imperiale Politik selbst routinemäßige
+  administrative Delegationen bestrafen konnte, wenn sie zu Waffen in senatorialen Rivalitäten wurden.'
 ---
 
 

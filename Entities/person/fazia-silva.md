@@ -10,13 +10,21 @@ bio: 'Fazia Silva is a President in Elite Dangerous lore, active from 3304-09-13
   homicide investigation with no convictions and Tashmira Silva assuming control of her sis...; President
   Gibson Kincaid is removed from office by the Alliance Assembly on charges of treason, murder and corruption,
   and is detained while attemp...'
-bio_de: 'Fazia Silva ist eine Präsidentin in der Hintergrundgeschichte von Elite Dangerous und war vom
-  13.09.3304 bis zum 13.06.3305 aktiv. Sie ist der Allianz angehörig. Zu den nennenswerten Aktivitäten
-  gehören: Wöchentliche Zusammenfassung über den Abschluss der Ermittlungen im Mordfall Fazia Silva ohne
-  Verurteilungen sowie Tashmira Silvas Übernahme der Kontrolle über das Unternehmen ihrer Schwester …;
-  Präsident Gibson Kincaid wird von der Allianzversammlung wegen Hochverrats, Mordes und Korruption seines
-  Amtes enthoben und wird während eines Fluchtversuchs festgenommen …'
+bio_de: 'Fazia Silva war eine erfolgreiche Unternehmerin aus dem Vamm-System, die 3304 als politische
+  Außenseiterin für das Präsidentenamt der Allianz kandidierte. Mit ihrem unternehmerischen Geschick und
+  ihren vorgeschlagenen Finanzreformen als Wahlkampfthemen gewann sie schnell Unterstützung, die mit der
+  der amtierenden Präsidentin Gibson Kincaid und des erfahrenen Politikers Elijah Beck konkurrieren konnte.
+  Sie übertrug die Kontrolle über ihr Unternehmensimperium an ihre Schwester Tashmira, um sich auf den
+  Wahlkampf konzentrieren zu können.
 
+
+  Am 5. Oktober 3304 wurde Silva im Hume Orbital tot aufgefunden; sie war durch ein ausgeklügeltes Nervengift
+  ums Leben gekommen, das professionelle Auftragsmörder ihr verabreicht hatten. Die Ermittlungen wurden
+  ohne Verurteilungen eingestellt. Im folgenden Jahr gestand Admiral Frederick Yamamoto, dass er ihre
+  Ermordung auf direkten Befehl von Präsident Kincaid organisiert habe, im Rahmen einer umfassenderen
+  Verschwörung zur Festigung der exekutiven Macht. Kincaid wurde anschließend des Amtes enthoben und seines
+  Amtes beraubt, während Tashmira Silva die dauerhafte Kontrolle über das Unternehmensimperium übernahm,
+  das ihre Schwester aufgebaut hatte.'
 ---
 
 

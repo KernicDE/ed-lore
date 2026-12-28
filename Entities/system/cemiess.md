@@ -30,12 +30,18 @@ bio: 'Cemiess is a system in Elite Dangerous, significant from 3301-02-21 to 330
   the Prism system, has been charged in connection with the attempted assassination of Admiral Denton
   Pat...'
 reserve: Low
-bio_de: 'Cemiess ist ein System in Elite Dangerous, das vom 21.02.3301 bis zum 29.09.3308 von Bedeutung
-  war. Zu den bemerkenswerten Ereignissen gehören: Ein Attentatsversuch auf Admiral Denton Patreus am
-  Mackenzie Relay im System Cemiess wurde durch den Imperial Internal Security Service vereitelt.; Lady
-  Kahina Tijani Loren, ehemalige Senatorin des Systems Prism, wurde im Zusammenhang mit dem Attentatsversuch
-  auf Admiral Denton Pat...'
+bio_de: 'Cemiess ist ein wohlhabendes kaiserliches Raffinerie-System mit einer Bevölkerung von zehn Milliarden,
+  das von Lavignys Legion kontrolliert wird und eng mit der Machtbasis der Dynastie Duval verbunden ist.
+  Die politische Bedeutung des Systems reicht weit über seine wirtschaftliche Leistung hinaus – es war
+  der Schauplatz eines vereitelten Attentatsversuchs auf Admiral Denton Patreus bei Mackenzie Relay, für
+  den die ehemalige Senatorin Kahina Tijani Loren angeklagt wurde.
 
+
+  Als hochgesicherter kaiserlicher Stützpunkt verkörpert Cemiess die Konzentration militärischer und politischer
+  Macht in den Kerngebieten des Imperiums. Seine Verbindung sowohl mit Patreus’ Militärkampagnen als auch
+  mit Aisling Duvals Anti-Sklaverei-Wohltätigkeitsorganisation Unchain – die in der Region umfangreich
+  tätig war – veranschaulicht, wie kaiserliche Systeme zu Schlachtfeldern für konkurrierende ideologische
+  Vorstellungen innerhalb der starren sozialen Hierarchie des Imperiums werden.'
 ---
 
 <!-- AUTO-GENERATED -->

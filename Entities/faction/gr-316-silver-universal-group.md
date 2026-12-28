@@ -13,10 +13,20 @@ related_entities:
 - federal-navy
 bio: An Imperial-aligned faction active in early 3302, GR 316 Silver Universal Group was defeated by Federation-aligned
   Neits Jet Life Ltd after a week of intense conflict in the Neits system.
-bio_de: Die dem Imperium nahestehende Fraktion GR 316 Silver Universal Group war Anfang 3302 aktiv und
-  wurde nach einer Woche intensiver Auseinandersetzungen im System Neits von der föderationsnahen Neits
-  Jet Life Ltd besiegt.
+bio_de: 'Im Mai 3302 brach im Neits-System ein offener Krieg aus, als die föderationsnahe Neits Jet Life
+  Ltd mit der imperialen GR 316 Silver Universal Group zusammenstieß. Der Konflikt stellte einen weiteren
+  Stellvertreterkrieg im andauernden Kalten Krieg zwischen den Supermächten dar, der durch lokale Fraktionen
+  ausgetragen wurde, die die Kosten der Gewalt trugen, während entfernte Hauptstädte lediglich moralische
+  Unterstützung und begrenzte materielle Hilfe leisteten.
 
+
+  Nach einer Woche intensiver Gefechte ging Neits Jet Life Ltd siegreich aus dem Kampf hervor und vertrieb
+  GR 316 Silver Universal Group von ihren Positionen im System. Die Niederlage verdeutlichte die Risiken,
+  denen sich imperiale Fraktionen ausgesetzt sahen, wenn sie weit entfernt von den Kerngebieten agierten,
+  in denen Unterstützung durch die imperiale Flotte stets verfügbar blieb. Obwohl die Silver Universal
+  Group Verbindungen zur New Galactic Cooperative of Worlds und zur Watson Settlement unterhielt, zeigte
+  ihr Verlust in Neits, dass eine imperiale Ausrichtung allein keine Garantie für militärischen Erfolg
+  in umkämpften Grenzsystemen war.'
 ---
 
 

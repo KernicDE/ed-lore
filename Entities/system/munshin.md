@@ -30,13 +30,19 @@ bio: 'Munshin is a system in Elite Dangerous, significant from 3301-08-13 to 330
   Weekly summary covering Vanya Driscoll''s analysis of Alliance presidential candidates, Lloyd Hardacre''s
   arrest after his robot exposed corporate fr...'
 reserve: Depleted
-bio_de: 'Munshin ist ein System in Elite Dangerous, das von 3301-08-13 bis 3304-09-22 von Bedeutung war.
-  Es steht in Verbindung mit Libertas Cooperative und Kumo Crew. Zu den bemerkenswerten Ereignissen gehören:
-  eine Wochenzusammenfassung zu Maddox Hurd''s kriminellen Verbindungen, die Anleger zum Ausstieg aus
-  Herculean Machines veranlassten, die Ankündigung des Präsidenten...; eine Wochenzusammenfassung zu Vanya
-  Driscolls Analyse der Präsidentschaftskandidaten der Allianz, Lloyd Hardacres Verhaftung nachdem sein
-  Roboter die Unternehmensfr... aufdeckte'
+bio_de: 'Munshin ist ein System, das Ende 3301 während des Piratenkrieges im Pegasi-Sektor als Zentrum
+  zur Wiederansiedlung von Flüchtlingen diente. Hunderte unabhängige Piloten lieferten lebenswichtige
+  Medikamente an Ocrinox''s Orbiter in Munshin, um die Vertriebenen zu unterstützen, die vor den Überfällen
+  der Kumo Crew flohen. Die Libertas Cooperative, eine Gruppe befreiter imperialer Sklaven und ihrer Nachfahren,
+  leitete die Wiederansiedlungsbemühungen, indem sie die Andockbuchten besetzte und Überstunden arbeitete,
+  um Frachtschiffe zu entladen.
 
+
+  Die Regierung von Munshin lobte das schnelle Handeln und die Hingabe der Libertas Cooperative, während
+  die Genossenschaft die Flüchtlinge aus dem Pegasi-Sektor aufforderte, bei ihr eine Beschäftigung zu
+  suchen. Die Rolle von Munshin in der humanitären Krise verdeutlichte sowohl die Herausforderungen beim
+  Schutz der Zivilbevölkerung während Piratenkriegen als auch die Fähigkeit unabhängiger Gruppen, in Grenzsystemen
+  wirksame Hilfsmaßnahmen zu organisieren.'
 ---
 
 <!-- AUTO-GENERATED -->

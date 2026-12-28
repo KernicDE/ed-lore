@@ -30,13 +30,20 @@ bio: 'Kappa Fornacis is a system in Elite Dangerous, significant from 3301-02-24
   after Onionhead was made illegal in Federal space, the Federation launched a violent campaign against
   Kappa Fornacis farmers led by Geor...'
 reserve: Depleted
-bio_de: 'Kappa Fornacis ist ein System in Elite Dangerous, das vom 24.02.3301 bis zum 20.07.3307 von Bedeutung
-  war. Verbunden mit Kappa Fornacis Farmers Union. Bemerkenswerte Ereignisse sind unter anderem: Der Kongress
-  der Föderation zeigt eine seltene Einigkeit, als sich die Abgeordneten nach Berichten über Thargoid-Angriffe
-  in den Plejaden hinter Präsident Zachary Hudson scharen; sechs Monate, nachdem Onionhead im Raum der
-  Föderation illegal gemacht wurde, startete die Föderation eine brutale Kampagne gegen die Landwirte
-  von Kappa Fornacis, die von Geor... angeführt wurde.'
+bio_de: 'Kappa Fornacis ist ein Föderationssystem, das vor allem als ursprüngliche Heimat des Handels
+  mit dem Betäubungsmittel Onionhead bekannt ist. Die Kappa Fornacis Farmers Union baut die Pflanze seit
+  Generationen an und widersetzt sich den Verbotbestrebungen der Föderation mit einer trotzigen Unabhängigkeitsmentalität.
+  Im Jahr 3301 erklärte der Gewerkschaftsvertreter Georgio Algeria öffentlich „Ihr könnt die Ernte nicht
+  aufhalten“, als der Onionhead-Verkauf um Panem wieder aufgenommen wurde, trotzte der Regierung von Präsidentin
+  Halsey und löste Forderungen nach militärischer Intervention durch Schattenpräsident Hudson aus.
 
+
+  Der Widerstand des Systems gegen die Drogenpolitik der Föderation machte Kappa Fornacis zum Symbol der
+  Grenzen der Supermachtautorität über lokale landwirtschaftliche Volkswirtschaften. Trotz wiederholter
+  Durchsuchungen und Razzien hielt die Farmers Union die Produktion aufrecht, indem sie Zuständigkeitslücken
+  und die logistischen Herausforderungen der Überwachung von Milliarden Kubikkilometern Weltraum ausnutzte.
+  Kappa Fornacis bleibt ein Synonym für den Onionhead-Konflikt – eine der hartnäckigsten Herausforderungen
+  der Strafverfolgung in der Geschichte der Föderation.'
 ---
 
 <!-- AUTO-GENERATED -->

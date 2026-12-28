@@ -13,9 +13,20 @@ related_entities:
 - federal-navy
 bio: An influential family faction active in Liaedin and Volungu in early 3301, the Faveol family became
   embroiled in internal disputes that spilled over into Federal territorial conflicts.
-bio_de: Die einflussreiche Familienfraktion der Faveol, die Anfang 3301 in Liaedin und Volungu aktiv war,
-  wurde in interne Streitigkeiten verwickelt, die sich zu föderalen Gebietskonflikten ausweiteten.
+bio_de: 'Der Einfluss der Faveol-Familie erstreckte sich Anfang 3301 über mehrere Systeme, doch interne
+  Spaltungen drohten die Organisation auseinanderzureißen. Ein Sprecher der Familie räumte ein, dass die
+  Destabilisierung in Liaedin eine bewusste Tat ungezügelter Mitglieder war, die versuchten, sich nach
+  Volungu auszudehnen – ein Eingeständnis, das den Mangel zentralisierter Kontrolle der Fraktion über
+  ihre eigenen ehrgeizigen jungen Mitglieder offenlegte.
 
+
+  Die Patron''s Principles, eine Gruppe junger Mitglieder der Faveol-Familie aus Liaedin, starteten einen
+  Angriff auf Volungu, um Ruhm und Gebietsgewinne zu erlangen. Föderationspiloten schlugen den Einfall
+  erfolgreich zurück und demonstrierten damit sowohl die begrenzte Kontrolle des Imperiums über seine
+  aristokratischen Häuser als auch die Bereitschaft der Föderation, ihre Grenzen selbst gegen opportunistische
+  Überfälle zu verteidigen. Die Erfahrung der Faveol-Familie veranschaulichte, wie dynastische Politik
+  im Imperium ungeplante militärische Konflikte hervorbringen konnte, wenn jüngere Mitglieder persönliche
+  Ambitionen ohne Zustimmung der Älteren verfolgten.'
 ---
 
 

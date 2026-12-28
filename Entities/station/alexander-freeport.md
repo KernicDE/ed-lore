@@ -22,9 +22,19 @@ economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
-bio_de: 'Ein Sternenhafen im Eravate-System: Alexander Freeport gehörte zu den Stationen, die Anfang 3302
-  von der technologischen Seuche betroffen waren.'
+bio_de: 'Alexander Freeport gehörte zu der Gruppe von Stationen, die im ersten Quartal 3302 durch die
+  technologische Seuche lahmgelegt wurden. Gemeinsam mit Ackerman Market, von Bellingshausen Port und
+  Haack Gateway erlebte der Sternenhafen die kaskadenartigen Systemausfälle, die bald als das charakteristische
+  Merkmal der Nähe unbekannter Artefakte erkannt werden sollten. Die Lage der Station im geschäftigen
+  System Eravate machte ihre plötzliche Fehlfunktion besonders störend für neu lizenzierte unabhängige
+  Piloten, die auf sie als sicheren Hafen vertraut hatten.
 
+
+  Obwohl er weniger bekannt war als Ackerman Market — das später zum Schwerpunkt eines kooperativen Meta-Legierungs-Wiederherstellungsprojekts
+  wurde —, teilte Alexander Freeport dasselbe Schicksal aus ausgesetzten Diensten und unsicherer Erholung.
+  Seine Aufnahme in die betroffene Gruppe half Forschern, das geografische Muster der Seuche festzustellen
+  und zu zeigen, dass das Phänomen nicht zufällig auftrat, sondern den Verteilungsrouten von Handelsschiffen
+  folgte, die unbeabsichtigt außerirdische Objekte durch große Knotensysteme transportierten.'
 ---
 
 <!-- AUTO-GENERATED -->

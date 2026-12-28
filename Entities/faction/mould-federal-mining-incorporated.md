@@ -14,11 +14,17 @@ related_entities:
 bio: Mould Federal Mining Incorporated is a Federal mining corporation active in the Bhagui system. In
   September 3304 it financed an emergency supply initiative to support a local Oktoberfest celebration,
   placing orders for animal meat, fish and beer when local suppliers could not meet demand.
-bio_de: Die Mould Federal Mining Incorporated ist eine föderale Bergbaukonzern, die im Bhagui-System aktiv
-  ist. Im September 3304 finanzierte sie eine Notfallversorgungsinitiative zur Unterstützung einer örtlichen
-  Oktoberfest-Feier und erteilte Aufträge für Fleisch, Fisch und Bier, nachdem lokale Lieferanten die
-  Nachfrage nicht decken konnten.
+bio_de: 'Mould Federal Mining Incorporated ist ein föderales Bergbauunternehmen, das im September 3304
+  eingesprungen ist, um ein großes Gemeinschaftsfest im System Bhagui zu finanzieren. Als sich lokale
+  Lieferanten als unfähig erwiesen, der beispiellosen Nachfrage nach dem wiederbelebten Oktoberfest nachzukommen,
+  gab das Unternehmen eine offene Bestellung über Fleisch, Fisch und Bier auf und versprach Piloten Belohnungen,
+  die die Güter nach Leavitt Port lieferten.
 
+
+  Die Kampagne wurde enthusiastisch aufgenommen, wobei Hunderte von Piloten Waren lieferten und Händler
+  im gesamten System schützten. Ein Sprecher des Unternehmens bestätigte, dass die erfolgreiche Versorgungsaktion
+  die Durchführung des Festes ermöglichte und zeigte, wie Unternehmen durch die Unterstützung kultureller
+  Traditionen an der Grenze Wohlwollen fördern konnten.'
 ---
 
 

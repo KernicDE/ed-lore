@@ -10,13 +10,19 @@ bio: 'Frederick Yamamoto is a President in Elite Dangerous lore, active from 330
   is removed from office by the Alliance Assembly on charges of treason, murder and corruption, and is
   detained while attemp...; President Gibson Kincaid assumes direct command of the Zaonce fleet through
   Admiral Frederick Yamamoto, bypassing the ADF command structure in a sh...'
-bio_de: 'Frederick Yamamoto ist ein Präsident in der Hintergrundgeschichte von Elite Dangerous und war
-  vom 21.11.3304 bis zum 21.06.3305 aktiv. Er ist der Allianz und den Allianz-Verteidigungsstreitkräften
-  (ADF) angeschlossen. Zu den nennenswerten Aktivitäten gehören: Präsident Gibson Kincaid wird von der
-  Allianzversammlung aufgrund von Anklagen wegen Hochverrats, Mordes und Korruption des Amtes enthoben
-  und festgenommen, während er versuch...; Präsident Gibson Kincaid übernimmt über Admiral Frederick Yamamoto
-  das direkte Kommando über die Zaonce-Flotte und umgeht dabei die Kommandostruktur der ADF in einem sh...'
+bio_de: 'Admiral Frederick Yamamoto war der Leiter der Allianzflotte in Zaonce, der im Juni 3305 wegen
+  der Ermordung der früheren Präsidentschaftskandidatin der Allianz, Fazia Silva, verhaftet wurde. Eine
+  private Ermittlung von Tashmira Silva, Fazias Schwester und Geschäftsführerin von Silva Holdings Inc,
+  führte dazu, dass die Wallglass Investigations Agency engagiert wurde, um nach Abschluss der offiziellen
+  Untersuchung ohne Ergebnis die Wahrheit aufzudecken.
 
+
+  Der Bericht von Wallglass ergab, dass Yamamoto persönlich die Tötung Fazias während des Präsidentschaftswahlkampfs
+  veranlasst hatte, vermutlich um die politische Bedrohung für seinen Freund Gibson Kincaid zu beseitigen.
+  Alliance Interpol bestätigte den Bericht und nahm Yamamoto bis zum Prozess fest, wobei die Flotte in
+  Zaonce unter die gemeinsame Führung des Council of Admirals gestellt wurde. Yamamotos Verhaftung legte
+  eine tiefgreifende Verschwörung innerhalb des militärisch-politischen Establishments der Allianz offen
+  und führte schließlich zum Amtsenthebungsverfahren gegen Präsident Kincaid.'
 ---
 
 
