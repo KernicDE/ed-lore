@@ -1,0 +1,74 @@
+name: Full Biography DE Translation
+
+# One-shot / resumable backlog translation of rich markdown ## Biography bodies
+# into full German bio_de fields (so German entity pages show full text rather
+# than a short YAML summary). Idempotent: skips entities whose bio_de already
+# reaches 75% of the English body length. Runs without [skip ci] on its push so
+# deploy.yml rebuilds the graph and updates the live website.
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_items:
+        description: Maximum number of full biographies to translate in this run (0 = all)
+        default: '0'
+        required: false
+      batch_size:
+        description: Biographies per LLM batch call (default 3 for long bodies)
+        default: '3'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: full-bio-de
+  cancel-in-progress: false
+
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - run: pip install pyyaml httpx
+
+      - name: Translate full biographies
+        env:
+          KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+          KIMI_MODEL: ${{ vars.KIMI_MODEL || 'k3.2-flash' }}
+          KIMI_REASONING_EFFORT: 'low'
+          KIMI_RPM_LIMIT: '120'
+        run: |
+          python3 scripts/translate_full_bios.py --max-items "${{ inputs.max_items || 0 }}" --batch-size "${{ inputs.batch_size || 3 }}" --workers 8
+
+      - name: Commit and push full bio translations
+        if: ${{ success() }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Entities/ logs/llm_errors.jsonl 2>/dev/null || git add Entities/
+          if git diff --cached --quiet; then
+            echo "No entity changes to commit"
+            exit 0
+          fi
+          git commit -m "translate(de): full ## Biography bodies into bio_de"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            if git pull --rebase -X theirs origin main && git push origin main; then
+              pushed=1
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "ERROR: push failed after 5 attempts" >&2
+            exit 1
+          fi

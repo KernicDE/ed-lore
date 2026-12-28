@@ -40,7 +40,8 @@ bio_de: |
   führten verzweifelte Rettungseinsätze durch. Nach der Zerstörung von Titan
   Cocijo im Dezember 3310 zog sein Trümmerfeld über der Erde Tausende
   Besucher an, und eine Gedenk-Sonde wurde errichtet, um die Opfer des
-  Konflikts zu ehren.system: Sol
+  Konflikts zu ehren.
+system: Sol
 body_type: Earth-like world
 distance_to_arrival: 494
 gravity: 1.0

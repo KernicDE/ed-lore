@@ -19,6 +19,7 @@ import argparse
 import json
 import os
 import pathlib
+import re
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -164,6 +165,38 @@ def update_arc(arc_id, new_phases, client, dry_run):
     print(f"ARC {arc_id}: {count} articles, +{len(clean_phases)} phase(s)")
 
 
+SELF_TALK_RE = re.compile(r"\?\s*(Nein|No)\s*[:.]", re.I)
+WRAPPER_RE = re.compile(r"```|\"bio_de\"\s*:")
+
+
+def check_bio_quality(src_en: str, de_text) -> str | None:
+    """Return None if plausible complete German text, else a reason string."""
+    if not isinstance(de_text, str) or not de_text.strip():
+        return "empty or non-string bio_de"
+    txt = de_text.strip()
+    if len(txt) < 40:
+        return f"too short ({len(txt)} chars)"
+    src = (src_en or "").strip()
+    if src:
+        ratio = len(txt) / max(1, len(src))
+        if ratio < 0.65:
+            return f"length ratio suspiciously low ({ratio:.2f})"
+        if ratio > 2.2:
+            return f"length ratio suspiciously high ({ratio:.2f})"
+    if SELF_TALK_RE.search(txt):
+        return "contains leaked self-correction text"
+    if WRAPPER_RE.search(txt):
+        return "contains JSON or markdown fence wrapper"
+    if re.search(r"\n[a-z_]{2,20}:\s*\S", txt):
+        return "contains embedded YAML field line"
+    if "?" in txt and "?" not in src:
+        return "unexpected question mark not present in source"
+    src_trunc = src.endswith("...") or src.endswith("…")
+    if src and not src_trunc and not txt.endswith((".", "!", "”", "»", "…", '"', "“", ")")):
+        return "missing sentence-final punctuation (possible truncation)"
+    return None
+
+
 def _write_entity_bio_de(path, bio_de):
     head, full = frontmatter(path)
     try:
@@ -199,16 +232,17 @@ def _translate_entity_batch(client, batch):
     results = []
     for i, (path, bio) in enumerate(batch, 1):
         val = fields.get(str(i))
-        if isinstance(val, str) and val.strip():
+        q_err = check_bio_quality(bio, val)
+        if q_err is None:
             try:
                 _write_entity_bio_de(path, val)
                 results.append({"ok": True, "usage": usage if i == 1 else 0, "path": str(path)})
                 continue
-            except Exception:
-                pass
+            except Exception as write_err:
+                q_err = f"write failed: {write_err}"
         results.append({
             "ok": False, "retry": True, "path": str(path), "bio": bio,
-            "reason": "missing, non-string or write-failed bio_de in batch",
+            "reason": q_err or "batch item failed",
             "usage": usage if i == 1 else 0,
         })
     return results
@@ -216,18 +250,29 @@ def _translate_entity_batch(client, batch):
 
 def _translate_entity_single(client, path, bio):
     rel = str(path.relative_to(ROOT))
-    try:
-        fields, usage = call_kimi(client, ENTITY_PROMPT.format(bio=bio))
-        bio_de = fields.get("bio_de")
-        if not isinstance(bio_de, str) or not bio_de.strip():
-            raise ValueError("missing bio_de in LLM response")
-        _write_entity_bio_de(path, bio_de)
-        return [{"ok": True, "usage": usage, "path": str(path)}]
-    except StopIteration:
-        raise
-    except Exception as err:
-        log_error("llm_followup", "entity_failed", str(err), path=rel, exc=err)
-        return [{"ok": False, "usage": 0, "path": str(path), "error": str(err)[:300]}]
+    total_usage = 0
+    last_err = None
+    for _ in range(3):
+        try:
+            extra = ""
+            if last_err is not None:
+                extra = (f"\n\nIMPORTANT: Previous attempt failed quality check ({last_err}). "
+                         "Translate the ENTIRE source text completely into German and return only {\"bio_de\": \"...\"}.")
+            fields, usage = call_kimi(client, ENTITY_PROMPT.format(bio=bio) + extra)
+            total_usage += usage
+            bio_de = fields.get("bio_de")
+            q_err = check_bio_quality(bio, bio_de)
+            if q_err:
+                last_err = ValueError(q_err)
+                continue
+            _write_entity_bio_de(path, bio_de)
+            return [{"ok": True, "usage": total_usage, "path": str(path)}]
+        except StopIteration:
+            raise
+        except Exception as err:
+            last_err = err
+    log_error("llm_followup", "entity_failed", str(last_err), path=rel)
+    return [{"ok": False, "usage": total_usage, "path": str(path), "error": str(last_err)[:300]}]
 
 
 def run_parallel(items, worker_fn, workers):
