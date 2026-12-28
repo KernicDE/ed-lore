@@ -27,8 +27,7 @@ bio_de: 'Crown Prospect ist ein Sternensystem im Universum von Elite Dangerous, 
   zum 18.10.3304 von Bedeutung war. In Verbindung mit Close Encounters Corps. Es wurde ein offener Auftrag
   für Myonen-Bildgebungsgeräte erteilt, deren Lieferung nach Crown Prospect im System Kagutsuchi vorgesehen
   ist. Eine riesige Zahl von Myonen-Bildgebungsgeräten wurde nach Crown Prospect geliefert, wodurch der
-  Bau eines Schiffs zur Erforschung des den Sternenhaufen? Nein: Nebel rund um das System BD-12 1172 ermöglicht
-  wurde.'
+  Bau eines Schiffs zur Erforschung des Nebels rund um das System BD-12 1172 ermöglicht wurde.'
 
 ---
 
