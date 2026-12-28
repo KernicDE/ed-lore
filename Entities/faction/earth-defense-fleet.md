@@ -11,8 +11,11 @@ related_entities:
 - colonia-citizens-network
 - 9th-legion
 - iridium-wing
-bio: 'Earth Defense Fleet is a naval in the Elite Dangerous universe, active from
-  3302-09-23 to 3302-11-05. Frequently linked with MetaDrive Inc., Chi Orionis. '
+bio: 'Earth Defense Fleet is a naval in the Elite Dangerous universe, active from 3302-09-23 to 3302-11-05.
+  Frequently linked with MetaDrive Inc., Chi Orionis. '
+bio_de: Die Earth Defense Fleet ist eine Marineeinheit im Universum von Elite Dangerous, die vom 23.09.3302
+  bis zum 05.11.3302 aktiv war. Sie wird häufig mit MetaDrive Inc., Chi Orionis in Verbindung gebracht.
+
 ---
 
 

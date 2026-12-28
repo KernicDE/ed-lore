@@ -11,12 +11,18 @@ related_entities:
 - joint-security-taskforce
 - nespeleve-system
 - imperial-counter-insurgency-unit
-bio: 'Blue Hand Gang is a criminal active in Elite Dangerous lore from 3302-02-25
-  to 3302-03-24. Frequently associated with Wilkes Orbital, Orulas system. Key activities
-  include: Governor Lawrence announces the successful conclusion of the Ceremonial
-  Heike Tea appeal at Wilkes Orbital.; Authorities at Wilkes Orbital announce that
-  Professor Ishmael Palin and his research team were among those rescued from the
-  Blue Hand Gang in the O...'
+bio: 'Blue Hand Gang is a criminal active in Elite Dangerous lore from 3302-02-25 to 3302-03-24. Frequently
+  associated with Wilkes Orbital, Orulas system. Key activities include: Governor Lawrence announces the
+  successful conclusion of the Ceremonial Heike Tea appeal at Wilkes Orbital.; Authorities at Wilkes Orbital
+  announce that Professor Ishmael Palin and his research team were among those rescued from the Blue Hand
+  Gang in the O...'
+bio_de: 'Blue Hand Gang ist eine kriminelle Organisation im Hintergrund von Elite Dangerous, die zwischen
+  dem 25.02.3302 und dem 24.03.3302 aktiv war. Sie wird häufig mit Wilkes Orbital im Orulas-System in
+  Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: Gouverneur Lawrence kündigt den erfolgreichen
+  Abschluss der Ceremonial Heike Tea-Kampagne im Wilkes Orbital an.; Die Behörden von Wilkes Orbital verkünden,
+  dass Professor Ishmael Palin und sein Forschungsteam zu den Personen gehörten, die aus der Gefangenschaft
+  der Blue Hand Gang in der O...'
+
 ---
 
 

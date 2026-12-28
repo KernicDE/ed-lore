@@ -10,9 +10,11 @@ related_entities:
 - perseus-arm
 - formidine-rift
 - cassiopeia
-bio: 'Earth Expeditionary Fleet is a naval in the Elite Dangerous universe, active
-  from 3302-06-18 to 3302-10-14. Frequently linked with Perseus Arm, Chi Orionis,
-  Formidine Rift. '
+bio: 'Earth Expeditionary Fleet is a naval in the Elite Dangerous universe, active from 3302-06-18 to
+  3302-10-14. Frequently linked with Perseus Arm, Chi Orionis, Formidine Rift. '
+bio_de: Earth Expeditionary Fleet ist ein Marineverband im Universum von Elite Dangerous und war vom 18.06.3302
+  bis zum 14.10.3302 aktiv. Häufig in Verbindung gebracht mit Perseus Arm, Chi Orionis und Formidine Rift.
+
 ---
 
 

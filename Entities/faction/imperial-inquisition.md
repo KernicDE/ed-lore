@@ -11,12 +11,17 @@ related_entities:
 - brestla-a1
 - sol
 - pleiades-resource-enterprise
-bio: 'Imperial Inquisition is a organization active in Elite Dangerous lore from 3301-08-14
-  to 3302-08-18. Frequently associated with i Sola Prospect, Brestla, Sol. Key activities
-  include: High Inquisitor Mavia Kain of the Imperial Inquisition will meet Admiral
-  Varrwen Mako Brennus of Emperor’s Grace at Lindblad Port in Rishair.; The Pleiades
-  Resource Enterprise is preparing to assault the Empire-controlled Pleiades Sector
-  IH-V c2-16 system.'
+bio: 'Imperial Inquisition is a organization active in Elite Dangerous lore from 3301-08-14 to 3302-08-18.
+  Frequently associated with i Sola Prospect, Brestla, Sol. Key activities include: High Inquisitor Mavia
+  Kain of the Imperial Inquisition will meet Admiral Varrwen Mako Brennus of Emperor’s Grace at Lindblad
+  Port in Rishair.; The Pleiades Resource Enterprise is preparing to assault the Empire-controlled Pleiades
+  Sector IH-V c2-16 system.'
+bio_de: 'Imperial Inquisition ist eine Organisation, die in der Lore von Elite Dangerous vom 14.08.3301
+  bis zum 18.08.3302 aktiv ist. Sie wird häufig mit i Sola Prospect, Brestla und Sol in Verbindung gebracht.
+  Zu ihren wichtigsten Aktivitäten gehören: Oberinquisitor Mavia Kain von Imperial Inquisition wird Admiral
+  Varrwen Mako Brennus von Emperor’s Grace im Lindblad Port in Rishair treffen. Pleiades Resource Enterprise
+  bereitet einen Angriff auf das vom Imperium kontrollierte System Pleiades Sector IH-V c2-16 vor.'
+
 ---
 
 

@@ -11,8 +11,11 @@ related_entities:
 - sirius-finance
 - roach-investment-banking
 - worster-insurance
-bio: 'Better Green Developments is a organization in the Elite Dangerous universe,
-  active from 3301-04-10 to 3301-04-10. Frequently linked with Worster Insurance. '
+bio: 'Better Green Developments is a organization in the Elite Dangerous universe, active from 3301-04-10
+  to 3301-04-10. Frequently linked with Worster Insurance. '
+bio_de: Better Green Developments ist eine Organisation im Universum von Elite Dangerous, die vom 3301-04-10
+  bis zum 3301-04-10 aktiv war. Sie steht häufig in Verbindung mit Worster Insurance.
+
 ---
 
 

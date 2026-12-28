@@ -10,8 +10,11 @@ related_entities:
 - tanmark
 - christian-dock
 - nganji
-bio: 'Homeland Scientific Council is a government in the Elite Dangerous universe,
-  active from 3301-09-13 to 3301-10-26. Frequently linked with HIP 102128, Tanmark. '
+bio: 'Homeland Scientific Council is a government in the Elite Dangerous universe, active from 3301-09-13
+  to 3301-10-26. Frequently linked with HIP 102128, Tanmark. '
+bio_de: Homeland Scientific Council ist eine Regierung im Universum von Elite Dangerous, die vom 13.09.3301
+  bis zum 26.10.3301 aktiv war. Häufig in Verbindung mit HIP 102128, Tanmark.
+
 ---
 
 

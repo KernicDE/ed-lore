@@ -7,9 +7,12 @@ last_seen_date: '3301-07-24'
 mention_count: 4
 related_entities:
 - carns
-bio: 'The corporate entity operating Carns'' primary starport, Humason Orbital oversaw
-  a controversial economic restructuring in mid-3301 that involved retraining or selling
-  the station''s imperial slave workforce.'
+bio: The corporate entity operating Carns' primary starport, Humason Orbital oversaw a controversial economic
+  restructuring in mid-3301 that involved retraining or selling the station's imperial slave workforce.
+bio_de: Das Unternehmen, das Carns’ wichtigsten Sternenhafen betrieb, Humason Orbital, überwachte Mitte
+  3301 eine umstrittene wirtschaftliche Umstrukturierung, die die Umschulung oder den Verkauf der käiserlichen
+  Sklavenbelegschaft der Station beinhaltete.
+
 ---
 
 

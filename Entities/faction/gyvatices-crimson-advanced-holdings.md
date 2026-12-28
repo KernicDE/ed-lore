@@ -9,9 +9,13 @@ related_entities:
 - gyvatices
 - walter-dock
 - wonderful-walters-fish-and-coffee-emporium
-bio: 'Gyvatices Crimson Advanced Holdings is a organization in the Elite Dangerous
-  universe, active from 3302-10-20 to 3302-10-27. Frequently linked with Gyvatices,
-  Walter Dock, Wonderful Walter''s Fish and Coffee Emporium. '
+bio: 'Gyvatices Crimson Advanced Holdings is a organization in the Elite Dangerous universe, active from
+  3302-10-20 to 3302-10-27. Frequently linked with Gyvatices, Walter Dock, Wonderful Walter''s Fish and
+  Coffee Emporium. '
+bio_de: Gyvatices Crimson Advanced Holdings ist eine Organisation im Elite-Dangerous-Universum, die vom
+  20.10.3302 bis zum 27.10.3302 aktiv war. Häufig in Verbindung gebracht mit Gyvatices, Walter Dock und
+  Wonderful Walter's Fish and Coffee Emporium.
+
 ---
 
 

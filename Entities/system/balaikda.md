@@ -22,10 +22,14 @@ economy: Terraforming
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/374/name/Balaikda
 inara_url: https://inara.cz/elite/starsystem/?search=Balaikda
-bio: Balaikda is a star system in the Elite Dangerous universe, significant from 3301-02-08
-  to 3301-02-08. Associated with Chelomy Vision Fight Club. The Chelomy Vision fight
-  club in Balaikda hosts unsanctioned aerial brawls where pilots engage in unsafe
-  combat above the station.
+bio: Balaikda is a star system in the Elite Dangerous universe, significant from 3301-02-08 to 3301-02-08.
+  Associated with Chelomy Vision Fight Club. The Chelomy Vision fight club in Balaikda hosts unsanctioned
+  aerial brawls where pilots engage in unsafe combat above the station.
+bio_de: Balaikda ist ein Sternensystem im Universum von Elite Dangerous, das vom 3301-02-08 bis zum 3301-02-08
+  von Bedeutung war. Es wird mit Chelomy Vision Fight Club in Verbindung gebracht. Der Chelomy Vision
+  Fight Club in Balaikda richtet nicht genehmigte Luftkämpfe aus, bei denen Piloten über der Station einen
+  unsicheren Kampf austragen.
+
 ---
 
 

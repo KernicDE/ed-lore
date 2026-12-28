@@ -11,8 +11,11 @@ related_entities:
 - emperors-grace
 - alliance
 - inra
-bio: 'An Imperial faction active in the Didiomanja system, Didiomanja Emperor''s Grace
-  established the Tiverion Academy flight school for naval cadets in July 3304.'
+bio: An Imperial faction active in the Didiomanja system, Didiomanja Emperor's Grace established the Tiverion
+  Academy flight school for naval cadets in July 3304.
+bio_de: Didiomanja Emperor's Grace ist eine im System Didiomanja aktive imperiale Fraktion und gründete
+  im Juli 3304 die Fliegerschule Tiverion Academy für Marinekadetten.
+
 ---
 
 

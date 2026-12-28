@@ -11,11 +11,10 @@ related_entities:
 - alliance-salvage-guild
 - azimuth-biochemicals
 - pharmasapien
-bio: Chukchan 5 b is a star system in the Elite Dangerous universe, significant from
-  3307-04-08 to 3307-04-19. Associated with Pilots Federation, Pharmasapien. A dormant
-  communications beacon aboard the 200-year-old ghost ship Adamastor in the Chukchan
-  system suddenly activates, receiving and rebroadcasting an encrypted interstellar
-  signal.
+bio: Chukchan 5 b is a star system in the Elite Dangerous universe, significant from 3307-04-08 to 3307-04-19.
+  Associated with Pilots Federation, Pharmasapien. A dormant communications beacon aboard the 200-year-old
+  ghost ship Adamastor in the Chukchan system suddenly activates, receiving and rebroadcasting an encrypted
+  interstellar signal.
 system: Chukchan
 body_type: Icy body
 distance_to_arrival: 2172
@@ -40,6 +39,11 @@ rings:
   mass: 35998000000
   innerRadius: 22452
   outerRadius: 44806
+bio_de: Chukchan 5 b ist ein Sternsystem im Universum von Elite Dangerous, das vom 08.04.3307 bis zum
+  19.04.3307 von Bedeutung war. Es steht in Verbindung mit der Pilotenföderation und Pharmasapien. Ein
+  ruhender Kommunikationsbake an Bord des 200 Jahre alten Geisterschiffs Adamastor im System Chukchan
+  aktiviert sich plötzlich, empfängt ein verschlüsseltes interstellares Signal und sendet es erneut aus.
+
 ---
 
 

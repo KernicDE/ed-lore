@@ -11,10 +11,15 @@ related_entities:
 - bauschinger-city
 - federation
 - merope
-bio: Bava Blue Travel Systems is a organization in the Elite Dangerous universe, active
-  from 3302-07-14 to 3302-07-21. Frequently linked with Bauschinger City, Bava, Empire.
-  The Empire has launched a campaign to find additional barnacles by asking pilots
-  to deliver exploration data to Bauschinger City in the Bava system.
+bio: Bava Blue Travel Systems is a organization in the Elite Dangerous universe, active from 3302-07-14
+  to 3302-07-21. Frequently linked with Bauschinger City, Bava, Empire. The Empire has launched a campaign
+  to find additional barnacles by asking pilots to deliver exploration data to Bauschinger City in the
+  Bava system.
+bio_de: Bava Blue Travel Systems ist eine Organisation im Elite-Dangerous-Universum, die vom 14.07.3302
+  bis zum 21.07.3302 aktiv war. Häufig in Verbindung gebracht mit Bauschinger City, Bava und dem Imperium.
+  Das Imperium hat eine Kampagne gestartet, um weitere Barnacles zu finden, und bittet Piloten, Erkundungsdaten
+  nach Bauschinger City im System Bava zu liefern.
+
 ---
 
 

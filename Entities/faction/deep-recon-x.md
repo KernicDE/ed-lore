@@ -8,8 +8,11 @@ mention_count: 1
 related_entities:
 - universal-cartographics
 - eol-prou
-bio: 'Deep Recon X is a organization in the Elite Dangerous universe, active from
-  3302-12-09 to 3302-12-09. Frequently linked with Eol Prou, Universal Cartographics. '
+bio: 'Deep Recon X is a organization in the Elite Dangerous universe, active from 3302-12-09 to 3302-12-09.
+  Frequently linked with Eol Prou, Universal Cartographics. '
+bio_de: Deep Recon X ist eine Organisation im Universum von Elite Dangerous, die vom 09.12.3302 bis zum
+  09.12.3302 aktiv war. Sie wird häufig in Verbindung mit Eol Prou und Universal Cartographics gebracht.
+
 ---
 
 

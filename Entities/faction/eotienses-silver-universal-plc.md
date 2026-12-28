@@ -11,9 +11,12 @@ related_entities:
 - conservatives-of-bv-phoenicis
 - eotienses
 - kui-hsien
-bio: 'Eotienses Silver Universal PLC is a organization in the Elite Dangerous universe,
-  active from 3301-04-20 to 3301-04-20. Frequently linked with Friends of Kui Hsien,
-  Conservatives of BV Phoenicis, Kui Hsien. '
+bio: 'Eotienses Silver Universal PLC is a organization in the Elite Dangerous universe, active from 3301-04-20
+  to 3301-04-20. Frequently linked with Friends of Kui Hsien, Conservatives of BV Phoenicis, Kui Hsien. '
+bio_de: Eotienses Silver Universal PLC ist eine Organisation im Universum von Elite Dangerous, die vom
+  3301-04-20 bis zum 3301-04-20 aktiv war. Sie wird häufig in Verbindung mit Friends of Kui Hsien, Conservatives
+  of BV Phoenicis und Kui Hsien gebracht.
+
 ---
 
 

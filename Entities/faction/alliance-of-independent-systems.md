@@ -11,9 +11,12 @@ related_entities:
 - djaujas
 - khona
 - dohkwithi
-bio: 'The governing body of the Alliance in early 3301, the Alliance of Independent Systems
-  under Prime Minister Edmund Mahon maintained strict neutrality during the Lugh secession
-  crisis.'
+bio: The governing body of the Alliance in early 3301, the Alliance of Independent Systems under Prime
+  Minister Edmund Mahon maintained strict neutrality during the Lugh secession crisis.
+bio_de: Die Regierungskörperschaft der Allianz zu Beginn des Jahres 3301, die Alliance of Independent
+  Systems unter Premierminister Edmund Mahon, wahrte während der Sezessionskrise in Lugh eine strenge
+  Neutralität.
+
 ---
 
 

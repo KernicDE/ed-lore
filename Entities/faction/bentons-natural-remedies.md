@@ -11,9 +11,11 @@ related_entities:
 - sirius-finance
 - better-green-developments
 - roach-investment-banking
-bio: 'Benton''s Natural Remedies is a organization in the Elite Dangerous universe,
-  active from 3301-04-10 to 3301-04-10. Frequently linked with Worster Insurance,
-  Better Green Developments. '
+bio: 'Benton''s Natural Remedies is a organization in the Elite Dangerous universe, active from 3301-04-10
+  to 3301-04-10. Frequently linked with Worster Insurance, Better Green Developments. '
+bio_de: Benton's Natural Remedies ist eine Organisation im Universum von Elite Dangerous, die vom 3301-04-10
+  bis zum 3301-04-10 aktiv war. Häufig in Verbindung mit Worster Insurance und Better Green Developments.
+
 ---
 
 

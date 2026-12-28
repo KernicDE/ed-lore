@@ -11,8 +11,12 @@ related_entities:
 - adles-armada
 - hel
 - alliance
-bio: 'A player-driven faction active during the Lave conflict of 3301, Cosmic State
-  allied with Adle''s Armada in Operation Tomahawk to combat the CODE pirate collective.'
+bio: A player-driven faction active during the Lave conflict of 3301, Cosmic State allied with Adle's
+  Armada in Operation Tomahawk to combat the CODE pirate collective.
+bio_de: Cosmic State war eine von Spielern getriebene Fraktion, die während des Lave-Konflikts von 3301
+  aktiv war. Sie verbündete sich mit Adle's Armada in der Operation Tomahawk, um das Piratenkollektiv
+  CODE zu bekämpfen.
+
 ---
 
 

@@ -11,8 +11,11 @@ related_entities:
 - core-dynamics
 - metadrive-inc
 - chi-orionis
-bio: 'Gutamaya is a organization in the Elite Dangerous universe, active from 3302-08-12
-  to 3302-08-12. Frequently linked with Galactic Finance Times, Core Dynamics, Sirius. '
+bio: 'Gutamaya is a organization in the Elite Dangerous universe, active from 3302-08-12 to 3302-08-12.
+  Frequently linked with Galactic Finance Times, Core Dynamics, Sirius. '
+bio_de: Gutamaya ist eine Organisation im Universum von Elite Dangerous, die vom 12.08.3302 bis zum 12.08.3302
+  aktiv war. Sie wird häufig in Verbindung mit Galactic Finance Times, Core Dynamics und Sirius gebracht.
+
 ---
 
 

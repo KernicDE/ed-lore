@@ -9,12 +9,17 @@ related_entities:
 - federal-navy
 - stevenson-base
 - beta-hydri-system
-bio: Beta Hydri Corporation is a corporate in the Elite Dangerous universe, active
-  from 3302-03-10 to 3302-03-17. Frequently linked with Federal Navy, Beta Hydri system,
-  Stevenson Base. President Zachary Hudson announces the creation of the People's
-  Navy, a new arm of the Federal Navy supported by local corporations. The Beta Hydri
-  Corporation announces the completion of the new Farragut Battle Cruiser for the
-  Federal Navy.
+bio: Beta Hydri Corporation is a corporate in the Elite Dangerous universe, active from 3302-03-10 to
+  3302-03-17. Frequently linked with Federal Navy, Beta Hydri system, Stevenson Base. President Zachary
+  Hudson announces the creation of the People's Navy, a new arm of the Federal Navy supported by local
+  corporations. The Beta Hydri Corporation announces the completion of the new Farragut Battle Cruiser
+  for the Federal Navy.
+bio_de: Beta Hydri Corporation ist ein Unternehmen im Elite-Dangerous-Universum, das vom 10.03.3302 bis
+  zum 17.03.3302 aktiv war. Häufig in Verbindung gebracht mit Federal Navy, dem System Beta Hydri und
+  Stevenson Base. Präsident Zachary Hudson kündigt die Gründung der People’s Navy an, eines neuen Zweigs
+  der Federal Navy, der von lokalen Unternehmen unterstützt wird. Die Beta Hydri Corporation kündigt den
+  Abschluss des neuen Farragut-Schlachtkreuzers für die Federal Navy an.
+
 ---
 
 

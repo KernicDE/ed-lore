@@ -11,9 +11,11 @@ related_entities:
 - hr-7327
 - alliance
 - federal-navy
-bio: 'A mercenary faction active in early 3301, the Dukes of Mikunn fought as guerrilla
-  forces during the Lugh crisis and later mobilised to assist systems affected by the
-  Cerberus Plague.'
+bio: A mercenary faction active in early 3301, the Dukes of Mikunn fought as guerrilla forces during the
+  Lugh crisis and later mobilised to assist systems affected by the Cerberus Plague.
+bio_de: Eine Anfang 3301 aktive Söldnerfraktion, kämpften die Dukes of Mikunn während der Lugh-Krise als
+  Guerillakräfte und mobilisierten später, um von der Cerberus-Plage betroffene Systeme zu unterstützen.
+
 ---
 
 

@@ -12,10 +12,14 @@ related_entities:
 - lugh
 - balandin-gateway
 - knight-dock
-bio: Lugh 6 is a star system in the Elite Dangerous universe, significant from 3301-03-20
-  to 3301-03-20. Associated with Federal Marines, Crimson State Group. Federal forces
-  continue to dominate Lugh, shredding Crimson State Group air defences. Hundreds
-  of refugee ships are fleeing Lugh 6 to escape the fighting.
+bio: Lugh 6 is a star system in the Elite Dangerous universe, significant from 3301-03-20 to 3301-03-20.
+  Associated with Federal Marines, Crimson State Group. Federal forces continue to dominate Lugh, shredding
+  Crimson State Group air defences. Hundreds of refugee ships are fleeing Lugh 6 to escape the fighting.
+bio_de: Lugh 6 ist ein Sternsystem im Universum von Elite Dangerous, das im Zeitraum vom 3301-03-20 bis
+  zum 3301-03-20 von Bedeutung ist. Es steht in Verbindung mit den Federal Marines und der Crimson State
+  Group. Die Bundesstreitkräfte beherrschen weiterhin Lugh und zerschlagen die Luftabwehr der Crimson
+  State Group. Hunderte von Flüchtlingsschiffen verlassen Lugh 6, um dem Kampfgeschehen zu entkommen.
+
 ---
 
 <!-- AUTO-GENERATED -->

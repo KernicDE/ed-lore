@@ -11,11 +11,16 @@ related_entities:
 - ugain
 - winters-wolves
 - smoot-station
-bio: Aisling's 13th Legion is a organization in the Elite Dangerous universe, active
-  from 3301-07-06 to 3301-08-03. Frequently linked with Chona, Ugain. Aisling Duval's
-  supporters formed the Thirteenth Legion under Commander Andariel to combat interdiction
-  and harassment of humanitarian supply runs. The Thirteenth Legion established its
-  base on Chona.
+bio: Aisling's 13th Legion is a organization in the Elite Dangerous universe, active from 3301-07-06 to
+  3301-08-03. Frequently linked with Chona, Ugain. Aisling Duval's supporters formed the Thirteenth Legion
+  under Commander Andariel to combat interdiction and harassment of humanitarian supply runs. The Thirteenth
+  Legion established its base on Chona.
+bio_de: Aislings 13. Legion ist eine Organisation im Universum von Elite Dangerous, die vom 06.07.3301
+  bis zum 03.08.3301 aktiv war. Sie wird häufig mit Chona und Ugain in Verbindung gebracht. Anhänger von
+  Aisling Duval bildeten die Dreizehnte Legion unter Commander Andariel, um Interdiktionen und Belästigungen
+  humanitärer Versorgungsflüge entgegenzuwirken. Die Dreizehnte Legion errichtete ihren Stützpunkt auf
+  Chona.
+
 ---
 
 

@@ -11,9 +11,12 @@ related_entities:
 - social-falisci-partnership
 - social-falisci-partnership-party
 - ngaiawang
-bio: 'A pirate collective active in the Falisci system in early 3301, the Falisci Purple
-  Gang was rapidly crushed by Imperial forces after the Citizens of Tradition declared
-  war on them.'
+bio: A pirate collective active in the Falisci system in early 3301, the Falisci Purple Gang was rapidly
+  crushed by Imperial forces after the Citizens of Tradition declared war on them.
+bio_de: Das Falisci Purple Gang war ein Piratenkollektiv, das Anfang 3301 im System Falisci aktiv war.
+  Nachdem die Citizens of Tradition ihnen den Krieg erklärt hatten, wurde es rasch von kaiserlichen Streitkräften
+  zerschlagen.
+
 ---
 
 

@@ -11,12 +11,18 @@ related_entities:
 - obsidian-orbital
 - federation
 - maia-a-3-a
-bio: 'Ant Hill Mob is a organization active in Elite Dangerous lore from 3302-10-27
-  to 3302-11-17. Frequently associated with Pleiades Resource Enterprise, Maia, Obsidian
-  Orbital. Key activities include: The Ant Hill Mob, Maia''s controlling faction,
-  launched an offensive against the Pleiades Resource Enterprise after the Federation
-  stationed a Farra...; The Pleiades Resource Enterprise has successfully overcome
+bio: 'Ant Hill Mob is a organization active in Elite Dangerous lore from 3302-10-27 to 3302-11-17. Frequently
+  associated with Pleiades Resource Enterprise, Maia, Obsidian Orbital. Key activities include: The Ant
+  Hill Mob, Maia''s controlling faction, launched an offensive against the Pleiades Resource Enterprise
+  after the Federation stationed a Farra...; The Pleiades Resource Enterprise has successfully overcome
   resistance from the Ant Hill Mob to gain a foothold in the Maia system.'
+bio_de: 'Ant Hill Mob ist eine Organisation, die in der Lore von Elite Dangerous vom 27.10.3302 bis zum
+  17.11.3302 aktiv ist. Sie wird häufig mit Pleiades Resource Enterprise, Maia und Obsidian Orbital in
+  Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: The Ant Hill Mob, die kontrollierende
+  Fraktion von Maia, startete einen Angriff gegen Pleiades Resource Enterprise, nachdem die Föderation
+  ein Farra... stationiert hatte; Die Pleiades Resource Enterprise hat den Widerstand der Ant Hill Mob
+  erfolgreich überwunden und sich im Maia-System einen Stützpunkt gesichert.'
+
 ---
 
 

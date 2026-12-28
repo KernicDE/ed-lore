@@ -8,8 +8,11 @@ mention_count: 3
 related_entities:
 - irusan
 - bella-port
-bio: 'A criminal faction with unorthodox ambitions, the Candy Crew Guild combined illegal
-  activities with legitimate racing and scientific endeavours between 3302 and 3303.'
+bio: A criminal faction with unorthodox ambitions, the Candy Crew Guild combined illegal activities with
+  legitimate racing and scientific endeavours between 3302 and 3303.
+bio_de: Eine kriminelle Fraktion mit unkonventionellen Ambitionen verband die Candy Crew Guild zwischen
+  3302 und 3303 illegale Aktivitäten mit legitimen Wettrennen und wissenschaftlichen Bestrebungen.
+
 ---
 
 

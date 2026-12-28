@@ -11,9 +11,11 @@ related_entities:
 - patrons-principles
 - blossom-family
 - federal-navy
-bio: 'An influential family faction active in Liaedin and Volungu in early 3301, the
-  Faveol family became embroiled in internal disputes that spilled over into Federal
-  territorial conflicts.'
+bio: An influential family faction active in Liaedin and Volungu in early 3301, the Faveol family became
+  embroiled in internal disputes that spilled over into Federal territorial conflicts.
+bio_de: Die einflussreiche Familienfraktion der Faveol, die Anfang 3301 in Liaedin und Volungu aktiv war,
+  wurde in interne Streitigkeiten verwickelt, die sich zu föderalen Gebietskonflikten ausweiteten.
+
 ---
 
 

@@ -11,8 +11,11 @@ related_entities:
 - lorens-legion
 - communism-interstellar
 - black-birds-squadron
-bio: 'EXO is a organization in the Elite Dangerous universe, active from 3302-01-12
-  to 3302-01-12. Frequently linked with Adle''s Armada, Guardians of Harmony, Utopia. '
+bio: 'EXO is a organization in the Elite Dangerous universe, active from 3302-01-12 to 3302-01-12. Frequently
+  linked with Adle''s Armada, Guardians of Harmony, Utopia. '
+bio_de: EXO ist eine Organisation im Universum von Elite Dangerous, die von 3302-01-12 bis 3302-01-12
+  aktiv war. Sie wird häufig mit Adle's Armada, Guardians of Harmony und Utopia in Verbindung gebracht.
+
 ---
 
 

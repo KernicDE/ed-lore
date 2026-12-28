@@ -13,8 +13,8 @@ related_entities:
 - sol
 - mars
 - olympus-village
-bio: A Federal system with close ties to Core Dynamics and the Sol region, Biggs Colony
-  was the site of Professor Alba Tesreau's 3308 media forum proposing Aegis reform.
+bio: A Federal system with close ties to Core Dynamics and the Sol region, Biggs Colony was the site of
+  Professor Alba Tesreau's 3308 media forum proposing Aegis reform.
 distance_to_arrival: 2106
 gravity: 1.1155
 surface_temperature: 316
@@ -26,6 +26,10 @@ semi_major_axis: 4.22
 rotational_period: 1.2152
 radius: 6275.79
 earth_masses: 1.08
+bio_de: Als föderales System mit engen Bindungen zu Core Dynamics und der Sol-Region war die Biggs Colony
+  Schauplatz des Medienforums von Professor Alba Tesreau im Jahr 3308, auf dem sie eine Reform der Aegis
+  vorschlug.
+
 ---
 
 

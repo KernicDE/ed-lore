@@ -11,8 +11,11 @@ related_entities:
 - camorra-of-krisha
 - krisha
 - lu-hub
-bio: 'A pirate crew operating in the Pegasi sector, the Hand Gang of Gandii fought
-  for survival and acceptance into Archon Delaine''s Kumo Crew empire.'
+bio: A pirate crew operating in the Pegasi sector, the Hand Gang of Gandii fought for survival and acceptance
+  into Archon Delaine's Kumo Crew empire.
+bio_de: Die im Pegasi-Sektor tätige Piratenbande Hand Gang of Gandii kämpfte um ihr Überleben und um ihre
+  Aufnahme in Archon Delaines Reich der Kumo Crew.
+
 ---
 
 

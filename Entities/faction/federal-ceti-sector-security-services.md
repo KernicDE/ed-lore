@@ -11,9 +11,12 @@ related_entities:
 - panem
 - kappa-fornacis
 - bd-18-394
-bio: 'Federal Ceti Sector Security Services is a organization in the Elite Dangerous
-  universe, active from 3301-05-24 to 3301-05-24. Frequently linked with Panem, BD-18
-  394, Artyukhin Ring. '
+bio: 'Federal Ceti Sector Security Services is a organization in the Elite Dangerous universe, active
+  from 3301-05-24 to 3301-05-24. Frequently linked with Panem, BD-18 394, Artyukhin Ring. '
+bio_de: Federal Ceti Sector Security Services ist eine Organisation im Universum von Elite Dangerous,
+  die vom 24.05.3301 bis zum 24.05.3301 aktiv war. Häufig in Verbindung gebracht mit Panem, BD-18 394
+  und Artyukhin Ring.
+
 ---
 
 

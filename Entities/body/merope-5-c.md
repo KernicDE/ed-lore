@@ -10,12 +10,11 @@ related_entities:
 - merope
 - federal-navy
 - witch-head-nebula
-bio: Merope 5 C is a star system in the Elite Dangerous universe, significant from
-  3302-06-27 to 3302-08-20. Associated with Canonn Interstellar Research Group, Federal
-  Navy. The Canonn Interstellar Research Group decrypted a tight-beam transmission
-  from an Unknown Probe directed at Merope 5c. The transmission contained octal data
-  describing planetary characteristics, and researchers are now investigating what
-  received the signal on Merope 5c.
+bio: Merope 5 C is a star system in the Elite Dangerous universe, significant from 3302-06-27 to 3302-08-20.
+  Associated with Canonn Interstellar Research Group, Federal Navy. The Canonn Interstellar Research Group
+  decrypted a tight-beam transmission from an Unknown Probe directed at Merope 5c. The transmission contained
+  octal data describing planetary characteristics, and researchers are now investigating what received
+  the signal on Merope 5c.
 system: Merope
 body_type: Rocky body
 distance_to_arrival: 5092
@@ -41,6 +40,12 @@ materials:
   Yttrium: 1.24
   Tungsten: 1.14
   Mercury: 0.9
+bio_de: Merope 5 C ist ein Sternensystem im Universum von Elite Dangerous und war vom 27.06.3302 bis zum
+  20.08.3302 von Bedeutung. Es ist mit der Canonn Interstellar Research Group und der Federal Navy verbunden.
+  Die Canonn Interstellar Research Group entschlüsselte eine Gerichtetstransmission einer Unknown Probe,
+  die an Merope 5c gerichtet war. Die Transmission enthielt oktale Daten, die planetare Eigenschaften
+  beschrieben. Die Forscher untersuchen nun, was das Signal auf Merope 5c empfangen hat.
+
 ---
 
 

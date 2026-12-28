@@ -11,11 +11,18 @@ related_entities:
 - lugh-for-equality
 - hartsfield-market
 - alioth
-bio: 'Crimson State Group is a organization active in Elite Dangerous lore from 3301-02-22
-  to 3301-03-26. Frequently associated with Lugh, Federal Navy, Lugh for Equality.
-  Key activities include: President Halsey ordered Federal pilots to attack and destroy
-  an unarmed refugee convoy fleeing Lugh 6, killing an estimated 9,322 innocent Federal...;
-  President Halsey officially declared war on the Crimson State Group in Lugh.'
+bio: 'Crimson State Group is a organization active in Elite Dangerous lore from 3301-02-22 to 3301-03-26.
+  Frequently associated with Lugh, Federal Navy, Lugh for Equality. Key activities include: President
+  Halsey ordered Federal pilots to attack and destroy an unarmed refugee convoy fleeing Lugh 6, killing
+  an estimated 9,322 innocent Federal...; President Halsey officially declared war on the Crimson State
+  Group in Lugh.'
+bio_de: 'Crimson State Group ist eine Organisation, die in der Handlung von Elite Dangerous vom 22.02.3301
+  bis zum 26.03.3301 aktiv war. Sie wird häufig mit Lugh, Federal Navy und Lugh for Equality in Verbindung
+  gebracht. Zu ihren wichtigsten Aktivitäten gehören: Präsident Halsey ordnete föderale Piloten an, einen
+  unbewaffneten Flüchtlingskonvoi anzugreifen und zu zerstören, der aus Lugh 6 floh, wobei schätzungsweise
+  9.322 unschuldige föderale … getötet wurden; Präsident Halsey erklärte Crimson State Group offiziell
+  den Krieg in Lugh.'
+
 ---
 
 

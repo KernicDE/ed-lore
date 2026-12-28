@@ -9,9 +9,12 @@ related_entities:
 - alliance
 - pilots-federation
 - pilots-federation-safety-board
-bio: 'Alliance News Network is a media in the Elite Dangerous universe, active from
-  3301-10-19 to 3301-10-19. Frequently linked with Pilots Federation, Alliance, Pilots
-  Federation Safety Board. '
+bio: 'Alliance News Network is a media in the Elite Dangerous universe, active from 3301-10-19 to 3301-10-19.
+  Frequently linked with Pilots Federation, Alliance, Pilots Federation Safety Board. '
+bio_de: Alliance News Network ist ein Medienunternehmen im Universum von Elite Dangerous, das vom 3301-10-19
+  bis zum 3301-10-19 aktiv war. Es steht häufig in Verbindung mit der Pilotenföderation, der Allianz und
+  dem Pilots Federation Safety Board.
+
 ---
 
 

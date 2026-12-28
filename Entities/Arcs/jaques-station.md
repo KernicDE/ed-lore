@@ -25,18 +25,19 @@ summary_de: Die epische Reise der Jaques Station, einer mobilen Orbis-Sternensta
   in den Tiefraum katapultiert wurde und später geborgen wurde – und zum Symbol menschlicher Widerstandskraft
   wurde.
 status: Resolved
-outcome: Jaques Station in Colonia is an established megamarket with full outfitting, comprehensive services
-  and a thriving population. Its rescue catalysed the Colonia Connection and regional settlement. Its
-  anniversary celebrations ended on 20 August 3312 with partial success, stronger regional markets and
-  six tourist beacons commemorating key sites. However, a technological plague is claiming further starports,
-  threatening the station’s wider infrastructure and trade networks. The Long Trip Home began on 19 February
-  3301.
-outcome_de: Jaques Station in Colonia ist ein etablierter Megamarkt mit vollständiger Ausstattung, umfassenden
-  Diensten und einer florierenden Bevölkerung. Ihre Rettung katalysierte die Colonia Connection und die
-  regionale Besiedlung. Die Jubiläumsfeierlichkeiten endeten am 20. August 3312 mit Teilerfolg, stärkeren
-  regionalen Märkten und sechs Touristenbaken an bedeutenden Orten. Eine technologische Seuche erfasst
-  jedoch weitere Raumhäfen und bedroht Infrastruktur und Handelsnetze. „The Long Trip Home“ begann am
-  19. Februar 3301.
+outcome: Jaques Station in Colonia is a thriving megamarket with full outfitting, comprehensive services
+  and a large population. Its rescue catalysed the Colonia Connection and regional settlement. Anniversary
+  celebrations ended on 20 August 3312 with partial success, stronger regional markets and six commemorative
+  tourist beacons. A technological plague continues to claim starports, threatening infrastructure and
+  trade networks. The station’s history, beginning with the Long Trip Home and “The Legend Returns” on
+  12 February 3301, remains central to its identity.
+outcome_de: Die Jaques Station in Colonia ist ein florierender Megamarkt mit vollständiger Ausrüstungsversorgung,
+  umfassenden Diensten und einer großen Bevölkerung. Ihre Rettung war der Katalysator für die Colonia
+  Connection und die regionale Besiedlung. Die Jubiläumsfeierlichkeiten endeten am 20. August 3312 mit
+  teilweisem Erfolg, stärkeren regionalen Märkten und sechs Gedenk-Touristenbakken. Eine technologische
+  Seuche befällt weiterhin Raumhäfen und bedroht Infrastruktur und Handelsnetze. Die Geschichte der Station,
+  die mit dem „Long Trip Home“ und „The Legend Returns“ am 12. Februar 3301 begann, bleibt zentral für
+  ihre Identität.
 phases:
 - 'Phase 1: The Disappearance (3302-05-05)'
 - 'Phase 2: Rediscovery (3302-06-28)'
@@ -59,7 +60,8 @@ phases:
 - Freelance Report  Attempt to Sabotage Jaques Station Thwarted (3302-05-20)
 - More Starports Fall Victim to Technological Plague (3302-01-20)
 - The Long Trip Home (3301-02-19)
-article_count: 78
+- The Legend Returns (3301-02-12)
+article_count: 79
 
 ---
 

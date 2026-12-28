@@ -11,8 +11,11 @@ related_entities:
 - gliese-972
 - col-285-sector-wa-l-b9-3
 - cao-junga
-bio: 'Wredguia QA-N b34-4 is a star system in the Elite Dangerous universe, significant
-  from 3301-03-12 to 3301-03-12. Associated with Sirius Corporation. '
+bio: 'Wredguia QA-N b34-4 is a star system in the Elite Dangerous universe, significant from 3301-03-12
+  to 3301-03-12. Associated with Sirius Corporation. '
+bio_de: Wredguia QA-N b34-4 ist ein Sternensystem im Universum von Elite Dangerous, das vom 12.03.3301
+  bis zum 12.03.3301 von Bedeutung war. Es ist mit der Sirius Corporation verbunden.
+
 ---
 
 <!-- AUTO-GENERATED -->

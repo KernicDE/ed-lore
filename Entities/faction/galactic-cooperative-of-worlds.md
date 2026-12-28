@@ -8,8 +8,11 @@ mention_count: 1
 related_entities:
 - jaques-station
 - eol-prou-rs-t-d3-94
-bio: 'Galactic Cooperative of Worlds is a organization in the Elite Dangerous universe,
-  active from 3302-07-23 to 3302-07-23. Frequently linked with Jaques Station. '
+bio: 'Galactic Cooperative of Worlds is a organization in the Elite Dangerous universe, active from 3302-07-23
+  to 3302-07-23. Frequently linked with Jaques Station. '
+bio_de: Galactic Cooperative of Worlds ist eine Organisation im Universum von Elite Dangerous, die vom
+  3302-07-23 bis zum 3302-07-23 aktiv war. Sie wird häufig mit Jaques Station in Verbindung gebracht.
+
 ---
 
 

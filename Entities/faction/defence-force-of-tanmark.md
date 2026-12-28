@@ -11,9 +11,13 @@ related_entities:
 - tanmark-posse
 - luca
 - farmers-union-of-kappa-fornacis
-bio: 'The local security force of the Tanmark system, the Defence Force found itself
-  simultaneously involved in Onionhead agricultural partnerships and open warfare against
-  the Tanmark Posse criminal gang in early 3301.'
+bio: The local security force of the Tanmark system, the Defence Force found itself simultaneously involved
+  in Onionhead agricultural partnerships and open warfare against the Tanmark Posse criminal gang in early
+  3301.
+bio_de: Als lokale Sicherheitsstreitmacht des Systems Tanmark war die Defence Force Anfang 3301 gleichzeitig
+  in landwirtschaftliche Partnerschaften rund um Onionhead und in offene Kämpfe gegen die Verbrecherbande
+  Tanmark Posse verwickelt.
+
 ---
 
 

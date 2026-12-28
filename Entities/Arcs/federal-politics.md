@@ -4,7 +4,7 @@ name: Federal Politics
 type: arc
 start_date: '3301-03-16'
 end_date: null
-article_count: 92
+article_count: 91
 key_entities:
 - Zachary Hudson
 - Felicia Winters
@@ -54,28 +54,30 @@ phases:
 - Hudson Takes Tour of Brightlight Facilities in Hors (3301-04-07)
 - Federal Military Lobby for Tax Reduction on Private Pilots (3301-03-11)
 - Core Dynamics Assist Federal Navy in BD+03 2338 (3301-02-27)
+- Banki and BD+03 2338   Over by Breakfast! (3301-02-15)
 summary: The Federal political landscape from Halsey's presidency through Hudson's rise and his subsequent
   attempts to consolidate power beyond constitutional limits.
 status: Ongoing
-outcome: Zachary Hudson remains Federal President, with Brad Mitchell as Vice President, and faces opposition
-  from Felicia Winters, whose Shadow Vice President is Isolde Rochester. The disputed eight-year term
-  limit stands; Winters rejects war with the Empire. The Bulwark Project and fleet expansion dominate
-  policy amid scrutiny of fleet upgrades, a Farragut’s loss and Starship One wreckage. Ex-Governor Joel
-  Xander’s removal and corruption charges deepen concerns about Hudson’s administration. Halsey’s campaign
-  and the 3303 refugee initiative succeeded.
+outcome: Zachary Hudson remains Federal President with Brad Mitchell as Vice President, opposed by Felicia
+  Winters and her Shadow Vice President, Isolde Rochester. The eight-year term limit stands; Winters rejects
+  war with the Empire. The Bulwark Project and fleet expansion dominate policy amid scrutiny of fleet
+  upgrades, a Farragut’s loss and Starship One wreckage. Joel Xander’s removal and corruption charges
+  deepen concerns over Hudson’s administration. Halsey’s campaign and the 3303 refugee initiative succeeded.
+  Banki and BD+03 2338 were secured on 15 February 3301 under „Over by Breakfast!“
 significance: medium
 description_de: Die turbulente politische Landschaft der Föderation, geprägt von Präsidentschaftsnachfolge-Krisen,
   konstitutionellen Machtkämpfen und dem wandelnden Kräfteverhältnis zwischen Hudsons Republikanischer
   Partei und Winters' Liberaler Partei.
 summary_de: Die politische Landschaft der Föderation von Halseys Präsidentschaft über Hudsons Aufstieg
   bis zu seinen späteren Versuchen, die Macht über verfassungsrechtliche Grenzen hinaus zu konsolidieren.
-outcome_de: Zachary Hudson bleibt Föderationspräsident, mit Brad Mitchell als Vizepräsident, und wird
-  von Felicia Winters herausgefordert, deren Stellvertreterin Isolde Rochester ist. Das umstrittene Achtkalmandat
-  bleibt bestehen; Winters lehnt einen Krieg mit dem Imperium ab. Das Bulwark-Projekt und der Flottenausbau
-  bestimmen die Politik, begleitet von Kritik an Flottenerweiterungen, dem Verlust einer Farragut und
-  den Starship-One-Wrackteilen. Die Absetzung und Anklage wegen Korruption des früheren Gouverneurs Joel
-  Xander verschärft den Verdacht gegen Hudsons Regierung. Halseys Kampagne und die Flüchtlingsinitiative
-  von 3303 gelangen.
+outcome_de: Zachary Hudson bleibt mit Brad Mitchell als Vizepräsident Bundespräsident und steht der Opposition
+  unter Felicia Winters mit ihrer Schattenvizepräsidentin Isolde Rochester gegenüber. Die Amtszeitbegrenzung
+  auf acht Jahre bleibt bestehen; Winters lehnt einen Krieg mit dem Imperium ab. Das Bulwark-Projekt und
+  die Flottenerweiterung bestimmen die Politik, während Flottenmodernisierungen, der Verlust einer Farragut
+  und Trümmer von Starship One kritisch beobachtet werden. Joel Xanders Absetzung und die Korruptionsvorwürfe
+  verschärfen die Kritik an Hudsons Regierung. Halseys Kampagne und die Flüchtlingsinitiative von 3303
+  waren erfolgreich. Banki und BD+03 2338 wurden am 15. Februar 3301 im Rahmen von „Over by Breakfast!“
+  gesichert.
 
 ---
 

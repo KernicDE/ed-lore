@@ -11,8 +11,11 @@ related_entities:
 - aegis
 - alliance
 - privateers-alliance
-bio: 'A corporate faction active in early 3304, Atlas Corporation constructed the ACS
-  Overwatch megaship in the Lambda Arae system with support from Aegis and the Alliance.'
+bio: A corporate faction active in early 3304, Atlas Corporation constructed the ACS Overwatch megaship
+  in the Lambda Arae system with support from Aegis and the Alliance.
+bio_de: Eine Unternehmensfraktion, die Anfang 3304 aktiv war, errichtete die Atlas Corporation das Megaschiff
+  ACS Overwatch im System Lambda Arae mit Unterstützung von Aegis und der Allianz.
+
 ---
 
 

@@ -11,13 +11,20 @@ related_entities:
 - kumo-crew
 - pilots-federation
 - adkins-port
-bio: Cayutorme Syndicate is a criminal in the Elite Dangerous universe, active from
-  3301-11-04 to 3301-11-11. Frequently linked with Cayutorme, Imperial Navy, Kumo
-  Crew. Imperial Navy forces and auxiliary commanders score major victories against
-  the Cayutorme Syndicate fleet, which may be forced to surrender or face destruction
-  as it deploys reinforcements. Imperial forces defeat the Cayutorme Syndicate mercenary
-  fleet, restoring order to the system; leader Kyle Kurowski is missing and captured
-  vessels will be sold at a discount from Adkins Port.
+bio: Cayutorme Syndicate is a criminal in the Elite Dangerous universe, active from 3301-11-04 to 3301-11-11.
+  Frequently linked with Cayutorme, Imperial Navy, Kumo Crew. Imperial Navy forces and auxiliary commanders
+  score major victories against the Cayutorme Syndicate fleet, which may be forced to surrender or face
+  destruction as it deploys reinforcements. Imperial forces defeat the Cayutorme Syndicate mercenary fleet,
+  restoring order to the system; leader Kyle Kurowski is missing and captured vessels will be sold at
+  a discount from Adkins Port.
+bio_de: Cayutorme Syndicate ist eine kriminelle Organisation im Elite-Dangerous-Universum, die vom 04.11.3301
+  bis zum 11.11.3301 aktiv war. Sie steht häufig in Verbindung mit Cayutorme, Imperial Navy und Kumo Crew.
+  Streitkräfte der Imperial Navy und unterstützende Kommandanten erzielen wichtige Siege über die Flotte
+  der Cayutorme Syndicate, die vor der Wahl steht, sich zu ergeben oder vernichtet zu werden, während
+  sie Verstärkung entsendet. Imperiale Streitkräfte besiegen die Söldnerflotte der Cayutorme Syndicate
+  und stellen die Ordnung im System wieder her; der Anführer Kyle Kurowski gilt als vermisst, und erbeutete
+  Schiffe werden im Adkins Port zu reduzierten Preisen verkauft.
+
 ---
 
 

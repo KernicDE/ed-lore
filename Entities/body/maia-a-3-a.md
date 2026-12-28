@@ -11,11 +11,11 @@ related_entities:
 - federation
 - defence-party-of-nespeleve
 - nespeleve-system
-bio: 'Maia A 3 a is a system in Elite Dangerous, significant from 3302-04-15 to 3303-09-09.
-  Associated with Palin Institute, Federation. Notable events include: Professor Ishmael
-  Palin announces his retirement from the Palin Institute, citing ''dark forces''
-  opposing his ideals.; Dr Arcanonn of the Canonn Interstellar Research Group expresses
-  solidarity with Professor Ishmael Palin''s decision to retire from the Palin Institute.'
+bio: 'Maia A 3 a is a system in Elite Dangerous, significant from 3302-04-15 to 3303-09-09. Associated
+  with Palin Institute, Federation. Notable events include: Professor Ishmael Palin announces his retirement
+  from the Palin Institute, citing ''dark forces'' opposing his ideals.; Dr Arcanonn of the Canonn Interstellar
+  Research Group expresses solidarity with Professor Ishmael Palin''s decision to retire from the Palin
+  Institute.'
 system: Maia
 body_type: Rocky body
 distance_to_arrival: 1137
@@ -41,6 +41,13 @@ materials:
   Tin: 1.15
   Yttrium: 1.15
   Mercury: 0.84
+bio_de: 'Maia A 3 a ist ein System in Elite Dangerous, das vom 15.04.3302 bis zum 09.09.3303 eine besondere
+  Bedeutung hatte. Es steht in Verbindung mit dem Palin Institute und der Föderation. Zu den bemerkenswerten
+  Ereignissen gehören: Professor Ishmael Palin kündigt seinen Rücktritt vom Palin Institute an und beruft
+  sich dabei auf „dunkle Kräfte“, die sich seinen Idealen entgegenstellen. Dr. Arcanonn von der Canonn
+  Interstellar Research Group bekundet seine Solidarität mit Professor Ishmael Palins Entscheidung, vom
+  Palin Institute zurückzutreten.'
+
 ---
 
 

@@ -11,8 +11,11 @@ related_entities:
 - darrest-station
 - uibuth-system
 - achenar
-bio: 'Cubeo III is a star system in the Elite Dangerous universe, significant from
-  3302-02-18 to 3302-02-18. Associated with Navigators Guild. '
+bio: 'Cubeo III is a star system in the Elite Dangerous universe, significant from 3302-02-18 to 3302-02-18.
+  Associated with Navigators Guild. '
+bio_de: Cubeo III ist ein Sternensystem im Elite-Dangerous-Universum, das vom 18.02.3302 bis zum 18.02.3302
+  von Bedeutung war. Es ist mit der Navigators Guild assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

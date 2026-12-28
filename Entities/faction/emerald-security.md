@@ -8,9 +8,13 @@ mention_count: 1
 related_entities:
 - cemiess
 - emerald
-bio: Emerald Security is a organization in the Elite Dangerous universe, active from
-  3301-02-21 to 3301-02-21. Frequently linked with Emerald, Cemiess. Crime on Emerald
-  in Cemiess has risen over 300% following the influx of emancipated Imperial Slaves.
+bio: Emerald Security is a organization in the Elite Dangerous universe, active from 3301-02-21 to 3301-02-21.
+  Frequently linked with Emerald, Cemiess. Crime on Emerald in Cemiess has risen over 300% following the
+  influx of emancipated Imperial Slaves.
+bio_de: Emerald Security ist eine Organisation im Universum von Elite Dangerous, die vom 21.02.3301 bis
+  zum 21.02.3301 aktiv war. Sie wird häufig mit Emerald, Cemiess, in Verbindung gebracht. Die Kriminalität
+  auf Emerald in Cemiess ist nach dem Zustrom freigelassener imperialer Sklaven um über 300 % gestiegen.
+
 ---
 
 

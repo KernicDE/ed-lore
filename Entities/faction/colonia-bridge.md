@@ -9,9 +9,12 @@ related_entities:
 - brewer-corporation
 - universal-cartographics
 - hip-90578
-bio: 'Colonia Bridge is a organization in the Elite Dangerous universe, active from
-  3311-01-30 to 3311-01-30. Frequently linked with HIP 90578, Universal Cartographics,
-  Brewer Corporation. '
+bio: 'Colonia Bridge is a organization in the Elite Dangerous universe, active from 3311-01-30 to 3311-01-30.
+  Frequently linked with HIP 90578, Universal Cartographics, Brewer Corporation. '
+bio_de: Colonia Bridge ist eine Organisation im Universum von Elite Dangerous, die vom 3311-01-30 bis
+  zum 3311-01-30 aktiv war. Sie wird häufig mit HIP 90578, Universal Cartographics und Brewer Corporation
+  in Verbindung gebracht.
+
 ---
 
 

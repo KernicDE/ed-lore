@@ -11,11 +11,16 @@ related_entities:
 - alioth
 - townshend-hub
 - seddon-gateway
-bio: 78 Ursae Majoris for Equality Party is a organization in the Elite Dangerous
-  universe, active from 3301-05-09 to 3301-05-09. Frequently linked with Seddon Gateway,
-  Alioth, Townshend Hub. Local leaders and residents of 78 Ursae Majoris reacted to
-  news of President Halsey's planned visit. Mary Silverstein of the 78 Ursae Majoris
-  for Equality Party expressed hope for productive reconciliation.
+bio: 78 Ursae Majoris for Equality Party is a organization in the Elite Dangerous universe, active from
+  3301-05-09 to 3301-05-09. Frequently linked with Seddon Gateway, Alioth, Townshend Hub. Local leaders
+  and residents of 78 Ursae Majoris reacted to news of President Halsey's planned visit. Mary Silverstein
+  of the 78 Ursae Majoris for Equality Party expressed hope for productive reconciliation.
+bio_de: 78 Ursae Majoris for Equality Party ist eine Organisation im Universum von Elite Dangerous, die
+  vom 09.05.3301 bis zum 09.05.3301 aktiv war. Sie wird häufig mit Seddon Gateway, Alioth und Townshend
+  Hub in Verbindung gebracht. Die lokalen Anführer und Bewohner von 78 Ursae Majoris reagierten auf die
+  Nachricht von dem geplanten Besuch von Präsidentin Halsey. Mary Silverstein von der 78 Ursae Majoris
+  for Equality Party äußerte die Hoffnung auf eine produktive Versöhnung.
+
 ---
 
 

@@ -9,9 +9,12 @@ related_entities:
 - citizens-of-tradition
 - facece
 - syromyatnikov-horizons
-bio: 'Gutamaya Corporation is a corporate in the Elite Dangerous universe, active
-  from 3301-04-11 to 3301-04-11. Frequently linked with Facece, Syromyatnikov Horizons,
-  Citizens of Tradition. '
+bio: 'Gutamaya Corporation is a corporate in the Elite Dangerous universe, active from 3301-04-11 to 3301-04-11.
+  Frequently linked with Facece, Syromyatnikov Horizons, Citizens of Tradition. '
+bio_de: Gutamaya Corporation ist ein Unternehmen im Universum von Elite Dangerous, das vom 11.04.3301
+  bis zum 11.04.3301 aktiv war. Häufig in Verbindung gebracht mit Facece, Syromyatnikov Horizons und Citizens
+  of Tradition.
+
 ---
 
 

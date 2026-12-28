@@ -11,9 +11,11 @@ related_entities:
 - wolf-1301
 - crom
 - chorel-survey
-bio: 'Crom Silver Boys is a organization in the Elite Dangerous universe, active from
-  3302-06-09 to 3302-06-16. Frequently linked with Herthe, Walheim Enterprise, Wolf
-  1301. '
+bio: 'Crom Silver Boys is a organization in the Elite Dangerous universe, active from 3302-06-09 to 3302-06-16.
+  Frequently linked with Herthe, Walheim Enterprise, Wolf 1301. '
+bio_de: Crom Silver Boys ist eine Organisation im Elite-Dangerous-Universum, die vom 09.06.3302 bis zum
+  16.06.3302 aktiv war. Sie steht häufig in Verbindung mit Herthe, Walheim Enterprise und Wolf 1301.
+
 ---
 
 

@@ -10,12 +10,17 @@ related_entities:
 - yurchikhin-station
 - empire
 - federation
-bio: Alectrona Imperial Society is a organization in the Elite Dangerous universe,
-  active from 3303-03-16 to 3303-03-23. Frequently linked with Yurchikhin Station,
-  Andhrimi, Empire. The Alectrona Imperial Society is coordinating the campaign and
-  has requested building fabricators, energy grid assemblies and lithium. The Alectrona
-  Imperial Society announced its appeal for construction materials reached a successful
+bio: Alectrona Imperial Society is a organization in the Elite Dangerous universe, active from 3303-03-16
+  to 3303-03-23. Frequently linked with Yurchikhin Station, Andhrimi, Empire. The Alectrona Imperial Society
+  is coordinating the campaign and has requested building fabricators, energy grid assemblies and lithium.
+  The Alectrona Imperial Society announced its appeal for construction materials reached a successful
   conclusion.
+bio_de: Die Alectrona Imperial Society ist eine Organisation im Universum von Elite Dangerous, die vom
+  3303-03-16 bis zum 3303-03-23 aktiv war. Häufig in Verbindung gebracht mit Yurchikhin Station, Andhrimi
+  und dem Imperium. Die Alectrona Imperial Society koordinierte die Kampagne und hatte den Bau von Fabriken,
+  Energieverteilungsanlagen und Lithium angefordert. Die Alectrona Imperial Society erklärte, ihr Aufruf
+  zur Beschaffung von Baumaterialien habe erfolgreich seinen Abschluss gefunden.
+
 ---
 
 

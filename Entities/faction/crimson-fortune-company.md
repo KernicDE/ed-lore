@@ -11,10 +11,14 @@ related_entities:
 - blossum-family
 - liaedin
 - volungu
-bio: Crimson Fortune Company is a corporate in the Elite Dangerous universe, active
-  from 3301-05-25 to 3301-05-25. Frequently linked with Faveol family, Liaedin, Shadow
-  Navy. Crimson Fortune Company CEO Ellie Blossum denounced claims that Commander
-  Wolzan and the Shadow Navy were terrorists.
+bio: Crimson Fortune Company is a corporate in the Elite Dangerous universe, active from 3301-05-25 to
+  3301-05-25. Frequently linked with Faveol family, Liaedin, Shadow Navy. Crimson Fortune Company CEO
+  Ellie Blossum denounced claims that Commander Wolzan and the Shadow Navy were terrorists.
+bio_de: Crimson Fortune Company ist ein Unternehmen im Elite-Dangerous-Universum und war vom 25.05.3301
+  bis zum 25.05.3301 aktiv. Häufig in Verbindung gebracht mit der Faveol-Familie, Liaedin und der Shadow
+  Navy. Crimson-Fortune-Company-CEO Ellie Blossum wies die Behauptung zurück, Commander Wolzan und die
+  Shadow Navy seien Terroristen.
+
 ---
 
 

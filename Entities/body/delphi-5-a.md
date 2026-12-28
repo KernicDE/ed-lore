@@ -11,10 +11,9 @@ related_entities:
 - engineers
 - delphi
 - the-oracle
-bio: Delphi 5 a is a star system in the Elite Dangerous universe, significant from
-  3307-05-24 to 3307-05-24. Associated with Sirius Inc, Pilots Federation, Engineers.
-  The Oracle starport in the Delphi system begins tumbling out of orbit after Thargoid
-  attack causes cascading systems failure.
+bio: Delphi 5 a is a star system in the Elite Dangerous universe, significant from 3307-05-24 to 3307-05-24.
+  Associated with Sirius Inc, Pilots Federation, Engineers. The Oracle starport in the Delphi system begins
+  tumbling out of orbit after Thargoid attack causes cascading systems failure.
 system: Delphi
 body_type: Rocky body
 distance_to_arrival: 3084
@@ -40,6 +39,11 @@ materials:
   Cadmium: 1.43
   Tellurium: 1.37
   Molybdenum: 1.2
+bio_de: Delphi 5 a ist ein Sternsystem im Universum von Elite Dangerous und war vom 3307-05-24 bis zum
+  3307-05-24 bedeutsam. Verbunden mit Sirius Inc, der Pilotenföderation und Ingenieuren. Der Sternenhafen
+  The Oracle im Delphi-System beginnt nach einem Thargoid-Angriff, der einen kaskadenartigen Systemausfall
+  auslöst, sich zu drehen und seine Umlaufbahn zu verlassen.
+
 ---
 
 

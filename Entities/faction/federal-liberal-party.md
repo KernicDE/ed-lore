@@ -11,9 +11,12 @@ related_entities:
 - oduduro
 - akkadia
 - utopia
-bio: 'Federal Liberal Party is a organization in the Elite Dangerous universe, active
-  from 3301-06-10 to 3301-06-12. Frequently linked with Oduduro, Sirius Corporation,
-  Tascheter. '
+bio: 'Federal Liberal Party is a organization in the Elite Dangerous universe, active from 3301-06-10
+  to 3301-06-12. Frequently linked with Oduduro, Sirius Corporation, Tascheter. '
+bio_de: Die Federal Liberal Party ist eine Organisation im Universum von Elite Dangerous, die vom 10.06.3301
+  bis zum 12.06.3301 aktiv war. Sie wird häufig in Verbindung mit Oduduro, Sirius Corporation und Tascheter
+  gebracht.
+
 ---
 
 

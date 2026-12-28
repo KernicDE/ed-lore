@@ -9,9 +9,12 @@ related_entities:
 - leoniceno-orbital
 - azaleach
 - daurtu-jet-comms-plc
-bio: 'A player-driven faction active during the 3302 Rise to Power campaigns,
-  the Azaleach Partnership coordinated political operations from Leoniceno Orbital in
-  the Azaleach system.'
+bio: A player-driven faction active during the 3302 Rise to Power campaigns, the Azaleach Partnership
+  coordinated political operations from Leoniceno Orbital in the Azaleach system.
+bio_de: Eine von Spielern getragene Fraktion, die während der Rise-to-Power-Kampagnen von 3302 aktiv war,
+  koordinierte die Azaleach Partnership politische Operationen von Leoniceno Orbital im System Azaleach
+  aus.
+
 ---
 
 

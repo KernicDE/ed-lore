@@ -24,11 +24,16 @@ economy: Industrial
 second_economy: Refinery
 edsm_url: https://www.edsm.net/en/system/id/8228/name/Altair
 inara_url: https://inara.cz/elite/starsystem/?search=Altair
-bio: 'Altair is a system in Elite Dangerous, significant from 3301-02-14 to 3308-05-19.
-  Associated with Core Dynamics. Notable events include: Weekly summary covering the
-  dismantling of the League of Reparation and Riri McAllister''s arrest, the Church
-  of Eternal Void being declared illegal...; Fresh outbreaks of the Cerberus Plague
-  are appearing in new systems while medical teams work to deliver antidotes elsewhere.'
+bio: 'Altair is a system in Elite Dangerous, significant from 3301-02-14 to 3308-05-19. Associated with
+  Core Dynamics. Notable events include: Weekly summary covering the dismantling of the League of Reparation
+  and Riri McAllister''s arrest, the Church of Eternal Void being declared illegal...; Fresh outbreaks
+  of the Cerberus Plague are appearing in new systems while medical teams work to deliver antidotes elsewhere.'
+bio_de: 'Altair ist ein System in Elite Dangerous und war vom 14.02.3301 bis zum 19.05.3308 von Bedeutung.
+  Es ist mit Core Dynamics verbunden. Zu den bemerkenswerten Ereignissen gehören: wöchentliche Zusammenfassung
+  über die Auflösung der League of Reparation und die Verhaftung von Riri McAllister, die Erklärung der
+  Church of Eternal Void zur illegalen Organisation …; Neue Ausbrüche der Cerberus-Seuche treten in weiteren
+  Systemen auf, während medizinische Teams andernorts daran arbeiten, Gegengifte zu liefern.'
+
 ---
 
 

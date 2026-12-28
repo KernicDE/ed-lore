@@ -11,9 +11,11 @@ related_entities:
 - farmers-cooperative-of-kappa-fornacis
 - kappa-fornacis
 - xelabara-republic-party
-bio: 'A criminal narcotics organisation active in the Xelabara system in late 3301,
-  the Drug Empire maintained connections to Navigator Market and the Kappa Fornacis farming
-  networks.'
+bio: A criminal narcotics organisation active in the Xelabara system in late 3301, the Drug Empire maintained
+  connections to Navigator Market and the Kappa Fornacis farming networks.
+bio_de: Das Drug Empire, eine kriminelle Drogenorganisation, die Ende 3301 im System Xelabara aktiv war,
+  unterhielt Verbindungen zu Navigator Market und den landwirtschaftlichen Netzwerken von Kappa Fornacis.
+
 ---
 
 

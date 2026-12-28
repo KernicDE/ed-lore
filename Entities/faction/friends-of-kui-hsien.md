@@ -11,9 +11,12 @@ related_entities:
 - eotienses-silver-universal-plc
 - eotienses
 - kui-hsien
-bio: 'Friends of Kui Hsien is a organization in the Elite Dangerous universe, active
-  from 3301-04-20 to 3301-04-20. Frequently linked with Conservatives of BV Phoenicis,
-  Kui Hsien, Eotienses. '
+bio: 'Friends of Kui Hsien is a organization in the Elite Dangerous universe, active from 3301-04-20 to
+  3301-04-20. Frequently linked with Conservatives of BV Phoenicis, Kui Hsien, Eotienses. '
+bio_de: Friends of Kui Hsien ist eine Organisation im Universum von Elite Dangerous, die vom 20. April
+  3301 bis zum 20. April 3301 aktiv war. Sie wird häufig mit Conservatives of BV Phoenicis, Kui Hsien
+  und Eotienses in Verbindung gebracht.
+
 ---
 
 

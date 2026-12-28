@@ -11,9 +11,12 @@ related_entities:
 - eotienses-silver-universal-plc
 - eotienses
 - kui-hsien
-bio: 'Future of LTT 911 Party is a organization in the Elite Dangerous universe, active
-  from 3301-04-20 to 3301-04-20. Frequently linked with Friends of Kui Hsien, Conservatives
-  of BV Phoenicis, Kui Hsien. '
+bio: 'Future of LTT 911 Party is a organization in the Elite Dangerous universe, active from 3301-04-20
+  to 3301-04-20. Frequently linked with Friends of Kui Hsien, Conservatives of BV Phoenicis, Kui Hsien. '
+bio_de: Future of LTT 911 Party ist eine Organisation im Universum von Elite Dangerous, die vom 20.04.3301
+  bis zum 20.04.3301 aktiv war. Häufig in Verbindung gebracht mit Friends of Kui Hsien, Conservatives
+  of BV Phoenicis und Kui Hsien.
+
 ---
 
 

@@ -11,9 +11,11 @@ related_entities:
 - gliese-1269
 - beagle-point
 - darwins-legacy
-bio: 'FGE exploration wings is a organization in the Elite Dangerous universe, active
-  from 3302-06-17 to 3302-06-17. Frequently linked with Gliese 1269, Beagle Point,
-  Fuel Rats. '
+bio: 'FGE exploration wings is a organization in the Elite Dangerous universe, active from 3302-06-17
+  to 3302-06-17. Frequently linked with Gliese 1269, Beagle Point, Fuel Rats. '
+bio_de: FGE exploration wings ist eine Organisation im Universum von Elite Dangerous, die vom 17.06.3302
+  bis zum 17.06.3302 aktiv war. Häufig in Verbindung mit Gliese 1269, Beagle Point und Fuel Rats gebracht.
+
 ---
 
 

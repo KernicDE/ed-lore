@@ -13,8 +13,8 @@ related_entities:
 - bd03-2338
 - khasiri
 - matteucci-terminal
-bio: 'Antonio De Andrade Vista is a star system in the Elite Dangerous universe, significant
-  from 3301-02-13 to 3301-02-13. Associated with Federal Navy. '
+bio: 'Antonio De Andrade Vista is a star system in the Elite Dangerous universe, significant from 3301-02-13
+  to 3301-02-13. Associated with Federal Navy. '
 distance_to_arrival: 531777
 allegiance: Independent
 government: Democracy
@@ -22,6 +22,9 @@ economy: Tourism
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Antonio De Andrade Vista ist ein Sternensystem im Universum von Elite Dangerous, das vom 13.02.3301
+  bis zum 13.02.3301 von Bedeutung war. Es ist der Föderationsmarine zugeordnet.
+
 ---
 
 <!-- AUTO-GENERATED -->

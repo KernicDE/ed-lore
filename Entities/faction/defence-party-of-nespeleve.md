@@ -11,9 +11,12 @@ related_entities:
 - wilkes-orbital
 - palin-institute
 - orulas-system
-bio: 'Defence Party of Nespeleve is a organization in the Elite Dangerous universe,
-  active from 3302-05-12 to 3302-05-19. Frequently linked with Nespeleve system, Maia
-  A 3 a, Wilkes Orbital. '
+bio: 'Defence Party of Nespeleve is a organization in the Elite Dangerous universe, active from 3302-05-12
+  to 3302-05-19. Frequently linked with Nespeleve system, Maia A 3 a, Wilkes Orbital. '
+bio_de: Defence Party of Nespeleve ist eine Organisation im Universum von Elite Dangerous, die vom 12.05.3302
+  bis zum 19.05.3302 aktiv war. Sie wurde häufig mit dem System Nespeleve, Maia A 3 a und Wilkes Orbital
+  in Verbindung gebracht.
+
 ---
 
 

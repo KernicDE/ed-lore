@@ -11,9 +11,12 @@ related_entities:
 - lorens-legion
 - communism-interstellar
 - black-birds-squadron
-bio: 'Guardians of Harmony is a organization in the Elite Dangerous universe, active
-  from 3302-01-12 to 3302-01-12. Frequently linked with Adle''s Armada, Utopia, Hutton
-  Orbital Truckers. '
+bio: 'Guardians of Harmony is a organization in the Elite Dangerous universe, active from 3302-01-12 to
+  3302-01-12. Frequently linked with Adle''s Armada, Utopia, Hutton Orbital Truckers. '
+bio_de: Guardians of Harmony ist eine Organisation im Universum von Elite Dangerous, die vom 3302-01-12
+  bis zum 3302-01-12 aktiv war. Häufig wird sie in Verbindung mit Adle's Armada, Utopia und Hutton Orbital
+  Truckers gebracht.
+
 ---
 
 

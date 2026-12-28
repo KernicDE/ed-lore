@@ -8,10 +8,9 @@ mention_count: 1
 related_entities:
 - colonia-citizens-network
 - pilots-federation
-bio: Colonia 3 C A is a star system in the Elite Dangerous universe, significant from
-  3302-11-01 to 3302-11-01. Associated with Colonia Citizens Network, Pilots Federation.
-  Fungal growths have been discovered on the airless world Colonia 3 C A in the Colonia
-  system.
+bio: Colonia 3 C A is a star system in the Elite Dangerous universe, significant from 3302-11-01 to 3302-11-01.
+  Associated with Colonia Citizens Network, Pilots Federation. Fungal growths have been discovered on
+  the airless world Colonia 3 C A in the Colonia system.
 system: Colonia
 body_type: Rocky body
 distance_to_arrival: 1501
@@ -37,6 +36,10 @@ materials:
   Antimony: 1.29
   Niobium: 1.26
   Tin: 0.96
+bio_de: Colonia 3 C A ist ein Sternensystem im Universum von Elite Dangerous, das vom 01.11.3302 bis zum
+  01.11.3302 von Bedeutung war. Es ist mit dem Colonia Citizens Network und der Pilotenföderation verbunden.
+  Auf der Atmosphären freien Welt Colonia 3 C A im System Colonia wurden Pilzwachstume entdeckt.
+
 ---
 
 

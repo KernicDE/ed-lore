@@ -11,8 +11,11 @@ related_entities:
 - gliese-972
 - col-285-sector-wa-l-b9-3
 - cao-junga
-bio: 'Wredguia XD-K d8-78 is a star system in the Elite Dangerous universe, significant
-  from 3301-03-12 to 3301-03-12. Associated with Sirius Corporation. '
+bio: 'Wredguia XD-K d8-78 is a star system in the Elite Dangerous universe, significant from 3301-03-12
+  to 3301-03-12. Associated with Sirius Corporation. '
+bio_de: Wredguia XD-K d8-78 ist ein Sternensystem im Elite-Dangerous-Universum, das vom 12.03.3301 bis
+  zum 12.03.3301 von Bedeutung war. Es ist mit der Sirius Corporation assoziiert.
+
 ---
 
 <!-- AUTO-GENERATED -->

@@ -11,9 +11,12 @@ related_entities:
 - chaac
 - moon-prospect
 - turot
-bio: 'Ex Luna Scientia is a organization in the Elite Dangerous universe, active from
-  3302-07-18 to 3302-07-18. Frequently linked with Buckyball Racing Club, Chaac, Lem
-  Dock. '
+bio: 'Ex Luna Scientia is a organization in the Elite Dangerous universe, active from 3302-07-18 to 3302-07-18.
+  Frequently linked with Buckyball Racing Club, Chaac, Lem Dock. '
+bio_de: Ex Luna Scientia ist eine Organisation im Universum von Elite Dangerous, die vom 18.07.3302 bis
+  zum 18.07.3302 aktiv war. Sie wird häufig mit Buckyball Racing Club, Chaac und Lem Dock in Verbindung
+  gebracht.
+
 ---
 
 

@@ -11,9 +11,12 @@ related_entities:
 - hel
 - adles-armada
 - labour-party-of-caill-reddi
-bio: 'The military wing of Cosmic State, Hammer Arms negotiated an unprecedented arms
-  agreement with Emperor''s Grace in mid-3301 — the first such deal between an independent
-  group and an Imperial faction.'
+bio: The military wing of Cosmic State, Hammer Arms negotiated an unprecedented arms agreement with Emperor's
+  Grace in mid-3301 — the first such deal between an independent group and an Imperial faction.
+bio_de: Der Militärflügel von Cosmic State, Hammer Arms, schloss Mitte 3301 eine beispiellose Waffenvereinbarung
+  mit Emperor's Grace — es war der erste derartige Vertrag zwischen einer unabhängigen Gruppe und einer
+  imperialen Fraktion.
+
 ---
 
 

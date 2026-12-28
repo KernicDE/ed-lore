@@ -11,9 +11,12 @@ related_entities:
 - cemiess
 - prism
 - hawkins-gap
-bio: 'Chapterhouse of Inquisition is a organization in the Elite Dangerous universe,
-  active from 3302-08-23 to 3302-08-23. Frequently linked with Children of Raxxla,
-  Cemiess, Prism. '
+bio: 'Chapterhouse of Inquisition is a organization in the Elite Dangerous universe, active from 3302-08-23
+  to 3302-08-23. Frequently linked with Children of Raxxla, Cemiess, Prism. '
+bio_de: Chapterhouse of Inquisition ist eine Organisation im Universum von Elite Dangerous, die vom 23.08.3302
+  bis zum 23.08.3302 aktiv war. Sie wird häufig mit Children of Raxxla, Cemiess und Prism in Verbindung
+  gebracht.
+
 ---
 
 

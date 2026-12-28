@@ -7,8 +7,11 @@ last_seen_date: '3301-08-20'
 mention_count: 2
 related_entities:
 - eotienses
-bio: 'Imperial Intelligence Service is a organization in the Elite Dangerous universe,
-  active from 3301-08-16 to 3301-08-20. Frequently linked with Eotienses. '
+bio: 'Imperial Intelligence Service is a organization in the Elite Dangerous universe, active from 3301-08-16
+  to 3301-08-20. Frequently linked with Eotienses. '
+bio_de: Imperial Intelligence Service ist eine Organisation im Elite-Dangerous-Universum, die vom 16.08.3301
+  bis zum 20.08.3301 aktiv war. Sie wird häufig mit Eotienses in Verbindung gebracht.
+
 ---
 
 

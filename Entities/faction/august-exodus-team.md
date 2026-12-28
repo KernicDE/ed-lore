@@ -8,9 +8,12 @@ mention_count: 1
 related_entities:
 - colonia-citizens-network
 - jaques-station
-bio: 'August Exodus team is a organization in the Elite Dangerous universe, active
-  from 3302-09-02 to 3302-09-02. Frequently linked with Colonia Citizens Network,
-  Jaques Station. '
+bio: 'August Exodus team is a organization in the Elite Dangerous universe, active from 3302-09-02 to
+  3302-09-02. Frequently linked with Colonia Citizens Network, Jaques Station. '
+bio_de: August Exodus Team ist eine Organisation im Universum von Elite Dangerous, die vom 02.09.3302
+  bis zum 02.09.3302 aktiv war. Sie wird häufig mit Colonia Citizens Network und Jaques Station in Verbindung
+  gebracht.
+
 ---
 
 

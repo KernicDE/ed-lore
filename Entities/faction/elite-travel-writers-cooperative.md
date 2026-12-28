@@ -9,9 +9,12 @@ related_entities:
 - pilots-federation
 - sagittarius-a
 - beagle-point
-bio: 'Elite Travel Writers'' Cooperative is a organization in the Elite Dangerous
-  universe, active from 3302-11-26 to 3302-11-26. Frequently linked with Beagle Point,
-  Pilots Federation, Sagittarius A*. '
+bio: 'Elite Travel Writers'' Cooperative is a organization in the Elite Dangerous universe, active from
+  3302-11-26 to 3302-11-26. Frequently linked with Beagle Point, Pilots Federation, Sagittarius A*. '
+bio_de: Elite Travel Writers' Cooperative ist eine Organisation im Universum von Elite Dangerous, die
+  vom 26.11.3302 bis zum 26.11.3302 aktiv war. Häufig in Verbindung gebracht mit Beagle Point, der Pilotenföderation
+  und Sagittarius A*.
+
 ---
 
 

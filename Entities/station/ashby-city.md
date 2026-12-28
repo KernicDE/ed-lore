@@ -11,8 +11,8 @@ related_entities:
 - sirius-corporation
 - sirius-atmospherics
 - core-dynamics
-bio: A starport in Luyten's Star, Ashby City was repeatedly mentioned between 3301
-  and 3307 for reports of reckless pilot activity in its docking bays.
+bio: A starport in Luyten's Star, Ashby City was repeatedly mentioned between 3301 and 3307 for reports
+  of reckless pilot activity in its docking bays.
 system: Luyten's Star
 station_type: Orbital Station
 distance_to_arrival: 297
@@ -23,6 +23,9 @@ second_economy: Refinery
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Ashby City ist ein Sternenhafen in Luyten’s Star, der zwischen 3301 und 3307 wiederholt wegen
+  Berichten über rücksichtsloses Pilotenverhalten in seinen Andockbuchten genannt wurde.
+
 ---
 
 <!-- AUTO-GENERATED -->

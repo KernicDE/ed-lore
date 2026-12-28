@@ -11,12 +11,19 @@ related_entities:
 - dornier-terminal
 - falisci-purple-gang
 - dongzi
-bio: 'Citizens of Tradition is a organization active in Elite Dangerous lore from
-  3301-02-27 to 3301-04-11. Frequently associated with Falisci, Ngaiawang, Dornier
-  Terminal. Key activities include: Despite Senator Patreus''s warning, Falisci pirates
-  continue plundering traders en route to Dongzi and Ngaiawang.; Two war updates:
-  (1) The Federal Navy-Polahukuna Raiders conflict shifted as the Federation began
-  construction of a new Farragut-class battlecruise...'
+bio: 'Citizens of Tradition is a organization active in Elite Dangerous lore from 3301-02-27 to 3301-04-11.
+  Frequently associated with Falisci, Ngaiawang, Dornier Terminal. Key activities include: Despite Senator
+  Patreus''s warning, Falisci pirates continue plundering traders en route to Dongzi and Ngaiawang.; Two
+  war updates: (1) The Federal Navy-Polahukuna Raiders conflict shifted as the Federation began construction
+  of a new Farragut-class battlecruise...'
+bio_de: 'Citizens of Tradition ist eine Organisation, die im Hintergrundgeschehen von Elite Dangerous
+  vom 27.02.3301 bis zum 11.04.3301 aktiv war. Sie wird häufig mit Falisci, Ngaiawang und Dornier Terminal
+  in Verbindung gebracht. Zu den wichtigsten Aktivitäten gehören: Trotz der Warnung von Senator Patreus
+  plündern Piraten aus Falisci weiterhin Händler, die sich auf dem Weg nach Dongzi und Ngaiawang befinden.;
+  Zwei Aktualisierungen zum Kriegsgeschehen: (1) Der Konflikt zwischen der Federal Navy und den Polahukuna
+  Raiders verschob sich, als die Föderation mit dem Bau eines neuen Schlachtkreuzers der Farragut-Klasse
+  begann ...'
+
 ---
 
 

@@ -11,9 +11,12 @@ related_entities:
 - federation
 - empire
 - pleiades-nebula
-bio: 'A local faction in the Othime system, the Coalition announced plans in March 3304
-  to construct an asteroid base for refinery expansion with backing from Aegis and superpower
-  interests.'
+bio: A local faction in the Othime system, the Coalition announced plans in March 3304 to construct an
+  asteroid base for refinery expansion with backing from Aegis and superpower interests.
+bio_de: Eine lokale Fraktion im System Othime kündigte die Coalition im März 3304 Pläne an, mit Unterstützung
+  von Aegis und Interessen der Supermächte eine Asteroidenbasis zur Erweiterung der Raffineriekapazitäten
+  zu errichten.
+
 ---
 
 

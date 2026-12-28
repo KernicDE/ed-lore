@@ -8,9 +8,12 @@ mention_count: 3
 related_entities:
 - halbara
 - wasden-colony
-bio: 'An independent mining consortium active in early 3302, the Carmack Intergalactic
-  Mining Association organised a prospectors'' competition that doubled the number of
-  known pristine metallic ring locations.'
+bio: An independent mining consortium active in early 3302, the Carmack Intergalactic Mining Association
+  organised a prospectors' competition that doubled the number of known pristine metallic ring locations.
+bio_de: Die Carmack Intergalactic Mining Association war ein unabhängiges Bergbaukonsortium, das Anfang
+  3302 aktiv war und einen Wettbewerb für Prospektoren organisierte, durch den sich die Zahl der bekannten
+  Fundorte von unberührten Metallringen verdoppelte.
+
 ---
 
 

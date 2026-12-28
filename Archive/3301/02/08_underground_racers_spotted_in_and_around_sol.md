@@ -4,25 +4,23 @@ title: Underground Racers Spotted In and Around Sol
 slug: underground_racers_spotted_in_and_around_sol
 date: '3301-02-08'
 source: GitHub
-summary: The Chelomy Vision fight club in Balaikda hosts unsanctioned aerial brawls
-  where pilots engage in unsafe combat above the station. Winners earn credits and
-  glory while losers end up in medical centres. Last week's stock Sidewinder event
-  was brutal, and this week's competition is expected to be fiercer with pilots flying
-  in from across the galaxy to prove their skills. Meetings occur weekly at 05:00
-  universal time.
-player_impact: Pilots can participate in the weekly unsanctioned fight club at Chelomy
-  Vision in Balaikda using stock Sidewinders.
+summary: The Chelomy Vision fight club in Balaikda hosts unsanctioned aerial brawls above the station.
+  Winners earn credits and glory, while losers often end up in medical centres; following a brutal stock
+  Sidewinder event, an even fiercer competition is expected as pilots gather weekly.
+player_impact: Pilots could participate in the weekly unsanctioned fight club above Chelomy Vision in
+  Balaikda, including events using stock Sidewinders, and compete for credits and prestige.
 persons: []
 groups:
 - Chelomy Vision Fight Club
 locations:
-- Sol
 - Balaikda
-- Chelomy Vision
 topics:
 - crime
-modern_impact: The Chelomy Vision fight club exemplified the dangerous underground
-  combat culture that flourished in frontier systems during the early 3300s.
+- combat
+- underground-racing
+modern_impact: The Chelomy Vision fight club exemplified the dangerous underground combat culture that
+  flourished during the early 3300s and offered independent pilots an alternative to sanctioned conflict
+  zones.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -32,6 +30,43 @@ related_uuids:
 - 4a52f193-5209-5e9a-b367-4293b3cd9272
 - a32a7693-c60a-50fa-87d9-09447bb36976
 - 88f4f5d3-7c7b-53ab-8792-11ba72313c82
+title_de: Untergrundrenner in und um Sol gesichtet
+summary_de: Der Chelomy-Vision-Kampfclub im Sternensystem Balaikda veranstaltet unkontrollierte und nicht
+  genehmigte Luftkämpfe über der Station. Die Gewinner erhalten Credits und Ruhm, während die Verlierer
+  häufig im Sanitätsbereich landen; nach einem brutalen Event mit werksmäßigen Sidewindern wird ein noch
+  härterer Wettbewerb erwartet, der wöchentlich stattfindet.
+player_impact_de: Piloten konnten am wöchentlichen, nicht genehmigten Kampfclub über Chelomy Vision in
+  Balaikda teilnehmen, einschließlich Veranstaltungen mit werksmäßigen Sidewindern, und dort um Credits
+  und Prestige kämpfen.
+modern_impact_de: Der Kampfclub von Chelomy Vision war ein Beispiel für die gefährliche Untergrundkampfkultur
+  der frühen 3300er-Jahre und bot unabhängigen Piloten eine Alternative zu offiziell genehmigten Konfliktzonen.
+body_de: 'Nicht genehmigter Kampfclub – Chelomy Vision, Balaikda
+
+
+  Der Krieg mag vorüber sein, doch in Balaikda lebt der Kampf mit der Ankunft des Chelomy-Vision-Kampfclubs
+  weiter.
+
+
+  In diesem Club liefern sich die Mitglieder unsichere, nicht genehmigte Schlägereien am Himmel über Chelomy
+  Vision. Der Gewinner kehrt bedeckt von Credits und Ruhm nach Hause, während die Verlierer einen Pass
+  für das gesamte Wochenende im Sanitätsbereich erhalten.
+
+
+  In der vergangenen Woche veranstaltete der Club ein Event mit werksmäßigen Sidewindern, und die Verwüstung
+  war brutal. Diese Woche wird der Wettbewerb noch erbitterter erwartet, doch wegen der vielen ausgeschriebenen
+  Credits dürften unabhängige Piloten von überall her anreisen, um zu beweisen, dass ihre Fähigkeiten
+  für ihren Lebensunterhalt ausreichen. Die Treffen finden wöchentlich statt, pünktlich um 05:00 Uhr Universalzeit.'
+entities:
+- name: Chelomy Vision
+  type: station
+  role: Location of the underground fight club
+- name: Balaikda
+  type: system
+  role: Star system hosting the unsanctioned brawls
+- name: Sidewinder
+  type: technology
+  role: Ship class used in the stock Sidewinder event
+arc_id: null
 ---
 
 

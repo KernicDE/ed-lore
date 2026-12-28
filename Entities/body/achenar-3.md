@@ -9,8 +9,8 @@ related_entities:
 - pilots-federation
 - imperial-naval-academy
 - achenar
-bio: 'Achenar 3 is a star system in the Elite Dangerous universe, significant from
-  3302-01-12 to 3302-01-12. Associated with Pilots Federation, Imperial Naval Academy. '
+bio: 'Achenar 3 is a star system in the Elite Dangerous universe, significant from 3302-01-12 to 3302-01-12.
+  Associated with Pilots Federation, Imperial Naval Academy. '
 system: Achenar
 body_type: High metal content world
 distance_to_arrival: 2336
@@ -36,6 +36,9 @@ materials:
   Cadmium: 1.61
   Yttrium: 1.24
   Tungsten: 1.14
+bio_de: Achenar 3 ist ein Sternensystem im Universum von Elite Dangerous und war vom 12.01.3302 bis zum
+  12.01.3302 von Bedeutung. Es ist mit der Pilotenföderation und der Imperial Naval Academy assoziiert.
+
 ---
 
 

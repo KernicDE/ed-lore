@@ -24,9 +24,12 @@ economy: Industrial
 second_economy: Extraction
 edsm_url: https://www.edsm.net/en/system/id/10562/name/Khasiri
 inara_url: https://inara.cz/elite/starsystem/?search=Khasiri
-bio: 'Khasiri is a star system in the Elite Dangerous universe, significant from 3301-02-13
-  to 3301-02-13. Associated with Federal Navy. '
+bio: 'Khasiri is a star system in the Elite Dangerous universe, significant from 3301-02-13 to 3301-02-13.
+  Associated with Federal Navy. '
 reserve: Major
+bio_de: Khasiri ist ein Sternsystem im Universum von Elite Dangerous, das vom 13.02.3301 bis zum 13.02.3301
+  von Bedeutung ist. Es ist der Federal Navy zugeordnet.
+
 ---
 
 <!-- AUTO-GENERATED -->

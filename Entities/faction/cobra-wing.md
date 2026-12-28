@@ -11,9 +11,12 @@ related_entities:
 - alliance
 - church-of-eternal-void
 - far-god-cult
-bio: 'An independent faction active in mid-3304, Cobra Wing pursued the controversial
-  goal of establishing Thargoid inter-species communication research at a new outpost
-  in the Ebor system.'
+bio: An independent faction active in mid-3304, Cobra Wing pursued the controversial goal of establishing
+  Thargoid inter-species communication research at a new outpost in the Ebor system.
+bio_de: Eine unabhängige Fraktion, die Mitte 3304 aktiv war, verfolgte Cobra Wing das umstrittene Ziel,
+  die interspeziesbezügliche Kommunikationsforschung mit den Thargoiden in einem neuen Außenposten im
+  Ebor-System zu etablieren.
+
 ---
 
 

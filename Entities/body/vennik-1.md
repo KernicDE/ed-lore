@@ -9,11 +9,10 @@ related_entities:
 - revolutionary-party-of-vennik
 - vennik-system
 - nixon-enterprise
-bio: Vennik 1 is a star system in the Elite Dangerous universe, significant from 3302-03-17
-  to 3302-03-31. Associated with Revolutionary Party of Vennik. The Revolutionary
-  Party of Vennik enters the final stage of its decades-long terraforming project
-  for Vennik 1. The Revolutionary Party of Vennik extends its terraforming campaign
-  for Vennik 1 by one week due to insufficient supplies of land-enrichment systems
+bio: Vennik 1 is a star system in the Elite Dangerous universe, significant from 3302-03-17 to 3302-03-31.
+  Associated with Revolutionary Party of Vennik. The Revolutionary Party of Vennik enters the final stage
+  of its decades-long terraforming project for Vennik 1. The Revolutionary Party of Vennik extends its
+  terraforming campaign for Vennik 1 by one week due to insufficient supplies of land-enrichment systems
   in nearby systems.
 system: Vennik
 body_type: Earth-like world
@@ -28,6 +27,12 @@ semi_major_axis: 1.174
 rotational_period: 0.5487
 radius: 6124.85
 earth_masses: 1.0311
+bio_de: Vennik 1 ist ein Sternensystem im Universum von Elite Dangerous, das vom 17.03.3302 bis zum 31.03.3302
+  von Bedeutung war. Es steht in Verbindung mit der Revolutionary Party of Vennik. Die Revolutionary Party
+  of Vennik erreicht die Endphase ihres jahrzehntelangen Terraforming-Projekts für Vennik 1. Aufgrund
+  unzureichender Versorgung mit Landanreicherungssystemen in benachbarten Systemen verlängert die Revolutionary
+  Party of Vennik ihre Terraforming-Kampagne für Vennik 1 um eine Woche.
+
 ---
 
 

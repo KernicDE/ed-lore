@@ -11,10 +11,15 @@ related_entities:
 - djaujas
 - khona
 - dohkwithi
-bio: Big G Corporation is a corporate in the Elite Dangerous universe, active from
-  3301-03-03 to 3301-03-03. Frequently linked with Hip 54692, Dohkwithi, Milelbis.
-  The Big G Corporation and the Alliance of Independent Systems announced that a dozen
-  planets in the Alliance terraforming programme are ready for final biochemical transformation.
+bio: Big G Corporation is a corporate in the Elite Dangerous universe, active from 3301-03-03 to 3301-03-03.
+  Frequently linked with Hip 54692, Dohkwithi, Milelbis. The Big G Corporation and the Alliance of Independent
+  Systems announced that a dozen planets in the Alliance terraforming programme are ready for final biochemical
+  transformation.
+bio_de: Big G Corporation ist ein Unternehmen im Universum von Elite Dangerous, das vom 3301-03-03 bis
+  zum 3301-03-03 aktiv war. Es wird häufig in Verbindung mit Hip 54692, Dohkwithi und Milelbis gebracht.
+  Big G Corporation und die Alliance of Independent Systems gaben bekannt, dass ein Dutzend Planeten im
+  Terraforming-Programm der Allianz bereit für die abschließende biochemische Umwandlung sind.
+
 ---
 
 

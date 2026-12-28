@@ -13,8 +13,8 @@ related_entities:
 - bd03-2338
 - antonio-de-andrade-vista
 - khasiri
-bio: 'Matteucci Terminal is a star system in the Elite Dangerous universe, significant
-  from 3301-02-13 to 3301-02-13. Associated with Federal Navy. '
+bio: 'Matteucci Terminal is a star system in the Elite Dangerous universe, significant from 3301-02-13
+  to 3301-02-13. Associated with Federal Navy. '
 distance_to_arrival: 50035.63469
 allegiance: Alliance
 government: Corporate
@@ -23,6 +23,9 @@ second_economy: Extraction
 have_market: true
 have_shipyard: true
 have_outfitting: true
+bio_de: Matteucci Terminal ist ein Sternensystem im Universum von Elite Dangerous, das vom 13.02.3301
+  bis zum 13.02.3301 von Bedeutung war. Es wird mit der Federal Navy in Verbindung gebracht.
+
 ---
 
 <!-- AUTO-GENERATED -->

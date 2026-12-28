@@ -11,12 +11,19 @@ related_entities:
 - kappa-fornacis
 - citizens-of-tradition
 - polahukuna-raiders
-bio: 'East India Company is a corporation active in Elite Dangerous lore from 3301-02-28
-  to 3301-09-06. Frequently associated with Federal Navy, Imperial Senate. Key activities
-  include: Six months after Onionhead was made illegal in Federal space, the Federation
-  launched a violent campaign against Kappa Fornacis farmers led by Geor...; Two war
-  updates: (1) The Federal Navy-Polahukuna Raiders conflict shifted as the Federation
-  began construction of a new Farragut-class battlecruise...'
+bio: 'East India Company is a corporation active in Elite Dangerous lore from 3301-02-28 to 3301-09-06.
+  Frequently associated with Federal Navy, Imperial Senate. Key activities include: Six months after Onionhead
+  was made illegal in Federal space, the Federation launched a violent campaign against Kappa Fornacis
+  farmers led by Geor...; Two war updates: (1) The Federal Navy-Polahukuna Raiders conflict shifted as
+  the Federation began construction of a new Farragut-class battlecruise...'
+bio_de: 'East India Company ist ein Unternehmen, das im Elite-Dangerous-Lore vom 28.02.3301 bis zum 06.09.3301
+  aktiv ist. Es wird häufig mit der Federal Navy und dem Imperial Senate in Verbindung gebracht. Zu den
+  wichtigsten Aktivitäten gehören: Sechs Monate nachdem Onionhead im Raum der Föderation verboten wurde,
+  startete die Föderation eine gewaltsame Kampagne gegen die von Geor... angeführten Farmer von Kappa
+  Fornacis; Zwei Kriegsaktualisierungen: (1) Der Konflikt zwischen der Federal Navy und den Polahukuna
+  Raiders verschob sich, als die Föderation mit dem Bau eines neuen Schlachtkreuzers der Farragut-Klasse
+  begann...'
+
 ---
 
 

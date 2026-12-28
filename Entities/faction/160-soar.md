@@ -11,9 +11,12 @@ related_entities:
 - tshang-city
 - california-nebula
 - california-sector-ba-a-e6
-bio: 'An Alliance faction active in late 3302, 160 SOAR coordinated supply drives
-  to support California Nebula colonisation efforts from its base at Tshang City in
-  the Furuhjelm III-674 system.'
+bio: An Alliance faction active in late 3302, 160 SOAR coordinated supply drives to support California
+  Nebula colonisation efforts from its base at Tshang City in the Furuhjelm III-674 system.
+bio_de: Eine Fraktion der Allianz, die Ende des Jahres 3302 aktiv war. 160 SOAR koordinierte von ihrem
+  Stützpunkt in der Tshang City im System Furuhjelm III-674 aus Versorgungsaktionen zur Unterstützung
+  der Kolonisierungsbemühungen im Kalifornischen Nebel.
+
 ---
 
 

@@ -11,9 +11,12 @@ related_entities:
 - core-dynamics
 - metadrive-inc
 - chi-orionis
-bio: 'Galactic Finance Times is a media in the Elite Dangerous universe, active from
-  3302-08-12 to 3302-08-12. Frequently linked with Core Dynamics, Sirius, MetaDrive
-  Inc.. '
+bio: 'Galactic Finance Times is a media in the Elite Dangerous universe, active from 3302-08-12 to 3302-08-12.
+  Frequently linked with Core Dynamics, Sirius, MetaDrive Inc.. '
+bio_de: Galactic Finance Times ist ein Medienunternehmen im Universum von Elite Dangerous, das vom 12.08.3302
+  bis zum 12.08.3302 aktiv war. Es wird häufig mit Core Dynamics, Sirius und MetaDrive Inc. in Verbindung
+  gebracht.
+
 ---
 
 

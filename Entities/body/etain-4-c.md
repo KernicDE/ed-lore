@@ -9,11 +9,10 @@ related_entities:
 - federal-intelligence-agency
 - vox-galactica
 - far-god-cult
-bio: Etain 4 c is a star system in the Elite Dangerous universe, significant from
-  3305-03-23 to 3305-03-30. Associated with Federal Intelligence Agency, Far God cult,
-  Vox Galactica. The FIA discovers an intact cryogenic pod containing a survivor beneath
-  a collapsed chamber at an abandoned Far God cult outpost on Etain 4 c, reviving
-  efforts to locate a missing undercover agent.
+bio: Etain 4 c is a star system in the Elite Dangerous universe, significant from 3305-03-23 to 3305-03-30.
+  Associated with Federal Intelligence Agency, Far God cult, Vox Galactica. The FIA discovers an intact
+  cryogenic pod containing a survivor beneath a collapsed chamber at an abandoned Far God cult outpost
+  on Etain 4 c, reviving efforts to locate a missing undercover agent.
 system: Etain
 body_type: Icy body
 distance_to_arrival: 2344
@@ -39,6 +38,12 @@ materials:
   Niobium: 0.82
   Tin: 0.74
   Yttrium: 0.71
+bio_de: Etain 4 c ist ein Sternsystem im Universum von Elite Dangerous, das vom 23.03.3305 bis zum 30.03.3305
+  von besonderer Bedeutung war. Es steht in Verbindung mit der Federal Intelligence Agency, dem Far-God-Kult
+  und Vox Galactica. Die FIA entdeckt in einem eingestürzten Raum einer verlassenen Außenstation des Far-God-Kults
+  auf Etain 4 c eine intakte Kryokapsel mit einem Überlebenden und beleb dies; dadurch wird die Suche
+  nach einem vermissten Undercover-Agenten wieder aufgenommen.
+
 ---
 
 

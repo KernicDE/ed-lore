@@ -11,10 +11,9 @@ related_entities:
 - nationals-of-themiscrya
 - themiscrya
 - bamford-station
-bio: Lily May is a star system in the Elite Dangerous universe, significant from 3301-03-31
-  to 3301-03-31. Associated with Nationals of Themiscrya. They fortified their headquarters
-  on Lily May and acquired a satellite defence system for Bamford Station, which was
-  sold to them by Patreus's representatives.
+bio: Lily May is a star system in the Elite Dangerous universe, significant from 3301-03-31 to 3301-03-31.
+  Associated with Nationals of Themiscrya. They fortified their headquarters on Lily May and acquired
+  a satellite defence system for Bamford Station, which was sold to them by Patreus's representatives.
 distance_to_arrival: 616
 gravity: 1.2145
 surface_temperature: 305
@@ -26,6 +25,11 @@ semi_major_axis: 1.235
 rotational_period: 2.1565
 radius: 6674.45
 earth_masses: 1.33
+bio_de: Lily May ist ein Sternsystem im Universum von Elite Dangerous, das vom 31.03.3301 bis zum 31.03.3301
+  von Bedeutung war. Es ist mit den Nationals of Themiscrya verbunden. Diese befestigten ihren Hauptsitz
+  auf Lily May und erwarben ein Satelliten-Verteidigungssystem für Bamford Station, das ihnen von Patreus’
+  Vertretern verkauft wurde.
+
 ---
 
 

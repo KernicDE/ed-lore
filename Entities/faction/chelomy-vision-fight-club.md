@@ -9,10 +9,14 @@ related_entities:
 - sol
 - balaikda
 - chelomy-vision
-bio: Chelomy Vision Fight Club is a organization in the Elite Dangerous universe,
-  active from 3301-02-08 to 3301-02-08. Frequently linked with Balaikda, Chelomy Vision,
-  Sol. The Chelomy Vision fight club in Balaikda hosts unsanctioned aerial brawls
-  where pilots engage in unsafe combat above the station.
+bio: Chelomy Vision Fight Club is a organization in the Elite Dangerous universe, active from 3301-02-08
+  to 3301-02-08. Frequently linked with Balaikda, Chelomy Vision, Sol. The Chelomy Vision fight club in
+  Balaikda hosts unsanctioned aerial brawls where pilots engage in unsafe combat above the station.
+bio_de: Chelomy Vision Fight Club ist eine Organisation im Elite-Dangerous-Universum, die vom 08.02.3301
+  bis zum 08.02.3301 aktiv war. Sie steht häufig in Verbindung mit Balaikda, Chelomy Vision und Sol. Der
+  Chelomy Vision Fight Club in Balaikda veranstaltet nicht genehmigte Luftkämpfe, bei denen Piloten in
+  unsicherem Kampf über dem Sternenhafen gegeneinander antreten.
+
 ---
 
 

@@ -9,12 +9,11 @@ last_seen_date: '3302-02-05'
 mention_count: 1
 related_entities:
 - monolith
-bio: Altais 2B is a star system in the Elite Dangerous universe, significant from
-  3302-02-05 to 3302-02-05. The first round of the Galactic Base-Jumping Open takes
-  place at the 'monolith' on Altais 2B, a six-kilometre high tabletop ideal for SRV
-  base jumping.
+bio: Altais 2B is a star system in the Elite Dangerous universe, significant from 3302-02-05 to 3302-02-05.
+  The first round of the Galactic Base-Jumping Open takes place at the 'monolith' on Altais 2B, a six-kilometre
+  high tabletop ideal for SRV base jumping.
 distance_to_arrival: 260
-gravity: 0.0550
+gravity: 0.055
 surface_temperature: 897
 terraforming_state: Not terraformable
 atmosphere_type: No atmosphere
@@ -36,6 +35,10 @@ materials:
   Niobium: 1.29
   Antimony: 1.16
   Tin: 1.13
+bio_de: Altais 2B ist ein Sternensystem im Elite-Dangerous-Universum, das vom 05.02.3302 bis zum 05.02.3302
+  von Bedeutung ist. Die erste Runde der Galactic Base-Jumping Open findet am „Monolith“ auf Altais 2B
+  statt, einer sechs Kilometer hohen Tafel, die sich ideal für SRV-Base-Jumps eignet.
+
 ---
 
 <!-- AUTO-GENERATED -->
