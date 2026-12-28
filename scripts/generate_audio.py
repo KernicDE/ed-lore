@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 generate_audio.py — Incremental TTS audio generation for GalNet articles.
-Uses Gradium Phonon (ptts, local CPU inference) with Maeve (EN) and Mika (DE,
+Uses Gradium Phonon (ptts, local CPU inference) with Teddy (EN) and Mika (DE,
 articles with body_de only). WAV output is encoded to MP3 via ffmpeg.
 """
 import argparse
@@ -34,7 +34,7 @@ LANG_CONFIG = {
         "lang": "en",
         "model": "hf://gradium/phonon-31m-en",
         "quant": "q8_0",
-        "voice": "Maeve",
+        "voice": "Teddy",
         "manifest": MANIFEST_PATH,
         "audio_dir": AUDIO_DIR,
         "date_joiner": "on",

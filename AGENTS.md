@@ -47,7 +47,7 @@ This project is **"The GalNet Chronicle"** — an archive and knowledge system f
 | Package manager | `pnpm` |
 | Deployment | GitHub Actions → GitHub Pages |
 | Audio hosting | Cloudflare R2 (public bucket) |
-| TTS | Gradium Phonon (`ptts`, local CPU): EN `phonon-31m-en` voice `Maeve` (Apache-2.0), DE `phonon-40m-de` voice `Mika` (CC BY-NC 4.0, gated → `HF_TOKEN` secret) |
+| TTS | Gradium Phonon (`ptts`, local CPU): EN `phonon-31m-en` voice `Teddy` (changed from Maeve 2026-12-28; voice is part of manifest hash so all EN audio re-synthesized with Teddy) (Apache-2.0), DE `phonon-40m-de` voice `Mika` (CC BY-NC 4.0, gated → `HF_TOKEN` secret) |
 
 Python dependencies: `pyyaml`, `httpx`, `tqdm`, `ptts`, `requests` (plus `ffmpeg` for WAV→MP3 encoding)
 
