@@ -160,9 +160,48 @@ jobs:
         run: |
           git config user.name "github-actions"
           git config user.email "github-actions@github.com"
-          git add scripts/audio_manifest.json scripts/audio_manifest_de.json
-          git diff --cached --quiet || git commit -m "Update audio manifests [skip ci]"
-          (git pull --rebase origin main && git push origin main) || true
+          cp scripts/audio_manifest.json /tmp/am_en.json
+          cp scripts/audio_manifest_de.json /tmp/am_de.json
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            # Reset tracked workspace files (e.g. build_graph outputs that would
+            # otherwise block git pull --rebase); keep generated MP3 dirs.
+            git reset --hard origin/main
+            python3 - <<'EOF'
+          import json
+
+          for tmp, dst in [("/tmp/am_en.json", "scripts/audio_manifest.json"), ("/tmp/am_de.json", "scripts/audio_manifest_de.json")]:
+              local = json.load(open(tmp))
+              try:
+                  remote = json.load(open(dst))
+              except Exception:
+                  remote = {}
+              # Union of keys so entries pushed by other runs are never dropped;
+              # this run's freshly written hashes take precedence on overlap.
+              merged = {**remote, **local}
+              with open(dst, "w", encoding="utf-8") as fh:
+                  json.dump(merged, fh, indent=2)
+          EOF
+            cp scripts/audio_manifest.json /tmp/am_en.json
+            cp scripts/audio_manifest_de.json /tmp/am_de.json
+            git add scripts/audio_manifest.json scripts/audio_manifest_de.json
+            if git diff --cached --quiet; then
+              echo "Manifests already up to date on main"
+              pushed=1
+              break
+            fi
+            git commit -m "Update audio manifests [skip ci]"
+            if git push origin main; then
+              pushed=1
+              break
+            fi
+            sleep 15
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "ERROR: audio manifest push failed after 5 attempts" >&2
+            exit 1
+          fi
 
       - name: Save EN audio cache
         uses: actions/cache@v5

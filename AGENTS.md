@@ -235,11 +235,12 @@ Test without API key: `python scripts/llm_enrich.py --dry-run` and `python scrip
 
 1. `audio-generation` workflow runs hourly (or manual trigger)
 2. Restores MP3 cache + manifest cache from GitHub Actions Cache
-3. Generates missing/changed audio via `scripts/generate_audio.py` (Phonon via `ptts` on CPU; manifest hash covers model + voice + text; dates are spoken as "16 December 3311" / "16. Dezember 3311"). Scheduled runs cap synthesis at 25 min EN + 15 min DE (newest first); manual `full_rebuild` caps at 3 h EN + 2 h DE (GitHub job limit is 6 h). DE requires GitHub Secret `HF_TOKEN` and CC BY-NC 4.0 attribution to Gradium. Public repo → GitHub-hosted runner minutes are free.
+3. Generates missing/changed audio via `scripts/generate_audio.py` (Phonon via `ptts` on CPU; manifest hash covers model + voice + text; dates are spoken as "16 December 3311" / "16. Dezember 3311"). Queue order: articles without a manifest entry (brand-new audio) first (newest first), then hash-changed/missing-file entries (`build_queue`), so voice-model hash migrations never starve new articles. Scheduled runs cap synthesis at 25 min EN + 15 min DE; manual `full_rebuild` caps at 3 h EN + 2 h DE (GitHub job limit is 6 h). DE requires GitHub Secret `HF_TOKEN` and CC BY-NC 4.0 attribution to Gradium. Public repo → GitHub-hosted runner minutes are free.
 4. Uploads MP3s to **Cloudflare R2** via `scripts/sync_audio_to_r2.py`
    - Uses MD5/etag comparison to skip already-uploaded files
 5. Removes MP3s from build, builds Astro site, deploys
-6. Saves MP3 cache for next run
+6. Commits & pushes `scripts/audio_manifest*.json`: backs up manifests to `/tmp`, resets tracked workspace files to freshly fetched `origin/main` (avoids `unstaged changes` rebase failure from `build_graph` outputs), merges manifest dicts as a key union (local hashes win, remote-only keys kept), commits and pushes with 5 retries — fails the step visibly on failure instead of swallowing errors with `|| true`. The post-job `actions/cache` step then caches the same merged manifests.
+7. Saves MP3 cache for next run
 
 ### R2 Configuration
 

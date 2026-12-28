@@ -208,6 +208,29 @@ def generate_one(tts: "ptts.TTS", text: str, output_path: Path, ffmpeg_bin: str)
                 pass
 
 
+def build_queue(articles, manifest, audio_dir, cfg, voice, batch_size=0):
+    queue_new = []
+    queue_refresh = []
+    missing_files = 0
+    for uuid, fm, body in articles:
+        tts_text = build_tts_text(fm, body, cfg)
+        text_hash = compute_hash(tts_text, cfg["model"], voice)
+        output_path = audio_dir / f"{uuid}.mp3"
+        if manifest.get(uuid) == text_hash and output_path.exists():
+            continue
+        if manifest.get(uuid) == text_hash and not output_path.exists():
+            missing_files += 1
+        item = (uuid, tts_text, output_path, text_hash)
+        if uuid not in manifest:
+            queue_new.append(item)
+        else:
+            queue_refresh.append(item)
+    queue = queue_new + queue_refresh
+    if batch_size > 0:
+        queue = queue[:batch_size]
+    return queue, missing_files
+
+
 def main():
     parser = argparse.ArgumentParser(description="Generate TTS audio for GalNet articles")
     parser.add_argument("--lang", choices=["en", "de"], default="en",
@@ -259,21 +282,8 @@ def main():
     reverse = args.sort == "recent"
     articles.sort(key=lambda x: str(x[1].get("date", "")), reverse=reverse)
 
-    queue = []
-    missing_files = 0
-    for uuid, fm, body in articles:
-        tts_text = build_tts_text(fm, body, cfg)
-        text_hash = compute_hash(tts_text, cfg["model"], voice)
-        output_path = audio_dir / f"{uuid}.mp3"
-        if manifest.get(uuid) == text_hash and output_path.exists():
-            continue
-        if manifest.get(uuid) == text_hash and not output_path.exists():
-            missing_files += 1
-
-        queue.append((uuid, tts_text, output_path, text_hash))
-
-        if args.batch_size > 0 and len(queue) >= args.batch_size:
-            break
+    queue, missing_files = build_queue(articles, manifest, audio_dir, cfg, voice, args.batch_size)
+    new_count = sum(1 for item in queue if item[0] not in manifest)
 
     valid_uuids = {uuid for uuid, _, _ in articles}
     stale = [u for u in list(manifest.keys()) if u not in valid_uuids]
@@ -290,7 +300,7 @@ def main():
             print(f"  Also removed {removed_mp3s} stale MP3 files")
         manifest_path.write_text(json.dumps(manifest, indent=2), encoding="utf-8")
 
-    print(f"Need to generate: {len(queue)} articles (skipped {len(articles) - len(queue)})", flush=True)
+    print(f"Need to generate: {len(queue)} articles (skipped {len(articles) - len(queue)}) — {new_count} new audio, {len(queue) - new_count} voice/hash refresh", flush=True)
     if missing_files:
         print(f"  ({missing_files} had manifest entries but missing MP3 files)")
     if not queue:
