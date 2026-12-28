@@ -5,9 +5,13 @@ type: person
 first_seen_date: '3312-01-28'
 last_seen_date: '3312-06-10'
 mention_count: 3
-bio: Dr. Roy Casimir is a prominent figure in the Elite Dangerous universe, active
-  from 3312-01-28 to 3312-04-07. Closely associated with October Consortium, Holloway
-  Bioscience Institute. Roy Casimir publishes first public Radicoida unica study.
+bio: Dr. Roy Casimir is a prominent figure in the Elite Dangerous universe, active from 3312-01-28 to
+  3312-04-07. Closely associated with October Consortium, Holloway Bioscience Institute. Roy Casimir publishes
+  first public Radicoida unica study.
+bio_de: Dr. Roy Casimir ist eine bedeutende Persönlichkeit im Universum von Elite Dangerous und war vom
+  28.01.3312 bis zum 07.04.3312 aktiv. Er ist eng mit October Consortium und dem Holloway Bioscience Institute
+  verbunden. Roy Casimir veröffentlicht die erste öffentliche Studie über Radicoida unica.
+
 ---
 
 

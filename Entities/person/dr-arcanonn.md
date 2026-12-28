@@ -5,9 +5,12 @@ type: person
 first_seen_date: '3301-05-04'
 last_seen_date: '3301-05-23'
 mention_count: 4
-bio: 'The founder of the Canonn Interstellar Research Group, Dr Arcanonn was among
-  the first scientists to successfully recover and study an Unknown Artefact, challenging
-  Federal secrecy over alien technology.'
+bio: The founder of the Canonn Interstellar Research Group, Dr Arcanonn was among the first scientists
+  to successfully recover and study an Unknown Artefact, challenging Federal secrecy over alien technology.
+bio_de: Der Gründer der Canonn Interstellar Research Group, Dr. Arcanonn, gehörte zu den ersten Wissenschaftlern,
+  die erfolgreich ein Unbekanntes Artefakt bargen und untersuchten, und stellte sich damit der Geheimhaltung
+  der Föderation bezüglich außerirdischer Technologie entgegen.
+
 ---
 
 

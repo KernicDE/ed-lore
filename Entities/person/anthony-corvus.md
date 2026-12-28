@@ -5,9 +5,13 @@ type: person
 first_seen_date: '3301-09-09'
 last_seen_date: '3301-10-28'
 mention_count: 3
-bio: 'A general in the Imperial Navy, Anthony Corvus publicly challenged Senator Denton
-  Patreus''s optimistic assessments of the Emperor''s Dawn campaign in late 3301, warning
-  that the insurgents operated as a resilient cell network.'
+bio: A general in the Imperial Navy, Anthony Corvus publicly challenged Senator Denton Patreus's optimistic
+  assessments of the Emperor's Dawn campaign in late 3301, warning that the insurgents operated as a resilient
+  cell network.
+bio_de: Ein General der kaiserlichen Flotte, Anthony Corvus, stellte Ende 3301 öffentlich die optimistischen
+  Einschätzungen von Senator Denton Patreus zur Kampagne gegen Emperor's Dawn infrage und warnte, dass
+  die Aufständischen als widerstandsfähiges Zellennetzwerk agierten.
+
 ---
 
 

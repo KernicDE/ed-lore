@@ -5,12 +5,17 @@ type: person
 first_seen_date: '3302-02-15'
 last_seen_date: '3302-07-22'
 mention_count: 3
-bio: Commander Seneh is a pilot in the Elite Dangerous universe, active from 3302-02-15
-  to 3302-07-22. Closely associated with Buckyball Racing Club, Grant Academics, Pilots
-  Federation. Veteran pilots will escort students from the Exigus campus to tourism
-  hotspots in the region from 18-26 March, with Commander Seneh coordinating the event.
-  Event organiser Commander Seneh defends it as community outreach with safety as
-  the priority.
+bio: Commander Seneh is a pilot in the Elite Dangerous universe, active from 3302-02-15 to 3302-07-22.
+  Closely associated with Buckyball Racing Club, Grant Academics, Pilots Federation. Veteran pilots will
+  escort students from the Exigus campus to tourism hotspots in the region from 18-26 March, with Commander
+  Seneh coordinating the event. Event organiser Commander Seneh defends it as community outreach with
+  safety as the priority.
+bio_de: Commander Seneh ist ein Pilot im Elite-Dangerous-Universum, der vom 15.02.3302 bis zum 22.07.3302
+  aktiv war. Er ist eng mit dem Buckyball Racing Club, Grant Academics und der Pilotenföderation verbunden.
+  Erfahrene Piloten werden vom 18. bis zum 26. März Studenten vom Exigus-Campus zu Tourismus-Hotspots
+  in der Region eskortieren, wobei Commander Seneh die Koordination der Veranstaltung übernimmt. Der Veranstalter
+  Commander Seneh verteidigt das Event als Gemeinschaftsarbeit, bei der Sicherheit oberste Priorität hat.
+
 ---
 
 

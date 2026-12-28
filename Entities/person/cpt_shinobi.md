@@ -5,8 +5,10 @@ type: person
 first_seen_date: '3301-07-21'
 last_seen_date: '3301-07-21'
 mention_count: 1
-bio: Cpt_Shinobi is a Commander mentioned in GalNet reports from the Elite Dangerous
-  universe.
+bio: Cpt_Shinobi is a Commander mentioned in GalNet reports from the Elite Dangerous universe.
+bio_de: Cpt_Shinobi ist ein Commander, der in GalNet-Berichten aus dem Universum von Elite Dangerous erwähnt
+  wird.
+
 ---
 
 

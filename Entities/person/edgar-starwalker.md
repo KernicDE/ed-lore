@@ -5,10 +5,14 @@ type: person
 first_seen_date: '3301-07-29'
 last_seen_date: '3301-08-26'
 mention_count: 3
-bio: Edgar Starwalker is a commander in the Elite Dangerous universe, active from
-  3301-07-29 to 3301-08-26. Closely associated with Kumo Crew, Lavigny's Legion. Commander
-  Edgar Starwalker, aligned with Arissa Lavigny-Duval, questioned prioritising distant
-  systems over corruption on Imperial doorsteps.
+bio: Edgar Starwalker is a commander in the Elite Dangerous universe, active from 3301-07-29 to 3301-08-26.
+  Closely associated with Kumo Crew, Lavigny's Legion. Commander Edgar Starwalker, aligned with Arissa
+  Lavigny-Duval, questioned prioritising distant systems over corruption on Imperial doorsteps.
+bio_de: Edgar Starwalker ist ein Kommandeur im Universum von Elite Dangerous, der vom 29.07.3301 bis zum
+  26.08.3301 aktiv war. Er stand in enger Verbindung mit Kumo Crew und Lavigny’s Legion. Kommandeur Edgar
+  Starwalker, der Arissa Lavigny-Duval nahestand, stellte die Priorisierung ferner Systeme angesichts
+  der Korruption vor der Haustür des Imperiums infrage.
+
 ---
 
 

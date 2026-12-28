@@ -5,12 +5,18 @@ type: person
 first_seen_date: '3301-03-10'
 last_seen_date: '3301-03-13'
 mention_count: 2
-bio: Éamonn Uí Laoghaire is a diplomat in the Elite Dangerous universe, active from
-  3301-03-10 to 3301-03-13. Closely associated with Crimson State Group, Alliance,
-  Federation. In response, Éamonn Uí Laoghaire offered generous payouts to independent
-  pilots supporting Lugh at Balandin Gateway. Ambassador Éamonn Uí Laoghaire declared
-  Lugh a sovereign state and invoked ancient prophecy from the 'Leabhar Gabhála Lugh'
-  that the Sons of Conn would aid Lugh in its time of need.
+bio: Éamonn Uí Laoghaire is a diplomat in the Elite Dangerous universe, active from 3301-03-10 to 3301-03-13.
+  Closely associated with Crimson State Group, Alliance, Federation. In response, Éamonn Uí Laoghaire
+  offered generous payouts to independent pilots supporting Lugh at Balandin Gateway. Ambassador Éamonn
+  Uí Laoghaire declared Lugh a sovereign state and invoked ancient prophecy from the 'Leabhar Gabhála
+  Lugh' that the Sons of Conn would aid Lugh in its time of need.
+bio_de: Éamonn Uí Laoghaire ist ein Diplomat im Universum von Elite Dangerous, der vom 10.03.3301 bis
+  zum 13.03.3301 aktiv war. Eng verbunden mit Crimson State Group, Allianz und Föderation. Als Reaktion
+  bot Éamonn Uí Laoghaire unabhängigen Piloten großzügige Zahlungen für ihre Unterstützung Lughs am Balandin
+  Gateway an. Botschafter Éamonn Uí Laoghaire erklärte Lugh zu einem souveränen Staat und berief sich
+  auf eine uralte Prophezeiung aus dem „Leabhar Gabhála Lugh“, wonach die Söhne Conns Lugh in seiner Not
+  beistehen würden.
+
 ---
 
 
