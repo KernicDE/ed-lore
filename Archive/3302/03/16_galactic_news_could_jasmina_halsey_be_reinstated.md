@@ -4,24 +4,25 @@ title: Galactic News  Could Jasmina Halsey be Reinstated
 slug: galactic_news_could_jasmina_halsey_be_reinstated
 date: '3302-03-16'
 source: GitHub
-summary: Following former President Jasmina Halsey's rescue from Starship One, some
-  Federal politicians suggest she should serve out the remainder of her term. Legal
-  advisor Simon Newell believes reinstatement is unlikely given the prior vote of
-  no confidence and official termination of her presidency.
-player_impact: None
+summary: Following former Federal President Jasmina Halsey’s rescue from the wreckage of Starship One,
+  some senior Federal politicians argue that she should serve out the remainder of her term. Legal adviser
+  Simon Newell considers reinstatement unlikely, citing the vote of no confidence against her and the
+  official termination of her presidency.
+player_impact: Not specifically mentioned
 persons:
 - Jasmina Halsey
 - Simon Newell
 groups:
 - Federal Times
 - Federal government
-locations:
-- Federation
+locations: []
 topics:
-- humanitarian
-- ship
+- politics
+- federation
+- rescue
 arc_id: halsey-presidency
-modern_impact: President Halsey's controversial military orders strain Federal politics.
+modern_impact: The article documents the unresolved constitutional consequences of Halsey’s disappearance
+  and rescue, a key episode in the Federal political crisis surrounding Starship One and her presidency.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -30,6 +31,47 @@ related_uuids:
 - 30b62ae4-134e-5e1b-9f6b-5d85168c500e
 - 8bfdda30-eb6e-5e5a-88b1-b2ae7afd7a95
 - 8b508bb1-826b-5f8a-90b0-b3d76bcd5570
+title_de: 'Galaktische Nachrichten: Könnte Jasmina Halsey wieder eingesetzt werden?'
+summary_de: Nach der Rettung der ehemaligen Föderationspräsidentin Jasmina Halsey aus dem Wrack der Starship
+  One vertreten einige hochrangige föderale Politiker die Ansicht, dass sie die restliche Amtszeit zu
+  Ende führen sollte. Der Rechtsberater Simon Newell hält eine Wiedereinsetzung angesichts des Misstrauensvotums
+  und der offiziellen Beendigung ihrer Präsidentschaft für unwahrscheinlich.
+player_impact_de: Nicht konkret erwähnt.
+modern_impact_de: Der Artikel dokumentiert die ungeklärten verfassungsrechtlichen Folgen von Halseys Verschwinden
+  und Rettung – eine Schlüsselepisode der föderalen politischen Krise rund um die Starship One und ihre
+  Präsidentschaft.
+body_de: 'Im Anschluss an die außerordentliche Rettung der ehemaligen föderalen Präsidentin Jasmina Halsey,
+  deren Rettungskapsel aus den Trümmern der Starship One geborgen wurde, wird über ihre mögliche Rückkehr
+  an die Macht spekuliert. Nach Angaben einer anonymen Quelle innerhalb der föderalen Regierung haben
+  mehrere hochrangige Politiker die Ansicht vertreten, dass Halsey die restliche Amtszeit zu Ende führen
+  dürfen sollte, sofern sie sich vollständig erholt.
+
+
+  Simon Newell, ein Rechtsberater der föderalen Regierung, sprach heute Vormittag mit der Federal Times.
+
+
+  „Es gibt keinen direkten Präzedenzfall für diese Situation, daher lässt sich nur schwer mit Sicherheit
+  etwas sagen. Ich weiß, dass einige Regierungsmitglieder der Meinung sind, Halsey sollte wieder eingesetzt
+  werden, doch ich halte ein solches Ergebnis für unwahrscheinlich. Als Halsey verschwand, stand sie bereits
+  vor einem Misstrauensvotum, und ihre Präsidentschaft wurde offiziell beendet, damit eine neue Präsidentin
+  gewählt werden konnte. Ich vermute, dass das Gesetz im Falle eines Rechtsstreits das damals abgegebene
+  Misstrauensvotum bestätigen würde.“'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President whose possible reinstatement is debated
+- name: Simon Newell
+  type: person
+  role: Legal adviser to the Federal government
+- name: Federation
+  type: faction
+  role: Federal government and political system affected by the succession dispute
+- name: Federal Times
+  type: faction
+  role: News publication interviewing Simon Newell
+- name: Starship One
+  type: technology
+  role: Presidential vessel from whose wreckage Halsey was rescued
 ---
 
 

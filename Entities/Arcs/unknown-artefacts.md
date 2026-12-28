@@ -18,11 +18,11 @@ description: The mystery of Unknown Artefacts—later identified as Thargoid sen
 summary: The mystery of Unknown Artefacts—later identified as Thargoid probes—that caused equipment malfunctions
   and hinted at alien presence before open contact.
 status: Identified
-outcome: Unknown Artefacts, now identified as Thargoid probes, remain recognised as harbingers of the
-  Thargoid return. The probes caused starport malfunctions, later remedied with meta-alloys, while Ishmael
-  Palin’s appeal concluded and he retired from active research. Canonn remains active in related investigation.
-  Ancient ruins and the Martian relic have broadened archaeological research but remain separate from
-  the probes’ established Thargoid origin.
+outcome: Unknown Artefacts are recognised as Thargoid probes and regarded as harbingers of the Thargoid
+  return. Their technological plague crippled starports until meta-alloys remedied the malfunctions. Ishmael
+  Palin’s research appeal has concluded, and he has retired from active research; the Firefly Fandango
+  theory has been disproven. Canonn remains active in related investigations. Ancient ruins and the Martian
+  relic have broadened archaeological research but are unrelated to the probes’ established Thargoid origin.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
@@ -53,13 +53,30 @@ phases:
 - Freelance Report  Dr Arcanonn Comments on Palin's Retirement (3302-04-22)
 - Galactic News  Services Suspended at Fozard Dock (3302-04-18)
 - Galactic News  Ishmael Palin to Retire from Active Research (3302-04-15)
-article_count: 53
-outcome_de: Unbekannte Artefakte, die inzwischen als Thargoiden-Sonden identifiziert sind, gelten weiterhin
-  als Vorboten der Rückkehr der Thargoiden. Die Sonden verursachten Störungen in Starports, die später
-  mit Meta-Legierungen behoben wurden; Ishmael Palins Aufruf wurde abgeschlossen, und er zog sich aus
-  der aktiven Forschung zurück. Canonn forscht weiterhin zu verwandten Fragen. Antike Ruinen und das Relikt
-  vom Mars haben die archäologische Forschung erweitert, stehen aber getrennt von der nachgewiesenen thargoidischen
-  Herkunft der Sonden.
+- Freelance Report  Firefly Fandango Theory Disproven (3302-04-04)
+- Galactic News  Concern over New Ship Modules (3302-04-01)
+- Galactic News  Meta Alloys Appeal Comes to an End (3302-03-31)
+- Freelance Report  Dr Arcanonn Supporting Meta Alloy Drive (3302-03-29)
+- Community Goal  Neutralising the Unknown Artefact Threat (3302-03-24)
+- Galactic News  Canonn Campaign Comes to an End (3302-03-17)
+- Galactic News  Breakthrough in the Fight against Technological Plague (3302-03-15)
+- Freelance Report  Canonn Scientist Observes Firefly Fandango (3302-03-15)
+- Galactic News  Ishmael Palin Describes Kidnapping (3302-03-14)
+- Community Goal  Canonn Launches Outpost Campaign (3302-03-10)
+- Galactic News  Professor Ishmael Palin Found (3302-03-05)
+- Galactic News  Technological Plague Continues to Threaten Starports (3302-02-24)
+- Freelance Report  Dr Arcanonn Speculates on Palin's Disappearance (3302-02-15)
+- Galactic News  Professor Ishmael Palin Missing (3302-02-09)
+- Galactic News  Ishmael Palin to Depart for Maia b1ba (3302-02-07)
+- Freelance Report  Detail of Dr Arcanonn Death Threats Revealed (3302-02-05)
+- Galactic News  Professor Ishmael Palin Announces Breakthrough (3302-01-28)
+article_count: 62
+outcome_de: Unbekannte Artefakte gelten als Thargoid-Sonden und werden als Vorboten der Rückkehr der Thargoiden
+  betrachtet. Ihre technologische Seuche lähmte Raumhäfen, bis Meta-Legierungen die Störungen beseitigten.
+  Ishmael Palins Forschungsaufruf ist beendet, und er hat sich aus der aktiven Forschung zurückgezogen;
+  die „Firefly-Fandango“-Theorie wurde widerlegt. Canonn betreibt weiterhin verwandte Untersuchungen.
+  Antike Ruinen und das Marsrelikt haben die archäologische Forschung erweitert, stehen jedoch in keinem
+  Zusammenhang mit der nachgewiesenen Thargoid-Herkunft der Sonden.
 
 ---
 

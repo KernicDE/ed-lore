@@ -4,11 +4,11 @@ title: Galactic News  Denton Patreus Receives Promotion
 slug: galactic_news_denton_patreus_receives_promotion
 date: '3302-02-22'
 source: GitHub
-summary: Emperor Arissa Lavigny-Duval promotes Senator Denton Patreus to Admiral of
-  the Fleet following his triumph over Emperor's Dawn. She praises his remarkable
-  resolve and ability to act with conviction. A formal inauguration ceremony will
-  take place on Capitol next week.
-player_impact: None
+summary: Emperor Arissa Lavigny-Duval promotes Senator Denton Patreus to Admiral of the Fleet following
+  his victory over Emperor's Dawn. She praises his resolve and conviction and says no one is more suited
+  to command the Imperial Navy. A formal inauguration ceremony will take place on Capitol the following
+  week.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 - Denton Patreus
@@ -18,11 +18,12 @@ groups:
 locations:
 - Capitol
 topics:
-- succession
-- terrorism
-arc_id: imperial-succession
-modern_impact: Continued conflict between the Empire and Emperor's Dawn shapes Imperial
-  politics and military policy.
+- imperial politics
+- military command
+- emperors dawn
+arc_id: null
+modern_impact: The promotion strengthened Patreus's authority within Imperial military politics and reinforced
+  his later influence in Imperial affairs.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -32,6 +33,38 @@ related_uuids:
 - 06c601f9-d6e1-544a-8af2-261838d10ba8
 - 5eae6c0f-363b-556f-9f8b-ddcc68e2bc70
 - 279ed579-0309-50e4-909c-c1cc6e928a3a
+title_de: 'Galaktische Nachrichten: Denton Patreus wird befördert'
+summary_de: Imperatorin Arissa Lavigny-Duval befördert Senator Denton Patreus zum Admiral der Flotte,
+  nachdem dieser Emperor’s Dawn besiegt hat. Sie lobt seine Entschlossenheit und Überzeugungskraft und
+  hält ihn für den geeignetsten Befehlshaber der Kaiserlichen Marine. Eine formelle Amtsübergabezeremonie
+  wird in der folgenden Woche auf Capitol stattfinden.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Die Beförderung stärkte Patreus’ Autorität in der militärischen Politik des Imperiums
+  und festigte seinen späteren Einfluss auf imperiale Angelegenheiten.
+body_de: 'Imperatorin Arissa Lavigny-Duval hat angekündigt, dass Senator Denton Patreus zum Admiral der
+  Flotte befördert wird. Der Grund hierfür ist sein Sieg über die Aufständischen Organisation Emperor’s
+  Dawn. In einer Erklärung lobte die Imperatorin Patreus’ jüngsten militärischen Erfolg: „Denton Patreus
+  hat in dem Feldzug gegen Emperor’s Dawn bemerkenswerte Entschlossenheit gezeigt und bewiesen, dass er
+  im Angesicht eines häufig unberechenbaren Feindes überzeugt handeln kann. Ich kann mir niemanden vorstellen,
+  der besser geeignet wäre, das Kommando über die Kaiserliche Marine zu übernehmen. Es ist mir eine große
+  Freude, ihm den Titel Admiral der Flotte zu verleihen.“ Von dem Senator wird erwartet, dass er nach
+  einer formellen Amtsübergabezeremonie auf Capitol in der folgenden Woche seine neue Aufgabe antritt.'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Emperor of the Empire who announces and confers the promotion
+- name: Denton Patreus
+  type: person
+  role: Senator promoted to Admiral of the Fleet
+- name: Emperor's Dawn
+  type: faction
+  role: Insurgent organisation defeated by Patreus's forces
+- name: Imperial Navy
+  type: faction
+  role: Military force Patreus is appointed to command
+- name: Capitol
+  type: system
+  role: Imperial capital where the inauguration ceremony will take place
 ---
 
 

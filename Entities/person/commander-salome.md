@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3302-03-29'
 last_seen_date: '3303-03-24'
 mention_count: 3
-bio: 'A pioneering explorer active in the early 3300s, Commander Salomé was among the
-  first participants in the historic Distant Worlds Expedition.'
+bio: A pioneering explorer active in the early 3300s, Commander Salomé was among the first participants
+  in the historic Distant Worlds Expedition.
+bio_de: Als bahnbrechende Forscherin, die Anfang der 3300er Jahre aktiv war, gehörte Commander Salomé
+  zu den ersten Teilnehmern der historischen Distant Worlds Expedition.
+
 ---
 
 

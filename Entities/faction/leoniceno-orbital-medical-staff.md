@@ -9,9 +9,12 @@ related_entities:
 - leoniceno-orbital
 - azaleach
 - federal-times
-bio: 'The medical team at Leoniceno Orbital in the Azaleach system gained galactic
-  attention in March 3302 when they treated former Federal President Jasmina Halsey
-  after her rescue from deep space.'
+bio: The medical team at Leoniceno Orbital in the Azaleach system gained galactic attention in March 3302
+  when they treated former Federal President Jasmina Halsey after her rescue from deep space.
+bio_de: Das medizinische Team von Leoniceno Orbital im System Azaleach erregte im März 3302 galaktische
+  Aufmerksamkeit, als es die ehemalige föderale Präsidentin Jasmina Halsey nach ihrer Rettung aus dem
+  tiefen Weltraum behandelte.
+
 ---
 
 

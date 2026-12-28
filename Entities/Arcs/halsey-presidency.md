@@ -15,9 +15,10 @@ description: The presidency of Jasmina Halsey, her controversial disappearance a
 summary: The presidency and mysterious disappearance of Jasmina Halsey aboard Starship One, and the conspiracy
   theories that followed.
 status: Resolved
-outcome: Jasmina Halsey survived the Starship One disaster and later returned to public life as a Federal
-  Ambassador. A prominent advocate of inter-superpower cooperation and diplomacy, she was profiled in
-  3304 under the theme “Peace in Her Time”. She is not regarded as a candidate for a presidential restoration.
+outcome: Jasmina Halsey survived the loss of Starship One, was recovered and revived from a coma in 3302,
+  and subsequently returned to public life as a Federal Ambassador. Now associated with inter-superpower
+  cooperation and diplomacy, and profiled in 3304 under „Peace in Her Time“, she is not regarded as a
+  candidate for restoration to the presidency.
 phases:
 - 'Phase 1: The Presidency (3301-03-16)'
 - 'Phase 2: The Disappearance (3301-05-26)'
@@ -35,11 +36,20 @@ phases:
 - Galactic News  Jasmina Halsey to Undergo Psychiatric Review (3302-05-07)
 - Galactic News  Exploration Data Appeal Reaches Conclusion (3302-05-05)
 - Community Goal  Jasmina Halsey Appeals for Exploration Data (3302-04-28)
-article_count: 31
-outcome_de: Jasmina Halsey überlebte die Katastrophe von Starship One und kehrte später als föderale Botschafterin
-  ins öffentliche Leben zurück. Als eine prominente Verfechterin der Zusammenarbeit und Diplomatie zwischen
-  den Supermächten wurde sie im Jahr 3304 unter dem Thema „Peace in Her Time“ porträtiert. Sie gilt nicht
-  als Kandidatin für eine Wiederherstellung ihres Präsidentenamts.
+- Galactic News  Halsey Talks to the Media (3302-04-04)
+- Galactic News  Jasmina Halsey Not yet at Full Health (3302-03-29)
+- Galactic News  Jasmina Halsey Brought Out of Coma (3302-03-26)
+- Galactic News  Jasmina Halsey to be Revived (3302-03-23)
+- Galactic News  Could Jasmina Halsey be Reinstated (3302-03-16)
+- Galactic News  Former Federal President Found (3302-02-26)
+- Galactic News  Remarkable Response to Federal Campaign (3302-02-23)
+- Community Goal  The Search for Survivors (3302-02-18)
+- Community Goal  The Search for Starship One (3302-01-28)
+article_count: 32
+outcome_de: Jasmina Halsey überlebte den Untergang der Starship One, wurde 3302 geborgen und aus dem Koma
+  geholt und kehrte später als föderale Botschafterin ins öffentliche Leben zurück. Sie gilt als Verfechterin
+  der Zusammenarbeit und Diplomatie zwischen den Großmächten, wurde 3304 unter dem Thema „Frieden zu ihrer
+  Zeit“ porträtiert und wird nicht als Kandidatin für eine Wiederherstellung im Präsidentenamt angesehen.
 
 ---
 

@@ -4,11 +4,10 @@ title: Freelance Report  Eating Your Words
 slug: freelance_report_eating_your_words
 date: '3302-03-14'
 source: GitHub
-summary: Chef Oliver Gordon loses his battle over the 'PanGalactic' trademark and
-  is forced to close his restaurant due to spiralling legal costs. The Pan Galactic
-  Mining Corp had demanded he change the name and pay damages for intellectual property
-  infringement.
-player_impact: None
+summary: Chef Oliver Gordon loses his trademark battle with Pan Galactic Mining Corp and must close his
+  PanGalactic restaurant because of mounting legal costs. He also rejects the corporation’s offer to become
+  its preferred catering partner.
+player_impact: Not specifically mentioned
 persons:
 - Oliver Gordon
 - Commander Matzov
@@ -16,12 +15,13 @@ persons:
 groups:
 - Pan Galactic Mining Corp
 - Interstellar Press
-locations:
-- Zaonce
+locations: []
 topics:
-- trade
-- war
-modern_impact: Trade initiative affecting commodity markets.
+- business
+- law
+- food
+modern_impact: The report illustrates the corporate reach of Pan Galactic Mining Corp and the limits placed
+  on independent businesses, but has no lasting gameplay impact.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -30,6 +30,33 @@ related_uuids:
 - 32b3485a-5b8b-5ec3-af24-ae8f69d54bd7
 - fab39187-1775-5f62-b4cc-7fc1befb7763
 - 99db0a77-421b-5e49-aa18-60b356f84b48
+title_de: 'Freelance Report: Selbst eingenommen'
+summary_de: Der Koch Oliver Gordon verliert seine Markenrechtsauseinandersetzung mit der Pan Galactic
+  Mining Corp und muss sein Restaurant PanGalactic wegen der explodierenden Prozesskosten schließen. Auch
+  das Angebot, exklusiver Catering-Partner des Unternehmens zu werden, lehnt er ab.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Der Bericht veranschaulicht die wirtschaftliche Macht der Pan Galactic Mining Corp und
+  die Grenzen unabhängiger Unternehmen, hat jedoch keine dauerhaften Auswirkungen auf das Gameplay.
+body_de: "Der umstrittene Koch Oliver Gordon wurde gestern gedemütigt, als er seine Auseinandersetzung\
+  \ um die Marke ‚PanGalactic‘ verlor. Der Sternekoch wurde gezwungen, sein Restaurant zu schließen, um\
+  \ die explodierenden Anwaltskosten zu begleichen. \n\nDer Fall begann, als die Pan Galactic Mining Corp\
+  \ eine Klage einreichte, mit der sie Gordon aufforderte, den Namen seines Restaurants ‚PanGalactic‘\
+  \ zu ändern und erheblichen Schadensersatz wegen der Verletzung des geistigen Eigentums zu zahlen. \n\
+  \nEin Sprecher der Pan Galactic Mining Corp veröffentlichte die folgende Erklärung: \n\n„Die Pan Galactic\
+  \ Mining Corp hat das Recht, ihre Marke zu verteidigen, doch wir sind enttäuscht, dass Chef Gordon unser\
+  \ Angebot nicht angenommen hat, unser bevorzugter Catering-Partner zu werden.“ \n\nGordon gab eine typisch\
+  \ farbenfrohe Antwort: \n\n„Ich bin der größte Gourmetkoch der Galaxis und werde meine Kunst für niemanden\
+  \ herabwürdigen. Ich esse lieber einen gedruckten Hotdog, als für Pan Galactic zu arbeiten und für Geschäftsseminare\
+  \ Sandwiches zu machen.“ \n\nCommander Matzov und Commander Gan \n\nZaonce Market Circular | Interstellar\
+  \ Press"
+entities:
+- name: Oliver Gordon
+  type: person
+  role: Restaurateur and chef involved in the trademark dispute
+- name: Pan Galactic Mining Corp
+  type: faction
+  role: Corporation defending its PanGalactic brand
+arc_id: null
 ---
 
 

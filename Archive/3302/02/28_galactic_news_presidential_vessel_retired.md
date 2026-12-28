@@ -4,23 +4,22 @@ title: Galactic News  Presidential Vessel Retired
 slug: galactic_news_presidential_vessel_retired
 date: '3302-02-28'
 source: GitHub
-summary: The remaining Saud Kruger Narwhal presidential vessel is retired after six
-  years of service. President Hudson's administration replaces it with a pair of modified
-  Farragut Battle Cruisers, citing the need for comprehensive military support and
-  total safety in dangerous times.
-player_impact: None
+summary: After six years of service, the Federation’s remaining Narwhal presidential vessel is retired
+  following the loss of its sister ship. President Hudson’s administration replaces it with two modified
+  Farragut Battle Cruisers to provide military support and ensure the president’s safety.
+player_impact: Not specifically mentioned
 persons:
 - Zachary Hudson
 - Bexley Jones
 groups:
 - Federal Navy
-locations:
-- Federation
+locations: []
 topics:
-- safety
+- politics
+- security
 - ship
-- war
-modern_impact: Ship review and release information for the pilot community.
+modern_impact: This change explains the origin of the Farragut-based Starship One and reflects Hudson’s
+  militarised approach to presidential security and Federal politics.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -31,6 +30,72 @@ related_uuids:
 - f370b9af-47dd-5921-8536-2a11e59f328d
 - af60d2e3-434b-5636-8239-951a1039b5ec
 - bc5c8147-931b-5a46-acb0-df2598181c2d
+title_de: 'Galaktische Nachrichten: Präsidentenschiff außer Dienst gestellt'
+summary_de: Nach sechs Jahren im Dienst wird das letzte verbliebene Narwhal-Präsidentenschiff der Föderation
+  nach dem Verlust seines Schwesterschiffs außer Dienst gestellt. Die Regierung von Präsident Hudson ersetzt
+  es durch zwei modifizierte Farragut-Schlachtkreuzer, um militärische Unterstützung zu bieten und die
+  Sicherheit des Präsidenten zu gewährleisten.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Dieser Wechsel erklärt die Herkunft der Farragut-basierten Starship One und spiegelt
+  Hudsons militarisierten Ansatz hinsichtlich des Schutzes der Präsidentschaft und der Föderationspolitik
+  wider.
+body_de: 'Seit sechs Jahren nutzt die Föderation zwei speziell angepasste Saud Kruger Narwhal-Liner –
+  verbesserte Varianten des erfolgreichen Beluga-Liner – als persönliche Schiffe des föderalen Präsidenten.
+  Im vergangenen Jahr ging eines dieser Schiffe bei einem tragischen Unglück verloren. Heute wird das
+  verbliebene Schiff außer Dienst gestellt.
+
+
+  Bexley Jones, eine Sprecherin von Präsident Zachary Hudson, sagte: „Es ist von größter Bedeutung, dass
+  das Schiff mit dem Rufzeichen ‚Starship One‘ als mobile Einsatzzentrale für den Präsidenten dienen kann.
+  Es muss ihm alles bieten, was er außerhalb eines Planeten benötigt, und zugleich absolute Sicherheit
+  gewährleisten. Da der Beluga in erster Linie als Passagierschiff konzipiert ist, sind wir zu dem Schluss
+  gekommen, dass er diesen Anforderungen nicht gerecht wird.“
+
+
+  Jones bestätigte, dass der verbliebene Narwhal durch zwei modifizierte Farragut-Schlachtkreuzer ersetzt
+  wird, die zur Hauptstreitmacht der Föderationsmarine gehören. Diese beeindruckenden Schiffe verfügen
+  über ein umfangreiches Arsenal schwerer Waffen und können mehrere Federal Corvettes sowie eine große
+  Staffel von F63 Condor transportieren. „In diesen gefährlichen Zeiten ist es entscheidend, dass das
+  Präsidentenschiff umfassende militärische Unterstützung bieten kann. Der Farragut-Schlachtkreuzer vermag
+  genau das“, erklärte Jones.'
+entities:
+- name: Federal Presidency
+  type: faction
+  role: Office served by the presidential vessels and held by Zachary Hudson
+- name: Zachary Hudson
+  type: person
+  role: President of the Federation
+- name: Bexley Jones
+  type: person
+  role: Spokeswoman for President Hudson
+- name: Saud Kruger
+  type: technology
+  role: Manufacturer of the Narwhal and Beluga Liner designs
+- name: Narwhal Liner
+  type: technology
+  role: Presidential vessel being retired
+- name: Beluga Liner
+  type: technology
+  role: Passenger liner design related to the Narwhal
+- name: Farragut Battle Cruiser
+  type: technology
+  role: Modified vessel selected to replace the presidential liner
+- name: Federal Corvette
+  type: technology
+  role: Ship capable of being transported by the new presidential vessel
+- name: F63 Condor
+  type: technology
+  role: Fighter forming a squadron aboard the Farragut
+- name: Starship One
+  type: technology
+  role: Callsign of the presidential vessel
+- name: Federation
+  type: faction
+  role: Superpower operating and replacing the presidential vessels
+- name: Federal Navy
+  type: faction
+  role: Operator of the Farragut Battle Cruiser
+arc_id: federal-politics
 ---
 
 

@@ -4,12 +4,11 @@ title: Community Goal  Free the Slaves
 slug: community_goal_free_the_slaves
 date: '3302-02-18'
 source: GitHub
-summary: Princess Aisling Duval announces a new colony for former slaves in the Uibuth
-  system. The Prismatic Imperium and Navigators Guild oversee the initiative, asking
-  pilots to transport slaves of all types to D'Arrest Station where they will be emancipated,
-  re-educated, and offered protection.
-player_impact: Pilots transported slaves to D'Arrest Station in the Uibuth system,
-  where they were liberated and re-educated at Princess Aisling Duval's new colony.
+summary: Princess Aisling Duval announces a new colony for former slaves in the Uibuth system, established
+  with support from the Prismatic Imperium and independent factions at D'Arrest Station. Pilots are asked
+  to transport slaves of all types there so they can be liberated and re-educated.
+player_impact: Pilots could transport slaves of all types to D'Arrest Station in the Uibuth system during
+  the one-week Community Goal and earn significant rewards.
 persons:
 - Princess Aisling Duval
 - Lord Corwin Ryan
@@ -18,17 +17,18 @@ groups:
 - Prismatic Imperium
 - Navigators Guild
 locations:
-- D'Arrest Station
-- Uibuth system
+- Uibuth
 - Achenar
 - Cubeo III
-- Prism
+- D'Arrest Station
 topics:
-- safety
-- ship
 - slavery
-- war
-modern_impact: Ship review and release information for the pilot community.
+- community goal
+- empire
+- colonisation
+modern_impact: The article is an early example of Aisling Duval's anti-slavery campaigning and of the
+  Prismatic Imperium's role in Imperial politics. It also illustrates how Community Goals combined moral
+  narratives with controversial cargo transport gameplay.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -39,6 +39,78 @@ related_uuids:
 - 4f1d453c-2e49-510a-aaaa-32ef3a72c321
 - ef2ad1c8-2aad-5dfb-96a0-befae0a30e77
 - 643df8f5-adf8-5b5c-a9b6-b24bf7d19885
+title_de: 'Community Goal: Befreit die Sklaven'
+summary_de: Prinzessin Aisling Duval kündigt die Errichtung einer neuen Kolonie für ehemalige Sklaven
+  im System Uibuth an. Das Prismatic Imperium und die Navigators Guild beaufsichtigen beziehungsweise
+  unterstützen die Initiative, die unabhängige Piloten auffordert, Sklaven jeglicher Art zur D'Arrest
+  Station zu bringen, wo sie befreit, umerzogen und geschützt werden sollen.
+player_impact_de: Unabhängige Piloten konnten während des einwöchigen Community-Goals Sklaven jeglicher
+  Art zur D'Arrest Station im System Uibuth transportieren und wurden für ihren Beitrag mit erheblichen
+  Belohnungen versprochen.
+modern_impact_de: Der Artikel ist ein frühes Beispiel für Aisling Duvals Kampagnen gegen die Sklaverei
+  und für die politische Rolle des Prismatic Imperium. Zugleich verdeutlicht er, wie Community Goals eine
+  moralisch aufgeladene Erzählung mit der umstrittenen Transportmechanik für Sklavenwaren verbanden.
+body_de: 'Prinzessin Aisling Duval hat die Errichtung einer neuen Kolonie für ehemalige Sklaven im System
+  Uibuth angekündigt. Nach einer Erklärung des Pressebeauftragten der Prinzessin werden alle in die Kolonie
+  aufgenommenen Sklaven befreit, umerzogen und dem Schutz der Kräfte unterstellt, die ihrer Königlichen
+  Hoheit treu ergeben sind.
+
+
+  Ein Sprecher des Prismatic Imperium, das die Initiative überwacht, verriet weitere Einzelheiten zu der
+  historischen Kampagne:
+
+
+  „Heute Morgen ist unsere edelste Lady, Prinzessin Aisling Duval, von Achenar nach Cubeo III zurückgekehrt.
+  Bei ihrer Ankunft bat sie sofort um ein privates Treffen mit der Führung des Prismatic Imperium. Während
+  dieses Treffens betonte die Prinzessin ihren anhaltenden Wunsch, der Sklaverei innerhalb des Imperiums
+  ein Ende zu setzen.“
+
+
+  „Zu diesem Zweck wies Prinzessin Duval Lord Corwin Ryan, das Oberhaupt des Prismatic Imperium, und Graf
+  Vickershaft von der Navigators Guild an, die Vorbereitungen für die Gründung einer neuen Kolonie zu
+  treffen, in der befreite Sklaven in Komfort und Sicherheit leben könnten. Mit der Unterstützung unabhängiger
+  Fraktionen auf der D''Arrest Station im System Uibuth wurde die Kolonie ordnungsgemäß errichtet.“
+
+
+  Der Sprecher erläuterte anschließend, wie die galaktische Gemeinschaft die neue Kolonie unterstützen
+  könne:
+
+
+  „Auf Wunsch der Prinzessin bittet das Prismatic Imperium Piloten, Sklaven jeglicher Art in die neue
+  Kolonie zu transportieren, wo sie freigelassen und umerzogen werden. Den Piloten, die zu dieser Initiative
+  beitragen, wurden erhebliche Belohnungen zugesichert.“
+
+
+  Die Initiative beginnt am 18. Februar 3302 und soll voraussichtlich eine Woche dauern.'
+entities:
+- name: Aisling Duval
+  type: person
+  role: Imperial princess who announces the colony and promotes the emancipation of slaves
+- name: Corwin Ryan
+  type: person
+  role: Lord and head of the Prismatic Imperium, instructed to help found the colony
+- name: Vickershaft
+  type: person
+  role: Count of the Navigators Guild, instructed to help prepare the colony
+- name: Prismatic Imperium
+  type: faction
+  role: Oversees the initiative and requests pilot support
+- name: Navigators Guild
+  type: faction
+  role: Represented by Count Vickershaft in preparations for the colony
+- name: Uibuth
+  type: system
+  role: Location of the new colony and D'Arrest Station
+- name: Achenar
+  type: system
+  role: System from which Princess Aisling Duval returns
+- name: Cubeo III
+  type: system
+  role: Place to which Princess Aisling Duval returns
+- name: D'Arrest Station
+  type: station
+  role: Station whose independent factions support the colony and where contributions are delivered
+arc_id: null
 ---
 
 

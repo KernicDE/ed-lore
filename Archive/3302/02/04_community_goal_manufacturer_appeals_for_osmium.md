@@ -4,21 +4,25 @@ title: Community Goal  Manufacturer Appeals for Osmium
 slug: community_goal_manufacturer_appeals_for_osmium
 date: '3302-02-04'
 source: GitHub
-summary: The LHS 2936 Alliance Combine requests osmium to create specialist alloys
-  for improving manufacturing facilities. Contributors will receive discounts at Fraser
-  Orbital shipyard in addition to financial reimbursements.
-player_impact: Pilots delivered osmium to Fraser Orbital in the LHS 2936 system to
-  help the Alliance Combine improve its manufacturing facilities.
+summary: The LHS 2936 Alliance Combine has issued a galaxy-wide request for osmium to produce specialist
+  alloys that will improve its manufacturing facilities. Contributors are promised financial reimbursements
+  and discounts at Fraser Orbital's shipyard as the company seeks to recover from a recent decline in
+  its share price. The campaign runs for one week.
+player_impact: Independent pilots could deliver osmium to the Alliance Combine's base of operations at
+  Fraser Orbital and receive financial reimbursements plus discounts at its shipyard.
 groups:
 - Alliance
 - LHS 2936 Alliance Combine
 locations:
-- LHS 2936 system
-- Fraser Orbital
+- LHS 2936
 topics:
-- ship
-- war
-modern_impact: Ship review and release information for the pilot community.
+- community goal
+- manufacturing
+- alliance
+- trade
+modern_impact: A historical example of Alliance-aligned corporate interests using Community Goals and
+  shipyard incentives to fund industrial expansion, with no specific modern gameplay mechanic tied to
+  the campaign.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -27,6 +31,42 @@ related_uuids:
 - 32b3485a-5b8b-5ec3-af24-ae8f69d54bd7
 - 9a0770e5-660a-59b1-abc3-2f4bb38fc9a6
 - c1bb8505-258a-5bf5-93a5-f8c5de278630
+title_de: 'Community Goal: Hersteller wirbt um Osmium'
+summary_de: Das LHS 2936 Alliance Combine hat galaxyweit zur Lieferung von Osmium aufgerufen, um Speziallegierungen
+  für die Verbesserung seiner Fertigungsanlagen herzustellen. Die Beitragenden sollen neben finanziellen
+  Erstattungen Rabatte an der Werft von Fraser Orbital erhalten. Die Kampagne soll eine Woche dauern.
+player_impact_de: Unabhängige Piloten konnten Osmium zum Unternehmensstützpunkt Fraser Orbital liefern
+  und dafür finanzielle Erstattungen sowie Rabatte an der dortigen Werft erhalten.
+modern_impact_de: Dies ist ein historisches Beispiel dafür, wie ein an der Allianz ausgerichtetes Industrieunternehmen
+  Community Goals und Anreize durch Werftpreise nutzte. Mit der Kampagne ist keine spezifische moderne
+  Spielmechanik verbunden.
+body_de: 'Das LHS 2936 Alliance Combine, ein im Sternensystem LHS 2936 ansässiges Industrieunternehmen,
+  hat galaxyweit zur Lieferung von Osmium aufgerufen. Nach Angaben einer Unternehmenssprecherin soll das
+  seltene Metall zur Herstellung von Speziallegierungen verwendet werden, mit denen die Fertigungsanlagen
+  der Organisation verbessert werden. Die Organisation versprach den Beitragenden neben großzügigen finanziellen
+  Erstattungen Rabatte an der Werft von Fraser Orbital.
+
+
+  Die Sprecherin des Unternehmens gab der Presse folgende Erklärung ab:
+
+
+  „Es ist kein Geheimnis, dass unser Aktienkurs vor Kurzem gesunken ist, aber wir sind zuversichtlich,
+  dass wir mit dem erforderlichen Material unsere Wettbewerbsfähigkeit wiedererlangen können. Deshalb
+  bieten wir Piloten großzügige Anreize, die Osmium an unseren Stützpunkt Fraser Orbital liefern.“
+
+
+  Die Kampagne beginnt heute und soll eine Woche dauern.'
+entities:
+- name: LHS 2936 Alliance Combine
+  type: faction
+  role: Manufacturing company requesting osmium and offering contributor rewards
+- name: LHS 2936
+  type: system
+  role: System in which the company is based
+- name: Fraser Orbital
+  type: station
+  role: Company base, delivery destination and shipyard offering contributor discounts
+arc_id: null
 ---
 
 

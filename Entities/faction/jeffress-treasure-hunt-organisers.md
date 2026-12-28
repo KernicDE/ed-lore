@@ -11,10 +11,15 @@ related_entities:
 - arrhenius-terminal
 - bard
 - algol-system
-bio: Jeffress treasure hunt organisers is a organization in the Elite Dangerous universe,
-  active from 3302-03-29 to 3302-03-29. Frequently linked with Persephone, Algol system,
-  Arrhenius Terminal. Alfred Jeffress's treasure hunt concludes with Commander Oriza
-  claiming victory. Jeffress promises another treasure hunt in the future.
+bio: Jeffress treasure hunt organisers is a organization in the Elite Dangerous universe, active from
+  3302-03-29 to 3302-03-29. Frequently linked with Persephone, Algol system, Arrhenius Terminal. Alfred
+  Jeffress's treasure hunt concludes with Commander Oriza claiming victory. Jeffress promises another
+  treasure hunt in the future.
+bio_de: Jeffress treasure hunt organisers ist eine Organisation im Universum von Elite Dangerous, die
+  vom 29.03.3302 bis zum 29.03.3302 aktiv war. Sie wird häufig mit Persephone, dem System Algol und Arrhenius
+  Terminal in Verbindung gebracht. Die Schatzsuche von Alfred Jeffress endet mit dem Sieg des Kommandanten
+  Oriza. Jeffress verspricht eine weitere Schatzsuche in der Zukunft.
+
 ---
 
 

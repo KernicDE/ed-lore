@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3302-02-23'
 last_seen_date: '3302-03-29'
 mention_count: 3
-bio: 'Verity Gavroche is a pilot in the Elite Dangerous universe, active from 3302-02-23
-  to 3302-03-29. Closely associated with Canonn Interstellar Research Group. '
+bio: 'Verity Gavroche is a pilot in the Elite Dangerous universe, active from 3302-02-23 to 3302-03-29.
+  Closely associated with Canonn Interstellar Research Group. '
+bio_de: Verity Gavroche ist eine Pilotin im Universum von Elite Dangerous, die von 3302-02-23 bis 3302-03-29
+  aktiv war. Sie steht in enger Verbindung mit der Canonn Interstellar Research Group.
+
 ---
 
 

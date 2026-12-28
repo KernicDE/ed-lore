@@ -4,19 +4,25 @@ title: Galactic News  Access to Naraka Temporarily Restricted
 slug: galactic_news_access_to_naraka_temporarily_restricted
 date: '3302-04-01'
 source: GitHub
-summary: Universal Cartographics addresses the confusion caused by two systems both
-  named 'Naraka' by temporarily restricting access to one and renaming it. The move
-  is not universally welcomed by local residents.
-player_impact: None
+summary: Universal Cartographics temporarily restricts access to the Naraka system in the Hydrae Sector
+  to resolve confusion with another system of the same name and plans to rename it. The system between
+  Pi-Fang and Eranin remains accessible, while one resident objects to the inconvenience for postal deliveries.
+player_impact: Independent pilots could not travel to the Naraka system in the Hydrae Sector while restrictions
+  were in place, but travel to the Naraka system between Pi-Fang and Eranin remained unrestricted.
 groups:
 - Universal Cartographics
 locations:
 - Naraka
+- Hydrae Sector
 - Pi-Fang
 - Eranin
 topics:
 - exploration
-modern_impact: Notable exploration achievement.
+- cartography
+- travel restrictions
+- community confusion
+modern_impact: This is primarily a historical curiosity illustrating early naming confusion on the galaxy
+  map, with little lasting significance for modern players.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -25,6 +31,58 @@ related_uuids:
 - 9307ff89-10ea-5b2e-9eaa-6ddefc9f13b8
 - d414c438-0d78-5b20-a6d3-9577a9d83973
 - fd85ba23-a6c4-5029-a23d-44f4e58b6f3e
+title_de: Galactic News – Zugang zu Naraka vorübergehend beschränkt
+summary_de: Universal Cartographics beschränkt vorübergehend den Zugang zum System Naraka im Hydrae-Sektor,
+  um die Verwechslung mit einem gleichnamigen System zu beseitigen, und plant dessen Umbenennung. Das
+  System zwischen Pi-Fang und Eranin bleibt zugänglich, während sich ein Bewohner über den Ärger für die
+  Postzustellung beschwert.
+player_impact_de: Unabhängige Piloten konnten das System Naraka im Hydrae-Sektor während der Beschränkungen
+  nicht anfliegen. Reisen zum System Naraka zwischen Pi-Fang und Eranin blieben jedoch unbehindert möglich.
+modern_impact_de: Die Meldung ist vor allem eine historische Kuriosität über frühe Benennungsprobleme
+  auf der Galaxiekarte und besitzt kaum bleibende Bedeutung für heutige Spieler.
+body_de: 'Für manche ist Naraka ein System im Hydrae-Sektor, für andere ein System zwischen Pi-Fang und
+  Eranin. Der Grund ist, dass zwei Systeme den Namen „Naraka“ tragen.
+
+
+  Diese Eigenheit der Umstände war lange Zeit eine Quelle der Verwirrung für unabhängige Piloten, doch
+  nun hat sich Universal Cartographics herabgelassen, das Problem zu lösen, indem es das erstgenannte
+  der beiden Systeme umbenennt.
+
+
+  Ein Sprecher der Föderation gab eine kurze Erklärung ab:
+
+
+  „Bis Universal Cartographics diese Angelegenheit gelöst hat, ist sämtlicher Verkehr zum System Naraka
+  beschränkt. Der Zugang zum System Naraka, das sich zwischen Pi-Fang und Eranin befindet, bleibt ungehindert.“
+
+
+  Nicht alle sind jedoch mit der bevorstehenden Änderung einverstanden. Ein Bewohner des bald umzubenennenden
+  Systems bemerkte dazu:
+
+
+  „Das ist alles schön und gut, aber was passiert mit meiner Post? Es ist, als hätte Universal Cartographics
+  nicht einmal an den Postdienst gedacht.“'
+entities:
+- name: Naraka
+  type: system
+  role: One of two identically named systems; the system in the Hydrae Sector faces temporary access restrictions
+    and renaming
+- name: Hydrae Sector
+  type: system
+  role: Sector containing the Naraka system targeted for renaming
+- name: Pi-Fang
+  type: system
+  role: Reference point locating the unaffected Naraka system
+- name: Eranin
+  type: system
+  role: Reference point locating the unaffected Naraka system
+- name: Universal Cartographics
+  type: faction
+  role: Organization addressing the duplicate system names through restrictions and renaming
+- name: Föderation
+  type: faction
+  role: Provides a spokesperson announcing the travel restrictions
+arc_id: null
 ---
 
 

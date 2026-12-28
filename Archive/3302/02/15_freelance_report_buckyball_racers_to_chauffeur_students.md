@@ -4,12 +4,12 @@ title: Freelance Report  Buckyball Racers to Chauffeur Students
 slug: freelance_report_buckyball_racers_to_chauffeur_students
 date: '3302-02-15'
 source: GitHub
-summary: Grant Academics partners with the Buckyball Racing Club to provide student
-  chauffeurs during Spring Break. Veteran pilots will escort students from the Exigus
-  campus to tourism hotspots in the region from 18-26 March, with Commander Seneh
-  coordinating the event.
-player_impact: Buckyball Racing Club pilots chauffeured students from Grant Academics
-  to tourism destinations during Spring Break.
+summary: Grant Academics has partnered with the Buckyball Racing Club to provide students with veteran
+  pilot chauffeurs during Spring Break. The BRC pilots will escort students from the Exigus campus to
+  regional tourism destinations from 18 to 26 March, with BRC member and Grant Academics alumnus Commander
+  Seneh coordinating the event and overseeing pilot conduct.
+player_impact: Independent pilots affiliated with the Buckyball Racing Club could take part by chauffeuring
+  students between 18 and 26 March.
 persons:
 - Commander Seneh
 - Commander Jak
@@ -18,12 +18,15 @@ groups:
 - Pilots Federation
 - Grant Academics
 locations:
-- Exigus campus
-- Grant Academics
+- Exigus
 topics:
-- ship
+- community
 - sport
-modern_impact: Ship review and release information for the pilot community.
+- tourism
+- education
+modern_impact: A minor but distinctive example of early community-organised player activity and Buckyball
+  Racing Club involvement in GalNet reporting, illustrating how pilot groups engaged with non-racing events
+  in the wider galaxy.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -36,6 +39,54 @@ related_uuids:
 - 05a4e4ff-2d34-5753-ad96-a78107ac99c7
 - 52d49d8c-9199-5a5a-bef8-ff57631c3701
 - c99011fc-1b5b-54c2-880e-5eadfbc7924e
+title_de: 'Freelance Report: Buckyball-Rennfahrer werden zu Fahrern für Studenten'
+summary_de: Grant Academics ist eine Partnerschaft mit dem Buckyball Racing Club eingegangen, um den Studenten
+  während der Spring Break erfahrene Piloten als Fahrer zur Seite zu stellen. Die BRC-Piloten begleiten
+  die Studenten vom 18. bis zum 26. März vom Campus Exigus zu touristischen Höhepunkten der Region. Die
+  Veranstaltung wird von dem BRC-Mitglied Commander Seneh koordiniert, einer Absolventin von Grant Academics,
+  die die Einhaltung der Verhaltensregeln durch die Piloten überwacht.
+player_impact_de: Unabhängige Piloten, die dem Buckyball Racing Club angehören, konnten sich am Chauffeuredienst
+  beteiligen und die Studenten zwischen dem 18. und dem 26. März zu ihren Zielen bringen.
+modern_impact_de: Ein kleines, aber charakteristisches Beispiel für frühe, von der Community organisierte
+  Pilotenaktivitäten und die Beteiligung des Buckyball Racing Clubs an GalNet-Berichten. Der Artikel zeigt,
+  wie Pilotengruppen sich auch außerhalb von Rennveranstaltungen am galaktischen Leben beteiligten.
+body_de: 'Grant Academics, dessen Slogan ‚Wir machen das Lernen leicht‘ lautet, hat eine Partnerschaft
+  mit dem Buckyball Racing Club angekündigt, um den Studenten während der bevorstehenden Spring-Break-Ferien
+  Fahrer zur Seite zu stellen. Die talentiertesten Piloten des bewohnten Weltraums werden die Studenten
+  vom Campus Exigus zu den größten touristischen Höhepunkten der Region begleiten.
+
+
+  „Die Studenten sind bei diesen erfahrenen Piloten vollkommen sicher“, sagte ein Mitglied des Vorstands
+  von Grant Academics. „Ich habe das BRC-Mitglied, das die Veranstaltung koordiniert, persönlich interviewt.
+  Commander Seneh ist eine Absolventin von Grant Academics und wurde vor Kurzem in die Pilotenföderation
+  aufgenommen. Sie hat mir versichert, dass die BRC ihre Piloten streng überwachen wird.“
+
+
+  Die Chauffeure der BRC stehen ab dem 18. März zur Verfügung und werden ihre Schutzbefohlenen spätestens
+  am 26. März zum Campus Exigus zurückbringen.
+
+
+  Commander Jak
+
+
+  Buckyball Racing Club'
+entities:
+- name: Grant Academics
+  type: faction
+  role: Educational institution partnering with the BRC to provide student chauffeurs
+- name: Buckyball Racing Club
+  type: faction
+  role: Racing club supplying veteran pilots to chauffeur the students
+- name: Commander Seneh
+  type: person
+  role: BRC member coordinating the event and a Grant Academics alumnus
+- name: Pilots Federation
+  type: faction
+  role: Organisation into which Commander Seneh was recently inducted
+- name: Commander Jak
+  type: person
+  role: Author of the report
+arc_id: null
 ---
 
 

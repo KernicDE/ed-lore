@@ -4,11 +4,10 @@ title: Galactic News  Empire to Retake Facece
 slug: galactic_news_empire_to_retake_facece
 date: '3302-02-04'
 source: GitHub
-summary: The Allied Facece Order occupied the Facece system two weeks ago, causing
-  shockwaves through the Empire. After criticism of his perceived inaction, Chancellor
-  Anders Blaine announces plans to retake the system, imploring citizens to remain
-  calm and warning the occupiers that their days are numbered.
-player_impact: None
+summary: The Allied Facece Order occupied the Facece system two weeks ago, causing shockwaves through
+  the Empire. After criticism of his perceived inaction, Chancellor Anders Blaine announces plans to retake
+  the system, imploring citizens to remain calm and warning the occupiers that their days are numbered.
+player_impact: Not specifically mentioned
 persons:
 - Anders Blaine
 - Colm Tornquist
@@ -17,8 +16,9 @@ groups:
 - Allied Facece Order
 locations:
 - Facece
-- Capitol
-modern_impact: GalNet community report documenting current events in the galaxy.
+modern_impact: This report documents an early Imperial political and military crisis, illustrating the
+  sensitivity surrounding control of strategically important Imperial systems and Chancellor Blaine's
+  public accountability.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -28,6 +28,59 @@ related_uuids:
 - fde8e3a1-96f1-57f5-bdaa-3834f8c8ee62
 - fc88a585-1994-5ec1-af2f-d1911dadb133
 - 2d4517f6-aa14-5e84-9d0e-566b960b7848
+topics:
+- imperial politics
+- facece occupation
+- chancellor blaine
+title_de: 'Galaktische Nachrichten: Das Imperium will Facece zurücker erobern'
+summary_de: Die Allied Facece Order besetzte vor zwei Wochen das System Facece, was im Imperium Bestürzung
+  auslöste. Nach Kritik an seiner vermeintlichen Untätigkeit kündigt Kanzler Anders Blaine Pläne zur Rückeroberung
+  des Systems an, bittet die Bürger um Ruhe und warnt die Besatzer, dass ihre Tage gezählt seien.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Dieser Bericht dokumentiert eine frühe imperiale politische und militärische Krise.
+  Er verdeutlicht die Sensibilität der Öffentlichkeit gegenüber der Kontrolle strategisch wichtiger imperialer
+  Systeme und die Rechenschaftspflicht Kanzler Blaines.
+body_de: 'Vor etwas mehr als zwei Wochen wurde das System Facece von einer unabhängigen Fraktion namens
+  Allied Facece Order besetzt. Die Nachricht löste im Imperium eine Schockwelle aus. Viele fragten sich,
+  wie eine so kleine Organisation die Kontrolle über das zweitwichtigste System im imperialen Raum übernehmen
+  konnte. Die Bestürzung der imperialen Bürger wurde durch die offensichtliche Untätigkeit des Imperiums
+  verstärkt. Viele richteten ihren Frust gegen Kanzler Anders Blaine, der bis vor Kurzem der wichtigste
+  Verwalter des Systems gewesen war.
+
+
+  Colm Tornquist vom Imperial Herald schien die Ansichten vieler zusammenzufassen, als er fragte: „Worauf
+  wartet Kanzler Blaine? Jeder Tag, der vergeht, ist ein weiterer Tag, an dem die Menschen in Facece unter
+  der diktatorischen Herrschaft der Allied Facece Order leiden. Es muss gehandelt werden!“ Kaum war diese
+  Kritik geäußert worden, kündigte Kanzler Blaine Pläne an, um das System Facece zurückzuerobern:
+
+
+  „Ich entschuldige mich für das, was manche als Mangel an Entschlossenheit empfunden haben. Ich weiß,
+  dass die imperialen Bürger sehnlichst darauf warten, dass diese Opportunisten aus dem imperialen Raum
+  entfernt werden, doch es war unerlässlich, unsere Operation sorgfältig zu planen, um die Gefahr für
+  die Bevölkerung von Facece zu minimieren. Nun ist die Planung abgeschlossen, und bald wird die Ordnung
+  wiederhergestellt sein. Ich bitte die Menschen in Facece, Ruhe zu bewahren. Und der Allied Facece Order
+  sage ich dies: Ihre Tage sind gezählt.“'
+entities:
+- name: Facece
+  type: system
+  role: Imperial system occupied by the Allied Facece Order
+- name: Allied Facece Order
+  type: faction
+  role: Independent faction occupying the Facece system
+- name: Anders Blaine
+  type: person
+  role: Imperial Chancellor and former primary administrator of Facece announcing plans to retake the
+    system
+- name: Imperium
+  type: faction
+  role: Superpower affected by the occupation
+- name: Imperial Herald
+  type: faction
+  role: Publication employing Colm Tornquist
+- name: Colm Tornquist
+  type: person
+  role: Journalist criticising Chancellor Blaine's apparent inaction
+arc_id: null
 ---
 
 

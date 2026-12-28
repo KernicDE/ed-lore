@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3302-03-15'
 last_seen_date: '3302-04-01'
 mention_count: 4
-bio: 'A molecular chemist whose breakthrough at Obsidian Orbital proved crucial to
-  combating the technological plague of early 3302.'
+bio: A molecular chemist whose breakthrough at Obsidian Orbital proved crucial to combating the technological
+  plague of early 3302.
+bio_de: Ein Molekularchemiker, dessen Durchbruch in der Obsidian Orbital entscheidend für die Bekämpfung
+  der technologischen Seuche Anfang 3302 war.
+
 ---
 
 

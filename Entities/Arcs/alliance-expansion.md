@@ -4,7 +4,7 @@ name: Alliance Expansion
 type: arc
 start_date: '3301-02-22'
 end_date: null
-article_count: 32
+article_count: 33
 key_entities:
 - Edmund Mahon
 - Alliance
@@ -34,20 +34,22 @@ phases:
 - Galactic News  Alliance Outpost Established in HIP 19072 (3302-05-26)
 - Galactic News  Alliance Initiative Successful (3302-04-21)
 - Community Goal  Alliance to Establish New Outpost (3302-04-14)
+- Freelance Report  Diplomatic Summit in Alioth (3302-03-22)
 summary: The Alliance's transformation from a trade confederation into a major superpower through diplomatic
   expansion, scientific outposts, and economic campaigns.
 summary_de: Die Transformation der Allianz von einem Handelsbund zu einer bedeutenden Supermacht durch
   diplomatische Expansion, wissenschaftliche Außenposten und wirtschaftliche Kampagnen.
 status: Ongoing
-outcome: The Alliance has expanded substantially, incorporating numerous independent systems and securing
-  a foothold in the California Nebula. Newly established outposts, including in HIP 19072, alongside successful
-  community initiatives have broadened its territorial and political reach, consolidating its standing
-  as a recognised third superpower alongside the Federation and the Empire.
-outcome_de: Die Allianz hat sich erheblich ausgedehnt, zahlreiche unabhängige Systeme eingegliedert und
-  einen Standpunkt in der kalifornischen Nebelstruktur gesichert. Neu errichtete Außenposten, darunter
-  in HIP 19072, sowie erfolgreiche Gemeinschaftsinitiativen haben ihre territoriale und politische Reichweite
-  vergrößert und ihre Stellung als anerkannte dritte Supermacht neben der Föderation und dem Imperium
-  gefestigt.
+outcome: The Alliance has expanded substantially, absorbing numerous independent systems and establishing
+  a foothold in the California Nebula. New outposts, including in HIP 19072, and successful community
+  initiatives have broadened its territorial and political reach. A diplomatic summit in Alioth further
+  underscored its growing influence, consolidating its position as a recognised third superpower alongside
+  the Federation and the Empire.
+outcome_de: Die Allianz hat sich erheblich ausgedehnt, zahlreiche unabhängige Systeme einbezogen und sich
+  einen Stützpunkt im Kaliforniennebel gesichert. Neue Außenposten, unter anderem in HIP 19072, sowie
+  erfolgreiche Gemeinschaftsinitiativen haben ihre territoriale und politische Reichweite vergrößert.
+  Ein diplomatischer Gipfel in Alioth unterstrich ihren wachsenden Einfluss und festigte ihre Position
+  als anerkannte dritte Supermacht neben der Föderation und dem Imperium.
 significance: high
 
 ---

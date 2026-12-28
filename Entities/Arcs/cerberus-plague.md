@@ -15,17 +15,25 @@ summary: A deadly plague that threatened multiple systems and was ultimately cur
   Heike Tea.
 status: Resolved
 outcome: The Cerberus Plague is contained after Ceremonial Heike Tea, whose ingredients cured the pathogen,
-  halted the outbreak and prevented a galactic pandemic. The Buckyball Racing Club subsequently saluted
-  the heroes of Bast in recognition of their contribution to overcoming the crisis.
+  ended the outbreak and prevented a galactic pandemic. The Buckyball Racing Club saluted the heroes of
+  Bast for their role in overcoming the crisis. A later humanitarian campaign addressed continuing need
+  at Wilkes Orbital, and its appeal has now concluded; retrospective reporting has also reassessed the
+  plague’s past and present impact.
 phases:
 - 'Phase 1: Outbreak (3301-07-14)'
 - 'Phase 2: Spread (3301-07-20)'
 - 'Phase 3: The Cure (3301-07-29)'
 - Freelance Report  Buckyball Racing Club Salutes Heroes of Bast (3302-08-11)
-article_count: 20
-outcome_de: Die Cerberus-Plage ist eingedämmt, nachdem Zeremonieller Heike-Tee mit heilenden Inhaltsstoffen
-  den Krankheitserreger bekämpfte und eine galaktische Pandemie verhinderte. Der Buckyball Racing Club
-  würdigte anschließend die „Helden von Bast“ für ihren Beitrag zur Überwindung der Krise.
+- Galactic News  Wilkes Orbital Appeal Comes to an End (3302-03-24)
+- Freelance Report  Cerberus Plague Past and Present (3302-03-23)
+- Community Goal  Wilkes Orbital in Need (3302-03-17)
+article_count: 21
+outcome_de: Die Cerberus-Plage ist nach dem Einsatz von Zeremoniellem Heike-Tee, dessen Bestandteile den
+  Erreger heilten, eingedämmt; der Ausbruch wurde beendet und eine galaktische Pandemie verhindert. Der
+  Buckyball Racing Club würdigte die Helden von Bast für ihren Beitrag zur Überwindung der Krise. Eine
+  spätere humanitäre Kampagne wendete sich an den weiterhin bestehenden Hilfsbedarf auf Wilkes Orbital,
+  deren Aufruf inzwischen beendet ist. Zudem wurde die Vergangenheit und Gegenwart der „Cerberus-Plage“
+  rückblickend bewertet.
 
 ---
 

@@ -4,11 +4,11 @@ title: Galactic News  End of the Road for Damon Clarke
 slug: galactic_news_end_of_the_road_for_damon_clarke
 date: '3302-03-16'
 source: GitHub
-summary: Damon Clarke, a prominent industrialist with ties to Emperor's Dawn and Princess
-  Aisling Duval's inner circle, was caught by the IISS in Apathaam and brought back
-  to Achenar. After giving up his contacts in exchange for house arrest, surviving
-  Emperor's Dawn members poisoned him on Capitol.
-player_impact: None
+summary: Damon Clarke, a prominent industrialist linked to Emperor's Dawn and Princess Aisling Duval's
+  inner circle, was captured by the IISS in Apathaam and returned to Achenar. He avoided execution by
+  identifying his contacts, but surviving Emperor's Dawn members later poisoned him during his house arrest
+  on Capitol.
+player_impact: Not specifically mentioned
 persons:
 - Damon Clarke
 - Princess Aisling Duval
@@ -17,15 +17,17 @@ groups:
 - Imperial Internal Security Service
 - Imperial Herald
 locations:
+- Apathaam
 - Achenar
 - Capitol
-- Apathaam
 topics:
 - scandal
-- succession
+- betrayal
+- assassination
+- emperors-dawn
 arc_id: imperial-succession
-modern_impact: Continued conflict between the Empire and Emperor's Dawn shapes Imperial
-  politics and military policy.
+modern_impact: Clarke's fate illustrates the violent suppression of Emperor's Dawn and the personal risks
+  faced by collaborators within Imperial power struggles.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -35,6 +37,75 @@ related_uuids:
 - f1eec212-43b2-5e3e-b2b2-c44e42af613a
 - b8671162-b34d-58fd-8bd5-230949120c23
 - 9680d286-fd9c-56d7-9d78-50d5a00be6e2
+title_de: 'Galaktische Nachrichten: Das Ende der Fahrt für Damon Clarke'
+summary_de: Damon Clarke, ein prominenter Industrieller mit Verbindungen zu Emperor's Dawn und dem inneren
+  Kreis von Prinzessin Aisling Duval, wurde vom IISS in Apathaam gefasst und nach Achenar gebracht. Er
+  entging der Todesstrafe, indem er seine Kontakte verriet, wurde jedoch später von überlebenden Mitgliedern
+  von Emperor's Dawn während seines Hausarrests auf Capitol vergiftet.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Clarkes Schicksal verdeutlicht die gewaltsame Zerschlagung von Emperor's Dawn und die
+  persönlichen Risiken, die Verräter innerhalb imperialer Machtkämpfe eingehen.
+body_de: 'Als die Dissidentenorganisation namens Emperor''s Dawn erstmals in die Öffentlichkeit geriet,
+  wurde entdeckt, dass eine Reihe hochrangiger Imperialer Verbindungen zu der Gruppe unterhielten. Einer
+  von ihnen war Damon Clarke, ein prominenter Industrieller und Mitglied des inneren Kreises von Prinzessin
+  Aisling Duval. Laut einem Bericht des Imperial Herald hatte eines von Clarkes Unternehmen zuvor Waffen
+  an Emperor''s Dawn verkauft, und die Enthüllung stürzte Clarke in einen Skandal.
+
+
+  Der prominente Gönner bestritt jegliche Kenntnis der Transaktion, doch seine Beteuerungen wurden untergraben,
+  als er aus dem imperialen Raum floh. Von da an wurden der Öffentlichkeit keine weiteren Informationen
+  über Clarkes Aufenthaltsort oder seine Aktivitäten bekannt gegeben.
+
+
+  Nun hat jedoch eine nicht näher genannte Quelle, die behauptet, dem Imperial Internal Security Service
+  nahezustehen, Nachrichten über Clarkes Schicksal verbreitet. Ein Ausschnitt der anonymen Nachricht wird
+  hier wiedergegeben:
+
+
+  „Wie Ihr wisst, ist Clarke aus dem imperialen Raum geflohen, als seine Verbindung zu Emperor''s Dawn
+  aufgedeckt wurde. Aber er ist nicht weit gekommen. Der IISS hat ihn in Apathaam geschnappt und nach
+  Achenar zurückgebracht.
+
+
+  Clarke drohte die Todesstrafe, doch der IISS machte ihm ein Angebot: Er sollte seine Kontakte in Emperor''s
+  Dawn verraten und dafür eine mildere Strafe erhalten. Clarke griff sofort zu und verriet jeden, den
+  er kannte. Seine Informationen brachten ihm eine umgewandelte Strafe ein: Hausarrest in seinem Haus
+  auf Capitol. Er durfte sogar sein Auto behalten. Ein ziemlich gutes Angebot.“
+
+
+  „So vergeht die Zeit, und Emperor''s Dawn bekommt vom Imperium gehörig die Fresse poliert. Aber ein
+  paar von Clarkes ehemaligen Kontakten haben überlebt, und die sind alles andere als begeistert davon,
+  dass er sie verraten hat. Da der IISS Agenten in Clarkes Haus stationiert hatte, war es nicht leicht
+  für sie, an ihn heranzukommen, aber am Ende ist es ihnen gelungen. Haben wohl sein Essen vergiftet.
+  Eine üble Art zu gehen.“
+
+
+  Der Imperial Internal Security Service hat eine Stellungnahme zu der Angelegenheit abgelehnt.'
+entities:
+- name: Damon Clarke
+  type: person
+  role: Industrialist and former member of Princess Aisling Duval's inner circle
+- name: Aisling Duval
+  type: person
+  role: Imperial princess whose inner circle included Clarke
+- name: Emperor's Dawn
+  type: faction
+  role: Dissident organisation linked to Clarke
+- name: Imperial Internal Security Service
+  type: faction
+  role: Imperial security agency that captured Clarke and arranged his sentence
+- name: Imperial Herald
+  type: faction
+  role: Publication that reported on Clarke's weapons dealings
+- name: Apathaam
+  type: system
+  role: System where the IISS captured Clarke
+- name: Achenar
+  type: system
+  role: System to which Clarke was returned
+- name: Capitol
+  type: system
+  role: System where Clarke served his house arrest
 ---
 
 

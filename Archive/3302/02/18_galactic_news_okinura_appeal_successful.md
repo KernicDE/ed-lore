@@ -4,23 +4,25 @@ title: Galactic News  Okinura Appeal Successful
 slug: galactic_news_okinura_appeal_successful
 date: '3302-02-18'
 source: GitHub
-summary: The Earth Defence Fleet announces the successful conclusion of its Okinura
-  economic development initiative. Both the polymer delivery operation and the agitator
-  elimination campaign were enthusiastically received. Shadow President Felicia Winters
-  extends her gratitude to participants.
-player_impact: Pilots delivered polymers to upgrade Fisher Terminal and eliminated
-  agitators in the Okinura system.
+summary: The Earth Defence Fleet announced the successful conclusion of its initiative to develop the
+  economy of the Okinura system. Both the polymer deliveries to upgrade Fisher Terminal and the campaign
+  against agitators received strong support from independent pilots. Shadow President Felicia Winters
+  thanked the participants, and work on upgrading Fisher Terminal was expected to begin soon.
+player_impact: Independent pilots could deliver polymers to Okinura to support the upgrade of Fisher Terminal
+  and collect privateer bonds by eliminating agitators in the system.
 persons:
 - Felicia Winters
 groups:
 - Earth Defence Fleet
 locations:
-- Okinura system
-- Fisher Terminal
+- Okinura
 topics:
-- piracy
 - trade
-modern_impact: Anti-piracy operation protecting trade routes.
+- piracy
+- federal-politics
+modern_impact: The article documents an early example of a faction-led economic initiative combining trade
+  deliveries with combat objectives and illustrates Felicia Winters’ ties to the Earth Defence Fleet and
+  her federal political messaging.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -29,6 +31,48 @@ related_uuids:
 - 7999f4d6-46e6-5745-8282-155fa49b2ae4
 - d110815c-1a54-5fd8-bec0-4f2b78aab73e
 - 5f87713c-0d41-53c9-886d-7ff0d357bd8b
+title_de: 'Galactic News: Erfolgreiche Appellaktion in Okinura'
+summary_de: Die Earth Defence Fleet verkündete den erfolgreichen Abschluss ihrer Initiative zur wirtschaftlichen
+  Entwicklung des Systems Okinura. Sowohl die Polymerlieferungen zur Aufrüstung von Fisher Terminal als
+  auch die Kampagne gegen Agitatoren stießen auf große Unterstützung unabhängiger Piloten. Schattenpräsidentin
+  Felicia Winters dankte den Beteiligten, und der Ausbau von Fisher Terminal sollte in Kürze beginnen.
+player_impact_de: Unabhängige Piloten konnten Polymere nach Okinura liefern, um den Ausbau von Fisher
+  Terminal zu unterstützen, und durch die Beseitigung von Agitatoren im System Prämiengutscheine erhalten.
+modern_impact_de: Der Artikel dokumentiert ein frühes Beispiel einer fraktionsgeführten Wirtschaftsinitiative,
+  die Handelslieferungen mit Kampfaufgaben verband, und verdeutlicht Felicia Winters’ Verbindung zur Earth
+  Defence Fleet sowie ihre föderalpolitische Außendarstellung.
+body_de: 'Die Earth Defence Fleet hat bekannt gegeben, dass ihre Initiative zur Entwicklung der Wirtschaft
+  des Systems Okinura ein durchschlagender Erfolg gewesen ist. Die Organisation verfolgte eine zweigleisige
+  Strategie zur Unterstützung ihres Ziels: Sie gab eine offene Bestellung über Polymere auf, mit denen
+  Fisher Terminal aufgerüstet werden sollte, und stellte Prämiengutscheine für Kampfpiloten bereit, die
+  bei der Beseitigung der in Okinura tätigen Agitatoren halfen. Beide Maßnahmen wurden offenbar von der
+  galaktischen Gemeinschaft begeistert aufgenommen.
+
+
+  Als sich die Kampagne ihrem Ende näherte, veröffentlichte Schattenpräsidentin Felicia Winters eine Erklärung
+  gegenüber den Medien:
+
+
+  „Ich möchte meinem Dank gegenüber den Männern und Frauen der Earth Defence Fleet sowie gegenüber den
+  vielen unabhängigen Piloten ausdrücken, die diese Initiative unterstützt haben. Möge dieser Erfolg den
+  Beginn einer neuen Ära des Wohlstands für die Menschen von Okinura einläuten.“
+
+
+  Es wird erwartet, dass die Arbeiten zur Aufrüstung von Fisher Terminal bald beginnen werden.'
+entities:
+- name: Earth Defence Fleet
+  type: faction
+  role: Organisation that initiated and coordinated the economic development campaign in Okinura.
+- name: Okinura
+  type: system
+  role: Star system whose economy was the target of the development initiative.
+- name: Fisher Terminal
+  type: station
+  role: Station scheduled to be upgraded using the delivered polymers.
+- name: Felicia Winters
+  type: person
+  role: Shadow President who thanked the campaign participants and issued a public statement.
+arc_id: federal-politics
 ---
 
 

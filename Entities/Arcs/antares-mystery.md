@@ -4,7 +4,7 @@ name: Antares Mystery
 type: arc
 start_date: '3301-05-27'
 end_date: null
-article_count: 11
+article_count: 12
 key_entities:
 - Sirius Corporation
 - Sima Kalhana
@@ -17,18 +17,19 @@ phases:
 - 'Phase 2: Investigations (3301-05-27)'
 - 'Phase 3: Wreckage Claims (3302-01-13)'
 - Galactic News  Memorial to the Highliner Antares Unveiled (3302-07-01)
+- Freelance Report  Game of Shadows (3302-03-15)
 summary: The disappearance of the Highliner Antares during its maiden voyage in 3251, a mystery that spawned
   conspiracy theories and multiple false claims of wreckage discovery.
 status: Unresolved
-outcome: 'A memorial to the Highliner Antares was unveiled in July 3302, honouring those lost in its disappearance.
-  The fate of the ship remains unresolved: no wreckage has ever been confirmed, and Sirius Corporation
-  continues to deny responsibility. The incident nevertheless prompted the introduction of enhanced hyperdrive
-  safety features.'
+outcome: The fate of the Highliner Antares remains unresolved. No wreckage has been confirmed, and Sirius
+  Corporation continues to deny responsibility, while a memorial unveiled in July 3302 honours those lost.
+  The incident prompted enhanced hyperdrive safety features. The freelance report „Game of Shadows“ is
+  associated with the ongoing mystery.
 significance: medium
-outcome_de: 'Im Juli 3302 wurde ein Denkmal für den Highliner Antares eingeweiht und damit der beim Verschwinden
-  des Schiffs Ums Leben Gekommenen gedacht. Das Schicksal des Antares bleibt ungeklärt: Es wurde nie Wrackteile
-  nachgewiesen, und die Sirius Corporation weist jede Verantwortung weiterhin zurück. Der Vorfall führte
-  jedoch zur Einführung verbesserter Sicherheitseinrichtungen für Hyperantriebe.'
+outcome_de: Das Schicksal der Highliner Antares bleibt ungeklärt. Es wurde kein Wrack bestätigt, und die
+  Sirius Corporation bestreitet weiterhin jede Verantwortung, während ein im Juli 3302 enthülltes Denkmal
+  der Verlorenen gedenkt. Der Vorfall führte zu verbesserten Sicherheitsvorkehrungen für Hyperantriebe.
+  Der Freelance Report „Game of Shadows“ wird mit dem anhaltenden Rätsel in Verbindung gebracht.
 
 ---
 

@@ -4,7 +4,7 @@ name: Barnacle Meta-Alloy Crisis
 type: arc
 start_date: '3302-01-15'
 end_date: null
-article_count: 59
+article_count: 49
 key_entities:
 - Canonn Interstellar Research Group
 - Dr Arcanonn
@@ -53,23 +53,33 @@ phases:
 - Meta Alloy Sale Announced at Darnielle's Progress (3302-05-27)
 - Freelance Report  Looking for Peace, or War (3302-05-13)
 - Freelance Report  Bond Hub Out of the Woods (3302-04-22)
+- Freelance Report  Collaborative Effort to Restore Ackerman Market (3302-03-17)
+- Freelance Report  Pleased To Eat You (3302-03-06)
+- Freelance Report  Canonn Scientist Requests Meta Alloys (3302-03-02)
+- Galactic News  The Mysterious Case of the Disappearing Meta Alloys (3302-02-27)
+- Freelance Report  Dr Lorax Speaks for the Barnacles (3302-02-25)
+- Freelance Report  Dr Arcanonn Responds to Plea for Meta Alloys (3302-02-25)
+- Freelance Report  Barnacles Continue to Occupy the Canonn (3302-02-23)
+- Freelance Report  Conflict Erupts at Obsidian Orbital (3302-01-29)
 summary: The discovery of alien barnacles producing meta-alloys sparked a superpower race for control
   and became a flashpoint in human-Thargoid relations.
 status: Ongoing
-outcome: 'Meta-alloys remain strategically vital: barnacles face attack, extraction is hindered by intensified
-  Thargoid defence and unknown ships, and Thargoid-linked interference continues. Federal and Imperial
-  campaigns have ended. The Federation maintains a blockade of Maia A 3 a, while Sirius Corporation expands
-  into Merope and Palin announces a new development. Federal–Imperial tensions over Merope escalate, with
-  Hudson rebutting Imperial criticism and federal intervention remaining divisive. The Alliance retains
-  its California Nebula outpost amid criticism of Mahon.'
+outcome: Meta-alloys remain strategically vital, while barnacle extraction is hindered by intensified
+  Thargoid defences, unknown ships and persistent interference. Federal and Imperial campaigns have ended.
+  The Federation blockades Maia A 3 a, as Sirius Corporation expands into Merope and Palin announces new
+  research. Federal–Imperial tensions over Merope are rising; Hudson rejects Imperial criticism, and federal
+  intervention remains divisive. The Alliance retains its California Nebula outpost despite criticism
+  of Mahon. Canonn-related barnacle conflicts, meta-alloy shortages and restoration efforts around Obsidian
+  Orbital underline continuing competition and scientific controversy.
 significance: high
-outcome_de: 'Meta-Legierungen bleiben strategisch entscheidend: Barnacles werden angegriffen, die Förderung
-  wird durch verstärkte Thargoid-Abwehr und unbekannte Schiffe erschwert, und thargoidverknüpfte Störungen
-  dauern an. Föderale und imperiale Kampagnen sind beendet. Die Föderation blockiert weiterhin Maia A
-  3 a, während die Sirius Corporation nach Merope expandiert und Palin eine Neuentwicklung ankündigt.
-  Die Spannungen zwischen Föderation und Imperium über Merope verschärfen sich; Hudson weist imperiale
-  Kritik zurück, und föderale Interventionen bleiben umstritten. Die Allianz behält ihren Stützpunkt im
-  California Nebula bei, während Mahon Kritik ausgesetzt ist.'
+outcome_de: Meta-Legierungen bleiben strategisch bedeutsam, doch ihre Gewinnung an den Seepocken wird
+  durch verstärkte Thargoid-Verteidigung, unbekannte Schiffe und anhaltende Störungen erschwert. Die Kampagnen
+  von Föderation und Imperium sind beendet. Die Föderation blockiert Maia A 3 a, während Sirius Corporation
+  Merope erschließt und Palin neue Forschungen ankündigt. Die föderal-imperialen Spannungen um Merope
+  nehmen zu; Hudson weist imperiale Kritik zurück, und der föderale Eingriff bleibt umstritten. Die Allianz
+  behält ihren Außenposten im Kalifornischen Nebel trotz Kritik an Mahon. Barnacle-Konflikte im Umfeld
+  von Canonn, Meta-Legierungsknappheit und Wiederaufbaubestrebungen rund um Obsidian Orbital verdeutlichen
+  anhaltenden Wettbewerb und wissenschaftliche Kontroversen.
 
 ---
 

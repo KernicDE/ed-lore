@@ -11,9 +11,12 @@ related_entities:
 - ackerman-market
 - eravate
 - von-bellingshausen-port
-bio: 'The technical team at Obsidian Orbital was at the forefront of meta-alloy research
-  and technological plague mitigation in early 3302 before Professor Palin''s disappearance
-  halted their work.'
+bio: The technical team at Obsidian Orbital was at the forefront of meta-alloy research and technological
+  plague mitigation in early 3302 before Professor Palin's disappearance halted their work.
+bio_de: Das technische Team von Obsidian Orbital stand Anfang 3302 an der Spitze der Meta-Legierungsforschung
+  und der Eindämmung der technologischen Seuche, bevor das Verschwinden von Professor Palin ihre Arbeit
+  stoppte.
+
 ---
 
 

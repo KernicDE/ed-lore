@@ -4,24 +4,24 @@ title: Freelance Report  More Palladium for Dr Arcanonn
 slug: freelance_report_more_palladium_for_dr_arcanonn
 date: '3302-03-16'
 source: GitHub
-summary: The Canonn Interstellar Research Group issues a plea for a final push of
-  palladium deliveries to establish their research outpost at Thompson Dock. They
-  hope to reach the next milestone to secure a commodities market at the station.
-player_impact: Pilots mined and delivered palladium to Thompson Dock in the Varati
-  system to help the Canonn establish their research outpost.
+summary: The Canonn Interstellar Research Group asks pilots for one final push to deliver palladium and
+  establish its research outpost at Thompson Dock. Reaching the next campaign milestone would bring a
+  commodities market to the station and further Dr Arcanonn’s research.
+player_impact: Independent pilots could mine palladium and deliver it to Thompson Dock in the Varati system
+  before Thursday afternoon to support the campaign and earn rewards.
 persons:
 - Dr Arcanonn
 - Commander Lord Zoltan
 groups:
 - Canonn Interstellar Research Group
 locations:
-- Thompson Dock
-- Varati system
+- Varati
 topics:
 - research
 - trade
-- war
-modern_impact: Trade initiative affecting commodity markets.
+- mining
+modern_impact: The campaign illustrates the early community-backed establishment of Canonn’s presence
+  in Varati and the origins of the research efforts associated with Dr Arcanonn.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -31,6 +31,54 @@ related_uuids:
 - 11940ec2-f568-5815-bf35-386dee4a1f21
 - 886c2379-a8dc-5b45-8c99-374ef4b9fe2b
 - 6d6d7f1e-7088-54e3-873e-ba06ff4f2ce6
+title_de: 'Freelance-Bericht: Mehr Palladium für Dr. Arcanonn'
+summary_de: Die Canonn Interstellar Research Group bittet die Piloten um einen letzten gemeinsamen Einsatz,
+  um das Forschungsstützpunktsprojekt an der Thompson Dock mit weiteren Palladiumlieferungen voranzubringen.
+  Das Erreichen des nächsten Etappenziels soll einen Rohstoffmarkt an der Station ermöglichen und die
+  Arbeiten von Dr. Arcanonn fördern.
+player_impact_de: Unabhängige Piloten konnten Palladium abbauen und es bis Donnerstagnachmittag an der
+  Thompson Dock im System Varati abliefern, um die Kampagne zu unterstützen und Belohnungen zu erhalten.
+modern_impact_de: Die Kampagne zeigt die frühen, von der Gemeinschaft getragenen Bemühungen von Canonn,
+  eine Präsenz in Varati aufzubauen, sowie den Beginn der mit Dr. Arcanonn verbundenen Forschungsaktivitäten.
+body_de: 'Ein Sprecher der Canonn Interstellar Research Group hat einen letzten gemeinsamen Einsatz in
+  der Kampagne zur Errichtung eines Forschungsstützpunkts an der Thompson Dock gefordert:
+
+
+  „Das Echo aus der Gemeinschaft war unglaublich, aber wir brauchen noch mehr Palladium!“
+
+
+  „Ich weiß, dass ihr müde seid, aber dieses Projekt ist uns zu wichtig, um jetzt aufzugeben. Ich selbst
+  lebe von einer besonders starken Mischung des Varatian-Kaffees, und ich habe gehört, dass die örtlichen
+  Lieferanten ihn allen Minenpiloten kostenlos zur Verfügung stellen. Er ist wirklich hervorragend, sofern
+  man gelegentliche Herzklopfen nicht übelnimmt.“
+
+
+  „Wir möchten wirklich das nächste Etappenziel erreichen, damit wir an der Station einen Rohstoffmarkt
+  bekommen. Wenn uns das gelingt, kann Dr. Arcanonn endlich das tun, was er am besten kann.“
+
+
+  „Kommt also bitte und baut für Canonn bis Donnerstagnachmittag Erze ab. Die Belohnungen sind enorm,
+  und der Zusammenhalt unter den Minenpiloten ist fantastisch.“
+
+
+  Commander Lord Zoltan'
+entities:
+- name: The Canonn Interstellar Research Group
+  type: faction
+  role: Organisation leading the palladium delivery campaign
+- name: Thompson Dock
+  type: station
+  role: Site of the planned research outpost
+- name: Varati
+  type: system
+  role: Star system containing Thompson Dock
+- name: Dr Arcanonn
+  type: person
+  role: Researcher expected to benefit from the outpost and its facilities
+- name: Lord Zoltan
+  type: person
+  role: Commander and spokesperson quoted in the article
+arc_id: null
 ---
 
 

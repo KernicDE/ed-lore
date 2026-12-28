@@ -4,12 +4,13 @@ title: Freelance Report  Buckyball Spring Break Controversy
 slug: freelance_report_buckyball_spring_break_controversy
 date: '3302-03-11'
 source: GitHub
-summary: The Buckyball Racing Club faces accusations of reckless endangerment over
-  its upcoming Spring Break event, in which provisional pilots will escort students
-  from Grant Academics to tourism hotspots. Event organiser Commander Seneh defends
-  it as community outreach with safety as the priority.
-player_impact: Pilots Federation members participated in the Spring Break chauffeur
-  event, escorting students safely to tourism destinations.
+summary: The Buckyball Racing Club faces accusations of reckless endangerment over its upcoming Spring
+  Break event, in which pilots will escort students from Grant Academics to tourism hotspots. Organiser
+  Commander Seneh insists that passenger safety and happiness, rather than speed or prizes, will determine
+  performance scores.
+player_impact: Pilots Federation members, including provisional pilots, could participate as chauffeurs
+  between 18 and 26 March and earn performance scores and a documented safety rating based on safely escorting
+  students.
 persons:
 - Commander Seneh
 - Commander Jak
@@ -17,14 +18,15 @@ groups:
 - Buckyball Racing Club
 - Pilots Federation
 - Grant Academics
-locations:
-- Exigus campus
-- Grant Academics
+locations: []
 topics:
 - safety
-- scandal
-- sport
-modern_impact: Pilot safety initiative with potential regulatory implications.
+- controversy
+- racing
+- community
+modern_impact: A minor piece of community event history illustrating how player-run racing groups and
+  non-combat social events were integrated into the 3302 setting; it has no lasting galactic political
+  consequences.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -37,6 +39,56 @@ related_uuids:
 - 879e14fe-0b42-563f-a81c-a4d91b042a76
 - 52d49d8c-9199-5a5a-bef8-ff57631c3701
 - c99011fc-1b5b-54c2-880e-5eadfbc7924e
+title_de: 'Freelance Report: Kontroverse um die Buckyball Spring Break'
+summary_de: Der Buckyball Racing Club wird wegen seines bevorstehenden Spring-Break-Events wegen fahrlässiger
+  Gefährdung beschuldigt. Bei der Veranstaltung sollen Piloten Schüler der Grant Academics zu Tourismus-Hotspots
+  begleiten. Die Organisatorin Commander Seneh betont, dass nicht Tempo oder Preise, sondern die Sicherheit
+  und Zufriedenheit der begleiteten Schüler über die Bewertung entscheiden.
+player_impact_de: Mitglieder der Pilotenföderation, darunter vorläufige Piloten, konnten sich zwischen
+  dem 18. und 26. März als Chauffeure beteiligen. Sie erhielten Bewertungspunkte sowie eine dokumentierte
+  Sicherheitsbewertung für die sichere Begleitung der Schüler.
+modern_impact_de: Eine kleine Episode aus der Geschichte der Community-Veranstaltungen, die zeigt, wie
+  von Spielern organisierte Rennteams und nichtkampforientierte Ereignisse 3302 in die Hintergrundgeschichte
+  eingebunden wurden. Nachhaltige politische oder galaktische Folgen hatte sie nicht.
+body_de: 'Der Buckyball Racing Club sieht sich wegen seiner bevorstehenden Veranstaltung Spring Break
+  Chauffeurs Beschuldigungen wegen fahrlässiger Gefährdung ausgesetzt. Dazu erklärte die Organisatorin
+  Commander Seneh:
+
+
+  „Diese Veranstaltung ist ein Programm zur Beteiligung der Gemeinschaft. Es wird keinen ‚ersten Platz‘
+  und keine Preise geben. Es stimmt zwar, dass der Club den teilnehmenden Piloten Leistungsbewertungen
+  erteilt, doch diese beruhen auf dem Wohlbefinden und der Sicherheit der begleiteten Schüler und nicht
+  auf der zurückgelegten Strecke oder der Geschwindigkeit.“
+
+
+  Sie fuhr fort: „Alle Teilnehmer gehören der Pilotenföderation an, einige sind jedoch noch vorläufige
+  Piloten, ich selbst eingeschlossen! Wir wissen, dass eine dokumentierte Sicherheitsbewertung aus einer
+  von Grant Academics sanktionierten Veranstaltung unserer Laufbahn helfen wird. Deshalb wollen wir unsere
+  Passagiere achten und mit größter Sorgfalt fliegen.“
+
+
+  Erfahrene Buckyball-Piloten werden Schüler des Exigus-Campus von Grant Academics zwischen dem 18. und
+  dem 26. März zu den größten Tourismus-Hotspots der Region begleiten.
+
+
+  Commander Jak
+
+
+  Buckyball Racing Club'
+entities:
+- name: Buckyball Racing Club
+  type: faction
+  role: Organises the Spring Break chauffeur event
+- name: Commander Seneh
+  type: person
+  role: Event organiser and provisional pilot defending the event
+- name: Grant Academics
+  type: faction
+  role: Educational institution whose students are to be escorted
+- name: Commander Jak
+  type: person
+  role: Author of the article
+arc_id: null
 ---
 
 

@@ -9,9 +9,11 @@ related_entities:
 - vennik-system
 - vennik-1
 - nixon-enterprise
-bio: 'A faction that oversaw one of the longest-running terraforming projects in galactic
-  history, the Revolutionary Party of Vennik brought Vennik 1 to the final stage of
-  habitability in early 3302.'
+bio: A faction that oversaw one of the longest-running terraforming projects in galactic history, the
+  Revolutionary Party of Vennik brought Vennik 1 to the final stage of habitability in early 3302.
+bio_de: Die Revolutionary Party of Vennik war eine Fraktion, die eines der am längsten laufenden Terraforming-Projekte
+  der galaktischen Geschichte überwachte. Anfang 3302 brachte sie Vennik 1 in die Endphase der Bewohnbarkeit.
+
 ---
 
 
