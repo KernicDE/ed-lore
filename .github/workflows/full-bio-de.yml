@@ -53,7 +53,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Entities/ logs/llm_errors.jsonl 2>/dev/null || git add Entities/
+          git add Entities/ scripts/llm_usage_state.json
+          [ -f logs/llm_errors.jsonl ] && git add logs/llm_errors.jsonl || true
           if git diff --cached --quiet; then
             echo "No entity changes to commit"
             exit 0
@@ -61,7 +62,7 @@ jobs:
           git commit -m "translate(de): full ## Biography bodies into bio_de"
           pushed=0
           for i in 1 2 3 4 5; do
-            if git pull --rebase -X theirs origin main && git push origin main; then
+            if git pull --rebase --autostash -X theirs origin main && git push origin main; then
               pushed=1
               break
             fi
