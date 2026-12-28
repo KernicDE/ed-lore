@@ -20,6 +20,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: full-bio-de
@@ -73,3 +74,12 @@ jobs:
             echo "ERROR: push failed after 5 attempts" >&2
             exit 1
           fi
+
+      - name: Trigger Pages deploy
+        if: ${{ success() }}
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          # GITHUB_TOKEN pushes do not trigger on:push workflows (deploy.yml),
+          # so dispatch deploy.yml explicitly via workflow_dispatch.
+          gh workflow run deploy.yml --ref main
