@@ -9,8 +9,8 @@ on:
   workflow_dispatch:
     inputs:
       max_articles:
-        description: Maximum articles to process in this run
-        default: '100'
+        description: Maximum articles to process in this run (priority over entities)
+        default: '200'
         required: false
       dry_run:
         description: Only list what would be processed
@@ -56,7 +56,7 @@ jobs:
           KIMI_WORKERS: ${{ vars.KIMI_WORKERS || '4' }}
           KIMI_REASONING_EFFORT: ${{ inputs.reasoning_effort || 'low' }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
-        run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || vars.MAX_ARTICLES || 100 }}" ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.quota_debug && '--quota-debug' || '' }}
+        run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || vars.MAX_ARTICLES || 200 }}" ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.quota_debug && '--quota-debug' || '' }}
 
       - name: Entities and arcs follow-up
         id: followup
@@ -65,9 +65,14 @@ jobs:
         env:
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
           KIMI_MODEL: ${{ vars.KIMI_MODEL || 'k3.2-flash' }}
+          KIMI_WORKERS: ${{ vars.KIMI_WORKERS || '4' }}
           KIMI_REASONING_EFFORT: ${{ inputs.reasoning_effort || 'low' }}
+          TOTAL_BUDGET: ${{ vars.MAX_TRANSLATIONS || 200 }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
-        run: python scripts/llm_followup.py
+        run: |
+          MAX_ENT=$(python3 -c "import json,os; p='/tmp/llm_run_state.json'; s=json.load(open(p)) if os.path.exists(p) else {}; print(max(0, int(os.environ['TOTAL_BUDGET']) - s.get('articles_done', 0)))")
+          echo "Shared budget ${{ vars.MAX_TRANSLATIONS || 200 }} -> remaining entity budget: $MAX_ENT"
+          python3 scripts/llm_followup.py --max-entities "$MAX_ENT"
 
       - name: Validate enrichment
         # informational: ~1000 pre-existing legacy issues in old articles would
@@ -100,7 +105,7 @@ jobs:
             echo "No changes"
             exit 0
           fi
-          git commit -m "enrich+translate via Kimi API (batch of ${{ inputs.max_articles || vars.MAX_ARTICLES || 100 }}) [skip ci]"
+          git commit -m "enrich+translate via Kimi API (batch of ${{ inputs.max_articles || vars.MAX_ARTICLES || 200 }}) [skip ci]"
           pushed=0
           for i in 1 2 3 4 5; do
             git fetch origin main

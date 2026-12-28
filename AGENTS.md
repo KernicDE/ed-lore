@@ -199,7 +199,7 @@ Workflow: `.github/workflows/enrich-translate.yml` (every 15 min via cron + manu
 Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untranslated (no `*_de` fields) articles, newest first, and enriches/translates them via the Kimi API (OpenAI-compatible).
 
 **Throttling (50% headroom rule, still enforced with parallel workers):**
-- Per-run cap: 100 articles by default (configurable via `max_articles` / `--max-articles` or Actions variable `MAX_ARTICLES`; manual input default is 100)
+- Per-run budget: shared item budget (default **200**, Actions variable `MAX_TRANSLATIONS`) split strictly **articles first, then entities** (`max_entities = max(0, budget - articles_done)`). Article cap defaults to 200 (`max_articles` / `MAX_ARTICLES`); once articles are done (or 0 selected), entities receive the full remaining budget
 - Parallel workers: default **4** (`KIMI_WORKERS` / `--workers` / Actions variable `KIMI_WORKERS`). Local file/arc writes are serialized via a lock, shared counters/state only updated from the main thread, and usage/quota file writes are mutex-protected.
 - Global request-start pacer across all threads at max **50% of `KIMI_RPM_LIMIT`** (default limit 60 → 30 req/min combined, NOT per thread)
 - Early stop on dynamic quota guard limit: pending futures are cancelled, already-finished results are kept and committed, run exits 0 cleanly
@@ -219,7 +219,7 @@ If the `/usages` endpoint is unavailable, the run proceeds with a logged warning
 
 **Error log & resilient commit:** All errors (API, JSON parse, validation, follow-up, graph build) are appended to `logs/llm_errors.jsonl` (tracked in git, includes run URL and raw-response excerpts) and summarized on the Actions Step Summary page via `scripts/llm_errors.py summary`. Workflow steps use `continue-on-error` and Commit & push runs `if: always()` (except dry-run / quota-debug), so all successful work is committed even if individual items or steps fail.
 
-**Follow-up automation (`scripts/llm_followup.py`):** After each run it translates `bio_de` for entities linked to the processed articles (cap 20/run) and updates touched arcs — `article_count` recomputed, new phases appended, outcome/outcome_de regenerated concisely (max 80 words). New arcs are created when the article LLM response proposes a new slug plus an `arc_new` object.
+**Follow-up automation (`scripts/llm_followup.py`):** After each run it translates `bio_de` (parallel with `KIMI_WORKERS`, default 4, sharing the global RPM pacer) for entities linked to the processed articles first, filling any remaining `--max-entities` budget from all entities that have an English `bio` but no `bio_de` (works even with 0 processed articles / missing run-state file). It updates touched arcs — `article_count` recomputed, new phases appended, outcome/outcome_de regenerated concisely (max 80 words). New arcs are created when the article LLM response proposes a new slug plus an `arc_new` object.
 
 **Status mail:** `scripts/send_status_mail.py` runs after every workflow run (also on failure). Configure via secrets: `SMTP_HOST`, `SMTP_PORT` (default 587), `SMTP_USER`, `SMTP_PASS`, `STATUS_MAIL_TO`, `STATUS_MAIL_FROM` (defaults to `SMTP_USER`). Skips silently when unconfigured.
 
