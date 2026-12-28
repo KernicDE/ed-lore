@@ -4,7 +4,7 @@ name: Salomé Conspiracy
 type: arc
 start_date: '3301-05-06'
 end_date: null
-article_count: 11
+article_count: 13
 key_entities:
 - Kahina Tijani Loren
 - Salomé
@@ -30,20 +30,21 @@ phases:
 - Galactic News  Federal Exploration Programme in Disarray (3302-12-23)
 - Galactic News  Patreus's Flagship Attacked (3302-11-04)
 - Galactic News  Kahina Loren Found Guilty (3302-10-28)
+- Freelance Report  Commander Salomé Hijacked in Cemiess (3302-08-23)
+- Galactic News  Salomé   Traitor or Terrorist (3302-08-13)
 summary: Senator Kahina Loren's transformation into Commander Salomé, her links to revolutionary organisations,
   and her arrest for attempting to assassinate Admiral Denton Patreus.
 status: Resolved
-outcome: Kahina Loren, known as Salomé and the central figure of the Salomé Conspiracy, was killed on
-  4 May 3303, following her conviction, loss of rank and imprisonment despite support from Imperial Commanders
-  and Loren’s Legion. Her death ended her direct role in the affair. Claims she made concerning the Dynasty
-  Project and the Col 70 Sector were subsequently partially validated, leaving her account partially corroborated
-  posthumously while her conspiracy’s principal figure remained deceased.
+outcome: Kahina Loren, known as Salomé and central to the Salomé Conspiracy, was killed on 4 May 3303
+  after her conviction, loss of rank and imprisonment, despite support from Imperial Commanders and Loren’s
+  Legion. Her death ended her direct involvement. Some of her claims about the Dynasty Project and the
+  Col 70 Sector were subsequently validated, partially corroborating her account posthumously.
 significance: high
 outcome_de: Kahina Loren, bekannt als Salomé und zentrale Figur der Salomé-Verschwörung, wurde am 4. Mai
-  3303 getötet, nachdem sie trotz Unterstützung durch imperiale Kommandanten und die Legion Loren verurteilt,
-  ihres Rangs beraubt und inhaftiert worden war. Ihr Tod beendete ihre unmittelbare Rolle in der Affäre.
-  Ihre Aussagen zum Dynasty-Projekt und zum Sektor Col 70 wurden später teilweise bestätigt, wodurch ihre
-  Darstellung posthum teilweise korroboriert wurde.
+  3303 getötet, nachdem sie trotz Unterstützung imperialer Commanders und der Loren’s Legion verurteilt,
+  ihres Ranges verlustig erklärt und inhaftiert worden war. Ihr Tod beendete ihr direktes Engagement.
+  Einige ihrer Behauptungen über das Dynasty-Projekt und den Sektor Col 70 wurden später bestätigt und
+  bestätigten ihre Darstellung postum teilweise.
 
 ---
 

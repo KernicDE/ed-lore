@@ -20,19 +20,20 @@ phases:
 - Galactic News  Loren Trial Begins (3302-10-26)
 - Galactic News  Patreus Rails against London Treaty (3302-10-21)
 - Galactic News  Kahina Loren Stripped of her Rank (3302-10-14)
+- Galactic News  Kahina Loren Implicated in Patreus Assassination Attempt (3302-09-19)
+- Galactic News  Salomé – Pride or Prejudice (3302-08-19)
 summary: Senator Kahina Tijani Loren's Federation tour, her cryptic statements, and subsequent disappearance—events
   that presaged her transformation into the revolutionary figure known as Salomé.
 status: Resolved
-outcome: Senator Kahina Loren, who had disappeared and later returned as Commander Salomé, has been stripped
-  of her rank and title following her arrest for the attempted assassination of Admiral Patreus. Her trial
-  is now under way. Patreus has meanwhile publicly denounced the London Treaty, adding political tension
-  to proceedings surrounding Loren’s downfall.
+outcome: Senator Kahina Loren, who disappeared and later resurfaced as Commander Salomé, has been stripped
+  of her rank and title after her arrest for the attempted assassination of Admiral Patreus. Her trial
+  is under way. Patreus has separately denounced the London Treaty, intensifying the political tension
+  surrounding Loren’s downfall.
 significance: medium
-outcome_de: Senatorin Kahina Loren, die zuvor unter mysteriösen Umständen verschwunden war und später
-  als Commander Salomé wieder auftauchte, wurde nach ihrer Festnahme wegen des versuchten Attentats auf
-  Admiral Patreus ihres Ranges und Titels enthoben. Ihr Prozess ist nun eröffnet. Patreus hat unterdessen
-  öffentlich den Londoner Vertrag verurteilt, wodurch die politischen Spannungen im Zusammenhang mit Loren
-  tiefer greifendem Niedergang weiter zunehmen.
+outcome_de: Senatorin Kahina Loren, die verschwand und später als Commander Salomé wieder auftauchte,
+  wurde nach ihrer Verhaftung wegen des Mordversuchs an Admiral Patreus ihres Ranges und Titels beraubt.
+  Ihr Prozess ist im Gange. Patreus hat derweil den Londoner Vertrag öffentlich verurteilt und damit die
+  politischen Spannungen im Umfeld von Loren zusätzlich verschärft.
 
 ---
 

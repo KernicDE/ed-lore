@@ -4,7 +4,7 @@ name: Barnacle Meta-Alloy Crisis
 type: arc
 start_date: '3302-01-15'
 end_date: null
-article_count: 69
+article_count: 65
 key_entities:
 - Canonn Interstellar Research Group
 - Dr Arcanonn
@@ -28,20 +28,39 @@ phases:
 - Galactic News  Alliance Campaign Concludes (3302-10-27)
 - Galactic News  Palin Announces Development (3302-10-26)
 - Community Goal  Alliance Outpost in the California Nebula (3302-10-13)
+- Freelance Report  We Should Have Listened to Dr Lorax (3302-09-02)
+- Galactic News  Imperial Appeal Comes to an End (3302-08-04)
+- Galactic News  Federal Campaign Comes to an End (3302-08-04)
+- Freelance Report  Children of Liberty Criticize Mahon (3302-08-04)
+- Galactic News  Edmund Mahon Condemns Imperial Federal Sabre Rattling (3302-07-30)
+- Community Goal  Empire Appeals for Meta Alloys (3302-07-28)
+- Galactic News  Knives Drawn (3302-07-22)
+- Galactic News  Imperial Campaign Concludes (3302-07-21)
+- Freelance Report  Barnacles under Assault (3302-07-20)
+- Freelance Report  Meta Alloy Rush (3302-07-18)
+- Freelance Report  Jacques Barnacle Search (3302-07-16)
+- Freelance Report  The Silent Arbiter (3302-07-15)
+- Freelance Report  The Demands of Supply (3302-07-15)
+- Community Goal  Searching for Barnacles (3302-07-14)
+- Freelance Report  Federal Expansion Brought to a Halt (3302-07-11)
 summary: The discovery of alien barnacles producing meta-alloys sparked a superpower race for control
   and became a flashpoint in human-Thargoid relations.
 status: Ongoing
-outcome: Meta-alloys remain strategically vital, with active barnacle sites and a contested Pleiades despite
-  neutralised Thargoid sensor disruption. Intensified Thargoid defence and attacks by unknown ships complicate
-  extraction, while Sirius Corporation expands into Merope. Palin announces a new development, and the
-  Federation blockades Maia A 3 a, straining its easing superpower relations. The Alliance concludes its
-  campaign and establishes an outpost in the California Nebula.
+outcome: Meta-alloys remain strategically vital, with barnacles under assault and active sites persisting
+  amid a contested Pleiades and neutralised Thargoid sensor disruption. Intensified Thargoid defence and
+  unknown ships hinder extraction. Federal and Imperial meta-alloy campaigns have ended, alongside broader
+  superpower sabre-rattling and criticism of Alliance Prime Minister Mahon. Sirius Corporation expands
+  into Merope, Palin announces a new development, and the Federation blockades Maia A 3 a. The Alliance
+  maintains its California Nebula outpost, while Thargoid-linked interference continues to unsettle political
+  relations.
 significance: high
-outcome_de: Meta-Legierungen bleiben strategisch von zentraler Bedeutung; Barnacle-Standorte sind aktiv,
-  und die Plejaden sind trotz neutralisierter Thargoid-Sensorstörungen umkämpft. Verstärkte Thargoid-Verteidigung
-  und Angriffe unbekannter Schiffe erschweren die Gewinnung, während die Sirius Corporation nach Merope
-  expandiert. Palin kündigt eine neue Entwicklung an, und die Föderation blockiert Maia A 3 a. Die Allianz
-  beendet ihre Kampagne und errichtet einen Außenposten im California-Nebel.
+outcome_de: Meta-Legierungen bleiben strategisch von entscheidender Bedeutung; Barnacles werden angegriffen,
+  aktive Vorkommen bestehen weiter, die Plejaden sind umstritten, und die Thargoid-Sensorstörungen sind
+  neutralisiert. Verstärkte Thargoid-Verteidigung und unbekannte Schiffe erschweren die Gewinnung. Föderale
+  und imperiale Meta-Legierungskampagnen sind beendet, ebenso wie breiteres Supermachtgebahren und Kritik
+  an Allianz-Ministerpräsident Mahon. Die Sirius Corporation expandiert in Merope, Palin kündigt eine
+  Neuentwicklung an, und die Föderation blockiert Maia A 3 a. Die Allianz behält ihren Außenposten im
+  Kaliforniennebel, während Thargoid-nahe Störungen die politischen Beziehungen weiter belasten.
 
 ---
 

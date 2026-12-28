@@ -11,10 +11,14 @@ related_entities:
 - freng
 - lunduwalaya
 - clayakarma
-bio: The United Research Council is one of the galaxy's largest independent scientific
-  organisations. In 3302 it announced a six-week research programme encompassing systems
-  within 30 light-years of Coritab, Darian, Freng and Lunduwalaya, with all three superpowers
-  granting exclusive access.
+bio: The United Research Council is one of the galaxy's largest independent scientific organisations.
+  In 3302 it announced a six-week research programme encompassing systems within 30 light-years of Coritab,
+  Darian, Freng and Lunduwalaya, with all three superpowers granting exclusive access.
+bio_de: Der United Research Council ist eine der größten unabhängigen wissenschaftlichen Organisationen
+  der Galaxis. Im Jahr 3302 kündigte er ein sechswöchiges Forschungsprogramm an, das Systeme innerhalb
+  von 30 Lichtjahren von Coritab, Darian, Freng und Lunduwalaya umfasste, wobei alle drei Supermächte
+  exklusiven Zugang gewährten.
+
 ---
 
 # United Research Council

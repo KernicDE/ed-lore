@@ -4,11 +4,11 @@ title: Galactic News  United Research Council Announces New Programme
 slug: galactic_news_united_research_council_announces_new_programme
 date: '3302-09-01'
 source: GitHub
-summary: The United Research Council announced a six-week research programme in systems
-  within 30 light-years of Coritab, Darian, Freng and Lunduwalaya, with the Alliance,
-  Empire and Federation granting the Council exclusive access.
-player_impact: Pilots pledged to major powers will be unable to lay claim to systems
-  in the research area while the project is active.
+summary: The United Research Council announced a six-week research programme in systems within 30 light-years
+  of Coritab, Darian, Freng and Lunduwalaya, with the Alliance, Empire and Federation granting the Council
+  exclusive access.
+player_impact: Independent pilots could freely travel through the research area, but pilots pledged to
+  one of the galaxy's major powers could not lay claim to systems there while the programme was active.
 persons:
 - Ray Miller
 groups:
@@ -22,8 +22,8 @@ locations:
 - Freng
 - Lunduwalaya
 technologies: []
-modern_impact: Represents rare inter-power scientific cooperation, though political
-  lobbying quickly undermined the effort.
+modern_impact: The programme is an early example of rare cooperation between the superpowers for scientific
+  purposes, although political opposition soon undermined the effort.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -35,6 +35,62 @@ related_uuids:
 - 677b479b-1732-5f28-b63a-35a547677a0b
 - eba59710-06c7-540d-918d-9714d997286f
 - e26e5bcf-9831-5522-8d98-088ef3d360aa
+topics:
+- science
+- research
+- superpowers
+title_de: Galaktische Nachrichten – Der United Research Council kündigt neues Programm an
+summary_de: Der United Research Council kündigte ein sechswöchiges Forschungsprogramm in Systemen innerhalb
+  von 30 Lichtjahren um Coritab, Darian, Freng und Lunduwalaya an, wobei Allianz, Imperium und Föderation
+  dem Council den exklusiven Zugang gewährten.
+player_impact_de: Unabhängige Piloten durften das Forschungsgebiet frei durchqueren, doch Piloten, die
+  einer Supermacht verpflichtet waren, konnten Systeme dort während der Laufzeit des Programms nicht für
+  sich beanspruchen.
+modern_impact_de: Das Programm ist ein frühes Beispiel für seltene Zusammenarbeit zwischen den Supermächten
+  zu wissenschaftlichen Zwecken, obwohl politische Opposition das Vorhaben schon bald untergrub.
+body_de: "Der United Research Council, eine der größten unabhängigen wissenschaftlichen Organisationen\
+  \ der Galaxis, hat ein ehrgeiziges neues Forschungsprogramm angekündigt. \n\nDas Programm, dessen Laufzeit\
+  \ voraussichtlich etwa sechs Wochen betragen wird, wird zunächst alle Systeme innerhalb eines Radius\
+  \ von 30 Lichtjahren um die Systeme Coritab, Darian, Freng und Lunduwalaya umfassen. Im Verlauf des\
+  \ Programms können weitere Systeme auf die Liste gesetzt werden. \n\nDie Allianz, das Imperium und die\
+  \ Föderation haben alle zugestimmt, dem Council für die Dauer seines Forschungsprogramms exklusiven\
+  \ Zugang zu diesen Systemen zu gewähren. Ziviler und militärischer Verkehr darf die Region weiterhin\
+  \ frei durchqueren, doch Piloten, die einer der Supermächte der Galaxis verpflichtet sind, können diese\
+  \ Systeme während der Projektdauer nicht beanspruchen. \n\nProfessor Ray Miller, Direktor der Organisation,\
+  \ erläuterte die Art des Vorhabens:  \n\n„Das Programm ist in den meisten Belangen unauffällig – wir\
+  \ werden Strahlungswerte überwachen, die Positionen von Himmelskörpern aufzeichnen und dergleichen –,\
+  \ aber es ist auch äußerst sensibel. Der Durchflug eines einzelnen Schiffs wird unsere Experimente nicht\
+  \ stören, doch groß angelegte Aktivitäten könnten sich als sehr störend erweisen.“ \n\n„Wir danken der\
+  \ galaktischen Gemeinschaft im Voraus für ihr Verständnis.“"
+entities:
+- name: United Research Council
+  type: faction
+  role: Organisation conducting the research programme
+- name: Ray Miller
+  type: person
+  role: Director of the United Research Council
+- name: Alliance
+  type: faction
+  role: Granted exclusive access to the research area
+- name: Empire
+  type: faction
+  role: Granted exclusive access to the research area
+- name: Federation
+  type: faction
+  role: Granted exclusive access to the research area
+- name: Coritab
+  type: system
+  role: Central reference system for the research area
+- name: Darian
+  type: system
+  role: Central reference system for the research area
+- name: Freng
+  type: system
+  role: Central reference system for the research area
+- name: Lunduwalaya
+  type: system
+  role: Central reference system for the research area
+arc_id: null
 ---
 
 

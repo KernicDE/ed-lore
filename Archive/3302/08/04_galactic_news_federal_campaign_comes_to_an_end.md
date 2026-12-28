@@ -4,11 +4,12 @@ title: Galactic News  Federal Campaign Comes to an End
 slug: galactic_news_federal_campaign_comes_to_an_end
 date: '3302-08-04'
 source: GitHub
-summary: The Federation's appeal for construction materials concluded successfully,
-  with thousands of tonnes delivered to Obsidian Orbital for a new outpost on HIP
-  17225 A 1. Opponents claim the outpost is an attempt to control access to barnacles
-  and the meta-alloy trade.
-player_impact: None
+summary: The Federation's appeal for construction materials concluded successfully, with thousands of
+  tonnes delivered to Obsidian Orbital to build an outpost on HIP 17225 A 1. The Future of Segovan thanked
+  participating Federal pilots, while opponents alleged the project was intended to secure control over
+  barnacles and the flow of meta-alloys.
+player_impact: Independent pilots supporting the Federation could deliver construction materials to Obsidian
+  Orbital during the campaign; that appeal has now ended.
 persons: []
 groups:
 - Future of Segovan
@@ -19,18 +20,56 @@ locations:
 - HIP 17225 A 1
 - Merope
 topics:
-- alien contact
 - construction
 - trade
+- meta-alloys
+- federation
 technologies: []
-arc_id: thargoid-contact
-modern_impact: Federal expansion into the Pleiades to control meta-alloy access intensifies
-  superpower competition over non-human resources.
+arc_id: barnacle-meta-alloy
+modern_impact: The outpost exemplifies early Federal expansion into the Pleiades and illustrates how control
+  of barnacles and meta-alloys became a point of contention between the Federation and its opponents.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 6991cc13-867b-543d-8796-2e51d900ccfa
 - fc52b28b-af0b-5905-9ce2-554b029fb353
+title_de: 'Galaktische Nachrichten: Föderations-Kampagne beendet'
+summary_de: Der Materialaufruf der Föderation für Baumaterialien ist erfolgreich abgeschlossen worden.
+  Tausende Tonnen wurden nach Obsidian Orbital geliefert und sollen für einen neuen Außenposten auf HIP
+  17225 A 1 verwendet werden. Gegner der Föderation behaupten, der Außenposten diene dazu, den Zugang
+  zu Barnakeln und den Handel mit Meta-Legierungen zu kontrollieren.
+player_impact_de: Unabhängige Piloten, die die Föderation unterstützen wollten, konnten während der Kampagne
+  Baumaterialien nach Obsidian Orbital liefern. Dieser Aufruf ist inzwischen abgeschlossen.
+modern_impact_de: Der Außenposten veranschaulicht die frühe Expansion der Föderation in die Plejaden und
+  zeigt, wie die Kontrolle über Barnakel und Meta-Legierungen zum Konfliktpunkt zwischen der Föderation
+  und ihren Gegnern wurde.
+body_de: 'Ein Sprecher von The Future of Segovan hat bekannt gegeben, dass der Aufruf der Föderation nach
+  Baumaterialien beendet ist. Diese Woche wurden Tausende Tonnen von Materialien nach Obsidian Orbital
+  geliefert. Sie sollen für den Bau eines neuen Außenpostens auf HIP 17225 A 1 verwendet werden. In einer
+  kurzen Erklärung dankte der Sprecher denjenigen, die zu der Initiative beigetragen hatten:
+
+
+  „Die föderalen Piloten, die diese Kampagne unterstützt haben, haben einen großen Dienst geleistet. Der
+  neue Außenposten wird der Föderation ein wertvolles Zentrum für Handel und Ressourcenverarbeitung bieten.
+  Ihr habt die Föderation stolz gemacht.“
+
+
+  Die Kampagne löste jedoch nicht wenig Kontroversen aus. Gegner der Föderation behaupteten, sie stelle
+  einen weiteren Versuch dar, den Zugang zu den als Barnakel bekannten nicht menschlichen Strukturen zu
+  kontrollieren, von denen sich eine Reihe auf HIP 17225 A 1 befindet. Ein imperialer Pilot, der unter
+  der Bedingung der Anonymität sprach, gab gegenüber dem Imperial Herald folgende Erklärung ab:
+
+
+  „Die Föderation will schlicht und einfach die Kontrolle über den Fluss der Meta-Legierungen. Deshalb
+  sind sie nach Merope gekommen, und deshalb bauen sie diesen neuen Außenposten. Und was ihren Anspruch
+  betrifft, die Barnakel zu schützen ... nun, glaubt das noch irgendjemand?“'
+entities:
+- name: The Future of Segovan
+  type: faction
+  role: Organisation announcing the conclusion of the Federal material appeal
+- name: Föderation
+  type: faction
+  role: Power behind the construction-material appeal and proposed outpost
 ---
 
 

@@ -11,9 +11,12 @@ related_entities:
 - children-of-raxxla
 - phoenix-group
 - imperial-citizen
-bio: 'Dark Wheel is a organization in the Elite Dangerous universe, active from 3302-09-19
-  to 3302-09-19. Frequently linked with Emperor''s Dawn, Children of Raxxla, Imperial
-  Senate. '
+bio: 'Dark Wheel is a organization in the Elite Dangerous universe, active from 3302-09-19 to 3302-09-19.
+  Frequently linked with Emperor''s Dawn, Children of Raxxla, Imperial Senate. '
+bio_de: Dark Wheel ist eine Organisation im Elite Dangerous-Universum, die vom 19.09.3302 bis zum 19.09.3302
+  aktiv war. Sie wird häufig in Verbindung mit Emperor's Dawn, Children of Raxxla und Imperial Senate
+  gebracht.
+
 ---
 
 

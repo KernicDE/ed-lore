@@ -4,11 +4,10 @@ title: Galactic News  The Thargoids
 slug: galactic_news_the_thargoids
 date: '3302-08-12'
 source: GitHub
-summary: Historian Sima Kalhana reviewed the history of Thargoid encounters, from
-  the first reported interdictions in 3125 to the INRA's alleged development of the
-  mycoid virus. The article notes that no credible Thargoid sightings had been reported
-  for centuries, leaving their existence and nature uncertain.
-player_impact: None
+summary: Historian Sima Kalhana reviewed the history of Thargoid encounters, from the first reported interdictions
+  in 3125 to the INRA's alleged development of the mycoid virus. She noted that no credible Thargoid sightings
+  had been reported for centuries, leaving their existence and true nature uncertain.
+player_impact: Not specifically mentioned
 persons:
 - Sima Kalhana
 - Arvan Corto
@@ -19,15 +18,16 @@ locations:
 - Veliaze
 topics:
 - alien contact
-- piracy
-- research
-- ship
+- mycoid virus
+- inra
+- history
 technologies:
 - mycoid virus
 - electronic countermeasure
 arc_id: thargoid-contact
-modern_impact: Historical context on Thargoid encounters, the mycoid virus, and INRA's
-  covert operations frames contemporary reactions to Unknown Artefacts and Probes.
+modern_impact: This historical overview contextualises Thargoid encounters, the mycoid virus and INRA's
+  covert operations, framing contemporary investigations into Unknown Artefacts, Unknown Probes and later
+  Thargoid contact.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -36,6 +36,103 @@ related_uuids:
 - 94621316-3885-5f27-92e7-3e6974ddd43c
 - a9dc8e99-af38-5d39-a0b0-b115cbf251ce
 - c9090a01-c935-51c2-80e1-8ee2060b7733
+title_de: 'Galactic News: Die Thargoiden'
+summary_de: Die Historikerin Sima Kalhana blickte auf die Geschichte der Thargoid-Begegnungen zurück,
+  von den ersten gemeldeten Interdiktionen im Jahr 3125 bis zur angeblichen Entwicklung des Mykoidvirus
+  durch die INRA. Sie stellte fest, dass seit Jahrhunderten keine glaubwürdigen Thargoid-Sichtungen gemeldet
+  worden seien, wodurch ihre Existenz und ihr wahres Wesen ungewiss blieben.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Dieser historische Überblick ordnet Thargoid-Begegnungen, den Mykoidvirus und die geheimen
+  Operationen der INRA ein und schafft so einen Kontext für die damaligen Untersuchungen unbekannter Artefakte
+  und Sonden sowie spätere Kontakte mit den Thargoiden.
+body_de: 'In unserer Reihe über bedeutende Ereignisse der Menschheitsgeschichte befasst sich die bekannte
+  Historikerin Sima Kalhana mit den Thargoiden.
+
+
+  „Sind wir allein im Universum? Diese Frage stellen wir uns seit Jahrtausenden. Schon bevor wir uns ins
+  All ausdehnten, fragten wir uns nach der Möglichkeit nicht-menschlicher Intelligenz.“
+
+
+  „Für manche ist diese Frage natürlich bereits beantwortet. Wir haben die Außerirdischen gesehen und
+  ihnen einen Namen gegeben: die Thargoiden. Doch die Berichte über Begegnungen mit Thargoiden sind von
+  so viel Unklarheit umgeben, dass sie kaum als Beweis für extraterrestrische Intelligenz akzeptiert werden
+  können. Außerdem gibt es seit Hunderten von Jahren keine glaubwürdigen Berichte über Thargoid-Sichtungen
+  mehr.“
+
+
+  „Die ersten gemeldeten Begegnungen mit Thargoiden gehen auf das Jahr 3125 zurück, als Berichte auftauchten,
+  wonach Piloten aus dem Witchspace gezogen und von mysteriösen achteckigen Raumschiffen angegriffen worden
+  seien. Augenzeugen behaupteten, die seltsamen Schiffe seien außergewöhnlich schnell und bemerkenswert
+  wendig gewesen. Piloten, die diese Erlebnisse überlebten, waren überzeugt, Außerirdische getroffen zu
+  haben, und nannten die fremden Wesen ‚Thargoiden‘.“
+
+
+  „Als die Nachrichten von diesen Begegnungen sich verbreiteten, kamen Gerüchte auf, die Interdiktionen
+  könnten eine Reaktion auf einen früheren menschlichen Angriff sein. Durchgesickerte Geheimdienstinformationen
+  der Föderation deuteten darauf hin, dass Kolonisten im System Veliaze kurz vor Beginn der Thargoid-Interdiktionen
+  eine außerirdische Delegation angetroffen und angegriffen hatten. Die Vermutung, die Angriffe der Thargoiden
+  seien eine Reaktion auf diesen Angriff gewesen, erschien durchaus plausibel.“
+
+
+  „Nicht lange darauf brachen die Berichte über Begegnungen mit Thargoiden abrupt ab. In den folgenden
+  Jahrzehnten wurde nicht eine einzige glaubwürdige Schilderung einer Begegnung mit Thargoiden gemeldet.
+  Für manche war dies der Beweis dafür, dass die ursprünglichen Berichte unbegründet gewesen waren – ‚die
+  Fantasien einsamer Piloten, die nach Aufmerksamkeit suchen‘, wie Arvan Corto von der Imperialen Flotte
+  damals sagte.“
+
+
+  „Die öffentliche Meinung änderte sich jedoch im Jahr 3250, als Berichte auftauchten, die das Verschwinden
+  der Thargoiden mit einer geheimen Anti-Thargoid-Operation in Verbindung brachten. Eine anonyme Nachricht,
+  die mehreren Medienunternehmen zugestellt wurde, behauptete, eine Organisation namens Intergalactic
+  Naval Reserve Arm habe eine chemische Waffe entwickelt, die speziell darauf ausgelegt war, die Technologie
+  der Thargoiden zu bekämpfen. Diese Chemikalie – bekannt als Mykoidvirus – sollte Kunststoffpolymere
+  angreifen, bei denen vermutet wurde, dass sie in den Hyperraumantrieben der Thargoiden vorkamen. Dass
+  das Virus offenbar auch den Thargoiden selbst schaden konnte, führte zu Spekulationen, ihre Körper könnten
+  eine Art polymerartiges Material enthalten. Führende Politiker wiesen den Bericht als Verschwörungstheorie
+  zurück, doch einige erklärten, er enthalte genügend plausible Details, um glaubwürdig zu sein.“
+
+
+  „Seitdem sind nur sehr wenige glaubwürdige Informationen ans Licht gekommen. Die ursprünglichen Berichte
+  aus dem Jahr 3125 besagen, Thargoid-Schiffe könnten gewaltige Hyperraumsprünge durchführen, während
+  Informationen, die angeblich aus INRA-Dokumenten stammen, darauf hinweisen, dass die Thargoiden von
+  einer ammoniakbasierten Welt stammen. Es gibt sogar Gerüchte, die Thargoiden hätten ein kollektives
+  Bewusstsein oder einen ‚Bienenstockgeist‘. Zu den weniger abwegigen Theorien gehört die Vermutung, Gegenmaßnahmen-Technologie
+  sei durch Rückentwicklung aus erbeuteten Thargoid-Schiffen gewonnen worden.“
+
+
+  „Und was ist mit den Ranken, den unbekannten Artefakten und den unbekannten Sonden? Viele glauben, dass
+  diese Objekte nicht-menschlichen Ursprungs sind, was zu der Vermutung geführt hat, sie seien von den
+  Thargoiden erschaffen worden. Leider hat die Analyse dieser Objekte jedoch keine konkreten Informationen
+  über ihre Herkunft oder ihren Zweck erbracht.“
+
+
+  „Gibt es die Thargoiden? Offen gesagt: Ich weiß es nicht. Aber falls doch, kann man ihr wahres Wesen
+  nur erraten.“'
+entities:
+- name: Sima Kalhana
+  type: person
+  role: Historian and author of the article's historical review
+- name: Thargoids
+  type: faction
+  role: Alleged extraterrestrial species linked to reported interdictions and ship attacks
+- name: Intergalactic Naval Reserve Arm
+  type: faction
+  role: Organisation alleged to have conducted a covert anti-Thargoid operation
+- name: mycoid virus
+  type: technology
+  role: Alleged chemical weapon designed to attack polymers in Thargoid technology
+- name: Arvan Corto
+  type: person
+  role: Imperial Navy figure who dismissed early Thargoid reports
+- name: Imperial Navy
+  type: faction
+  role: Imperial military organisation cited through Arvan Corto's statement
+- name: Veliaze
+  type: system
+  role: System where colonists allegedly assaulted an extraterrestrial delegation
+- name: electronic countermeasures
+  type: technology
+  role: Technology rumoured to have been reverse-engineered from captured Thargoid ships
 ---
 
 

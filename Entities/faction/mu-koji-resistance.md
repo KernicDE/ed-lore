@@ -10,9 +10,12 @@ related_entities:
 - federation
 - xuangu-crimson-major-network
 - mu-koji
-bio: 'Mu Koji Resistance is a organization in the Elite Dangerous universe, active
-  from 3302-09-08 to 3302-09-08. Frequently linked with Empire, Xuangu Crimson Major
-  Network, Federation. '
+bio: 'Mu Koji Resistance is a organization in the Elite Dangerous universe, active from 3302-09-08 to
+  3302-09-08. Frequently linked with Empire, Xuangu Crimson Major Network, Federation. '
+bio_de: Mu Koji Resistance ist eine Organisation im Universum von Elite Dangerous, die vom 3302-09-08
+  bis zum 3302-09-08 aktiv war. Sie wird häufig in Verbindung mit dem Imperium, Xuangu Crimson Major Network
+  und der Föderation gebracht.
+
 ---
 
 

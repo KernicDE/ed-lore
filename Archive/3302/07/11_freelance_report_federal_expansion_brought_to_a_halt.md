@@ -4,10 +4,12 @@ title: Freelance Report  Federal Expansion Brought to a Halt
 slug: freelance_report_federal_expansion_brought_to_a_halt
 date: '3302-07-11'
 source: GitHub
-summary: The Federal expansion campaign has been halted after Ramsbottom Hub in the
-  Segovan system entered lockdown, leaving thousands of pilots unable to deliver construction
-  materials. Some blame Imperial vessels, while others cite pirates.
-player_impact: None
+summary: The Federal expansion campaign has been halted after Ramsbottom Hub in the Segovan system entered
+  lockdown, preventing thousands of pilots from delivering construction materials. Pilots blame Imperial
+  vessels or pirates for the disruption, while critics fault the Federation’s lack of preparation, and
+  one Commander urges all sides to focus on protecting barnacles.
+player_impact: Independent Commanders attempted to deliver requested commodities to Ramsbottom Hub, but
+  the lockdown prevented them from completing their deliveries.
 persons:
 - Commander BluWolve
 groups:
@@ -17,20 +19,77 @@ locations:
 - Segovan
 - Ramsbottom Hub
 topics:
-- piracy
-- ship
 - trade
+- piracy
+- federal-expansion
+- barnacles
 technologies: []
 arc_id: barnacle-meta-alloy
-modern_impact: Illustrates how player actions and system states can abruptly derail
-  major power infrastructure projects, creating ripple effects across the galactic
-  economy.
+modern_impact: Illustrates how system states, opposition from rival powers and player-driven supply campaigns
+  can abruptly derail major infrastructure projects, while also connecting Federal expansion to contemporary
+  disputes over barnacles and meta-alloys.
 legacy_weight: 4
 significance: high
 related_uuids:
 - 7a9d73cd-6f0e-56a0-8e5c-a299a53987b9
 - ee15b9fd-bf26-5ef9-a622-ec56c7ec7fc9
 - 7f3a9dc2-b968-536e-ae02-59c152700954
+title_de: 'Freelance Report: Föderale Expansion zum Stillstand gebracht'
+summary_de: Die föderale Expansionskampagne wurde gestoppt, nachdem der Sternenhafen Ramsbottom Hub im
+  System Segovan in den Lockdown geraten ist und Tausende Piloten keine Baumaterialien mehr liefern konnten.
+  Als Ursache werden Imperiale Schiffe oder Piraten genannt, während Kritiker der Föderation mangelnde
+  Vorbereitung vorwerfen und ein Kommandant stattdessen den Schutz der Barnacles fordert.
+player_impact_de: Unabhängige Kommandanten hatten die angeforderten Güter zu Ramsbottom Hub gebracht,
+  konnten ihre Lieferungen wegen des Lockdowns jedoch nicht abschließen.
+modern_impact_de: Das Ereignis zeigt, wie Systemzustände, Gegnerschaft rivalisierender Mächte und von
+  Spielern getragene Versorgungskampagnen große Infrastrukturprojekte abrupt zum Stillstand bringen können.
+  Zugleich verbindet es die föderale Expansion mit zeitgenössischen Konflikten um Barnacles und Meta-Legierungen.
+body_de: 'Die föderale Expansionskampagne ist vollständig zum Stillstand gekommen.
+
+
+  Ramsbottom Hub im System Segovan hat sich in einem Zustand des Lockdowns befunden, und viele unabhängige
+  Kommandanten, die ihre Schiffe bereits mit Gütern beladen hatten, können ihre Lieferungen nun nicht
+  mehr abschließen.
+
+
+  Die Föderation hat noch keine offizielle Erklärung abgegeben, doch die galaktische Gemeinschaft überschüttet
+  die Medien mit Berichten über mögliche Ursachen des Lockdowns. Einige Piloten behaupten, von Imperialen
+  Schiffen angegriffen worden zu sein, während andere Piraten dafür verantwortlich machen.
+
+
+  Fast 4.000 Piloten haben gemeinsam über 3,5 Millionen Tonnen beigesteuert. Nun sitzen diese Kommandanten
+  fest, ohne einen Ort, an dem sie die angeforderten Güter abliefern könnten, und sind verständlicherweise
+  frustriert.
+
+
+  Die Föderation trägt die Hauptlast der Kritik. Einige sagen, eine föderale Expansion in diesem Umfang
+  hätte immer mit Widerstand des Imperiums rechnen müssen, während andere der Ansicht sind, die Föderation
+  hätte sich auf diese Möglichkeit vorbereiten und mehrere Lieferhäfen sowie bessere Sicherheit anbieten
+  sollen.
+
+
+  Ein Kommandant sagte: „Ich bin hier, um die Barnacles zu schützen – Föderation oder Imperium ist mir
+  egal. Das ist ein Paradebeispiel dafür, wie Politik dem im Wege steht, was wirklich zählt. Sie müssen
+  herunter von ihrem hohen Ross und darüber sprechen, wie wir die Barnacles schützen können.“
+
+
+  Commander BluWolve'
+entities:
+- name: Federation
+  type: faction
+  role: Power pursuing the expansion campaign and facing backlash over the lockdown
+- name: Empire
+  type: faction
+  role: Power accused by some pilots of opposing the expansion through attacks
+- name: Segovan
+  type: system
+  role: Star system where the expansion campaign was disrupted
+- name: Ramsbottom Hub
+  type: station
+  role: Station whose lockdown halted material deliveries
+- name: Commander BluWolve
+  type: person
+  role: Independent Commander commenting on the dispute and prioritising barnacle protection
 ---
 
 

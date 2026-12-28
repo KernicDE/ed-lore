@@ -4,9 +4,9 @@ title: Galactic News  EG Pilots win Second Rise to Power Event
 slug: galactic_news_eg_pilots_win_second_rise_to_power_event
 date: '3302-07-14'
 source: GitHub
-summary: The second heat of the Rise to Power competition tasked pilots with stealing
-  technical blueprints in the Nervi system. The EG Pilots faction won the stage after
-  receiving the largest quantity of stolen blueprints.
+summary: The second heat of the Rise to Power competition tasked pilots with stealing technical blueprints
+  in the Nervi system. The EG Pilots faction won the stage after receiving the largest quantity of stolen
+  blueprints, but the overall winner remains undecided.
 player_impact: Steal technical blueprints in the Nervi system for your chosen faction.
 persons: []
 groups:
@@ -15,9 +15,12 @@ locations:
 - Nervi
 topics:
 - sport
+- politics
+- crime
 technologies: []
-modern_impact: Reinforces the Rise to Power format as a recurring competitive event
-  that rewards unlawful acquisition and factional loyalty.
+modern_impact: Reinforces the Rise to Power format as a recurring competitive event that rewards unlawful
+  acquisition and factional loyalty, and illustrates the galactic competition that can elevate new power
+  players.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -26,6 +29,37 @@ related_uuids:
 - 70b5fff1-6c68-5160-be4c-cd028eac2ac1
 - ddcd30dd-50e9-5306-90f2-d01d799b9262
 - 8c2f923b-a2e8-5d6a-9555-90065b9a0ca3
+title_de: 'Galaktische Nachrichten: EG Pilots gewinnen das zweite Rise-to-Power-Event'
+summary_de: Die zweite Runde des Rise-to-Power-Wettbewerbs verpflichtete die Piloten, technische Baupläne
+  im System Nervi zu stehlen. Die Fraktion EG Pilots gewann diese Etappe, nachdem sie die größte Menge
+  gestohlener Baupläne erhalten hatte, doch der Gesamtsieger steht noch nicht fest.
+player_impact_de: Technische Baupläne im System Nervi für die von Ihnen gewählte Fraktion stehlen.
+modern_impact_de: Bestätigt das Format von Rise to Power als wiederkehrenden Wettbewerb, der unrechtmäßigen
+  Erwerb und Fraktionstreue belohnt, und veranschaulicht den galaktischen Wettstreit, durch den neue Mächte
+  aufsteigen können.
+body_de: 'Die zweite Runde der Rise-to-Power-Kampagne ist beendet. Für dieses Event wurde die Piloten
+  gebeten, sich ins System Nervi zu begeben und technische Baupläne für ihre jeweils gewählte Fraktion
+  zu sammeln. Eine Bedingung, die den Piloten auferlegt wurde, bestand darin, dass die technischen Baupläne
+  gestohlen sein mussten – eine Bestimmung, die zu einer Reihe von Zusammenstößen mit den Sicherheitskräften
+  von Nervi führte.
+
+
+  Die endgültige Auswertung zeigt, dass EG Pilots die größte Menge technischer Baupläne erhalten hat und
+  damit zum Gewinner dieser Etappe der Kampagne wird. Doch ob EG Pilots auch den Rise-to-Power-Wettbewerb
+  gewinnen wird, bleibt abzuwarten, denn erst am Ende der Kampagne wird sich zeigen, welche Fraktion die
+  meiste Unterstützung erhalten hat.
+
+
+  Der Rise-to-Power-Wettbewerb läuft noch eine weitere Woche, und der Sieger wird sich den Reihen der
+  mächtigsten Spieler der Galaxie anschließen.'
+entities:
+- name: EG Pilots
+  type: faction
+  role: Winning faction of the second heat
+- name: Nervi
+  type: system
+  role: Location where pilots stole technical blueprints
+arc_id: null
 ---
 
 

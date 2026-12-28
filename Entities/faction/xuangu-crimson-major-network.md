@@ -11,9 +11,12 @@ related_entities:
 - federation
 - mu-koji-resistance
 - aksyonov-hub
-bio: 'Xuangu Crimson Major Network is a media in the Elite Dangerous universe, active
-  from 3302-09-08 to 3302-09-15. Frequently linked with Mu Koji, Mu Koji Resistance,
-  Empire. '
+bio: 'Xuangu Crimson Major Network is a media in the Elite Dangerous universe, active from 3302-09-08
+  to 3302-09-15. Frequently linked with Mu Koji, Mu Koji Resistance, Empire. '
+bio_de: Xuangu Crimson Major Network ist eine Medienorganisation im Universum von Elite Dangerous, die
+  vom 08.09.3302 bis zum 15.09.3302 aktiv war. Sie wird häufig mit Mu Koji, Mu Koji Resistance und dem
+  Imperium in Verbindung gebracht.
+
 ---
 
 

@@ -20,21 +20,22 @@ phases:
 - The Courtship of Aisling Duval (3304-05-26)
 - Galactic News  Acrimony on Achenar (3302-10-01)
 - Galactic News  Imperial Prima Donnas Flash their Claws (3302-09-30)
+- Galactic News  High Ranking Imperial Implicated in Assassination Plot (3302-09-02)
+- Galactic News  Assassination Attempt on Patreus Thwarted (3302-08-20)
 summary: The crisis surrounding Emperor Hengist Duval's failing health and the power vacuum it created
   among Imperial senators and Chancellor Blaine.
 status: Resolved
-outcome: Arissa Lavigny-Duval rules as Emperor following Hengist Duval’s death, with the succession stabilised.
-  Hadrian Duval has been publicly identified as a potential heir, while the Rochester family scandal continues
-  with unclear implications. Court politics are marked by acrimony on Achenar and intensifying rivalries
-  among prominent imperial figures. Aisling Duval’s courtship adds a new dynamic at the imperial court
-  but does not challenge Arissa’s position.
+outcome: Arissa Lavigny-Duval rules as Emperor with succession stabilised, despite acrimony on Achenar
+  and rivalries among leading Imperial figures. Hadrian Duval is publicly identified as a potential heir,
+  while the Rochester scandal’s implications remain unclear. A thwarted assassination attempt on Denton
+  Patreus and the implication of a high-ranking Imperial figure in the plot have deepened court tensions.
+  Aisling Duval’s courtship adds a new dynamic but does not challenge Arissa’s position.
 significance: medium
-outcome_de: Arissa Lavigny-Duval herrscht als Kaiserin nach dem Tod Hengist Duvals, wobei die Thronfolge
-  stabilisiert ist. Hadrian Duval wurde öffentlich als möglicher Erbe genannt, während der Skandal um
-  die Familie Rochester mit unklaren Auswirkungen fortbesteht. Die Hofpolitik ist von Animositäten auf
-  Achenar und sich verschärfenden Rivalitäten zwischen prominenten imperialen Persönlichkeiten geprägt.
-  Aisling Duvals Hofwerbung bringt eine neue Dynamik an den imperialen Hof, gefährdet jedoch Arissas Position
-  nicht.
+outcome_de: Arissa Lavigny-Duval regiert als Kaiserin bei stabilisierter Thronfolge, trotz Verbitterung
+  auf Achenar und Rivalitäten zwischen führenden Imperialen. Hadrian Duval gilt öffentlich als möglicher
+  Thronerbe, während die Folgen des Rochester-Skandals unklar bleiben. Ein vereiteltes Attentat auf Denton
+  Patreus und die Verwicklung einer hochrangigen imperialen Persönlichkeit verschärfen die Spannungen
+  am Hof. Aisling Duvals Werben bringt eine neue Dynamik, gefährdet jedoch nicht Arissas Position.
 
 ---
 

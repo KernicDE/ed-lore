@@ -4,11 +4,11 @@ title: Freelance Report  Could Halsey Shake up Federal Politics
 slug: freelance_report_could_halsey_shake_up_federal_politics
 date: '3302-07-22'
 source: GitHub
-summary: Political analyst Emilio Blythe speculates that former President Jasmina
-  Halsey could return to politics and challenge Shadow President Felicia Winters for
-  leadership of the Liberal Party, while the Hands of the Architects cult hopes she
-  will become their prophet.
-player_impact: None
+summary: Political analyst Emilio Blythe speculates that former Federal President Jasmina Halsey could
+  return to politics and challenge Shadow President Felicia Winters for leadership of the Liberal Party.
+  Meanwhile, members of the Hands of the Architects cult hope Halsey will become their prophet and lead
+  them into communion with the Architects.
+player_impact: Not specifically mentioned
 persons:
 - Jasmina Halsey
 - Emilio Blythe
@@ -16,12 +16,17 @@ persons:
 groups:
 - Liberal Party
 - Hands of the Architects
-locations: []
+locations:
+- Jaiotu
 topics:
-- ship
+- federation
+- politics
+- cult
+- liberal-party
 technologies: []
-modern_impact: Halsey's potential return to politics introduces uncertainty into Federal
-  leadership and energises fringe movements.
+modern_impact: Halsey's release and the speculation about a political comeback mark an early stage in
+  her post-presidential trajectory, while also documenting the cult's lasting interest in her following
+  the Starship One incident.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -30,6 +35,57 @@ related_uuids:
 - 250a8de2-2777-572d-b19a-b9f849cf2f06
 - 7999f4d6-46e6-5745-8282-155fa49b2ae4
 - 581477c5-afa7-5805-bc6b-f58e204f9bf0
+title_de: 'Freelance Report: Könnte Halsey die föderale Politik durcheinanderbringen?'
+summary_de: Der politische Analyst Emilio Blythe spekuliert, dass die ehemalige föderale Präsidentin Jasmina
+  Halsey in die Politik zurückkehren und Shadow President Felicia Winters die Führung der Liberal Party
+  streitig machen könnte. Unterdessen hoffen Angehörige des Kults Hands of the Architects, dass Halsey
+  ihre Prophetin wird und sie in die ‚Kommunion mit den Erbauern‘ führt.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Halseys Entlassung und die Spekulationen über eine politische Rückkehr markieren eine
+  frühe Etappe ihres weiteren Weges nach der Präsidentschaft. Zugleich wird das anhaltende Interesse des
+  Kults an ihr nach dem Starship-One-Vorfall dokumentiert.
+body_de: 'Nach der Entlassung der ehemaligen föderalen Präsidentin Jasmina Halsey aus der Clearwater Clinic
+  stellen Kommentatoren in der gesamten Galaxis dieselbe Frage: Was kommt als Nächstes für Halsey?
+
+
+  Laut dem politischen Analysten Emilio Blythe: „Falls Halsey in die Politik zurückkehren sollte, könnte
+  das für Shadow President Felicia Winters Probleme bedeuten. Winters’ Führung der Liberal Party wird
+  seit den letzten Monaten infrage gestellt, und Halsey könnte denkbarerweise wieder die Kontrolle über
+  die Partei übernehmen.“
+
+
+  Unterdessen halten Angehörige des religiösen Kults, der als Hands of the Architects bekannt ist, an
+  der Hoffnung fest, dass Halsey die Rolle der Prophetin übernehmen und sie zur ‚Kommunion mit den Erbauern‘
+  führen wird.
+
+
+  Versuche, die ehemalige Präsidentin zu kontaktieren, wurden von ihrem Stab abgewiesen.
+
+
+  Jaiotu'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President and possible future Liberal Party leader
+- name: Emilio Blythe
+  type: person
+  role: Political analyst commenting on Halsey's future
+- name: Felicia Winters
+  type: person
+  role: Shadow President whose leadership could be challenged
+- name: Liberal Party
+  type: faction
+  role: Federal political party facing questions over Winters's leadership
+- name: Hands of the Architects
+  type: faction
+  role: Religious cult hoping Halsey will become its prophet
+- name: Clearwater Clinic
+  type: station
+  role: Facility from which Halsey was released
+- name: Jaiotu
+  type: system
+  role: System associated with the report
+arc_id: federal-politics
 ---
 
 

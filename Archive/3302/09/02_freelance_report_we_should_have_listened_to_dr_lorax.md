@@ -4,10 +4,10 @@ title: Freelance Report  We Should Have Listened to Dr Lorax
 slug: freelance_report_we_should_have_listened_to_dr_lorax
 date: '3302-09-02'
 source: GitHub
-summary: Six months after Doctor Elana Lorax warned against aggressive harvesting
-  of barnacles, independent pilots report that barnacles on Merope 5c have been entirely
-  depleted despite President Zachary Hudson's stated objective to protect them.
-player_impact: None
+summary: Six months after Doctor Elana Lorax warned against aggressive harvesting of barnacles, independent
+  pilots report that barnacles on Merope 5c have been entirely depleted despite President Zachary Hudson's
+  stated objective to protect them.
+player_impact: Not specifically mentioned
 persons:
 - Elana Lorax
 - Zachary Hudson
@@ -16,16 +16,75 @@ groups:
 - Federation
 locations:
 - Merope
+- Merope 5c
 technologies: []
-arc_id: thargoid-contact
-modern_impact: Early warnings about barnacle depletion proved accurate, foreshadowing
-  later conflicts over Thargoid resources and territory.
+arc_id: barnacle-meta-alloy
+modern_impact: Early warnings about barnacle depletion proved accurate, foreshadowing later conflicts
+  over Thargoid resources and territory.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 3553d497-ffaa-569e-8d96-66f78ca3692e
 - dd579967-4189-57e9-853a-f493b043d5a5
 - 89725c84-2b6f-5031-8d69-8c8f8d250137
+topics:
+- barnacles
+- meta-alloys
+- federation
+- pleiades
+title_de: 'Freelance Report: Wir hätten auf Dr. Lorax hören sollen'
+summary_de: Sechs Monate nachdem Doktor Elana Lorax vor einer aggressiven Ausbeutung der Barnacles gewarnt
+  hatte, berichten unabhängige Piloten, dass die Barnacles auf Merope 5c vollständig erschöpft sind, obwohl
+  Präsident Zachary Hudson erklärt hatte, sie schützen zu wollen.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Die frühen Warnungen vor der Erschöpfung der Barnacles erwiesen sich als zutreffend
+  und nahmen spätere Konflikte um Thargoid-Ressourcen und -Gebiete vorweg.
+body_de: 'Sechs Monate sind verstrichen, seit Doktor Elana Lorax vor der Ausbeutung der nichtmenschlichen
+  Strukturen gewarnt hat, die gemeinhin als Barnacles bezeichnet werden. In ihrem Appell stellte sie fest,
+  dass aggressives Abbauen gefährden könnte, eine brauchbare synthetische Alternative zu Meta-Alloys herzustellen.
+
+
+  Obwohl Präsident Zachary Hudson erklärt hat, der Zweck des föderalen Abgesandten im Merope-System bestehe
+  darin, die nichtmenschlichen Strukturen zu schützen, berichten unabhängige Piloten, dass die Barnacles
+  des Systems vollständig erschöpft sind.
+
+
+  Commander Vindicator Jones teilte seine Beobachtungen mit:
+
+
+  „Ich war gerade auf Merope 5 C, um die Barnacles zu überprüfen. Sie sind zerstört. Ich habe mehrere
+  besucht, aber sie sind alle kahl.“
+
+
+  Es ist nicht bekannt, warum die Föderation ihren eigenen erklärten Zielen entgegenhandelt, insbesondere
+  angesichts von Präsident Hudsons Anerkennung, dass die Barnacles möglicherweise eine gewisse Form der
+  Empfindungsfähigkeit besitzen.
+
+
+  Doktor Lorax war für eine Stellungnahme nicht zu erreichen, doch es wird immer deutlicher, dass wir
+  ihre Warnungen beherzigen hätten sollen.
+
+
+  Commander Corrigendum'
+entities:
+- name: Elana Lorax
+  type: person
+  role: Wissenschaftlerin, die vor der Ausbeutung der Barnacles warnte
+- name: Zachary Hudson
+  type: person
+  role: Präsident der Föderation
+- name: Vindicator Jones
+  type: person
+  role: Commander, der die Depletion der Barnacles beobachtete
+- name: Föderation
+  type: faction
+  role: Supermacht mit einem Abgesandten im Merope-System
+- name: Merope
+  type: system
+  role: System, in dem die Barnacles desplanetet wurden
+- name: Meta-Alloys
+  type: technology
+  role: Material, für das eine synthetische Alternative gesucht wurde
 ---
 
 

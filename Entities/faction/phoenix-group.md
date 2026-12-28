@@ -11,9 +11,12 @@ related_entities:
 - children-of-raxxla
 - dark-wheel
 - imperial-citizen
-bio: 'Phoenix Group is a organization in the Elite Dangerous universe, active from
-  3302-09-19 to 3302-09-19. Frequently linked with Emperor''s Dawn, Children of Raxxla,
-  Imperial Senate. '
+bio: 'Phoenix Group is a organization in the Elite Dangerous universe, active from 3302-09-19 to 3302-09-19.
+  Frequently linked with Emperor''s Dawn, Children of Raxxla, Imperial Senate. '
+bio_de: Phoenix Group ist eine Organisation im Universum von Elite Dangerous, die vom 3302-09-19 bis zum
+  3302-09-19 aktiv war. Sie wird häufig mit Emperor's Dawn, Children of Raxxla und dem Imperial Senate
+  in Verbindung gebracht.
+
 ---
 
 

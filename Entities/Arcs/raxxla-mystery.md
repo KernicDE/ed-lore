@@ -4,7 +4,7 @@ name: Raxxla Mystery
 type: arc
 start_date: '3303-02-03'
 end_date: null
-article_count: 6
+article_count: 9
 key_entities:
 - Children of Raxxla
 - Raxxla
@@ -23,19 +23,24 @@ phases:
 - Galactic News  Distress Call Received from Col 70 Sector (3303-03-20)
 - Galactic News  Amateurs Partially Decrypt Signal (3302-12-02)
 - Galactic News  Exploration Data Appeals Conclude (3302-12-01)
+- Galactic News  Halsey Shares Her Vision (3302-09-20)
+- Galactic News  Enigmatic Message Received (3302-08-28)
+- Galactic News  Curious Developments in Tionisla (3302-08-05)
 summary: The centuries-old search for Raxxla, a mythical world said to hold alien secrets, and its connection
   to the Dynasty Project and Salomé's claims.
 status: Unresolved
-outcome: Raxxla remains undiscovered and unconfirmed. Partial decryption of a signal by amateurs and a
-  message found in Celaeno, alongside an earlier Col 70 distress call, offer leads; Dynasty Project links
-  support a factual basis for the legend. Exploration data appeals have concluded, but the Children of
-  Raxxla have found no confirmed location, definitive evidence, or resolution to the ship-theft mystery.
+outcome: Raxxla remains undiscovered and unconfirmed. Leads include a partially decrypted signal, a message
+  found in Celaeno, and an earlier Col 70 distress call; Dynasty Project links support a factual basis
+  for the legend. Reported visions, enigmatic messages and developments in Tionisla have added context
+  without resolution. Exploration data appeals have concluded, but the Children of Raxxla have found no
+  confirmed location, definitive evidence, or explanation for the ship thefts.
 significance: low
-outcome_de: Raxxla bleibt unentdeckt und unbestätigt. Die teilweise Entschlüsselung eines Signals durch
-  Amateure und eine in Celaeno gefundene Nachricht bieten gemeinsam mit einem früheren Notsignal aus dem
-  Col-70-Sektor Ansatzpunkte; Verbindungen zum Dynasty-Projekt stützen eine sachliche Grundlage der Legende.
-  Die Einsprüche gegen die Erforschungsdaten sind abgeschlossen, doch die Children of Raxxla haben weder
-  einen bestätigten Standort noch eindeutige Beweise oder eine Lösung des Schiffsdiebstahlrätsels gefunden.
+outcome_de: Raxxla ist weiterhin unentdeckt und unbestätigt. Anhaltspunkte sind ein teilweise entschlüsseltes
+  Signal, eine in Celaeno gefundene Nachricht und ein früherer Notruf aus Col 70; Verbindungen zum Dynasty-Projekt
+  stützen einen tatsächlichen Kern der Legende. Berichtete Visionen, rätselhafte Nachrichten und Entwicklungen
+  in Tionisla lieferten Kontext ohne Klärung. Die Sammelaufrufe für Explorationsdaten sind beendet, doch
+  die „Children of Raxxla“ haben weder einen bestätigten Ort noch eindeutige Beweise oder eine Erklärung
+  der Schiffsdiebstähle gefunden.
 
 ---
 

@@ -4,21 +4,23 @@ title: Galactic News  Generation Ships
 slug: galactic_news_generation_ships
 date: '3302-08-19'
 source: GitHub
-summary: Historian Sima Kalhana discussed the history of generation ships, noting
-  that approximately 70,000 are still traversing the galaxy. She raised the possibility
-  that some may reach destinations already colonised during their centuries-long voyages.
-player_impact: None
+summary: Historian Sima Kalhana examines the history of generation ships, noting that around 70,000 are
+  believed to still be traversing the galaxy. She warns that some vessels may reach destinations that
+  were colonised during their centuries-long voyages.
+player_impact: Not specifically mentioned
 persons:
 - Sima Kalhana
 groups: []
 locations: []
 topics:
+- generation ships
+- human history
+- space colonisation
 - corporate expansion
-- ship
 technologies:
 - generation ship
-modern_impact: Generation ships remain a persistent mystery, with the potential for
-  future first-contact or rediscovery scenarios as vessels approach unknown destinations.
+modern_impact: Generation ships remain a source of enduring mysteries and occasional discoveries in Elite
+  Dangerous, including lost vessels, isolated communities, and encounters at unexpected locations.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -27,6 +29,51 @@ related_uuids:
 - ec7ee9bb-6ac2-51f7-a14e-8097372ddaf4
 - 0044ac89-dd97-5198-9eeb-55ddd5202574
 - 3a16fb01-6bfc-56cd-ac6d-f8d6aca44977
+title_de: 'Galaktische Nachrichten: Generationenschiffe'
+summary_de: Die Historikerin Sima Kalhana behandelt die Geschichte der Generationenschiffe und weist darauf
+  hin, dass sich vermutlich etwa 70.000 von ihnen noch durch die Galaxis bewegen. Sie hält es für möglich,
+  dass einige Schiffe Ziele erreichen, die während ihrer jahrhundertelangen Reise bereits besiedelt wurden.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Generationenschiffe bleiben eine dauerhafte Quelle von Rätseln und gelegentlichen Entdeckungen
+  in Elite Dangerous, darunter verlorene Schiffe, isolierte Gemeinschaften und Begegnungen an unerwarteten
+  Orten.
+body_de: 'In unserer beliebten Serie über bedeutende Ereignisse der menschlichen Geschichte befasst sich
+  die renommierte Historikerin Sima Kalhana mit Generationenschiffen.
+
+
+  „Vor der Entwicklung des schneller-als-Licht-Flugs war die Kolonisierung entfernter Sternsysteme ein
+  zutiefst schwieriges Unterfangen. Für die Menschen des 21. Jahrhunderts war das Generationenschiff die
+  Antwort. Diese gewaltigen interstellaren Archen, ausgestattet mit allem, was zur Erhaltung menschlichen
+  Lebens benötigt wird, wurden von mehreren aufeinanderfolgenden Generationen bemannt – Pioniere, die
+  an Bord eines Raumschiffs geboren wurden, lebten und starben.“
+
+
+  „Das erste Generationenschiff wurde im Jahr 2097 gestartet, und in den folgenden Jahrhunderten brachen
+  viele weitere in den unermesslichen Weiten des Weltraums auf. Die meisten dieser ambitionierten Expeditionen
+  wurden von großen Unternehmen finanziert, und die Strafen für Einmischung waren angesichts der enormen
+  Kosten ihrer Bereitstellung streng.“
+
+
+  „Zum Zeitpunkt dieser Veröffentlichung wird angenommen, dass sich etwa 70.000 Generationenschiffe durch
+  die Galaxis bewegen. Der ungefähre Standort der meisten dieser Schiffe wurde berechnet, doch nicht alle
+  werden erfasst. Viele der Unternehmen, die die ursprünglichen Generationenschiffe finanziert haben,
+  wurden inzwischen aufgelöst oder von anderen Organisationen übernommen, weshalb es schwierig ist, genau
+  festzustellen, wer für einige dieser Schiffe verantwortlich ist.“
+
+
+  „Es wird vermutet, dass einige der ursprünglichen Generationenschiffe bald ihre Ziele erreichen könnten,
+  doch da nicht alle diese Ziele bekannt sind, ist es durchaus möglich, dass sie besiedelt wurden, während
+  sich die Generationenschiffe noch auf dem Weg befanden. Wir können nur hoffen, dass die Verantwortlichen
+  eine Notfallstrategie für ein solches Szenario haben.“'
+entities:
+- name: Sima Kalhana
+  type: person
+  role: Historian discussing the history of generation ships
+- name: Generation ships
+  type: technology
+  role: Interstellar arks crewed by successive generations before the development of faster-than-light
+    travel
+arc_id: null
 ---
 
 

@@ -5,8 +5,11 @@ type: person
 first_seen_date: '3301-09-22'
 last_seen_date: '3302-09-07'
 mention_count: 4
-bio: 'A Utopian explorer who spoke for humanity''s expansionist ambitions at the
-  founding symposium of the Pioneers Cooperative in 3302.'
+bio: A Utopian explorer who spoke for humanity's expansionist ambitions at the founding symposium of the
+  Pioneers Cooperative in 3302.
+bio_de: Ein utopischer Entdecker, der auf dem Gründungssymposium der Pioneers Cooperative im Jahr 3302
+  die expansionsorientierten Bestrebungen der Menschheit vertrat.
+
 ---
 
 

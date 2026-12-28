@@ -4,28 +4,61 @@ title: Galactic News  Explorers Urged to be Cautious
 slug: galactic_news_explorers_urged_to_be_cautious
 date: '3302-08-26'
 source: GitHub
-summary: Karl Devene, head of the Federal Astrocartography Department, warned that
-  many explorer expeditions are poorly prepared and irresponsible. He announced plans
-  to petition authorities to restrict unregulated exploration and keep it in the hands
-  of professionals.
-player_impact: None
+summary: Karl Devene, head of the Federal Astrocartography Department, warned that many explorer expeditions
+  are poorly prepared and irresponsible. He announced plans to petition authorities to restrict unregulated
+  exploration and keep it in the hands of professionals, citing first-contact risks.
+player_impact: Not specifically mentioned
 persons:
 - Karl Devene
 groups:
 - Federal Astrocartography Department
 locations: []
 topics:
-- diplomacy
 - exploration
-- war
+- diplomacy
+- first contact
 technologies: []
-modern_impact: Federal calls to restrict independent exploration reflect growing official
-  concern over first-contact readiness and control of frontier regions.
+modern_impact: Federal calls to restrict independent exploration reflect growing official concern over
+  first-contact readiness and control of frontier regions.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 27019b70-9df7-54ff-ae4e-c5d07dbc4823
 - fff2f485-f8f2-5edc-9f15-c8581b90c721
+title_de: 'Galaktische Nachrichten: Forscher zur Vorsicht aufgefordert'
+summary_de: Karl Devene, Leiter der Federal Astrocartography Department, warnte, dass viele Forschungsexpeditionen
+  schlecht vorbereitet und verantwortungslos seien. Er kündigte an, bei den Behörden für eine Beschränkung
+  unkontrollierter Erforschung einzutreten und diese in die Hände von Fachleuten zu legen.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Föderale Forderungen nach einer Beschränkung unabhängiger Erkundung spiegeln das wachsende
+  offizielle Interesse an Erstkontakt-Bereitschaft und der Kontrolle über Grenzregionen wider.
+body_de: 'In seiner Grundsatzrede auf einer jüngsten Konferenz warnte Karl Devene, Leiter der Federal
+  Astrocartography Department, angehende Forscher vor den Gefahren, ins All zu fliehen:
+
+
+  „Zwar gibt es einige sehr gut organisierte Expeditionen, doch viele sind schlecht vorbereitet und verfolgen
+  keine anderen Ziele, als lächerliche Mythen nachzujagen, die vom Rand des besiedelten Raums widerhallen.
+  Es ist gefährlich und verantwortungslos, unbekannte Gebiete ohne die nötige Disziplin zu betreten.“
+
+
+  „Was wir brauchen, sind verlässliche astro-kartografische Daten – nicht ein Haufen Amateure, die überall
+  herumlaufen und die ganze Situation völlig durcheinanderbringen.“
+
+
+  „Ich werde bei verschiedenen Behörden vorstellig werden, um diese Aktivitäten einzudämmen und die Erforschung
+  den Fachleuten zu überlassen.“
+
+
+  „Wenn die Menschheit sich in einer Erstkontakt-Situation wiederfindet, wollen wir da wirklich, dass
+  ein schmuddeliger, schlecht vorbereiteter Weltraumfahrer unser Abgesandter ist? Ich denke nicht.“'
+entities:
+- name: Karl Devene
+  type: person
+  role: Head of the Federal Astrocartography Department
+- name: Federal Astrocartography Department
+  type: faction
+  role: Federal agency concerned with astrocartographic data and exploration
+arc_id: thargoid-contact
 ---
 
 

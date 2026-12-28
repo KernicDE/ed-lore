@@ -9,11 +9,16 @@ related_entities:
 - obotrima-organisation
 - thoreau-orbital
 - obotrima
-bio: Chimechilo Empire League is a organization in the Elite Dangerous universe, active
-  from 3302-09-15 to 3302-09-15. Frequently linked with Obotrima, Thoreau Orbital,
-  Obotrima Organisation. Federal intelligence has uncovered an Imperial plot by the
-  Chimechilo Empire League to destabilise Thoreau Orbital in Obotrima by flooding
-  it with explosives.
+bio: Chimechilo Empire League is a organization in the Elite Dangerous universe, active from 3302-09-15
+  to 3302-09-15. Frequently linked with Obotrima, Thoreau Orbital, Obotrima Organisation. Federal intelligence
+  has uncovered an Imperial plot by the Chimechilo Empire League to destabilise Thoreau Orbital in Obotrima
+  by flooding it with explosives.
+bio_de: Chimechilo Empire League ist eine Organisation im Elite-Dangerous-Universum, die vom 15.09.3302
+  bis zum 15.09.3302 aktiv war. Sie wird häufig mit Obotrima, Thoreau Orbital und Obotrima Organisation
+  in Verbindung gebracht. Der Geheimdienst der Föderation hat eine imperialen Verschwörung der Chimechilo
+  Empire League aufgedeckt, Thoreau Orbital in Obotrima zu destabilisieren, indem es mit Sprengstoff überschüttet
+  wird.
+
 ---
 
 

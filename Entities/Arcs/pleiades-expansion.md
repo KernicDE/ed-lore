@@ -4,7 +4,7 @@ name: Pleiades Expansion
 type: arc
 start_date: '3302-01-14'
 end_date: null
-article_count: 46
+article_count: 48
 key_entities:
 - Pleiades Nebula
 - Merope
@@ -49,22 +49,31 @@ phases:
 - Galactic News  Federal Appeal Comes to an End (3302-10-06)
 - Galactic News  Imperial Appeal Comes to an End (3302-09-29)
 - Galactic News  Enthusiastic Response to Federal Appeal (3302-09-29)
+- Community Goal  New Imperial Base in Pleiades Sector Ab W B2 4 (3302-09-22)
+- Galactic News  Federation Takes Pleiades Sector IH V C2 16 (3302-08-18)
+- Community Goal  The Fight for Pleiades Sector IH V C2 16 (3302-08-11)
+- Community Goal  New Federal Outpost (3302-07-28)
+- Galactic News  Federal Campaign Concludes (3302-07-14)
+- Galactic News  Imperial Ships to Enter Merope (3302-07-13)
+- Galactic News  Federal Campaign Resumes (3302-07-11)
+- Freelance Report  Taskforce Athena Locks Down Segovan (3302-07-11)
+- Freelance Report  Federal Expansion Ignites Controversy (3302-07-09)
 summary: The superpower race to colonise and militarise the Pleiades Nebula after barnacle discoveries
   and Thargoid activity made the region strategically vital.
 status: Ongoing
 outcome: Recovery in the Pleiades continues through starport restoration and local initiatives, with Aegis
-  maintaining and expanding research outposts. Permanent Federation, Empire and Alliance military bases
-  preserve regional militarization despite the Federal withdrawal, eased Federal–Imperial tensions and
-  persistent dissent. The Federal and Imperial appeals concluded after strong Federal support, while conflicts
-  in Maia and corporate campaigns—including Pleiades Resource Enterprise and Ant Hill Mob victories—have
-  shaped the earlier settlement struggle and since ended.
+  maintaining and expanding research outposts. Early Federal expansion secured Pleiades Sector IH-V C2-16
+  and an outpost, while an Imperial base was established in Pleiades Sector AB-W B2-4. Permanent Federation,
+  Empire and Alliance military bases preserve regional militarization despite Federal withdrawal and eased
+  Federal–Imperial tensions. Persistent dissent and past corporate campaigns remain historical context,
+  their conflicts and appeals concluded.
 significance: high
-outcome_de: Die Erholung in den Plejaden schreitet durch die Wiederherstellung von Sternhäfen und lokale
-  Initiativen fort, während Aegis seine Forschungsaussenposten unterhält und ausbaut. Permanente Militärstützpunkte
-  der Föderation, des Imperiums und der Allianz sichern trotz des Bundesrückzugs, entspannter föderal-imperialer
-  Beziehungen und anhaltender Gegnerschaft die Militarisierung der Region. Die Appelle der Föderation
-  und des Imperiums endeten nach breiter Unterstützung des Bundesappells; frühere Konflikte in Maia und
-  Unternehmenskampagnen, darunter Erfolge von Pleiades Resource Enterprise und Ant Hill Mob, sind beendet.
+outcome_de: Die Erholung in den Plejaden geht durch die Wiederherstellung von Raumhäfen und lokale Initiativen
+  weiter, während Aegis Forschungsaußenposten unterhält und ausbaut. Die frühe Föderationserweiterung
+  sicherte Pleiades Sector IH-V C2-16 und einen Außenposten, während eine imperiale Basis in Pleiades
+  Sector AB-W B2-4 entstand. Permanente Militärbasen der Föderation, des Imperiums und der Allianz erhalten
+  trotz föderalem Rückzug und entspannter Beziehungen die Militarisierung. Anhaltender Widerstand und
+  frühere Unternehmenskampagnen sind abgeschlossener historischer Hintergrund.
 
 ---
 

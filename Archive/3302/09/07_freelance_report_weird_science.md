@@ -4,10 +4,11 @@ title: Freelance Report  Weird Science
 slug: freelance_report_weird_science
 date: '3302-09-07'
 source: GitHub
-summary: Naturalist Ulla Burton claimed the mysterious wreckage in the Pleiades Sector
-  AB-W B2-4 system is a giant space crab confused by frame shift emissions, while
-  dismissing Unknown Probes as space fungi and criticising the Canonn Institute.
-player_impact: None
+summary: Naturalist Ulla Burton dismissed serious interpretations of the mysterious wreckage in Pleiades
+  Sector AB-W B2-4 and claimed it belonged to a giant space crab disoriented by frame shift emissions.
+  She characterised Unknown Probes as space fungi and accused the Canonn Institute of misleading the public
+  with pseudoscience.
+player_impact: Not specifically mentioned
 persons:
 - Ulla Burton
 - Gan
@@ -16,15 +17,70 @@ groups:
 - Interstellar Press
 locations:
 - Pleiades Sector AB-W B2-4
+- Pleiades
 technologies: []
-arc_id: pleiades-expansion
-modern_impact: Burton's fringe theory highlighted the spectrum of public speculation
-  surrounding the wreckage, from serious research to sensationalist claims.
+arc_id: unknown-artefacts
+modern_impact: Burton's fringe theory illustrates the wide range of public speculation surrounding alien
+  wreckage in 3302, long before its Thargoid origin and later developments were firmly established.
 legacy_weight: 3
 significance: medium
 related_uuids:
 - 74f9ab0c-74c1-55ff-a5e7-6c1facb340dd
 - fcd31ad3-0281-5262-be6b-e943631d1d8f
+topics:
+- alien wreckage
+- unknown probes
+- fringe theories
+- canonn institute
+title_de: 'Freelance-Report: Seltsame Wissenschaft'
+summary_de: Die Naturforscherin Ulla Burton wies ernsthafte Interpretationen der geheimnisvollen Wrackteile
+  im System Pleiades Sector AB-W B2-4 zurück und behauptete, sie stammten von einer riesigen Weltraumkrabbe,
+  die durch Frameshift-Emissionen desorientiert wurde. Sie bezeichnete Unknown Probes als Weltraumpilze
+  und warf dem Canonn Institute vor, die Öffentlichkeit mit Pseudowissenschaft in die Irre zu führen.
+player_impact_de: Nicht konkret genannt
+modern_impact_de: Burmsche Randtheorie veranschaulicht die breite öffentliche Spekulation über fremde
+  Wrackteile im Jahr 3302, lange bevor ihre Thargoid-Herkunft und spätere Entwicklungen eindeutig geklärt
+  waren.
+body_de: 'Während sich die wissenschaftliche Gemeinschaft mit dem Fund geheimnisvoller Wrackteile im System
+  Pleiades Sector AB-W B2-4 auseinandersetzt, glaubt die umstrittene Naturforscherin Ulla Burton, die
+  Antwort zu kennen.
+
+
+  In ihrer jüngsten Sendung sagte Ulla:
+
+
+  „Die Antwort steht uns direkt vor Augen – es ist eine Art riesige Weltraumkrabbe. Ich bin überrascht,
+  dass das Canonn Institute nicht darauf gekommen ist. Das Geschöpf war offenbar durch Frameshift-Emissionen
+  verwirrt und ist auf Nahrungssuche gestrandet.“
+
+
+  Beim Beantworten von Zuschauerfragen wies Ulla Hinweise darauf zurück, die Überreste seien gefährlich
+  oder könnten auf das Vorhandensein intelligenten Lebens hindeuten.
+
+
+  „Die Wahrscheinlichkeit, dass irgendetwas aus den Plejaden oder darüber hinaus kommt, liegt bei einer
+  Million zu eins. Abgesehen von den Weltraumbäumen, die die Föderation bewacht, gibt es in dieser abgelegenen,
+  unwirtlichen Gegend nichts. Die Unknown Probes sind nichts weiter als Weltraumpilze. Das Canonn sollte
+  aufhören, die Leute mit seiner Pseudowissenschaft zu verführen.“
+
+
+  Commander Gan
+
+
+  Ogilvy Observer | Interstellar Press'
+entities:
+- name: Ulla Burton
+  type: person
+  role: Controversial naturalist promoting the space-crab theory
+- name: Canonn Institute
+  type: faction
+  role: Scientific organisation criticised by Burton
+- name: Frame shift emissions
+  type: technology
+  role: Emissions Burton claimed confused the supposed creature
+- name: Pleiades Sector AB-W B2-4
+  type: system
+  role: System where the mysterious wreckage was discovered
 ---
 
 

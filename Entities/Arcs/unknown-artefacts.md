@@ -19,10 +19,10 @@ summary: The mystery of Unknown Artefacts—later identified as Thargoid probes�
   and hinted at alien presence before open contact.
 status: Identified
 outcome: Unknown Artefacts, now identified as Thargoid probes, are recognised as harbingers of the Thargoid
-  return. Sirius Corporation’s campaign to address the issue has concluded, while specialists continue
-  investigating the probes’ intelligence value and assessing new findings. Related discoveries, including
-  ancient ruins and the Martian relic, have broadened archaeological research but remain separate from
-  the probes’ established Thargoid origin.
+  return. Sirius Corporation’s campaign has concluded, while specialists continue investigating the probes’
+  intelligence value and assessing new findings. Related discoveries, including ancient ruins and the
+  Martian relic, have broadened archaeological research but remain separate from the probes’ established
+  Thargoid origin.
 phases:
 - 'Phase 1: Discovery (3301-05-04)'
 - 'Phase 2: The Morse Code Breakthrough (3301-07-10)'
@@ -32,12 +32,24 @@ phases:
 - Community Goal  Sirius Corp. to Address Unknown Artefact Issue (3303-01-19)
 - Galactic News  Ancient Ruins Discovered (3302-10-31)
 - Galactic News  The Martian Relic (3302-09-30)
-article_count: 38
-outcome_de: Unbekannte Artefakte, die inzwischen als Thargoid-Sonden identifiziert wurden, gelten als
-  Vorboten der Rückkehr der Thargoids. Die Kampagne der Sirius Corporation zur Bewältigung der Angelegenheit
-  ist abgeschlossen, während Fachleute den Erkenntniswert der Sonden weiter untersuchen und neue Ergebnisse
-  auswerten. Verwandte Entdeckungen, darunter antike Ruinen und das Marsrelikt, haben die archäologische
-  Forschung erweitert, bleiben jedoch von der gesicherten thargoiden Herkunft der Sonden zu trennen.
+- Galactic News  Otto Granger Demands Credit (3302-09-09)
+- Freelance Report  The Alien Wreck (3302-09-08)
+- Freelance Report  Weird Science (3302-09-07)
+- Freelance Report  Out of Reach, Not Out of Mind (3302-09-02)
+- Freelance Report  Mysterious Wreck could be an Artefact of the Past (3302-09-01)
+- Galactic News  Prospects for Malfunctioning Starports Improving (3302-08-30)
+- Freelance Report  Unknown Probe Transmission Decrypted by Canonn (3302-08-20)
+- Freelance Report  Dr Arcanonn Appeals for Help (3302-08-05)
+- Freelance Report  Probe Research Implications (3302-07-21)
+- Galactic News  Unknown Probe Breakthrough (3302-07-19)
+- Galactic News  Federal Campaign Derailed Again (3302-07-13)
+- Freelance Report  Strategic Resource Denial (3302-07-08)
+article_count: 47
+outcome_de: Die Unknown Artefacts, inzwischen als Thargoiden-Sonden identifiziert, gelten als Vorboten
+  der Rückkehr der Thargoiden. Die Kampagne der Sirius Corporation ist abgeschlossen; Fachleute untersuchen
+  jedoch weiterhin den Geheimdienstwert der Sonden und bewerten neue Erkenntnisse. Verwandte Entdeckungen,
+  darunter antike Ruinen und das marsianische Relikt, haben die archäologische Forschung erweitert, stehen
+  jedoch losgelöst von der bestätigten thargoidischen Herkunft der Sonden.
 
 ---
 

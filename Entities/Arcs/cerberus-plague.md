@@ -9,19 +9,24 @@ key_entities:
 - carl-simmons
 - newton-dock-medical
 - hart-station
-description: A devastating infectious disease outbreak originating at Newton Dock in
-  BD-02 4304, spreading to multiple systems before a cure was discovered in Ceremonial
+description: A devastating infectious disease outbreak originating at Newton Dock in BD-02 4304, spreading
+  to multiple systems before a cure was discovered in Ceremonial Heike Tea.
+summary: A deadly plague that threatened multiple systems and was ultimately cured by an unexpected source—Ceremonial
   Heike Tea.
-summary: A deadly plague that threatened multiple systems and was ultimately cured
-  by an unexpected source—Ceremonial Heike Tea.
 status: Resolved
-outcome: The Cerberus Plague was contained using Ceremonial Heike Tea, which contained
-  ingredients that cured the pathogen. The outbreak was halted before becoming a galactic
-  pandemic.
+outcome: The Cerberus Plague is contained after Ceremonial Heike Tea, whose ingredients cured the pathogen,
+  halted the outbreak and prevented a galactic pandemic. The Buckyball Racing Club subsequently saluted
+  the heroes of Bast in recognition of their contribution to overcoming the crisis.
 phases:
 - 'Phase 1: Outbreak (3301-07-14)'
 - 'Phase 2: Spread (3301-07-20)'
 - 'Phase 3: The Cure (3301-07-29)'
+- Freelance Report  Buckyball Racing Club Salutes Heroes of Bast (3302-08-11)
+article_count: 20
+outcome_de: Die Cerberus-Plage ist eingedämmt, nachdem Zeremonieller Heike-Tee mit heilenden Inhaltsstoffen
+  den Krankheitserreger bekämpfte und eine galaktische Pandemie verhinderte. Der Buckyball Racing Club
+  würdigte anschließend die „Helden von Bast“ für ihren Beitrag zur Überwindung der Krise.
+
 ---
 
 

@@ -15,19 +15,22 @@ description: The presidency of Jasmina Halsey, her controversial disappearance a
 summary: The presidency and mysterious disappearance of Jasmina Halsey aboard Starship One, and the conspiracy
   theories that followed.
 status: Resolved
-outcome: Jasmina Halsey survived the Starship One disaster and later returned to public life as a Federal
-  Ambassador, advocating inter-superpower cooperation. Profiled in 3304 under the theme “Peace in Her
-  Time”, she remains a prominent advocate of diplomacy rather than a restoration candidate for the presidency.
+outcome: Jasmina Halsey survived the Starship One disaster and returned to public life as a Federal Ambassador.
+  A prominent advocate of inter-superpower cooperation and diplomacy, she was profiled in 3304 under the
+  theme “Peace in Her Time”. She is not regarded as a candidate for a presidential restoration.
 phases:
 - 'Phase 1: The Presidency (3301-03-16)'
 - 'Phase 2: The Disappearance (3301-05-26)'
 - 'Phase 3: The Return (3307-01-20)'
 - Peace in Her Time  A Profile of Jasmina Halsey (3304-04-20)
-article_count: 20
-outcome_de: Jasmina Halsey überlebte die Katastrophe der Starship One und kehrte später als föderale Botschafterin
-  ins öffentliche Leben zurück, wobei sie sich für die Zusammenarbeit der Supermächte einsetzt. Im Jahr
-  3304 unter dem Motto „Peace in Her Time“ porträtiert, gilt sie weiterhin als prominente Verfechterin
-  der Diplomatie und nicht als Kandidatin für eine Rückkehr ins Präsidentenamt.
+- Galactic News  Jasmina Halsey Returns to Public Life (3302-07-29)
+- Galactic News  Jasmina Halsey Discharged (3302-07-15)
+- Galactic News  Federal Citizens Call for Halsey's Release (3302-07-08)
+article_count: 23
+outcome_de: Jasmina Halsey überlebte die Katastrophe der Starship One und kehrte als Föderale Botschafterin
+  ins öffentliche Leben zurück. Als einflussreiche Verfechterin der Zusammenarbeit zwischen den Supermächten
+  und der Diplomatie wurde sie 3304 unter dem Motto „Frieden zu ihrer Zeit“ porträtiert. Sie gilt nicht
+  als Kandidatin für eine Wiederherstellung der Präsidentschaft.
 
 ---
 

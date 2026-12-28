@@ -4,11 +4,13 @@ title: Galactic News  Economic Turmoil Ahead
 slug: galactic_news_economic_turmoil_ahead
 date: '3302-08-12'
 source: GitHub
-summary: The Galactic Finance Times reported evidence of a significant economic downturn
-  among major corporations including Sirius, Gutamaya, and Core Dynamics, with resources
-  being diverted to research and development. MetaDrive Inc., a hyperdrive research
-  start-up in the Chi Orionis system, is reportedly seeking investment amid the uncertainty.
-player_impact: None
+summary: The Galactic Finance Times reported evidence of a significant economic downturn among major Federation
+  and Imperial corporations, including Sirius, Gutamaya, and Core Dynamics, which were diverting resources
+  into intensive research and development rather than marketing. While some commentators blamed the London
+  Treaty, MetaDrive Inc., a hyperdrive research start-up in the Chi Orionis system, was reportedly seeking
+  investment.
+player_impact: Independent pilots could consider investing in the risky but potentially lucrative MetaDrive
+  Inc. venture, or buying discounted corporate shares during the market downturn.
 persons:
 - Femi Dakarai
 groups:
@@ -20,15 +22,13 @@ groups:
 locations:
 - Chi Orionis
 topics:
-- corporate expansion
-- diplomacy
+- economy
 - research
-- ship
-- sport
-- trade
+- hyperdrive
 technologies: []
-modern_impact: Corporate R&D shifts and the MetaDrive investment opportunity foreshadow
-  future hyperdrive technological developments and market volatility.
+modern_impact: The article foreshadows MetaDrive's work on wake-suppression and hyperdrive technology,
+  while illustrating corporate R&D shifts, investor uncertainty, and debate over the London Treaty's economic
+  effects.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -39,6 +39,68 @@ related_uuids:
 - a32a7693-c60a-50fa-87d9-09447bb36976
 - 17bb7dc3-111a-5ed9-999a-de47f1b658de
 - 1d9d8166-f4e7-536e-8651-65504c831964
+title_de: 'Galactic News: Wirtschaftliches Ungleichgewicht voraus'
+summary_de: Die Galactic Finance Times berichtete über Anzeichen eines erheblichen wirtschaftlichen Abschwungs
+  bei großen Unternehmen der Föderation und des Imperiums, darunter Sirius, Gutamaya und Core Dynamics,
+  die ihre Ressourcen statt in Marketing in intensive Forschung und Entwicklung umleiteten. Einige Kommentatoren
+  machten den Londoner Vertrag für die Krise verantwortlich. Unterdessen suchte das Hyperantriebs-Forschungsunternehmen
+  MetaDrive Inc. im System Chi Orionis Berichten zufolge um Investitionen.
+player_impact_de: Unabhängige Piloten konnten das risikoreiche, aber potenziell lukrative Investment bei
+  MetaDrive Inc. in Erwägung ziehen oder während des Marktabschwungs günstig gewordene Aktien erwerben.
+modern_impact_de: Der Bericht kündigt die späteren Arbeiten von MetaDrive an Wake-Suppression und Hyperantriebstechnologie
+  an. Zugleich zeigt er veränderte Forschungsstrategien der Konzerne, Anlegerunsicherheit und die Debatte
+  über die wirtschaftlichen Auswirkungen des Londoner Vertrags.
+body_de: "Laut The Galactic Finance Times liefert die Analyse der größten Unternehmen der Föderation und\
+  \ des Imperiums Anzeichen für einen erheblichen wirtschaftlichen Abschwung in den kommenden Jahren.\
+  \ \n\n„Wir sehen schwache Umsatzprognosen für eine breite Palette von Unternehmen, darunter bekannte\
+  \ Namen wie Sirius, Gutamaya und Core Dynamics“, erklärte ein Korrespondent der Galactic Finance Times.\
+  \ „Sie sollten sich darauf konzentrieren, mit Marketing neue Produktreihen zu vermarkten, leiten ihre\
+  \ Ressourcen jedoch stattdessen in intensive Forschung und Entwicklung um. Sie missachten den traditionellen\
+  \ Verkaufszyklus, und wir wissen nicht warum. Es ist rätselhaft.“ \n\nDie Aktionäre verzeichneten in\
+  \ den vergangenen Monaten geringe Renditen auf ihre Anlagen, und die Aktienkurse sanken in mehreren\
+  \ Sektoren, was anderen jedoch die Gelegenheit gab, Aktien zu Schnäppchenpreisen zu erwerben. Die Galactic\
+  \ Finance Times kontaktierte mehrere der betreffenden Unternehmen, doch keines sah sich veranlasst zu\
+  \ antworten. \n\nUngeachtet des Berichts der GFT machen einige Kommentatoren den Londoner Vertrag für\
+  \ den Abschwung verantwortlich, der 3278 von den drei großen Supermächten der Galaxis unterzeichnet\
+  \ wurde, nachdem der Frameshiftantrieb eingeführt worden war. Der Vertrag legt strenge Tonnagegrenzen\
+  \ für Großkampfschiffe fest und sollte einem Rüstungswettlauf vorbeugen. In den vergangenen Jahren ist\
+  \ er jedoch zunehmend als Hindernis für die wirtschaftliche Entwicklung wahrgenommen worden. \n\nFür\
+  \ Anleger, die nach einem risikoreichen, aber möglicherweise lukrativen Unternehmen suchen, kommt als\
+  \ eine Option das Start-up-Unternehmen MetaDrive Inc. infrage. Das kleine Unternehmen mit Sitz im System\
+  \ Chi Orionis ist auf Hyperantriebsforschung spezialisiert. Berichten zufolge sucht das Unternehmen\
+  \ um Investitionen."
+entities:
+- name: Galactic Finance Times
+  type: faction
+  role: Financial publication reporting the downturn
+- name: Federation
+  type: faction
+  role: Superpower whose corporations were analysed
+- name: Empire
+  type: faction
+  role: Superpower whose corporations were analysed
+- name: Sirius
+  type: faction
+  role: Corporation cited as having poor revenue forecasts
+- name: Gutamaya
+  type: faction
+  role: Corporation cited as having poor revenue forecasts
+- name: Core Dynamics
+  type: faction
+  role: Corporation cited as having poor revenue forecasts
+- name: London Treaty
+  type: technology
+  role: Agreement limiting capital-ship tonnage and blamed by some for the downturn
+- name: Frame Shift Drive
+  type: technology
+  role: Drive whose introduction preceded the treaty
+- name: MetaDrive Inc.
+  type: faction
+  role: Hyperdrive research start-up seeking investment
+- name: Chi Orionis
+  type: system
+  role: System where MetaDrive Inc. is based
+arc_id: metadrive-wake-suppression
 ---
 
 

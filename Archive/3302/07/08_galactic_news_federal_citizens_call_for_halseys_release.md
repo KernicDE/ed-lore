@@ -4,20 +4,23 @@ title: Galactic News  Federal Citizens Call for Halsey's Release
 slug: galactic_news_federal_citizens_call_for_halseys_release
 date: '3302-07-08'
 source: GitHub
-summary: A growing number of Federal citizens are demanding the release of former
-  President Jasmina Halsey from a secure psychiatric facility on Mars. Protesters
-  believe she was confined to silence her, while her staff maintains she entered voluntarily.
-player_impact: None
+summary: An increasing number of Federal citizens are demanding the release of former President Jasmina
+  Halsey from a secure psychiatric facility on Mars. Protesters believe she was confined to silence her
+  and demonstrate outside the Clearwater Clinic, while her staff insist she entered voluntarily.
+player_impact: Not specifically mentioned
 persons:
 - Jasmina Halsey
 groups: []
 locations:
 - Mars
 topics:
-- festival
+- federal-politics
+- protests
+- jasmina-halsey
 technologies: []
-modern_impact: Highlights persistent public distrust of the Federal government and
-  the controversial silencing of dissenting political figures.
+modern_impact: Illustrates enduring public distrust of the Federation’s leadership and the belief that
+  political dissent is suppressed under the guise of medical care, themes that remain relevant to Halsey’s
+  later return and Federal politics.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -27,6 +30,48 @@ related_uuids:
 - 2312799d-e55a-5eee-8ff1-3cb83f7fc4d9
 - 7999f4d6-46e6-5745-8282-155fa49b2ae4
 - 86105191-2e27-5dbd-9176-5893e40ef5cd
+title_de: 'Galaktische Nachrichten: Bundesbürger fordern Halseys Freilassung'
+summary_de: Eine wachsende Zahl von Bürgern der Föderation fordert die Freilassung der ehemaligen Präsidentin
+  Jasmina Halsey aus einer gesicherten psychiatrischen Einrichtung auf dem Mars. Die Demonstranten sind
+  überzeugt, dass sie festgehalten wird, um sie zum Schweigen zu bringen, während ihr Personal versichert,
+  sie habe sich freiwillig dorthin begeben.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Verdeutlicht das anhaltende Misstrauen der Öffentlichkeit gegenüber der Regierung der
+  Föderation und die Auffassung, dass politische Kritik unter dem Deckmantel medizinischer Versorgung
+  unterdrückt wird. Diese Themen blieben für Halseys spätere Rückkehr und die Politik der Föderation relevant.
+body_de: 'Ein wachsender Teil der Bevölkerung der Föderation drängt auf die Freilassung der ehemaligen
+  Präsidentin der Föderation, Jasmina Halsey, die derzeit Patientin in einer gesicherten psychiatrischen
+  Einrichtung auf dem Mars ist. Obwohl Halseys persönliches Stabspersonal behauptet, die ehemalige Präsidentin
+  sei aus freiem Willen in die Einrichtung eingetreten, sind offenbar zunehmend große Teile der galaktischen
+  Gemeinschaft der Ansicht, dass sie nicht zu ihrem gesundheitlichen Wohl, sondern um sie zum Schweigen
+  zu bringen, eingewiesen wurde.
+
+
+  Einer der Befürworter von Halseys Freilassung sagte:
+
+
+  „Es scheint, dass nicht einmal ehemaligen Präsidenten erlaubt ist, die Wahrheit zu sagen. Jasmina Halsey
+  hat recht – wir sollten weiter expandieren und uns weiter ins All vorstoßen. Doch die Regierung der
+  Föderation hat daran kein Interesse. Und jetzt haben sie sie inhaftiert.“
+
+
+  In den vergangenen Wochen wurde in den Nachrichtenfeeds verstärkt über die ehemalige Präsidentin der
+  Föderation diskutiert, und vor der Clearwater Clinic haben sich inzwischen Menschenmassen versammelt,
+  die gegen ihre Unterbringung protestieren.'
+entities:
+- name: Jasmina Halsey
+  type: person
+  role: Former Federal President confined to a psychiatric facility
+- name: The Federation
+  type: faction
+  role: Federal government and state whose citizens are protesting Halsey’s confinement
+- name: Clearwater Clinic
+  type: station
+  role: Secure psychiatric facility on Mars where protesters gather
+- name: Mars
+  type: system
+  role: Location of the psychiatric facility
+arc_id: halsey-presidency
 ---
 
 

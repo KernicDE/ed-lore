@@ -11,12 +11,17 @@ related_entities:
 - children-of-raxxla
 - cemiess
 - imperial-herald
-bio: 'Imperial Citizen is a organization active in Elite Dangerous lore from 3301-07-21
-  to 3302-10-28. Frequently associated with Prism, Emperor''s Dawn, Children of Raxxla.
-  Key activities include: Senator Kahina Tijani Loren of Prism has disappeared from
-  her Imperial suite on Capitol.; An assassination attempt on Admiral Denton Patreus
-  at Mackenzie Relay in the Cemiess system was thwarted by the Imperial Internal Security
-  Service.'
+bio: 'Imperial Citizen is a organization active in Elite Dangerous lore from 3301-07-21 to 3302-10-28.
+  Frequently associated with Prism, Emperor''s Dawn, Children of Raxxla. Key activities include: Senator
+  Kahina Tijani Loren of Prism has disappeared from her Imperial suite on Capitol.; An assassination attempt
+  on Admiral Denton Patreus at Mackenzie Relay in the Cemiess system was thwarted by the Imperial Internal
+  Security Service.'
+bio_de: 'Imperial Citizen ist eine Organisation, die im Elite-Dangerous-Hintergrundgeschehen vom 21.07.3301
+  bis zum 28.10.3302 aktiv ist. Sie wird häufig mit Prism, Emperor''s Dawn und Children of Raxxla in Verbindung
+  gebracht. Zu den wichtigsten Aktivitäten gehören: Senatorin Kahina Tijani Loren von Prism ist aus ihrer
+  imperialen Suite auf Capitol verschwunden. Ein Attentat auf Admiral Denton Patreus am Mackenzie Relay
+  im System Cemiess wurde vom Imperial Internal Security Service vereitelt.'
+
 ---
 
 

@@ -4,25 +4,82 @@ title: Freelance Report  Much Ado about Nothing
 slug: freelance_report_much_ado_about_nothing
 date: '3302-09-06'
 source: GitHub
-summary: Professor Steven Eisler defended his cautious speculation about the Pleiades
-  wreck possibly being Thargoid in origin amid criticism from science broadcaster
-  Darius Maddox, and announced plans to visit the site for further study.
-player_impact: None
+summary: Professor Steven Eisler defended his cautious speculation that the wreck in the Pleiades could
+  be of Thargoid origin amid criticism from science broadcaster Darius Maddox. Eisler clarified that he
+  was not jumping to conclusions and announced plans to visit the site to determine whether the object
+  is a recent find or has lain there for some time.
+player_impact: Not specifically mentioned
 persons:
 - Steven Eisler
 - Darius Maddox
 groups:
 - Okinura Xenobiology Institute
-locations: []
+locations:
+- Pleiades
+- Jaiotu
 technologies: []
 arc_id: thargoid-contact
-modern_impact: Scientific debate around the Pleiades wreck highlights the tension
-  between academic caution and public speculation during first contact scenarios.
+modern_impact: The dispute over the Pleiades wreck illustrates how academic caution and sensational speculation
+  intertwined in the years before the Thargoid conflict, foreshadowing humanity's later engagement with
+  Thargoid relics and technologies.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 5feb7c8b-cf1f-5847-b5af-e4e9f42bd278
 - 6bbc1f71-f0c7-5d7a-b972-22f82a375b27
+topics:
+- thargoids
+- pleiades wreck
+- xenobiology
+title_de: 'Freelancer-Bericht: Viel Lärm um nichts'
+summary_de: Professor Steven Eisler verteidigte seine vorsichtige Vermutung, der Absturzort in den Plejaden
+  könnte thargoidischen Ursprungs sein, gegen Kritik des Wissenschaftsmoderators Darius Maddox. Eisler
+  stellte klar, dass er keine vorschnellen Schlussfolgerungen ziehe, und kündigte an, den Ort bald zu
+  besuchen, um festzustellen, ob es sich um einen jüngeren oder einen bereits länger vorhandenen Fund
+  handelt.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Der Streit über das Wrack in den Plejaden verdeutlicht, wie akademische Zurückhaltung
+  und sensationsheischende Spekulationen in den Jahren vor dem Thargoid-Konflikt miteinander verwoben
+  waren, und lässt den späteren Umgang der Menschheit mit thargoidischen Überresten und Technologien vorausahnen.
+body_de: 'Jüngste Äußerungen von Professor Steven Eisler vom Okinura Xenobiology Institute scheinen große
+  Teile der wissenschaftlichen Gemeinschaft verärgert zu haben.
+
+
+  Darius Maddox, Moderator der wöchentlichen Wissenschaftssendung The Face of the Universe, sagte: „Eisler
+  ist kein Feldwissenschaftler – er ist Akademiker – und es ist unverantwortlich, das T-Wort in die Welt
+  zu setzen, jedes Mal, wenn die Menschheit auf etwas stößt, das sie nicht versteht.“
+
+
+  Eisler antwortete auf die Kritik:
+
+
+  „Ich springe nicht zu dem Schluss, dass das Objekt in den Plejaden von thargoidischem Ursprung ist.
+  Ich meinte nur, dass es, wenn es thargoidisch ist, wahrscheinlich ein Überbleibsel aus der Vergangenheit
+  sein dürfte.“
+
+
+  „Es stimmt, dass ich zuletzt nicht viel Feldforschung betrieben habe, aber ich plane, den Ort bald zu
+  besuchen, und ich werde nach Hinweisen suchen, ob dies ein jüngerer Fund ist oder schon eine Weile an
+  der Oberfläche liegt.“
+
+
+  Jaiotu'
+entities:
+- name: Steven Eisler
+  type: person
+  role: Professor at the Okinura Xenobiology Institute who speculated cautiously about the Pleiades wreck
+- name: Okinura Xenobiology Institute
+  type: faction
+  role: Research institute employing Professor Eisler
+- name: Darius Maddox
+  type: person
+  role: Presenter of The Face of the Universe who criticised Eisler's remarks
+- name: Pleiades
+  type: system
+  role: Region where the wreck of debated origin was discovered
+- name: Jaiotu
+  type: system
+  role: Dateline of the report
 ---
 
 

@@ -4,11 +4,11 @@ title: Galactic News  Salomé   Traitor or Terrorist
 slug: galactic_news_salomé_traitor_or_terrorist
 date: '3302-08-13'
 source: GitHub
-summary: The Imperial Citizen published a two-part editorial alleging that Commander
-  Salomé is actually Lady Kahina Tijani Loren, the missing Imperial senator from the
-  Prism system. The article claims she colluded with terrorists, manipulated events
-  for personal advancement, and did not truly reclaim the Prism system as she claimed.
-player_impact: None
+summary: The Imperial Citizen published a scathing two-part editorial alleging that Commander Salomé is
+  actually the disgraced Imperial senator Lady Kahina Tijani Loren. It portrays her as rebellious, politically
+  calculating and untruthful, questioning both her account of her family's murder and her claim to have
+  returned the Prism system to Imperial control.
+player_impact: Not specifically mentioned
 persons:
 - Salomé
 - Lady Kahina Tijani Loren
@@ -19,22 +19,84 @@ locations:
 - Prism
 - Chione
 topics:
-- crime
-- independence
-- ship
-- sport
+- imperial politics
+- propaganda
+- identity
 - terrorism
-- war
 technologies: []
-arc_id: prism-senator
-modern_impact: The Imperial Citizen's exposure of Salomé's alleged identity as Senator
-  Kahina Tijani Loren ignites a prolonged media and political firestorm.
+arc_id: salome-conspiracy
+modern_impact: The editorial helped drive the prolonged controversy surrounding Salomé's identity, loyalties
+  and political ambitions, which became central to her later story and the Salomé conspiracy arc.
 legacy_weight: 2
 significance: low
 related_uuids:
 - 68ece073-dc98-54d1-9ddf-013639d6c6a2
 - d240f09b-07c5-5666-ae5b-289b6ddd0d6b
 - c84d7e4b-ee52-5383-880a-6bf8e18ca790
+title_de: 'Galaktische Nachrichten: Salomé – Verräterin oder Terroristin?'
+summary_de: The Imperial Citizen veröffentlichte einen vernichtenden zweiteiligen Leitartikel, in dem
+  behauptet wird, Commander Salomé sei in Wirklichkeit die in Ungnade gefallene imperiale Senatorin Lady
+  Kahina Tijani Loren. Der Artikel zeichnet sie als rebellisch und politisch berechnend und stellt sowohl
+  ihre Darstellung des Mords an ihrer Familie als auch ihren Anspruch in Frage, das Prism-System in die
+  imperiale Kontrolle zurückgeführt zu haben.
+player_impact_de: Nicht speziell erwähnt
+modern_impact_de: Der Leitartikel trug zur langwierigen Kontroverse um Salomés Identität, Loyalitäten
+  und politische Ambitionen bei, die später zentral für ihre Geschichte und den Handlungsstrang der Salomé-Verschwörung
+  wurden.
+body_de: 'The Imperial Citizen hat einen vernichtenden zweiteiligen Leitartikel über eine Person namens
+  Commander Salomé veröffentlicht, in dem behauptet wird, sie sei in Wirklichkeit Lady Kahina Tijani Loren,
+  die verschwundene imperiale Senatorin.
+
+
+  „Wir stellen mit Bestürzung fest, dass eine gewisse Commander Salomé erneut aufgetaucht ist. Viele werden
+  von ihren Aktivitäten nichts wissen, da sie von der von ihr sorgfältig kultivierten Unschuld und ihrem
+  Charme verdeckt werden, weshalb es an The Imperial Citizen fällt, die schmutzige Wahrheit ans Licht
+  zu bringen. Sie ist Lady Kahina Tijani Loren, die in Ungnade gefallene Senatorin.“
+
+
+  „Obwohl Salomé in den Annehmlichkeiten und Privilegien lebte, die den meisten hochgeborenen imperialen
+  Kindern zuteilwerden, hatten ihre Eltern wenig Verwendung für eine dritte Tochter und schickten sie
+  beim ersten Anlass auf ein Internat. Dies trug nur dazu bei, Salomés Aufmüpfigkeit und ihre Verachtung
+  für ihre Familie zu fördern.“
+
+
+  „Trotz ihrer privilegierten Erziehung wurde Salomé kleinlich, gemein und verbittert. Doch sie war auch
+  klug und politisch geschickt und entging erfolgreich einer arrangierten Ehe, indem sie ihren Anwärter
+  auf einen ihrer älteren Schwestern abschob.“
+
+
+  „Salomé hasste ihren Vater, doch trotz dieser Abneigung war sie offensichtlich von ihm geprägt. Schließlich
+  war es derselbe Mann, der im Jahr 3297 Kolonisten vom Mond Chione vertrieb, indem er ihn bombardierte
+  – eine Tat, die von der Föderation als Kriegsverbrechen verurteilt wurde.“
+
+
+  „Lorens Familie wurde im Jahr 3300 von einer Gruppe von Freiheitskämpfern namens Reclamists ermordet,
+  doch sie selbst wurde auf irgendeine Weise in Sicherheit gebracht. Sie behauptet, entführt, misshandelt
+  und gegen Lösegeld festgehalten worden zu sein, nur um ihre Feinde zu überwinden und das Prism-System
+  nach einer Schlacht mit der Föderation zurück in die imperiale Kontrolle zu bringen. Die Wahrheit ist,
+  dass sie nichts davon getan hat.“'
+entities:
+- name: Imperial Citizen
+  type: faction
+  role: Imperial news publication publishing the critical editorial
+- name: Commander Salomé
+  type: person
+  role: Individual alleged to be Lady Kahina Tijani Loren
+- name: Lady Kahina Tijani Loren
+  type: person
+  role: Disgraced Imperial senator identified with Salomé
+- name: Reclamists
+  type: faction
+  role: Freedom fighter group accused of murdering Loren's family
+- name: Federation
+  type: faction
+  role: Superpower said to have fought Loren and condemned the Chione bombing
+- name: Prism
+  type: system
+  role: System whose return to Imperial control is disputed
+- name: Chione
+  type: system
+  role: Location of the moon bombed in 3297
 ---
 
 

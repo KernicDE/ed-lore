@@ -4,7 +4,7 @@ name: Thargoid Contact
 type: arc
 start_date: '3301-05-04'
 end_date: null
-article_count: 187
+article_count: 180
 key_entities:
 - Thargoid
 - Canonn Interstellar Research Group
@@ -140,6 +140,13 @@ phases:
 - Galactic News  Thargoids Sighted (3303-01-06)
 - Freelance Report  Taking on the Aliens (3302-11-22)
 - Galactic News  Second Mysterious Wreck Discovered (3302-11-05)
+- Community Goal  Federation Appeals for Exploration Data (3302-09-22)
+- Galactic News  Imperial Ships Deployed to Pleiades Sector AB W B2 4 (3302-09-08)
+- Freelance Report  Much Ado about Nothing (3302-09-06)
+- Galactic News  Galactic Leaders Respond to Discovery (3302-09-03)
+- Galactic News  Mysterious Wreckage Discovered (3302-08-31)
+- Galactic News  Explorers Urged to be Cautious (3302-08-26)
+- Galactic News  The Thargoids (3302-08-12)
 summary: The progressive revelation of Thargoid presence, from mysterious artefacts and barnacles to open
   confirmation of alien ships and the beginning of active hostilities.
 description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. Jahrhundert, von der Entdeckung
@@ -148,17 +155,17 @@ description_de: Die ersten Begegnungen der Menschheit mit den Thargoids im 33. J
 summary_de: Die schrittweise Enthüllung der Präsenz der Thargoids, von rätselhaften Artefakten und Barnacles
   bis zur offenen Bestätigung außerirdischer Schiffe und zum Beginn aktiver Feindseligkeiten.
 status: Ongoing
-outcome: Humanity faces confirmed Thargoid contact as alien encounters and hostile incidents mount. Superpowers
-  and independent factions debate responses, while Imperial factions react to the discoveries and scientists
-  assess sightings and wreckage. Reports of aliens among humanity intensify public anxiety and diplomatic
-  friction. Aegis remains unavailable in this early phase, and military defence, research and political
-  coordination remain fragmented.
-outcome_de: Die Menschheit steht nach bestätigtem Thargoiden-Kontakt wachsenden Begegnungen und feindseligen
-  Vorfällen gegenüber. Supermächte und unabhängige Fraktionen ringen um Reaktionen, während imperiale
-  Gruppierungen auf die Funde reagieren und Wissenschaftler Sichtungen sowie Wracks bewerten. Berichte
-  über Außerirdische unter den Menschen verstärken die öffentliche Verunsicherung und diplomatische Spannungen.
-  Aegis existiert in dieser frühen Phase noch nicht; Verteidigung, Forschung und politische Koordination
-  bleiben fragmentiert.
+outcome: 'Confirmed Thargoid contact remains the central crisis: wreckage in the Pleiades and subsequent
+  sightings have prompted Imperial ship deployments, cautious exploration guidance and official responses
+  from galactic leaders. The Federation’s appeal for exploration data seeks to clarify the phenomenon,
+  while public speculation and scepticism persist. Humanity remains anxious and politically divided; Aegis
+  is still unavailable, and research, defence and diplomatic coordination stay fragmented.'
+outcome_de: 'Der bestätigte Kontakt mit den Thargoiden bleibt die zentrale Krise: Trümmerfunde im Plejaden-Sektor
+  und spätere Sichtungen haben imperiale Truppenverlegungen, Warnungen vor vorschnellen Erkundungen und
+  Stellungnahmen galaktischer Führer ausgelöst. Die Föderation wirbt um Erkundungsdaten, um das Phänomen
+  zu klären; öffentliche Spekulation und Skepsis halten dennoch an. Die Menschheit bleibt verunsichert
+  und politisch gespalten. Aegis steht weiterhin nicht zur Verfügung, Forschung, Verteidigung und diplomatische
+  Abstimmung sind fragmentiert.'
 significance: high
 
 ---

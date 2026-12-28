@@ -4,33 +4,34 @@ title: Galactic News  Knives Drawn
 slug: galactic_news_knives_drawn
 date: '3302-07-22'
 source: GitHub
-summary: Political commentators review the deteriorating Federal-Imperial relationship,
-  tracing it from the Beta Hydri battlecruiser construction in March through the Daramo
-  conflict in June to the current standoff over barnacles and meta-alloys in Merope
-  and the Pleiades.
-player_impact: None
+summary: Political commentators review the deteriorating Federal-Imperial relationship, tracing it from
+  the Beta Hydri battlecruiser construction in March through the Daramo conflict in June to the current
+  standoff over barnacles and meta-alloys in Merope and the Pleiades. Meta-alloys have become a focus
+  of Federal-Imperial antagonism, and the Federation is seen as leading the competition for control of
+  them.
+player_impact: Not specifically mentioned
 persons: []
 groups:
 - Federation
 - Empire
 locations:
-- Merope
 - Beta Hydri
 - Daramo
-- Pleiades Nebula
+- Merope
+- Pleiades
 topics:
-- alien contact
-- construction
-- ship
-- sport
-- war
+- meta-alloys
+- federal-imperial tensions
+- barnacles
+- pleiades expansion
 technologies:
 - Farragut-class Battlecruiser
 - Majestic-class Interdictor
 - meta-alloys
-arc_id: thargoid-contact
-modern_impact: The emergence of Thargoid ships marks the beginning of active alien
-  contact, fundamentally changing humanity's place in the galaxy.
+arc_id: barnacle-meta-alloy
+modern_impact: The article documents how control of barnacle sites and meta-alloys fed Federal-Imperial
+  rivalry shortly before confirmed Thargoid encounters reshaped galactic politics. It also establishes
+  the strategic and scientific significance that later drove Aegis research and Pleiades expansion.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -43,6 +44,91 @@ related_uuids:
 - 8c502994-8724-594e-8190-01e2df2f7ffb
 - 68330d67-d8d6-5de6-81bd-b40899200b34
 - 89725c84-2b6f-5031-8d69-8c8f8d250137
+title_de: Galaktische Nachrichten – Die Messer sind gezückt
+summary_de: Politische Kommentatoren analysieren das sich verschlechternde Verhältnis zwischen Föderation
+  und Imperium, von der Schlachtkreuzerkonstruktion in Beta Hydri im März über den Konflikt um Daramo
+  im Juni bis zum derzeitigen Kräftemessen um Barnacles und Meta-Legierungen in Merope und den Plejaden.
+  Meta-Legierungen sind zum Schwerpunkt des Widerstreits geworden, und die Föderation gilt im Wettlauf
+  um ihre Kontrolle als führend.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Der Artikel dokumentiert, wie die Kontrolle über Barnacle-Standorte und Meta-Legierungen
+  die Rivalität zwischen Föderation und Imperium verschärfte, kurz bevor bestätigte Thargoid-Begegnungen
+  die galaktische Politik grundlegend veränderten. Zugleich legt er die strategische und wissenschaftliche
+  Bedeutung dar, die später die Forschung von Aegis und die Expansion in den Plejaden bestimmte.
+body_de: 'Da das Verhältnis zwischen Föderation und Imperium derzeit auf wackligem Fundament steht, haben
+  sich politische Kommentatoren mit den jüngsten Ereignissen befasst und ihre Einschätzungen der aktuellen
+  Lage abgegeben.
+
+
+  Die meisten sind sich einig, dass der Wendepunkt im März kam, als die Föderation im System Beta Hydri
+  mit dem Bau eines neuen Schlachtkreuzers der Farragut-Klasse begann. Das Imperium reagierte zunächst
+  nicht auf diese Entwicklung, doch eine anonyme imperiale Quelle wurde mit den Worten zitiert: „Wenn
+  die Föderation eine Kampagne militärischer Verstärkung begäbe, wäre es wahrscheinlich, dass das Imperium
+  in gleicher Weise reagiert.“ Kurze Zeit später begann das Imperium mit dem Bau einer neuen Interdictor
+  der Majestic-Klasse.
+
+
+  Im Juni brach der Konflikt aus, als imperiale Streitkräfte versuchten, das von der Föderation kontrollierte
+  System Daramo in Besitz zu nehmen. Die Föderation konnte die Offensive jedoch innerhalb von drei Tagen
+  abwehren, woraufhin ein hochrangiger Federaloffizier kommentierte: „Hoffentlich erinnert diese Episode
+  unsere Feinde daran, dass sie nicht einfach nehmen können, was sie wollen.“
+
+
+  Wenige Wochen später entsandte die Föderation mehrere Schlachtkreuzer der Farragut-Klasse in das System
+  Merope. Die Schiffe bezogen Stellung nahe den nichtmenschlichen Strukturen, die gemeinhin als Barnacles
+  bekannt sind, was in verschiedenen Kreisen der galaktischen Gemeinschaft Empörung auslöste. Die Föderation
+  beteuerte, ihre Absicht sei es, die Standorte zu schützen, doch das Imperium blieb unüberzeugt und warf
+  der Föderation vor, versuchen zu wollen, die Barnacles in Besitz zu nehmen. Kurz darauf kündigte auch
+  das Imperium an, eine Delegation nach Merope zu entsenden.
+
+
+  Kommentatoren sind sich im Allgemeinen einig, dass sich die Meta-Legierungen inzwischen zum Brennpunkt
+  des föderal-imperialen Antagonismus entwickelt haben. Zwar ist bestätigt, dass Meta-Legierungen die
+  schädlichen Auswirkungen der Unknown Artefacts neutralisieren können, doch sind bisher keine weiteren
+  Anwendungen für das Material gefunden worden. Die Spekulationen darüber, dass es noch nicht entdeckte
+  Verwendungsmöglichkeiten für diese bemerkenswerte Substanz geben könnte, sind jedoch zahlreich. Die
+  Ankündigung der Föderation, im Plejaden-Sektor – einer der wichtigsten Fundorte von Meta-Legierungen
+  – eine Reihe von Außenposten zu errichten, gilt als weiterer Beleg für ihr starkes Interesse an dem
+  Material.
+
+
+  Während die Spannungen zwischen den beiden Supermächten zunehmen, lässt sich nur eine Sache mit Gewissheit
+  feststellen: Im Wettbewerb um die Kontrolle über die Meta-Legierungen hat die Föderation die Führung
+  übernommen.'
+entities:
+- name: Federation
+  type: faction
+  role: Superpower deploying battlecruisers and planning Pleiades outposts
+- name: Empire
+  type: faction
+  role: Superpower responding with military construction and a Merope deputation
+- name: Farragut-class Battlecruiser
+  type: technology
+  role: Federal capital ship built in Beta Hydri and deployed to Merope
+- name: Majestic-class Interdictor
+  type: technology
+  role: Imperial capital ship whose construction followed the Federal project
+- name: Meta-alloys
+  type: technology
+  role: Substance countering Unknown Artefacts and contested by both superpowers
+- name: Unknown Artefacts
+  type: technology
+  role: Alien objects whose harmful effects meta-alloys can counter
+- name: Barnacles
+  type: technology
+  role: Non-human structures near which Federal battlecruisers positioned themselves
+- name: Beta Hydri
+  type: system
+  role: System where the Federation began constructing a battlecruiser
+- name: Daramo
+  type: system
+  role: Federation-controlled system targeted by an unsuccessful Imperial offensive
+- name: Merope
+  type: system
+  role: Site of Federal battlecruiser deployment and an announced Imperial deputation
+- name: Pleiades sector
+  type: system
+  role: Primary meta-alloy region where Federal outposts are planned
 ---
 
 

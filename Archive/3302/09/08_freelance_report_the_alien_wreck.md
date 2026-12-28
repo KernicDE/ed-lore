@@ -4,23 +4,81 @@ title: Freelance Report  The Alien Wreck
 slug: freelance_report_the_alien_wreck
 date: '3302-09-08'
 source: GitHub
-summary: Independent pilots continue visiting the mysterious wreckage in the Pleiades,
-  with one pilot suggesting it may be centuries old based on the lack of heat signature,
-  though no evidence links it to barnacles, Unknown Artefacts or Unknown Probes.
-player_impact: None
+summary: Unabhängige Piloten untersuchen weiterhin das geheimnisvolle Wrack in den Plejaden und spekulieren
+  über seine Herkunft. Ein Pilot hält es aufgrund des fehlenden Wärmesignaturs möglicherweise für Jahrhunderte
+  alt und warnt vor einem Zugriff durch Föderation oder Imperium. Verbindungen zu Barnacles, Unknown Artefacts
+  oder Unknown Probes sind nicht belegt.
+player_impact: Unabhängige Piloten können den Fundort weiterhin aufsuchen, das Wrack untersuchen und Beobachtungen
+  vor einer möglichen Beschlagnahme durch Föderation oder Imperium sammeln.
 persons:
 - Cosby714
 groups: []
-locations: []
+locations:
+- Pleiades
 technologies: []
-arc_id: thargoid-contact
-modern_impact: The report reinforced caution against premature conclusions about the
-  wreck's origin and age, noting the absence of hard evidence.
+arc_id: unknown-artefacts
+modern_impact: Der Bericht dokumentiert die frühe, vorsichtige Interpretation des alienen Wracks vor der
+  allgemeinen Klärung seiner Herkunft und verdeutlicht, wie wenig gesicherte Hinweise auf Alter, Thargoid-Ursprung
+  oder Verbindungen zu anderen Artefakten damals vorlagen.
 legacy_weight: 5
 significance: high
 related_uuids:
 - 3553d497-ffaa-569e-8d96-66f78ca3692e
 - 8a4e4ba1-b0d5-594a-9b71-383222dea700
+topics:
+- alien wreck
+- pleiades
+- speculation
+title_de: 'Freelance-Report: Das fremdartige Wrack'
+summary_de: Unabhängige Piloten untersuchen weiterhin das geheimnisvolle Wrack in den Plejaden und spekulieren
+  über seine Herkunft. Ein Pilot hält es aufgrund des fehlenden Wärmesignaturs möglicherweise für Jahrhunderte
+  alt und warnt vor einem Zugriff durch Föderation oder Imperium. Verbindungen zu Barnacles, Unknown Artefacts
+  oder Unknown Probes sind nicht belegt.
+player_impact_de: Unabhängige Piloten können den Fundort weiterhin aufsuchen, das Wrack untersuchen und
+  Beobachtungen vor einer möglichen Beschlagnahme durch Föderation oder Imperium sammeln.
+modern_impact_de: Der Bericht dokumentiert die frühe, vorsichtige Interpretation des fremdartigen Wracks
+  vor der allgemeinen Klärung seiner Herkunft und verdeutlicht, wie wenig gesicherte Hinweise auf Alter,
+  Thargoid-Ursprung oder Verbindungen zu anderen Artefakten damals vorlagen.
+body_de: 'Während unabhängige Piloten in Scharen zu dem geheimnisvollen Wrack in den Plejaden strömen,
+  spekulieren viele über die Bedeutung des Fundes. Einige halten das Wrack für thargoidischen Ursprungs,
+  doch diese Gerüchte finden kaum Belege.
+
+
+  Ein Pilot, der den Fundort besucht hat, teilte seine Einschätzung:
+
+
+  „Das fremdartige Wrack ist zwar weiterer Untersuchungen würdig, aber ich bezweifle, dass es erst kürzlich
+  entstanden ist. Angesichts des fehlenden Wärmesignaturs glaube ich, dass es schon seit einiger Zeit
+  nicht mehr aktiv ist – vielleicht sogar seit Jahrhunderten. Bei einer einfachen Sichtprüfung ist das
+  Alter eines Objekts schwer zu bestimmen, zumal es sich auf einem Planeten ohne Atmosphäre befindet.“
+
+
+  „Ich vermute, es wird nicht lange dauern, bis die Föderation oder das Imperium versucht, das Wrack in
+  Beschlag zu nehmen. Deshalb haben wir vermutlich nicht mehr viel Zeit, es zu untersuchen.“
+
+
+  Unabhängige Piloten strömen weiterhin zum Fundort, doch zahlreiche Fragen bleiben offen. Mögliche Verbindungen
+  zu Barnacles, Unknown Artefacts und Unknown Probes wurden angenommen, jedoch gibt es keine Belege für
+  einen Zusammenhang.
+
+
+  Commander Cosby714'
+entities:
+- name: Pleiades
+  type: system
+  role: Region des geheimnisvollen alienen Wracks
+- name: Federation
+  type: faction
+  role: Supermacht, die den Piloten zufolge das Wrack beanspruchen könnte
+- name: Empire
+  type: faction
+  role: Supermacht, die den Piloten zufolge das Wrack beanspruchen könnte
+- name: Thargoids
+  type: faction
+  role: Als mögliche Herkunft des Wracks geäußerte, jedoch kaum belegte Vermutung
+- name: Commander Cosby714
+  type: person
+  role: Verfasser des Freelance Reports
 ---
 
 

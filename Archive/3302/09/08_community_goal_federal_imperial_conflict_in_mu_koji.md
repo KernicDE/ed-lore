@@ -4,11 +4,11 @@ title: Community Goal  Federal Imperial Conflict in Mu Koji
 slug: community_goal_federal_imperial_conflict_in_mu_koji
 date: '3302-09-08'
 source: GitHub
-summary: The Empire and Federation have launched rival military operations in the
-  Mu Koji system, with the Xuangu Crimson Major Network and Mu Koji Resistance coordinating
-  operations and requesting independent combat pilot support.
-player_impact: Support either the Imperial or Federal operation in Mu Koji by attacking
-  rival convoys to secure enemy intelligence, with rewards promised.
+summary: The Empire and Federation launched rival military operations in the Mu Koji system, targeting
+  each other's convoys to secure valuable intelligence. The Xuangu Crimson Major Network coordinated the
+  Imperial campaign, while the Mu Koji Resistance directed the Federal effort.
+player_impact: Independent combat pilots could support either side by attacking rival convoys and securing
+  enemy intelligence, with rewards promised to those who assisted.
 persons: []
 groups:
 - Empire
@@ -18,8 +18,8 @@ groups:
 locations:
 - Mu Koji
 technologies: []
-modern_impact: Superpower proxy conflicts in independent systems became a recurring
-  pattern of Federal-Imperial rivalry during this era.
+modern_impact: This operation illustrates how Federal-Imperial rivalry frequently manifested as proxy
+  conflicts and competing military campaigns in independent systems.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -31,6 +31,44 @@ related_uuids:
 - 38dd5964-5e77-535a-bcde-b340f5cde111
 - f106e372-1066-55b9-9ba3-3b5d94443074
 - 0b9d4cb5-2512-5613-aba4-b006f790dcaa
+topics:
+- community goal
+- federal-imperial rivalry
+- proxy conflict
+title_de: 'Community Goal: Föderaler-imperialer Konflikt in Mu Koji'
+summary_de: Das Imperium und die Föderation starteten rivalisierende Militäroperationen im System Mu Koji,
+  bei denen jeweils gegnerische Konvois angegriffen wurden, um wertvolle Informationen zu erlangen. Das
+  Xuangu Crimson Major Network koordinierte den imperialen Einsatz, während die Mu Koji Resistance die
+  föderale Kampagne leitete.
+player_impact_de: Unabhängige Kampfpiloten konnten eine der beiden Seiten unterstützen, indem sie gegnerische
+  Konvois angriffen und feindliche Informationen erbeuteten. Für ihre Hilfe wurden Belohnungen versprochen.
+modern_impact_de: Die Operation zeigt, wie sich die Rivalität zwischen Föderation und Imperium häufig
+  in Form von Stellvertreterkonflikten und konkurrierenden Militäreinsätzen in unabhängigen Systemen äußerte.
+body_de: "Sicherheitskräfte in Mu Koji haben gemeldet, dass das Imperium und die Föderation rivalisierende\
+  \ Militäroperationen in diesem System gestartet haben. \n\nBeide Supermächte verfügen über Flotten,\
+  \ die in Mu Koji stationiert sind, und beide haben Angriffe gegen diese Konvois gestartet, mit dem Ziel,\
+  \ wertvolle feindliche Informationen zu sichern. \n\nDas Xuangu Crimson Major Network hat die Berechtigung\
+  \ erhalten, die imperiale Operation zu koordinieren, während die rivalisierende Organisation Mu Koji\
+  \ Resistance die föderale Kampagne leitet. Beide Fraktionen haben unabhängige Kampfpiloten um Unterstützung\
+  \ gebeten und versprochen, diejenigen zu belohnen, die ihnen zur Hilfe kommen. \n\nDie geplanten rivalisierenden\
+  \ Operationen sollen ab dem 8. September 3302 eine Woche lang laufen."
+entities:
+- name: Empire
+  type: faction
+  role: Launched an Imperial military operation in Mu Koji
+- name: Federation
+  type: faction
+  role: Launched a Federal military campaign in Mu Koji
+- name: Xuangu Crimson Major Network
+  type: faction
+  role: Coordinated the Imperial operation
+- name: Mu Koji Resistance
+  type: faction
+  role: Directed the Federal campaign
+- name: Mu Koji
+  type: system
+  role: Location of the rival military operations
+arc_id: null
 ---
 
 

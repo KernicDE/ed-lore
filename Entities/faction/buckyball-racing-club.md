@@ -11,13 +11,18 @@ related_entities:
 - leesti
 - george-lucas-station
 - sol
-bio: 'Buckyball Racing Club is a organization active in Elite Dangerous lore from
-  3301-10-26 to 3303-02-23. Frequently associated with Pilots Federation, George Lucas
-  Station, Leesti. Key activities include: The Buckyball Racing Club is hosting a
-  tribute race at Hart Station in the Bast system to honour the independent pilots
-  who helped discover and dis...; The Buckyball Racing Club, sponsored by Leesti Azure
-  Milk, announced the Kessel Run commemorative race from October 31 to November 15,
-  3301.'
+bio: 'Buckyball Racing Club is a organization active in Elite Dangerous lore from 3301-10-26 to 3303-02-23.
+  Frequently associated with Pilots Federation, George Lucas Station, Leesti. Key activities include:
+  The Buckyball Racing Club is hosting a tribute race at Hart Station in the Bast system to honour the
+  independent pilots who helped discover and dis...; The Buckyball Racing Club, sponsored by Leesti Azure
+  Milk, announced the Kessel Run commemorative race from October 31 to November 15, 3301.'
+bio_de: 'Der Buckyball Racing Club ist eine Organisation, die im Hintergrund von Elite Dangerous vom 26.10.3301
+  bis zum 23.02.3303 aktiv ist. Häufig in Verbindung gebracht mit der Pilotenföderation, George Lucas
+  Station und Leesti. Zu den wichtigsten Aktivitäten gehören: Der Buckyball Racing Club veranstaltet ein
+  Gedenkrennen auf der Hart Station im Bast-System zu Ehren der unabhängigen Piloten, die zur Entdeckung
+  und zum Abbau von ... beigetragen haben; Der Buckyball Racing Club, gesponsert von Leesti Azure Milk,
+  kündigte das Gedenkrennen Kessel Run für den Zeitraum vom 31. Oktober bis zum 15. November 3301 an.'
+
 ---
 
 
