@@ -1,0 +1,161 @@
+name: Audio DE Sprint
+
+# Focused German TTS catch-up: synthesizes ONLY missing DE audio (new articles
+# first via build_queue in generate_audio.py), uploads to R2 and pushes the merged
+# DE manifest without running EN synthesis, Astro builds or Pages deploys.
+# Self-chains via workflow_dispatch until no brand-new DE audio entries remain
+# (or chain=false is passed). Shares the audio-generation concurrency group with
+# the regular audio workflow so synthesis jobs never overlap.
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        description: Maximum TTS synthesis minutes for this sprint
+        default: '50'
+        required: false
+      chain:
+        description: Automatically queue the next sprint while brand-new DE audio is missing
+        type: boolean
+        default: true
+  schedule:
+    - cron: '37 */4 * * *'  # safety net in case a self-chain is interrupted
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: audio-generation
+  cancel-in-progress: false
+
+jobs:
+  sprint:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install Python deps
+        run: pip install pyyaml ptts imageio-ffmpeg requests httpx tqdm
+
+      - name: Restore DE audio cache
+        uses: actions/cache@v5
+        with:
+          path: website/public/audio-de
+          key: audio-de-cache-${{ github.run_id }}
+          restore-keys: audio-de-cache-
+
+      - name: Restore DE audio manifest cache
+        uses: actions/cache@v5
+        with:
+          path: scripts/audio_manifest_de.json
+          key: audio-manifest-de-${{ github.run_id }}
+          restore-keys: audio-manifest-de-
+
+      - name: Cache Phonon models
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface
+          key: phonon-models-v1
+
+      - name: Generate DE audio (Sprint)
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          MINUTES: ${{ inputs.minutes || '50' }}
+        run: |
+          SECONDS=$(( ${MINUTES:-50} * 60 ))
+          echo "Running focused DE-only TTS sprint for up to $MINUTES min (${SECONDS}s)..."
+          python3 scripts/generate_audio.py --lang de --batch-size 0 --max-runtime "$SECONDS"
+
+      - name: Sync audio to R2 (DE)
+        env:
+          CLOUDFLARE_R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: python3 scripts/sync_audio_to_r2.py --lang de
+
+      - name: Commit DE manifest and push
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@github.com"
+          cp scripts/audio_manifest_de.json /tmp/am_de_sprint.json
+          pushed=0
+          for i in 1 2 3 4 5; do
+            git fetch origin main
+            git reset --hard origin/main
+            python3 - <<'EOF'
+          import json
+
+          tmp = "/tmp/am_de_sprint.json"
+          dst = "scripts/audio_manifest_de.json"
+          local = json.load(open(tmp))
+          try:
+              remote = json.load(open(dst))
+          except Exception:
+              remote = {}
+          merged = {**remote, **local}
+          with open(dst, "w", encoding="utf-8") as fh:
+              json.dump(merged, fh, indent=2)
+          EOF
+            cp scripts/audio_manifest_de.json /tmp/am_de_sprint.json
+            git add scripts/audio_manifest_de.json
+            if git diff --cached --quiet; then
+              echo "DE manifest already up to date on main"
+              pushed=1
+              break
+            fi
+            git commit -m "Update DE audio manifest (sprint) [skip ci]"
+            if git push origin main; then
+              pushed=1
+              break
+            fi
+            sleep 15
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "ERROR: DE sprint manifest push failed after 5 attempts" >&2
+            exit 1
+          fi
+
+      - name: Chain next sprint or trigger final deploy
+        if: ${{ success() }}
+        env:
+          CHAIN: ${{ inputs.chain || 'true' }}
+          MINUTES: ${{ inputs.minutes || '50' }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          REMAINING=$(python3 - <<'EOF'
+          import json, pathlib, yaml
+
+          manifest = json.load(open("scripts/audio_manifest_de.json"))
+          missing = 0
+          for p in pathlib.Path("Archive").rglob("*.md"):
+              t = p.read_text(encoding="utf-8")
+              if not t.startswith("---"):
+                  continue
+              fm = yaml.safe_load(t.split("---", 2)[1]) or {}
+              if (fm.get("body_de") or "").strip() and fm.get("uuid") and fm["uuid"] not in manifest:
+                  missing += 1
+          print(missing)
+          EOF
+          )
+          echo "Remaining brand-new DE audio files (no manifest entry): $REMAINING"
+          case "${CHAIN,,}" in
+            false|0|"")
+              echo "Chaining disabled by input."
+              ;;
+            *)
+              if [ "$REMAINING" -gt 0 ]; then
+                gh workflow run audio-de-sprint.yml --ref main -f minutes="$MINUTES" -f chain=true
+                echo "Queued next DE sprint via workflow_dispatch."
+              else
+                echo "All brand-new DE audio complete - triggering Pages deploy for updated audio flags."
+                gh workflow run deploy.yml --ref main || true
+              fi
+              ;;
+          esac

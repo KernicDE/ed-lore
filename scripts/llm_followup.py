@@ -2,19 +2,23 @@
 """Follow-up automation after llm_enrich.py: entity bio_de + arc maintenance.
 
 Reads the run state written by llm_enrich.py (RUN_STATE_FILE), then:
-1. Translates bio_de for entities linked to the processed articles (cap 20/run).
+1. Translates bio_de for entities linked to the processed articles first, then
+   fills the remaining budget from all entities with bio but without bio_de.
+   Entities are bundled (KIMI_ENTITY_BATCH, default 8 per LLM call) and processed
+   in parallel (KIMI_WORKERS, default 8 here when set via env). Items missing or
+   invalid inside a batch are retried individually once; only final failures are
+   logged as entity_failed. Run state is saved after each phase.
 2. Updates touched arcs: article_count, new phases, concise regenerated outcome
    (max 80 words, EN+DE) via the Kimi API.
 
-Same throttling rules as llm_enrich.py: serial, max 50% of KIMI_RPM_LIMIT,
-early stop on quota guard limit. Errors are logged per item to logs/llm_errors.jsonl,
-failed writes are reverted individually, and run state is saved after every item.
---dry-run needs no API key.
+Global request pacing (max 50% of KIMI_RPM_LIMIT across all workers) and the
+dynamic QuotaGuard in call_kimi apply unchanged. --dry-run needs no API key.
 """
 
 import argparse
 import json
 import os
+import pathlib
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -33,6 +37,16 @@ Return JSON: {{"bio_de": "..."}}
 
 English biography:
 {bio}"""
+
+ENTITY_BATCH_PROMPT = """Translate these {n} Elite Dangerous entity biographies into German.
+Encyclopaedic, factual tone. German quotation marks „…“; proper names untranslated;
+terminology: Supermacht, Sternenhafen, Flottenträger, Megaschiff, unabhängige Piloten,
+Allianz/Imperium/Föderation, Pilotenföderation.
+Return ONE JSON object mapping each input key to its complete German translation string.
+Required keys: {keys} (all of them, non-empty strings). Example format: {{"1": "deutsche Biografie ...", "2": "..."}}
+
+Input JSON (key -> English biography):
+{payload}"""
 
 OUTCOME_PROMPT = """An Elite Dangerous story arc has new developments. Rewrite its outcome
 as a concise summary of the CURRENT state (max 80 words, no chronological wall of text),
@@ -81,14 +95,12 @@ def entity_candidates(processed, cap):
                 todo.append((path, bio))
         except Exception as err:
             log_error("llm_followup", "entity_scan", str(err), path=item.get("path"), exc=err)
-    # dedupe, keep order
     seen, result = set(), []
     for path, bio in todo:
         if path not in seen:
             seen.add(path)
             result.append((path, bio))
     result = result[:cap]
-    # Fill remaining budget from all entities with an English bio and no bio_de
     if len(result) < cap:
         for path in sorted((ROOT / "Entities").glob("*/*.md")):
             if len(result) >= cap:
@@ -114,7 +126,6 @@ def update_arc(arc_id, new_phases, client, dry_run):
     path = ROOT / "Entities" / "Arcs" / f"{arc_id}.md"
     head, full = frontmatter(path)
     fm = yaml.safe_load(head)
-    # recompute article_count from the archive
     count = 0
     for article in (ROOT / "Archive").rglob("*.md"):
         try:
@@ -153,37 +164,107 @@ def update_arc(arc_id, new_phases, client, dry_run):
     print(f"ARC {arc_id}: {count} articles, +{len(clean_phases)} phase(s)")
 
 
-def _translate_entity(client, path, bio):
-    rel = str(path.relative_to(ROOT))
+def _write_entity_bio_de(path, bio_de):
     head, full = frontmatter(path)
+    try:
+        fm = yaml.safe_load(head)
+        fm["bio_de"] = bio_de.strip()
+        dumped = yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=100)
+        content = "---\n" + dumped + full[full.index("\n---", 3):]
+        yaml.safe_load(content.split("---", 2)[1])
+        atomic_write(path, content)
+        yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1])
+    except Exception:
+        atomic_write(path, full)
+        raise
+
+
+def _translate_entity_batch(client, batch):
+    """Translate a batch of (path, bio); returns list of per-item result dicts."""
+    payload = {str(i): bio for i, (_, bio) in enumerate(batch, 1)}
+    try:
+        fields, usage = call_kimi(
+            client,
+            ENTITY_BATCH_PROMPT.format(
+                n=len(batch), keys=", ".join(payload.keys()),
+                payload=json.dumps(payload, ensure_ascii=False),
+            ),
+        )
+    except StopIteration:
+        raise
+    except Exception as err:
+        return [{
+            "ok": False, "retry": True, "path": str(path), "bio": bio, "usage": 0,
+        } for path, bio in batch]
+    results = []
+    for i, (path, bio) in enumerate(batch, 1):
+        val = fields.get(str(i))
+        if isinstance(val, str) and val.strip():
+            try:
+                _write_entity_bio_de(path, val)
+                results.append({"ok": True, "usage": usage if i == 1 else 0, "path": str(path)})
+                continue
+            except Exception:
+                pass
+        results.append({
+            "ok": False, "retry": True, "path": str(path), "bio": bio,
+            "reason": "missing, non-string or write-failed bio_de in batch",
+            "usage": usage if i == 1 else 0,
+        })
+    return results
+
+
+def _translate_entity_single(client, path, bio):
+    rel = str(path.relative_to(ROOT))
     try:
         fields, usage = call_kimi(client, ENTITY_PROMPT.format(bio=bio))
         bio_de = fields.get("bio_de")
         if not isinstance(bio_de, str) or not bio_de.strip():
             raise ValueError("missing bio_de in LLM response")
-        fm = yaml.safe_load(head)
-        fm["bio_de"] = bio_de.strip()
-        dumped = yaml.safe_dump(fm, allow_unicode=True, sort_keys=False, width=100)
-        content = "---\n" + dumped + full[full.index("\n---", 3):]
-        atomic_write(path, content)
-        yaml.safe_load(path.read_text(encoding="utf-8").split("---", 2)[1])
-        return {"ok": True, "usage": usage, "rel": rel}
+        _write_entity_bio_de(path, bio_de)
+        return [{"ok": True, "usage": usage, "path": str(path)}]
     except StopIteration:
         raise
     except Exception as err:
-        try:
-            atomic_write(path, full)
-        except Exception:
-            pass
         log_error("llm_followup", "entity_failed", str(err), path=rel, exc=err)
-        return {"ok": False, "usage": 0, "rel": rel, "error": str(err)[:300]}
+        return [{"ok": False, "usage": 0, "path": str(path), "error": str(err)[:300]}]
+
+
+def run_parallel(items, worker_fn, workers):
+    """Run worker_fn(*args) for args in items in parallel; returns (results_list, stopped)."""
+    results = []
+    stopped = False
+    executor = ThreadPoolExecutor(max_workers=workers)
+    futures = [executor.submit(worker_fn, *args) for args in items]
+    seen = set()
+    try:
+        for fut in as_completed(futures):
+            seen.add(fut)
+            try:
+                results.extend(fut.result())
+            except StopIteration:
+                stopped = True
+                for pending in futures:
+                    pending.cancel()
+                break
+    finally:
+        executor.shutdown(wait=True, cancel_futures=True)
+        for fut in futures:
+            if fut in seen or not fut.done() or fut.cancelled():
+                continue
+            try:
+                results.extend(fut.result())
+            except Exception:
+                continue
+    return results, stopped
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--max-entities", type=int, default=20)
-    parser.add_argument("--workers", type=int, default=int(os.environ.get("KIMI_WORKERS", "4")))
+    parser.add_argument("--workers", type=int, default=int(os.environ.get("KIMI_WORKERS", "8")))
+    parser.add_argument("--batch-size", type=int, default=int(os.environ.get("KIMI_ENTITY_BATCH", "8")))
     args = parser.parse_args()
 
     state_file = os.environ.get("RUN_STATE_FILE", "/tmp/llm_run_state.json")
@@ -205,9 +286,10 @@ def main():
             except Exception as err:
                 log_error("llm_followup", "arc_scan", str(err), path=item.get("path"), exc=err)
 
-    print(f"Entities to translate: {len(entities)} (cap {args.max_entities}) | arcs to update: {list(arcs)}")
-    for path, _ in entities[:20]:
-        print(f"  {path.relative_to(ROOT)}")
+    batch_size = max(1, args.batch_size)
+    batches = [entities[i:i + batch_size] for i in range(0, len(entities), batch_size)]
+    print(f"Entities to translate: {len(entities)} in {len(batches)} batches of <= {batch_size} "
+          f"| workers={args.workers} | arcs to update: {list(arcs)}")
     if args.dry_run:
         return
     if not os.environ.get("KIMI_API_KEY"):
@@ -215,59 +297,54 @@ def main():
 
     rpm = float(os.environ.get("KIMI_RPM_LIMIT", "60")) * 0.5
     delay = 60.0 / rpm
-    done_e, done_a = 0, 0
-    failed_e = 0
+    done_paths = set()
+    failed_items = []
+    done_a = 0
     tokens_run = 0
 
     def save_progress():
-        write_state({"entities_done": done_e, "entities_failed": failed_e,
-                     "arcs_done": done_a, "tokens_followup": tokens_run})
+        write_state({"entities_done": len(done_paths), "entities_failed": len(failed_items),
+                     "failed_entities": failed_items, "arcs_done": done_a, "tokens_followup": tokens_run})
 
-    def record_ent(res):
-        nonlocal done_e, failed_e, tokens_run
-        tokens_run += res.get("usage", 0)
-        if res["ok"]:
-            done_e += 1
-            print(f"OK {res['rel']}")
-        else:
-            failed_e += 1
-        save_progress()
-
-    workers = max(1, args.workers)
     quota_stop = False
     with httpx.Client(
         base_url=os.environ.get("KIMI_BASE_URL", "https://api.kimi.ai/coding/v1"),
         headers={"Authorization": f"Bearer {os.environ['KIMI_API_KEY']}"},
         timeout=300,
     ) as client:
-        if entities:
-            print(f"Translating entities with {workers} parallel workers")
-            executor = ThreadPoolExecutor(max_workers=workers)
-            futures = [executor.submit(_translate_entity, client, path, bio) for path, bio in entities]
-            handled = set()
-            try:
-                for fut in as_completed(futures):
-                    try:
-                        record_ent(fut.result())
-                    except StopIteration as stop:
-                        print(str(stop))
-                        quota_stop = True
-                        for pending in futures:
-                            pending.cancel()
-                        break
-                    finally:
-                        handled.add(fut)
-            finally:
-                executor.shutdown(wait=True, cancel_futures=True)
-                for fut in futures:
-                    if fut in handled or not fut.done() or fut.cancelled():
-                        continue
-                    try:
-                        res = fut.result()
-                    except Exception:
-                        continue
-                    record_ent(res)
+        if batches:
+            print(f"Translating entity batches ({batch_size}/call) with {args.workers} parallel workers")
+            batch_results, stopped = run_parallel(
+                [(client, b) for b in batches], _translate_entity_batch, max(1, args.workers),
+            )
+            quota_stop = quota_stop or stopped
+            retry_map = {}
+            for r in batch_results:
+                tokens_run += r.get("usage", 0)
+                if r.get("ok"):
+                    done_paths.add(r["path"])
+                elif r.get("retry"):
+                    if r["path"] not in retry_map:
+                        retry_map[r["path"]] = (r["path"], r["bio"])
+            retry_items = list(retry_map.values())
+            save_progress()
+            print(f"Batch phase: {len(done_paths)} entities done, {len(retry_items)} items need single retry")
+            for r in [x for x in batch_results if x.get("retry")][:50]:
+                log_error("llm_followup", "entity_batch_item_retry", r.get("reason", "batch retry"),
+                          path=r.get("path"))
+
+            if retry_items and not quota_stop:
+                single_args = [(client, pathlib.Path(p), bio) for p, bio in retry_items]
+                single_results, stopped2 = run_parallel(single_args, _translate_entity_single, max(1, args.workers))
+                quota_stop = quota_stop or stopped2
+                for r in single_results:
+                    tokens_run += r.get("usage", 0)
+                    if r.get("ok"):
+                        done_paths.add(r["path"])
+                    else:
+                        failed_items.append({"path": r["path"], "error": r.get("error", "")[:300]})
                 save_progress()
+
         if not quota_stop:
             for arc_id, phases in arcs.items():
                 try:
@@ -282,7 +359,7 @@ def main():
                 finally:
                     save_progress()
                 time.sleep(delay)
-    print(f"Done: {done_e} entities, {done_a} arcs.")
+    print(f"Done: {len(done_paths)} entities ({len(failed_items)} failed after retry), {done_a} arcs.")
     save_progress()
 
 

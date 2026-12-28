@@ -95,8 +95,8 @@ jobs:
             echo "Running extended rebuild batch (up to 3h)..."
             python3 scripts/generate_audio.py --batch-size 0 --max-runtime 10800
           else
-            echo "Running timed batch — generate new audio for up to 25 min..."
-            python3 scripts/generate_audio.py --batch-size 0 --max-runtime 1500
+            echo "Running timed EN batch — generate new audio for up to 10 min (budget shifted to DE catch-up)..."
+            python3 scripts/generate_audio.py --batch-size 0 --max-runtime 600
           fi
 
       - name: Generate audio (DE)
@@ -108,8 +108,8 @@ jobs:
             echo "Running extended DE rebuild batch (up to 2h)..."
             python3 scripts/generate_audio.py --lang de --batch-size 0 --max-runtime 7200
           else
-            echo "Running timed DE batch — generate new audio for up to 15 min..."
-            python3 scripts/generate_audio.py --lang de --batch-size 0 --max-runtime 900
+            echo "Running timed DE batch — generate new audio for up to 40 min (new missing audio first)..."
+            python3 scripts/generate_audio.py --lang de --batch-size 0 --max-runtime 2400
           fi
 
       - name: Sync audio to R2 (EN)

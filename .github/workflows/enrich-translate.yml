@@ -65,13 +65,14 @@ jobs:
         env:
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
           KIMI_MODEL: ${{ vars.KIMI_MODEL || 'k3.2-flash' }}
-          KIMI_WORKERS: ${{ vars.KIMI_WORKERS || '4' }}
+          KIMI_WORKERS: ${{ vars.KIMI_ENTITY_WORKERS || '8' }}
+          KIMI_ENTITY_BATCH: ${{ vars.KIMI_ENTITY_BATCH || '8' }}
+          KIMI_RPM_LIMIT: ${{ vars.KIMI_ENTITY_RPM || '120' }}
           KIMI_REASONING_EFFORT: ${{ inputs.reasoning_effort || 'low' }}
-          TOTAL_BUDGET: ${{ vars.MAX_TRANSLATIONS || 200 }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
         run: |
-          MAX_ENT=$(python3 -c "import json,os; p='/tmp/llm_run_state.json'; s=json.load(open(p)) if os.path.exists(p) else {}; print(max(0, int(os.environ['TOTAL_BUDGET']) - s.get('articles_done', 0)))")
-          echo "Shared budget ${{ vars.MAX_TRANSLATIONS || 200 }} -> remaining entity budget: $MAX_ENT"
+          MAX_ENT="${{ vars.MAX_ENTITIES || 2000 }}"
+          echo "Entity budget this run (articles already done first): $MAX_ENT"
           python3 scripts/llm_followup.py --max-entities "$MAX_ENT"
 
       - name: Validate enrichment
