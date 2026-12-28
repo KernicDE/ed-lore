@@ -4,12 +4,11 @@ title: Pirate POWs Pack Prisons
 slug: pirate_pows_pack_prisons
 date: '3301-08-17'
 source: GitHub
-summary: The Pegasi Pirate War has created a massive prisoner-of-war problem for the
-  Empire. Thousands of Kumo Crew pirates have been extradited to Imperial space, straining
-  logistics across hundreds of locations. Many await judgement by the Pilots Federation,
-  others face Imperial courts. Sources indicate the Empire has begun searching for
-  a suitable penal station capable of holding all prisoners.
-player_impact: None
+summary: The Pegasi Pirate War is straining Imperial logistics, with supplies, ships, personnel and thousands
+  of extradited prisoners transported over hundreds of light years. Prisoners are held at hundreds of
+  locations while awaiting Pilots Federation or Imperial court judgements, and the Empire is searching
+  for a single penal station capable of housing them all.
+player_impact: Not specifically mentioned
 persons:
 - Corrigendum
 groups:
@@ -20,9 +19,9 @@ topics:
 - crime
 - piracy
 - war
-arc_id: kumo-crew-rise
-modern_impact: Logistical crisis from the Pegasi Pirate War highlighting the scale
-  of Kumo Crew captures.
+arc_id: prison-transport-concerns
+modern_impact: Illustrates the administrative and logistical aftermath of the Pegasi Pirate War and the
+  scale of Kumo Crew captures following the Empire’s offensive.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -31,6 +30,43 @@ related_uuids:
 - b9b02ad2-eaff-5306-af23-2c5c5d6ae52b
 - cb60156f-f6ad-543b-b549-c1f23472cfba
 - 9d5a4ef0-4431-52e3-91cd-b9f15924f8ab
+title_de: Piratenkriegsgefangene füllen Gefängnisse
+summary_de: Der Pegasi-Piratenkrieg belastet die imperiale Logistik, da Vorräte, Schiffe, Personal und
+  Tausende ausgelieferter Gefangener über Hunderte Lichtjahre transportiert werden müssen. Die Gefangenen
+  werden an Hunderten Orten festgehalten, während sie auf Urteile der Pilotenföderation oder imperialer
+  Gerichte warten, und das Imperium sucht nach einem einzigen Strafgefängnis, das alle unterbringen kann.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Verdeutlicht die administrativen und logistischen Folgen des Pegasi-Piratenkrieges sowie
+  das Ausmaß der Gefangennahmen von Mitgliedern der Kumo Crew nach der Offensive des Imperiums.
+body_de: 'Der Pegasi-Piratenkrieg, der aus der United Imperial Offensive hervorging, hat die logistischen
+  Fähigkeiten des Imperiums stark belastet. Vorräte, Schiffe und Personal müssen über Strecken von bis
+  zu Hunderten Lichtjahren von ihrem Ursprungsort zum Pegasi-Sektor transportiert werden. Die Versorgung
+  der imperialen Flotte über diese Entfernungen ist bereits eine monumentale Aufgabe, doch auch der stetige
+  Strom von Kriegsgefangenen, die in den imperialen Raum ausgeliefert werden, muss versorgt, bewacht und
+  untergebracht werden. Viele Gefangene erwarten ein Urteil der Pilotenföderation für ihre Vergehen, während
+  andere vor imperialen Gerichten verurteilt werden.
+
+
+  Da nun viele Tausend Gefangene in Haft sind, wird die Unterbringung zu einem Problem. Die Gefangenen
+  werden derzeit an Hunderten Orten festgehalten, was zusätzliche logistische Probleme verursacht. Quellen
+  im Inneren des Imperiums deuteten an, dass die Suche nach einer geeigneten Strafstation begonnen habe,
+  die sämtliche Gefangenen unterbringen kann.
+
+
+  Commander Corrigendum'
+entities:
+- name: Empire
+  type: faction
+  role: Supermacht, die Kriegsgefangene aufnimmt, versorgt und bewacht
+- name: Kumo Crew
+  type: faction
+  role: Piratenfraktion, aus deren Reihen zahlreiche Gefangene stammen
+- name: Pilots Federation
+  type: faction
+  role: Instanz, die über die Vergehen vieler Gefangener urteilt
+- name: Pegasi Sector
+  type: system
+  role: Schauplatz des Pegasi-Piratenkrieges und Ziel umfangreicher Versorgungstransporte
 ---
 
 

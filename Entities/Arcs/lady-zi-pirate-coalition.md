@@ -4,7 +4,7 @@ name: Lady Zi Pirate Coalition
 type: arc
 start_date: '3312-04-23'
 end_date: null
-article_count: 16
+article_count: 17
 key_entities:
 - Lady Zi
 - Fire Lotus Coalition
@@ -15,13 +15,12 @@ key_entities:
 - Gallant Investment Brokers
 - Sorbago Mastopolos Mining Inc
 - Runner
-description: A rogue pirate admiral known as Lady Zi unites a coalition of pirate ships
-  under a single criminal syndicate, conducting coordinated military-style raids across
-  core systems using twin-axe malware as a calling card.
-description_de: Eine abtrünnige Piratenadmiralin, bekannt als Lady Zi, vereint eine Koalition
-  von Piratenschiffen unter einem einzigen kriminellen Syndikat und führt koordinierte,
-  militärisch organisierte Überfälle in den Kernsystemen durch – mit einer Zwillingsaxt-Malware
-  als Erkennungszeichen.
+description: A rogue pirate admiral known as Lady Zi unites a coalition of pirate ships under a single
+  criminal syndicate, conducting coordinated military-style raids across core systems using twin-axe malware
+  as a calling card.
+description_de: Eine abtrünnige Piratenadmiralin, bekannt als Lady Zi, vereint eine Koalition von Piratenschiffen
+  unter einem einzigen kriminellen Syndikat und führt koordinierte, militärisch organisierte Überfälle
+  in den Kernsystemen durch – mit einer Zwillingsaxt-Malware als Erkennungszeichen.
 phases:
 - 'Phase 1: Coordinated Raids on Military Outposts (3312-04-23)'
 - 'Phase 2: Lhou Mans Starport Attack — Assault, Evacuation and Recovery (3312-05-11 to 3312-05-21)'
@@ -37,32 +36,27 @@ phases:
 - 'Phase 12: Threat of a Reset of Social Order (3312-11-26)'
 - 'Phase 13: Superpowers and Pilots Federation Confirm Data Breach (3312-12-01)'
 - 'Phase 14: Legal System Overhaul — All Commander Criminal Records Reset (3312-12-09)'
-summary: The emergence of Lady Zi as a coordinated criminal threat in the core systems,
-  beginning with raids on military outposts and escalating to full starport attacks in
-  Lhou Mans. The twin-axe malware signature and probing tactics suggest a highly organised,
-  military-style pirate coalition.
-summary_de: Das Aufkommen von Lady Zi als koordinierter krimineller Bedrohung in den
-  Kernsystemen – beginnend mit Überfällen auf Militäraußenposten und eskalierend bis zu
-  vollwertigen Angriffen auf Sternenstationen in Lhou Mans. Die Zwillingsaxt-Malware-Signatur
-  und die ausspähende Taktik deuten auf eine hochorganisierte, militärisch operierende
-  Piratenkoalition hin.
+- Local Faction Helps Ready Munshin (3301-09-19)
+summary: The emergence of Lady Zi as a coordinated criminal threat in the core systems, beginning with
+  raids on military outposts and escalating to full starport attacks in Lhou Mans. The twin-axe malware
+  signature and probing tactics suggest a highly organised, military-style pirate coalition.
+summary_de: Das Aufkommen von Lady Zi als koordinierter krimineller Bedrohung in den Kernsystemen – beginnend
+  mit Überfällen auf Militäraußenposten und eskalierend bis zu vollwertigen Angriffen auf Sternenstationen
+  in Lhou Mans. Die Zwillingsaxt-Malware-Signatur und die ausspähende Taktik deuten auf eine hochorganisierte,
+  militärisch operierende Piratenkoalition hin.
 status: Ongoing
-outcome: Lady Zi's Fire Lotus Coalition escalated from coordinated raids and a malware
-  manifesto to open assaults on Exphiay and Sorbago in November 3312. Corporate
-  defenders and independent pilots repelled the fleet assault, but the twin-axe
-  malware campaign breached starport, planetary government, superpower and Pilots
-  Federation networks across the core systems. On 3312-12-09 the corrupted legal
-  records forced a reset of every Commander's criminal history in every jurisdiction.
-  Lady Zi remains at large and the crisis is unresolved.
-outcome_de: Lady Zis Fire Lotus Coalition eskalierte von koordinierten Überfällen und
-  einem Malware-Manifest bis zu offenen Angriffen auf Exphiay und Sorbago im November
-  3312. Konzernverteidiger und unabhängige Piloten schlugen den Flottenangriff zurück,
-  doch die Zwillingsaxt-Malware-Kampagne durchbrach Sternenhafen-, Regierungs-,
-  Supermacht- und Pilotenföderations-Netzwerke in den Kernsystemen. Am 3312-12-09
-  erzwangen die beschädigten Rechtsdatensätze einen Reset der kriminellen Vorgeschichte
-  aller Commander in allen Jurisdiktionen. Lady Zi ist weiterhin auf freiem Fuß; die
-  Krise ist ungelöst.
+outcome: Lady Zi's Fire Lotus Coalition launched open assaults on Exphiay and Sorbago in November 3312,
+  which corporate defenders and independent pilots repelled. Its twin-axe malware nevertheless compromised
+  starport, government, superpower and Pilots Federation networks across the core systems, corrupting
+  legal records and forcing the global reset of all Commanders' criminal histories on 9 December 3312.
+  Lady Zi remains at large, and the crisis is unresolved.
+outcome_de: Lady Zis Fire Lotus Coalition führte im November 3312 offene Angriffe auf Exphiay und Sorbago
+  aus, die von Unternehmensverteidigern und unabhängigen Piloten abgewehrt wurden. Seine Twin-Axe-Malware-Kampagne
+  kompromittierte dennoch Netzwerke von Raumhäfen, Regierungen, Großmächten und der Pilots Federation
+  in den Kernsystemen, korrumpierte Rechtsakten und erzwang am 9. Dezember 3312 die weltweite Zurücksetzung
+  aller kriminellen Akten von Commandern. Lady Zi ist weiterhin auf freiem Fuß, und die Krise ist ungelöst.
 significance: medium
+
 ---
 
 A new and highly organised pirate threat has emerged in the core systems under the command of a rogue pirate admiral known only as "Lady Zi." Unlike the opportunistic piracy typically seen in the Bubble, Lady Zi's operations display military-level coordination and technical sophistication.

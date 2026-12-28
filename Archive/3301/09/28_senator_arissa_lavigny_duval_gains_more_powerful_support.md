@@ -4,14 +4,12 @@ title: Senator Arissa Lavigny Duval Gains More Powerful Support
 slug: senator_arissa_lavigny_duval_gains_more_powerful_support
 date: '3301-09-28'
 source: GitHub
-summary: Senator Arissa Lavigny-Duval consolidated her position as the frontrunner
-  for Emperor following Senator Patreus's public endorsement. She already enjoyed
-  Chancellor Blaine's support, and Senator Torval's backing further strengthened her
-  claim. The Imperial Herald's revelations about Aisling Duval's alleged links to
-  Emperor's Dawn severely damaged the Princess's ratings and Senate support.
-player_impact: The Imperial succession is consolidating around Arissa Lavigny-Duval.
-  Pilots should expect the Senate to reach a decision soon, with significant implications
-  for Imperial policy and power dynamics.
+summary: Senator Arissa Lavigny-Duval consolidated her position as the frontrunner for Emperor following
+  Senator Patreus's public endorsement. She already enjoyed Chancellor Blaine's support, and Senator Torval's
+  backing further strengthened her claim. The Imperial Herald's revelations about Aisling Duval's alleged
+  links to Emperor's Dawn severely damaged the Princess's ratings and Senate support.
+player_impact: The Imperial succession is consolidating around Arissa Lavigny-Duval. Pilots should expect
+  the Senate to reach a decision soon, with significant implications for Imperial policy and power dynamics.
 persons:
 - Arissa Lavigny-Duval
 - Denton Patreus
@@ -24,13 +22,14 @@ groups:
 - Emperor's Dawn
 locations:
 - Capitol
-- Denton
 topics:
 - succession
+- imperial-politics
+- endorsements
 technologies: []
 arc_id: imperial-succession
-modern_impact: Critical moment in the Imperial succession crisis, shaping the future
-  leadership of the Empire.
+modern_impact: Critical moment in the Imperial succession crisis, shaping the future leadership of the
+  Empire.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -52,6 +51,51 @@ related_uuids:
 - 74af287f-b68f-5089-b6ba-e7b616d757b6
 - 277367c4-5c11-59f1-80e0-1634dad32b10
 - 31ecb758-9d18-5dcf-8b67-e549d9003ba7
+title_de: Senatorin Arissa Lavigny Duval gewinnt einflussreichere Unterstützung
+summary_de: Senatorin Arissa Lavigny-Duval festigte ihre Position als Favoritin für den Thron, nachdem
+  Senator Patreus sie öffentlich unterstützt hatte. Sie genoss bereits die Unterstützung von Kanzler Blaine,
+  und die Zusicherung von Senatorin Torval stärkte ihren Anspruch zusätzlich. Die Enthüllungen des Imperial
+  Herald über mutmaßliche Verbindungen zwischen Aisling Duvals Büro und der Aufstandsgruppe Emperor's
+  Dawn schädigten die Popularität und die Unterstützung der Prinzessin im Senat schwer.
+player_impact_de: Die imperiale Thronfolge konzentriert sich auf Arissa Lavigny-Duval. Piloten sollten
+  damit rechnen, dass der Senat bald eine Entscheidung trifft, mit erheblichen Auswirkungen auf die imperiale
+  Politik und die Machtverhältnisse.
+modern_impact_de: Ein entscheidender Moment in der imperialen Thronfolgekrise, der die künftige Führung
+  des Imperiums prägte.
+body_de: Capitol ist aufgrund von Gerüchten in Aufruhr, nachdem Senator Denton Patreus seine Unterstützung
+  für Senatorin Arissa Lavigny-Duval offen erklärt hat. Obwohl er möglicherweise nicht selbst zum Favoriten
+  für den Thron gehört, verfügt Patreus über eine beträchtliche Flotte sowie über ausreichend Reichtum
+  und Einfluss, um Arissa Lavigny-Duval zur Imperatorin zu machen. Senatorin Lavigny-Duval genießt bereits
+  die Unterstützung von Kanzler Anders Blaine, dessen Stimme wohl die lauteste und einflussreichste im
+  Senat ist. Die Enthüllungen des Imperial Herald über Verbindungen zwischen dem Büro von Prinzessin Aisling
+  und dem Aufstand von Emperor's Dawn haben ihre Popularitätswerte schwer getroffen und dürften sie Unterstützung
+  im Senat gekostet haben. Die politische Landschaft wurde weiter erschüttert durch die Ankündigung von
+  Senatorin Zemina Torval, dass sie Arissa Lavigny-Duval bei ihrer Krönung zur Imperatorin unterstützt.
+entities:
+- name: Denton Patreus
+  type: person
+  role: Imperial senator whose endorsement and fleet support Arissa Lavigny-Duval
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperial senator and leading candidate for the throne
+- name: Anders Blaine
+  type: person
+  role: Imperial chancellor who already supports Lavigny-Duval
+- name: Aisling Duval
+  type: person
+  role: Imperial princess whose candidacy was damaged by the Imperial Herald revelations
+- name: Zemina Torval
+  type: person
+  role: Imperial senator who announced support for Lavigny-Duval
+- name: Emperor's Dawn
+  type: faction
+  role: Insurgency allegedly linked to Princess Aisling's office
+- name: Imperial Herald
+  type: faction
+  role: Publication that revealed the alleged connections
+- name: Capitol
+  type: station
+  role: Seat of the Imperial court and Senate where speculation intensified
 ---
 
 

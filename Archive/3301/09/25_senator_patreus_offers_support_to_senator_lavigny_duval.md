@@ -4,13 +4,11 @@ title: Senator Patreus offers Support to Senator Lavigny Duval
 slug: senator_patreus_offers_support_to_senator_lavigny_duval
 date: '3301-09-25'
 source: GitHub
-summary: Senator Denton Patreus publicly declared his support for Arissa Lavigny-Duval
-  as Emperor, despite being a potential candidate himself. He praised her as the person
-  who would already occupy the throne but for the Emperor's murder. The declaration
-  followed Chancellor Blaine's existing support and Senator Torval's backing, significantly
-  strengthening Lavigny-Duval's position as Aisling Duval's popularity fell due to
-  the Emperor's Dawn scandal.
-player_impact: None
+summary: Senator Denton Patreus publicly endorsed Arissa Lavigny-Duval for Emperor, although many of his
+  supporters considered him a suitable candidate himself. His declaration followed support from Chancellor
+  Blaine and Senator Torval and strengthened her position amid Aisling Duval’s declining popularity during
+  the Emperor’s Dawn scandal.
+player_impact: Not specifically mentioned
 persons:
 - Denton Patreus
 - Arissa Lavigny-Duval
@@ -21,8 +19,12 @@ groups:
 locations: []
 topics:
 - succession
+- imperial-politics
+- senate
 technologies: []
-modern_impact: GalNet community report documenting current events in the galaxy.
+modern_impact: This declaration was an important step in consolidating Arissa Lavigny-Duval’s support
+  during the succession crisis that followed Hengist Duval’s assassination. She ultimately became Emperor,
+  making the endorsement relevant to the origins of her reign.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -32,6 +34,52 @@ related_uuids:
 - 69b8ea0c-5e6f-5d31-8a63-0a98141b33ee
 - 74f96d5d-43c7-50ef-9f79-9c7047e42d9b
 - 31ecb758-9d18-5dcf-8b67-e549d9003ba7
+title_de: Senator Patreus unterstützt Senatorin Lavigny-Duval
+summary_de: Senator Denton Patreus sprach sich öffentlich für Arissa Lavigny-Duval als Kaiserin aus, obwohl
+  viele seiner Anhänger ihn selbst für einen geeigneten Kandidaten hielten. Seine Erklärung folgte der
+  Unterstützung durch Kanzler Blaine und Senatorin Torval und stärkte ihre Position, während Aisling Duvals
+  Popularität aufgrund des Skandals um Emperor’s Dawn sank.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Diese Erklärung war ein wichtiger Schritt bei der Konsolidierung der Unterstützung für
+  Arissa Lavigny-Duval während der Nachfolgekrise nach der Ermordung von Hengist Duval. Sie wurde schließlich
+  Kaiserin, wodurch die Erklärung für die Ursprünge ihrer Herrschaft relevant ist.
+body_de: 'Obwohl der Senat bis zur Entscheidung über die Nachfolge noch immer in nichtöffentlicher Sitzung
+  tagt, machte Senator Denton Patreus seine Unterstützung in einer Rede an seinen Stab deutlich:
+
+
+  „Jeder weiß, dass meine oberste Priorität die Sicherheit des Imperiums ist. Es ist meine Pflicht als
+  Senator, den Kunden, Schirmherren, Bürgern und Sklaven, die mir folgen, die bestmöglichen Chancen zu
+  bieten. Ich nehme diese Pflicht ebenso ernst wie meinen Eid als Senator, für das Imperium als Ganzes
+  zu sorgen.
+
+
+  “Ein Teil dieser Pflicht besteht darin, dafür zu sorgen, dass die Person an der Spitze der imperialen
+  Gesellschaft die richtige für die anstehende Aufgabe ist. Sie muss erkennen, wann Veränderung nötig
+  ist, und dennoch jene Traditionen bewahren, die das Imperium stark machen. Sie muss stark sein, damit
+  wir nicht besiegt werden können, doch sie muss auch Gnade zeigen, wenn die Lage dies erfordert.
+
+
+  “Viele meiner treuen Anhänger haben gesagt, ich wäre ein geeigneter Kandidat für das Amt des Kaisers,
+  und ich bin geschmeichelt und zutiefst geehrt, dass sie mich so hoch einschätzen. Ihnen sage ich: Ich
+  werde gerne mit demjenigen zusammenarbeiten, der zum Kaiser ernannt wird. Läge die Entscheidung bei
+  mir, wäre die Wahl einfach.
+
+
+  “Meine Stimme gilt derjenigen, die ohne den grausamsten aller Morde bereits auf dem Thron säße. Sie
+  gilt meiner geschätzten Kollegin im Senat, Arissa Lavigny-Duval.“
+
+
+  Einige Kommentatoren erklärten, dieses öffentliche Bekenntnis zur Unterstützung stehe im Widerspruch
+  zum Grundsatz der nichtöffentlichen Senatssitzungen, während andere entgegneten, die derzeitige Situation
+  sei in der Geschichte des Imperiums beispiellos.'
+entities:
+- name: Denton Patreus
+  type: person
+  role: Imperial senator who publicly endorsed Lavigny-Duval
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Imperial senator and candidate for Emperor
+arc_id: imperial-succession
 ---
 
 

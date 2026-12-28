@@ -4,15 +4,11 @@ title: Emperor Hengist Duval's Funeral
 slug: emperor_hengist_duvals_funeral
 date: '3301-09-03'
 source: GitHub
-summary: Emperor Hengist Duval's funeral procession stretched 18 kilometers through
-  Capitol, taking seven hours. Florence Lavigny walked behind the coffin despite the
-  marriage not being completed. The procession included the Imperial family, Senate
-  members, patrons, clients, citizens, and the Emperor's favorite slaves who were
-  freed by tradition. Millions lined the streets. The Feast of Remembering began across
-  the Empire as the Senate prepared to decide the succession.
-player_impact: The funeral marked the end of an era. With the Emperor laid to rest,
-  the Senate has one month to select the next ruler. Pilots should expect political
-  turbulence as candidates campaign for the throne.
+summary: Emperor Hengist Duval's funeral procession crossed Capitol in an 18-kilometre, seven-hour ceremony
+  before huge crowds, with Florence Lavigny walking directly behind the coffin despite their incomplete
+  marriage ceremony. Tradition was broken again as favoured slaves joined the procession and were freed
+  afterward, while the Feast of Remembering began across the Empire and attention turned to the succession.
+player_impact: Not specifically mentioned
 persons:
 - Hengist Duval
 - Florence Lavigny
@@ -26,13 +22,15 @@ groups:
 - Imperial Naval Infantry
 - Imperial Senate
 locations:
-- Achenar
 - Capitol
-- Imperial Palace
+- Achenar
 topics:
-- succession
-modern_impact: Marks the formal end of Emperor Hengist Duval's reign and begins the
-  Imperial succession crisis.
+- imperial-succession
+- funeral
+- empire
+- tradition
+modern_impact: Marks the formal end of Emperor Hengist Duval's reign and the start of the Imperial succession
+  struggle that culminated in Arissa Lavigny's accession.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -51,6 +49,76 @@ related_uuids:
 - 277367c4-5c11-59f1-80e0-1634dad32b10
 - 023030b3-b87d-5220-9488-e82e00d7f4c4
 - 31ecb758-9d18-5dcf-8b67-e549d9003ba7
+title_de: Die Beerdigung von Kaiser Hengist Duval
+summary_de: Der Trauerzug für Kaiser Hengist Duval führte durch Capitol, erstreckte sich über 18 Kilometer
+  und dauerte sieben Stunden. Florence Lavigny ging trotz der nicht abgeschlossenen Trauung direkt hinter
+  dem Sarg. Der Zug umfasste die Kaiserfamilie, Senatoren, Gönner, Klienten, Bürger und freigelassene
+  Lieblingssklaven des Kaisers; Millionen säumten die Straßen, während das Fest der Erinnerung im Imperium
+  begann und der Senat die Nachfolge entscheiden sollte.
+player_impact_de: Für unabhängige Piloten werden keine konkreten Handlungsmöglichkeiten genannt. Der Abschluss
+  der Beisetzung leitet jedoch die Nachfolgeentscheidung ein, mit der politische Spannungen und ein intensiver
+  Wahlkampf um den Thron zu erwarten sind.
+modern_impact_de: Kennzeichnet das formelle Ende der Herrschaft Kaiser Hengist Duvals und den Beginn der
+  imperialen Nachfolgekrise, die schließlich zur Thronbesteigung von Arissa Lavigny führte.
+body_de: 'Die Beerdigung von Kaiser Hengist Duval, des 15. Kaisers der Linie Duval, fand heute vor einer
+  Menschenmenge von Millionen auf Capitol im System Achenar statt.
+
+
+  Trauernde aus dem gesamten Imperium säumten die Straßen von Capitol. Überall in der Stadt quollen die
+  Straßen über, und in einem düsteren Widerhall der Hochzeit einen Monat zuvor säumten die weißen Ausgehuniformen
+  der Imperial Naval Infantry die Straßen.
+
+
+  In einer letzten Änderung der Tradition folgte der Trauerzug einer längeren Route durch die Stadt, damit
+  möglichst viele der versammelten Trauernden die Passage ihres Kaisers miterleben konnten. Der Zug bewegte
+  sich in gemächlichem Tempo fort und wurde von ausgewählten Mitgliedern der Imperial Guard angeführt,
+  die den Kaiser trugen.
+
+
+  In einem weiteren Bruch mit der Tradition ging Florence Lavigny, ungeachtet ihres Alters, direkt hinter
+  dem Sarg, obwohl die Trauung nicht abgeschlossen worden war. Dies hat bei einigen der konservativeren
+  Mitglieder der imperialen Gesellschaft die Augenbrauen hochgezogen.
+
+
+  Hinter der einsamen Witwe marschierten die engste Familie und anschließend die Mitglieder des Senats.
+  Hinter den mächtigsten Senatoren folgten bestimmte Gönner, die angesehensten ihres Standes mit einer
+  direkten Verbindung zum Kaiser. Danach kamen die Klienten und Bürger, und repräsentativ für das gesamte
+  Spektrum der imperialen Bevölkerung folgten ihnen einige der Lieblingssklaven des Kaisers, die der Tradition
+  nach nach der Zeremonie freigelassen wurden.
+
+
+  Der Trauerzug erstreckte sich über fast 18 Kilometer und benötigte für seinen Rundgang durch die Stadt
+  sieben Stunden. Soldaten entlang der Strecke sorgten für erfrischende Verpflegung, die sowohl dem Zug
+  als auch der Menge willkommen war. Als der Trauerzug zur Hall of Martyrs zurückkehrte, folgten die Senatoren
+  hinein zur privaten Beisetzungszeremonie. Im gesamten Imperium begann in Haushalten und öffentlichen
+  Orten das Fest der Erinnerung.
+
+
+  Für den größten Teil des Tages legte sich eine düstere Stille über die Stadt. Doch nun, da der Kaiser
+  beigesetzt ist, lautet die Frage, auf deren Antwort alle warten: Wer wird der nächste Kaiser sein?'
+entities:
+- name: Hengist Duval
+  type: person
+  role: deceased 15th Emperor in the Duval line whose funeral is described
+- name: Florence Lavigny
+  type: person
+  role: Hengist Duval's intended bride, who walked behind his coffin
+- name: Imperial Guard
+  type: faction
+  role: selected members carried the Emperor during the procession
+- name: Imperial Naval Infantry
+  type: faction
+  role: lined the streets in white dress uniforms
+- name: Imperial Senate
+  type: faction
+  role: senators marched in the procession and attended the private interment ceremony
+- name: Achenar
+  type: system
+  role: system containing the capital world Capitol
+- name: Hall of Martyrs
+  type: station
+  role: location where the private interment ceremony took place
+arc_id: imperial-succession
 ---
 
 

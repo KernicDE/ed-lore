@@ -4,27 +4,27 @@ title: Emperor's Dawn  What does it stand for
 slug: emperors_dawn_what_does_it_stand_for
 date: '3301-10-03'
 source: GitHub
-summary: 'A leaked internal document from Emperor''s Dawn revealed the group''s radical
-  agenda: demanding the right to appoint a new Emperor, disbanding the Imperial Senate,
-  and replacing the Imperial military''s philosophy with total martial conviction.
-  Senator Denton Patreus responded by reaffirming his commitment to destroy the organization.'
-player_impact: Pilots aligned with the Empire have confirmation that Emperor's Dawn
-  seeks to overthrow the entire Imperial structure, not merely influence the succession.
+summary: A leaked internal document, authenticated by Imperial security experts, revealed that Emperor's
+  Dawn intends to appoint the next Emperor, abolish the Imperial Senate, and impose uncompromising military
+  authoritarianism. Senator Denton Patreus reiterated that the organization is an enemy of the Empire
+  and will be destroyed.
+player_impact: Not specifically mentioned. Imperial-aligned pilots gained clearer insight into Emperor's
+  Dawn's objective of replacing the Imperial order rather than merely influencing the succession.
 persons:
 - Denton Patreus
 groups:
 - Emperor's Dawn
 - Imperial Internal Security Service
-locations:
-- Capitol
-- Achenar
+locations: []
 topics:
 - terrorism
+- imperial politics
 - ideology
 arc_id: imperial-succession
 arc_chapter: Emperor's Dawn manifesto
-modern_impact: The assassination of Emperor Hengist Duval triggers the succession
-  crisis and reveals the deep conspiracy within the Empire.
+modern_impact: The document clarified Emperor's Dawn's ideological program during the succession crisis
+  following Emperor Hengist Duval's assassination and illustrated the radicalism that later Imperial hardline
+  movements also sought to overcome.
 legacy_weight: 5
 significance: high
 related_uuids:
@@ -33,6 +33,70 @@ related_uuids:
 - c29c0055-acb8-5a02-bef8-e8af2b2653c6
 - af57d372-7f3e-541e-a133-0d7ca34b5d2a
 - e1c00d63-fa8e-50fc-bdfc-39fa5b4746bc
+title_de: 'Emperor''s Dawn: Wofür steht die Organisation?'
+summary_de: Ein durchgesickertes internes Dokument, dessen Echtheit von imperialen Sicherheitsexperten
+  bestätigt wurde, enthüllte, dass Emperor's Dawn die Bestimmung des nächsten Kaisers, die Auflösung des
+  Imperialen Senats und die Durchsetzung einer kompromisslosen militärischen Autorität anstrebt. Senator
+  Denton Patreus bekräftigte, dass die Organisation ein Feind des Imperiums ist und vernichtet werden
+  wird.
+player_impact_de: Nicht speziell erwähnt. Für das Imperium stehende Piloten erhielten einen klareren Einblick
+  in das Ziel von Emperor's Dawn, die gesamte imperiale Ordnung zu ersetzen, statt lediglich die Nachfolge
+  zu beeinflussen.
+modern_impact_de: Das Dokument verdeutlichte das ideologische Programm von Emperor's Dawn während der
+  Thronfolgekrise nach der Ermordung von Kaiser Hengist Duval und zeigt den Radikalismus, gegen den sich
+  auch spätere imperial-chauvinistische Bewegungen positionierten.
+body_de: 'Seit die ersten Nachrichten über Emperor''s Dawn bekannt wurden, gab es umfangreiche Spekulationen
+  über die Ziele der Gruppe. Dass die Organisation das Machtgefüge des Imperiums destabilisieren will,
+  erscheint angesichts der Tatsache, dass sie mit hoher Wahrscheinlichkeit für die Ermordung von Kaiser
+  Hengist Duval verantwortlich ist, sehr wahrscheinlich. Die konkreten Ziele ihrer Bestrebungen blieben
+  jedoch unklar.
+
+
+  Das von Emperor''s Dawn verbreitete Propagandamaterial wurde gründlich untersucht, doch die darin enthaltenen
+  Allgemeinplätze und vagen Versprechen, die imperiale Gesellschaft zu ‚traditionellen Werten‘ zurückzuführen,
+  trugen wenig dazu bei, die Philosophie der Gruppe zu erhellen. Einige Kommentatoren äußerten die Vermutung,
+  die Organisation vermeide möglicherweise bewusst eine ausdrückliche Erklärung, aus Angst, potenzielle
+  Anwerber abzuschrecken. Schließlich kann man, wenn man über das, wofür man steht, absichtlich vage bleibt,
+  leicht davon ausgehen, dass Menschen annehmen, man stehe für genau das, was ihnen wichtig ist.
+
+
+  All dies hat sich jedoch mit dem Auffinden einer internen Erklärung von Emperor''s Dawn geändert, die
+  von einer Person veröffentlicht wurde, die behauptet, ehemals der Organisation angehört zu haben. Der
+  folgende Text ist wörtlich aus dem Dokument übernommen:
+
+
+  „Das Imperium ist unumkehrbar dekadent geworden und steht in krassem Gegensatz zu den edlen Idealen,
+  die es erschaffen haben. In Erwartung seines unvermeidlichen Zusammenbruchs haben wir, Emperor''s Dawn,
+  Herolde des neuen Imperialen Zeitalters, die folgenden Edikte verfasst, die der Imperiumsgesellschaft
+  zu einem geeigneten Zeitpunkt übergeben werden. Wir fordern, dass Emperor''s Dawn frei darüber bestimmen
+  kann, wer zum neuen Kaiser ernannt wird, dass der korrupte und amoralische Imperiale Senat umgehend
+  aufgelöst wird und dass das Zögern und die Nachsicht, die das Imperiale Militär entkräftet haben, ausgerottet
+  und durch eine Philosophie totaler militärischer Überzeugung ersetzt werden.“
+
+
+  Die Identität der Person, die die Informationen bereitgestellt hat, ist nicht bekannt, doch es heißt,
+  imperiale Sicherheitsexperten halten das Material für echt. Das Büro von Senator Denton Patreus reagierte
+  auf die Veröffentlichung des Dokuments mit einer kurzen Erklärung:
+
+
+  „Diese Informationen ändern nichts an der Haltung des Senators gegenüber Emperor''s Dawn. Die Organisation
+  ist ein Feind des Imperiums, und sie wird vernichtet werden.“'
+entities:
+- name: Emperor's Dawn
+  type: faction
+  role: Anti-Imperial extremist organization whose internal manifesto was leaked
+- name: Hengist Duval
+  type: person
+  role: Assassinated Emperor of the Empire
+- name: Imperial Senate
+  type: faction
+  role: Imperial institution whose immediate abolition Emperor's Dawn demands
+- name: Imperial military
+  type: faction
+  role: Imperial armed forces criticized for leniency in the manifesto
+- name: Denton Patreus
+  type: person
+  role: Imperial senator whose office reaffirmed that Emperor's Dawn would be destroyed
 ---
 
 

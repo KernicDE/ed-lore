@@ -4,24 +4,26 @@ title: The Hutton Mug
 slug: the_hutton_mug
 date: '3301-09-03'
 source: GitHub
-summary: BlipMagnet announced the Hutton Mug, a commemorative beaker for pilots who
-  complete the epic journey to Hutton Orbital, located 0.22 light years from the nearest
-  star in Alpha Centauri. The company appealed for scrap materials to produce the
-  mugs, offering participants their own Hutton mug as reward. The mug is supposedly
-  made from salvaged Frame Shift Drive plates of ships that ran out of fuel en route.
-player_impact: Pilots can deliver scrap materials to Hutton Orbital to receive a commemorative
-  Hutton Mug. The journey itself is a badge of honor among experienced navigators.
+summary: BlipMagnet announced the Hutton Mug, a commemorative beaker for pilots who complete the punishing
+  journey to Hutton Orbital, which lies approximately 0.22 light years from the nearest star in Alpha
+  Centauri. The company appealed for scrap materials to produce further batches, offering contributors
+  their own Hutton Mug as a reward. The novelty item is supposedly made from salvaged Frame Shift Drive
+  plates of ships that ran out of fuel before reaching the station.
+player_impact: Pilots can deliver scrap materials to Hutton Orbital and receive a commemorative Hutton
+  Mug in return, or travel the 0.22-light-year supercruise approach themselves to earn the journey's badge
+  of honour.
 persons:
 - Chase Fulbright
 groups:
 - BlipMagnet
 locations:
 - Alpha Centauri
-- Hutton Orbital
 topics:
 - trade
-modern_impact: Community-driven novelty item celebrating one of the most infamous
-  station approaches in the galaxy.
+- exploration
+- community
+modern_impact: A community-driven novelty item that celebrates one of the most infamous station approaches
+  in the galaxy and reinforces Hutton Orbital's enduring status as a pilot rite of passage.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -29,6 +31,49 @@ related_uuids:
 - a3fcedac-1055-504c-a8e0-9bd9e5de1fff
 - 7eaaa54a-2715-5e47-8a73-ec469ab90965
 - 02f63f57-22ea-5202-8702-a2677db262a6
+title_de: Der Hutton-Becher
+summary_de: BlipMagnet stellte den Hutton-Becher vor, einen Gedenkbecher für Piloten, die die beschwerliche
+  Reise zum Hutton Orbital überstehen, das rund 0,22 Lichtjahre vom nächsten Stern in Alpha Centauri entfernt
+  liegt. Das Unternehmen rief zur Abgabe von Schrottmaterial auf, um weitere Chargen herzustellen, und
+  versprach den Lieferanten jeweils einen eigenen Hutton-Becher. Das Andenken soll angeblich aus geborgenen
+  Platten von Frameshiftantrieben stammen, deren Schiffe vor Erreichen der Station den Treibstoff ausging.
+player_impact_de: Piloten können Schrottmaterial zum Hutton Orbital liefern und dafür einen Gedenkbecher
+  erhalten oder den 0,22 Lichtjahre langen Flug im Supercruise selbst zurücklegen, um sich die Ehre dieses
+  Weges zu verdienen.
+modern_impact_de: Ein von der Community getragenes Kuriositäten-Andenken, das eine der berüchtigtsten
+  Stationsanflüge der Galaxis feiert und den Ruf des Hutton Orbital als Prüfung für unabhängige Piloten
+  bis heute festigt.
+body_de: "Die Worte „Ich habe es zum Hutton Orbital geschafft“ haben unter Piloten ein gewisses Gewicht.\
+  \ Erfahrenen Navigatoren ist bekannt, dass der Sternenhafen rund 0,22 Lichtjahre vom nächsten Stern\
+  \ entfernt liegt – nach jedem Maßstab eine erhebliche Strecke – und es ist nicht ungewöhnlich, dass\
+  \ unerfahrenen Piloten, die die Entfernung zwischen Alpha Centauri und dem Hutton Orbital nicht geprüft\
+  \ haben, lange vor Erreichen der Station der Treibstoff ausgeht. \n\nDas erfolgreiche Bewältigen des\
+  \ sogenannten „Hutton Run“ gilt daher als Ehrenzeichen unter Piloten, als Leistung, die den Amateur\
+  \ vom Profi unterscheidet. \n\nNun hat ein Unternehmen namens BlipMagnet beschlossen, dieses Phänomen\
+  \ mit dem Hutton-Becher zu nutzen, einem Gedenkbecher mit der Legende – Sie haben es erraten – ‚Ich\
+  \ habe es zum Hutton Orbital geschafft‘. Das Kuriositäten-Andenken ist ausschließlich an dem Sternenhafen\
+  \ erhältlich, und zweifellos hofft das Unternehmen, damit all jene anzusprechen, die ihre epische Reise\
+  \ in Erinnerung behalten wollen. \n\nBlipMagnet behauptet – vermutlich nur halb im Ernst –, der Becher\
+  \ sei aus „den geborgenen Frameshiftantrieb-Platten von Schiffen“ gefertigt, denen vor Erreichen der\
+  \ Station der Treibstoff ausging. Tatsächlich hat das Unternehmen zu Schrottmaterial aufgerufen, mit\
+  \ dem die nächste Charge hergestellt werden soll, und jedem, der ein solches Material liefert, einen\
+  \ eigenen Hutton-Becher in Aussicht gestellt. Ob dies Piloten motivieren wird, die sonst nicht zu derart\
+  \ strapaziösen Expeditionen neigen, oder ob es zu einer Epidemie gestrandeter Piloten im gesamten System\
+  \ Alpha Centauri führt, bleibt abzuwarten."
+entities:
+- name: BlipMagnet
+  type: faction
+  role: Company producing and distributing the commemorative Hutton Mug and soliciting scrap materials
+- name: Hutton Orbital
+  type: station
+  role: Distant starport and exclusive point of sale for the Hutton Mug
+- name: Frame Shift Drive
+  type: technology
+  role: Drive technology whose salvaged plates allegedly form the mugs
+- name: Alpha Centauri
+  type: system
+  role: Star system containing the station and the route of the Hutton Run
+arc_id: null
 ---
 
 

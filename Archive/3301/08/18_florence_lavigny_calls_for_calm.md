@@ -4,13 +4,11 @@ title: Florence Lavigny Calls for Calm
 slug: florence_lavigny_calls_for_calm
 date: '3301-08-18'
 source: GitHub
-summary: In her first public appearance since Emperor Hengist Duval’s death on their
-  wedding day, Florence Lavigny called for proper decorum and quiet reflection instead
-  of the unpleasantness seen on Capitol. She maintained regal dignity despite her
-  devastation, offering a glimpse of what she might have been as Empress Regent. She
-  recalled anecdotes from the Emperor’s youth and her life with her first husband
-  Prince Aristide Lavigny, bringing smiles to sombre reporters.
-player_impact: None
+summary: In her first public appearance since Emperor Hengist Duval was killed on their wedding day, Florence
+  Lavigny called for decorum, quiet reflection and respect among Capitol’s citizens. Despite her grief,
+  she displayed regal dignity and lightened the sombre mood by recalling anecdotes about the Emperor’s
+  youth and her life with her first husband, Prince Aristide Lavigny.
+player_impact: Not specifically mentioned
 persons:
 - Florence Lavigny
 - Hengist Duval
@@ -19,11 +17,12 @@ groups:
 - Imperial Palace
 locations:
 - Capitol
-- Imperial Palace
 topics:
 - succession
-modern_impact: Florence Lavigny’s public appeal for calm during rising tensions on
-  Capitol following the Emperor’s assassination.
+- imperial-politics
+- mourning
+modern_impact: This statement illustrates Florence Lavigny’s early public conduct during the imperial
+  succession crisis and helps contextualize her later prominence within the Empire.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -32,6 +31,38 @@ related_uuids:
 - a11f8077-fb84-5738-8f48-7987cb4b0500
 - e86d3225-ed06-59b9-b30f-b2c6a3f2dbae
 - d3e7ed94-d19b-534e-833a-986f901972c9
+title_de: Florence Lavigny ruft zur Ruhe auf
+summary_de: Bei ihrem ersten öffentlichen Auftritt seit der Ermordung von Imperator Hengist Duval am Tag
+  ihrer Hochzeit rief Florence Lavigny auf Capitol zu Anstand, stiller Besinnung und Respekt unter den
+  Bürgern auf. Trotz ihrer Trauer bewahrte sie eine königliche Würde und brachte die traurige Versammlung
+  mit Anekdoten aus der Jugend des Imperators und aus ihrem Leben mit ihrem ersten Ehemann, Prinz Aristide
+  Lavigny, zum Schmunzeln.
+player_impact_de: Keine konkreten Auswirkungen genannt
+modern_impact_de: Diese Stellungnahme zeigt Florence Lavignys frühes öffentliches Auftreten während der
+  imperialen Thronfolgekrise und hilft, ihre spätere Bedeutung im Imperium zu verstehen.
+body_de: "Bei ihrem ersten öffentlichen Auftritt seit dem Tod ihres Verlobten, Imperator Hengist Duval,\
+  \ am Tag ihrer Hochzeit hielt Florence Lavigny eine kurze Erklärung in der Pressehalle des Imperialen\
+  \ Palasts und beantwortete einige Fragen. Ihre Äußerungen fallen in eine Zeit zunehmender Spannungen\
+  \ auf Capitol. \n\n„Wir müssen in dieser traurigen Zeit auf den gebührenden Anstand achten. Unser geliebter\
+  \ Imperator würde nicht wollen, dass sein Tod als Rechtfertigung für einige der unschönen Vorfälle dient,\
+  \ die wir in unserer Stadt gesehen haben. Wir sollten seiner auf andere Weise gedenken: mit stiller\
+  \ Besinnung und Respekt vor unseren Mitbürgern.“ \n\nObwohl sie über den Verlust ihres langjährigen\
+  \ Freundes offensichtlich erschüttert war, bewahrte sie sich eine königliche Würde und gab damit einen\
+  \ Vorgeschmack darauf, was sie als Kaiserinregentin hätte sein können. Neben ihrem Appell zur Ruhe erinnerte\
+  \ sie auch an frühere gemeinsame Zeiten mit dem Imperator in dessen Jugend, darunter sogar Ereignisse\
+  \ aus der Zeit, als ihr erster Ehemann Prinz Aristide Lavigny noch lebte. Diese Anekdoten entlockten\
+  \ sogar den ernstesten der dort versammelten Reporter ein Lächeln."
+entities:
+- name: Florence Lavigny
+  type: person
+  role: Fiancée of Emperor Hengist Duval and public advocate for calm
+- name: Hengist Duval
+  type: person
+  role: Emperor killed on his wedding day
+- name: Aristide Lavigny
+  type: person
+  role: Florence Lavigny’s first husband and imperial prince
+arc_id: imperial-succession
 ---
 
 

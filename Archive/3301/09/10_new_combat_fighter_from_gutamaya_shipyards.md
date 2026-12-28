@@ -4,24 +4,26 @@ title: New Combat Fighter from Gutamaya Shipyards
 slug: new_combat_fighter_from_gutamaya_shipyards
 date: '3301-09-10'
 source: GitHub
-summary: Gutamaya Shipyards unveiled the Imperial Eagle, a successor to the Eagle
-  Mk II. While slightly less maneuverable, it outclasses its predecessor in speed
-  (300 top, 400 boost), armor, shields, and firepower, replacing the small hardpoint
-  with a medium. Manufactured for the Imperial Navy, it requires Outsider rank or
-  above and retails at 110,825 CR.
-player_impact: Imperial Navy pilots of Outsider rank or higher can purchase the Imperial
-  Eagle, a sleeker and more powerful combat fighter than the Eagle Mk II, trading
-  some agility for superior speed and firepower.
+summary: Gutamaya Shipyards unveiled the Imperial Eagle, a successor to Core Dynamics' Eagle Mk II built
+  specifically for the Imperial Navy. It sacrifices some agility for higher speed, stronger armour and
+  shields, an upgraded power plant and a medium hardpoint replacing the small one, with a 10 LY base jump
+  range. It costs 110,825 CR and requires Imperial Navy rank Outsider or above.
+player_impact: Pilots with Imperial Navy rank Outsider or higher can purchase the Imperial Eagle for 110,825
+  CR and use it as a fast, durable combat fighter with greater hardpoint firepower than the Eagle Mk II.
 groups:
 - Gutamaya Shipyards
 - Imperial Navy
 locations: []
 topics:
 - ship
+- imperial-navy
+- shipyard
+- combat
 technologies:
 - Imperial Eagle
 - Eagle Mk II
-modern_impact: Ship review and release information for the pilot community.
+modern_impact: The Imperial Eagle remains part of the Eagle family and illustrates how manufacturer-specific
+  variants and Imperial Navy rank restrictions shaped ship availability during early galactic ship development.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -32,6 +34,56 @@ related_uuids:
 - 641891f3-9ec4-5368-96af-a61a32f43675
 - e9eb0977-26e1-5a3d-9b2c-55d6d8b4d846
 - f2361796-acc5-5aa3-ad37-58d01d89aacf
+title_de: Neuer Kampfjäger von Gutamaya Shipyards
+summary_de: Gutamaya Shipyards hat die Imperial Eagle vorgestellt, einen Nachfolger der Eagle Mk II von
+  Core Dynamics, der speziell für die Imperial Navy gebaut wird. Sie verliert etwas an Wendigkeit, bietet
+  aber höhere Geschwindigkeit, stärkere Panzerung und Schilde, ein verbessertes Kraftwerk und einen mittleren
+  statt eines kleinen Hardpoints; ihre Basis-Sprungreichweite beträgt 10 Lj. Sie kostet 110.825 CR und
+  erfordert den Rang Outsider oder höher in der Imperial Navy.
+player_impact_de: Piloten mit dem Rang Outsider oder höher in der Imperial Navy können die Imperial Eagle
+  für 110.825 CR erwerben und als schnellen, robusten Kampfjäger mit höherer Feuerkraft durch ihren mittleren
+  Hardpoint einsetzen.
+modern_impact_de: Die Imperial Eagle gehört weiterhin zur Eagle-Familie und veranschaulicht, wie herstellerspezifische
+  Varianten und ranggebundene Beschränkungen der Imperial Navy in der frühen Entwicklung des Schiffsangebots
+  die Verfügbarkeit von Raumschiffen prägten.
+body_de: 'Eine der prägenden Eigenschaften der Eagle Mk II ist ihre unvergleichliche Wendigkeit. Als daher
+  bekannt wurde, dass ihr Nachfolger weniger wendig sein würde als das Schiff, das er ersetzt, zogen viele
+  die Stirn. Doch es scheint kaum Grund zur Sorge zu geben: Auch wenn der neue Eagle in puncto Agilität
+  nicht ganz an seinen Vorgänger heranreicht, übertrifft er ihn in nahezu allen anderen Belangen.
+
+
+  Der neue Eagle ist nicht nur schneller als sein Vorgänger, mit einer Höchstgeschwindigkeit von 300 und
+  einer Boost-Geschwindigkeit von 400, sondern verfügt auch über ein besseres Kampfprofil: Er bietet fortschrittliche
+  Panzerung und Schilde, und der kleine Hardpoint des Mk II wurde durch einen mittleren Hardpoint ersetzt.
+  Diese Neuerungen werden von einem verbesserten Kraftwerk unterstützt. Diese Verbesserungen bedeuten
+  jedoch auch mehr Gewicht, was zu einer Basis-Sprungreichweite von 10 Lj führt.
+
+
+  Die andere große Änderung beim neuen Eagle besteht darin, dass er von Gutamaya Shipyards statt von Core
+  Dynamics hergestellt wird, die den Eagle Mk II produziert hatten. Das Ergebnis ist, wie man erwarten
+  könnte, ein eleganteres und anmutigeres Schiff, das dennoch das bedrohliche Profil seines Vorgängermodells
+  beibehalten hat. Darüber hinaus wurde das Schiff speziell für die Imperial Navy gebaut, sodass Piloten
+  den Rang Outsider oder höher in der Imperial Navy besitzen müssen, um es fliegen zu können.
+
+
+  Der Verkaufspreis der Imperial Eagle wird voraussichtlich 110.825 CR betragen.'
+entities:
+- name: Gutamaya Shipyards
+  type: faction
+  role: Manufacturer of the Imperial Eagle
+- name: Core Dynamics
+  type: faction
+  role: Manufacturer of the Eagle Mk II
+- name: Imperial Navy
+  type: faction
+  role: Intended operator of the Imperial Eagle and issuer of the required rank
+- name: Imperial Eagle
+  type: technology
+  role: New combat fighter introduced in the article
+- name: Eagle Mk II
+  type: technology
+  role: Predecessor to the Imperial Eagle
+arc_id: null
 ---
 
 

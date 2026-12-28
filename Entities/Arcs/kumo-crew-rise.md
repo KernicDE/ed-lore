@@ -4,7 +4,7 @@ name: Kumo Crew Rise
 type: arc
 start_date: '3301-06-05'
 end_date: null
-article_count: 41
+article_count: 33
 key_entities:
 - Archon Delaine
 - Kumo Crew
@@ -22,18 +22,32 @@ phases:
 - 'Phase 3: Anti-Xeno Turn (3309-02-09)'
 - Freelance Report  Give and Take (3302-07-02)
 - Garrison Supplies Found in Criminal Hands (3301-10-29)
+- Kumo Operation to Hit Aisling Duval (3301-09-17)
+- Kumo Crew to Target Lavigny Duval (3301-09-11)
+- Cold Ice, Warm Trail (3301-08-30)
+- Report Raises Concerns about Operation Davy Jones (3301-08-25)
+- Federal and Imperial Diplomats Discuss the Pegasi Sector (3301-08-24)
+- Operation Uranus Successful (3301-08-22)
+- Federation Continues Debate on War (3301-08-19)
+- Imperial Inquisition and Emperor's Grace to Hold Meeting (3301-08-14)
+- Pegasi Pirate War (3301-08-12)
+- Rescued from the Kumo Crew (3301-08-13)
 summary: Archon Delaine's transformation of the Kumo Crew from a loose pirate confederation into an organised
   political and military force controlling the Pegasi Sector.
 summary_de: Archon Delaines Transformation der Kumo Crew von einer lockeren Piratenvereinigung zu einer
   organisierten politischen und militärischen Kraft, die den Pegasi-Sektor kontrolliert.
 status: Ongoing
-outcome: The Kumo Crew remains a secure regional power controlling the Pegasi Sector, operating starports,
-  and maintaining a military capable of anti-xeno operations and territorial expansion. Garrison supplies
-  have been found in criminal hands, highlighting ongoing illicit activity involving military materiel.
-outcome_de: 'Die Kumo Crew bleibt eine gesicherte regionale Macht: Sie kontrolliert den Pegasi-Sektor,
-  betreibt Raumhäfen und unterhält eine Armee, die zu Operationen gegen Xenokraten und zu territorialer
-  Expansion fähig ist. Garnisonsvorräte wurden in krimineller Hand entdeckt, was die fortbestehenden illegalen
-  Aktivitäten mit Militärgütern unterstreicht.'
+outcome: The Kumo Crew remains a secure regional power in the Pegasi Sector, operating starports and fielding
+  forces capable of anti-xeno operations and expansion. Following the Pegasi Pirate War and the successful
+  Operation Uranus, it has targeted the Imperial princesses Aisling and Lavigny Duval, while Operation
+  Davy Jones raises further concerns. Diplomatic efforts continue over the sector. Stolen garrison supplies
+  in criminal hands underscore persistent illicit military trade.
+outcome_de: Die Kumo Crew bleibt eine sichere regionale Macht im Pegasi-Sektor, betreibt Starports und
+  verfügt über Streitkräfte für Anti-Xeno-Operationen und Expansion. Nach dem Pegasi-Piratenkrieg und
+  der erfolgreichen Operation Uranus nimmt sie die imperialen Prinzessinnen Aisling und Lavigny Duval
+  ins Visier, während Operation Davy Jones weitere Sorgen auslöst. Diplomatische Bemühungen um den Sektor
+  dauern an. Gestohlene Garnisonsvorräte in kriminellen Händen verdeutlichen den fortbestehenden illegalen
+  Militärhandel.
 significance: medium
 
 ---

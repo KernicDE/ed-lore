@@ -4,7 +4,7 @@ name: Imperial Succession Crisis
 type: arc
 start_date: '3301-03-12'
 end_date: null
-article_count: 36
+article_count: 65
 key_entities:
 - Chancellor Anders Blaine
 - Senator Denton Patreus
@@ -38,22 +38,63 @@ phases:
 - Gifts for the New Emperor (3301-10-15)
 - Emperor's Dawn Connected to Universal Cartographics Security Breach (3301-10-12)
 - Who is Funding Emperor's Dawn (3301-10-11)
+- Increased Security on Capitol (3301-10-09)
+- More Emperor's Dawn Bases Found (3301-10-08)
+- Senate Declares Arissa Lavigny Duval Emperor (3301-10-06)
+- Imperial Succession Vote in Senate Today (3301-10-05)
+- Chancellor Anders Blaine Issues Statement (3301-10-04)
+- Emperor's Dawn  What does it stand for (3301-10-03)
+- Scandal Rocks Chancellor Anders Blaine (3301-10-02)
+- Emperor's Dawn Appeal Meets with Mixed Response (3301-09-30)
+- Pirates Wiped Out in Amitrite (3301-09-29)
+- Senator Arissa Lavigny Duval Gains More Powerful Support (3301-09-28)
+- Senator Patreus offers Support to Senator Lavigny Duval (3301-09-25)
+- Chancellor Blaine Confirms Senate Investigation (3301-09-21)
+- Senator Patreus Calls for Senate Investigation (3301-09-20)
+- Aisling Duval Issues Statement (3301-09-19)
+- Did Aisling Duval Know About Emperor’s Dawn (3301-09-18)
+- Frontline Report  The War against Emperor’s Dawn (3301-09-17)
+- Senator Arissa Lavigny Duval Calls Impromptu Press Conference (3301-09-15)
+- The People’s Princess Speaks (3301-09-11)
+- Emperor’s Dawn Issues Request for Supplies (3301-09-11)
+- Emperor’s Dawn Bases Discovered (3301-09-11)
+- The Truth about Emperor’s Dawn (3301-09-10)
+- Imperial Veteran Sceptical about Patreus’s Campaign (3301-09-09)
+- Chancellor Blaine Opens Senate Debate (3301-09-07)
+- Emperor Hengist Duval's Funeral (3301-09-03)
+- Public Viewing of Emperor Hengist Duval Ceases (3301-09-02)
+- Imperial Internal Security Service Requests Exploration Data (3301-08-28)
+- Zemina Torval and Florence Lavigny Join Patreus Campaign (3301-08-27)
+- Heike Starport Security under Strain (3301-08-26)
+- Civil Aid Crisis as Millions of Mourners Fill Capitol (3301-08-26)
+- Emperor's Killer Not Working Alone (3301-08-23)
+- Claims of Federal Involvement (3301-08-21)
+- Gun Battle Ends Darius Family Murder Investigation (3301-08-20)
+- Children of Liberty Offer Prescription for Empire's Future (3301-08-20)
+- Imperial Citizenry Pays Tribute to Late Emperor (3301-08-18)
+- Florence Lavigny Calls for Calm (3301-08-18)
+- Further Disturbances in Mourners' Line (3301-08-17)
+- Assassin's Family Brutally Murdered (3301-08-16)
+- Aisling Duval Reviews her Security (3301-08-15)
+- Torval Offers Support to Patreus (3301-08-13)
+- What Sort of Man Can Kill an Emperor (3301-08-11)
 summary: The crisis surrounding Emperor Hengist Duval's failing health and the power vacuum it created
   among Imperial senators and Chancellor Blaine.
 status: Resolved
-outcome: Arissa Lavigny-Duval’s rule as Emperor is established and succession stabilised, with Hadrian
-  Duval publicly identified as a potential heir. Elite rivalries and Achenar acrimony persist, while the
-  Rochester scandal’s implications remain unclear. Emperor’s Dawn’s shadow cells have been destroyed and
-  Damon Clarke’s threat ended, but security pressures remain. A foiled assassination attempt on Denton
-  Patreus, implicating a high-ranking figure, has deepened court tensions. Aisling Duval’s courtship introduces
-  a new dynamic without challenging Arissa’s position.
+outcome: Arissa Lavigny-Duval’s rule is formally established after her confirmation as Emperor by the
+  Senate, and the succession is stabilised, with Hadrian Duval identified as a potential heir. Elite rivalries
+  and Achenar tensions persist. Emperor’s Dawn has lost its shadow cells and Damon Clarke, but newly discovered
+  bases have prompted heightened security on Capitol. The Rochester scandal’s implications remain unclear,
+  and the failed assassination attempt on Denton Patreus continues to strain relations at court. Aisling
+  Duval’s courtship adds a new dynamic without threatening Arissa’s position.
 significance: medium
-outcome_de: Arissa Lavigny-Duvals Herrschaft als Kaiserin ist gefestigt und die Thronfolge stabilisiert;
-  Hadrian Duval gilt öffentlich als möglicher Erbe. Elitenrivalitäten und Verstimmungen in Achenar bestehen
-  fort, während die Folgen des Rochester-Skandals unklar bleiben. Die Schattenzellen von Emperor’s Dawn
-  sind zerstört und Damon Clarkes Bedrohung beendet, doch Sicherheitsrisiken bleiben. Ein vereiteltes
-  Attentat auf Denton Patreus, in das eine hochrangige Persönlichkeit verwickelt ist, hat die Spannungen
-  am Hof verschärft. Aisling Duvals Werbung schafft eine neue Dynamik, ohne Arissas Position zu gefährden.
+outcome_de: Arissa Lavigny-Duvals Herrschaft ist nach ihrer formellen Bestätigung durch den Senat gefestigt,
+  und die Nachfolgefrage ist geklärt; Hadrian Duval gilt als möglicher Erbe. Rivalitäten zwischen den
+  Eliten und Spannungen in Achenar bestehen weiter. Emperor’s Dawn hat seine verborgenen Zellen und Damon
+  Clarke verloren, doch neu entdeckte Stützpunkte führten zu verschärften Sicherheitsmaßnahmen auf Capitol.
+  Die Auswirkungen des Rochester-Skandals sind weiterhin unklar, und der fehlgeschlagene Anschlag auf
+  Denton Patreus belastet das Hofleben. Aisling Duvals Werben um den Kaiser bringt eine neue Dynamik,
+  bedroht jedoch nicht Arissas Position.
 
 ---
 

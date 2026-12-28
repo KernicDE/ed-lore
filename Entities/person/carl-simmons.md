@@ -5,12 +5,17 @@ type: person
 first_seen_date: '3301-06-30'
 last_seen_date: '3302-03-23'
 mention_count: 8
-bio: 'Carl Simmons is a Scientist in Elite Dangerous lore, active from 3301-06-30
-  to 3302-03-23. Affiliated with Newton Dock Medical. Notable activities include:
-  Medical personnel at Hart Station praised 765 independent pilots who delivered medicines
-  to the Bast system.; Chief Medical Officer Carl Simmons confirmed isolated Cerberus
-  Plague incidents in Dajoar, Eleu, and 20 Ophiuchi, believed to be travellers from
+bio: 'Carl Simmons is a Scientist in Elite Dangerous lore, active from 3301-06-30 to 3302-03-23. Affiliated
+  with Newton Dock Medical. Notable activities include: Medical personnel at Hart Station praised 765
+  independent pilots who delivered medicines to the Bast system.; Chief Medical Officer Carl Simmons confirmed
+  isolated Cerberus Plague incidents in Dajoar, Eleu, and 20 Ophiuchi, believed to be travellers from
   BD...'
+bio_de: 'Carl Simmons ist ein Wissenschaftler in der Hintergrundgeschichte von Elite Dangerous, der vom
+  30.06.3301 bis zum 23.03.3302 aktiv war. Er war Newton Dock Medical zugehörig. Zu seinen nennenswerten
+  Aktivitäten gehören: Das medizinische Personal der Hart Station lobte 765 unabhängige Piloten, die Medikamente
+  in das System Bast geliefert hatten. Der Chefarzt Carl Simmons bestätigte vereinzelte Vorkommnisse der
+  Cerberus-Seuche in Dajoar, Eleu und 20 Ophiuchi, bei denen es sich vermutlich um Reisende aus BD...'
+
 ---
 
 

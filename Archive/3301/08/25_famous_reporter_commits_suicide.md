@@ -4,13 +4,12 @@ title: Famous Reporter Commits Suicide
 slug: famous_reporter_commits_suicide
 date: '3301-08-25'
 source: GitHub
-summary: Federal Times reporter Elaine Boyd was found dead in a low-rent hotel in
-  Wyrd after an anonymous tip-off. Boyd had been accused of murdering her partner,
-  Agent Susan Monroe of the Presidential Protection Detail. The FSS is assisting local
-  police in investigating her death. An off-the-record source revealed a suicide note
-  allegedly stating she could no longer live with the guilt. The Federal Times has
-  refused to comment.
-player_impact: None
+summary: Elaine Boyd, a Federal Times reporter accused of murdering her partner, Agent Susan Monroe of
+  the Presidential Protection Detail, was found dead in a low-rent hotel in Wyrd following an anonymous
+  tip-off. Her death is being investigated by local police with assistance from the Federal Security Service,
+  and an off-the-record source claims a suicide note cited guilt over killing her lover. The Federal Times
+  declined to comment.
+player_impact: Not specifically mentioned
 persons:
 - Elaine Boyd
 - Susan Monroe
@@ -22,8 +21,11 @@ locations:
 topics:
 - crime
 - investigation
-modern_impact: Apparent suicide of a Federal Times reporter accused of murdering a
-  Presidential Protection agent deepens the Federal scandal.
+- suicide
+- conspiracy
+modern_impact: The apparent suicide of a reporter accused of murdering a Presidential Protection agent
+  deepened the scandal surrounding President Halsey's administration and the clandestine conflict involving
+  covert Federal operations.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -34,6 +36,49 @@ related_uuids:
 - efb6f802-4ceb-5050-85d3-17250e6e5566
 - 4579862d-ee3b-562d-9e24-d0f1258c9e28
 - b66e8e30-42d2-59bc-8536-4503118b6bea
+title_de: Berühmte Reporterin begeht Suizid
+summary_de: Elaine Boyd, eine Reporterin der Federal Times, der vorgeworfen wurde, ihre Partnerin, Agentin
+  Susan Monroe vom Schutzkommando der Präsidentin, ermordet zu haben, wurde nach einem anonymen Hinweis
+  tot in einem heruntergekommenen Hotel in Wyrd gefunden. Ihr Tod wird von der örtlichen Polizei unterstützt
+  durch den Federal Security Service untersucht; eine informelle Quelle behauptet, ein Abschiedsbrief
+  verweise auf die Schuldgefühle wegen des Todes ihrer Geliebten. Die Federal Times verweigerte eine Stellungnahme.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Der offensichtliche Suizid einer Reporterin, der der Mord an einer Agentin des präsidentiellen
+  Personenschutzes vorgeworfen wurde, verschärfte den Skandal um die Regierung von Präsidentin Halsey
+  und den geheimen Konflikt, in den verdeckte föderale Operationen verstrickt waren.
+body_de: 'Die Fahndung nach Elaine Boyd endete heute mit dem Fund ihrer Leiche in einem heruntergekommenen
+  Hotel in Wyrd. Die örtlichen Strafverfolgungsbehörden gaben an, einen anonymen Hinweis auf ihren Aufenthaltsort
+  erhalten zu haben und ihre Leiche beim Betreten des Gebäudes entdeckt zu haben.
+
+
+  Die frühere Reporterin der Federal Times wurde beschuldigt, ihre Partnerin, Agentin Susan Monroe, ermordet
+  zu haben. Die Ermittlungen zu ihrem Tod sind bereits im Gange, und Agenten des Federal Security Service
+  wurden mit besonderen Befugnissen ausgestattet, um die unabhängige örtliche Polizei zu unterstützen.
+
+
+  Die Polizei hat sich bisher geweigert, Einzelheiten bekanntzugeben, doch eine informelle Quelle hat
+  verraten, dass ein Abschiedsbrief gefunden wurde. Darin soll sie angeblich erklärt haben, dass sie mit
+  der Schuld am Tod ihrer Geliebten nicht länger leben könne.
+
+
+  Die Federal Times hat sich bisher geweigert, sich zum Schicksal ihrer Reporterin zu äußern.'
+entities:
+- name: Elaine Boyd
+  type: person
+  role: Federal Times reporter found dead in Wyrd
+- name: Susan Monroe
+  type: person
+  role: Federal Agent and Boyd's deceased partner
+- name: Federal Times
+  type: faction
+  role: News organisation employing Boyd that declined to comment
+- name: Federal Security Service
+  type: faction
+  role: Federal agency assisting the investigation
+- name: Wyrd
+  type: system
+  role: Location where Boyd's body was found
+arc_id: salome-conspiracy
 ---
 
 

@@ -4,7 +4,7 @@ name: Salomé Conspiracy
 type: arc
 start_date: '3301-05-06'
 end_date: null
-article_count: 14
+article_count: 15
 key_entities:
 - Kahina Tijani Loren
 - Salomé
@@ -33,18 +33,20 @@ phases:
 - Freelance Report  Commander Salomé Hijacked in Cemiess (3302-08-23)
 - Galactic News  Salomé   Traitor or Terrorist (3302-08-13)
 - Freelance Report  Following the Breadcrumbs (3302-04-23)
+- Famous Reporter Commits Suicide (3301-08-25)
 summary: Senator Kahina Loren's transformation into Commander Salomé, her links to revolutionary organisations,
   and her arrest for attempting to assassinate Admiral Denton Patreus.
 status: Resolved
-outcome: Kahina Loren, known as Salomé, was killed on 4 May 3303 following her conviction, loss of rank
-  and imprisonment, ending her direct involvement despite support from Imperial Commanders and Loren’s
-  Legion. Some of her claims concerning the Dynasty Project and the Col 70 Sector were subsequently validated,
-  partially corroborating her account posthumously.
+outcome: Kahina Loren, known as Salomé, was killed on 4 May 3303 after her conviction, loss of rank and
+  imprisonment, ending her direct involvement despite support from Imperial Commanders and Loren’s Legion.
+  Some claims about the Dynasty Project and Col 70 Sector were later validated, partially corroborating
+  her account posthumously. Separately, a famous reporter committed suicide on 25 August 3301.
 significance: high
-outcome_de: Kahina Loren, bekannt als Salomé, wurde am 4. Mai 3303 nach ihrer Verurteilung, ihrem Rangverlust
-  und ihrer Inhaftierung getötet, was ihre direkte Beteiligung beendete – trotz Unterstützung durch imperiale
-  Kommandanten und Loren’s Legion. Einige ihrer Aussagen über das Dynasty Project und den Sektor Col 70
-  wurden später bestätigt, wodurch ihre Darstellung posthum teilweise bestätigt wurde.
+outcome_de: Kahina Loren, bekannt als Salomé, wurde am 4. Mai 3303 getötet, nachdem sie verurteilt, ihrer
+  Position beraubt und inhaftiert worden war. Dies beendete ihre direkte Beteiligung, ungeachtet der Unterstützung
+  durch imperiale Kommandanten und die Legion Loren. Einige ihrer Behauptungen über das Dynasty-Projekt
+  und den Sektor Col 70 wurden später bestätigt und belegen ihre Darstellung posthum teilweise. Unabhängig
+  davon beging am 25. August 3301 ein bekannter Reporter Selbstmord.
 
 ---
 

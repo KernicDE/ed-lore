@@ -4,14 +4,10 @@ title: A Brief Look Back
 slug: a_brief_look_back
 date: '3301-08-19'
 source: GitHub
-summary: This article revisits three colourful figures from recent history. Commander
-  Angel Rose grew up on a starport, became a trader, then was drawn into crime and
-  reluctant assassination, ultimately joining pirates featured on the Underground
-  Channel. Her mother Maugvahnna Rose was a ruthless social climber who became a starport
-  captain and played a small part in her daughter’s criminal path. Pirate Dread Katherine
-  was kidnapped at 19, developed a hatred of men, and became one of the most feared
-  pirates in her region.
-player_impact: None
+summary: 'The article profiles three figures from recent galactic history: Angel Rose, who drifted from
+  trading into crime, reluctant assassination and piracy; her ambitious mother Maugvahnna Rose; and the
+  pirate Dread Katherine, whose violent captivity turned her against men.'
+player_impact: Not specifically mentioned
 persons:
 - Angel Rose
 - Maugvahnna Rose
@@ -19,13 +15,79 @@ persons:
 topics:
 - crime
 - piracy
-modern_impact: Profiles of three individuals who shaped the galaxy from society’s
-  margins.
+- history
+modern_impact: Profiles three individuals who shaped the galaxy from society’s margins.
 legacy_weight: 1
 significance: low
 related_uuids:
 - 8b3c0703-6e02-54c2-bece-95d8dbcb8c84
 - c267b84b-57a2-5a63-8d0d-e2363834a969
+title_de: Ein kurzer Rückblick
+summary_de: 'Der Artikel stellt drei Persönlichkeiten aus der jüngeren Geschichte vor: Angel Rose, die
+  vom Handel in die Kriminalität, zum widerwilligen Auftragsmord und zur Piraterie geriet; ihre ehrgeizige
+  Mutter Maugvahnna Rose; und die Piratin Dread Katherine, deren gewaltsame Gefangennahme ihren Hass auf
+  Männer schürte.'
+player_impact_de: Keine konkreten Handlungsmöglichkeiten für unabhängige Piloten erwähnt.
+modern_impact_de: Stellt drei Persönlichkeiten vor, die aus den Rändern der Gesellschaft heraus die Galaxie
+  mitgeprägt haben.
+body_de: 'In dieser Serie betrachten wir einige der weniger bekannten Persönlichkeiten der Geschichte
+  und untersuchen ihren Anteil an der Gestaltung der Galaxie. Diese Woche greifen wir eine Gruppe von
+  Individuen wieder auf, deren Taten im vergangenen Jahr von zahlreichen Medien ausführlich behandelt
+  wurden.
+
+
+  Commander Angel Rose
+
+
+  Angel Roses Karriere steht im krassen Gegensatz zu ihren verhältnismäßig bürgerlichen Ursprüngen: Sie
+  wuchs auf einem Sternenhafen unter der wachsamen Aufsicht ihrer Mutter Maugvahnna Rose auf. Ihre Rebellionsträchtigkeit
+  zeigte sich jedoch schon früh, und in einem wohlüberlegten Versuch, ihre Mutter zur Verzweiflung zu
+  bringen, verließ sie schon beim ersten möglichen Anlass das Zuhause, um Händlerin zu werden.
+
+
+  Zu Angels Leidwesen verliefen die Dinge nicht ganz so, wie sie es sich erhofft hatte. Durch eine Reihe
+  unglücklicher Umstände wurde die angehende Kauffrau in eine kriminelle Lebensweise hineingezogen und
+  wurde schließlich zu einer widerwilligen – und nicht gerade erfolgreichen – Auftragsmörderin. Dies wiederum
+  führte zu ihrer Verwicklung mit einer Piratengruppe und damit zu den Ereignissen, die im vergangenen
+  Jahr die Zuschauer des Underground Channel so sehr unterhielten.
+
+
+  Maugvahnna Rose
+
+
+  Die meisten, die Maugvahnna Rose kennen, würden sie als rücksichtslose soziale Emporkömmling bezeichnen
+  – und in den meisten Fällen ist das durchaus als Kompliment gemeint. Als Tochter einer Näherin und eines
+  Verwaltungsangestellten eines Unternehmens war Maugvahnna nie bereit, in die Fußstapfen ihrer Eltern
+  zu treten. Mit 23 Jahren heiratete sie den mächtigsten Mann, zu dem ihr begrenztes soziales Umfeld ihr
+  Zugang verschaffte. Vier Jahre später gebar sie ihr einziges Kind, Angel, wobei es fairerweise zu sagen
+  ist, dass Maugvahnna nie unter einem Übermaß mütterlicher Gefühle litt. Sie baute sich anschließend
+  eine Laufbahn als Kapitän eines Sternenhafens auf und spielte nur eine geringe Rolle in den Missgeschicken,
+  die ihre Tochter in die Kriminalität trieben. Zumindest erzählt Maugvahnna es so.
+
+
+  Pirate Dread Katherine
+
+
+  Mit ihrer dichten, schulterlangen Dreadlock-Mähne und ihrem genieteten Schmuck aus Waffenmetall würde
+  sie kaum jemand für etwas anderes halten, als was sie ist – eine Piratin. Katherine wurde in eine wohlhabende
+  landwirtschaftlich tätige Familie hineingeboren und mit nur 19 Jahren von Piraten entführt. Dabei wurde
+  sie unfreiwillige Zuschauerin einer Kampagne mörderischer Plünderungen – eine Erfahrung, die einen tiefen
+  Hass gegen jede Form von Machismo und tatsächlich gegen Männer im Allgemeinen in ihr aufkommen ließ.
+  Doch ihre Nähe zum Piratenleben weckte auch einen gewissen Geschmack für dessen Gefahren und Freiheiten,
+  und es dauerte nicht lange, bis sie selbst Piratin wurde. Heute ist Pirate Dread Katherine eine der
+  gefürchtetsten Freibeuterinnen in ihrer Region des Weltraums.'
+locations: []
+entities:
+- name: Angel Rose
+  type: person
+  role: Former trader and reluctant assassin later associated with pirates
+- name: Maugvahnna Rose
+  type: person
+  role: Starport captain and mother of Angel Rose
+- name: Dread Katherine
+  type: person
+  role: Feared pirate who became one after being kidnapped by pirates
+arc_id: null
 ---
 
 

@@ -4,12 +4,11 @@ title: Senator Arissa Lavigny Duval Calls Impromptu Press Conference
 slug: senator_arissa_lavigny_duval_calls_impromptu_press_conference
 date: '3301-09-15'
 source: GitHub
-summary: Senator Arissa Lavigny-Duval called an impromptu press conference after Senate
-  deliberations, stating the Empire needs stability and continuity. She shared that
-  Emperor Hengist Duval had shared a vision with her during his recovery. When asked
-  if she considered herself the heir, she deferred to the Senate's decision while
-  committing to work toward the Emperor's vision regardless of the outcome.
-player_impact: None
+summary: Senator Arissa Lavigny-Duval called an impromptu press conference after Senate deliberations
+  and stressed the Empire's need for stability and continuity. She said Emperor Hengist Duval shared a
+  vision with her during his recovery, while deferring to the Senate on succession and committing to pursue
+  that vision regardless of whether she is crowned.
+player_impact: Not specifically mentioned
 persons:
 - Arissa Lavigny-Duval
 groups:
@@ -17,9 +16,11 @@ groups:
 locations: []
 topics:
 - succession
+- imperial politics
+- senate
 technologies: []
-modern_impact: Key moment in the Imperial succession crisis as candidates position
-  themselves for the throne.
+modern_impact: Key moment in the Imperial succession crisis as candidates position themselves for the
+  throne.
 legacy_weight: 2
 significance: low
 related_uuids:
@@ -28,6 +29,50 @@ related_uuids:
 - 7cd5f83a-9675-5e63-9430-e53a2bd51e6f
 - 2a25a3ae-9010-5554-8f52-0731676ebd52
 - 69b8ea0c-5e6f-5d31-8a63-0a98141b33ee
+title_de: Senatorin Arissa Lavigny Duval lädt zu einer spontanen Pressekonferenz ein
+summary_de: Senatorin Arissa Lavigny-Duval rief nach den Beratungen im Senat eine spontane Pressekonferenz
+  ein und betonte das Bedürfnis des Imperiums nach Stabilität und Kontinuität. Sie erklärte, Kaiser Hengist
+  Duval habe ihr während seiner Genesung eine Vision mitgeteilt, überließ die Nachfolgefrage jedoch dem
+  Senat und versprach, auf diese Vision unabhängig von einer etwaigen Krönung hinzuarbeiten.
+player_impact_de: Nicht ausdrücklich erwähnt
+modern_impact_de: Ein Schlüsselmoment in der imperialen Thronfolgekrise, da sich die Kandidaten auf die
+  Thronbesteigung vorbereiten.
+body_de: 'Nachdem die Beratungen des Tages im Senat beendet waren, blieb Senatorin Arissa Lavigny-Duval
+  stehen, um die Fragen der versammelten Reporter zu beantworten. Auf die Frage, welche Angelegenheit
+  aus ihrer Sicht die wichtigste sei, mit der sich das Imperium konfrontiert sehe, antwortete sie:
+
+
+  „Vor allem braucht das Imperium Stabilität und Kontinuität. Ich hatte das Privileg, nach seiner Genesung
+  aus dem Koma einige Zeit mit Kaiser Hengist Duval zu verbringen. Er teilte eine Vision mit mir, in der
+  das Imperium auf seinen Stärken – Gerechtigkeit und Tradition – weiter aufbaut.
+
+
+  „Es macht mich zutiefst traurig, dass irgendjemand, insbesondere jemand, der sich selbst für einen imperialen
+  Bürger hält, einem so großartigen Menschen ein Ende bereiten konnte. Ich betrachte es als meine Pflicht,
+  dafür zu sorgen, dass seine Vision Wirklichkeit wird.“
+
+
+  Auf die Frage, ob das bedeute, dass sie sich selbst als Erbin des Throns des Kaisers betrachte, erklärte
+  sie:
+
+
+  „Die Entscheidung darüber, wer Kaiser werden wird, liegt in den Händen des Senats. Es gibt viele geeignete
+  Kandidaten, und ich bin geehrt, zu ihnen zu gehören. Ob ich gekrönt werde oder nicht, ich werde weiterhin
+  auf die Zukunft hinarbeiten, die Hengist Duval mit mir geteilt hat.“'
+entities:
+- name: Arissa Lavigny-Duval
+  type: person
+  role: Senator and potential heir to the Imperial throne
+- name: Hengist Duval
+  type: person
+  role: Emperor of the Empire
+- name: Imperium
+  type: faction
+  role: Superpower facing an Imperial succession crisis
+- name: Senate
+  type: faction
+  role: Imperial institution responsible for deciding the successor to the Emperor
+arc_id: imperial-succession
 ---
 
 

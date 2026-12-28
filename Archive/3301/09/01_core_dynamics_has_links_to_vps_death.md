@@ -4,15 +4,12 @@ title: Core Dynamics has Links to VP's Death
 slug: core_dynamics_has_links_to_vps_death
 date: '3301-09-01'
 source: GitHub
-summary: The Federal Times revealed possible links between Core Dynamics and Vice
-  President Nigel Smeaton's death. Congressman George Fallside, a non-executive director
-  of Core Dynamics, had apparent early knowledge of the VP's death. Flight Engineer
-  Nick Baron of Starship One previously worked at Core Dynamics, and financial records
-  showed payments traced through a shell corporation involving Fallside. The trail
-  suggested a conspiracy possibly connected to the Highliner Antares disaster.
-player_impact: Pilots should monitor developments in the Federal political crisis.
-  The revelations suggest deep corruption linking major corporations to political
-  assassinations.
+summary: The Federal Times revealed possible links between Core Dynamics and Vice President Nigel Smeaton's
+  death. Congressman George Fallside, a non-executive director of Core Dynamics, apparently had early
+  knowledge of the VP's death, while financial records connected Flight Engineer Nick Baron to payments
+  passing through a shell corporation involving Fallside. The paper suggested a multi-level conspiracy
+  linked to the Highliner Antares disaster and the deaths of Smeaton and reporter Elaine Boyd.
+player_impact: Not specifically mentioned
 persons:
 - George Fallside
 - Nick Baron
@@ -22,17 +19,18 @@ persons:
 groups:
 - Core Dynamics
 - Federal Times
-locations:
-- Sol
-- Mars
+locations: []
 topics:
 - investigation
 - conspiracy
+- federal-politics
+- corruption
 technologies:
 - Starship One
-arc_id: federal-politics
-modern_impact: Deepens the Federal political crisis around the Antares conspiracy
-  and Vice President Smeaton's murder.
+arc_id: antares-mystery
+modern_impact: Deepens the Federal political crisis and the Antares conspiracy lore, connecting corporate
+  interests, the Starship One sabotage and the murders of Smeaton and Boyd into a continuing chain of
+  investigation.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -43,6 +41,79 @@ related_uuids:
 - 345cb822-35d0-50ee-a245-6e79e65f2844
 - e94289e7-a780-5d7e-a94c-ba77150422a4
 - fada10ab-0ee9-59bc-a16d-aa4b916dc65c
+title_de: Core Dynamics hat Verbindungen zum Tod des Vizepräsidenten
+summary_de: The Federal Times enthüllte mögliche Verbindungen zwischen Core Dynamics und dem Tod von Vizepräsident
+  Nigel Smeaton. Der Abgeordnete George Fallside, nicht geschäftsführender Direktor von Core Dynamics,
+  schien vorab Kenntnis vom Tod des Vizepräsidenten zu haben, während Finanzunterlagen Flugingenieur Nick
+  Baron mit Zahlungen in Verbindung brachten, die über eine Briefkastenfirma mit Fallside-Beteiligung
+  liefen. Die Zeitung vermutete eine vielschichtige Verschwörung, die mit der Katastrophe um den Highliner
+  Antares sowie den Toden Smeatons und der Reporterin Elaine Boyd zusammenhing.
+player_impact_de: Es wird nicht ausdrücklich erwähnt.
+modern_impact_de: Vertieft die föderale politische Krise und den Antares-Verschwörungslore, indem Konzerninteressen,
+  die Sabotage an Starship One und die Morde an Smeaton und Boyd als fortlaufende Untersuchungskette zusammengeführt
+  werden.
+body_de: 'In einer weiteren schockierenden Enthüllung veröffentlichte The Federal Times heute einen Artikel,
+  der mögliche Verbindungen zwischen einem nicht geschäftsführenden Mitglied des Vorstands von Core Dynamics
+  und dem Tod von Vizepräsident Nigel Smeaton aufzeigt. Die Zeitung bezog sich zunächst auf ein Interview
+  vom 28. Januar mit dem Abgeordneten George Fallside, der offenbar vorab Kenntnis vom Tod des Vizepräsidenten
+  hatte. Der Abgeordnete verweigerte einen Kommentar zum Artikel, doch es ist allgemein bekannt, dass
+  er nicht geschäftsführender Direktor von Core Dynamics und mehreren anderen großen Rüstungsherstellern
+  ist.
+
+
+  Noch belastender war das Beweismaterial betreffend einen der Besatzungsmitglieder von Starship One,
+  den Flugingenieur Nick Baron, der zuvor bei Core Dynamics gearbeitet hatte, bevor er zum Team der Präsidentin
+  stieß. Aus dem Informationspaket, das Elaine Boyd nach ihrem Tod verschickt hatte, veröffentlichte The
+  Federal Times Auszüge aus den Finanzunterlagen des Flugingenieurs.
+
+
+  Bei der Nachverfolgung dieser Unterlagen durch eine komplizierte Reihe von Transfers verlief einer dieser
+  Transfers über eine Briefkastenfirma, an der Abgeordneter Fallside beteiligt war. Die Zahlungsspuren
+  legten nahe, dass Boyd Zugang mit hoher Sicherheitsfreigabe erlangt haben musste, möglicherweise bereitgestellt
+  durch Agent Monroe.
+
+
+  Als er nach dem heutigen Artikel gefragt wurde, kommentierte der Chefredakteur von The Federal Times:
+
+
+  „Es scheint tatsächlich eine Verschwörung auf mehreren Ebenen gegeben zu haben. Wir glauben, dass die
+  Zerstörung des Highliner Antares vor so vielen Jahren möglicherweise kein Unfall war. Als der Vizepräsident
+  den Tod seines Verwandten untersuchte, muss er einige dieser Details entdeckt haben, und möglicherweise
+  töteten ihn dunkle Kräfte. Als unsere Reporterin Elaine Boyd dasselbe tat, wurde auch sie zum Schweigen
+  gebracht. Wir sind noch nicht klar darüber, wie dies mit der Gegenwart zusammenhängt. Unsere Reporter
+  ermitteln weiter.
+
+
+  Bei The Federal Times suchen wir immer nach der Wahrheit, und wir werden auch die Wahrheit hier entdecken.“'
+entities:
+- name: Core Dynamics
+  type: faction
+  role: Arms manufacturer whose non-executive director and a former employee are linked to the alleged
+    conspiracy
+- name: The Federal Times
+  type: faction
+  role: Newspaper publishing and investigating the allegations
+- name: Nigel Smeaton
+  type: person
+  role: Federal Vice President whose death is under investigation
+- name: George Fallside
+  type: person
+  role: Congressman and non-executive director of Core Dynamics linked to the payments
+- name: Nick Baron
+  type: person
+  role: Flight Engineer on Starship One and former Core Dynamics employee
+- name: Elaine Boyd
+  type: person
+  role: Federal Times reporter whose information package provided the evidence
+- name: Agent Monroe
+  type: person
+  role: Possible source of Boyd's high-level clearance access
+- name: Starship One
+  type: technology
+  role: Presidential vessel on which Nick Baron served
+- name: Highliner Antares
+  type: technology
+  role: Megaship whose destruction is suspected to have been deliberate
 ---
 
 

@@ -4,16 +4,13 @@ title: Athena System Hosts XYZ Fight Club
 slug: athena_system_hosts_xyz_fight_club
 date: '3301-08-26'
 source: GitHub
-summary: The XYZ Fight Club gladiatorial tournament took place in the Athena system.
-  Despite a criminal attack on participant Commander Angel Rose forcing evacuation
-  of Darboux Orbital, contingency arenas allowed the event to continue. Light-class
-  rounds featured fast-paced jousting with Bodmans and Rainy Day advancing. Medium-class
-  combat involved Couriers, Vipers, and Diamondback Scouts. Bodmans and Old Sauveur
-  reached both finals, with Old Sauveur winning light-class in Eagles and Bodmans
-  taking medium-class in Couriers after a protracted defensive battle.
-player_impact: Combat-oriented pilots can participate in or spectate player-organised
-  fight club tournaments. Various ship classes from Eagles to Diamondback Scouts are
-  used in competitive combat events.
+summary: The XYZ Fight Club gladiatorial tournament took place in the Athena system, with pilots competing
+  in light and medium ships despite a criminal attack on participant Commander Angel Rose that forced
+  the evacuation of Darboux Orbital. Contingency arenas organised by Commanders Rhea and Lynk1973 kept
+  the event running. Old Sauveur won the light-class final in Eagles, while Bodmans claimed the medium-class
+  title in Couriers after defeating the same opponent.
+player_impact: Combat-oriented pilots could take part in or spectate player-organised fight club tournaments,
+  competing in ships ranging from Eagles and Vipers to Couriers and Diamondback Scouts.
 persons:
 - Edgar Starwalker
 - Angel Rose
@@ -37,13 +34,12 @@ locations:
 - Athena
 - Darboux Orbital
 - Slough Orbital
-- Sol
 topics:
 - sport
 - combat
 - ship
-modern_impact: Player-organised combat tournament demonstrating the growing community
-  events in the galaxy.
+modern_impact: The event is an early example of player-organised competitive combat and community sport
+  in Elite Dangerous, illustrating the growth of independent pilot culture alongside official GalNet reporting.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -54,6 +50,122 @@ related_uuids:
 - 41b3581b-5fc7-5b67-afe5-a6a50289096a
 - 3da9f8c7-ce65-57a5-ab1b-0c4fd1b78c4e
 - c2a73ebd-eb9e-5906-8c32-3685e7f8dc64
+title_de: Das Athena-System ist Gastgeber des XYZ-Fight-Clubs
+summary_de: Das Gladiatoren-Turnier XYZ Fight Club fand im System Athena statt, wobei Piloten in leichten
+  und mittleren Schiffen gegeneinander antraten, obwohl ein krimineller Angriff auf die Teilnehmerin Commander
+  Angel Rose zur Evakuierung von Darboux Orbital führte. Ausweich-Arenen, die von den Commandern Rhea
+  und Lynk1973 bereitgestellt wurden, ermöglichten die Fortsetzung des Events. Old Sauveur gewann das
+  Finale der Leichtklasse in Eagles, während Bodmans nach einem Sieg über denselben Gegner in Couriers
+  den Titel der Mittelklasse errang.
+player_impact_de: Kampforientierte Piloten konnten an von Spielern organisierten Fight-Club-Turnieren
+  teilnehmen oder sie als Zuschauer verfolgen und dabei in Schiffen von Eagles und Vipers bis hin zu Couriers
+  und Diamondback Scouts antreten.
+modern_impact_de: Das Event ist ein frühes Beispiel für von Spielern organisierte Wettkämpfe und Community-Sportveranstaltungen
+  in Elite Dangerous und zeigt das Wachstum der unabhängigen Pilotenkultur neben der offiziellen Berichterstattung
+  von GalNet.
+body_de: 'Das beliebte Gladiatoren-Turnier namens „XYZ Fight Club“ fand auch dieses Wochenende wieder
+  statt. Unsere Reporter waren beim Spektakel ringsum vor Ort. Piloten strömten nach Athena, um ihre Dogfight-Fähigkeiten
+  in leichten und mittleren Schiffen gegeneinander antreten zu lassen.
+
+
+  Kriminelle, die es auf die Teilnehmerin Commander Angel Rose abgesehen hatten, verdarben den Beginn
+  der Veranstaltung und erzwangen eine Evakuierung von Darboux Orbital. Die Commanders Rhea und Lynk1973
+  sorgten jedoch dafür, dass Ausweich-Arenen den Kämpfern und Zuschauern ermöglichten, weiteren Belästigungen
+  auszuweichen.
+
+
+  Die Commanders Bodmans, Danten und Old Sauveur dominierten die Leichtklasse-Runden – schnelle Jousting-Duelle
+  mit reichlich Kollisionen. Die Commanders DJTruthsayer, Estelath, Ace Rimzy und Jankster lieferten solide
+  Leistungen ab, schieden jedoch aus.
+
+
+  Das Halbfinale der Leichtklasse sah Bodmans – den jüngsten Sieger des Sol Grand Prix – im Nahkampf wie
+  ein Messerduell gegen Commander Rainy Day antreten. Rainy Day verbrauchte Täuschkörper und Schildzellen,
+  bevor Bodmans den tödlichen Schlag aus einer Salve von Raketen landete, die das Publikum begeisterte.
+
+
+  Die Wettkämpfe der Mittelklasse dauerten bis in die Nacht an und involvierten Couriers, Vipers und Diamondback
+  Scouts. Commander Synaptic nutzte die Stealth-Fähigkeiten ihres DBS auffällig gekonnt, um Raketenbeschuss
+  auszuweichen, erlag jedoch schließlich den Angriffen des Gegners.
+
+
+  Angel Roses Viper trat gegen Commander Louise of Darkwaters Courier an. Das live zuschauende Publikum
+  feuerte den Commander von Slough Orbital an, doch das genügte nicht, um sie vor dem Railgun-Beschuss
+  ihres Gegners zu schützen: Louise of Darkwater zog siegreich in die nächsten Runden ein.
+
+
+  Mit beeindruckendem Können in dem Marathon-Turnier schaffte dasselbe Paar von Kämpfern es in beide Endrunden.
+  Bodmans und Old Sauveur eröffneten zunächst das Feuer aus Eagles; Old Sauveur setzte sich im schnellen
+  Gefecht durch den gezielten Einsatz von Schildzellen durch. Im direkten Duell mit Couriers zur Entscheidung
+  der Mittelklasse sicherte sich Bodmans am Ende eines langwierigen Defensivgefechts schließlich den Sieg.
+
+
+  Commander Edgar Starwalker
+
+
+  Lomas Racing News | Interstellar Press'
+entities:
+- name: XYZ Fight Club
+  type: faction
+  role: Organised gladiatorial tournament
+- name: Athena
+  type: system
+  role: Host system of the tournament
+- name: Darboux Orbital
+  type: station
+  role: Station evacuated after the attack
+- name: Angel Rose
+  type: person
+  role: Participant targeted by criminals
+- name: Rhea
+  type: person
+  role: Helped provide contingency arenas
+- name: Lynk1973
+  type: person
+  role: Helped provide contingency arenas
+- name: Bodmans
+  type: person
+  role: Light-class runner-up and medium-class champion
+- name: Old Sauveur
+  type: person
+  role: Light-class champion and medium-class finalist
+- name: Danten
+  type: person
+  role: Light-round competitor
+- name: DJTruthsayer
+  type: person
+  role: Eliminated light-round competitor
+- name: Estelath
+  type: person
+  role: Eliminated light-round competitor
+- name: Ace Rimzy
+  type: person
+  role: Eliminated light-round competitor
+- name: Jankster
+  type: person
+  role: Eliminated light-round competitor
+- name: Rainy Day
+  type: person
+  role: Light-class semi-finalist
+- name: Synaptic
+  type: person
+  role: Medium-class competitor using Diamondback Scout stealth capabilities
+- name: Louise of Darkwater
+  type: person
+  role: Medium-class competitor from Darkwater
+- name: Slough Orbital
+  type: station
+  role: Station associated with the cheering audience
+- name: Edgar Starwalker
+  type: person
+  role: Commander and credited reporter
+- name: Lomas Racing News
+  type: faction
+  role: Publication reporting the event
+- name: Interstellar Press
+  type: faction
+  role: News organisation carrying the report
+arc_id: null
 ---
 
 

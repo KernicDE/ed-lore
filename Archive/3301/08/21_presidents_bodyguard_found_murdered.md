@@ -4,26 +4,25 @@ title: President's Bodyguard Found Murdered
 slug: presidents_bodyguard_found_murdered
 date: '3301-08-21'
 source: GitHub
-summary: Agent Susan Monroe of the Presidential Protection Detail was found murdered
-  in her home, with evidence her residence had been searched. The cause was multiple
-  stab wounds. The Federal Security Service identified Elaine Boyd, a Federal Times
-  reporter romantically involved with Monroe, as a person of interest. Boyd's whereabouts
-  are unknown and the FSS urges anyone with information to contact authorities. The
-  Federal Times refused to comment.
-player_impact: None
+summary: Agent Susan Monroe of the Presidential Protection Detail was found murdered in her home, with
+  evidence that her residence had been searched. The Federal Security Service named Elaine Boyd, a Federal
+  Times reporter and Monroe's romantic partner, as a person of interest. Boyd's whereabouts were unknown,
+  and the Federal Times declined to comment.
+player_impact: Independent pilots were urged to report any knowledge of Elaine Boyd's whereabouts to the
+  FSS or their local law enforcement agency.
 persons:
 - Susan Monroe
 - Elaine Boyd
 groups:
 - Federal Security Service
 - Federal Times
-locations:
-- Sol
+locations: []
 topics:
 - crime
 - investigation
-modern_impact: Murder of a Presidential Protection Detail agent and the disappearance
-  of a Federal Times reporter raises serious security concerns.
+- politics
+modern_impact: The killing of a presidential bodyguard and the disappearance of a Federal Times journalist
+  became early parts of the wider conspiracy involving Elaine Boyd's investigations into federal corruption.
 legacy_weight: 3
 significance: medium
 related_uuids:
@@ -35,6 +34,54 @@ related_uuids:
 - e2e14bf4-f9e6-5257-9cc9-5bd8fa45f896
 - 4579862d-ee3b-562d-9e24-d0f1258c9e28
 - b66e8e30-42d2-59bc-8536-4503118b6bea
+title_de: Leibwächterin der Präsidentin ermordet aufgefunden
+summary_de: Agentin Susan Monroe vom Presidential Protection Detail wurde ermordet in ihrem Zuhause aufgefunden;
+  es gibt Hinweise darauf, dass ihre Wohnung durchsucht wurde. Der Federal Security Service benannte Elaine
+  Boyd, eine Reporterin der Federal Times und Monroes Lebenspartnerin, als Person von Interesse. Boyds
+  Aufenthaltsort war unbekannt, und die Federal Times verweigerte einen Kommentar.
+player_impact_de: Unabhängige Piloten wurden aufgefordert, jedwede Kenntnisse über den Aufenthaltsort
+  von Elaine Boyd dem FSS oder der örtlichen Strafverfolgungsbehörde mitzuteilen.
+modern_impact_de: Der Mord an einer Leibwächterin der Präsidentin und das Verschwinden einer Journalistin
+  der Federal Times gehörten zu den Anfängen der größeren Verschwörung, die mit Elaine Boyds Recherchen
+  über Korruption in der Föderation zusammenhing.
+body_de: 'Der Federal Security Service gab heute bekannt, dass ein Mitglied des Presidential Protection
+  Detail tot in seinem Zuhause aufgefunden wurde.
+
+
+  „Agentin Susan Monroe wurde in den frühen Morgenstunden von heute getötet, und es gibt Hinweise darauf,
+  dass ihre Wohnung durchsucht wurde. Derzeit wissen wir nicht, warum, und auch nicht, ob etwas mitgenommen
+  wurde. Ihr Tod wurde durch mehrere Stichwunden in Brust und Hals verursacht.“
+
+
+  Als nach möglichen Verdächtigen im Fall gefragt wurde, antwortete die Sprecherin:
+
+
+  „Wir haben derzeit keinen Verdächtigen, und die Ermittlungen schreiten voran. Wir möchten jedoch mit
+  Elaine Boyd sprechen, die in einer romantischen Beziehung mit Agentin Monroe stand, und haben sie als
+  Person von Interesse im Fall ausgemacht. Wir fordern sie dringend auf, sich mit uns in Verbindung zu
+  setzen, um uns bei unseren Ermittlungen zu helfen. Wer den Aufenthaltsort von Elaine Boyd kennt, sollte
+  uns oder seine örtliche Strafverfolgungsbehörde informieren.“
+
+
+  Elaine Boyd ist Reporterin bei der Federal Times, die einen Kommentar zur Reporterin verweigerte, als
+  sie danach gefragt wurde.'
+entities:
+- name: Susan Monroe
+  type: person
+  role: Murdered agent of the Presidential Protection Detail
+- name: Elaine Boyd
+  type: person
+  role: Federal Times reporter, Monroe's romantic partner and person of interest
+- name: Federal Security Service
+  type: faction
+  role: Agency investigating Monroe's murder
+- name: Federal Times
+  type: faction
+  role: News organisation employing Elaine Boyd
+- name: Presidential Protection Detail
+  type: faction
+  role: Unit responsible for protecting the Federation's president
+arc_id: elaine-boyd-murder
 ---
 
 

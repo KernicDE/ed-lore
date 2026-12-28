@@ -5,13 +5,18 @@ type: person
 first_seen_date: '3301-09-18'
 last_seen_date: '3302-03-16'
 mention_count: 7
-bio: 'Damon Clarke is a Emperor in Elite Dangerous lore, active from 3301-09-18 to
-  3302-03-16. Affiliated with Imperial Herald, Emperor''s Dawn, Imperial Internal
-  Security Service. Notable activities include: Princess Aisling Duval revealed that
-  some of Chancellor Anders Blaine''s advisors had connections to Emperor''s Dawn,
-  the same insurgent group linked...; Following revelations of alleged links between
-  her office and Emperor''s Dawn, Princess Aisling Duval issued a statement denying
-  all knowledge of th...'
+bio: 'Damon Clarke is a Emperor in Elite Dangerous lore, active from 3301-09-18 to 3302-03-16. Affiliated
+  with Imperial Herald, Emperor''s Dawn, Imperial Internal Security Service. Notable activities include:
+  Princess Aisling Duval revealed that some of Chancellor Anders Blaine''s advisors had connections to
+  Emperor''s Dawn, the same insurgent group linked...; Following revelations of alleged links between
+  her office and Emperor''s Dawn, Princess Aisling Duval issued a statement denying all knowledge of th...'
+bio_de: 'Damon Clarke ist ein Kaiser im Hintergrundwissen von Elite Dangerous und war vom 18.09.3301 bis
+  zum 16.03.3302 aktiv. Er ist Imperial Herald, Emperor''s Dawn und dem Imperial Internal Security Service
+  zugeordnet. Zu seinen bemerkenswerten Aktivitäten gehören: Prinzessin Aisling Duval enthüllte, dass
+  einige Berater von Kanzler Anders Blaine Verbindungen zu Emperor''s Dawn hatten, derselben Aufständischengruppe,
+  mit der …; Nach den Enthüllungen über mutmaßliche Verbindungen zwischen ihrem Amt und Emperor''s Dawn
+  gab Prinzessin Aisling Duval eine Erklärung ab, in der sie jegliches Wissen davon abstreitete …'
+
 ---
 
 

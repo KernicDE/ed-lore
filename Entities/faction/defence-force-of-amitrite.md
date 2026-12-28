@@ -11,9 +11,11 @@ related_entities:
 - kumo-crew
 - imperial-navy
 - libertas-cooperative
-bio: 'The local security force of the Amitrite system, the Defence Force found itself
-  overwhelmed in September 3301 when pirates attacked refugees fleeing the Pegasi Pirate
-  War.'
+bio: The local security force of the Amitrite system, the Defence Force found itself overwhelmed in September
+  3301 when pirates attacked refugees fleeing the Pegasi Pirate War.
+bio_de: Die Defence Force, die lokale Sicherheitsmacht des Amitrite-Systems, war im September 3301 überfordert,
+  als Piraten Flüchtlinge angriffen, die vor dem Pegasi Pirate War flohen.
+
 ---
 
 

@@ -4,15 +4,13 @@ title: Federation Continues Debate on War
 slug: federation_continues_debate_on_war
 date: '3301-08-19'
 source: GitHub
-summary: Dissent is growing in Federation Congress over the Pegasi sector. Congressman
-  McRand argued the Federation looks feckless tolerating lawlessness in its sphere,
-  while Congresswoman Faye warned against joining the same war as the Empire, saying
-  she trusts Empire pilots little more than Archon Delaine. Over 140 Federation systems
-  and 89 billion citizens are under Kumo Crew control. The debate over a more active
-  stance continues.
-player_impact: Federation pilots should monitor Congressional decisions regarding
-  the Pegasi Pirate War. A more active Federal stance could create new combat and
-  diplomatic opportunities.
+summary: Dissent is growing in Federation Congress over the Federation's inaction in the Pegasi Pirate
+  War. Congressman McRand called for a show of force, while Congresswoman Faye warned against entering
+  the same war as the Empire, noting that over 140 Federation systems and 89 billion citizens are under
+  Kumo Crew control.
+player_impact: Independent pilots have no specific task assigned in the article. They should watch Federation
+  Congressional decisions, as a more active stance could lead to new combat operations and diplomatic
+  developments.
 persons:
 - Zonr
 - Archon Delaine
@@ -20,21 +18,74 @@ groups:
 - Interstellar Press
 - Kumo Crew
 locations:
-- Mars
-- Pegasi Sector
+- Pegasi sector
 topics:
 - diplomacy
 - piracy
 - war
+- federal-politics
 arc_id: kumo-crew-rise
-modern_impact: Federal political debate over whether to intervene in the Pegasi Pirate
-  War against Archon Delaine.
+modern_impact: The article illustrates early Federal opposition to Archon Delaine's Kumo Crew expansion
+  and the division within Congress over intervening in a conflict also involving the Empire.
 legacy_weight: 3
 significance: medium
 related_uuids:
 - 2d0a01c2-cb28-50e3-a6aa-9383f7359983
 - a090b1be-2432-5675-83d6-72ecca86a6b7
 - cb60156f-f6ad-543b-b549-c1f23472cfba
+title_de: Föderation setzt Debatte über den Krieg fort
+summary_de: Im Kongress der Föderation wächst die Unzufriedenheit über das Nichtstun der Föderation im
+  Krieg der Pegasi-Piraten. Kongressabgeordneter McRand forderte einen Machtbeweis, während Kongressabgeordnete
+  Faye davor warnte, in denselben Krieg wie das Imperium verwickelt zu werden. Zuletzt standen über 140
+  Föderationssysteme mit 89 Milliarden Einwohnern unter der Kontrolle der Kumo Crew.
+player_impact_de: Unabhängige Piloten sollten die Entscheidungen des Kongresses der Föderation im Zusammenhang
+  mit dem Krieg der Pegasi-Piraten beobachten. Eine aktivere Haltung der Föderation könnte neue Kampf-
+  und diplomatische Möglichkeiten schaffen.
+modern_impact_de: Die Debatte verdeutlicht den frühen politischen Widerstand gegen eine Intervention gegen
+  Archon Delaine und dessen Kumo Crew, die die Kontrolle über zahlreiche Föderationssysteme ausgeübt hat.
+body_de: 'Im Kongress der Föderation regt sich zunehmend Widerstand gegen die Lage im Pegasi-Sektor. Obwohl
+  viele den Krieg der Pegasi-Piraten als Gelegenheit betrachten, das Imperium seine Ressourcen vergeuden
+  zu lassen, zeigt sich eine wachsende Gruppe zunehmend frustriert über die fehlende Reaktion der Föderation.
+
+
+  „Eine derart weitverbreitete Gesetzlosigkeit in unserer Einflusssphäre zu tolerieren, lässt uns zunehmend
+  schwach erscheinen. Wenn wir nicht mit einer Machtdemonstration reagieren, ist das eine offene Einladung
+  an jeden angehenden Kriegsherrn, den Raum der Föderation zu unterwerfen“, argumentierte Kongressabgeordneter
+  McRand heute im Kongress.
+
+
+  „Uns in denselben Krieg wie das Imperium hineinziehen zu lassen, bedeutet lediglich, sich auf einen
+  Sicherheits- und diplomatischen Albtraum einzulassen. Offen gesagt traue ich diesen Piloten des Imperiums
+  kaum mehr als Archon Delaine“, erwiderte Kongressabgeordnete Faye.
+
+
+  Die Debatte im Kongress über eine aktivere Haltung im Krieg geht weiter. Nach letztem Stand standen
+  über 140 Föderationssysteme und 89 Milliarden Bürger unter der Kontrolle der Kumo Crew.
+
+
+  Kommandant Zonr
+
+
+  Times of Mars | Interstellar Press'
+entities:
+- name: McRand
+  type: person
+  role: Federation congressman advocating a show of force against lawlessness
+- name: Faye
+  type: person
+  role: Federation congresswoman warning against involvement alongside the Empire
+- name: Archon Delaine
+  type: person
+  role: Pirate leader associated with the Kumo Crew
+- name: Federation
+  type: faction
+  role: Superpower debating intervention in the Pegasi Pirate War
+- name: Empire
+  type: faction
+  role: Superpower already involved in the Pegasi Pirate War
+- name: Kumo Crew
+  type: faction
+  role: Pirate faction controlling Federation systems
 ---
 
 

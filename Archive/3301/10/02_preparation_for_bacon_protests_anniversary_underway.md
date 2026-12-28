@@ -4,12 +4,12 @@ title: Preparation for 'Bacon Protests' Anniversary Underway
 slug: preparation_for_bacon_protests_anniversary_underway
 date: '3301-10-02'
 source: GitHub
-summary: The Bacon Cats cooperative announced plans for a major celebration commemorating
-  the anniversary of the 'Bacon Protests' in the Carnoeck system. The event will feature
-  historic exhibits, free bacon, and libations for all visitors. High demand for goods
-  has already hit the system, with concerns raised about potential pirate activity.
-player_impact: Pilots can deliver goods such as beer and liquor to Carnoeck for the
-  celebrations. Bounty hunters may find work clearing pirates attracted to the event.
+summary: The Bacon Cats cooperative announced a major celebration in Carnoeck marking the anniversary
+  of the 'Bacon Protests' and the repeal of the system's prohibition laws. Historic exhibits, free bacon
+  and alcoholic drinks are planned, while soaring import demand and fears of pirates and high policing
+  costs have accompanied preparations.
+player_impact: Pilots can deliver goods such as beer and liquor to Carnoeck to meet the rising demand.
+  Bounty hunters may find work dealing with pirates attracted by the celebrations.
 persons:
 - Julissa Silver
 - Andius Solon
@@ -17,11 +17,14 @@ groups:
 - Bacon Cats
 locations:
 - Carnoeck
-- Bacon City
 topics:
 - festival
-modern_impact: Community celebration bringing pilots together for social events and
-  trade opportunities.
+- trade
+- piracy
+- player-factions
+modern_impact: The article documents an early player-organised community celebration and its effects on
+  local trade and security, illustrating how pilot groups could shape system activity and GalNet events
+  in 3301.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -30,6 +33,54 @@ related_uuids:
 - 42255e4f-788f-5ba1-b12d-b1209e5ee2ba
 - 1217e10d-e2ad-5abc-9569-d691813bc646
 - 726bcfa9-d6e9-5e5b-b168-63c6a950bb7a
+title_de: Vorbereitungen auf den Jahrestag der ‚Bacon-Proteste‘ laufen
+summary_de: Die Kooperative Bacon Cats hat eine große Feier im System Carnoeck zum Jahrestag der sogenannten
+  ‚Bacon-Proteste‘ angekündigt. Geplant sind historische Ausstellungen sowie kostenloser Speck und alkoholische
+  Getränke, während die Importnachfrage stark steigt und es Befürchtungen vor Piraten und hohen Polizeikosten
+  gibt.
+player_impact_de: Piloten können Güter wie Bier und Spirituosen nach Carnoeck liefern, um die steigende
+  Nachfrage zu decken. Kopfgeldjäger können Aufträge finden, indem sie Piraten bekämpfen, die durch die
+  Feierlichkeiten angelockt werden.
+modern_impact_de: Der Artikel dokumentiert eine frühe von Spielern organisierte Community-Feier sowie
+  deren Auswirkungen auf lokalen Handel und Sicherheit. Er veranschaulicht, wie Pilotengruppen im Jahr
+  3301 das Geschehen in Systemen und in GalNet beeinflussen konnten.
+body_de: 'Heute hat eine Sprecherin von The Bacon Cats, einer Kooperative unabhängiger Piloten, Pläne
+  für eine spektakuläre Feier zu dem bevorstehenden Jahrestag der sogenannten ‚Bacon-Proteste‘ bekannt
+  gegeben. Die Sprecherin Julissa Silver veröffentlichte folgende Erklärung:
+
+
+  „Es stimmt, wir planen etwas Besonderes. Wir laden alle ein, sich im Geist der Feierlichkeit zusammenzufinden
+  und die Aufhebung der unüberlegten und kurzlebigen Alkoholverbotsgesetze hier im System Carnoeck zu
+  gedenken. Es wird viele historische Ausstellungen und Präsentationen geben, aber vor allem gibt es kostenlosen
+  Speck und alkoholische Getränke für alle Besucher.“
+
+
+  Die Importnachfrage in Carnoeck hat in den vergangenen Wochen einen neuen Höchststand erreicht, und
+  die Nachfrage nach Gütern steigt weiter, während die Einheimischen über die Art der Feierlichkeiten
+  spekulieren. Ein Fährenpilot wurde mit den Worten zitiert: „Bier und Spirituosen verschwinden schneller
+  aus den Depots, als Piloten sie heranbringen können! Das wird eine verdammt gute Party.“
+
+
+  Mitglieder der Bacon Cats haben erklärt, dass die Feierlichkeiten positiv und respektvoll verlaufen
+  werden. Einige Nachrichtenmedien haben jedoch Bedenken geäußert, astronomische Polizeikosten vorausgesagt
+  und spekuliert, dass das Ereignis Piraten und andere unerwünschte Elemente nach Carnoeck locken könnte.
+
+
+  Commander Andius Solon'
+entities:
+- name: Bacon Cats
+  type: faction
+  role: Cooperative of independent pilots organising the anniversary celebrations
+- name: Julissa Silver
+  type: person
+  role: Spokesperson for The Bacon Cats
+- name: Carnoeck
+  type: system
+  role: System hosting the planned celebrations and experiencing high import demand
+- name: Andius Solon
+  type: person
+  role: Commander credited at the end of the article
+arc_id: null
 ---
 
 

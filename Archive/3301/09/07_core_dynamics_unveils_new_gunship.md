@@ -4,26 +4,26 @@ title: Core Dynamics Unveils New Gunship
 slug: core_dynamics_unveils_new_gunship
 date: '3301-09-07'
 source: GitHub
-summary: Core Dynamics unveiled the Federal Gunship, a combat vessel designed as a
-  superior fighter escort for the Federal Navy. With seven external hardpoints (two
-  small, four medium, one large) and advanced armor and shields, it outclasses the
-  Federal Dropship in combat but sacrifices speed and maneuverability with a top speed
-  of 170 and boost of 280. Available to Ensign-rank pilots and above for 45,814,000
-  CR.
-player_impact: Federal Navy pilots of Ensign rank or higher can purchase the Federal
-  Gunship, a heavy combat-focused vessel ideal for domination rather than speed. It
-  offers superior firepower over the Dropship at the cost of agility.
+summary: Core Dynamics unveiled the Federal Gunship, a heavily armed combat vessel intended as a superior
+  fighter escort for the Federation. It surpasses the Federal Dropship in firepower, armour and shields,
+  but has inferior speed and manoeuvrability. It costs 45,814,000 CR and requires Federal Navy Auxiliary
+  rank of Ensign or higher.
+player_impact: Pilots with Ensign rank or above in the Federal Navy Auxiliary could purchase the Federal
+  Gunship for 45,814,000 CR and use it as a heavily armed combat ship.
 groups:
 - Core Dynamics
 - Federal Navy
-locations:
-- Sol
+locations: []
 topics:
 - ship
+- core dynamics
+- federation
+- combat
 technologies:
 - Federal Gunship
 - Federal Dropship
-modern_impact: Ship review and release information for the pilot community.
+modern_impact: The release documents the origin of a long-standing Federal combat ship, whose hardpoint
+  layout and tankiness later defined its role alongside stronger manoeuvrability-focused alternatives.
 legacy_weight: 1
 significance: low
 related_uuids:
@@ -33,6 +33,61 @@ related_uuids:
 - a32a7693-c60a-50fa-87d9-09447bb36976
 - df250e77-95ad-5b74-8d41-7b759ceddd3e
 - e9eb0977-26e1-5a3d-9b2c-55d6d8b4d846
+title_de: Core Dynamics enthüllt neues Gunship
+summary_de: Core Dynamics stellte das Federal Gunship vor, ein schwer bewaffnetes Kampfschiff, das als
+  überlegener Begleiter für Jäger der Föderation dienen soll. Es übertrifft das Federal Dropship an Feuerkraft,
+  Panzerung und Schilden, verfügt jedoch über geringere Geschwindigkeit und Manövrierfähigkeit. Es kostet
+  45.814.000 CR und erfordert den Rang Ensign oder höher in der Federal Navy Auxiliary.
+player_impact_de: Piloten mit dem Rang Ensign oder höher in der Federal Navy Auxiliary konnten das Federal
+  Gunship für 45.814.000 CR erwerben und als schwer bewaffnetes Kampfschiff einsetzen.
+modern_impact_de: Die Veröffentlichung dokumentiert die Entstehung eines dauerhaft etablierten Kampfschiffs
+  der Föderation, dessen Aufhängung und hohe Robustheit seine Rolle neben wendigeren Alternativen prägten.
+body_de: 'Core Dynamics ist seit Langem mit der Föderation verbunden und hat für die Federal Navy alles
+  vom bescheidenen Eagle bis zum mächtigen Farragut Battle Cruiser gebaut. Das neueste Modell, das Federal
+  Gunship, ist ein robustes Kampfschiff, das der Föderation einen überlegenen Jägerbegleiter liefern soll.
+
+
+  Der natürliche Vergleich für das neue Gunship ist das Federal Dropship, das eine ähnliche Ausgewogenheit
+  der Eigenschaften bietet. Mit insgesamt sieben externen Aufhängungen – zwei kleinen, vier mittleren
+  und einer großen – sowie fortschrittlicher Panzerung und Schilden verfügt das Gunship jedoch über ein
+  stärkeres Kampfprofil als das Dropship und bietet außerdem hochwertigere interne Aufhängungen.
+
+
+  Diese Kampfüberlegenheit hat jedoch ihren Preis, denn das Schiff besitzt ein schlechteres Flugverhalten
+  als das Federal Dropship, mit einer Höchstgeschwindigkeit von 170 und einer Boost-Geschwindigkeit von
+  280. Allerdings ist anzunehmen, dass Geschwindigkeit und Manövrierfähigkeit bei der Entwicklung des
+  Schiffs wohl nicht zu den Hauptanliegen der Föderation gehörten. Es ist ein Schiff, das geschaffen wurde,
+  um andere Schiffe zu dominieren, und nicht, um ihnen davonzufliegen oder sie auszumanövrieren.
+
+
+  Das Federal Gunship soll voraussichtlich 45.814.000 CR kosten und steht allen Piloten zur Verfügung,
+  die in der Federal Navy Auxiliary den Rang Ensign oder höher innehaben.'
+entities:
+- name: Core Dynamics
+  type: faction
+  role: Manufacturer of the Federal Gunship
+- name: Federation
+  type: faction
+  role: Recipient superpower and intended operator
+- name: Federal Navy
+  type: faction
+  role: Military force associated with the ship
+- name: Federal Navy Auxiliary
+  type: faction
+  role: Organisation whose rank requirement governs purchase
+- name: Eagle
+  type: technology
+  role: Earlier Core Dynamics spacecraft
+- name: Farragut Battle Cruiser
+  type: technology
+  role: Earlier Core Dynamics capital ship
+- name: Federal Gunship
+  type: technology
+  role: Newly unveiled combat vessel
+- name: Federal Dropship
+  type: technology
+  role: Comparable Federal combat vessel
+arc_id: null
 ---
 
 

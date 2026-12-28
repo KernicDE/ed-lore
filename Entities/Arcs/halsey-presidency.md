@@ -15,10 +15,10 @@ description: The presidency of Jasmina Halsey, her controversial disappearance a
 summary: The presidency and mysterious disappearance of Jasmina Halsey aboard Starship One, and the conspiracy
   theories that followed.
 status: Resolved
-outcome: Jasmina Halsey survived the loss of Starship One, was recovered and revived from a coma in 3302,
-  and subsequently returned to public life as a Federal Ambassador. Now associated with inter-superpower
-  cooperation and diplomacy, and profiled in 3304 under „Peace in Her Time“, she is not regarded as a
-  candidate for restoration to the presidency.
+outcome: Jasmina Halsey survived Starship One's loss and the subsequent alien abduction crisis, recovered
+  from her coma in 3302, and returned to public life as a Federal Ambassador. Now associated with inter-superpower
+  cooperation and diplomacy and profiled in 3304 under „Peace in Her Time“, she is not regarded as a candidate
+  for restoration to the presidency.
 phases:
 - 'Phase 1: The Presidency (3301-03-16)'
 - 'Phase 2: The Disappearance (3301-05-26)'
@@ -45,11 +45,13 @@ phases:
 - Galactic News  Remarkable Response to Federal Campaign (3302-02-23)
 - Community Goal  The Search for Survivors (3302-02-18)
 - Community Goal  The Search for Starship One (3302-01-28)
+- Aliens Kidnapped the President (3301-08-14)
 article_count: 32
-outcome_de: Jasmina Halsey überlebte den Untergang der Starship One, wurde 3302 geborgen und aus dem Koma
-  geholt und kehrte später als föderale Botschafterin ins öffentliche Leben zurück. Sie gilt als Verfechterin
-  der Zusammenarbeit und Diplomatie zwischen den Großmächten, wurde 3304 unter dem Thema „Frieden zu ihrer
-  Zeit“ porträtiert und wird nicht als Kandidatin für eine Wiederherstellung im Präsidentenamt angesehen.
+outcome_de: Jasmina Halsey überlebte den Verlust der Starship One und die anschließende Krise ihrer Entführung
+  durch Außerirdische, erwachte 3302 aus dem Koma und kehrte als föderale Botschafterin ins öffentliche
+  Leben zurück. Sie gilt als Fürsprecherin intersupermachtlicher Zusammenarbeit und Diplomatie, wurde
+  3304 unter „Peace in Her Time“ porträtiert und wird nicht als Kandidatin für eine Rückkehr ins Präsidentenamt
+  betrachtet.
 
 ---
 

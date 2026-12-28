@@ -4,13 +4,10 @@ title: Shelter from the Storm
 slug: shelter_from_the_storm
 date: '3301-09-22'
 source: GitHub
-summary: Utopia joined the Munshin government's call for help with Pegasi Pirate War
-  refugees. Adjudicator Adric Claavis announced Utopia would deliver humanitarian
-  supplies and welcome refugees seeking new lives on Utopian worlds. Utopian ambassadors
-  requested passage through Kumo Crew space to reach Munshin, marking an unusual diplomatic
-  overture to the pirates.
-player_impact: Pilots can support the humanitarian effort by delivering supplies to
-  Munshin. Utopia's involvement expands the relief network for Pegasi Sector refugees.
+summary: Utopia joined the Munshin government's call for aid as the Pegasi Pirate War continued to displace
+  millions. Adjudicator Adric Claavis announced humanitarian supplies and refuge on Utopian worlds, while
+  Utopian ambassadors requested passage through Kumo Crew space to reach Munshin.
+player_impact: Pilots could support the relief effort by delivering humanitarian supplies to Munshin.
 persons:
 - Adric Claavis
 - Gan
@@ -24,14 +21,59 @@ topics:
 - piracy
 - war
 technologies: []
-arc_id: kumo-crew-rise
-modern_impact: Highlights the humanitarian crisis in the Pegasi Sector and the challenges
-  of protecting civilian populations during pirate wars.
+arc_id: null
+modern_impact: The article documents an early humanitarian response to the Pegasi Pirate War and an unusual
+  diplomatic overture from Utopia to the Kumo Crew, illustrating how civilian suffering and pirate-controlled
+  territory shaped relief operations.
 legacy_weight: 3
 significance: medium
 related_uuids:
 - 133991fb-0db1-5e9b-9033-af471d5210cc
 - 22d876c4-5b42-5085-a8a6-6ed58448ef84
+title_de: Schutz vor dem Sturm
+summary_de: Utopia schloss sich dem Hilferuf der Regierung von Munshin an, während der Pegasi-Piratenkrieg
+  weiterhin Millionen von Menschen vertrieb. Der Schiedsrichter Adric Claavis kündigte humanitäre Hilfsgüter
+  und Zuflucht auf utopischen Welten an, während utopische Botschafter eine Durchreise durch das Gebiet
+  der Kumo Crew nach Munshin erbaten.
+player_impact_de: Piloten konnten die Hilfsmaßnahmen unterstützen, indem sie humanitäre Güter nach Munshin
+  lieferten.
+modern_impact_de: Der Artikel dokumentiert eine frühe humanitäre Reaktion auf den Pegasi-Piratenkrieg
+  und einen ungewöhnlichen diplomatischen Annäherungsversuch von Utopia an die Kumo Crew. Er zeigt, wie
+  ziviles Leid und piratisch kontrollierte Gebiete die Hilfsmaßnahmen prägten.
+body_de: 'Gestern schloss sich Utopia dem Hilferuf der Regierung von Mushin an, während der Pegasi-Piratenkrieg
+  weiterhin Millionen von Bürgern vertreibt.
+
+
+  Der Leiter der utopischen Hilfsaktion, Schiedsrichter Adric Claavis, veröffentlichte die folgende Erklärung:
+
+
+  „Das Volk von Utopia kann nicht tatenlos zusehen, während andere ein solches Elend erdulden. Wir werden
+  alles in unserer Macht Stehende tun, um diese Hilfsaktion zu unterstützen und jenen Hoffnung zu bringen,
+  die in diesem bitteren Konflikt so viel verloren haben.“
+
+
+  „Utopische Botschafter haben die Kumo Crew um eine Durchreise durch ihr Gebiet gebeten, um den Zugang
+  zu Mushin zu ermöglichen. Neben der Lieferung humanitärer Hilfsgüter wird Utopia alle Flüchtlinge aufnehmen,
+  die fernab der Kämpfe ein neues Leben auf unseren Welten beginnen möchten.“
+
+
+  Commander Gan'
+entities:
+- name: Utopia
+  type: faction
+  role: Humanitarian relief provider welcoming refugees
+- name: Adric Claavis
+  type: person
+  role: Adjudicator and head of the Utopian relief effort
+- name: Kumo Crew
+  type: faction
+  role: Pirates asked to grant passage through their space
+- name: Munshin
+  type: system
+  role: Destination of the relief effort and home of the government requesting aid
+- name: Gan
+  type: person
+  role: Commander credited at the end of the article
 ---
 
 

@@ -14,11 +14,11 @@ description: A devastating infectious disease outbreak originating at Newton Doc
 summary: A deadly plague that threatened multiple systems and was ultimately cured by an unexpected source—Ceremonial
   Heike Tea.
 status: Resolved
-outcome: 'The Cerberus Plague remains contained: Ceremonial Heike Tea cured the pathogen, ended the outbreak
-  and prevented a galactic pandemic, with the heroes of Bast saluted by the Buckyball Racing Club. The
-  later humanitarian campaign for Wilkes Orbital has concluded, while retrospective reporting continues
-  to reassess the crisis’s impact. A separate technical failure in the Warkushanui system represents a
-  new development.'
+outcome: The Cerberus Plague remains contained after Ceremonial Heike Tea cured the pathogen and prevented
+  a galactic pandemic. The humanitarian campaign for Wilkes Orbital has concluded, while retrospective
+  reporting and commemoration, including remembrance of the victims, continue to reassess the crisis.
+  The heroes of Bast were saluted by the Buckyball Racing Club. A separate technical failure in the Warkushanui
+  system remains an unrelated new development.
 phases:
 - 'Phase 1: Outbreak (3301-07-14)'
 - 'Phase 2: Spread (3301-07-20)'
@@ -28,12 +28,13 @@ phases:
 - Freelance Report  Cerberus Plague Past and Present (3302-03-23)
 - Community Goal  Wilkes Orbital in Need (3302-03-17)
 - Technical Trouble in the Warkushanui System (3301-10-16)
+- Remembering the Victims of the Cerberus Plague (3301-10-06)
 article_count: 22
-outcome_de: 'Die Cerberus-Plage ist weiterhin eingedämmt: Zeremonieller Heike-Tee heilte den Krankheitserreger,
-  beendete den Ausbruch und verhinderte eine galaktische Pandemie; der Buckyball Racing Club würdigte
-  die Helden von Bast. Die spätere humanitäre Kampagne für Wilkes Orbital ist abgeschlossen, während Rückblickberichte
-  die Auswirkungen der Krise weiter bewerten. Eine technische Störung im System Warkushanui stellt eine
-  neue Entwicklung dar.'
+outcome_de: Die Cerberus-Plage bleibt eingedämmt, nachdem Zeremonieller Heike-Tee das Pathogen geheilt
+  und eine galaktische Pandemie verhindert hat. Die humanitäre Kampagne für Wilkes Orbital ist abgeschlossen,
+  während Rückblickberichte und Gedenken, darunter das Erinnern an die Opfer, die Krise weiterhin bewerten.
+  Die Helden von Bast wurden vom Buckyball Racing Club geehrt. Ein separater technischer Ausfall im Warkushanui-System
+  stellt eine davon unabhängige neue Entwicklung dar.
 
 ---
 

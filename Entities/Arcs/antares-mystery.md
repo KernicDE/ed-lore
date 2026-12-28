@@ -4,7 +4,7 @@ name: Antares Mystery
 type: arc
 start_date: '3301-05-27'
 end_date: null
-article_count: 12
+article_count: 19
 key_entities:
 - Sirius Corporation
 - Sima Kalhana
@@ -23,20 +23,27 @@ phases:
 - Sirius Corporation Confirms Discovery of Antares Wreckage (3302-01-13)
 - Sirius Corporation Begins Analysing Wreckage (3301-12-31)
 - The Search for the Antares (3301-12-22)
+- President Hudson Confirms Investigation (3301-09-29)
+- Shadow President Winters Calls for Investigation (3301-09-28)
+- Vice President’s Investigation Data Found (3301-09-15)
+- Core Dynamics Issues Statement Regarding Recent Controversy (3301-09-02)
+- Core Dynamics has Links to VP's Death (3301-09-01)
+- Agent Susan Monroe Part of VP's Protection Detail (3301-08-29)
+- Antares Incident Links to VP's Death (3301-08-28)
 summary: The disappearance of the Highliner Antares during its maiden voyage in 3251, a mystery that spawned
   conspiracy theories and multiple false claims of wreckage discovery.
 status: Unresolved
-outcome: Sirius Corporation discovered confirmed wreckage of the Highliner Antares and analysed it, responding
-  to demands for transparency. Despite these findings and the corporation’s continued denial of responsibility,
-  the disaster’s full circumstances remain unresolved. A memorial unveiled in July 3302 honours those
-  lost, and the incident prompted enhanced hyperdrive safety features. The freelance report „Game of Shadows“
-  remains associated with the continuing mystery.
+outcome: Sirius Corporation confirmed and analysed Antares wreckage but denies responsibility; the disaster
+  remains unresolved. Evidence linked the incident to Vice President Hudson’s death, implicated Core Dynamics
+  and protection agent Susan Monroe, and prompted investigations demanded by Winters and confirmed by
+  Hudson. A July 3302 memorial honours the victims, safety features were improved, and „Game of Shadows“
+  remains tied to the mystery.
 significance: medium
-outcome_de: Die Sirius Corporation entdeckte bestätigte Wrackteile der Highliner Antares und analysierte
-  sie, um auf Forderungen nach Transparenz zu reagieren. Trotz dieser Erkenntnisse und der fortgesetzten
-  Abstreitung jeglicher Verantwortung sind die genauen Umstände des Unglücks weiterhin ungeklärt. Eine
-  im Juli 3302 enthüllte Gedenkstätte ehrt die Opfer; der Vorfall führte zu verbesserten Sicherheitsvorrichtungen
-  für Hyperantriebe. Der freie Bericht „Game of Shadows“ bleibt mit dem anhaltenden Rätsel verbunden.
+outcome_de: Sirius Corporation bestätigte und analysierte Trümmer der Antares, bestritt jedoch jede Verantwortung;
+  die Katastrophe bleibt unaufgeklärt. Hinweise verbanden den Vorfall mit dem Tod des Vizepräsidenten
+  Hudson, belasteten Core Dynamics und die Schutzagentin Susan Monroe und führten zu Ermittlungen, die
+  Winters forderte und Hudson bestätigte. Ein Denkmal von Juli 3302 ehrt die Opfer, die Sicherheitstechnik
+  wurde verbessert, und „Game of Shadows“ bleibt mit dem Rätsel verknüpft.
 
 ---
 

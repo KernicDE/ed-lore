@@ -4,14 +4,14 @@ title: Fuel Rats Complete 2,000th Rescue
 slug: fuel_rats_complete_2000th_rescue
 date: '3301-10-05'
 source: GitHub
-summary: The Fuel Rats completed their 2,000th rescue, having saved 1,000 additional
-  commanders in just 38 days. Commanders KitsuneThe Fluff and Radlock were each recognized
-  for achieving 100 individual rescues, with KitsuneThe Fluff being the first to reach
-  that milestone. Financial experts estimate the service has saved the galactic economy
-  up to 1 billion credits in insurance premiums.
-player_impact: Pilots who run out of fuel anywhere in the galaxy can call the Fuel
-  Rats for emergency refueling. The service operates 24/7 and has saved thousands
-  of commanders from insurance claims.
+summary: The Fuel Rats completed their 2,000th rescue after saving another 1,000 ships in just 38 days.
+  Commanders KitsuneThe Fluff and Radlock were honoured for reaching 100 individual rescues each, with
+  KitsuneThe Fluff achieving the milestone first. Financial experts estimated that the service may have
+  saved the galactic economy up to 1 billion credits in insurance buyback premiums, excluding lost cargo,
+  exploration data and bounty vouchers.
+player_impact: Pilots who run out of fuel anywhere in the galaxy can call the Fuel Rats for emergency
+  refuelling. The service operates continuously and helps commanders avoid insurance claims and the loss
+  of ships, cargo, exploration data and bounty vouchers.
 persons:
 - Ceska Zbrojovka
 - KitsuneThe Fluff
@@ -22,8 +22,11 @@ groups:
 - Radio Sidewinder
 topics:
 - humanitarian
-modern_impact: Documents the growth and impact of the Fuel Rats, one of the most significant
-  player-organized rescue services in Elite Dangerous history.
+- player-groups
+- rescue
+- economy
+modern_impact: The article documents the rapid early growth and significant economic and humanitarian
+  impact of the Fuel Rats, one of the most prominent player-organised rescue services in Elite Dangerous.
 legacy_weight: 1
 significance: low
 locations: []
@@ -34,6 +37,59 @@ related_uuids:
 - 1f1419de-960a-5edc-a938-191c06741b7a
 - c3cd09a0-a456-5b4a-904c-ccbb9b8de2b8
 - d90b7c02-020e-520f-815c-2bd3a0fc3e4d
+title_de: Fuel Rats vollenden ihre 2.000ste Rettung
+summary_de: Die Fuel Rats vollendeten ihre 2.000ste Rettung, nachdem sie in nur 38 Tagen weitere 1.000
+  Schiffe gerettet hatten. Die Commanders KitsuneThe Fluff und Radlock wurden für jeweils 100 individuelle
+  Rettungen geehrt, wobei KitsuneThe Fluff diesen Meilenstein zuerst erreichte. Finanzexperten schätzen,
+  dass der Dienst der galaktischen Wirtschaft bis zu 1 Milliarde Credits an Prämien für Versicherungsrückkäufe
+  erspart haben könnte, ohne den Wert verlorener Fracht, Explorationsdaten und Kopfgeldbescheinigungen.
+player_impact_de: Piloten, die irgendwo in der Galaxie ohne Treibstoff auskommen, können die Fuel Rats
+  für eine Notbetankung rufen. Der Dienst ist rund um die Uhr verfügbar und hilft Commanders, Versicherungsfälle
+  sowie den Verlust von Schiffen, Fracht, Explorationsdaten und Kopfgeldbescheinigungen zu vermeiden.
+modern_impact_de: Der Artikel dokumentiert das rasche frühe Wachstum und die erhebliche wirtschaftliche
+  und humanitäre Bedeutung der Fuel Rats, einer der bekanntesten von Spielern organisierten Rettungsdienste
+  in Elite Dangerous.
+body_de: 'In den 38 Tagen seit dem letzten Auftritt der Fuel Rats in den Schlagzeilen haben die Gruppenmitglieder
+  weitere 1.000 Schiffe gerettet. Damit steigt die Zahl der Commanders, die vor der frustrierenden Erfahrung
+  eines Versicherungsfalls bewahrt wurden, auf 2.000.
+
+
+  Finanzexperten haben spekuliert, dass dieser Dienst der galaktischen Wirtschaft möglicherweise bis zu
+  1 Milliarde Credits an Prämien für Versicherungsrückkäufe erspart haben könnte, wobei der Wert verlorener
+  Fracht, Explorationsdaten und Kopfgeldbescheinigungen noch gar nicht eingerechnet ist.
+
+
+  In einer Erklärung sprachen die Fuel Rats den Commanders KitsuneThe Fluff und Radlock ihre besonderen
+  Glückwünsche für jeweils 100 individuell durchgeführte Rettungen aus, wobei Commander KitsuneThe Fluff
+  diese Auszeichnung als Erster erreichte. Commander Radlok wurde außerdem gesondert für seine Leistung
+  gelobt, innerhalb von nur 45 Tagen 100 Rettungen abgeschlossen zu haben.
+
+
+  Im Namen der gesamten Galaxis danken wir Ihnen für Ihre Dienste, Commanders. Ihr Einsatz für die Rettung
+  Ihrer befreundeten Raumfahrer aus dem Unglück verdient unseren Beifall.
+
+
+  Commander Ceska Zbrojovka
+
+
+  Radio Sidewinder News'
+entities:
+- name: Fuel Rats
+  type: faction
+  role: Player-organised rescue service providing emergency refuelling
+- name: KitsuneThe Fluff
+  type: person
+  role: Fuel Rats rescuer first to complete 100 individual rescues
+- name: Radlock
+  type: person
+  role: Fuel Rats rescuer who completed 100 rescues in 45 days
+- name: Ceska Zbrojovka
+  type: person
+  role: Commander credited with the report
+- name: Radio Sidewinder News
+  type: faction
+  role: News outlet publishing the report
+arc_id: null
 ---
 
 

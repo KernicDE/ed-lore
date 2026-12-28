@@ -4,33 +4,27 @@ title: Shadow President Winters Calls for Investigation
 slug: shadow_president_winters_calls_for_investigation
 date: '3301-09-28'
 source: GitHub
-summary: Shadow President Felicia Winters called for an open and thorough investigation
-  into the Federal Times allegations about Vice President Nigel Smeaton's murder.
-  Speaking before Congress, Winters stated there was too much evidence to ignore and
-  called on President Hudson to immediately instigate an impartial investigation.
-  Her speech received support from both sides of the political divide, though the
-  President's office had not yet responded.
-player_impact: The Federal political crisis deepens as Winters demands an open investigation
-  into Smeaton's murder and the Antares conspiracy. Pilots should monitor Federal
-  developments for potential shifts in policy and power.
+summary: Shadow President Felicia Winters called before Congress for an open, impartial and thorough investigation
+  into the Federal Times allegations surrounding Vice President Nigel Smeaton's murder. Her appeal to
+  President Hudson received bipartisan support, but the President's office had not yet responded.
+player_impact: Not specifically mentioned
 persons:
 - Felicia Winters
 - Nigel Smeaton
 groups:
 - Federal Congress
 - Federal Times
-locations:
-- Sol
-- Mars
+locations: []
 topics:
 - investigation
 - conspiracy
 - murder
+- federal-politics
 technologies: []
-arc_id: federal-politics
+arc_id: antares-mystery
 arc_chapter: Winters demands truth
-modern_impact: Deepens the Federal political crisis around the Antares conspiracy
-  and Vice President Smeaton's murder.
+modern_impact: The statement deepens the Federal political crisis surrounding the Antares conspiracy and
+  Smeaton's murder, marking early pressure for an official investigation.
 legacy_weight: 4
 significance: high
 related_uuids:
@@ -38,6 +32,38 @@ related_uuids:
 - f5911935-7f3f-5c4b-aea7-90de0e7334f5
 - 0b443e30-902a-5de6-a5f6-ee994e6a69b7
 - 00be4816-785d-537c-9e05-ba4677220927
+title_de: Schattenpräsidentin Winters fordert Untersuchung
+summary_de: Schattenpräsidentin Felicia Winters forderte vor dem Kongress eine offene, unparteiische und
+  gründliche Untersuchung der Anschuldigungen der Federal Times zum Mord an Vizepräsident Nigel Smeaton.
+  Ihr Appell an Präsident Hudson fand parteiübergreifende Zustimmung, doch das Präsidentenamt hatte noch
+  nicht reagiert.
+player_impact_de: Nicht konkret erwähnt
+modern_impact_de: Die Stellungnahme verschärft die föderative politische Krise um die Antares-Verschwörung
+  und Smeatons Mord und markiert frühen Druck für eine offizielle Untersuchung.
+body_de: "In einer Rede vor dem Kongress forderte Schattenpräsidentin Felicia Winters eine offene und\
+  \ gründliche Untersuchung der Anschuldigungen, die in jüngsten Artikeln der Federal Times erhoben wurden:\
+  \ \n\n „Es gibt hier zu viele Beweise, um sie zu ignorieren. Ich habe Vizepräsident Nigel Smeaton persönlich\
+  \ gekannt, und er war ein guter Freund – der Gedanke, dass er ermordet wurde, weil er den Tod eines\
+  \ Familienmitglieds untersucht hat, ist widerwärtig. Unsere Gesellschaft basiert auf Wahrheit und Freiheit,\
+  \ und ich fordere Präsident Hudson auf, unverzüglich eine unparteiische und offene Untersuchung dieser\
+  \ Anschuldigungen einzuleiten.“ \n\nIhre Rede stieß bei beiden Seiten des politischen Spektrums auf\
+  \ Zustimmung. Vom Präsidentenamt gibt es bislang keine Reaktion."
+entities:
+- name: Felicia Winters
+  type: person
+  role: Shadow President calling for an investigation
+- name: Nigel Smeaton
+  type: person
+  role: Murdered Vice President at the centre of the allegations
+- name: President Hudson
+  type: person
+  role: Federal President urged to initiate an investigation
+- name: Federal Times
+  type: faction
+  role: Publication whose allegations prompted Winters' speech
+- name: Congress
+  type: faction
+  role: Body before which Winters delivered her speech
 ---
 
 
