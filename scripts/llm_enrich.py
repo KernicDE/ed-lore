@@ -480,6 +480,10 @@ def apply_fields(path, fields):
     else:
         arc_id = None
     new["arc_id"] = arc_id
+    if not isinstance(new.get("body_de"), str) or not new.get("body_de", "").strip():
+        source_body = full[full.index("\n---", 3) + 4:].strip()
+        if not source_body and _text(new.get("summary_de")):
+            new["body_de"] = _text(new["summary_de"])
     fm.update(new)
 
     for key in (*REQUIRED_DE, "summary", "player_impact", "modern_impact"):
