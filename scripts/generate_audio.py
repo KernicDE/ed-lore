@@ -16,7 +16,6 @@ import time
 from pathlib import Path
 
 import yaml
-import ptts
 
 BASE_DIR = Path(__file__).parent.parent
 ARCHIVE_DIR = BASE_DIR / "Archive"
@@ -232,6 +231,8 @@ def build_queue(articles, manifest, audio_dir, cfg, voice, batch_size=0):
 
 
 def main():
+    import ptts
+
     parser = argparse.ArgumentParser(description="Generate TTS audio for GalNet articles")
     parser.add_argument("--lang", choices=["en", "de"], default="en",
                         help="Language to generate (de = articles with body_de only)")
