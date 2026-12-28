@@ -5,8 +5,11 @@ type: faction
 first_seen_date: '3301-02-19'
 last_seen_date: '3301-02-19'
 mention_count: 4
-bio: Ross 310 Natural Services is a faction operating in the Ross 310 system. It has been
-  involved in local system politics and resource management activities.
+bio: Ross 310 Natural Services is a faction operating in the Ross 310 system. It has been involved in
+  local system politics and resource management activities.
+bio_de: Ross 310 Natural Services ist eine Fraktion, die im System Ross 310 tätig ist. Sie war in die
+  lokale Politik des Systems sowie in Aktivitäten zur Ressourcenverwaltung involviert.
+
 ---
 
 

@@ -11,9 +11,12 @@ related_entities:
 - chelbin-service-station
 - federal-times
 - pleiades-sector-ir-w-d1-55
-bio: 'Wolf 397 Independents is a organization in the Elite Dangerous universe, active
-  from 3303-09-22 to 3303-09-29. Frequently linked with Chelbin Service Station, Aegis,
-  Wolf 397. '
+bio: 'Wolf 397 Independents is a organization in the Elite Dangerous universe, active from 3303-09-22
+  to 3303-09-29. Frequently linked with Chelbin Service Station, Aegis, Wolf 397. '
+bio_de: Wolf 397 Independents ist eine Organisation im Universum von Elite Dangerous, die vom 22.09.3303
+  bis zum 29.09.3303 aktiv war. Sie wird häufig mit Chelbin Service Station, Aegis und Wolf 397 in Verbindung
+  gebracht.
+
 ---
 
 

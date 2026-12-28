@@ -9,9 +9,12 @@ related_entities:
 - drug-empire-of-xelabara
 - xelabara
 - navigator-market
-bio: 'Xelabara Republic Party is a organization in the Elite Dangerous universe, active
-  from 3301-11-19 to 3301-11-19. Frequently linked with Xelabara, Drug Empire of Xelabara,
-  Navigator Market. '
+bio: 'Xelabara Republic Party is a organization in the Elite Dangerous universe, active from 3301-11-19
+  to 3301-11-19. Frequently linked with Xelabara, Drug Empire of Xelabara, Navigator Market. '
+bio_de: Xelabara Republic Party ist eine Organisation im Universum von Elite Dangerous, die vom 3301-11-19
+  bis zum 3301-11-19 aktiv war. Häufig in Verbindung gebracht mit Xelabara, Drug Empire of Xelabara und
+  Navigator Market.
+
 ---
 
 

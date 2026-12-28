@@ -5,8 +5,11 @@ type: faction
 first_seen_date: '3301-02-19'
 last_seen_date: '3301-02-19'
 mention_count: 4
-bio: Quivira Electronics PLC is a corporate faction operating in the Quivira system. It
-  has been involved in electronics manufacturing and trade within the region.
+bio: Quivira Electronics PLC is a corporate faction operating in the Quivira system. It has been involved
+  in electronics manufacturing and trade within the region.
+bio_de: Quivira Electronics PLC ist eine Unternehmensfraktion, die im System Quivira tätig ist. Sie war
+  an der Elektronikfertigung und am Elektronikhandel innerhalb der Region beteiligt.
+
 ---
 
 

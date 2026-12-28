@@ -11,9 +11,12 @@ related_entities:
 - patrons-principles
 - chapter-of-isinor
 - alioth-independents
-bio: 'Sublime Order of Van Maanen''s Star is a religious in the Elite Dangerous universe,
-  active from 3301-03-27 to 3301-03-27. Frequently linked with Patron''s Principles,
-  Alioth, Universal Cartographics. '
+bio: 'Sublime Order of Van Maanen''s Star is a religious in the Elite Dangerous universe, active from
+  3301-03-27 to 3301-03-27. Frequently linked with Patron''s Principles, Alioth, Universal Cartographics. '
+bio_de: Sublime Order of Van Maanen's Star ist eine religiöse Gruppierung im Universum von Elite Dangerous,
+  die vom 27.03.3301 bis zum 27.03.3301 aktiv war. Sie wird häufig in Verbindung mit Patron's Principles,
+  Alioth und Universal Cartographics gebracht.
+
 ---
 
 

@@ -11,11 +11,15 @@ related_entities:
 - universal-cartographics
 - kaushpoos
 - neville-horizons
-bio: Pacap Limited is a organization in the Elite Dangerous universe, active from
-  3301-10-22 to 3301-10-22. Frequently linked with Pleiades Nebula, Kaushpoos, Explorers'
-  Association. The Explorer's Association, supported by Brewer Corporation, Pacap
-  Limited, and Universal Cartographics, announced the beginning of starport construction
-  in the Pleiades Nebula.
+bio: Pacap Limited is a organization in the Elite Dangerous universe, active from 3301-10-22 to 3301-10-22.
+  Frequently linked with Pleiades Nebula, Kaushpoos, Explorers' Association. The Explorer's Association,
+  supported by Brewer Corporation, Pacap Limited, and Universal Cartographics, announced the beginning
+  of starport construction in the Pleiades Nebula.
+bio_de: Pacap Limited ist eine Organisation im Elite-Dangerous-Universum, die vom 22.10.3301 bis zum 22.10.3301
+  aktiv war. Sie wird häufig mit dem Plejadennebel, Kaushpoos und der Explorers’ Association in Verbindung
+  gebracht. Die Explorer’s Association, unterstützt von der Brewer Corporation, Pacap Limited und Universal
+  Cartographics, kündigte den Beginn des Baus eines Sternenhafens im Plejadennebel an.
+
 ---
 
 

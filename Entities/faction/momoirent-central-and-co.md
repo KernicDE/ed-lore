@@ -9,9 +9,11 @@ related_entities:
 - aegis
 - momoirent
 - jahn-dock
-bio: 'Momoirent Central and Co is a organization in the Elite Dangerous universe,
-  active from 3304-02-16 to 3304-02-16. Frequently linked with Momoirent, Jahn Dock,
-  Aegis. '
+bio: 'Momoirent Central and Co is a organization in the Elite Dangerous universe, active from 3304-02-16
+  to 3304-02-16. Frequently linked with Momoirent, Jahn Dock, Aegis. '
+bio_de: Momoirent Central and Co ist eine Organisation im Universum von Elite Dangerous, die vom 16.02.3304
+  bis zum 16.02.3304 aktiv war. Sie wird häufig mit Momoirent, Jahn Dock und Aegis in Verbindung gebracht.
+
 ---
 
 

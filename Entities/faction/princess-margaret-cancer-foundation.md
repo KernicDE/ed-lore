@@ -9,9 +9,12 @@ related_entities:
 - imperial-inquisition
 - brestla
 - roed-oodergaard-port
-bio: 'Princess Margaret Cancer Foundation is a organization in the Elite Dangerous
-  universe, active from 3301-11-06 to 3301-11-06. Frequently linked with Brestla,
-  Imperial Inquisition, Roed Oodergaard Port. '
+bio: 'Princess Margaret Cancer Foundation is a organization in the Elite Dangerous universe, active from
+  3301-11-06 to 3301-11-06. Frequently linked with Brestla, Imperial Inquisition, Roed Oodergaard Port. '
+bio_de: Princess Margaret Cancer Foundation ist eine Organisation im Universum von Elite Dangerous, die
+  vom 06.11.3301 bis zum 06.11.3301 aktiv war. Häufig in Verbindung gebracht mit Brestla, Imperial Inquisition
+  und Roed Oodergaard Port.
+
 ---
 
 

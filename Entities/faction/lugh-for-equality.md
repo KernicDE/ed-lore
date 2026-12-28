@@ -11,12 +11,19 @@ related_entities:
 - federal-navy
 - hartsfield-market
 - federal-congress
-bio: 'Lugh for Equality is a organization active in Elite Dangerous lore from 3301-03-02
-  to 3301-03-26. Frequently associated with Lugh, Crimson State Group, Federal Navy.
-  Key activities include: The Crimson State Group and Sons of Conn captured Hartsfield
-  Market from the Lugh for Equality Party in a devastating blow for the Federation.;
-  The Federal Navy''s strike on refugees and subsequent capture of Hartsfield Market
-  caused mass confusion and defection among Federal pilots, with me...'
+bio: 'Lugh for Equality is a organization active in Elite Dangerous lore from 3301-03-02 to 3301-03-26.
+  Frequently associated with Lugh, Crimson State Group, Federal Navy. Key activities include: The Crimson
+  State Group and Sons of Conn captured Hartsfield Market from the Lugh for Equality Party in a devastating
+  blow for the Federation.; The Federal Navy''s strike on refugees and subsequent capture of Hartsfield
+  Market caused mass confusion and defection among Federal pilots, with me...'
+bio_de: 'Lugh for Equality ist eine Organisation, die im Hintergrund von Elite Dangerous vom 2. März 3301
+  bis zum 26. März 3301 aktiv war. Sie wird häufig mit Lugh, der Crimson State Group und der Föderalen
+  Flotte in Verbindung gebracht. Zu den wichtigsten Ereignissen gehören: Die Crimson State Group und die
+  Sons of Conn eroberten den Hartsfield Market von der Partei Lugh for Equality – ein verheerender Schlag
+  für die Föderation. Der Angriff der Föderalen Flotte auf Flüchtlinge und die anschließende Eroberung
+  des Hartsfield Market führten zu massiver Verwirrung und Desertionen unter den Piloten der Föderation,
+  mit me…'
+
 ---
 
 

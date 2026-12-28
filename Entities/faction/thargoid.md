@@ -10,8 +10,11 @@ related_entities:
 - federal-navy
 - sol
 - hip-18085
-bio: 'Thargoid is a organization in the Elite Dangerous universe, active from 3311-06-18
-  to 3311-06-18. Frequently linked with HIP 18085, Federal Navy, Sol. '
+bio: 'Thargoid is a organization in the Elite Dangerous universe, active from 3311-06-18 to 3311-06-18.
+  Frequently linked with HIP 18085, Federal Navy, Sol. '
+bio_de: Thargoid ist eine Organisation im Universum von Elite Dangerous, die vom 18.06.3311 bis zum 18.06.3311
+  aktiv war. Sie wird häufig mit HIP 18085, Federal Navy und Sol in Verbindung gebracht.
+
 ---
 
 

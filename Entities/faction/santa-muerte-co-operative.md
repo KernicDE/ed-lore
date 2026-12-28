@@ -10,9 +10,12 @@ related_entities:
 - njambalba
 - clauss-port
 - santa-muerte
-bio: 'Santa Muerte Co-operative is a organization in the Elite Dangerous universe,
-  active from 3302-12-22 to 3302-12-22. Frequently linked with Clauss Port, Frost
-  Dock, Njambalba. '
+bio: 'Santa Muerte Co-operative is a organization in the Elite Dangerous universe, active from 3302-12-22
+  to 3302-12-22. Frequently linked with Clauss Port, Frost Dock, Njambalba. '
+bio_de: Santa Muerte Co-operative ist eine Organisation im Elite-Dangerous-Universum, die vom 3302-12-22
+  bis zum 3302-12-22 aktiv war. Sie wird häufig mit Clauss Port, Frost Dock und Njambalba in Verbindung
+  gebracht.
+
 ---
 
 

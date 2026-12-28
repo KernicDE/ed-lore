@@ -11,10 +11,13 @@ related_entities:
 - nijotec-syndicate
 - nijotec
 - sol
-bio: Lycan Moon Mining Corporation is a corporate in the Elite Dangerous universe,
-  active from 3301-02-20 to 3301-02-20. Frequently linked with Federal Navy, Sol,
-  Nijotec. The Lycan Moon Mining Corporation's abandonment of the region allowed the
-  Syndicate to flourish.
+bio: Lycan Moon Mining Corporation is a corporate in the Elite Dangerous universe, active from 3301-02-20
+  to 3301-02-20. Frequently linked with Federal Navy, Sol, Nijotec. The Lycan Moon Mining Corporation's
+  abandonment of the region allowed the Syndicate to flourish.
+bio_de: Lycan Moon Mining Corporation ist ein Unternehmen im Elite-Dangerous-Universum, das vom 3301-02-20
+  bis zum 3301-02-20 aktiv war. Häufig in Verbindung gebracht mit Federal Navy, Sol und Nijotec. Die Aufgabe
+  der Region durch die Lycan Moon Mining Corporation ermöglichte dem Syndikat, zu gedeihen.
+
 ---
 
 

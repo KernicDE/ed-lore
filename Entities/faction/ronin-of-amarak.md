@@ -11,10 +11,14 @@ related_entities:
 - triadius
 - contrail
 - balkan-intergalactic-guerrillas
-bio: Ronin of Amarak is a organization in the Elite Dangerous universe, active from
-  3302-03-16 to 3302-03-16. Frequently linked with Adle's Armada, Alrai, Blood Brothers.
-  Competitors included Blood Brothers from Alrai, Ronin of Amarak, Triadius, Contrail,
-  and the Balkan Intergalactic Guerrillas.
+bio: Ronin of Amarak is a organization in the Elite Dangerous universe, active from 3302-03-16 to 3302-03-16.
+  Frequently linked with Adle's Armada, Alrai, Blood Brothers. Competitors included Blood Brothers from
+  Alrai, Ronin of Amarak, Triadius, Contrail, and the Balkan Intergalactic Guerrillas.
+bio_de: Ronin of Amarak ist eine Organisation im Universum von Elite Dangerous, die vom 16.03.3302 bis
+  zum 16.03.3302 aktiv war. Häufig wird sie in Verbindung mit Adle's Armada, Alrai und Blood Brothers
+  gebracht. Zu ihren Konkurrenten gehörten Blood Brothers aus Alrai, Ronin of Amarak, Triadius, Contrail
+  und die Balkan Intergalactic Guerrillas.
+
 ---
 
 

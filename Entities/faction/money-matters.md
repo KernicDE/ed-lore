@@ -11,8 +11,11 @@ related_entities:
 - ceos
 - hip-8396
 - robigo
-bio: 'Money Matters is a organization in the Elite Dangerous universe, active from
-  3301-10-15 to 3301-11-16. Frequently linked with Almagest, Ceos, Robigo. '
+bio: 'Money Matters is a organization in the Elite Dangerous universe, active from 3301-10-15 to 3301-11-16.
+  Frequently linked with Almagest, Ceos, Robigo. '
+bio_de: Money Matters ist eine Organisation im Universum von Elite Dangerous, die vom 15.10.3301 bis zum
+  16.11.3301 aktiv war. Häufig in Verbindung mit Almagest, Ceos und Robigo.
+
 ---
 
 

@@ -11,10 +11,14 @@ related_entities:
 - facece
 - nehet
 - mictlan
-bio: Nehet Silver Ring is a organization in the Elite Dangerous universe, active from
-  3301-04-16 to 3301-04-16. Frequently linked with Almad, Mictlan Cartel, Facece.
-  Arissa Lavigny-Duval directed attacks on the Nehet Silver Ring under Patrons of
-  Law guidance, bringing crime to manageable levels.
+bio: Nehet Silver Ring is a organization in the Elite Dangerous universe, active from 3301-04-16 to 3301-04-16.
+  Frequently linked with Almad, Mictlan Cartel, Facece. Arissa Lavigny-Duval directed attacks on the Nehet
+  Silver Ring under Patrons of Law guidance, bringing crime to manageable levels.
+bio_de: Nehet Silver Ring ist eine Organisation im Universum von Elite Dangerous, die vom 3301-04-16 bis
+  zum 3301-04-16 aktiv war. Sie wird häufig in Verbindung mit Almad, Mictlan Cartel und Facece gebracht.
+  Arissa Lavigny-Duval leitete unter der Anleitung von Patrons of Law Angriffe auf die Nehet Silver Ring,
+  wodurch die Kriminalität auf ein beherrschbares Maß gesenkt wurde.
+
 ---
 
 

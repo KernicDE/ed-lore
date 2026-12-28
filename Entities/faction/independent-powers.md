@@ -10,10 +10,15 @@ related_entities:
 - federation
 - alliance
 - hip-87621
-bio: Independent Powers is a organization in the Elite Dangerous universe, active
-  from 3311-11-27 to 3311-11-27. Frequently linked with HIP 87621, Alliance, Empire.
-  All major Powers deploy fleets to the HIP 87621 enclave after Radicoida unica's
-  discovery, triggering the largest mobilisation since the Second Thargoid War.
+bio: Independent Powers is a organization in the Elite Dangerous universe, active from 3311-11-27 to 3311-11-27.
+  Frequently linked with HIP 87621, Alliance, Empire. All major Powers deploy fleets to the HIP 87621
+  enclave after Radicoida unica's discovery, triggering the largest mobilisation since the Second Thargoid
+  War.
+bio_de: Independent Powers ist eine Organisation im Elite-Dangerous-Universum, die vom 27.11.3311 bis
+  zum 27.11.3311 aktiv war. Sie wird häufig mit HIP 87621, der Allianz und dem Imperium in Verbindung
+  gebracht. Nach der Entdeckung von Radicoida unica entsenden alle wichtigen Supermächte Flotten in die
+  Enklave HIP 87621, was die größte Mobilisierung seit dem Zweiten Thargoidenkrieg auslöst.
+
 ---
 
 

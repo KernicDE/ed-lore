@@ -11,12 +11,18 @@ related_entities:
 - quivira
 - godel-dock
 - brendan-gateway
-bio: Nationalists of Quivira is a organization in the Elite Dangerous universe, active
-  from 3301-05-05 to 3301-05-05. Frequently linked with Brendan Gateway, Stapledon
-  Dock, Quivira. Thousands of Imperial pilots descended on Quivira to enforce Senator
-  Patreus's debt claim. After Imperial ground troops seized Godel Dock, the People's
-  Quivira for Equality Party retreated to Brendan Gateway before launching a counterattack
-  with independent and Federal pilots.
+bio: Nationalists of Quivira is a organization in the Elite Dangerous universe, active from 3301-05-05
+  to 3301-05-05. Frequently linked with Brendan Gateway, Stapledon Dock, Quivira. Thousands of Imperial
+  pilots descended on Quivira to enforce Senator Patreus's debt claim. After Imperial ground troops seized
+  Godel Dock, the People's Quivira for Equality Party retreated to Brendan Gateway before launching a
+  counterattack with independent and Federal pilots.
+bio_de: Nationalists of Quivira ist eine Organisation im Universum von Elite Dangerous, die vom 05.05.3301
+  bis zum 05.05.3301 aktiv war. Häufig in Verbindung mit Brendan Gateway, Stapledon Dock und Quivira gebracht.
+  Tausende imperiale Piloten stürzten sich auf Quivira, um die Forderung des Senators Patreus nach Begleichung
+  einer Schuld durchzusetzen. Nachdem imperiale Bodentruppen Godel Dock besetzt hatten, zog sich die People's
+  Quivira for Equality Party nach Brendan Gateway zurück, bevor sie mit Unterstützung unabhängiger und
+  föderaler Piloten einen Gegenangriff startete.
+
 ---
 
 

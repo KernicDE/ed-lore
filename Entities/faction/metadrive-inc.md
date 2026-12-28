@@ -11,12 +11,17 @@ related_entities:
 - bigsix
 - alioth
 - galactic-finance-times
-bio: 'MetaDrive Inc. is a organization active in Elite Dangerous lore from 3302-08-12
-  to 3303-02-17. Frequently associated with Chi Orionis, Sirius Corporation, BigSix.
-  Key activities include: The Galactic Finance Times reported evidence of a significant
-  economic downturn among major corporations including Sirius, Gutamaya, and Core
-  Dynam...; Independent auditor BigSix reported financial anomalies leading to MetaDrive
+bio: 'MetaDrive Inc. is a organization active in Elite Dangerous lore from 3302-08-12 to 3303-02-17. Frequently
+  associated with Chi Orionis, Sirius Corporation, BigSix. Key activities include: The Galactic Finance
+  Times reported evidence of a significant economic downturn among major corporations including Sirius,
+  Gutamaya, and Core Dynam...; Independent auditor BigSix reported financial anomalies leading to MetaDrive
   Inc.'
+bio_de: 'MetaDrive Inc. ist eine Organisation, die in der Lore von Elite Dangerous vom 12.08.3302 bis
+  zum 17.02.3303 aktiv ist. Häufig assoziiert mit Chi Orionis, Sirius Corporation und BigSix. Zu den wichtigsten
+  Aktivitäten gehören: Die Galactic Finance Times berichtete über Belege für einen erheblichen wirtschaftlichen
+  Abschwung bei großen Unternehmen, darunter Sirius, Gutamaya und Core Dynam...; Der unabhängige Prüfer
+  BigSix meldete finanzielle Anomalien, die zu MetaDrive Inc. führten.'
+
 ---
 
 

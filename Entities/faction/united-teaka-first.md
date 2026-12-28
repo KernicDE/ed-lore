@@ -8,10 +8,14 @@ mention_count: 1
 related_entities:
 - federation
 - empire
-bio: United Teaka First is a organization in the Elite Dangerous universe, active
-  from 3302-07-08 to 3302-07-08. Frequently linked with Federation, Empire. Retired
-  General Alexander Lee of United Teaka First argued on Affairs of State that the
-  Federation's presence at barnacle sites is strategic resource denial.
+bio: United Teaka First is a organization in the Elite Dangerous universe, active from 3302-07-08 to 3302-07-08.
+  Frequently linked with Federation, Empire. Retired General Alexander Lee of United Teaka First argued
+  on Affairs of State that the Federation's presence at barnacle sites is strategic resource denial.
+bio_de: United Teaka First ist eine Organisation im Universum von Elite Dangerous, die vom 08.07.3302
+  bis zum 08.07.3302 aktiv war. Sie wird häufig mit Föderation und Imperium in Verbindung gebracht. Der
+  pensionierte General Alexander Lee von United Teaka First argumentierte auf Affairs of State, dass die
+  Präsenz der Föderation an Barnacle-Fundstellen der strategischen Ressourcenverweigerung dient.
+
 ---
 
 

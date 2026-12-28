@@ -11,11 +11,16 @@ related_entities:
 - achenar
 - sirius-corporation
 - imperial-herald
-bio: 'Marlinist is a organization active in Elite Dangerous lore from 3307-01-01 to
-  3309-03-06. Frequently associated with NMLA, Alliance. Key activities include: Edmund
-  Mahon has launched a political campaign to be elected As the Alliance’s leader for
-  a second term.; Leaders from The Alliance, Empire and Federation have agreed a series
-  of minor treaties at the diplomatic gathering in The Sirius system.'
+bio: 'Marlinist is a organization active in Elite Dangerous lore from 3307-01-01 to 3309-03-06. Frequently
+  associated with NMLA, Alliance. Key activities include: Edmund Mahon has launched a political campaign
+  to be elected As the Alliance’s leader for a second term.; Leaders from The Alliance, Empire and Federation
+  have agreed a series of minor treaties at the diplomatic gathering in The Sirius system.'
+bio_de: 'Marlinist ist eine Organisation, die in der Lore von Elite Dangerous vom 01.01.3307 bis zum 06.03.3309
+  aktiv war. Sie wird häufig mit NMLA und der Allianz in Verbindung gebracht. Zu den wichtigsten Aktivitäten
+  gehören: Edmund Mahon hat eine politische Kampagne gestartet, um für eine zweite Amtszeit als Anführer
+  der Allianz gewählt zu werden. Die Anführer von Allianz, Imperium und Föderation haben auf dem diplomatischen
+  Treffen im Sirius-System eine Reihe kleinerer Abkommen geschlossen.'
+
 ---
 
 

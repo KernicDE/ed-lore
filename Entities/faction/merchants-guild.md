@@ -10,8 +10,11 @@ related_entities:
 - prism
 - sol
 - titan
-bio: 'Merchants Guild is a organization in the Elite Dangerous universe, active from
-  3301-03-17 to 3301-03-17. Frequently linked with Titan, Prism, Sol. '
+bio: 'Merchants Guild is a organization in the Elite Dangerous universe, active from 3301-03-17 to 3301-03-17.
+  Frequently linked with Titan, Prism, Sol. '
+bio_de: Merchants Guild ist eine Organisation im Universum von Elite Dangerous, die vom 17.03.3301 bis
+  zum 17.03.3301 aktiv war. Häufig wird sie mit Titan, Prism und Sol in Verbindung gebracht.
+
 ---
 
 

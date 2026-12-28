@@ -11,9 +11,12 @@ related_entities:
 - california-nebula
 - lp-128-32
 - bulychev-hub
-bio: 'LP 128-32 Corporation is a corporate in the Elite Dangerous universe, active
-  from 3304-02-02 to 3304-02-02. Frequently linked with LP 128-32, Synuefai EB-R c7-5,
-  Alliance. '
+bio: 'LP 128-32 Corporation is a corporate in the Elite Dangerous universe, active from 3304-02-02 to
+  3304-02-02. Frequently linked with LP 128-32, Synuefai EB-R c7-5, Alliance. '
+bio_de: LP 128-32 Corporation ist eine Unternehmensfraktion im Universum von Elite Dangerous, die vom
+  3304-02-02 bis zum 3304-02-02 aktiv war. Häufig in Verbindung gebracht mit LP 128-32, Synuefai EB-R
+  c7-5 und der Allianz.
+
 ---
 
 

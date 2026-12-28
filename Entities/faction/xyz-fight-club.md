@@ -11,11 +11,16 @@ related_entities:
 - lomas-racing-news
 - darboux-orbital
 - slough-orbital
-bio: XYZ Fight Club is a organization in the Elite Dangerous universe, active from
-  3301-08-26 to 3301-10-26. Frequently linked with Athena, Sol. The XYZ Fight Club
-  gladiatorial tournament took place in the Athena system. The XYZ Fight Club held
-  its 'Cobra Crunch' event at Powell Terminal in the Athena system, featuring an all-on-all
-  Cobra Mk III battle.
+bio: XYZ Fight Club is a organization in the Elite Dangerous universe, active from 3301-08-26 to 3301-10-26.
+  Frequently linked with Athena, Sol. The XYZ Fight Club gladiatorial tournament took place in the Athena
+  system. The XYZ Fight Club held its 'Cobra Crunch' event at Powell Terminal in the Athena system, featuring
+  an all-on-all Cobra Mk III battle.
+bio_de: XYZ Fight Club ist eine Organisation im Universum von Elite Dangerous, die vom 26.08.3301 bis
+  zum 26.10.3301 aktiv war. Sie wird häufig mit Athena, Sol in Verbindung gebracht. Das Gladiatoren-Turnier
+  des XYZ Fight Club fand im Sternensystem Athena statt. Der XYZ Fight Club veranstaltete seine Veranstaltung
+  „Cobra Crunch“ am Powell Terminal im Sternensystem Athena, bei der es zu einem Cobra-Mk.-III-Kampf „Jeder
+  gegen Jeden“ kam.
+
 ---
 
 

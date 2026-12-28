@@ -11,9 +11,11 @@ related_entities:
 - imperial-navy
 - vaka-citizens-of-tradition
 - kumo-crew
-bio: 'Independents of Daramo is a organization in the Elite Dangerous universe, active
-  from 3302-06-23 to 3302-06-27. Frequently linked with Daramo, Federal Navy, Kumo
-  Crew. '
+bio: 'Independents of Daramo is a organization in the Elite Dangerous universe, active from 3302-06-23
+  to 3302-06-27. Frequently linked with Daramo, Federal Navy, Kumo Crew. '
+bio_de: Independents of Daramo ist eine Organisation im Universum von Elite Dangerous, die vom 23.06.3302
+  bis zum 27.06.3302 aktiv war. Sie wird häufig mit Daramo, Federal Navy und Kumo Crew in Verbindung gebracht.
+
 ---
 
 

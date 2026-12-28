@@ -11,9 +11,11 @@ related_entities:
 - mars-high-astrocartography
 - emperors-dawn
 - mars-high
-bio: 'The Imperial Citizen is a organization in the Elite Dangerous universe, active
-  from 3302-12-23 to 3302-12-23. Frequently linked with Emperor''s Dawn, Children
-  of Raxxla. '
+bio: 'The Imperial Citizen is a organization in the Elite Dangerous universe, active from 3302-12-23 to
+  3302-12-23. Frequently linked with Emperor''s Dawn, Children of Raxxla. '
+bio_de: Imperial Citizen ist eine Organisation im Universum von Elite Dangerous, die vom 23.12.3302 bis
+  zum 23.12.3302 aktiv war. Sie wird häufig mit Emperor's Dawn und Children of Raxxla in Verbindung gebracht.
+
 ---
 
 

@@ -11,10 +11,15 @@ related_entities:
 - pilots-federation
 - east-india-company
 - universal-cartographics
-bio: Jameson Memorial Review is a organization in the Elite Dangerous universe, active
-  from 3301-09-06 to 3301-10-13. Frequently linked with Interstellar Press, Jameson
-  Memorial, Pilots Federation. Early reviews from Commanders Corrigendum and Stateira
-  'Starcloak' Eleshenar praised its handling and combat performance.
+bio: Jameson Memorial Review is a organization in the Elite Dangerous universe, active from 3301-09-06
+  to 3301-10-13. Frequently linked with Interstellar Press, Jameson Memorial, Pilots Federation. Early
+  reviews from Commanders Corrigendum and Stateira 'Starcloak' Eleshenar praised its handling and combat
+  performance.
+bio_de: Jameson Memorial Review ist eine Organisation im Universum von Elite Dangerous, die vom 06.09.3301
+  bis zum 13.10.3301 aktiv war. Sie wird häufig mit Interstellar Press, Jameson Memorial und der Pilotenföderation
+  in Verbindung gebracht. Frühe Kritiken der Kommandanten Corrigendum und Stateira 'Starcloak' Eleshenar
+  lobten ihre Handhabung und ihre Kampfleistung.
+
 ---
 
 

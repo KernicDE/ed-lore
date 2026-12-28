@@ -9,9 +9,12 @@ related_entities:
 - federal-times
 - noti
 - weber-gateway
-bio: 'Revolutionary Noti Values Party is a organization in the Elite Dangerous universe,
-  active from 3301-11-26 to 3301-11-26. Frequently linked with Noti, Federal Times,
-  Weber Gateway. '
+bio: 'Revolutionary Noti Values Party is a organization in the Elite Dangerous universe, active from 3301-11-26
+  to 3301-11-26. Frequently linked with Noti, Federal Times, Weber Gateway. '
+bio_de: Die Revolutionary Noti Values Party ist eine Organisation im Universum von Elite Dangerous, die
+  vom 26.11.3301 bis zum 26.11.3301 aktiv war. Sie wird häufig in Verbindung mit Noti, Federal Times und
+  Weber Gateway gebracht.
+
 ---
 
 

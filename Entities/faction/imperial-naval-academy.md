@@ -9,8 +9,11 @@ related_entities:
 - pilots-federation
 - achenar
 - achenar-3
-bio: 'Imperial Naval Academy is a naval in the Elite Dangerous universe, active from
-  3302-01-12 to 3302-01-12. Frequently linked with Achenar 3, Pilots Federation, Achenar. '
+bio: 'Imperial Naval Academy is a naval in the Elite Dangerous universe, active from 3302-01-12 to 3302-01-12.
+  Frequently linked with Achenar 3, Pilots Federation, Achenar. '
+bio_de: Imperial Naval Academy ist eine Marineeinheit im Universum von Elite Dangerous, die vom 12.01.3302
+  bis zum 12.01.3302 aktiv war. Häufig in Verbindung gebracht mit Achenar 3, Pilotenföderation und Achenar.
+
 ---
 
 

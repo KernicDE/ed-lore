@@ -11,12 +11,18 @@ related_entities:
 - godel-dock
 - stapledon-dock
 - summerland
-bio: 'People''s Quivira for Equality Party is a organization active in Elite Dangerous
-  lore from 3301-05-01 to 3301-05-19. Frequently associated with Quivira, Godel Dock,
-  Quivira Electronics Plc. Key activities include: Senator Denton Patreus officially
-  declared war on Quivira, with thousands of Imperial vessels attacking non-Imperial
-  ships.; Imperial forces loyal to Senator Patreus secured Godel Dock in Quivira,
+bio: 'People''s Quivira for Equality Party is a organization active in Elite Dangerous lore from 3301-05-01
+  to 3301-05-19. Frequently associated with Quivira, Godel Dock, Quivira Electronics Plc. Key activities
+  include: Senator Denton Patreus officially declared war on Quivira, with thousands of Imperial vessels
+  attacking non-Imperial ships.; Imperial forces loyal to Senator Patreus secured Godel Dock in Quivira,
   ending the war.'
+bio_de: 'People''s Quivira for Equality Party ist eine Organisation, die in der Lore von Elite Dangerous
+  vom 01.05.3301 bis zum 19.05.3301 aktiv war. Sie wird häufig mit Quivira, Godel Dock und Quivira Electronics
+  Plc in Verbindung gebracht. Zu ihren wichtigsten Aktivitäten gehören: Senator Denton Patreus erklärte
+  Quivira offiziell den Krieg, wobei Tausende imperiale Schiffe nicht-imperiale Schiffe angriffen; den
+  auf Senator Patreus loyalen imperialen Streitkräften gelang es, Godel Dock in Quivira zu sichern und
+  den Krieg zu beenden.'
+
 ---
 
 

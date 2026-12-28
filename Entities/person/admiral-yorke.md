@@ -5,9 +5,12 @@ type: person
 first_seen_date: '3302-05-26'
 last_seen_date: '3302-06-27'
 mention_count: 3
-bio: 'A Federal Navy admiral who led the successful defence of the Daramo system in
-  mid-3302, Yorke became notorious for his inflammatory post-battle rhetoric targeting
-  the Empire.'
+bio: A Federal Navy admiral who led the successful defence of the Daramo system in mid-3302, Yorke became
+  notorious for his inflammatory post-battle rhetoric targeting the Empire.
+bio_de: Ein Admiral der Federal Navy, der Mitte 3302 die erfolgreiche Verteidigung des Sternsystems Daramo
+  führte. Yorke wurde durch seine aufwiegelnde Rhetorik nach der Schlacht, die sich gegen das Imperium
+  richtete, berüchtigt.
+
 ---
 
 

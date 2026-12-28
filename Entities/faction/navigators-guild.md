@@ -11,9 +11,11 @@ related_entities:
 - uibuth-system
 - prism
 - achenar
-bio: 'Navigators Guild is a organization in the Elite Dangerous universe, active from
-  3302-02-18 to 3302-02-22. Frequently linked with D''Arrest Station, Uibuth system,
-  Prism. '
+bio: 'Navigators Guild is a organization in the Elite Dangerous universe, active from 3302-02-18 to 3302-02-22.
+  Frequently linked with D''Arrest Station, Uibuth system, Prism. '
+bio_de: Navigators Guild ist eine Organisation im Elite-Dangerous-Universum, die vom 18.02.3302 bis zum
+  22.02.3302 aktiv war. Häufig in Verbindung mit D'Arrest Station, System Uibuth, Prism gebracht.
+
 ---
 
 

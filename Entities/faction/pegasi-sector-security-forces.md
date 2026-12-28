@@ -11,10 +11,14 @@ related_entities:
 - atlas-corporation
 - privateers-alliance
 - sol
-bio: Pegasi Sector security forces is a organization in the Elite Dangerous universe,
-  active from 3304-04-15 to 3304-04-15. Frequently linked with Lambda Arae, Redi Market,
-  Alliance. A report suggests piracy has declined since the Thargoids' return, though
-  Pegasi Sector security forces dispute this.
+bio: Pegasi Sector security forces is a organization in the Elite Dangerous universe, active from 3304-04-15
+  to 3304-04-15. Frequently linked with Lambda Arae, Redi Market, Alliance. A report suggests piracy has
+  declined since the Thargoids' return, though Pegasi Sector security forces dispute this.
+bio_de: Pegasi Sector security forces ist eine Organisation im Elite-Dangerous-Universum, die vom 15.04.3304
+  bis zum 15.04.3304 aktiv war. Sie wird häufig in Verbindung mit Lambda Arae, Redi Market und der Allianz
+  gebracht. Ein Bericht deutet darauf hin, dass die Piraterie seit der Rückkehr der Thargoiden zurückgegangen
+  ist, doch die Pegasi Sector security forces bestreiten dies.
+
 ---
 
 

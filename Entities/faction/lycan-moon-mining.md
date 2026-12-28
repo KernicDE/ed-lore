@@ -11,9 +11,11 @@ related_entities:
 - sirius-finance
 - better-green-developments
 - roach-investment-banking
-bio: 'Lycan Moon Mining is a organization in the Elite Dangerous universe, active
-  from 3301-04-10 to 3301-04-10. Frequently linked with Worster Insurance, Better
-  Green Developments. '
+bio: 'Lycan Moon Mining is a organization in the Elite Dangerous universe, active from 3301-04-10 to 3301-04-10.
+  Frequently linked with Worster Insurance, Better Green Developments. '
+bio_de: Lycan Moon Mining ist eine Organisation im Universum von Elite Dangerous, die vom 10.04.3301 bis
+  zum 10.04.3301 aktiv war. Sie steht häufig in Verbindung mit Worster Insurance und Better Green Developments.
+
 ---
 
 

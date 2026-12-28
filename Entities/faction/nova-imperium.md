@@ -11,11 +11,16 @@ related_entities:
 - imperial-herald
 - imperial-navy
 - alliance
-bio: 'Nova Imperium is a organization active in Elite Dangerous lore from 3304-11-01
-  to 3308-02-21. Frequently associated with Paresa. Key activities include: Weekly
-  summary covering the conclusion of the Fazia Silva homicide investigation with no
-  convictions and Tashmira Silva assuming control of her sis...; Nova Imperium broadcasts
-  a message to Imperial citizens via public media.'
+bio: 'Nova Imperium is a organization active in Elite Dangerous lore from 3304-11-01 to 3308-02-21. Frequently
+  associated with Paresa. Key activities include: Weekly summary covering the conclusion of the Fazia
+  Silva homicide investigation with no convictions and Tashmira Silva assuming control of her sis...;
+  Nova Imperium broadcasts a message to Imperial citizens via public media.'
+bio_de: 'Nova Imperium ist eine Organisation, die in der Elite-Dangerous-Überlieferung vom 01.11.3304
+  bis zum 21.02.3308 aktiv war. Häufig in Verbindung gebracht mit Paresa. Zu den wichtigsten Aktivitäten
+  gehören: Wöchentliche Zusammenfassung über den Abschluss der Mordermittlungen im Fall Fazia Silva ohne
+  Verurteilungen und die Übernahme der Kontrolle durch Tashmira Silva über ihre Schw...; Nova Imperium
+  verbreitet über die öffentlichen Medien eine Botschaft an die imperialen Bürger.'
+
 ---
 
 

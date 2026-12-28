@@ -11,12 +11,17 @@ related_entities:
 - aislings-angels
 - future-of-synteini
 - william-sargent-vision
-bio: 'Imperial Slavers Association is a organization active in Elite Dangerous lore
-  from 3301-03-01 to 3301-06-13. Frequently associated with Lagerkvist Gateway, Synteini.
-  Key activities include: Senator Zemina Torval defeated Aisling Duval in their slavery
-  wager, with the Imperial Slavers Association acquiring 2,387,567 unregulated slaves
-  c...; The ''Great Slaver Showdown'' between Zemina Torval and Aisling Duval concluded
-  with Torval''s victory.'
+bio: 'Imperial Slavers Association is a organization active in Elite Dangerous lore from 3301-03-01 to
+  3301-06-13. Frequently associated with Lagerkvist Gateway, Synteini. Key activities include: Senator
+  Zemina Torval defeated Aisling Duval in their slavery wager, with the Imperial Slavers Association acquiring
+  2,387,567 unregulated slaves c...; The ''Great Slaver Showdown'' between Zemina Torval and Aisling Duval
+  concluded with Torval''s victory.'
+bio_de: 'Die Imperial Slavers Association ist eine in der Hintergrundgeschichte von Elite Dangerous vom
+  01.03.3301 bis zum 13.06.3301 aktive Organisation. Häufig wird sie mit Lagerkvist Gateway, Synteini,
+  in Verbindung gebracht. Zu den wichtigsten Ereignissen gehören: Senatorin Zemina Torval besiegte Aisling
+  Duval in ihrer Sklavenwette, wobei die Imperial Slavers Association 2.387.567 unregulierte Sklaven erwarb
+  …; Der „Great Slaver Showdown“ zwischen Zemina Torval und Aisling Duval endete mit Torvals Sieg.'
+
 ---
 
 

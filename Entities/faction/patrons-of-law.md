@@ -11,10 +11,14 @@ related_entities:
 - facece
 - nehet
 - mictlan
-bio: Patrons of Law is a organization in the Elite Dangerous universe, active from
-  3301-04-16 to 3301-04-16. Frequently linked with Almad, Mictlan Cartel, Facece.
-  Arissa Lavigny-Duval directed attacks on the Nehet Silver Ring under Patrons of
-  Law guidance, bringing crime to manageable levels.
+bio: Patrons of Law is a organization in the Elite Dangerous universe, active from 3301-04-16 to 3301-04-16.
+  Frequently linked with Almad, Mictlan Cartel, Facece. Arissa Lavigny-Duval directed attacks on the Nehet
+  Silver Ring under Patrons of Law guidance, bringing crime to manageable levels.
+bio_de: Patrons of Law ist eine Organisation im Universum von Elite Dangerous, die vom 16.04.3301 bis
+  zum 16.04.3301 aktiv war. Sie wird häufig in Verbindung mit Almad, Mictlan Cartel und Facece gebracht.
+  Arissa Lavigny-Duval leitete unter der Führung von Patrons of Law Angriffe auf den Nehet Silver Ring,
+  wodurch die Kriminalität auf ein beherrschbares Niveau gesenkt wurde.
+
 ---
 
 

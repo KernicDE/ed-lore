@@ -8,10 +8,13 @@ mention_count: 2
 related_entities:
 - hip-104292
 - lomonosov-city
-bio: Kuun-Lan is a organization in the Elite Dangerous universe, active from 3303-10-06
-  to 3303-10-13. Frequently linked with HIP 104292, Lomonosov City. The Kuun-Lan's
-  appeal for commodities concluded successfully with a massive influx of deliveries
-  to Lomonosov City.
+bio: Kuun-Lan is a organization in the Elite Dangerous universe, active from 3303-10-06 to 3303-10-13.
+  Frequently linked with HIP 104292, Lomonosov City. The Kuun-Lan's appeal for commodities concluded successfully
+  with a massive influx of deliveries to Lomonosov City.
+bio_de: Kuun-Lan ist eine Organisation im Universum von Elite Dangerous, die vom 06.10.3303 bis zum 13.10.3303
+  aktiv war. Häufig in Verbindung mit HIP 104292, Lomonosov City. Der Aufruf von Kuun-Lan zu Warenlieferungen
+  verlief erfolgreich und führte zu einem massiven Zustrom von Lieferungen nach Lomonosov City.
+
 ---
 
 

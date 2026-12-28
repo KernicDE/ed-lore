@@ -8,11 +8,17 @@ mention_count: 2
 related_entities:
 - slinks-eye
 - kelleam-ring
-bio: Revolutionary Slink's Eye Liberals is a organization in the Elite Dangerous universe,
-  active from 3302-10-06 to 3302-10-13. Frequently linked with Slink's Eye, Kelleam
-  Ring. Security forces in the Slink's Eye system reported a dramatic upswing in pirate
-  activity. The Revolutionary Slink's Eye Liberals placed a kill order on wanted ships
-  and requested deliveries of reactive armour to Kelleam Ring to bolster security.
+bio: Revolutionary Slink's Eye Liberals is a organization in the Elite Dangerous universe, active from
+  3302-10-06 to 3302-10-13. Frequently linked with Slink's Eye, Kelleam Ring. Security forces in the Slink's
+  Eye system reported a dramatic upswing in pirate activity. The Revolutionary Slink's Eye Liberals placed
+  a kill order on wanted ships and requested deliveries of reactive armour to Kelleam Ring to bolster
+  security.
+bio_de: Revolutionary Slink's Eye Liberals ist eine Organisation im Elite-Dangerous-Universum, die von
+  3302-10-06 bis 3302-10-13 aktiv war. Häufig verbunden mit Slink's Eye, Kelleam Ring. Die Sicherheitskräfte
+  im System Slink's Eye meldeten einen dramatischen Anstieg der Piratenaktivität. Revolutionary Slink's
+  Eye Liberals erließ einen Vernichtungsbefehl gegen gesuchte Schiffe und forderte Lieferungen von Reaktivpanzerung
+  an Kelleam Ring, um die Sicherheit zu verstärken.
+
 ---
 
 

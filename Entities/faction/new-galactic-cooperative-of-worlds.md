@@ -9,9 +9,13 @@ related_entities:
 - neits-jet-life-ltd
 - gr-316-silver-universal-group
 - neits-system
-bio: 'New Galactic Cooperative of Worlds is a organization in the Elite Dangerous
-  universe, active from 3302-05-23 to 3302-05-23. Frequently linked with GR 316 Silver
-  Universal Group, Neits Jet Life Ltd, Neits system. '
+bio: 'New Galactic Cooperative of Worlds is a organization in the Elite Dangerous universe, active from
+  3302-05-23 to 3302-05-23. Frequently linked with GR 316 Silver Universal Group, Neits Jet Life Ltd,
+  Neits system. '
+bio_de: New Galactic Cooperative of Worlds ist eine Organisation im Universum von Elite Dangerous, die
+  vom 23.05.3302 bis zum 23.05.3302 aktiv war. Sie wird häufig mit GR 316 Silver Universal Group, Neits
+  Jet Life Ltd und dem Neits-System in Verbindung gebracht.
+
 ---
 
 

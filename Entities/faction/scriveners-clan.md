@@ -11,11 +11,17 @@ related_entities:
 - perseus-dark-region-kc-v-c2-2
 - chukchan
 - wallglass-investigations-agency
-bio: 'Scriveners Clan is a organization active in Elite Dangerous lore from 3307-04-27
-  to 3308-06-23. Frequently associated with Orion University, Azimuth Biochemicals,
-  Perseus Dark Region KC-V c2-2. Key activities include: Francesca Wolfe details the
-  discovery of the Hesperus alongside the Scriveners Clan dredger in the Perseus Dark
-  Region.; Pilots report new contact from ''Salvation'' near the Hesperus and Adamastor.'
+bio: 'Scriveners Clan is a organization active in Elite Dangerous lore from 3307-04-27 to 3308-06-23.
+  Frequently associated with Orion University, Azimuth Biochemicals, Perseus Dark Region KC-V c2-2. Key
+  activities include: Francesca Wolfe details the discovery of the Hesperus alongside the Scriveners Clan
+  dredger in the Perseus Dark Region.; Pilots report new contact from ''Salvation'' near the Hesperus
+  and Adamastor.'
+bio_de: 'Der Scriveners Clan ist eine Organisation, die in der Hintergrundgeschichte von Elite Dangerous
+  vom 27.04.3307 bis zum 23.06.3308 aktiv ist. Häufig in Verbindung gebracht wird sie mit Orion University,
+  Azimuth Biochemicals und Perseus Dark Region KC-V c2-2. Zu ihren wichtigsten Aktivitäten gehören: Francesca
+  Wolfe beschreibt die Entdeckung der Hesperus zusammen mit dem Dredger des Scriveners Clan in der Perseus
+  Dark Region. Piloten melden einen neuen Kontakt von „Salvation“ in der Nähe der Hesperus und der Adamastor.'
+
 ---
 
 

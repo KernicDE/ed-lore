@@ -11,9 +11,12 @@ related_entities:
 - panem
 - kappa-fornacis
 - bd-18-394
-bio: 'Independent Autahenetsi Labour Party is a organization in the Elite Dangerous
-  universe, active from 3301-05-24 to 3301-05-24. Frequently linked with Panem, BD-18
-  394, Federal Ceti Sector Security Services. '
+bio: 'Independent Autahenetsi Labour Party is a organization in the Elite Dangerous universe, active from
+  3301-05-24 to 3301-05-24. Frequently linked with Panem, BD-18 394, Federal Ceti Sector Security Services. '
+bio_de: Independent Autahenetsi Labour Party ist eine Organisation im Elite-Dangerous-Universum, die vom
+  24.05.3301 bis zum 24.05.3301 aktiv war. Häufig in Verbindung gebracht mit Panem, BD-18 394 und Federal
+  Ceti Sector Security Services.
+
 ---
 
 

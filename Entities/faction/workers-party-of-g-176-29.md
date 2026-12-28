@@ -10,9 +10,13 @@ related_entities:
 - citizen-party-of-g146-60
 - graill-redd
 - j-g-ballard-gateway
-bio: 'Workers Party of G 176-29 is a organization in the Elite Dangerous universe,
-  active from 3302-06-30 to 3302-06-30. Frequently linked with Graill Redd Liberals,
-  J. G. Ballard Gateway, Citizen Party of G146-60. '
+bio: 'Workers Party of G 176-29 is a organization in the Elite Dangerous universe, active from 3302-06-30
+  to 3302-06-30. Frequently linked with Graill Redd Liberals, J. G. Ballard Gateway, Citizen Party of
+  G146-60. '
+bio_de: Die Workers Party of G 176-29 ist eine Organisation im Universum von Elite Dangerous, die vom
+  30.06.3302 bis zum 30.06.3302 aktiv war. Sie steht häufig in Verbindung mit Graill Redd Liberals, J.
+  G. Ballard Gateway und Citizen Party of G146-60.
+
 ---
 
 

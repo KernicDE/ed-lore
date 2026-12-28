@@ -8,12 +8,17 @@ mention_count: 3
 related_entities:
 - wyrd-system
 - gareth-edwards-park
-bio: Wyrd Raiders is a organization in the Elite Dangerous universe, active from 3302-05-05
-  to 3302-05-19. Frequently linked with Gareth Edwards Park, Wyrd system. The Wyrd
-  Raiders extend their campaign for tantalum, acknowledging that more time is needed
-  for pilots to source the required materials. The Wyrd Raiders announce the successful
-  conclusion of their tantalum campaign, with massive deliveries received at Gareth
-  Edwards Park.
+bio: Wyrd Raiders is a organization in the Elite Dangerous universe, active from 3302-05-05 to 3302-05-19.
+  Frequently linked with Gareth Edwards Park, Wyrd system. The Wyrd Raiders extend their campaign for
+  tantalum, acknowledging that more time is needed for pilots to source the required materials. The Wyrd
+  Raiders announce the successful conclusion of their tantalum campaign, with massive deliveries received
+  at Gareth Edwards Park.
+bio_de: Wyrd Raiders ist eine Organisation im Universum von Elite Dangerous, die vom 05.05.3302 bis zum
+  19.05.3302 aktiv war. Sie steht häufig in Verbindung mit Gareth Edwards Park im System Wyrd. Die Wyrd
+  Raiders setzen ihre Kampagne für Tantal fort und erkennen an, dass die Piloten mehr Zeit benötigen,
+  um das erforderliche Material zu beschaffen. Die Wyrd Raiders kündigen den erfolgreichen Abschluss ihrer
+  Tantalkampagne an, nachdem zahlreiche Lieferungen im Gareth Edwards Park eingegangen sind.
+
 ---
 
 

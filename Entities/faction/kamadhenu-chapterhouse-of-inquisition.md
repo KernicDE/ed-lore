@@ -9,12 +9,18 @@ related_entities:
 - kamadhenu
 - shajn-market
 - colonia-council
-bio: Kamadhenu Chapterhouse of Inquisition is a organization in the Elite Dangerous
-  universe, active from 3303-08-25 to 3303-09-15. Frequently linked with Shajn Market,
-  Kamadhenu, Colonia Council. The Kamadhenu Chapterhouse of Inquisition plans to establish
-  three starports between the core systems and Colonia to create the Blue Star Line
-  freight and passenger service. The organisation has placed an open order for gold,
-  robotics and auto-fabricators for delivery to Shajn Market in the Kamadhenu system.
+bio: Kamadhenu Chapterhouse of Inquisition is a organization in the Elite Dangerous universe, active from
+  3303-08-25 to 3303-09-15. Frequently linked with Shajn Market, Kamadhenu, Colonia Council. The Kamadhenu
+  Chapterhouse of Inquisition plans to establish three starports between the core systems and Colonia
+  to create the Blue Star Line freight and passenger service. The organisation has placed an open order
+  for gold, robotics and auto-fabricators for delivery to Shajn Market in the Kamadhenu system.
+bio_de: Kamadhenu Chapterhouse of Inquisition ist eine Organisation im Elite-Dangerous-Universum, die
+  vom 25.08.3303 bis zum 15.09.3303 aktiv war. Häufig wird sie mit Shajn Market, Kamadhenu und dem Colonia
+  Council in Verbindung gebracht. Kamadhenu Chapterhouse of Inquisition plant die Errichtung dreier Sternenhäfen
+  zwischen den Kernsystemen und Colonia, um den Güter- und Passagierdienst Blue Star Line einzurichten.
+  Die Organisation hat einen offenen Auftrag über Gold, Robotik und Autofabrikationsgeräte erteilt, die
+  nach Shajn Market im System Kamadhenu geliefert werden sollen.
+
 ---
 
 

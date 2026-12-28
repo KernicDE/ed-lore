@@ -5,9 +5,12 @@ type: person
 first_seen_date: '3302-10-14'
 last_seen_date: '3303-03-16'
 mention_count: 4
-bio: 'The chief diplomatic representative of Loren''s Legion, Ambassador Cuthrick
-  Delaney became a controversial figure after Senator Kahina Tijani Loren delegated
-  Prism system responsibilities to him in 3301.'
+bio: The chief diplomatic representative of Loren's Legion, Ambassador Cuthrick Delaney became a controversial
+  figure after Senator Kahina Tijani Loren delegated Prism system responsibilities to him in 3301.
+bio_de: Der Chef-diplomatische Vertreter von Loren's Legion, Botschafter Cuthrick Delaney, wurde nach
+  der Delegation der Verantwortlichkeiten für das Sternensystem Prism durch Senatorin Kahina Tijani Loren
+  im Jahr 3301 zu einer umstrittenen Figur.
+
 ---
 
 

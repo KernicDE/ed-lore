@@ -9,9 +9,13 @@ related_entities:
 - gyvatices-crimson-advanced-holdings
 - gyvatices
 - walter-dock
-bio: 'Wonderful Walter''s Fish and Coffee Emporium is a organization in the Elite
-  Dangerous universe, active from 3302-10-20 to 3302-10-20. Frequently linked with
-  Gyvatices, Gyvatices Crimson Advanced Holdings, Walter Dock. '
+bio: 'Wonderful Walter''s Fish and Coffee Emporium is a organization in the Elite Dangerous universe,
+  active from 3302-10-20 to 3302-10-20. Frequently linked with Gyvatices, Gyvatices Crimson Advanced Holdings,
+  Walter Dock. '
+bio_de: Wonderful Walter's Fish and Coffee Emporium ist eine Organisation im Universum von Elite Dangerous,
+  die vom 20.10.3302 bis zum 20.10.3302 aktiv war. Sie steht häufig in Verbindung mit Gyvatices, Gyvatices
+  Crimson Advanced Holdings und Walter Dock.
+
 ---
 
 

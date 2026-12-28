@@ -9,9 +9,12 @@ related_entities:
 - canonn-interstellar-research-group
 - zoline-port
 - ltt-377
-bio: 'LTT 377 Allied Co is a organization in the Elite Dangerous universe, active
-  from 3303-05-12 to 3303-05-12. Frequently linked with LTT 377, Zoline Port, Canonn
-  Interstellar Research Group. '
+bio: 'LTT 377 Allied Co is a organization in the Elite Dangerous universe, active from 3303-05-12 to 3303-05-12.
+  Frequently linked with LTT 377, Zoline Port, Canonn Interstellar Research Group. '
+bio_de: LTT 377 Allied Co ist eine Organisation im Elite-Dangerous-Universum, die vom 12.05.3303 bis zum
+  12.05.3303 aktiv war. Sie wird häufig mit LTT 377, Zoline Port und der Canonn Interstellar Research
+  Group in Verbindung gebracht.
+
 ---
 
 

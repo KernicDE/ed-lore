@@ -11,9 +11,12 @@ related_entities:
 - independents-of-daramo
 - kumo-crew
 - daramo
-bio: 'Vaka Citizens of Tradition is a organization in the Elite Dangerous universe,
-  active from 3302-06-23 to 3302-06-23. Frequently linked with Daramo, Kumo Crew,
-  Independents of Daramo. '
+bio: 'Vaka Citizens of Tradition is a organization in the Elite Dangerous universe, active from 3302-06-23
+  to 3302-06-23. Frequently linked with Daramo, Kumo Crew, Independents of Daramo. '
+bio_de: Vaka Citizens of Tradition ist eine Organisation im Universum von Elite Dangerous, die vom 3302-06-23
+  bis zum 3302-06-23 aktiv war. Häufig in Verbindung gebracht mit Daramo, Kumo Crew und Independents of
+  Daramo.
+
 ---
 
 

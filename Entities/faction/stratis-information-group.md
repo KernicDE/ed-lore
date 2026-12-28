@@ -10,10 +10,14 @@ related_entities:
 - kumo-crew
 - interstellar-press
 - mars
-bio: Stratis Information Group is a organization in the Elite Dangerous universe,
-  active from 3301-08-25 to 3301-08-25. Frequently linked with Kumo Crew, Interstellar
-  Press. The Stratis Information Group published a study of Operation Davy Jones,
-  the Imperial Navy's conflict with Archon Delaine.
+bio: Stratis Information Group is a organization in the Elite Dangerous universe, active from 3301-08-25
+  to 3301-08-25. Frequently linked with Kumo Crew, Interstellar Press. The Stratis Information Group published
+  a study of Operation Davy Jones, the Imperial Navy's conflict with Archon Delaine.
+bio_de: Stratis Information Group ist eine Organisation im Universum von Elite Dangerous, die vom 25.08.3301
+  bis zum 25.08.3301 aktiv war. Sie wird häufig mit Kumo Crew und Interstellar Press in Verbindung gebracht.
+  Die Stratis Information Group veröffentlichte eine Studie über die Operation Davy Jones, den Konflikt
+  der Imperialen Marine mit Archon Delaine.
+
 ---
 
 

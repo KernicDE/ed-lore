@@ -8,8 +8,11 @@ mention_count: 1
 related_entities:
 - imperial-senate
 - merope
-bio: 'Task Force Athena is a organization in the Elite Dangerous universe, active
-  from 3302-07-21 to 3302-07-21. Frequently linked with Merope, Imperial Senate. '
+bio: 'Task Force Athena is a organization in the Elite Dangerous universe, active from 3302-07-21 to 3302-07-21.
+  Frequently linked with Merope, Imperial Senate. '
+bio_de: Task Force Athena ist eine Organisation im Universum von Elite Dangerous, die vom 21.07.3302 bis
+  zum 21.07.3302 aktiv war. Sie wird häufig mit Merope und Imperial Senate in Verbindung gebracht.
+
 ---
 
 

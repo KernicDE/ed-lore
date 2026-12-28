@@ -10,12 +10,17 @@ related_entities:
 - orulas-system
 - wilkes-orbital
 - nespeleve-system
-bio: Joint Security Taskforce is a organization in the Elite Dangerous universe, active
-  from 3302-02-25 to 3302-03-03. Frequently linked with Blue Hand Gang, Orulas system,
-  Wilkes Orbital. Rose Trebek, a former soldier, establishes the Joint Security Taskforce
-  to clean up the Orulas system from the ruthless Blue Hand Gang. Rose Trebek of the
-  Joint Security Taskforce announces the successful conclusion of the operation to
-  clean up the Orulas system.
+bio: Joint Security Taskforce is a organization in the Elite Dangerous universe, active from 3302-02-25
+  to 3302-03-03. Frequently linked with Blue Hand Gang, Orulas system, Wilkes Orbital. Rose Trebek, a
+  former soldier, establishes the Joint Security Taskforce to clean up the Orulas system from the ruthless
+  Blue Hand Gang. Rose Trebek of the Joint Security Taskforce announces the successful conclusion of the
+  operation to clean up the Orulas system.
+bio_de: Joint Security Taskforce ist eine Organisation im Universum von Elite Dangerous, die vom 25.02.3302
+  bis zum 03.03.3302 aktiv war. Häufig wird sie in Verbindung mit Blue Hand Gang, dem System Orulas und
+  Wilkes Orbital gebracht. Rose Trebek, eine ehemalige Soldatin, gründet die Joint Security Taskforce,
+  um das System Orulas von der skrupellosen Blue Hand Gang zu säubern. Rose Trebek von der Joint Security
+  Taskforce verkündet den erfolgreichen Abschluss der Operation zur Säuberung des Systems Orulas.
+
 ---
 
 

@@ -11,10 +11,14 @@ related_entities:
 - blossum-family
 - liaedin
 - volungu
-bio: Shadow Navy is a naval in the Elite Dangerous universe, active from 3301-05-25
-  to 3301-05-25. Frequently linked with Faveol family, Liaedin, Crimson Fortune Company.
-  Crimson Fortune Company CEO Ellie Blossum denounced claims that Commander Wolzan
-  and the Shadow Navy were terrorists.
+bio: Shadow Navy is a naval in the Elite Dangerous universe, active from 3301-05-25 to 3301-05-25. Frequently
+  linked with Faveol family, Liaedin, Crimson Fortune Company. Crimson Fortune Company CEO Ellie Blossum
+  denounced claims that Commander Wolzan and the Shadow Navy were terrorists.
+bio_de: Shadow Navy ist eine Marineorganisation im Universum von Elite Dangerous, die vom 25.05.3301 bis
+  zum 25.05.3301 aktiv war. Sie wird häufig in Verbindung mit Faveol family, Liaedin und Crimson Fortune
+  Company gebracht. Der CEO von Crimson Fortune Company, Ellie Blossum, wies Behauptungen zurück, Commander
+  Wolzan und die Shadow Navy seien Terroristen.
+
 ---
 
 

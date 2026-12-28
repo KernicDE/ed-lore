@@ -11,9 +11,12 @@ related_entities:
 - workers-of-lave-liberals
 - reorte
 - lave
-bio: 'Pro-Alliance League is a organization in the Elite Dangerous universe, active
-  from 3301-04-26 to 3301-04-26. Frequently linked with Workers of Lave Liberals,
-  Davies High, Leesti. '
+bio: 'Pro-Alliance League is a organization in the Elite Dangerous universe, active from 3301-04-26 to
+  3301-04-26. Frequently linked with Workers of Lave Liberals, Davies High, Leesti. '
+bio_de: Pro-Alliance League ist eine Organisation im Universum von Elite Dangerous, die vom 26.04.3301
+  bis zum 26.04.3301 aktiv war. Sie wird häufig in Verbindung mit Workers of Lave Liberals, Davies High
+  und Leesti gebracht.
+
 ---
 
 

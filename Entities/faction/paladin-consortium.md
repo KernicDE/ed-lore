@@ -9,9 +9,12 @@ related_entities:
 - onnes-gateway
 - lft-37-system
 - diamond-frogs
-bio: 'An anti-slavery organisation active in early 3302, the Paladin Consortium liberated
-  Imperial slaves at Onnes Gateway in LFT 37 and struggled against bureaucratic obstacles
-  to secure their basic needs.'
+bio: An anti-slavery organisation active in early 3302, the Paladin Consortium liberated Imperial slaves
+  at Onnes Gateway in LFT 37 and struggled against bureaucratic obstacles to secure their basic needs.
+bio_de: Das Paladin Consortium, eine Anfang 3302 aktive antislaveristische Organisation, befreite imperiale
+  Sklaven am Onnes Gateway in LFT 37 und kämpfte gegen bürokratische Hindernisse, um deren Grundbedürfnisse
+  zu sichern.
+
 ---
 
 

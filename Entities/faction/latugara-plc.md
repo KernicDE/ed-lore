@@ -8,8 +8,11 @@ mention_count: 2
 related_entities:
 - latugara
 - love-orbital
-bio: 'Latugara PLC is a organization in the Elite Dangerous universe, active from
-  3302-09-15 to 3302-10-13. Frequently linked with Love Orbital, Latugara. '
+bio: 'Latugara PLC is a organization in the Elite Dangerous universe, active from 3302-09-15 to 3302-10-13.
+  Frequently linked with Love Orbital, Latugara. '
+bio_de: Latugara PLC ist eine Organisation im Universum von Elite Dangerous, die vom 15.09.3302 bis zum
+  13.10.3302 aktiv war. Sie wird häufig mit Love Orbital in Latugara in Verbindung gebracht.
+
 ---
 
 

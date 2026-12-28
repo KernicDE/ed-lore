@@ -11,10 +11,15 @@ related_entities:
 - cemiess
 - mackenzie-relay
 - synteini
-bio: Imperial Society is a organization in the Elite Dangerous universe, active from
-  3301-04-01 to 3301-04-01. Frequently linked with Empire Party, Lagerkvist Gateway,
-  Cemiess. If Aisling wins, Torval will free slaves brought to her training centres;
-  if Torval wins, Aisling must take on personal Imperial Slaves for one year.
+bio: Imperial Society is a organization in the Elite Dangerous universe, active from 3301-04-01 to 3301-04-01.
+  Frequently linked with Empire Party, Lagerkvist Gateway, Cemiess. If Aisling wins, Torval will free
+  slaves brought to her training centres; if Torval wins, Aisling must take on personal Imperial Slaves
+  for one year.
+bio_de: Imperial Society ist eine Organisation im Elite-Dangerous-Universum, die vom 3301-04-01 bis zum
+  3301-04-01 aktiv war. Häufig in Verbindung mit Empire Party, Lagerkvist Gateway und Cemiess gebracht.
+  Sollte Aisling gewinnen, wird Torval die Sklaven freilassen, die zu ihren Trainingszentren gebracht
+  wurden; gewinnt dagegen Torval, muss Aisling für ein Jahr persönlich imperiale Sklaven übernehmen.
+
 ---
 
 

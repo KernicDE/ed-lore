@@ -11,9 +11,12 @@ related_entities:
 - watson-settlement
 - new-galactic-cooperative-of-worlds
 - federal-navy
-bio: 'A Federation-aligned faction active in early 3302, Neits Jet Life Ltd defeated
-  the Imperial-aligned GR 316 Silver Universal Group after a week of intense conflict
-  in the Neits system.'
+bio: A Federation-aligned faction active in early 3302, Neits Jet Life Ltd defeated the Imperial-aligned
+  GR 316 Silver Universal Group after a week of intense conflict in the Neits system.
+bio_de: Neits Jet Life Ltd, eine der Föderation angehörige Fraktion, die Anfang 3302 aktiv war, besiegte
+  nach einer Woche intensiver Konflikte im Neits-System die dem Imperium angehörige GR 316 Silver Universal
+  Group.
+
 ---
 
 

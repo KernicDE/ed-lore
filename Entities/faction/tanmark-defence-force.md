@@ -11,10 +11,14 @@ related_entities:
 - panem
 - tanmark
 - harvestport
-bio: Tanmark Defence Force is a organization in the Elite Dangerous universe, active
-  from 3301-04-02 to 3301-04-02. Frequently linked with Aapelinja, Kappa Fornacis
-  Farmers Union, Panem. The Tanmark Defence Force purged plantations from their world,
-  but Panem remains defiant.
+bio: Tanmark Defence Force is a organization in the Elite Dangerous universe, active from 3301-04-02 to
+  3301-04-02. Frequently linked with Aapelinja, Kappa Fornacis Farmers Union, Panem. The Tanmark Defence
+  Force purged plantations from their world, but Panem remains defiant.
+bio_de: Die Tanmark Defence Force ist eine Organisation im Universum von Elite Dangerous, die vom 02.04.3301
+  bis zum 02.04.3301 aktiv war. Sie wird häufig mit Aapelinja, Kappa Fornacis Farmers Union und Panem
+  in Verbindung gebracht. Die Tanmark Defence Force ließ die Plantagen auf ihrer Welt beseitigen, doch
+  Panem bleibt trotzig.
+
 ---
 
 

@@ -9,10 +9,14 @@ related_entities:
 - van-de-hulst-vision
 - morai
 - empire
-bio: Morai Nobles is a organization in the Elite Dangerous universe, active from 3302-08-25
-  to 3302-09-01. Frequently linked with Morai, van de Hulst Vision, Empire. Pilots
-  are asked to deliver autofabricators, tantalum, and superconductors to van de Hulst
-  Vision in the Morai system.
+bio: Morai Nobles is a organization in the Elite Dangerous universe, active from 3302-08-25 to 3302-09-01.
+  Frequently linked with Morai, van de Hulst Vision, Empire. Pilots are asked to deliver autofabricators,
+  tantalum, and superconductors to van de Hulst Vision in the Morai system.
+bio_de: Morai Nobles ist eine Organisation im Universum von Elite Dangerous, die vom 25.08.3302 bis zum
+  01.09.3302 aktiv war. Sie steht häufig in Verbindung mit Morai, van de Hulst Vision und dem Imperium.
+  Unabhängige Piloten werden aufgefordert, Autofabrikatoren, Tantal und Supraleiter nach van de Hulst
+  Vision im System Morai zu liefern.
+
 ---
 
 

@@ -11,12 +11,18 @@ related_entities:
 - cuchua
 - harma
 - kamadhenu
-bio: Velites Squadron is a organization in the Elite Dangerous universe, active from
-  3301-07-08 to 3301-07-29. Frequently linked with Lavigny's Legion, Kumo Crew, Harma.
-  Lavigny's Legion deployed to assist Patreus's forces, with the Velites Squadron
-  spearheading operations code-named 'Charybdis' and 'Davy Jones' in Cuchua and Harma.
-  He proposed training wings for what became the Velites Squadron, known for stealthy
+bio: Velites Squadron is a organization in the Elite Dangerous universe, active from 3301-07-08 to 3301-07-29.
+  Frequently linked with Lavigny's Legion, Kumo Crew, Harma. Lavigny's Legion deployed to assist Patreus's
+  forces, with the Velites Squadron spearheading operations code-named 'Charybdis' and 'Davy Jones' in
+  Cuchua and Harma. He proposed training wings for what became the Velites Squadron, known for stealthy
   precision strikes.
+bio_de: Die Velites Squadron ist eine Organisation im Universum von Elite Dangerous, die vom 08.07.3301
+  bis zum 29.07.3301 aktiv war. Sie wird häufig mit Lavigny's Legion, Kumo Crew und Harma in Verbindung
+  gebracht. Lavigny's Legion entsandte Kräfte zur Unterstützung von Patreus' Streitkräften, wobei die
+  Velites Squadron Operationen mit den Decknamen „Charybdis“ und „Davy Jones“ in Cuchua und Harma anführte.
+  Er schlug die Ausbildung von Schwärmen für die spätere Velites Squadron vor, die für heimlich durchgeführte
+  Präzisionsschläge bekannt war.
+
 ---
 
 

@@ -11,11 +11,16 @@ related_entities:
 - tionisla-orbital-graveyard
 - sol
 - syreadiae-jx-f-c0
-bio: The Hamsters is a organization in the Elite Dangerous universe, active from 3302-12-02
-  to 3303-04-27. Frequently linked with Tionisla, Children of Raxxla, Tionisla Orbital
-  Graveyard. A group called The Hamsters in the Tionisla system discovered a cryptic
-  rhyme hidden in exploration data gathered by the Children of Raxxla, sparking community
-  investigation.
+bio: The Hamsters is a organization in the Elite Dangerous universe, active from 3302-12-02 to 3303-04-27.
+  Frequently linked with Tionisla, Children of Raxxla, Tionisla Orbital Graveyard. A group called The
+  Hamsters in the Tionisla system discovered a cryptic rhyme hidden in exploration data gathered by the
+  Children of Raxxla, sparking community investigation.
+bio_de: The Hamsters ist eine Organisation im Elite-Dangerous-Universum, die vom 02.12.3302 bis zum 27.04.3303
+  aktiv war. Sie wird häufig mit Tionisla, den Children of Raxxla und dem Tionisla Orbital Graveyard in
+  Verbindung gebracht. Eine im Tionisla-System beheimatete Gruppe namens The Hamsters entdeckte in Forschungsdaten,
+  die von den Children of Raxxla gesammelt worden waren, einen kryptischen Reim, was eine Untersuchung
+  durch die Gemeinschaft auslöste.
+
 ---
 
 

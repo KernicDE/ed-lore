@@ -11,8 +11,11 @@ related_entities:
 - sirius-finance
 - better-green-developments
 - roach-investment-banking
-bio: 'Worster Insurance is a organization in the Elite Dangerous universe, active
-  from 3301-04-10 to 3301-04-10. Frequently linked with Better Green Developments. '
+bio: 'Worster Insurance is a organization in the Elite Dangerous universe, active from 3301-04-10 to 3301-04-10.
+  Frequently linked with Better Green Developments. '
+bio_de: Worster Insurance ist eine Organisation im Universum von Elite Dangerous, die vom 10.04.3301 bis
+  zum 10.04.3301 aktiv war. Sie wird häufig mit Better Green Developments in Verbindung gebracht.
+
 ---
 
 

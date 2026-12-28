@@ -8,11 +8,16 @@ mention_count: 3
 related_entities:
 - ambika
 - goulart-city
-bio: Union Party of Ambika is a organization in the Elite Dangerous universe, active
-  from 3302-08-04 to 3302-08-11. Frequently linked with Ambika, Goulart City. Authorities
-  in the Ambika system report severe famine and civil unrest. The Union Party of Ambika
-  has launched a campaign requesting pilots deliver food to Goulart City and neutralise
-  pirates operating in the system.
+bio: Union Party of Ambika is a organization in the Elite Dangerous universe, active from 3302-08-04 to
+  3302-08-11. Frequently linked with Ambika, Goulart City. Authorities in the Ambika system report severe
+  famine and civil unrest. The Union Party of Ambika has launched a campaign requesting pilots deliver
+  food to Goulart City and neutralise pirates operating in the system.
+bio_de: Union Party of Ambika ist eine Organisation im Universum von Elite Dangerous, die vom 04.08.3302
+  bis zum 11.08.3302 aktiv war. Sie wird häufig mit Ambika, Goulart City in Verbindung gebracht. Die Behörden
+  im System Ambika melden eine schwere Hungersnot und bürgerliche Unruhen. Die Union Party of Ambika hat
+  eine Kampagne gestartet, in der sie Piloten auffordert, Lebensmittel nach Goulart City zu liefern und
+  die im System tätigen Piraten auszuschalten.
+
 ---
 
 

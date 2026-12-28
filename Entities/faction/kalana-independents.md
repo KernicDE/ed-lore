@@ -11,9 +11,12 @@ related_entities:
 - bujold-enterprise
 - cutter-club
 - moore-prospect
-bio: 'A player-driven faction active during the superpower proxy conflict in the Mu
-  Koji system in late 3302, the Kalana Independents supported the Federal-aligned campaign
-  against Imperial forces.'
+bio: A player-driven faction active during the superpower proxy conflict in the Mu Koji system in late
+  3302, the Kalana Independents supported the Federal-aligned campaign against Imperial forces.
+bio_de: Die Kalana Independents waren eine von Spielern getriebene Fraktion, die im späten Jahr 3302 während
+  des Supermacht-Stellvertreterkonflikts im Mu-Koji-System aktiv war und die föderationsnahe Kampagne
+  gegen die imperialen Streitkräfte unterstützte.
+
 ---
 
 

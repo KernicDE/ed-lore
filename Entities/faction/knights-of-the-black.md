@@ -9,10 +9,14 @@ related_entities:
 - federal-navy
 - mars
 - sol
-bio: Knights of the Black is a organization in the Elite Dangerous universe, active
-  from 3301-06-14 to 3301-06-14. Frequently linked with Federal Navy, Sol. The Knights
-  of the Black, a group sworn to defend human systems against alien aggression, doubts
-  the official explanation for President Halsey's disappearance.
+bio: Knights of the Black is a organization in the Elite Dangerous universe, active from 3301-06-14 to
+  3301-06-14. Frequently linked with Federal Navy, Sol. The Knights of the Black, a group sworn to defend
+  human systems against alien aggression, doubts the official explanation for President Halsey's disappearance.
+bio_de: Knights of the Black ist eine Organisation im Universum von Elite Dangerous, die vom 3301-06-14
+  bis zum 3301-06-14 aktiv war. Sie wird häufig mit Federal Navy, Sol in Verbindung gebracht. Die Knights
+  of the Black, eine der Verteidigung menschlicher Systeme gegen fremde Aggression verschworene Gruppierung,
+  zweifeln die offizielle Erklärung für das Verschwinden von Präsident Halsey an.
+
 ---
 
 

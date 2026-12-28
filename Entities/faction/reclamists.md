@@ -9,8 +9,11 @@ related_entities:
 - imperial-citizen
 - prism
 - chione
-bio: 'Reclamists is a organization in the Elite Dangerous universe, active from 3302-08-13
-  to 3302-08-13. Frequently linked with Prism, Chione, Imperial Citizen. '
+bio: 'Reclamists is a organization in the Elite Dangerous universe, active from 3302-08-13 to 3302-08-13.
+  Frequently linked with Prism, Chione, Imperial Citizen. '
+bio_de: Reclamists ist eine Organisation im Universum von Elite Dangerous, die vom 13.08.3302 bis zum
+  13.08.3302 aktiv war. Häufig in Verbindung gebracht mit Prism, Chione und Imperial Citizen.
+
 ---
 
 

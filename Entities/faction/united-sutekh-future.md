@@ -10,13 +10,18 @@ related_entities:
 - sutekh
 - federation
 - archemides-gateway
-bio: United Sutekh Future is a organization in the Elite Dangerous universe, active
-  from 3303-02-16 to 3303-02-23. Frequently linked with Sutekh, Adad Exchange, Federation.
-  A Federal convoy is destroyed in the Sutekh system and the Imperial faction Adad
-  Exchange attempts to recover military intelligence from the wreckage. United Sutekh
-  Future triumphs over the Adad Exchange in the Sutekh system, preventing Imperial
-  forces from recovering sensitive Federal military intelligence from a destroyed
-  convoy.
+bio: United Sutekh Future is a organization in the Elite Dangerous universe, active from 3303-02-16 to
+  3303-02-23. Frequently linked with Sutekh, Adad Exchange, Federation. A Federal convoy is destroyed
+  in the Sutekh system and the Imperial faction Adad Exchange attempts to recover military intelligence
+  from the wreckage. United Sutekh Future triumphs over the Adad Exchange in the Sutekh system, preventing
+  Imperial forces from recovering sensitive Federal military intelligence from a destroyed convoy.
+bio_de: United Sutekh Future ist eine Organisation im Elite-Dangerous-Universum, die von 3303-02-16 bis
+  3303-02-23 aktiv war. Häufig wird sie in Verbindung mit Sutekh, Adad Exchange und der Föderation gebracht.
+  Ein Konvoi der Föderation wird im Sutekh-System zerstört, und die imperiale Fraktion Adad Exchange versucht,
+  militärische Informationen aus den Trümmern zu bergen. United Sutekh Future setzt sich gegen Adad Exchange
+  im Sutekh-System durch und verhindert so, dass imperiale Streitkräfte sensible militärische Informationen
+  der Föderation aus einem zerstörten Konvoi bergen.
+
 ---
 
 

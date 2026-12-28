@@ -11,9 +11,12 @@ related_entities:
 - alliance
 - interstellar-press
 - alioth
-bio: 'An independent media organisation active between 3301 and 3302, Radio Sidewinder
-  maintained close ties to the Fuel Rats and covered exploration events including expeditions
-  to Sagittarius A*.'
+bio: An independent media organisation active between 3301 and 3302, Radio Sidewinder maintained close
+  ties to the Fuel Rats and covered exploration events including expeditions to Sagittarius A*.
+bio_de: Radio Sidewinder war eine unabhängige Medienorganisation, die zwischen 3301 und 3302 aktiv war.
+  Sie pflegte enge Beziehungen zu den Fuel Rats und berichtete über Explorationsereignisse, darunter Expeditionen
+  nach Sagittarius A*.
+
 ---
 
 

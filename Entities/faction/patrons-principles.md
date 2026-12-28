@@ -11,9 +11,12 @@ related_entities:
 - volungu
 - liaedin
 - sirius-corporation
-bio: 'An Empire-aligned organisation from Liaedin, Patron''s Principles triggered a
-  skirmish between Imperial and Federal forces in Volungu in early 3301 when it attempted
-  unauthorised territorial expansion.'
+bio: An Empire-aligned organisation from Liaedin, Patron's Principles triggered a skirmish between Imperial
+  and Federal forces in Volungu in early 3301 when it attempted unauthorised territorial expansion.
+bio_de: Patron's Principles, eine Organisation aus Liaedin mit Nähe zum Imperium, löste Anfang 3301 in
+  Volungu eine Scharmützel zwischen imperialen und föderalen Kräften aus, als sie einen nicht genehmigten
+  Gebietsausbau versuchte.
+
 ---
 
 

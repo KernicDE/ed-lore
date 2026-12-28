@@ -8,12 +8,17 @@ mention_count: 2
 related_entities:
 - cenker-city
 - gucumadhyas
-bio: Utopia Commune is a organization in the Elite Dangerous universe, active from
-  3303-04-14 to 3303-04-21. Frequently linked with Cenker City, Gucumadhyas. The Utopia
-  Commune has issued a request for zirconium, conductive ceramics, and strange wake
-  solutions for a forthcoming research and development programme. The Utopia Commune's
-  campaign for materials reached a successful conclusion, with commodities delivered
+bio: Utopia Commune is a organization in the Elite Dangerous universe, active from 3303-04-14 to 3303-04-21.
+  Frequently linked with Cenker City, Gucumadhyas. The Utopia Commune has issued a request for zirconium,
+  conductive ceramics, and strange wake solutions for a forthcoming research and development programme.
+  The Utopia Commune's campaign for materials reached a successful conclusion, with commodities delivered
   for a forthcoming research and development programme.
+bio_de: Utopia Commune ist eine Organisation im Elite-Dangerous-Universum, die vom 14.04.3303 bis zum
+  21.04.3303 aktiv war. Sie wird häufig mit Cenker City, Gucumadhyas in Verbindung gebracht. Utopia Commune
+  hat Zirkonium, leitfähige Keramiken und Strange Wake Solutions für ein bevorstehendes Forschungs- und
+  Entwicklungsprogramm angefragt. Die Materialkampagne von Utopia Commune endete erfolgreich, wobei Waren
+  für das bevorstehende Forschungs- und Entwicklungsprogramm geliefert wurden.
+
 ---
 
 

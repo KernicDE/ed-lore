@@ -11,11 +11,16 @@ related_entities:
 - better-green-developments
 - roach-investment-banking
 - worster-insurance
-bio: Sirius Finance is a organization in the Elite Dangerous universe, active from
-  3301-04-10 to 3301-04-10. Frequently linked with Worster Insurance, Better Green
-  Developments. Shadow President Hudson attended the 153rd annual Exphiay Bankers'
-  Ball alongside Frank Hall of Gallant Investment, Paul Wiggins of Wiggins Development
-  Trust, and Patricia Spellman of Sirius Finance.
+bio: Sirius Finance is a organization in the Elite Dangerous universe, active from 3301-04-10 to 3301-04-10.
+  Frequently linked with Worster Insurance, Better Green Developments. Shadow President Hudson attended
+  the 153rd annual Exphiay Bankers' Ball alongside Frank Hall of Gallant Investment, Paul Wiggins of Wiggins
+  Development Trust, and Patricia Spellman of Sirius Finance.
+bio_de: Sirius Finance ist eine Organisation im Universum von Elite Dangerous, die vom 10.04.3301 bis
+  zum 10.04.3301 aktiv war. Sie wird häufig in Verbindung mit Worster Insurance und Better Green Developments
+  gebracht. Shadow President Hudson nahm zusammen mit Frank Hall von Gallant Investment, Paul Wiggins
+  von Wiggins Development Trust und Patricia Spellman von Sirius Finance am 153. jährlichen Exphiay Bankers’
+  Ball teil.
+
 ---
 
 

@@ -11,9 +11,12 @@ related_entities:
 - alliance-defence-force
 - council-of-admirals
 - alliance-tribune
-bio: 'Old Worlds Gazette is a organization in the Elite Dangerous universe, active
-  from 3308-09-23 to 3308-09-23. Frequently linked with Alliance Defence Force, HIP
-  22460, Alliance. '
+bio: 'Old Worlds Gazette is a organization in the Elite Dangerous universe, active from 3308-09-23 to
+  3308-09-23. Frequently linked with Alliance Defence Force, HIP 22460, Alliance. '
+bio_de: Old Worlds Gazette ist eine Organisation im Universum von Elite Dangerous, die vom 23.09.3308
+  bis zum 23.09.3308 aktiv war. Sie wird häufig mit der Alliance Defence Force, HIP 22460 und der Allianz
+  in Verbindung gebracht.
+
 ---
 
 

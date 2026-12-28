@@ -11,9 +11,12 @@ related_entities:
 - norma-expanse
 - sol
 - sirius-corporation
-bio: 'A Federal scientific organisation based at Mars High, Mars High Astrocartography
-  contributed to deep-space cartography efforts targeting the Formidine Rift, Norma
-  Expanse and Beagle Point in 3302.'
+bio: A Federal scientific organisation based at Mars High, Mars High Astrocartography contributed to deep-space
+  cartography efforts targeting the Formidine Rift, Norma Expanse and Beagle Point in 3302.
+bio_de: Mars High Astrocartography ist eine föderale wissenschaftliche Organisation mit Sitz am Sternenhafen
+  Mars High und trug 3302 zur Tiefraum-Kartografie im Zielgebiet Formidine Rift, Norma Expanse und Beagle
+  Point bei.
+
 ---
 
 

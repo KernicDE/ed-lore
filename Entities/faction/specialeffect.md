@@ -8,11 +8,16 @@ mention_count: 1
 related_entities:
 - vesper-m4
 - slough
-bio: SpecialEffect is a organization in the Elite Dangerous universe, active from
-  3301-02-21 to 3301-02-21. Frequently linked with Vesper-M4, Slough. An anonymous
-  donor contributed a case of rare Vesperian Nectar to SpecialEffect, a charity enhancing
-  quality of life for people with physical disabilities. Commander Angel Rose is holding
-  private auctions throughout the day on behalf of SpecialEffect.
+bio: SpecialEffect is a organization in the Elite Dangerous universe, active from 3301-02-21 to 3301-02-21.
+  Frequently linked with Vesper-M4, Slough. An anonymous donor contributed a case of rare Vesperian Nectar
+  to SpecialEffect, a charity enhancing quality of life for people with physical disabilities. Commander
+  Angel Rose is holding private auctions throughout the day on behalf of SpecialEffect.
+bio_de: SpecialEffect ist eine Organisation im Elite-Dangerous-Universum, die vom 21.02.3301 bis zum 21.02.3301
+  aktiv war. Sie wird häufig mit Vesper-M4, Slough in Verbindung gebracht. Ein anonymer Spender spendete
+  SpecialEffect eine Kiste seltenen Vesperian Nectar, eine wohltätige Organisation, die die Lebensqualität
+  von Menschen mit körperlichen Behinderungen verbessert. Commander Angel Rose veranstaltet im Auftrag
+  von SpecialEffect den ganzen Tag über private Auktionen.
+
 ---
 
 

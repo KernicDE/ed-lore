@@ -5,17 +5,20 @@ type: faction
 first_seen_date: '3301-07-14'
 last_seen_date: '3301-07-29'
 mention_count: 4
-
 related_entities:
 - newton-dock
 - bd-02-4304
 - dajoar
 - eleu
 - 20-ophiuchi
-bio: Newton Dock Medical is the medical authority at Newton Dock in the BD-02 4304 system.
-  Led by Chief Medical Officer Carl Simmons, it coordinated the initial response to the
-  Cerberus Plague outbreak and later confirmed that Ceremonial Heike Tea contained ingredients
-  capable of curing the pathogen.
+bio: Newton Dock Medical is the medical authority at Newton Dock in the BD-02 4304 system. Led by Chief
+  Medical Officer Carl Simmons, it coordinated the initial response to the Cerberus Plague outbreak and
+  later confirmed that Ceremonial Heike Tea contained ingredients capable of curing the pathogen.
+bio_de: Newton Dock Medical ist die medizinische Behörde an Newton Dock im System BD-02 4304. Unter der
+  Leitung von Oberarzt Carl Simmons koordinierte die Einrichtung die erste Reaktion auf den Ausbruch der
+  Cerberus-Seuche und bestätigte später, dass Zeremonieller Heike-Tee Bestandteile enthielt, die zur Heilung
+  des Krankheitserregers geeignet waren.
+
 ---
 
 

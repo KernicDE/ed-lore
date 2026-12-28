@@ -11,8 +11,11 @@ related_entities:
 - athena
 - darboux-orbital
 - slough-orbital
-bio: 'Lomas Racing News is a media in the Elite Dangerous universe, active from 3301-08-26
-  to 3301-08-26. Frequently linked with XYZ Fight Club, Athena. '
+bio: 'Lomas Racing News is a media in the Elite Dangerous universe, active from 3301-08-26 to 3301-08-26.
+  Frequently linked with XYZ Fight Club, Athena. '
+bio_de: Lomas Racing News ist ein Medienunternehmen im Universum von Elite Dangerous, das vom 26.08.3301
+  bis zum 26.08.3301 aktiv war. Es wird häufig mit XYZ Fight Club in Verbindung gebracht, Athena.
+
 ---
 
 

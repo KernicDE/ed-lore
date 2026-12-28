@@ -11,13 +11,18 @@ related_entities:
 - silver-universal-plc
 - emperors-grace
 - hr-706
-bio: Silver Allied Network is a media in the Elite Dangerous universe, active from
-  3301-04-20 to 3301-04-27. Frequently linked with Mictlan, Nehet, Emperor's Grace.
-  There, investigators found a rogue division of the LTT 9810 Silver Allied Network
-  had been providing financial consultancy to Imperial crime families. Forensic accountants
-  working for Princess Arissa Lavigny-Duval uncovered that rogue members of Silver
-  Allied Network channelled attack funds through Silver Universal Plc to an account
-  in HR 706.
+bio: Silver Allied Network is a media in the Elite Dangerous universe, active from 3301-04-20 to 3301-04-27.
+  Frequently linked with Mictlan, Nehet, Emperor's Grace. There, investigators found a rogue division
+  of the LTT 9810 Silver Allied Network had been providing financial consultancy to Imperial crime families.
+  Forensic accountants working for Princess Arissa Lavigny-Duval uncovered that rogue members of Silver
+  Allied Network channelled attack funds through Silver Universal Plc to an account in HR 706.
+bio_de: Silver Allied Network ist eine Medienorganisation im Universum von Elite Dangerous, die vom 3301-04-20
+  bis zum 3301-04-27 aktiv war. Häufig in Verbindung gebracht mit Mictlan, Nehet und Emperor's Grace.
+  Dort entdeckten Ermittler, dass eine abtrünnige Abteilung von LTT 9810 Silver Allied Network kaiserlichen
+  Verbrecherfamilien Finanzberatung geleistet hatte. Forensische Buchhalter, die für Prinzessin Arissa
+  Lavigny-Duval arbeiteten, deckten auf, dass abtrünnige Mitglieder von Silver Allied Network Angriffsgelder
+  über Silver Universal Plc auf ein Konto in HR 706 geleitet hatten.
+
 ---
 
 
