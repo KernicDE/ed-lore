@@ -60,6 +60,7 @@ website/public/data/
 
 # Local development artifacts
 .cache/
+.worktrees/
 *.log
 scripts/audio_generation.log
 
