@@ -18,7 +18,9 @@ export default function YearNavigation({ years, currentDate, onYearSelect, onMon
   const currentMonth = currentDate.split('-')[1];
   const monthNumber = Number(currentMonth);
   const hasActiveMonth = Number.isInteger(monthNumber) && monthNumber >= 1 && monthNumber <= 12;
-  const monthLabels = months[lang];
+  const monthEntries = months[lang]
+    .map((label, index) => ({ label, month: String(index + 1).padStart(2, '0') }))
+    .reverse();
 
   useEffect(() => {
     const nav = navRef.current;
@@ -80,9 +82,8 @@ export default function YearNavigation({ years, currentDate, onYearSelect, onMon
             </button>
             {isCurrentYear && (
               <div id={monthGroupId} className="month-rail" role="group" aria-label={`${year}: ${t('jumpToMonth')}`}>
-                {monthLabels.map((monthLabel, index) => {
-                  const month = String(index + 1).padStart(2, '0');
-                  const isCurrentMonth = hasActiveMonth && monthNumber === index + 1;
+                {monthEntries.map(({ label: monthLabel, month }) => {
+                  const isCurrentMonth = hasActiveMonth && monthNumber === Number(month);
                   return (
                     <button
                       ref={isCurrentMonth ? activeRef : undefined}

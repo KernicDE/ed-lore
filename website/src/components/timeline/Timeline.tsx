@@ -1,4 +1,4 @@
-import { useState, useRef, useCallback, useEffect, useMemo } from 'react';
+import { useState, useRef, useCallback, useEffect, useMemo, memo } from 'react';
 import { useLanguage } from '../../i18n/LanguageContext';
 import { useTranslations } from '../../i18n/TranslationsContext';
 
@@ -187,7 +187,7 @@ const categoryButtons: { key: string; labelKey: string; borderColor: string; act
   { key: 'cmdr-log', labelKey: 'categoryCmdrLogs', borderColor: 'var(--elite-green-dim)', activeBg: 'var(--bg-elevated)', activeColor: 'var(--elite-green)' },
 ];
 
-export default function Timeline({
+function Timeline({
   articles,
   bodies,
   bodiesError,
@@ -393,55 +393,64 @@ export default function Timeline({
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
+    const visibleItems = new Map<string, HTMLDivElement>();
+
     const update = () => {
       onScrollUpdate?.(el.scrollTop, el.clientHeight);
-
-      // Compute visible articles (within viewport + padding)
-      const visibleUuids: string[] = [];
       const containerRect = el.getBoundingClientRect();
-      const pad = 200; // Include articles just above/below viewport
-      itemRefs.current.forEach((itemEl, uuid) => {
-        const rect = itemEl.getBoundingClientRect();
-        const top = rect.top - containerRect.top;
-        const bottom = rect.bottom - containerRect.top;
-        if (bottom >= -pad && top <= el.clientHeight + pad) {
-          visibleUuids.push(uuid);
-        }
-      });
-      onVisibleArticlesChange?.(visibleUuids);
+      const viewportCenter = el.clientHeight / 2;
+      let closest: { idx: number; dist: number } | null = null;
 
-      // Also update center date for context panel
-      let closest: { idx: number; dist: number } = { idx: 0, dist: Infinity };
-      itemRefs.current.forEach((itemEl, uuid) => {
+      visibleItems.forEach((itemEl, uuid) => {
         const rect = itemEl.getBoundingClientRect();
-        const containerRect = el.getBoundingClientRect();
         const top = rect.top - containerRect.top;
         const bottom = rect.bottom - containerRect.top;
-        const containsCenter = top <= el.clientHeight / 2 && bottom >= el.clientHeight / 2;
+        const containsCenter = top <= viewportCenter && bottom >= viewportCenter;
         const itemCenter = top + rect.height / 2;
-        const dist = containsCenter ? 0 : Math.abs(itemCenter - el.clientHeight / 2);
-        if (dist < closest.dist) {
+        const dist = containsCenter ? 0 : Math.abs(itemCenter - viewportCenter);
+        if (!closest || dist < closest.dist) {
           closest = { idx: articleIndexByUuid.get(uuid) ?? 0, dist };
         }
       });
-      const art = articles[closest.idx];
-      if (art) onCenterDateChange(art.date);
+
+      if (closest) {
+        const art = articles[(closest as { idx: number }).idx];
+        if (art) onCenterDateChange(art.date);
+      }
     };
+
+    const intersectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        const uuid = (entry.target as HTMLElement).dataset.uuid;
+        if (!uuid) return;
+        if (entry.isIntersecting) visibleItems.set(uuid, entry.target as HTMLDivElement);
+        else visibleItems.delete(uuid);
+      });
+      const visibleUuids = Array.from(visibleItems.keys())
+        .sort((a, b) => (articleIndexByUuid.get(a) ?? 0) - (articleIndexByUuid.get(b) ?? 0));
+      onVisibleArticlesChange?.(visibleUuids);
+      update();
+    }, { root: el, rootMargin: '200px 0px', threshold: 0 });
+
+    itemRefs.current.forEach((itemEl) => intersectionObserver.observe(itemEl));
+
     let frame = 0;
-    const onScroll = () => {
+    const scheduleUpdate = () => {
       if (frame) return;
       frame = requestAnimationFrame(() => {
         frame = 0;
         update();
       });
     };
-    el.addEventListener('scroll', onScroll, { passive: true });
-    const resizeObserver = new ResizeObserver(update);
+    el.addEventListener('scroll', scheduleUpdate, { passive: true });
+    const resizeObserver = new ResizeObserver(scheduleUpdate);
     Array.from(el.children).forEach((child) => resizeObserver.observe(child));
     update();
+
     return () => {
-      el.removeEventListener('scroll', onScroll);
+      el.removeEventListener('scroll', scheduleUpdate);
       if (frame) cancelAnimationFrame(frame);
+      intersectionObserver.disconnect();
       resizeObserver.disconnect();
     };
   }, [articles, articleIndexByUuid, onCenterDateChange, onScrollUpdate, onVisibleArticlesChange, selectedArticle?.uuid]);
@@ -763,3 +772,5 @@ export default function Timeline({
     </div>
   );
 }
+
+export default memo(Timeline);

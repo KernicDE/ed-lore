@@ -103,6 +103,9 @@ function AppShellInner() {
   const explicitArticleDeepLink = useRef(false);
   const restoringCategories = useRef(false);
   const visibleUuidsRef = useRef<string[]>([]);
+  const pendingVisibleUuids = useRef<string[]>([]);
+  const pendingCenterDate = useRef('3312-12-31');
+  const contextUpdateTimer = useRef<number | null>(null);
   const scrollPersistTimer = useRef<number | null>(null);
   const persistStateRef = useRef<() => void>(() => {});
 
@@ -322,9 +325,28 @@ function AppShellInner() {
     setSelectedArticle(null);
   }, [activeCategories]);
 
-  const handleCenterDateChange = useCallback((date: string) => {
-    setCurrentDate(date);
+  const scheduleContextUpdate = useCallback(() => {
+    if (contextUpdateTimer.current !== null) return;
+    contextUpdateTimer.current = window.setTimeout(() => {
+      contextUpdateTimer.current = null;
+      setCurrentDate(pendingCenterDate.current);
+      const next = pendingVisibleUuids.current;
+      const previous = visibleUuidsRef.current;
+      if (previous.length !== next.length || next.some((uuid, index) => uuid !== previous[index])) {
+        visibleUuidsRef.current = next;
+        setVisibleUuids(next);
+      }
+    }, 80);
   }, []);
+
+  useEffect(() => () => {
+    if (contextUpdateTimer.current !== null) clearTimeout(contextUpdateTimer.current);
+  }, []);
+
+  const handleCenterDateChange = useCallback((date: string) => {
+    pendingCenterDate.current = date;
+    scheduleContextUpdate();
+  }, [scheduleContextUpdate]);
 
   const handleArticleSelect = useCallback((article: Article | null) => {
     cancelRestoration();
@@ -352,11 +374,9 @@ function AppShellInner() {
   }, []);
 
   const handleVisibleArticlesChange = useCallback((uuids: string[]) => {
-    const previous = visibleUuidsRef.current;
-    if (previous.length === uuids.length && previous.every((uuid, index) => uuid === uuids[index])) return;
-    visibleUuidsRef.current = uuids;
-    setVisibleUuids(uuids);
-  }, []);
+    pendingVisibleUuids.current = uuids;
+    scheduleContextUpdate();
+  }, [scheduleContextUpdate]);
 
   const handleArticleNavigate = useCallback((uuid: string) => {
     cancelRestoration();
@@ -431,6 +451,12 @@ function AppShellInner() {
       }));
   }, [sortedArticles, visibleUuids]);
 
+  const articleCounts = useMemo(() => ({
+    galnet: articles.filter((a) => (a.category || 'galnet') === 'galnet').length,
+    chronicle: articles.filter((a) => a.category === 'chronicle').length,
+    cmdrLog: articles.filter((a) => a.category === 'cmdr-log').length,
+  }), [articles]);
+
   if (loading) return <StateMessage title={t('loadingArchive')} skeleton />;
 
   if (loadError) {
@@ -460,11 +486,7 @@ function AppShellInner() {
           onRestorationComplete={handleRestorationComplete}
           activeCategories={activeCategories}
           onToggleCategory={handleToggleCategory}
-          articleCounts={{
-            galnet: articles.filter((a) => (a.category || 'galnet') === 'galnet').length,
-            chronicle: articles.filter((a) => a.category === 'chronicle').length,
-            cmdrLog: articles.filter((a) => a.category === 'cmdr-log').length,
-          }}
+          articleCounts={articleCounts}
         />
         <ContextSheet open={contextOpen} onClose={() => setContextOpen(false)} label={t('contextTitle')} closeLabel={t('close')}>
           <ContextPanel
@@ -474,11 +496,7 @@ function AppShellInner() {
             visibleArticles={visibleArticles}
             activeCategories={activeCategories}
             onToggleCategory={handleToggleCategory}
-            articleCounts={{
-              galnet: articles.filter((a) => (a.category || 'galnet') === 'galnet').length,
-              chronicle: articles.filter((a) => a.category === 'chronicle').length,
-              cmdrLog: articles.filter((a) => a.category === 'cmdr-log').length,
-            }}
+            articleCounts={articleCounts}
           />
         </ContextSheet>
       </main>
