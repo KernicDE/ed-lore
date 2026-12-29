@@ -207,7 +207,7 @@ def generate_one(tts: "ptts.TTS", text: str, output_path: Path, ffmpeg_bin: str)
                 pass
 
 
-def build_queue(articles, manifest, audio_dir, cfg, voice, batch_size=0):
+def build_queue(articles, manifest, audio_dir, cfg, voice, batch_size=0, trust_manifest=False):
     queue_new = []
     queue_refresh = []
     missing_files = 0
@@ -215,9 +215,9 @@ def build_queue(articles, manifest, audio_dir, cfg, voice, batch_size=0):
         tts_text = build_tts_text(fm, body, cfg)
         text_hash = compute_hash(tts_text, cfg["model"], voice)
         output_path = audio_dir / f"{uuid}.mp3"
-        if manifest.get(uuid) == text_hash and output_path.exists():
-            continue
-        if manifest.get(uuid) == text_hash and not output_path.exists():
+        if manifest.get(uuid) == text_hash:
+            if trust_manifest or output_path.exists():
+                continue
             missing_files += 1
         item = (uuid, tts_text, output_path, text_hash)
         if uuid not in manifest:
@@ -231,8 +231,6 @@ def build_queue(articles, manifest, audio_dir, cfg, voice, batch_size=0):
 
 
 def main():
-    import ptts
-
     parser = argparse.ArgumentParser(description="Generate TTS audio for GalNet articles")
     parser.add_argument("--lang", choices=["en", "de"], default="en",
                         help="Language to generate (de = articles with body_de only)")
@@ -241,6 +239,8 @@ def main():
     parser.add_argument("--threads", type=int, default=0,
                         help="CPU threads for Phonon (0 = all available cores)")
     parser.add_argument("--max-runtime", type=int, default=0, help="Max runtime in seconds (0 = no limit)")
+    parser.add_argument("--trust-manifest", action="store_true",
+                        help="Skip items whose manifest hash matches without requiring local MP3 files (MP3s already on R2)")
     args = parser.parse_args()
 
     cfg = LANG_CONFIG[args.lang]
@@ -283,7 +283,8 @@ def main():
     reverse = args.sort == "recent"
     articles.sort(key=lambda x: str(x[1].get("date", "")), reverse=reverse)
 
-    queue, missing_files = build_queue(articles, manifest, audio_dir, cfg, voice, args.batch_size)
+    queue, missing_files = build_queue(articles, manifest, audio_dir, cfg, voice, args.batch_size,
+                                        trust_manifest=args.trust_manifest)
     new_count = sum(1 for item in queue if item[0] not in manifest)
 
     valid_uuids = {uuid for uuid, _, _ in articles}
@@ -316,6 +317,8 @@ def main():
     if not ffmpeg_bin:
         print("ERROR: ffmpeg not found (install ffmpeg or imageio-ffmpeg). Aborting before TTS synthesis.", file=sys.stderr, flush=True)
         sys.exit(1)
+    import ptts
+
     print(f"Using ffmpeg: {ffmpeg_bin}", flush=True)
 
     start_time = time.monotonic()

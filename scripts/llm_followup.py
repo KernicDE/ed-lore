@@ -123,11 +123,11 @@ def entity_candidates(processed, cap):
     return result
 
 
-def update_arc(arc_id, new_phases, client, dry_run):
+def update_arc(arc_id, new_phases, client, dry_run, force_outcome=False):
     path = ROOT / "Entities" / "Arcs" / f"{arc_id}.md"
     head, full = frontmatter(path)
     fm = yaml.safe_load(head)
-    count = 0
+    all_items = []
     for article in (ROOT / "Archive").rglob("*.md"):
         try:
             ahead, _ = frontmatter(article)
@@ -135,16 +135,25 @@ def update_arc(arc_id, new_phases, client, dry_run):
         except Exception:
             continue
         if afm and afm.get("arc_id") == arc_id:
-            count += 1
-    fm["article_count"] = count
+            all_items.append((str(afm.get("date", "")), str(afm.get("title", ""))))
+    all_items.sort(key=lambda x: (x[0], x[1]))
+    ordered_phases = []
+    for d, t in all_items:
+        phase = f"{t} ({d})"
+        if phase not in ordered_phases:
+            ordered_phases.append(phase)
+    fm["article_count"] = len(all_items)
+    fm["phases"] = ordered_phases
     clean_phases = [p for p in new_phases if isinstance(p, str)]
-    for phase in clean_phases:
-        if phase not in (fm.get("phases") or []):
-            fm.setdefault("phases", []).append(phase)
-    if not dry_run and clean_phases:
+    if not dry_run and (clean_phases or force_outcome):
+        if force_outcome:
+            phases_text = ("Complete chronological development of this storyline (including retrospectively "
+                           "linked background/prequel articles):\n" + "\n".join(ordered_phases))
+        else:
+            phases_text = "\n".join(clean_phases)
         prompt = OUTCOME_PROMPT.format(
             name=fm.get("name", arc_id), outcome=fm.get("outcome", ""),
-            new_phases="\n".join(clean_phases),
+            new_phases=phases_text,
         )
         fields, _ = call_kimi(client, prompt)
         outcome = fields.get("outcome")
@@ -162,7 +171,7 @@ def update_arc(arc_id, new_phases, client, dry_run):
     except Exception:
         atomic_write(path, full)
         raise
-    print(f"ARC {arc_id}: {count} articles, +{len(clean_phases)} phase(s)")
+    print(f"ARC {arc_id}: {len(all_items)} articles, {len(ordered_phases)} phase(s)")
 
 
 SELF_TALK_RE = re.compile(r"\?\s*(Nein|No)\s*[:.]", re.I)
@@ -313,9 +322,9 @@ def main():
     args = parser.parse_args()
 
     state_file = os.environ.get("RUN_STATE_FILE", "/tmp/llm_run_state.json")
-    processed = []
-    if os.path.exists(state_file):
-        processed = json.load(open(state_file, encoding="utf-8")).get("processed", [])
+    state = json.load(open(state_file, encoding="utf-8")) if os.path.exists(state_file) else {}
+    processed = state.get("processed", [])
+    backfill_arcs = state.get("backfill_arcs") or {}
     if not processed:
         print("No processed articles in run state - running entity backlog fallback")
 
@@ -330,6 +339,9 @@ def main():
                 arcs.setdefault(item["arc_id"], []).append(phase)
             except Exception as err:
                 log_error("llm_followup", "arc_scan", str(err), path=item.get("path"), exc=err)
+    for bf_arc, bf_count in backfill_arcs.items():
+        if bf_count and bf_arc not in arcs:
+            arcs[bf_arc] = []
 
     batch_size = max(1, args.batch_size)
     batches = [entities[i:i + batch_size] for i in range(0, len(entities), batch_size)]
@@ -393,7 +405,8 @@ def main():
         if not quota_stop:
             for arc_id, phases in arcs.items():
                 try:
-                    update_arc(arc_id, phases, client, dry_run=False)
+                    force = bool(backfill_arcs.get(arc_id))
+                    update_arc(arc_id, phases, client, dry_run=False, force_outcome=force)
                     done_a += 1
                 except StopIteration as stop:
                     print(str(stop))

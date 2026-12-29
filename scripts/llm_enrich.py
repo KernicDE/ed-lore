@@ -510,6 +510,7 @@ def apply_fields(path, fields):
         if arc_path is not None and arc_path.exists():
             arc_path.unlink()
         raise
+    return {"arc_id": new["arc_id"], "new_arc": arc_id if arc_to_create is not None else None}
 
 
 def fetch_quota(client):
@@ -532,9 +533,8 @@ def _process_one(client, date, path, arc_ids):
         )
         fields, usage = call_kimi(client, prompt)
         with _APPLY_LOCK:
-            apply_fields(path, fields)
-        arc_id = fields.get("arc_id") if isinstance(fields.get("arc_id"), str) else None
-        return {"ok": True, "rel": rel, "usage": usage, "arc_id": arc_id}
+            meta = apply_fields(path, fields)
+        return {"ok": True, "rel": rel, "usage": usage, "arc_id": meta["arc_id"], "new_arc": meta["new_arc"]}
     except StopIteration:
         raise
     except Exception as err:
@@ -567,7 +567,10 @@ def main():
     print(f"{len(candidates)} article(s) selected (cap {args.max_articles})")
     for date, p in candidates:
         print(f"  {date}  {p.relative_to(ROOT)}")
-    if args.dry_run or not candidates:
+    if args.dry_run:
+        return
+    if not candidates:
+        write_state({"processed": [], "articles_done": 0, "tokens_this_run": 0, "failed": [], "new_arcs": []})
         return
 
     if not os.environ.get("KIMI_API_KEY"):
@@ -584,6 +587,7 @@ def main():
         write_state({
             "processed": processed, "articles_done": done,
             "tokens_this_run": tokens_run, "failed": failed,
+            "new_arcs": sorted({p["new_arc"] for p in processed if p.get("new_arc")}),
         })
 
     def record_result(res):
@@ -592,7 +596,7 @@ def main():
         if res["ok"]:
             done += 1
             record_failure(res["rel"], False)
-            processed.append({"path": res["rel"], "arc_id": res["arc_id"]})
+            processed.append({"path": res["rel"], "arc_id": res["arc_id"], "new_arc": res.get("new_arc")})
             print(f"OK {res['rel']}")
         else:
             record_failure(res["rel"], True)

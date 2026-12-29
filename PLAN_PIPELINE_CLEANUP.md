@@ -1,6 +1,6 @@
 # Plan: Übergang vom Backlog- zum Normalbetrieb (Pipeline-Cleanup & Unified Workflow)
 
-**Status:** Geplant, Ausführung nach Ende der Audio-Backlog-Kette.  
+**Status:** Ausgeführt (Cutover durchgeführt nach Erfüllung des Gates `de: 0, en: 0` – Dokument dient als Archiv/Referenz der Umsetzung).  
 **Erstellt:** 2026-12-29.  
 **Referenz-Snapshot bei Erstellung:** Artikel 2.603/2.603 (100 %) mit `summary` und allen DE-Feldern (`summary_de`…`body_de`); Arcs 68/68 übersetzt; Entities ohne offene kurze `bio` (`bio_de` auf allen übersetzbaren `bio`s), 431 lange `## Biography`-Volltexte vollständig in `bio_de` übersetzt und live. Audio-Stand laut `python3 scripts/audio_remaining.py`: `{"de": 0, "en": 414}` – DE ist komplett auf Phonon **Mika**, EN läuft abschließend auf Phonon **Teddy** (Hash-Rest wird laufend kleiner; Soll beim Start dieses Plans: `{"de": 0, "en": 0}`).
 

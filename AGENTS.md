@@ -195,11 +195,15 @@ Monitor deployment status at: https://github.com/KernicDE/ed-lore/actions
 
 ## 6b. Automated Enrichment & Translation (Kimi API)
 
-Workflow: `.github/workflows/enrich-translate.yml` (every 15 min via cron + manual `workflow_dispatch`). Commits use `[skip ci]`; the hourly audio workflow builds and deploys the new content (no deploy/audio collisions).
-Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untranslated (no `*_de` fields) articles, newest first, and enriches/translates them via the Kimi API (OpenAI-compatible).
+Workflow: `.github/workflows/enrich-translate.yml` (`name: Enrich & Translate (Kimi)`, hourly backup cron `'11 * * * *'` + `workflow_dispatch` — external `:07` `workflow_dispatch` trigger is the reliable hourly primary trigger because GitHub `schedule` crons fire very sparsely on this repo). This is the **single unified steady-state workflow** for all content and audio:
+1. Job `detect`: `python3 scripts/fetch.py --api-only --no-overwrite` (non-destructive, never overwrites existing `Archive/` files), commits/pushes only new `Archive/` files, checks pending unenriched/untranslated articles (plus `inputs.arc_backfill_now`); if nothing to do (`has_work=false`, the normal hourly case), jobs `process` and Pages build/deploy are skipped and the run finishes in ~30–45s. `dry_run: true` skips fetch/push and runs `llm_enrich.py --dry-run` only.
+2. Job `process` (if `has_work`): `llm_enrich.py` (cap `max_articles` input, default 50) → `scripts/llm_arc_backfill.py` (arc backfill for new arcs) → `llm_followup.py` (entity `bio_de` + arc maintenance, `entity_cap` input default 40) → `validate_enrichment.py` (informational) → `generate_audio.py --trust-manifest` for EN + DE (`audio_minutes` input default 10 min per language, only new/unmatched hashes) → `sync_audio_to_r2.py` for EN + DE → `llm_errors.py summary` (Step Summary) → resilient push: (9a) content (`Archive/`, `Entities/`, `llm_usage_state.json`, `logs/llm_errors.jsonl`) via `git pull --rebase --autostash -X theirs` + push (5 retries), then (9b) `audio_manifest*.json` via backup + `reset --hard origin/main` + key-union merge `{**remote, **local}` + push (5 retries; never `|| true` on final failure). All run via `GITHUB_TOKEN` commits (`[skip ci]` on internal commits).
+3. Pages build + deploy (`build_pages` / `deploy_pages` jobs) run **directly inside this workflow** on `built_sha` exported by `process` (exact pushed commit) using `build_graph.py` + Astro `pnpm install`/`pnpm build` + `upload-pages-artifact` / `deploy-pages` (`pages` concurrency group, `cancel-in-progress: false`). Crucial: pushes by Actions `GITHUB_TOKEN` **never trigger `on: push` workflows** (`deploy.yml`), regardless of `[skip ci]`. `deploy.yml` remains for user code pushes and manual deploys; `.github/workflows/full-bio-de.yml` remains a manual maintenance workflow.
+
+Script: `scripts/llm_enrich.py` — finds unenriched (no `summary`) and untranslated (no `*_de` fields) articles, newest first, and enriches/translates them via the Kimi API (OpenAI-compatible). Writes `new_arcs` (slugs of arcs created in this run) into `RUN_STATE_FILE`.
 
 **Throttling (50% headroom rule, still enforced with parallel workers):**
-- Priority order: `llm_enrich.py` articles always run first (default cap 200 via `max_articles` / `MAX_ARTICLES`), then the entity/arc follow-up runs with its own entity cap (`MAX_ENTITIES` var, default **2000**) so the full remaining entity backlog is translated in one pass
+- Priority order: articles first (`llm_enrich.py`), then arc backfill, then entity/arc follow-up, then new audio synthesis (`--trust-manifest`); default caps are sized for steady-state small batches (50 articles, 40 entities, 10 min audio per language)
 - Parallel workers: default **4** (`KIMI_WORKERS` / `--workers` / Actions variable `KIMI_WORKERS`). Local file/arc writes are serialized via a lock, shared counters/state only updated from the main thread, and usage/quota file writes are mutex-protected.
 - Global request-start pacer across all threads at max **50% of `KIMI_RPM_LIMIT`** (default limit 60 → 30 req/min combined, NOT per thread)
 - Early stop on dynamic quota guard limit: pending futures are cancelled, already-finished results are kept and committed, run exits 0 cleanly
@@ -219,7 +223,9 @@ If the `/usages` endpoint is unavailable, the run proceeds with a logged warning
 
 **Error log & resilient commit:** All errors (API, JSON parse, validation, follow-up, graph build) are appended to `logs/llm_errors.jsonl` (tracked in git, includes run URL and raw-response excerpts) and summarized on the Actions Step Summary page via `scripts/llm_errors.py summary`. Workflow steps use `continue-on-error` and Commit & push runs `if: always()` (except dry-run / quota-debug), so all successful work is committed even if individual items or steps fail.
 
-**Follow-up automation (`scripts/llm_followup.py`):** After each run it translates `bio_de` for entities linked to the processed articles first, filling `--max-entities` from all entities that have an English `bio` but no `bio_de` (works even with 0 processed articles / missing run-state file). Entities are **batched into bundles** (`KIMI_ENTITY_BATCH` / `--batch-size`, default **8 bios per LLM JSON call**) and run in parallel (`KIMI_ENTITY_WORKERS` env default **8**, workflow `KIMI_RPM_LIMIT` default `120` → 60 RPM global pacer, still ≤50% of limit and guarded by `/usages` QuotaGuard). Items missing/invalid inside a batch are retried individually once; only final failures log `entity_failed` in `logs/llm_errors.jsonl`. It updates touched arcs — `article_count` recomputed, new phases appended, outcome/outcome_de regenerated concisely (max 80 words). New arcs are created when the article LLM response proposes a new slug plus an `arc_new` object.
+**Follow-up automation (`scripts/llm_followup.py`):** After each run it translates `bio_de` for entities linked to the processed articles first, filling `--max-entities` from all entities that have an English `bio` but no `bio_de` (works even with 0 processed articles / missing run-state file). Entities are **batched into bundles** (`KIMI_ENTITY_BATCH` / `--batch-size`, default **8 bios per LLM JSON call**) and run in parallel (`KIMI_ENTITY_WORKERS` env default **8**, workflow `KIMI_RPM_LIMIT` default `120` → 60 RPM global pacer, still ≤50% of limit and guarded by `/usages` QuotaGuard). Items missing/invalid inside a batch are retried individually once; only final failures log `entity_failed` in `logs/llm_errors.jsonl`. It updates touched arcs — `article_count` recomputed, `phases` rebuilt **chronologically** from all articles linked via `arc_id`, outcome/outcome_de regenerated concisely (max 80 words; `force_outcome=True` also on backfilled arcs with full phase context). New arcs are created when the article LLM response proposes a new slug plus an `arc_new` object; `apply_fields` returns `{"arc_id": <actual saved arc_id>, "new_arc": <created slug or None>}`.
+
+**Arc retrospective backfill (`scripts/llm_arc_backfill.py`):** Runs right after `llm_enrich.py` when `state["new_arcs"]` is non-empty (or `--target-arc <slug>` / `ARC_BACKFILL_FORCE=1`, exposed via `arc_backfill_now` input) for articles with **empty `arc_id` and a non-empty `summary`** (newest first, cap `--max-candidates` default 120, batches of 20). Prompt asks for `{"match": [...]}` of keys belonging unambiguously to that one target arc (including prequels/build-up). Only server-side key→path mapped candidates whose `arc_id` is still empty at write time are updated atomically with YAML read-back verification; never overwrites existing `arc_id`s. Writes `backfill_arcs` counts to `RUN_STATE_FILE` so `llm_followup.py` updates those arcs' phases/outcomes too. Supports `--dry-run`.
 
 **Entity `bio_de` quality gate:** `llm_followup.check_bio_quality` rejects empty/non-string, length ratio <0.65 or >2.2 vs source, leaked self-corrections (`? Nein:`), JSON/markdown wrappers, embedded YAML field lines (`\nkey: val`), unexpected question marks, and missing final sentence punctuation (unless source itself is truncated with `...`). Rejected batch items go to single-item retry (up to 3 quality-checked attempts with error feedback) before logging `entity_failed`. `check_bio_quality` also accepts an explicit English source string so it can validate full-body translations.
 
@@ -235,29 +241,28 @@ Test without API key: `python scripts/llm_enrich.py --dry-run` and `python scrip
 
 **DO NOT generate audio locally.** All audio is handled by GitHub Actions.
 
-### How it works
+### How it works (integrated in the Unified Workflow)
 
-1. `audio-generation` workflow runs hourly (or manual trigger)
-2. Restores MP3 cache + manifest cache from GitHub Actions Cache
-3. Generates missing/changed audio via `scripts/generate_audio.py` (Phonon via `ptts` on CPU; manifest hash covers model + voice + text; dates are spoken as "16 December 3311" / "16. Dezember 3311"). Queue order: articles without a manifest entry (brand-new audio) first (newest first), then hash-changed/missing-file entries (`build_queue`), so voice-model hash migrations never starve new articles. Scheduled/timed runs cap synthesis at **10 min EN + 40 min DE** (shifted toward DE catch-up since EN MP3s are already complete); manual `full_rebuild` caps at 3 h EN + 2 h DE (GitHub job limit is 6 h). DE requires GitHub Secret `HF_TOKEN` and CC BY-NC 4.0 attribution to Gradium. Public repo → GitHub-hosted runner minutes are free.
+1. Runs inside the Unified `Enrich & Translate (Kimi)` workflow (`process` job) only when pending work exists (hourly via external `:07` trigger / cron fallback).
+2. Does **not** restore multi-GB MP3 caches: `generate_audio.py` is called with **`--trust-manifest`**, where a matching `compute_hash(model|voice|text)` in `scripts/audio_manifest*.json` means the MP3 is already on R2 (independent of local `output_path.exists()`). Only the small `phonon-models-v1` Hugging Face model cache is restored. `ptts` is imported inside `main()` **after** the empty-queue early return, so an empty audio check needs no TTS library or model load and finishes in seconds.
+3. Generates missing/new-hash audio via `scripts/generate_audio.py` (Phonon via `ptts` on CPU). Voices: EN `phonon-31m-en` **`Teddy`**, DE `phonon-40m-de` **`Mika`**. Queue order in `build_queue`: items without a manifest entry (brand-new audio) first, then hash-changed entries (`build_queue`), so future model/voice migrations still prioritize new articles. Steady-state cap is `audio_minutes` (default 10 min per language; normally finishes in seconds because only a few new articles lack audio). DE requires GitHub Secret `HF_TOKEN`; both languages need `CLOUDFLARE_R2_TOKEN` for upload. Public repo → GitHub-hosted runner minutes are free.
+4. Uploads only new/changed local MP3s to **Cloudflare R2** via `scripts/sync_audio_to_r2.py` (MD5/etag comparison; files absent locally on runner are **not** deleted from R2). DE public URLs live under `https://pub-4404b20907c141e1b68f3dc578038230.r2.dev/audio/de/{uuid}.mp3`, EN under `.../audio/{uuid}.mp3`.
+5. Union-merges and pushes `scripts/audio_manifest.json` and `scripts/audio_manifest_de.json` (`{**remote, **local}` with backups and `git reset --hard origin/main` only **after** content commits in step 9a were already pushed).
+6. Pages deploy runs in subsequent jobs of the same workflow (`build_pages` → `deploy_pages` via `build_graph.py` + Astro build + `deploy-pages`) so `has_audio` / `has_audio_de` and audio hashes on the site match the newly pushed manifests.
 
-**Full Phonon catch-up (`Audio DE Sprint` workflow, `.github/workflows/audio-de-sprint.yml`):** Manual `workflow_dispatch` (inputs `minutes` default `50` per active language phase, `chain` default `true`) plus 4-hourly safety cron (`37 */4 * * *`). Two sequential phases per job: **Phase 1 (DE)** synthesizes remaining DE items (`build_queue` new-audio priority), uploads DE MP3s to R2 and merges/pushes `audio_manifest_de.json`. Once `scripts/audio_remaining.py` reports **0 DE manifest hash mismatches**, DE phase finishes in seconds and **Phase 2 (EN)** runs for the same minute budget, uploading EN MP3s and merging/pushing `audio_manifest.json`. Each manifest merge uses union onto `reset --hard origin/main` with 5 push retries and fails visibly (no `|| true`); `generate_audio.py` imports `ptts` lazily inside `main()` so `audio_remaining.py` runs without TTS deps. Skips Astro builds and Pages deploys except at the end. Shares `concurrency` group `audio-generation` (`cancel-in-progress: false`) with `audio-generation.yml` and uses identical cache prefixes for EN/DE MP3s + manifests + Phonon models so caches never race or truncate. **Self-chains** via `gh workflow run audio-de-sprint.yml` (`GITHUB_TOKEN` with `actions: write` permission) while `remaining_de + remaining_en > 0`; when both are 0 (and chain enabled), triggers one `deploy.yml` run to update Pages with final audio flags.
-4. Uploads MP3s to **Cloudflare R2** via `scripts/sync_audio_to_r2.py`
-   - Uses MD5/etag comparison to skip already-uploaded files
-5. Removes MP3s from build, builds Astro site, deploys
-6. Commits & pushes `scripts/audio_manifest*.json`: backs up manifests to `/tmp`, resets tracked workspace files to freshly fetched `origin/main` (avoids `unstaged changes` rebase failure from `build_graph` outputs), merges manifest dicts as a key union (local hashes win, remote-only keys kept), commits and pushes with 5 retries — fails the step visibly on failure instead of swallowing errors with `|| true`. The post-job `actions/cache` step then caches the same merged manifests.
-7. Saves MP3 cache for next run
+**Completed one-off tools (removed):** The temporary `audio-de-sprint.yml` (self-chained Phonon backlog sprints) and `audio-generation.yml` (combined backlog fetch/audio/deploy workflow) were removed at the post-backlog cutover once `scripts/audio_remaining.py` reported `{"de": 0, "en": 0}`. The external `:05` `workflow_dispatch` cron for the old `Audio Generation` workflow should be disabled on the external host (calls against deleted workflow files only return API 404 without running jobs). `scripts/audio_remaining.py` remains available to verify DE/EN manifest hash parity (note: it imports `generate_audio`, which no longer imports `ptts` at module top).
 
 ### R2 Configuration
 
 - **Bucket:** `ed-lore-audio`
-- **Public URL:** `https://pub-4404b20907c141e1b68f3dc578038230.r2.dev/audio/{uuid}.mp3`
+- **Public URL:** EN `https://pub-4404b20907c141e1b68f3dc578038230.r2.dev/audio/{uuid}.mp3` · DE `https://pub-4404b20907c141e1b68f3dc578038230.r2.dev/audio/de/{uuid}.mp3`
 - **Cost:** $0 (within 10 GB free tier)
 
-### Manual full rebuild
+### Manual audio catch-up / forced regeneration
 
-If audio is completely missing or corrupted:
-- GitHub → Actions → Audio Generation → Run workflow → ✅ **full_rebuild**
+For targeted backlogs or regeneration:
+- Temporarily raise `audio_minutes` on manual `workflow_dispatch` of `Enrich & Translate (Kimi)`.
+- For model/voice changes: edit `LANG_CONFIG` in `scripts/generate_audio.py` (changes manifest hashes and therefore re-queues every affected audio via hash mismatch); run manually with a high `audio_minutes` or temporarily use a bounded script run from a clean environment — never run audio TTS on a local user machine for production.
 
 ---
 
@@ -365,7 +370,7 @@ Some devices have multiple GitHub accounts logged in via `gh` (e.g. `KernicDE` +
 | Count articles | `find Archive -type f \| wc -l` |
 | Push to GitHub (triggers deploy) | `git push origin main` |
 | Check deployment status | https://github.com/KernicDE/ed-lore/actions |
-| Trigger audio full rebuild | GitHub Actions → Audio Generation → Run workflow → ✅ full_rebuild |
+| Trigger manual content/audio/audio-backfill run | GitHub Actions → `Enrich & Translate (Kimi)` → Run workflow (inputs `max_articles`, `entity_cap`, `audio_minutes`, `arc_backfill_now`, `dry_run`) |
 | New article workflow | See `.kimi/prompts/fetch-enrich-deploy.md` |
 
 ---

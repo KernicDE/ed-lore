@@ -1,138 +1,305 @@
 name: Enrich & Translate (Kimi)
 
-# Gradual enrichment/translation via the Kimi API. Deliberately throttled:
-# small per-run cap, max 50% of the API rate limit, early stop below 50% quota.
+# Unified steady-state pipeline:
+#   detect   -> fetch new articles non-destructively (--api-only --no-overwrite), commit new Archive files, check pending work
+#   process  -> enrich+translate articles, arc backfill for new arcs, entity/arc follow-up, --trust-manifest TTS for new hashes,
+#               R2 sync, resilient content push + union-merged manifest push
+#   deploy   -> build_graph.py + Astro build + Pages deploy (directly inside this workflow because GITHUB_TOKEN pushes
+#               never trigger on:push workflows like deploy.yml)
 
 on:
   schedule:
-    - cron: '*/15 * * * *'  # every 15 min; concurrency group keeps at most one queued run
+    - cron: '11 * * * *'  # hourly fallback; external workflow_dispatch trigger (:07) is primary
   workflow_dispatch:
     inputs:
       max_articles:
-        description: Maximum articles to process in this run (priority over entities)
-        default: '200'
+        description: Maximum articles to enrich/translate in this run
+        default: '50'
         required: false
+      entity_cap:
+        description: Maximum entities for bio_de translation in this run
+        default: '40'
+        required: false
+      audio_minutes:
+        description: Maximum TTS synthesis minutes per language for this run
+        default: '10'
+        required: false
+      arc_backfill_now:
+        description: Also run retrospective arc backfill even if no new arc was created this run
+        type: boolean
+        default: false
       dry_run:
-        description: Only list what would be processed
+        description: Preview only; no LLM calls, no commits/pushes, no deploy
         type: boolean
         default: false
-      quota_debug:
-        description: Print live quota data and exit (diagnostics)
-        type: boolean
-        default: false
-      reasoning_effort:
-        description: Optional reasoning effort (e.g. low / high / max)
-        required: false
 
 permissions:
   contents: write
+  actions: write
+  pages: write
+  id-token: write
 
 concurrency:
   group: enrich-translate
   cancel-in-progress: false
 
 jobs:
-  enrich:
+  detect:
     runs-on: ubuntu-latest
+    outputs:
+      has_work: ${{ steps.check.outputs.has_work }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
-          # Always checkout the current tip of main when the job starts, not the
-          # stale commit SHA captured at workflow_dispatch trigger time.
           ref: main
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
 
-      - run: pip install pyyaml httpx
+      - run: pip install pyyaml httpx tqdm
 
-      - name: Enrich and translate
+      - name: Fetch new articles non-destructively
+        if: ${{ !inputs.dry_run }}
+        run: python3 scripts/fetch.py --api-only --no-overwrite
+
+      - name: Commit and push new Archive articles
+        id: fetch_push
+        if: ${{ !inputs.dry_run }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add Archive/
+          if ! git diff --cached --quiet; then
+            git commit -m "Add new GalNet articles via fetch [skip ci]"
+          fi
+          pushed=0
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -X theirs origin main && git push origin main; then
+              pushed=1
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "ERROR: Archive fetch push failed after 5 attempts" >&2
+            exit 1
+          fi
+          git fetch origin main
+          git reset --hard origin/main
+
+      - name: Check pending work
+        id: check
+        env:
+          ARC_BACKFILL_NOW: ${{ inputs.arc_backfill_now }}
+        run: |
+          python3 - "$GITHUB_OUTPUT" <<'EOF'
+          import os, pathlib, sys, yaml
+
+          out_path = sys.argv[1]
+          req_de = ("title_de", "summary_de", "player_impact_de", "modern_impact_de", "body_de")
+          pending_articles = 0
+          for p in pathlib.Path("Archive").rglob("*.md"):
+              t = p.read_text(encoding="utf-8")
+              if not t.startswith("---"):
+                  continue
+              parts = t.split("---", 2)
+              if len(parts) < 3:
+                  continue
+              try:
+                  fm = yaml.safe_load(parts[1]) or {}
+              except Exception:
+                  continue
+              if not fm.get("summary") or any(fm.get(k) in (None, "") for k in req_de):
+                  pending_articles += 1
+
+          pending_entities = 0
+          for p in pathlib.Path("Entities").glob("*/*.md"):
+              if p.parent.name == "Arcs":
+                  continue
+              try:
+                  t = p.read_text(encoding="utf-8")
+                  fm = yaml.safe_load(t.split("---", 2)[1]) or {}
+              except Exception:
+                  continue
+              if fm.get("bio") and not fm.get("bio_de"):
+                  pending_entities += 1
+
+          has_work = (pending_articles > 0) or (os.environ.get("ARC_BACKFILL_NOW") == "true")
+          print(f"pending_articles={pending_articles} pending_entities_info={pending_entities} has_work={has_work}")
+          with open(out_path, "a", encoding="utf-8") as fh:
+              fh.write(f"has_work={'true' if has_work else 'false'}\n")
+          EOF
+
+      - name: Dry-run preview
+        if: ${{ inputs.dry_run }}
+        run: python3 scripts/llm_enrich.py --dry-run --max-articles "${{ inputs.max_articles || 50 }}"
+
+  process:
+    needs: detect
+    if: ${{ !inputs.dry_run && needs.detect.outputs.has_work == 'true' }}
+    runs-on: ubuntu-latest
+    outputs:
+      built_sha: ${{ steps.publish_sha.outputs.built_sha }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - run: pip install pyyaml httpx requests ptts imageio-ffmpeg tqdm
+
+      - name: Cache Phonon models
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface
+          key: phonon-models-v1
+
+      - name: Enrich and translate articles
         id: enrich
         continue-on-error: true
         env:
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
           KIMI_MODEL: ${{ vars.KIMI_MODEL || 'k3.2-flash' }}
-          KIMI_WORKERS: ${{ vars.KIMI_WORKERS || '4' }}
-          KIMI_REASONING_EFFORT: ${{ inputs.reasoning_effort || 'low' }}
+          KIMI_WORKERS: '4'
+          KIMI_REASONING_EFFORT: 'low'
           RUN_STATE_FILE: /tmp/llm_run_state.json
-        run: python scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || vars.MAX_ARTICLES || 200 }}" ${{ inputs.dry_run && '--dry-run' || '' }} ${{ inputs.quota_debug && '--quota-debug' || '' }}
+        run: python3 scripts/llm_enrich.py --max-articles "${{ inputs.max_articles || 50 }}"
 
-      - name: Entities and arcs follow-up
-        id: followup
-        if: ${{ always() && !inputs.dry_run && !inputs.quota_debug }}
+      - name: Retrospective arc backfill
+        id: backfill
         continue-on-error: true
         env:
           KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
           KIMI_MODEL: ${{ vars.KIMI_MODEL || 'k3.2-flash' }}
-          KIMI_WORKERS: ${{ vars.KIMI_ENTITY_WORKERS || '8' }}
-          KIMI_ENTITY_BATCH: ${{ vars.KIMI_ENTITY_BATCH || '8' }}
-          KIMI_RPM_LIMIT: ${{ vars.KIMI_ENTITY_RPM || '120' }}
-          KIMI_REASONING_EFFORT: ${{ inputs.reasoning_effort || 'low' }}
+          KIMI_RPM_LIMIT: '120'
+          KIMI_WORKERS: '4'
+          ARC_BACKFILL_FORCE: ${{ inputs.arc_backfill_now && '1' || '0' }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
+        run: python3 scripts/llm_arc_backfill.py
+
+      - name: Entities and arcs follow-up
+        id: followup
+        continue-on-error: true
+        env:
+          KIMI_API_KEY: ${{ secrets.KIMI_API_KEY }}
+          KIMI_MODEL: ${{ vars.KIMI_MODEL || 'k3.2-flash' }}
+          KIMI_WORKERS: '4'
+          KIMI_ENTITY_BATCH: '8'
+          KIMI_RPM_LIMIT: '120'
+          KIMI_REASONING_EFFORT: 'low'
+          RUN_STATE_FILE: /tmp/llm_run_state.json
+        run: python3 scripts/llm_followup.py --max-entities "${{ inputs.entity_cap || 40 }}"
+
+      - name: Validate enrichment (informational)
+        continue-on-error: true
+        run: python3 scripts/validate_enrichment.py
+
+      - name: Generate audio for new hashes only (--trust-manifest)
+        id: audio_tts
+        continue-on-error: true
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          MINUTES: ${{ inputs.audio_minutes || '10' }}
         run: |
-          MAX_ENT="${{ vars.MAX_ENTITIES || 2000 }}"
-          echo "Entity budget this run (articles already done first): $MAX_ENT"
-          python3 scripts/llm_followup.py --max-entities "$MAX_ENT"
+          MIN_S=$(( ${MINUTES:-10} * 60 ))
+          python3 scripts/generate_audio.py --lang en --trust-manifest --batch-size 0 --max-runtime "$MIN_S"
+          python3 scripts/generate_audio.py --lang de --trust-manifest --batch-size 0 --max-runtime "$MIN_S"
 
-      - name: Validate enrichment
-        # informational: ~1000 pre-existing legacy issues in old articles would
-        # otherwise fail every run. New content is validated per-article in the
-        # scripts themselves (hard YAML + required-field gates).
+      - name: Sync audio to R2
+        id: audio_sync
         continue-on-error: true
-        run: python scripts/validate_enrichment.py
-
-      - name: Rebuild graph
-        id: graph
-        if: ${{ always() }}
-        continue-on-error: true
-        run: python scripts/build_graph.py
+        env:
+          CLOUDFLARE_R2_TOKEN: ${{ secrets.CLOUDFLARE_R2_TOKEN }}
+        run: |
+          python3 scripts/sync_audio_to_r2.py --lang en
+          python3 scripts/sync_audio_to_r2.py --lang de
 
       - name: Error summary (Step Summary)
         if: ${{ always() }}
         continue-on-error: true
         env:
           RUN_STATE_FILE: /tmp/llm_run_state.json
-        run: python scripts/llm_errors.py summary
+        run: python3 scripts/llm_errors.py summary
 
-      - name: Commit and push
-        id: commit
-        if: ${{ always() && !inputs.dry_run && !inputs.quota_debug }}
+      - name: Commit and push content changes (9a)
+        id: push_content
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "No changes"
-            exit 0
+          git add Archive/ Entities/ scripts/llm_usage_state.json
+          if [ -f logs/llm_errors.jsonl ]; then git add logs/llm_errors.jsonl; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "steady-state: enrich/translate and arc updates [skip ci]"
           fi
-          git commit -m "enrich+translate via Kimi API (batch of ${{ inputs.max_articles || vars.MAX_ARTICLES || 200 }}) [skip ci]"
+          pushed=0
+          for i in 1 2 3 4 5; do
+            if git pull --rebase --autostash -X theirs origin main && git push origin main; then
+              pushed=1
+              break
+            fi
+            git rebase --abort 2>/dev/null || true
+            sleep 15
+          done
+          if [ "$pushed" -ne 1 ]; then
+            echo "ERROR: content push failed after 5 attempts" >&2
+            exit 1
+          fi
+
+      - name: Union-merge and push audio manifests (9b)
+        id: push_manifests
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          cp scripts/audio_manifest.json /tmp/m_en.json
+          cp scripts/audio_manifest_de.json /tmp/m_de.json
           pushed=0
           for i in 1 2 3 4 5; do
             git fetch origin main
-            # -X theirs in a rebase resolves conflicting hunks in favour of our
-            # replayed commit (valid freshly generated translations); both sides
-            # are valid for the same article, so this never drops new files.
-            if git rebase -X theirs origin/main; then
-              # Rebuild derived JSONs from the merged Markdown sources so
-              # generated files never conflict or go stale after a merge.
-              python scripts/build_graph.py && git add -A && git commit --amend --no-edit
-              if git push origin main; then
-                pushed=1
-                break
-              fi
-            else
-              git rebase --abort 2>/dev/null || true
+            git reset --hard origin/main
+            python3 - <<'EOF'
+          import json
+
+          for tmp, dst in [("/tmp/m_en.json", "scripts/audio_manifest.json"), ("/tmp/m_de.json", "scripts/audio_manifest_de.json")]:
+              local = json.load(open(tmp))
+              try:
+                  remote = json.load(open(dst))
+              except Exception:
+                  remote = {}
+              merged = {**remote, **local}
+              with open(dst, "w", encoding="utf-8") as fh:
+                  json.dump(merged, fh, indent=2)
+          EOF
+            cp scripts/audio_manifest.json /tmp/m_en.json
+            cp scripts/audio_manifest_de.json /tmp/m_de.json
+            git add scripts/audio_manifest.json scripts/audio_manifest_de.json
+            if git diff --cached --quiet; then
+              echo "Audio manifests already up to date"
+              pushed=1
+              break
+            fi
+            git commit -m "Update audio manifests [skip ci]"
+            if git push origin main; then
+              pushed=1
+              break
             fi
             sleep 15
           done
           if [ "$pushed" -ne 1 ]; then
-            echo "ERROR: push failed after 5 attempts" >&2
+            echo "ERROR: audio manifest push failed after 5 attempts" >&2
             exit 1
           fi
 
+      - name: Export built SHA
+        id: publish_sha
+        run: echo "built_sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
       - name: Send status mail
-        if: always()
+        if: ${{ always() }}
         env:
           SMTP_HOST: ${{ secrets.SMTP_HOST }}
           SMTP_PORT: ${{ secrets.SMTP_PORT }}
@@ -141,4 +308,70 @@ jobs:
           STATUS_MAIL_TO: ${{ secrets.STATUS_MAIL_TO }}
           STATUS_MAIL_FROM: ${{ secrets.STATUS_MAIL_FROM }}
           RUN_STATE_FILE: /tmp/llm_run_state.json
-        run: python scripts/send_status_mail.py "enrich=${{ steps.enrich.outcome }} followup=${{ steps.followup.outcome }} graph=${{ steps.graph.outcome }} commit=${{ steps.commit.outcome }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+        run: python3 scripts/send_status_mail.py "enrich=${{ steps.enrich.outcome }} backfill=${{ steps.backfill.outcome }} followup=${{ steps.followup.outcome }} tts=${{ steps.audio_tts.outcome }} sync=${{ steps.audio_sync.outcome }}" "${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+
+  build_pages:
+    needs: process
+    if: ${{ !inputs.dry_run && needs.process.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout built commit
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ needs.process.outputs.built_sha }}
+
+      - name: Setup Node
+        uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v5
+        with:
+          version: 10
+
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install Python deps
+        run: pip install pyyaml
+
+      - name: Generate lore_graph.json
+        run: python3 scripts/build_graph.py
+
+      - name: Install Node dependencies
+        run: |
+          cd website
+          pnpm install
+
+      - name: Copy data
+        run: |
+          mkdir -p website/src/data
+          cp lore_graph.json website/src/data/
+
+      - name: Build website
+        run: |
+          cd website
+          pnpm build
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: website/dist
+
+  deploy_pages:
+    needs: build_pages
+    if: ${{ !inputs.dry_run && needs.process.result == 'success' && needs.build_pages.result == 'success' }}
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5
