@@ -28,11 +28,15 @@ export function setGlobalLang(lang: Lang): void {
  * data-theme / data-ai-mode.
  */
 export function useLang(): Lang {
-  const [lang, setLang] = useState<Lang>(getLangFromDocument);
+  const [lang, setLang] = useState<Lang>('en');
   useEffect(() => {
-    const observer = new MutationObserver(() => {
-      setLang(getLangFromDocument());
-    });
+    const sync = () => {
+      const next = getLangFromDocument();
+      document.documentElement.setAttribute('lang', next);
+      setLang(next);
+    };
+    sync();
+    const observer = new MutationObserver(sync);
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-lang'] });
     return () => observer.disconnect();
   }, []);
@@ -43,7 +47,7 @@ const LanguageContext = createContext<LanguageContextValue | null>(null);
 
 export function LanguageProvider({ children }: { children: ReactNode }) {
   const observed = useLang();
-  const [lang, setLangState] = useState<Lang>(getLangFromDocument);
+  const [lang, setLangState] = useState<Lang>('en');
 
   // Keep provider state in sync when the attribute changes outside React
   // (e.g. LanguageToggle on a static page, or another tab).

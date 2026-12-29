@@ -1,0 +1,56 @@
+---
+import ViewMenu from '../ViewMenu.astro';
+import LanguageToggle from '../i18n/LanguageToggle.astro';
+import SearchIsland from '../hud/SearchIsland';
+import { t, type Lang } from '../../i18n/dict';
+interface Props {
+  lang?: Lang;
+  articleCount?: string;
+  subtitle?: string;
+  showSearch?: boolean;
+  showMapLink?: boolean;
+  homeSearch?: boolean;
+  home?: boolean;
+}
+const {
+  lang = 'en', articleCount, subtitle, showSearch = true,
+  showMapLink = true, homeSearch = false, home = false,
+} = Astro.props;
+const baseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+const pageBase = lang === 'de' ? `${baseUrl}/de` : baseUrl;
+---
+<header class="hud-header">
+  <div class="hud-brand-block">
+    <a href={`${pageBase}/`} class="hud-home-link" aria-label="ED Lore">
+      <span class="hud-title">{home ? 'ED Lore' : '‹ ED Lore'}</span>
+    </a>
+    {articleCount && <span class="hud-subtitle">{t(lang, 'entriesCount', { count: articleCount })}</span>}
+    {subtitle && <span class="hud-subtitle">{subtitle}</span>}
+  </div>
+  <div class="hud-actions">
+    <span id="audio-portal"></span>
+    {showMapLink && <a href={`${pageBase}/map/`} class="hud-search-btn hud-map-btn" aria-label={t(lang, 'mapButton')}>
+      <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+        <path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z" />
+        <path d="M9 3v15M15 6v15" />
+      </svg>
+      <span class="action-text">{t(lang, 'mapButton')}</span>
+    </a>}
+    <ViewMenu lang={lang} />
+    <LanguageToggle lang={lang} />
+    {homeSearch ? (
+      <button class="hud-search-btn hud-primary-action hud-search-trigger" id="search-trigger" type="button" aria-label={t(lang, 'search')}>
+        <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-4-4" />
+        </svg>
+        <span class="action-text">{t(lang, 'search')}</span><kbd>Ctrl K</kbd>
+      </button>
+    ) : showSearch && <SearchIsland client:idle baseUrl={baseUrl} />}
+  </div>
+</header>
+{homeSearch && <script is:inline>
+  document.getElementById('search-trigger')?.addEventListener('click', () => {
+    window.dispatchEvent(new CustomEvent('galnet-open-search'));
+  });
+</script>}

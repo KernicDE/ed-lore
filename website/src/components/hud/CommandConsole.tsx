@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback, useMemo } from 'react';
 import Fuse from 'fuse.js';
+import StateMessage from '../StateMessage';
 import { useLanguage } from '../../i18n/LanguageContext';
 
 interface SearchItem {
@@ -19,14 +20,19 @@ interface CommandConsoleProps {
   arcs: Record<string, { id: string; name: string }>;
   onArticleNavigate: (uuid: string) => void;
   onClose: () => void;
+  loading: boolean;
+  error: boolean;
+  onRetry: () => void;
 }
 
-export default function CommandConsole({ searchIndex, entities, arcs, onArticleNavigate, onClose }: CommandConsoleProps) {
-  const { t } = useLanguage();
+export default function CommandConsole({ searchIndex, entities, arcs, onArticleNavigate, onClose, loading, error, onRetry }: CommandConsoleProps) {
+  const { t, lang } = useLanguage();
   const [query, setQuery] = useState('');
   const [selectedIdx, setSelectedIdx] = useState(0);
   const inputRef = useRef<HTMLInputElement>(null);
-  const baseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+  const dialogRef = useRef<HTMLDialogElement>(null);
+  const basePath = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+  const baseUrl = lang === 'de' ? `${basePath}/de` : basePath;
 
   const [aiMode, setAiMode] = useState(() => {
     if (typeof document === 'undefined') return true;
@@ -106,12 +112,28 @@ export default function CommandConsole({ searchIndex, entities, arcs, onArticleN
   }, [fuse, query, searchIndex]);
 
   useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    const previousFocus = document.activeElement as HTMLElement | null;
+    dialog.showModal();
+    return () => {
+      if (dialog.open) dialog.close();
+      previousFocus?.focus();
+    };
+  }, []);
+
+  useEffect(() => {
     inputRef.current?.focus();
   }, []);
 
   useEffect(() => {
     setSelectedIdx(0);
   }, [query]);
+
+  useEffect(() => {
+    const activeOption = dialogRef.current?.querySelector(`#search-result-${selectedIdx}`);
+    activeOption?.scrollIntoView({ block: 'nearest' });
+  }, [selectedIdx, results]);
 
   const handleSelect = useCallback((item: SearchItem) => {
     if (item.isArticle) {
@@ -122,11 +144,7 @@ export default function CommandConsole({ searchIndex, entities, arcs, onArticleN
   }, [onArticleNavigate]);
 
   const handleKeyDown = useCallback(
-    (e: KeyboardEvent) => {
-      if (e.key === 'Escape') {
-        onClose();
-        return;
-      }
+    (e: React.KeyboardEvent<HTMLInputElement>) => {
       if (results.length === 0) return;
 
       if (e.key === 'ArrowDown') {
@@ -141,13 +159,8 @@ export default function CommandConsole({ searchIndex, entities, arcs, onArticleN
         if (item) handleSelect(item);
       }
     },
-    [results, selectedIdx, onClose, handleSelect]
+    [results, selectedIdx, handleSelect]
   );
-
-  useEffect(() => {
-    window.addEventListener('keydown', handleKeyDown);
-    return () => window.removeEventListener('keydown', handleKeyDown);
-  }, [handleKeyDown]);
 
   const typeColors: Record<string, string> = {
     article: 'var(--elite-blue)',
@@ -164,56 +177,72 @@ export default function CommandConsole({ searchIndex, entities, arcs, onArticleN
   };
 
   return (
-    <div className="search-overlay" onClick={onClose}>
-      <div className="search-modal" onClick={(e) => e.stopPropagation()}>
-        <div className="search-input-wrap">
-          <span style={{ color: 'var(--elite-blue)', marginRight: 12, fontSize: 18 }}>›</span>
-          <input
-            ref={inputRef}
-            className="search-input"
-            placeholder={aiMode ? t('searchPlaceholderAi') : t('searchPlaceholderRaw')}
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
-          <span className="search-shortcut">{t('esc')}</span>
-        </div>
-        {!aiMode && (
-          <div style={{ padding: '6px 24px', fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--text-dim)', borderBottom: '1px solid var(--border-default)' }}>
-            {t('rawModeHint')}
-          </div>
-        )}
-        <div className="search-results">
-          {results.length === 0 && query.trim() && (
-            <div style={{ padding: 24, textAlign: 'center', color: 'var(--text-dim)', fontSize: 15 }}>
-              {t('noResults')}
-            </div>
-          )}
-          {results.map((item, i) => (
-            <div
-              key={`${item.type}-${item.id}`}
-              className={`search-result ${i === selectedIdx ? 'selected' : ''}`}
-              onMouseEnter={() => setSelectedIdx(i)}
-              onClick={() => handleSelect(item)}
-            >
-              <span
-                className="search-result-type"
-                style={{ borderColor: typeColors[item.type] || 'var(--border-glow)', color: typeColors[item.type] || 'var(--text-dim)' }}
-              >
-                {t(typeLabelKeys[item.type] || 'typeArticle')}
-              </span>
-              <div style={{ minWidth: 0 }}>
-                <div className="search-result-title">{item.title}</div>
-                {item.desc && <div className="search-result-desc">{item.desc}</div>}
-                {item.date && (
-                  <div style={{ fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--text-dim)', marginTop: 2 }}>
-                    {item.date}
-                  </div>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
+    <dialog
+      ref={dialogRef}
+      className="search-modal"
+      aria-label={t('searchTitle')}
+      onCancel={(e) => { e.preventDefault(); onClose(); }}
+      onClick={(e) => { if (e.target === dialogRef.current) onClose(); }}
+    >
+      <div className="search-input-wrap">
+        <label className="sr-only" htmlFor="archive-search">{t('search')}</label>
+        <input
+          id="archive-search"
+          ref={inputRef}
+          className="search-input"
+          role="combobox"
+          aria-label={t('search')}
+          aria-autocomplete="list"
+          aria-expanded={results.length > 0}
+          aria-haspopup="listbox"
+          aria-controls="search-results"
+          aria-activedescendant={results[selectedIdx] ? `search-result-${selectedIdx}` : undefined}
+          placeholder={aiMode ? t('searchPlaceholderAi') : t('searchPlaceholderRaw')}
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          onKeyDown={handleKeyDown}
+        />
+        <button type="button" className="hud-search-btn" onClick={onClose}>{t('close')}</button>
       </div>
-    </div>
+      {!aiMode && (
+        <div style={{ padding: '6px 24px', fontFamily: 'var(--font-mono)', fontSize: 11, color: 'var(--text-dim)', borderBottom: '1px solid var(--border-default)' }}>
+          {t('rawModeHint')}
+        </div>
+      )}
+      {loading && <StateMessage title={t('searchLoading')} />}
+      {error && <StateMessage title={t('searchError')} body={t('loadErrorBody')} actionLabel={t('retry')} onAction={onRetry} />}
+      {!loading && !error && results.length === 0 && query.trim() && (
+        <div role="status" style={{ padding: 24, textAlign: 'center', color: 'var(--text-dim)', fontSize: 15 }}>
+          {t('noResults')}
+        </div>
+      )}
+      <div className="search-results" id="search-results" role="listbox" aria-label={t('searchResultsLabel')}>
+        {results.map((item, i) => (
+          <button
+            type="button"
+            id={`search-result-${i}`}
+            role="option"
+            aria-selected={i === selectedIdx}
+            tabIndex={-1}
+            key={`${item.type}-${item.id}`}
+            className={`search-result ${i === selectedIdx ? 'selected' : ''}`}
+            onMouseEnter={() => setSelectedIdx(i)}
+            onClick={() => handleSelect(item)}
+          >
+            <span
+              className="search-result-type"
+              style={{ borderColor: typeColors[item.type] || 'var(--border-glow)', color: typeColors[item.type] || 'var(--text-dim)' }}
+            >
+              {t(typeLabelKeys[item.type] || 'typeArticle')}
+            </span>
+            <span style={{ minWidth: 0 }}>
+              <span className="search-result-title">{item.title}</span>
+              {item.desc && <span className="search-result-desc">{item.desc}</span>}
+              {item.date && <span className="search-result-date">{item.date}</span>}
+            </span>
+          </button>
+        ))}
+      </div>
+    </dialog>
   );
 }

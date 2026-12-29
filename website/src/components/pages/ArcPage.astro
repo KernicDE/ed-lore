@@ -196,7 +196,7 @@ const sigLabelKeys: Record<string, string> = {
       {miniNodes.length > 1 && (
         <div class="holo-panel" style="padding: 0; overflow: hidden;">
           <div style="padding: 20px 20px 0;"><div class="holo-title">{t(lang, 'connectionMap')}</div></div>
-          <EntityGraph client:visible mode="mini" miniData={miniGraphData} baseUrl={baseUrl} />
+          <EntityGraph client:visible mode="mini" miniData={miniGraphData} baseUrl={pageBase} />
         </div>
       )}
 
@@ -207,7 +207,7 @@ const sigLabelKeys: Record<string, string> = {
             {keyEntities.map((ent: any) => (
               <a href={`${pageBase}/entity/${ent.id}/`} class="entity-card" style="text-decoration: none;">
                 <div class={`entity-icon ${ent.type || 'person'}`}>
-                  {ent.type === 'person' ? 'P' : ent.type === 'faction' ? 'F' : ent.type === 'station' ? 'S' : ent.type === 'system' ? '◈' : ent.type === 'body' ? '●' : ent.type === 'region' ? '▩' : 'L'}
+                  {ent.type === 'person' ? 'P' : ent.type === 'faction' ? 'F' : ent.type === 'station' ? 'S' : ent.type === 'system' ? 'S' : ent.type === 'body' ? 'B' : ent.type === 'region' ? 'R' : 'L'}
                 </div>
                 <div>
                   <div class="entity-name">{ent.name}</div>
@@ -238,11 +238,11 @@ const sigLabelKeys: Record<string, string> = {
             <div style="display: flex; align-items: center; gap: 8px;">
               <span style="font-family: var(--font-mono); font-size: 11px; color: var(--text-dim);">{art.date}</span>
               {catBadge && (
-                <span style={{
+                <span class="article-category-badge" style={{
                   fontFamily: 'var(--font-mono)',
                   fontSize: 10,
                   color: catColor,
-                  opacity: 0.5,
+                  opacity: 1,
                 }}>
                   {catBadge}
                 </span>

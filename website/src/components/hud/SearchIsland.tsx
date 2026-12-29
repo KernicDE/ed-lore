@@ -1,4 +1,4 @@
-import { useState, useEffect, useCallback } from 'react';
+import { useState, useEffect, useCallback, useRef } from 'react';
 import CommandConsole from './CommandConsole';
 import { useLanguage } from '../../i18n/LanguageContext';
 
@@ -11,20 +11,33 @@ interface SearchIslandProps {
 }
 
 export default function SearchIsland({ baseUrl }: SearchIslandProps) {
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
+  const pageBase = lang === 'de' ? `${baseUrl}/de` : baseUrl;
   const [open, setOpen] = useState(false);
-  const [loaded, setLoaded] = useState(false);
+  const [searchStatus, setSearchStatus] = useState<'idle' | 'loading' | 'ready' | 'error'>('idle');
   const [searchIndex, setSearchIndex] = useState<SearchEntry[]>([]);
   const [entities, setEntities] = useState<EntityMap>({});
   const [arcs, setArcs] = useState<ArcMap>({});
+  const inFlightRef = useRef(false);
+  const requestIdRef = useRef(0);
 
-  const load = useCallback(async () => {
-    if (loaded) return;
+  const load = useCallback(async (force = false) => {
+    if (inFlightRef.current || (searchStatus === 'ready' && !force)) return;
+    const requestId = ++requestIdRef.current;
+    inFlightRef.current = true;
+    setSearchStatus('loading');
     try {
       const [searchData, entityData] = await Promise.all([
-        fetch(`${baseUrl}/data/search-index.json`).then((r) => r.json()),
-        fetch(`${baseUrl}/data/entities-index.json`).then((r) => r.json()),
+        fetch(`${baseUrl}/data/search-index.json`).then((r) => {
+          if (!r.ok) throw new Error(String(r.status));
+          return r.json();
+        }),
+        fetch(`${baseUrl}/data/entities-index.json`).then((r) => {
+          if (!r.ok) throw new Error(String(r.status));
+          return r.json();
+        }),
       ]);
+      if (requestId !== requestIdRef.current) return;
       setSearchIndex(searchData);
       const ents: EntityMap = {};
       const arcsMap: ArcMap = {};
@@ -34,11 +47,13 @@ export default function SearchIsland({ baseUrl }: SearchIslandProps) {
       }
       setEntities(ents);
       setArcs(arcsMap);
+      setSearchStatus('ready');
     } catch {
-      // silent fail — search just won't populate
+      if (requestId === requestIdRef.current) setSearchStatus('error');
+    } finally {
+      if (requestId === requestIdRef.current) inFlightRef.current = false;
     }
-    setLoaded(true);
-  }, [loaded, baseUrl]);
+  }, [searchStatus, baseUrl]);
 
   const openSearch = useCallback(() => {
     load();
@@ -52,14 +67,23 @@ export default function SearchIsland({ baseUrl }: SearchIslandProps) {
         openSearch();
       }
     };
+    const onOpen = () => openSearch();
     window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
+    window.addEventListener('galnet-open-search', onOpen);
+    return () => {
+      window.removeEventListener('keydown', onKey);
+      window.removeEventListener('galnet-open-search', onOpen);
+    };
   }, [openSearch]);
 
   return (
     <>
-      <button className="hud-search-btn" onClick={openSearch} title={t('searchTitle')}>
-        <span style={{ marginRight: 6 }}>⌘</span> {t('search')}
+      <button className="hud-search-btn hud-search-trigger" onClick={openSearch} title={t('searchTitle')} aria-label={t('search')}>
+        <svg className="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" />
+          <path d="m20 20-4-4" />
+        </svg>
+        <span className="action-text">{t('search')}</span>
       </button>
       {open && (
         <CommandConsole
@@ -67,9 +91,12 @@ export default function SearchIsland({ baseUrl }: SearchIslandProps) {
           entities={entities}
           arcs={arcs}
           onArticleNavigate={(uuid) => {
-            window.location.href = `${baseUrl}/?article=${uuid}`;
+            window.location.href = `${pageBase}/?article=${uuid}`;
           }}
           onClose={() => setOpen(false)}
+          loading={searchStatus === 'loading'}
+          error={searchStatus === 'error'}
+          onRetry={() => load(true)}
         />
       )}
     </>

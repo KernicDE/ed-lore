@@ -62,6 +62,7 @@ function visRadius(node: GraphNode, mode: string): number {
 }
 
 export default function EntityGraph({ mode, miniData, baseUrl = '', height: heightProp }: EntityGraphProps) {
+  const dataBaseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
   const { t } = useLanguage();
   const [ForceGraph, setForceGraph] = useState<any>(null);
   const [fullData, setFullData] = useState<{ nodes: GraphNode[]; edges: { source: string; target: string; weight: number }[] } | null>(null);
@@ -85,11 +86,11 @@ export default function EntityGraph({ mode, miniData, baseUrl = '', height: heig
 
   useEffect(() => {
     if (mode !== 'full') return;
-    fetch(`${baseUrl}/data/graph-data.json`)
+    fetch(`${dataBaseUrl}/data/graph-data.json`)
       .then((r) => r.json())
       .then(setFullData)
       .catch(() => setFullData({ nodes: [], edges: [] }));
-  }, [mode, baseUrl]);
+  }, [mode, dataBaseUrl]);
 
   useEffect(() => {
     if (!wrapperRef.current) return;
@@ -398,7 +399,7 @@ export default function EntityGraph({ mode, miniData, baseUrl = '', height: heig
           </div>
           <div className="graph-type-filters">
             {(['person', 'faction', 'location', 'technology'] as const).map((tKey) => (
-              <label key={tKey} className="graph-filter-label" style={{ color: TYPE_COLORS[tKey] }}>
+              <label key={tKey} className="graph-filter-label">
                 <input
                   type="checkbox"
                   checked={typeFilter[tKey] !== false}
@@ -465,6 +466,19 @@ export default function EntityGraph({ mode, miniData, baseUrl = '', height: heig
           />
         )}
       </div>
+      <details className="graph-list-alternative">
+        <summary>{t('graphListLabel')}</summary>
+        <p>{t('graphListSummary')}</p>
+        <ul>
+          {graphData.nodes.map((node) => (
+            <li key={node.id}>
+              <a href={node.type === 'arc' ? `${baseUrl}/arc/${node.id}/` : `${baseUrl}/entity/${node.id}/`}>
+                {node.name} ({node.mentions})
+              </a>
+            </li>
+          ))}
+        </ul>
+      </details>
     </div>
   );
 }

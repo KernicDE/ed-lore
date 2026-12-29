@@ -145,7 +145,7 @@ function slugify(name: string): string {
     <div class="holo-panel">
       <div style="display: flex; align-items: center; gap: 16px;">
         <div class={`entity-icon ${entity?.type || 'person'}`} style="width: 48px; height: 48px; font-size: 18px;">
-          {entity?.type === 'person' ? 'P' : entity?.type === 'faction' ? 'F' : entity?.type === 'technology' ? 'T' : entity?.type === 'station' ? 'S' : entity?.type === 'system' ? '◈' : entity?.type === 'body' ? '●' : entity?.type === 'region' ? '▩' : 'L'}
+          {entity?.type === 'person' ? 'P' : entity?.type === 'faction' ? 'F' : entity?.type === 'technology' ? 'T' : entity?.type === 'station' ? 'S' : entity?.type === 'system' ? 'S' : entity?.type === 'body' ? 'B' : entity?.type === 'region' ? 'R' : 'L'}
         </div>
         <div style="flex: 1; min-width: 0;">
           <h1 style="margin: 0; font-family: var(--font-hud); font-size: 24px; color: var(--elite-orange);">
@@ -368,7 +368,7 @@ function slugify(name: string): string {
       {miniNodes.length > 1 && (
         <div class="holo-panel" style="padding: 0; overflow: hidden;">
           <div style="padding: 20px 20px 0;"><div class="holo-title">{t(lang, 'connectionMap')}</div></div>
-          <EntityGraph client:visible mode="mini" miniData={miniGraphData} baseUrl={baseUrl} />
+          <EntityGraph client:visible mode="mini" miniData={miniGraphData} baseUrl={pageBase} />
         </div>
       )}
 
@@ -379,7 +379,7 @@ function slugify(name: string): string {
           {related.map((rel: any) => (
             <a href={`${pageBase}/entity/${rel.id}/`} class="entity-card" style="text-decoration: none;">
               <div class={`entity-icon ${rel.type || 'person'}`}>
-                {rel.type === 'person' ? 'P' : rel.type === 'faction' ? 'F' : rel.type === 'technology' ? 'T' : rel.type === 'station' ? 'S' : rel.type === 'system' ? '◈' : rel.type === 'body' ? '●' : rel.type === 'region' ? '▩' : 'L'}
+                {rel.type === 'person' ? 'P' : rel.type === 'faction' ? 'F' : rel.type === 'technology' ? 'T' : rel.type === 'station' ? 'S' : rel.type === 'system' ? 'S' : rel.type === 'body' ? 'B' : rel.type === 'region' ? 'R' : 'L'}
               </div>
               <div>
                 <div class="entity-name">{rel.name}</div>
@@ -402,11 +402,11 @@ function slugify(name: string): string {
             <div style="padding: 10px 0; border-bottom: 1px solid var(--border-default);">
               <div style="display: flex; align-items: center; gap: 8px;">
                 <span style="font-family: var(--font-mono); font-size: 11px; color: var(--text-dim);">{art.date}</span>
-                <span style={{
+                <span class="article-category-badge" style={{
                   fontFamily: 'var(--font-mono)',
                   fontSize: 10,
                   color: catColor,
-                  opacity: 0.5,
+                  opacity: 1,
                 }}>
                   {catBadge}
                 </span>

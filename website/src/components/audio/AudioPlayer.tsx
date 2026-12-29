@@ -48,6 +48,7 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
   // afterwards (and for articles without has_audio_de) we use English audio.
   const [deFailedFor, setDeFailedFor] = useState<string | null>(null);
   const audioRef = useRef<HTMLAudioElement | null>(null);
+  const playAttemptRef = useRef(0);
   const rafRef = useRef<number>(0);
   const loadTimeoutRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
@@ -74,8 +75,10 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
     const observer = new MutationObserver(() => {
       const mode = document.documentElement.getAttribute('data-ai-mode');
       if (mode === 'off' && audioRef.current) {
+        playAttemptRef.current += 1;
         audioRef.current.pause();
         setIsPlaying(false);
+        setIsLoading(false);
       }
     });
     observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-ai-mode'] });
@@ -91,6 +94,7 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
 
   // Load and auto-play when article changes
   useEffect(() => {
+    const attemptId = ++playAttemptRef.current;
     setIsPlaying(false);
     setCurrentTime(0);
     setDuration(0);
@@ -111,6 +115,8 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
 
     setIsLoading(true);
     loadTimeoutRef.current = setTimeout(() => {
+      if (playAttemptRef.current !== attemptId) return;
+      loadTimeoutRef.current = null;
       setIsLoading(false);
       setError(true);
       setIsPlaying(false);
@@ -120,15 +126,18 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
     audioRef.current = audio;
 
     audio.addEventListener('loadedmetadata', () => {
+      if (audioRef.current !== audio) return;
       setDuration(audio.duration || 0);
     });
 
     audio.addEventListener('ended', () => {
+      if (audioRef.current !== audio) return;
       setIsPlaying(false);
       setCurrentTime(0);
     });
 
     audio.addEventListener('error', () => {
+      if (audioRef.current !== audio) return;
       // DE audio missing/stale (e.g. not uploaded yet) — retry with English
       if (wantDe && article) {
         setDeFailedFor(article.uuid);
@@ -141,21 +150,25 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
     });
 
     audio.addEventListener('canplay', () => {
+      if (audioRef.current !== audio) return;
       clearLoadTimeout();
       setIsLoading(false);
       setError(false);
     });
 
     audio.play().then(() => {
+      if (playAttemptRef.current !== attemptId) return;
       clearLoadTimeout();
       setIsPlaying(true);
       setIsLoading(false);
       setError(false);
       rafRef.current = requestAnimationFrame(updateTime);
     }).catch(() => {
+      if (playAttemptRef.current !== attemptId) return;
       clearLoadTimeout();
       setIsLoading(false);
       setError(true);
+      setIsPlaying(false);
     });
   }, [article?.uuid, audioUrl]);
 
@@ -169,30 +182,52 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
     rafRef.current = requestAnimationFrame(updateTime);
   }, []);
 
-  const togglePlay = useCallback(async () => {
+  const togglePlay = useCallback(async (forceReload = false) => {
     if (!audioUrl) return;
 
-    if (!audioRef.current) {
-      setIsLoading(true);
-      loadTimeoutRef.current = setTimeout(() => {
-        setIsLoading(false);
-        setError(true);
-        setIsPlaying(false);
-      }, LOAD_TIMEOUT_MS);
+    const attemptId = ++playAttemptRef.current;
+    clearLoadTimeout();
 
+    if (isPlaying && !forceReload && audioRef.current) {
+      audioRef.current.pause();
+      setIsPlaying(false);
+      setIsLoading(false);
+      if (rafRef.current) cancelAnimationFrame(rafRef.current);
+      return;
+    }
+
+    setError(false);
+    setIsLoading(true);
+    loadTimeoutRef.current = setTimeout(() => {
+      if (playAttemptRef.current !== attemptId) return;
+      loadTimeoutRef.current = null;
+      setIsLoading(false);
+      setError(true);
+      setIsPlaying(false);
+    }, LOAD_TIMEOUT_MS);
+
+    if (forceReload && audioRef.current) {
+      audioRef.current.currentTime = 0;
+      audioRef.current.load();
+    }
+
+    if (!audioRef.current) {
       const audio = new Audio(audioUrl);
       audioRef.current = audio;
 
       audio.addEventListener('loadedmetadata', () => {
+        if (audioRef.current !== audio) return;
         setDuration(audio.duration || 0);
       });
 
       audio.addEventListener('ended', () => {
+        if (audioRef.current !== audio) return;
         setIsPlaying(false);
         setCurrentTime(0);
       });
 
       audio.addEventListener('error', () => {
+        if (audioRef.current !== audio) return;
         if (wantDe && article) {
           setDeFailedFor(article.uuid);
           return;
@@ -204,6 +239,7 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
       });
 
       audio.addEventListener('canplay', () => {
+        if (audioRef.current !== audio) return;
         clearLoadTimeout();
         setIsLoading(false);
         setError(false);
@@ -212,28 +248,30 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
 
     const audio = audioRef.current;
 
-    if (isPlaying) {
-      audio.pause();
+    try {
+      await audio.play();
+      if (playAttemptRef.current !== attemptId) return;
+      clearLoadTimeout();
+      setIsPlaying(true);
+      setIsLoading(false);
+      setError(false);
+      rafRef.current = requestAnimationFrame(updateTime);
+    } catch (e) {
+      if (playAttemptRef.current !== attemptId) return;
+      clearLoadTimeout();
+      setIsLoading(false);
+      setError(true);
       setIsPlaying(false);
-      if (rafRef.current) cancelAnimationFrame(rafRef.current);
-    } else {
-      try {
-        await audio.play();
-        clearLoadTimeout();
-        setIsPlaying(true);
-        setIsLoading(false);
-        setError(false);
-        rafRef.current = requestAnimationFrame(updateTime);
-      } catch (e) {
-        clearLoadTimeout();
-        setIsLoading(false);
-        setError(true);
-      }
     }
   }, [audioUrl, isPlaying, updateTime, clearLoadTimeout, wantDe, article]);
 
+  const retryPlay = useCallback(() => {
+    void togglePlay(true);
+  }, [togglePlay]);
+
   useEffect(() => {
     return () => {
+      playAttemptRef.current += 1;
       clearLoadTimeout();
       if (rafRef.current) cancelAnimationFrame(rafRef.current);
       if (audioRef.current) {
@@ -255,24 +293,25 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
   return (
     <div className="audio-player ai-content">
       <button
-        onClick={togglePlay}
+        onClick={() => { void togglePlay(); }}
         className="audio-play-btn"
+        aria-label={isPlaying ? t('pause') : t('play')}
         title={isPlaying ? t('pause') : t('play')}
         disabled={error && !isLoading}
       >
-        {isLoading ? '◌' : isPlaying ? '⏸' : '▶'}
+        {isLoading ? t('loading') : isPlaying ? t('pause') : t('play')}
       </button>
       <div className="audio-info">
         <div className="audio-title" title={article.title}>
           {catBadge && (
-            <span style={{
+            <span className="article-category-badge" style={{
               fontFamily: 'var(--font-mono)',
               fontSize: 9,
               color: catColor,
               border: `1px solid ${catColor}`,
               padding: '0 4px',
               marginRight: 6,
-              opacity: 0.8,
+              opacity: 1,
               verticalAlign: 'middle',
             }}>
               {catBadge}
@@ -280,7 +319,7 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
           )}
           {article.title.length > 30 ? article.title.slice(0, 28) + '…' : article.title}
         </div>
-        <div className="audio-time">
+        <div className="audio-time" aria-live="polite">
           {isLoading ? (
             <span style={{ color: 'var(--text-secondary)' }}>{t('loadingAudio')}</span>
           ) : error ? (
@@ -292,6 +331,11 @@ export default function AudioPlayer({ article }: AudioPlayerProps) {
           )}
         </div>
       </div>
+      {error && !isLoading && (
+        <button type="button" className="hud-search-btn" onClick={() => { void retryPlay(); }}>
+          {t('retry')}
+        </button>
+      )}
     </div>
   );
 }

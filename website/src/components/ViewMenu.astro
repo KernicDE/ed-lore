@@ -1,0 +1,37 @@
+---
+import ThemeToggle from './ThemeToggle.astro';
+import AiModeToggle from './AiModeToggle.astro';
+import type { Lang } from '../i18n/dict';
+interface Props { lang?: Lang }
+const { lang = 'en' } = Astro.props;
+const label = lang === 'de' ? 'Ansicht' : 'View';
+---
+<details class="view-menu">
+  <summary class="hud-search-btn" aria-label={label}>
+    <svg class="action-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+      <path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6S2 12 2 12Z" />
+      <circle cx="12" cy="12" r="3" />
+    </svg>
+    <span class="action-text">{label}</span>
+  </summary>
+  <div class="view-menu-panel">
+    <ThemeToggle lang={lang} />
+    <AiModeToggle lang={lang} />
+  </div>
+</details>
+<style>
+  .view-menu { position: relative; }
+  .view-menu summary { list-style: none; }
+  .view-menu summary::-webkit-details-marker { display: none; }
+  .view-menu-panel {
+    position: absolute;
+    z-index: 100;
+    top: calc(100% + 8px);
+    right: 0;
+    display: flex;
+    gap: 8px;
+    padding: 8px;
+    border: 1px solid var(--border-default);
+    background: var(--bg-panel);
+  }
+</style>

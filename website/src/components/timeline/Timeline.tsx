@@ -31,7 +31,9 @@ interface Article {
 interface TimelineProps {
   articles: Article[];
   bodies: Record<string, string> | null;
+  bodiesError: boolean;
   onNeedBodies: () => void;
+  onRetryBodies: () => void;
   bodiesDe?: Record<string, string> | null;
   onNeedBodiesDe?: () => void;
   onCenterDateChange: (date: string) => void;
@@ -40,6 +42,9 @@ interface TimelineProps {
   onScrollUpdate?: (scrollTop: number, viewportHeight: number) => void;
   onVisibleArticlesChange?: (visibleUuids: string[]) => void;
   scrollToUuid?: string | null;
+  selectScrolledArticle?: boolean;
+  restoreScrollTop: number | null;
+  onRestorationComplete: () => void;
   activeCategories?: Set<string>;
   onToggleCategory?: (category: string) => void;
   articleCounts?: { galnet: number; chronicle: number; cmdrLog: number };
@@ -61,6 +66,10 @@ function makeEntityId(name: string): string {
     .replace(/[^\w-]/g, '');
 }
 
+function archiveScrollBehavior(): ScrollBehavior {
+  return window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+}
+
 function TagList({ items, color, baseUrl }: { items: string[]; color: string; baseUrl: string }) {
   if (!items.length) return null;
   return (
@@ -71,22 +80,21 @@ function TagList({ items, color, baseUrl }: { items: string[]; color: string; ba
           <a
             key={item}
             href={`${baseUrl}/entity/${eid}/`}
+            className="article-tag interactive-action"
             style={{
               fontFamily: 'var(--font-mono)',
               fontSize: 11,
               color,
               border: `1px solid ${color}`,
               padding: '2px 8px',
-              opacity: 0.8,
+              opacity: 1,
               textDecoration: 'none',
               transition: 'all 0.15s',
             }}
             onMouseEnter={(e) => {
-              (e.currentTarget as HTMLElement).style.opacity = '1';
               (e.currentTarget as HTMLElement).style.background = color.replace(')', ', 0.15)').replace('rgb', 'rgba');
             }}
             onMouseLeave={(e) => {
-              (e.currentTarget as HTMLElement).style.opacity = '0.8';
               (e.currentTarget as HTMLElement).style.background = 'transparent';
             }}
           >
@@ -100,22 +108,24 @@ function TagList({ items, color, baseUrl }: { items: string[]; color: string; ba
 
 function CopyLinkButton({ uuid }: { uuid: string }) {
   const [copied, setCopied] = useState(false);
-  const { t } = useLanguage();
+  const { t, lang } = useLanguage();
   const baseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+  const localeBase = lang === 'de' ? `${baseUrl}/de` : baseUrl;
 
   const handleClick = useCallback((e: React.MouseEvent) => {
     e.stopPropagation();
-    const url = `${window.location.origin}${baseUrl}/?article=${uuid}`;
+    const url = `${window.location.origin}${localeBase}/?article=${uuid}`;
     navigator.clipboard.writeText(url).then(() => {
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     });
-  }, [uuid, baseUrl]);
+  }, [uuid, localeBase]);
 
   return (
     <button
       onClick={handleClick}
       title={t('copyLinkTitle')}
+      className="interactive-action"
       style={{
         background: 'transparent',
         border: '1px solid var(--border-glow)',
@@ -144,6 +154,7 @@ function PlayAudioButton({ uuid, title }: { uuid: string; title: string }) {
     <button
       onClick={handleClick}
       title={t('playAudioTitle')}
+      className="interactive-action"
       style={{
         background: 'transparent',
         border: '1px solid var(--elite-orange-dim)',
@@ -165,21 +176,23 @@ function PlayAudioButton({ uuid, title }: { uuid: string; title: string }) {
         (e.currentTarget as HTMLElement).style.color = 'var(--elite-orange)';
       }}
     >
-      ▶ {t('audio')}
+      {t('audio')}
     </button>
   );
 }
 
-const categoryButtons: { key: string; labelKey: string; icon: string; borderColor: string; activeBg: string; activeColor: string; count?: number }[] = [
-  { key: 'galnet', labelKey: 'categoryGalnet', icon: '◈', borderColor: '#cc5500', activeBg: 'rgba(204, 85, 0, 0.15)', activeColor: '#ff6600' },
-  { key: 'chronicle', labelKey: 'categoryChronicles', icon: '📖', borderColor: '#0088aa', activeBg: 'rgba(0, 136, 170, 0.15)', activeColor: '#00bfff' },
-  { key: 'cmdr-log', labelKey: 'categoryCmdrLogs', icon: '✎', borderColor: '#33cc66', activeBg: 'rgba(51, 204, 102, 0.15)', activeColor: '#44ff88' },
+const categoryButtons: { key: string; labelKey: string; borderColor: string; activeBg: string; activeColor: string; count?: number }[] = [
+  { key: 'galnet', labelKey: 'categoryGalnet', borderColor: 'var(--elite-orange-dim)', activeBg: 'var(--bg-elevated)', activeColor: 'var(--elite-orange)' },
+  { key: 'chronicle', labelKey: 'categoryChronicles', borderColor: 'var(--elite-blue-dim)', activeBg: 'var(--bg-elevated)', activeColor: 'var(--elite-blue)' },
+  { key: 'cmdr-log', labelKey: 'categoryCmdrLogs', borderColor: 'var(--elite-green-dim)', activeBg: 'var(--bg-elevated)', activeColor: 'var(--elite-green)' },
 ];
 
 export default function Timeline({
   articles,
   bodies,
+  bodiesError,
   onNeedBodies,
+  onRetryBodies,
   bodiesDe,
   onNeedBodiesDe,
   onCenterDateChange,
@@ -188,6 +201,9 @@ export default function Timeline({
   onScrollUpdate,
   onVisibleArticlesChange,
   scrollToUuid,
+  selectScrolledArticle = true,
+  restoreScrollTop,
+  onRestorationComplete,
   activeCategories,
   onToggleCategory,
   articleCounts,
@@ -196,34 +212,83 @@ export default function Timeline({
   const { articles: deArticles } = useTranslations();
   const containerRef = useRef<HTMLDivElement>(null);
   const itemRefs = useRef<Map<string, HTMLDivElement>>(new Map());
-  const yearHeaderRefs = useRef<Map<string, HTMLDivElement>>(new Map());
 
-  const baseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+  const basePath = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+  const baseUrl = lang === 'de' ? `${basePath}/de` : basePath;
 
-  const prevSelectedUuid = useRef<string | null>(null);
-
-  // Extract unique years (oldest → newest for slider)
-  const sliderYears = useMemo(() => {
-    const set = new Set<string>();
-    articles.forEach((a) => {
-      const y = a.date?.split('-')[0];
-      if (y) set.add(y);
-    });
-    return Array.from(set).sort((a, b) => a.localeCompare(b));
+  const articleIndexByUuid = useMemo(() => {
+    const map = new Map<string, number>();
+    articles.forEach((article, index) => map.set(article.uuid, index));
+    return map;
   }, [articles]);
 
-  const [visibleYear, setVisibleYear] = useState(sliderYears[sliderYears.length - 1] || '');
+  const prevSelectedUuid = useRef<string | null>(null);
+  const restorationRef = useRef<{
+    value: number;
+    selectedUuid: string | null;
+    status: 'pending' | 'applied' | 'cancelled';
+    notified: boolean;
+    released: boolean;
+  } | null>(null);
+  if (restoreScrollTop === null) {
+    restorationRef.current = null;
+  } else if (restorationRef.current?.value !== restoreScrollTop) {
+    restorationRef.current = {
+      value: restoreScrollTop,
+      selectedUuid: selectedArticle?.uuid ?? null,
+      status: 'pending',
+      notified: false,
+      released: false,
+    };
+  }
 
   // Scroll to article on mount when ?article=uuid is present
   useEffect(() => {
     if (!scrollToUuid) return;
     const el = itemRefs.current.get(scrollToUuid);
-    if (el && containerRef.current) {
-      el.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      const art = articles.find((a) => a.uuid === scrollToUuid);
+    const container = containerRef.current;
+    if (!el || !container) return;
+    if (!selectScrolledArticle && selectedArticle) return;
+
+    el.scrollIntoView({ behavior: selectScrolledArticle ? archiveScrollBehavior() : 'auto', block: 'center' });
+    const art = articles.find((a) => a.uuid === scrollToUuid);
+    if (selectScrolledArticle) {
       if (art) onArticleSelect(art);
+      return;
     }
-  }, [scrollToUuid, articles, onArticleSelect]);
+
+    let cancelled = false;
+    const resizeObserver = new ResizeObserver(() => {
+      if (!cancelled) el.scrollIntoView({ behavior: 'auto', block: 'center' });
+    });
+    const cancelCorrection = () => {
+      cancelled = true;
+      resizeObserver.disconnect();
+      container.removeEventListener('wheel', cancelCorrection);
+      container.removeEventListener('touchstart', cancelCorrection);
+      container.removeEventListener('pointerdown', cancelCorrection);
+      container.removeEventListener('keydown', cancelCorrection);
+    };
+    container.addEventListener('wheel', cancelCorrection, { passive: true });
+    container.addEventListener('touchstart', cancelCorrection, { passive: true });
+    container.addEventListener('pointerdown', cancelCorrection, { passive: true });
+    container.addEventListener('keydown', cancelCorrection);
+    Array.from(container.children).forEach((child) => resizeObserver.observe(child));
+    return cancelCorrection;
+  }, [scrollToUuid, articles, onArticleSelect, selectScrolledArticle, selectedArticle?.uuid]);
+
+  useEffect(() => {
+    const restoration = restorationRef.current;
+    if (!restoration || restoration.released || selectedArticle?.uuid === restoration.selectedUuid) return;
+    restoration.released = true;
+    if (restoration.status === 'pending') {
+      restoration.status = 'cancelled';
+      if (!restoration.notified) {
+        restoration.notified = true;
+        onRestorationComplete();
+      }
+    }
+  }, [selectedArticle?.uuid, onRestorationComplete]);
 
   // When a new article is selected, scroll it to the top of the viewport
   useEffect(() => {
@@ -243,19 +308,21 @@ export default function Timeline({
       onNeedBodies();
       return;
     }
+    if (!restorationRef.current?.released && restorationRef.current?.selectedUuid === selectedArticle.uuid) return;
 
     requestAnimationFrame(() => {
       const containerRect = container.getBoundingClientRect();
       const elRect = el.getBoundingClientRect();
       const stickyHeaderOffset = 52; // account for sticky year header
       const targetScroll = container.scrollTop + (elRect.top - containerRect.top) - stickyHeaderOffset;
-      container.scrollTo({ top: Math.max(0, targetScroll), behavior: 'smooth' });
+      container.scrollTo({ top: Math.max(0, targetScroll), behavior: archiveScrollBehavior() });
     });
   }, [selectedArticle, bodies, onNeedBodies]);
 
   // After bodies load, scroll selected article into position (avoids jump)
   useEffect(() => {
     if (!selectedArticle || bodies === null) return;
+    if (!restorationRef.current?.released && restorationRef.current?.selectedUuid === selectedArticle.uuid) return;
     if (prevSelectedUuid.current !== selectedArticle.uuid) return;
 
     const el = itemRefs.current.get(selectedArticle.uuid);
@@ -271,27 +338,63 @@ export default function Timeline({
     });
   }, [bodies, selectedArticle]);
 
-  // Report scroll position + track visible year + compute visible articles
+  useEffect(() => {
+    const container = containerRef.current;
+    const restoration = restorationRef.current;
+    if (restoreScrollTop === null || !container || !restoration || restoration.status !== 'pending') return;
+
+    let outer = 0;
+    let inner = 0;
+    const cleanup = () => {
+      if (outer) cancelAnimationFrame(outer);
+      if (inner) cancelAnimationFrame(inner);
+      outer = 0;
+      inner = 0;
+      container.removeEventListener('wheel', cancelRestoration);
+      container.removeEventListener('touchstart', cancelRestoration);
+      container.removeEventListener('pointerdown', cancelRestoration);
+      container.removeEventListener('keydown', cancelRestoration);
+    };
+    const notifyComplete = () => {
+      if (restoration.notified) return;
+      restoration.notified = true;
+      onRestorationComplete();
+    };
+    const cancelRestoration = () => {
+      if (restoration.status !== 'pending') return;
+      restoration.status = 'cancelled';
+      cleanup();
+      notifyComplete();
+    };
+    const applyRestoration = () => {
+      if (restoration.status !== 'pending' || restoration.released) return;
+      restoration.status = 'applied';
+      container.scrollTo({ top: restoreScrollTop, behavior: 'auto' });
+      onScrollUpdate?.(container.scrollTop, container.clientHeight);
+      cleanup();
+      notifyComplete();
+    };
+
+    container.addEventListener('wheel', cancelRestoration, { passive: true });
+    container.addEventListener('touchstart', cancelRestoration, { passive: true });
+    container.addEventListener('pointerdown', cancelRestoration, { passive: true });
+    container.addEventListener('keydown', cancelRestoration);
+    if (bodiesError) {
+      cancelRestoration();
+    } else if (restoration.selectedUuid === null || bodies !== null) {
+      outer = requestAnimationFrame(() => {
+        inner = requestAnimationFrame(applyRestoration);
+      });
+    }
+    return cleanup;
+  }, [restoreScrollTop, bodies, bodiesError, onRestorationComplete, onScrollUpdate, selectedArticle?.uuid]);
+
+  // Report scroll position + compute visible articles and center date
   useEffect(() => {
     const el = containerRef.current;
     if (!el) return;
     const update = () => {
       onScrollUpdate?.(el.scrollTop, el.clientHeight);
-
-      // Find which year header is currently at/near the top
-      let bestYear = '';
-      let bestTop = -Infinity;
-      yearHeaderRefs.current.forEach((headerEl, year) => {
-        const rect = headerEl.getBoundingClientRect();
-        const containerRect = el.getBoundingClientRect();
-        const top = rect.top - containerRect.top;
-        // We want the header that is at or just above the viewport top
-        if (top <= 40 && top > bestTop) {
-          bestTop = top;
-          bestYear = year;
-        }
-      });
-      if (bestYear) setVisibleYear(bestYear);
 
       // Compute visible articles (within viewport + padding)
       const visibleUuids: string[] = [];
@@ -308,46 +411,46 @@ export default function Timeline({
       onVisibleArticlesChange?.(visibleUuids);
 
       // Also update center date for context panel
-      const centerY = el.scrollTop + el.clientHeight / 2;
       let closest: { idx: number; dist: number } = { idx: 0, dist: Infinity };
       itemRefs.current.forEach((itemEl, uuid) => {
         const rect = itemEl.getBoundingClientRect();
         const containerRect = el.getBoundingClientRect();
-        const itemCenter = rect.top - containerRect.top + rect.height / 2;
-        const dist = Math.abs(itemCenter - el.clientHeight / 2);
+        const top = rect.top - containerRect.top;
+        const bottom = rect.bottom - containerRect.top;
+        const containsCenter = top <= el.clientHeight / 2 && bottom >= el.clientHeight / 2;
+        const itemCenter = top + rect.height / 2;
+        const dist = containsCenter ? 0 : Math.abs(itemCenter - el.clientHeight / 2);
         if (dist < closest.dist) {
-          closest = { idx: articles.findIndex((a) => a.uuid === uuid), dist };
+          closest = { idx: articleIndexByUuid.get(uuid) ?? 0, dist };
         }
       });
       const art = articles[closest.idx];
       if (art) onCenterDateChange(art.date);
     };
-    el.addEventListener('scroll', update, { passive: true });
+    let frame = 0;
+    const onScroll = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        update();
+      });
+    };
+    el.addEventListener('scroll', onScroll, { passive: true });
+    const resizeObserver = new ResizeObserver(update);
+    Array.from(el.children).forEach((child) => resizeObserver.observe(child));
     update();
-    return () => el.removeEventListener('scroll', update);
-  }, [articles, onCenterDateChange, onScrollUpdate, onVisibleArticlesChange]);
+    return () => {
+      el.removeEventListener('scroll', onScroll);
+      if (frame) cancelAnimationFrame(frame);
+      resizeObserver.disconnect();
+    };
+  }, [articles, articleIndexByUuid, onCenterDateChange, onScrollUpdate, onVisibleArticlesChange, selectedArticle?.uuid]);
 
   const handleHeaderClick = useCallback((e: React.MouseEvent, art: Article) => {
     const target = e.target as HTMLElement;
-    if (target.closest('.timeline-badge, a, button')) return;
+    if (target.closest('.timeline-badge, a')) return;
     onArticleSelect(selectedArticle?.uuid === art.uuid ? null : art);
   }, [onArticleSelect, selectedArticle]);
-
-  const handleSliderChange = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
-    const idx = parseInt(e.target.value, 10);
-    const year = sliderYears[idx];
-    if (!year) return;
-
-    // Find first article of this year and scroll to it
-    const firstArt = articles.find((a) => a.date?.startsWith(year));
-    if (firstArt && containerRef.current) {
-      const el = itemRefs.current.get(firstArt.uuid);
-      if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        onArticleSelect(null); // close any open article
-      }
-    }
-  }, [sliderYears, articles, onArticleSelect]);
 
   // Group articles by year for rendering
   const yearGroups = useMemo(() => {
@@ -365,31 +468,8 @@ export default function Timeline({
     return groups;
   }, [articles]);
 
-  const sliderIndex = sliderYears.indexOf(visibleYear);
-
   return (
     <div ref={containerRef} className="timeline-pane">
-      {/* Mobile year slider — sticky at top */}
-      {sliderYears.length > 0 && (
-        <div className="timeline-slider-bar">
-          <div className="timeline-slider-label">{visibleYear}</div>
-          <input
-            type="range"
-            min={0}
-            max={sliderYears.length - 1}
-            value={Math.max(0, sliderIndex)}
-            onChange={handleSliderChange}
-            className="timeline-range-input"
-            aria-label={t('selectYear')}
-            title={t('selectYear')}
-          />
-          <div className="timeline-slider-ticks">
-            <span>{sliderYears[0]}</span>
-            <span>{sliderYears[sliderYears.length - 1]}</span>
-          </div>
-        </div>
-      )}
-
       {/* Mobile category filter bar */}
       {onToggleCategory && activeCategories && (
         <div className="mobile-filter-bar">
@@ -407,6 +487,8 @@ export default function Timeline({
               return (
                 <button
                   key={f.key}
+                  type="button"
+                  aria-pressed={isActive}
                   onClick={() => onToggleCategory(f.key)}
                   style={{
                     fontFamily: 'var(--font-mono)',
@@ -416,7 +498,7 @@ export default function Timeline({
                     background: isActive ? f.activeBg : 'transparent',
                     color: isActive ? f.activeColor : 'var(--text-dim)',
                     cursor: 'pointer',
-                    opacity: isActive ? 1 : 0.6,
+                    opacity: 1,
                     transition: 'all 0.15s',
                     flex: 1,
                     minWidth: 0,
@@ -426,9 +508,9 @@ export default function Timeline({
                   }}
                   title={`${t(f.labelKey)} (${count ?? 0})`}
                 >
-                  {f.icon} {t(f.labelKey)}
+                  {t(f.labelKey)}
                   {count !== undefined && (
-                    <span style={{ marginLeft: 4, opacity: 0.6 }}>{count}</span>
+                    <span style={{ marginLeft: 4, opacity: 1 }}>{count}</span>
                   )}
                 </button>
               );
@@ -442,10 +524,6 @@ export default function Timeline({
           <div
             className="timeline-year-header"
             data-year={group.year}
-            ref={(el) => {
-              if (el) yearHeaderRefs.current.set(group.year, el);
-              else yearHeaderRefs.current.delete(group.year);
-            }}
           >
             {group.year}
           </div>
@@ -470,17 +548,25 @@ export default function Timeline({
                   className="timeline-header"
                 >
                   <div style={{ flex: 1, minWidth: 0 }}>
-                    <div onClick={(e) => handleHeaderClick(e, art)} style={{ cursor: 'pointer' }}>
-                      <div className="timeline-date">{art.date}</div>
-                      <div className="timeline-title">{titleText}</div>
+                    <button
+                      type="button"
+                      className="timeline-expand"
+                      aria-expanded={isSelected}
+                      aria-controls={`article-detail-${art.uuid}`}
+                      onClick={(e) => handleHeaderClick(e, art)}
+                    >
+                      <span className="timeline-date">{art.date}</span>
+                      <span className="timeline-title">{titleText}</span>
                       {!isSelected && previewText && (
-                        <div className="timeline-preview ai-content">{previewText}</div>
+                        <span className="timeline-preview ai-content">{previewText}</span>
                       )}
-                    </div>
+                    </button>
                     <div className="timeline-meta ai-content-flex">
                       {art.category && art.category !== 'galnet' && (
                         <button
-                          className={`timeline-badge ${art.category}`}
+                          type="button"
+                          className={`timeline-badge ${art.category} interactive-action`}
+                          aria-pressed={activeCategories?.has(art.category || 'galnet') ?? true}
                           onClick={(e) => {
                             e.stopPropagation();
                             onToggleCategory?.(art.category!);
@@ -496,7 +582,7 @@ export default function Timeline({
                       {art.arc_id && (
                         <a
                           href={`${baseUrl}/arc/${art.arc_id}/`}
-                          className="timeline-badge arc"
+                          className="timeline-badge arc interactive-action"
                           onClick={(e) => e.stopPropagation()}
                           style={{ textDecoration: 'none' }}
                         >
@@ -504,17 +590,13 @@ export default function Timeline({
                         </a>
                       )}
                       {art.topics.slice(0, 2).map((t) => (
-                        <button
+                        <span
                           key={t}
                           className="timeline-badge topic"
-                          onClick={(e) => e.stopPropagation()}
-                          style={{
-                            background: 'transparent',
-                            cursor: 'default',
-                          }}
+                          style={{ background: 'transparent' }}
                         >
                           {t}
-                        </button>
+                        </span>
                       ))}
                     </div>
                   </div>
@@ -525,6 +607,7 @@ export default function Timeline({
                         target="_blank"
                         rel="noopener"
                         title={art.sources[0].name || t('sourceFallback')}
+                        className="interactive-action"
                         onClick={(e) => e.stopPropagation()}
                         style={{
                           height: 28,
@@ -564,7 +647,7 @@ export default function Timeline({
 
                 {/* Expanded detail view — NOT clickable */}
                 {isSelected && (() => {
-                  if (bodies === null) { onNeedBodies(); }
+                  if (bodies === null && !bodiesError) { onNeedBodies(); }
                   if (lang === 'de' && bodiesDe === null) { onNeedBodiesDe?.(); }
                   const enBody = bodies ? bodies[art.uuid] ?? '' : null;
                   // German body when available (DE mode only); otherwise English.
@@ -576,7 +659,7 @@ export default function Timeline({
                   const playerImpactText = tr?.player_impact_de || art.player_impact;
                   const modernImpactText = tr?.modern_impact_de || art.modern_impact;
                   return (
-                  <div className="detail-view" onClick={(e) => e.stopPropagation()}>
+                  <div id={`article-detail-${art.uuid}`} className="detail-view" onClick={(e) => e.stopPropagation()}>
                     {summaryText && (
                       <div className="detail-summary ai-content">
                         <div className="detail-summary-label">{t('aiSummary')}</div>
@@ -584,9 +667,19 @@ export default function Timeline({
                       </div>
                     )}
                     {bodyHtml === null ? (
-                      <div className="detail-body" style={{ color: 'var(--text-dim)', fontStyle: 'italic' }}>
-                        {t('loading')}
-                      </div>
+                      bodiesError ? (
+                        <div className="detail-body" role="alert">
+                          <p>{t('bodyLoadError')}</p>
+                          <p style={{ color: 'var(--text-dim)' }}>{t('loadErrorBody')}</p>
+                          <button type="button" className="hud-search-btn" onClick={onRetryBodies}>
+                            {t('retry')}
+                          </button>
+                        </div>
+                      ) : (
+                        <div className="detail-body" style={{ color: 'var(--text-dim)', fontStyle: 'italic' }}>
+                          {t('loading')}
+                        </div>
+                      )
                     ) : (
                     <div
                       className="detail-body"

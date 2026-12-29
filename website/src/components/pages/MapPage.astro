@@ -10,6 +10,7 @@ interface Props {
 
 const { lang = 'en' } = Astro.props;
 const baseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+const pageBase = lang === 'de' ? `${baseUrl}/de` : baseUrl;
 ---
 
 <BaseLayout
@@ -31,7 +32,7 @@ const baseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
 
     <div style="padding: 0 24px 24px;">
       <div class="holo-panel" style="padding: 0; overflow: hidden;">
-        <EntityGraph client:load mode="full" baseUrl={baseUrl} />
+        <EntityGraph client:load mode="full" baseUrl={pageBase} />
       </div>
     </div>
   </div>

@@ -2,7 +2,6 @@ import { useMemo } from 'react';
 import EntityGraph from '../graph/EntityGraph';
 import type { MiniGraphData } from '../graph/EntityGraph';
 import { useLanguage } from '../../i18n/LanguageContext';
-import { months as monthNames } from '../../i18n/dict';
 
 interface Entity {
   id: string;
@@ -28,9 +27,6 @@ interface ContextPanelProps {
   entities: Record<string, Entity>;
   arcs: Record<string, Arc>;
   visibleArticles: { arc_id: string | null; entities: string[]; groups: string[]; locations: string[]; topics: string[]; persons: string[]; technologies: string[] }[];
-  allYears: string[];
-  onYearSelect?: (year: string) => void;
-  onMonthSelect?: (yearMonth: string) => void;
   activeCategories: Set<string>;
   onToggleCategory: (category: string) => void;
   articleCounts?: { galnet: number; chronicle: number; cmdrLog: number };
@@ -109,9 +105,6 @@ export default function ContextPanel({
   entities,
   arcs,
   visibleArticles,
-  allYears,
-  onYearSelect,
-  onMonthSelect,
   activeCategories,
   onToggleCategory,
   articleCounts,
@@ -231,44 +224,24 @@ export default function ContextPanel({
     return { nodes, links };
   }, [contextEntities, activeArcs, entities]);
 
-  const currentYear = currentDate?.split('-')[0] || '';
-  const currentMonth = currentDate?.split('-')[1] || '01';
-
-  // Slider: left = past (oldest), right = present (newest)
-  const sliderYears = useMemo(() => [...allYears].sort((a, b) => a.localeCompare(b)), [allYears]);
-  const sliderIndex = sliderYears.indexOf(currentYear);
-
-  const handleSliderChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const idx = parseInt(e.target.value, 10);
-    const year = sliderYears[idx];
-    if (year) onYearSelect?.(year);
-  };
-
-  const months = ['01', '02', '03', '04', '05', '06', '07', '08', '09', '10', '11', '12'];
-  const monthLabels = monthNames[lang];
-  const monthIndex = months.indexOf(currentMonth);
-
-  const handleMonthSliderChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const idx = parseInt(e.target.value, 10);
-    const month = months[idx];
-    if (month && currentYear) {
-      onMonthSelect?.(`${currentYear}-${month}`);
-    }
-  };
-
   const entityTypeLabel: Record<string, string> = {
     person: 'P',
     faction: 'F',
     location: 'L',
     technology: 'T',
+    system: 'S',
+    station: 'S',
+    body: 'B',
+    region: 'R',
   };
 
-  const baseUrl = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+  const basePath = (import.meta.env.BASE_URL || '').replace(/\/$/, '');
+  const baseUrl = lang === 'de' ? `${basePath}/de` : basePath;
 
-  const categoryButtons: { key: string; labelKey: string; icon: string; borderColor: string; activeBg: string; activeColor: string; count?: number }[] = [
-    { key: 'galnet', labelKey: 'categoryGalnet', icon: '◈', borderColor: '#cc5500', activeBg: 'rgba(204, 85, 0, 0.15)', activeColor: '#ff6600', count: articleCounts?.galnet },
-    { key: 'chronicle', labelKey: 'categoryChronicles', icon: '📖', borderColor: '#0088aa', activeBg: 'rgba(0, 136, 170, 0.15)', activeColor: '#00bfff', count: articleCounts?.chronicle },
-    { key: 'cmdr-log', labelKey: 'categoryCmdrLogs', icon: '✎', borderColor: '#33cc66', activeBg: 'rgba(51, 204, 102, 0.15)', activeColor: '#44ff88', count: articleCounts?.cmdrLog },
+  const categoryButtons: { key: string; labelKey: string; borderColor: string; activeBg: string; activeColor: string; count?: number }[] = [
+    { key: 'galnet', labelKey: 'categoryGalnet', borderColor: 'var(--elite-orange-dim)', activeBg: 'var(--bg-elevated)', activeColor: 'var(--elite-orange)', count: articleCounts?.galnet },
+    { key: 'chronicle', labelKey: 'categoryChronicles', borderColor: 'var(--elite-blue-dim)', activeBg: 'var(--bg-elevated)', activeColor: 'var(--elite-blue)', count: articleCounts?.chronicle },
+    { key: 'cmdr-log', labelKey: 'categoryCmdrLogs', borderColor: 'var(--elite-green-dim)', activeBg: 'var(--bg-elevated)', activeColor: 'var(--elite-green)', count: articleCounts?.cmdrLog },
   ];
 
   return (
@@ -286,6 +259,8 @@ export default function ContextPanel({
               return (
                 <button
                   key={f.key}
+                  type="button"
+                  aria-pressed={isActive}
                   onClick={() => onToggleCategory(f.key)}
                   style={{
                     fontFamily: 'var(--font-mono)',
@@ -295,7 +270,7 @@ export default function ContextPanel({
                     background: isActive ? f.activeBg : 'transparent',
                     color: isActive ? f.activeColor : 'var(--text-dim)',
                     cursor: 'pointer',
-                    opacity: isActive ? 1 : 0.6,
+                    opacity: 1,
                     transition: 'all 0.15s',
                     flex: 1,
                     minWidth: 0,
@@ -305,121 +280,13 @@ export default function ContextPanel({
                   }}
                   title={`${t(f.labelKey)} (${f.count ?? 0})`}
                 >
-                  {f.icon} {t(f.labelKey)}
+                  {t(f.labelKey)}
                   {f.count !== undefined && (
-                    <span style={{ marginLeft: 4, opacity: 0.6 }}>{f.count}</span>
+                    <span style={{ marginLeft: 4, opacity: 1 }}>{f.count}</span>
                   )}
                 </button>
               );
             })}
-          </div>
-        </div>
-      )}
-
-      {/* Year Slider */}
-      {sliderYears.length > 0 && (
-        <div className="holo-panel">
-          <div className="holo-title">{t('jumpToDate')}</div>
-          <div style={{ padding: '10px 0' }}>
-            {/* Year */}
-            <input
-              type="range"
-              min={0}
-              max={sliderYears.length - 1}
-              value={Math.max(0, sliderIndex)}
-              onChange={handleSliderChange}
-              className="year-range-input"
-              aria-label={t('jumpToYear')}
-              title={t('jumpToYear')}
-              style={{
-                width: '100%',
-                height: 4,
-                WebkitAppearance: 'none',
-                appearance: 'none',
-                background: 'var(--border-glow)',
-                borderRadius: 2,
-                outline: 'none',
-                cursor: 'pointer',
-              }}
-            />
-            <div
-              style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                marginTop: 8,
-                fontFamily: 'var(--font-mono)',
-                fontSize: 10,
-                color: 'var(--text-secondary)',
-              }}
-            >
-              {sliderYears.map((year) => (
-                <span
-                  key={year}
-                  style={{
-                    color: year === currentYear ? 'var(--elite-orange)' : 'var(--text-secondary)',
-                    fontWeight: year === currentYear ? 700 : 400,
-                  }}
-                >
-                  {year.slice(-2)}
-                </span>
-              ))}
-            </div>
-
-            {/* Month */}
-            <input
-              type="range"
-              min={0}
-              max={11}
-              value={Math.max(0, monthIndex)}
-              onChange={handleMonthSliderChange}
-              aria-label={t('jumpToMonth')}
-              title={t('jumpToMonth')}
-              style={{
-                width: '100%',
-                height: 4,
-                marginTop: 12,
-                WebkitAppearance: 'none',
-                appearance: 'none',
-                background: 'var(--border-glow)',
-                borderRadius: 2,
-                outline: 'none',
-                cursor: 'pointer',
-              }}
-            />
-            <div
-              style={{
-                display: 'flex',
-                justifyContent: 'space-between',
-                marginTop: 6,
-                fontFamily: 'var(--font-mono)',
-                fontSize: 9,
-                color: 'var(--text-secondary)',
-              }}
-            >
-              {monthLabels.map((label, i) => (
-                <span
-                  key={label}
-                  style={{
-                    color: i === monthIndex ? 'var(--elite-blue)' : 'var(--text-secondary)',
-                    fontWeight: i === monthIndex ? 700 : 400,
-                  }}
-                >
-                  {label}
-                </span>
-              ))}
-            </div>
-            <div
-              style={{
-                textAlign: 'center',
-                marginTop: 6,
-                fontFamily: 'var(--font-hud)',
-                fontSize: 14,
-                color: 'var(--elite-orange)',
-                letterSpacing: 2,
-              }}
-            >
-              {currentYear || sliderYears[sliderYears.length - 1]}-{currentMonth}
-            </div>
           </div>
         </div>
       )}
@@ -431,7 +298,7 @@ export default function ContextPanel({
           {activeArcs.map((arc) => (
             <a
               key={arc.id}
-              href={`${(import.meta.env.BASE_URL || '').replace(/\/$/, '')}/arc/${arc.id}/`}
+              href={`${baseUrl}/arc/${arc.id}/`}
               style={{
                 display: 'block',
                 padding: '10px 0',
@@ -468,7 +335,7 @@ export default function ContextPanel({
             return (
               <a
                 key={fig.id}
-                href={`${(import.meta.env.BASE_URL || '').replace(/\/$/, '')}/entity/${fig.id}/`}
+                href={`${baseUrl}/entity/${fig.id}/`}
                 className={`entity-card ${classified ? 'classified' : ''}`}
                 style={{ textDecoration: 'none' }}
               >
