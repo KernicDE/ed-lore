@@ -37,33 +37,30 @@ related_uuids:
 - 85cf9186-db93-5b83-9005-b93e35f40528
 - 4a52f193-5209-5e9a-b367-4293b3cd9272
 - 059ac3ef-4c66-5813-8756-62b94bd645e8
-title_de: Untergrundrennfahrer in und um Sol gesichtet
-summary_de: CMDRs in Core-Dynamics-Eagle-Jägern wurden beim Hochgeschwindigkeitsrennen nahe Sol gesichtet
-  und führten gefährliche Manöver durch Andockschächte und um Sternenhäfen durch, darunter Ashby City
-  im System Luyten's Star und Solo Orbiter in Altair. Scans ergaben, dass die Schiffe nicht für den Kampf
-  ausgerüstet waren. Die Federal Security Forces schritten nicht ein, was auf eine stillschweigende Duldung
-  des Untergrundrennens hindeutet, das angeblich um Erde und Mond entstand.
+title_de: Illegale Rennen in und um Sol gesichtet
+summary_de: CMDRs wurden mit Eagle-Jägern von Core Dynamics bei Hochgeschwindigkeitsrennen nahe Sol gesichtet.
+  Sie flogen gefährliche Manöver durch Andocköffnungen und um Stationen wie Ashby City in Luyten's Star und
+  Solo Orbiter in Altair. Scans zeigten, dass die Schiffe unbewaffnet und nicht für den Kampf ausgerüstet
+  waren. Da die Federal Security Forces nicht eingriffen, duldete die Föderation die inoffizielle Rennserie
+  offenbar, die ihren Ursprung Berichten zufolge bei Erde und Mond hatte.
 player_impact_de: Unabhängige Piloten konnten Sol, Luyten's Star oder Altair aufsuchen, um die inoffiziellen
-  Rennen zu beobachten oder selbst daran teilzunehmen, wobei das enge Fliegen und gefährliche Anflüge
-  auf Sternenhäfen Risiken birgen.
-modern_impact_de: Der Bericht dokumentiert ein frühes Beispiel für die Rennsportkultur der Piloten und
-  für informellen Wettbewerb jenseits offizieller Veranstaltungen. Er zeigt, wie unabhängige Piloten eigene
+  Rennen zu beobachten oder selbst daran teilzunehmen. Enge Flugmanöver und gefährliche Anflüge auf Stationen
+  waren dabei besonders riskant.
+modern_impact_de: Der Bericht dokumentiert ein frühes Beispiel für die Rennsportkultur der Piloten und für
+  informelle Wettbewerbe jenseits offizieller Veranstaltungen. Er zeigt, wie unabhängige Piloten eigene
   Freizeitaktivitäten entwickelten und wie Behörden diese mitunter duldeten.
-body_de: 'Es hat sich herumgesprochen, dass eine Gruppe von CMDRs in Eagle-Jägern von Core Dynamics beim
-  Hochgeschwindigkeitsrennen nahe des Sol-Systems gesichtet wurde. Händler, die Ashby City in Luyten''s
-  Star besuchten, berichten, dass sie die Piloten bei gefährlichen Manövern durch den Andockschacht und
-  rund um die Sternenhafenstation beobachtet hätten. Ähnliche Berichte kamen aus dem Altair-System, wo
-  Besucher der Solo-Orbiter-Station bei ihrer Ankunft auf mehrere farbenfroh bemalte Eagles stießen.
+body_de: 'Es spricht sich herum, dass eine Gruppe von CMDRs mit Eagle-Jägern von Core Dynamics nahe dem Sol-System
+  Hochgeschwindigkeitsrennen geflogen ist. Händler, die Ashby City in Luyten''s Star besuchten, berichteten,
+  die Piloten bei gefährlichen Manövern durch die Andocköffnung und um die Station gesehen zu haben. Ähnliche
+  Meldungen kamen aus dem Altair-System: Bei ihrer Ankunft an der Station Solo Orbiter trafen Besucher dort
+  auf mehrere farbenfroh lackierte Eagles.
 
-
-  „Die Piloten machten deutlich, dass sie keinen Schaden anrichten wollten. Ihre Hardpoints waren eingefahren,
+  „Die Piloten machten deutlich, dass sie niemandem schaden wollten. Ihre Waffenaufhängungen waren eingefahren,
   und Subsystemscans ergaben, dass die Raumschiffe nicht für den Kampf ausgerüstet waren.“
 
-
-  Das Gerücht besagt, dass dieser Untergrundrennzirkus um das Erde-Mond-System im nahen Sol begann. Offenbar
-  ist die Föderation derzeit bereit, über diese Veranstaltungen hinwegzusehen, denn die Federal Security
-  Forces haben keinerlei Versuche unternommen, einzugreifen.
-
+  Gerüchten zufolge begann diese inoffizielle Rennserie im Erde-Mond-System im nahe gelegenen Sol-System.
+  Die Föderation scheint die Veranstaltungen vorerst zu dulden, denn die Federal Security Forces haben nicht
+  versucht einzugreifen.
 
   – CMDR FatHaggard'
 entities:

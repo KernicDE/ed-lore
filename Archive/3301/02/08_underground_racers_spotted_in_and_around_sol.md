@@ -30,32 +30,28 @@ related_uuids:
 - 4a52f193-5209-5e9a-b367-4293b3cd9272
 - a32a7693-c60a-50fa-87d9-09447bb36976
 - 88f4f5d3-7c7b-53ab-8792-11ba72313c82
-title_de: Untergrundrenner in und um Sol gesichtet
-summary_de: Der Chelomy-Vision-Kampfclub im Sternensystem Balaikda veranstaltet unkontrollierte und nicht
-  genehmigte Luftkämpfe über der Station. Die Gewinner erhalten Credits und Ruhm, während die Verlierer
-  häufig im Sanitätsbereich landen; nach einem brutalen Event mit werksmäßigen Sidewindern wird ein noch
-  härterer Wettbewerb erwartet, der wöchentlich stattfindet.
-player_impact_de: Piloten konnten am wöchentlichen, nicht genehmigten Kampfclub über Chelomy Vision in
-  Balaikda teilnehmen, einschließlich Veranstaltungen mit werksmäßigen Sidewindern, und dort um Credits
-  und Prestige kämpfen.
-modern_impact_de: Der Kampfclub von Chelomy Vision war ein Beispiel für die gefährliche Untergrundkampfkultur
-  der frühen 3300er-Jahre und bot unabhängigen Piloten eine Alternative zu offiziell genehmigten Konfliktzonen.
+title_de: Illegale Rennen in und um Sol gesichtet
+summary_de: Der Chelomy-Vision-Kampfclub in Balaikda veranstaltet nicht genehmigte Kämpfe im Luftraum über
+  der Station. Gewinner erhalten Credits und Ruhm, während Verlierer häufig im medizinischen Zentrum landen.
+  Nach einem brutalen Wettbewerb mit unmodifizierten Sidewindern wird für das wöchentliche Treffen ein noch
+  härterer Kampf erwartet.
+player_impact_de: Unabhängige Piloten konnten an den wöchentlichen, nicht genehmigten Kämpfen über Chelomy
+  Vision in Balaikda teilnehmen, darunter an Wettbewerben mit unmodifizierten Sidewindern, und um Credits
+  und Ansehen kämpfen.
+modern_impact_de: Der Chelomy-Vision-Kampfclub steht für die gefährliche illegale Kampfkultur der frühen
+  3300er-Jahre und bot unabhängigen Piloten eine Alternative zu offiziellen Konfliktzonen.
 body_de: 'Nicht genehmigter Kampfclub – Chelomy Vision, Balaikda
 
-
-  Der Krieg mag vorüber sein, doch in Balaikda lebt der Kampf mit der Ankunft des Chelomy-Vision-Kampfclubs
+  Der Krieg mag vorüber sein, doch mit der Ankunft des Chelomy-Vision-Kampfclubs leben die Kämpfe in Balaikda
   weiter.
 
+  Die Mitglieder liefern sich gefährliche, nicht genehmigte Kämpfe im Luftraum über Chelomy Vision. Der Gewinner
+  kehrt mit Credits und Ruhm nach Hause; die Verlierer verbringen das Wochenende im medizinischen Zentrum.
 
-  In diesem Club liefern sich die Mitglieder unsichere, nicht genehmigte Schlägereien am Himmel über Chelomy
-  Vision. Der Gewinner kehrt bedeckt von Credits und Ruhm nach Hause, während die Verlierer einen Pass
-  für das gesamte Wochenende im Sanitätsbereich erhalten.
-
-
-  In der vergangenen Woche veranstaltete der Club ein Event mit werksmäßigen Sidewindern, und die Verwüstung
-  war brutal. Diese Woche wird der Wettbewerb noch erbitterter erwartet, doch wegen der vielen ausgeschriebenen
-  Credits dürften unabhängige Piloten von überall her anreisen, um zu beweisen, dass ihre Fähigkeiten
-  für ihren Lebensunterhalt ausreichen. Die Treffen finden wöchentlich statt, pünktlich um 05:00 Uhr Universalzeit.'
+  In der vergangenen Woche veranstaltete der Club einen Wettbewerb mit unmodifizierten Sidewindern, der verheerende
+  Schäden hinterließ. Für diese Woche wird ein noch erbitterterer Kampf erwartet. Angesichts der hohen Credit-Preise
+  dürften unabhängige Piloten von überallher anreisen, um zu beweisen, dass sie gut genug sind, um ihren
+  Lebensunterhalt damit zu verdienen. Die Treffen finden wöchentlich um 05:00 Uhr Universalzeit statt.'
 entities:
 - name: Chelomy Vision
   type: station
