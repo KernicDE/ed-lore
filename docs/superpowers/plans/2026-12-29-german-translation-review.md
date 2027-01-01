@@ -665,7 +665,7 @@ response = {
 fields, _, _ = validate_response(valid, response)
 assert fields == valid['translations']
 try:
-    validate_response(valid, {'fields': {'body_de': 'Zwei Piloten.'}, 'reasons': {}})
+    validate_response(valid, {'fields': {'body_de': 'Zwei Piloten lieferten viele Einheiten pünktlich am Zielort.'}, 'reasons': {}})
 except ValueError as err:
     assert 'numeric content differs' in str(err), err
 else:

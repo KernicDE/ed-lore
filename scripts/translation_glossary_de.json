@@ -1,0 +1,21 @@
+{
+  "terms": {
+    "frame shift drive": "Frameshiftantrieb",
+    "fleet carrier": "Flottenträger",
+    "starport": "Sternenhafen",
+    "megaship": "Megaschiff",
+    "independent pilots": "unabhängige Piloten",
+    "community goal": "Community-Goal",
+    "cargo rack": "Frachtgestell",
+    "stock Sidewinder": "unmodifizierter Sidewinder",
+    "underground racing circuit": "inoffizielle Rennserie"
+  },
+  "flag_terms": [
+    "Untergrundrenner",
+    "Untergrundrennzirkus",
+    "Frachtregal",
+    "Vertriebssilo",
+    "werksmäßige Sidewinder",
+    "werksmäßigen Sidewindern"
+  ]
+}

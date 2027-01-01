@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "items": {
+    "article:85c897b3-a050-5ace-946f-15310132c7dd": {
+      "status": "reviewed",
+      "kind": "article",
+      "path": "Archive/3301/02/08_underground_racers_spotted_in_and_around_sol.md",
+      "source_hash": "320ead344c102aeeafd1eb3b1a235419220837b53020d298db295a71c3bc6ccf",
+      "de_hash": "521c74edbb590294af0940eef41304a676c45f460faa653bdf99e1e6238c3b1b",
+      "reviewed_at": "2026-12-29T22:18:03.748386+00:00",
+      "method": "manual",
+      "changed_fields": [],
+      "reasons": {}
+    },
+    "article:1f71dbb5-7fd6-56c2-9803-6a7483b392f2": {
+      "status": "reviewed",
+      "kind": "article",
+      "path": "Archive/3301/02/14_underground_racers_spotted_in_and_around_sol.md",
+      "source_hash": "5bcb7cf11f02710e297d02863eae14405e91e65bb1b8a5a9a8a77b0616f8fef3",
+      "de_hash": "bdeef6904744c84523fa2689330e10662480d313b9dcbb387ebb18e4e088baa2",
+      "reviewed_at": "2026-12-29T22:18:03.927651+00:00",
+      "method": "manual",
+      "changed_fields": [],
+      "reasons": {}
+    }
+  },
+  "source_issues": {
+    "article:85c897b3-a050-5ace-946f-15310132c7dd": {
+      "path": "Archive/3301/02/08_underground_racers_spotted_in_and_around_sol.md",
+      "source_hash": "320ead344c102aeeafd1eb3b1a235419220837b53020d298db295a71c3bc6ccf",
+      "issue": "The English title concerns underground racing, but the English body concerns the Chelomy Vision fight club."
+    }
+  }
+}
